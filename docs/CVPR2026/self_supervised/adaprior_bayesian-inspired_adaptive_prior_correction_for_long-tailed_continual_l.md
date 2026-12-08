@@ -17,7 +17,7 @@ tags:
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhat_AdaPrior_Bayesian-Inspired_Adaptive_Prior_Correction_for_Long-Tailed_Continual_Learning_CVPR_2026_paper.html)  
-**代码**: 待确认  
+**代码**: https://github.com/Opencoder053/AdaPrior  
 **领域**: 持续学习 / 长尾识别  
 **关键词**: 长尾类增量学习, 贝叶斯先验修正, EMA 先验估计, logit 调整, 模型诱导先验
 
