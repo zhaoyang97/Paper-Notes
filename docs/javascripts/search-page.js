@@ -22,7 +22,7 @@
 
   var T = {
     zh: {
-      placeholder: "搜索论文笔记…",
+      placeholder: "搜索论文标题、方法名或关键词（支持中英文，如 diffusion、注意力机制）…",
       loading: "正在加载搜索索引…",
       empty: "输入关键词开始搜索（匹配标题 + 关键词）",
       none: "没有找到匹配的笔记。",
@@ -37,10 +37,23 @@
       failed: "搜索索引加载失败，请稍后重试。",
       prev: "上一页",
       next: "下一页",
-      allConferences: "全部会议"
+      allConferences: "全部会议",
+      expandAll: "全部展开",
+      collapseAll: "全部收起",
+      clearAll: "重置全部",
+      recentTitle: "最近搜索",
+      hotTitle: "热门主题速查",
+      tipsTitle: "搜索小技巧",
+      tips: [
+        "支持中英文混合或同义词扩展，例如搜「扩散模型」会自动召回 diffusion。",
+        "直接粘贴论文完整标题可精准定位到对应笔记。",
+        "左侧可先按会议缩小范围，再用大类或子领域组合筛选，无需输入关键词也能直接浏览。",
+        "在任意页面按 / 键可快速进入搜索，点击结果中的关键词或领域标签可立即切换检索。"
+      ],
+      hotQueries: ["diffusion", "reasoning", "agent", "3DGS", "multimodal", "RLHF", "video generation", "robotics"]
     },
     en: {
-      placeholder: "Search paper notes…",
+      placeholder: "Search titles, methods, or keywords (e.g. diffusion, reasoning, 3DGS)…",
       loading: "Loading search index…",
       empty: "Type a keyword to search (matches title + keywords)",
       none: "No matching notes found.",
@@ -55,16 +68,90 @@
       failed: "Failed to load the search index. Please try again later.",
       prev: "Previous",
       next: "Next",
-      allConferences: "All conferences"
+      allConferences: "All conferences",
+      expandAll: "Expand all",
+      collapseAll: "Collapse all",
+      clearAll: "Reset all",
+      recentTitle: "Recent searches",
+      hotTitle: "Popular topics",
+      tipsTitle: "Search tips",
+      tips: [
+        "Paste an exact paper title to jump straight to its note.",
+        "Combine conference checkboxes and research field groups on the left — you can browse without typing a query.",
+        "Press / anywhere on the site to open or focus search.",
+        "Click any keyword chip or field badge in the results to refine your search."
+      ],
+      hotQueries: ["diffusion", "reasoning", "agent", "3DGS", "multimodal", "RLHF", "video generation", "robotics"]
     }
   }[LANG];
 
+  var DISTINCTIONS = {
+    "best-paper": "Best Paper",
+    "best-student-paper": "Best Student Paper",
+    "best-paper-runner-up": "Best Paper Runner-up",
+    "best-social-impact-paper": "Best Social Impact Paper",
+    "best-resource-paper": "Best Resource Paper",
+    "best-theme-paper": "Best Theme Paper",
+    "honorable-mention": "Honorable Mention",
+    "outstanding-paper": "Outstanding Paper",
+    oral: "Oral",
+    spotlight: "Spotlight",
+    highlight: "Highlight",
+    "sac-highlight": "SAC Highlight"
+  };
+
   var PAGE_SIZE = 50;
   var MAX_PAGE_LINKS = 7;
+  var RECENT_KEY = "pn_recent_searches_" + LANG;
   var docsCache = null; // pre-tokenised docs, built once per page load
   var conferenceNames = [];
   var building = false;
   var waiters = [];
+  var globalShortcutBound = false;
+
+  function loadRecent() {
+    try {
+      var raw = localStorage.getItem(RECENT_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr.filter(function (s) { return typeof s === "string" && s.trim(); }).slice(0, 6) : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveRecent(q) {
+    q = (q || "").trim();
+    if (q.length < 2) return;
+    try {
+      var arr = loadRecent().filter(function (item) { return item.toLowerCase() !== q.toLowerCase(); });
+      arr.unshift(q);
+      localStorage.setItem(RECENT_KEY, JSON.stringify(arr.slice(0, 6)));
+    } catch (e) {}
+  }
+
+  function bindGlobalShortcut() {
+    if (globalShortcutBound) return;
+    globalShortcutBound = true;
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+      var active = document.activeElement;
+      if (active && (active.tagName === "INPUT" || active.tagName === "TEXTAREA" || active.tagName === "SELECT" || active.isContentEditable)) {
+        return;
+      }
+      var input = document.getElementById("pn-search-input");
+      if (input) {
+        e.preventDefault();
+        input.focus();
+        input.select();
+        return;
+      }
+      var link = document.querySelector(".pn-header-search");
+      if (link && link.href) {
+        e.preventDefault();
+        location.href = link.href;
+      }
+    });
+  }
 
   function base() {
     var i = location.pathname.indexOf("/search/");
@@ -73,7 +160,7 @@
 
   function expand(q) {
     // Reuse the bilingual (中↔英) expansion dictionary from overrides/main.html
-    // when available, so the full page matches the dropdown's recall.
+    // when available to match related terms across languages.
     try {
       return typeof window.__pnExpand === "function" ? window.__pnExpand(q) : q;
     } catch (e) {
@@ -123,7 +210,91 @@
     }
   }
 
+  // Site taxonomy labels; unknown historical slugs fall back to readable names.
+  var AREA_LABELS = {
+    "3d_vision": "3D 视觉",
+    "3d_reconstruction": "重建与渲染",
+    "3d_generation": "3D 生成与编辑",
+    "3d_understanding": "3D 表示与场景理解",
+    "depth_stereo": "深度、法线与立体",
+    "localization_slam": "几何匹配与定位",
+    "aigc_detection": "AIGC 检测",
+    "anomaly_detection": "异常检测",
+    "audio_speech": "音频/语音",
+    "autonomous_driving": "自动驾驶",
+    "causal_inference": "因果推理",
+    "code_intelligence": "代码智能",
+    "computational_biology": "计算生物",
+    "dialogue": "对话系统",
+    "earth_science": "地球科学",
+    "federated_learning": "联邦学习",
+    "graph_learning": "图学习",
+    "hallucination": "幻觉检测",
+    "human_understanding": "人体理解",
+    "image_generation": "图像生成",
+    "image_restoration": "图像恢复",
+    "information_retrieval": "信息检索/RAG",
+    "interpretability": "可解释性",
+    "knowledge_editing": "知识编辑",
+    "learning_theory": "学习理论",
+    "llm_agent": "LLM Agent",
+    "llm_alignment": "对齐 / RLHF",
+    "llm_efficiency": "LLM 效率",
+    "llm_evaluation": "LLM 评测",
+    "llm_nlp": "LLM 其他",
+    "llm_pretraining": "预训练",
+    "llm_reasoning": "LLM Reasoning",
+    "llm_safety": "安全",
+    "medical_imaging": "医学图像",
+    "medical_nlp": "医疗 LLM",
+    "model_compression": "模型压缩",
+    "moe": "MoE / 混合专家",
+    "multilingual_mt": "多语言/翻译",
+    "multimodal_vlm": "多模态 VLM",
+    "vlm_reasoning": "VLM Reasoning",
+    "vlm_efficiency": "VLM Efficiency",
+    "nlp_understanding": "NLP 理解",
+    "nlp_generation": "文本生成",
+    "object_detection": "目标检测",
+    "optimization": "优化/理论",
+    "others": "其他",
+    "physics": "物理/科学计算",
+    "recommender": "推荐系统",
+    "reinforcement_learning": "强化学习",
+    "remote_sensing": "遥感",
+    "robotics": "机器人/具身智能",
+    "scientific_computing": "科学计算",
+    "segmentation": "语义分割",
+    "self_supervised": "自监督/表示学习",
+    "signal_comm": "信号/通信",
+    "social_computing": "社会计算",
+    "time_series": "时间序列",
+    "video_generation": "视频生成",
+    "video_understanding": "视频理解",
+    "active_learning": "主动学习",
+    "ai_for_science": "AI 科学研究",
+    "financial_nlp": "金融 NLP",
+    "information_extraction": "信息抽取",
+    "ai_safety": "AI 安全",
+    "bayesian_learning": "贝叶斯学习",
+    "benchmarks": "基准评测",
+    "combinatorial_optimization": "组合优化",
+    "distributed_training": "分布式训练",
+    "game_theory": "博弈论",
+    "generative_model": "时间序列生成",
+    "generative_models": "生成模型",
+    "healthcare": "医疗健康",
+    "knowledge_graph": "知识图谱",
+    "materials_science": "材料科学",
+    "neural_networks": "神经网络",
+    "neuroscience": "神经科学",
+    "quantum_computing": "量子计算",
+    "representation_learning": "表示学习",
+    "tabular": "表格数据学习"
+  };
+
   function prettyArea(a) {
+    if (Object.prototype.hasOwnProperty.call(AREA_LABELS, a)) return AREA_LABELS[a];
     return a.replace(/[_-]+/g, " ").replace(/\b\w/g, function (c) {
       return c.toUpperCase();
     });
@@ -175,6 +346,7 @@
 
   function syncAllConferences(filter) {
     var all = filter.querySelector("#pn-search-all-conferences");
+    if (!all) return;
     var inputs = conferenceInputs(filter);
     var checked = 0;
     for (var i = 0; i < inputs.length; i++) {
@@ -198,13 +370,12 @@
     return selectedConferences(filter);
   }
 
-  function appendConferenceOption(container, conference, labelText, isAll) {
+  function appendConferenceOption(container, conference, labelText) {
     var label = document.createElement("label");
-    label.className = "pn-conference-option" + (isAll ? " pn-conference-all" : "");
+    label.className = "pn-conference-option";
     var input = document.createElement("input");
     input.type = "checkbox";
-    if (isAll) input.id = "pn-search-all-conferences";
-    else input.setAttribute("data-conference", conference);
+    input.setAttribute("data-conference", conference);
     var text = document.createElement("span");
     text.textContent = labelText;
     label.appendChild(input);
@@ -213,16 +384,11 @@
   }
 
   function populateConferences(filter, selected) {
-    var seen = Object.create(null);
-    var conferences = [];
-    for (var i = 0; i < docsCache.length; i++) {
-      var conference = docsCache[i].venue;
-      if (!seen[conference]) {
-        seen[conference] = true;
-        conferences.push(conference);
-      }
-    }
+    // Start with the site's conferences, even in a small preview index.
     var siteOrder = siteConferenceOrder();
+    var conferences = Array.from(new Set(siteOrder.concat(docsCache.map(function (doc) {
+      return doc.venue;
+    }))));
     conferences.sort(function (a, b) {
       var ai = siteOrder.indexOf(a);
       var bi = siteOrder.indexOf(b);
@@ -237,9 +403,8 @@
     conferenceNames = conferences;
     var container = filter.querySelector("#pn-search-conferences");
     container.innerHTML = "";
-    appendConferenceOption(container, "", T.allConferences, true);
     for (var j = 0; j < conferences.length; j++) {
-      appendConferenceOption(container, conferences[j], prettyConference(conferences[j]), false);
+      appendConferenceOption(container, conferences[j], prettyConference(conferences[j]));
     }
     filter.disabled = false;
     return applyConferenceSelection(filter, selected);
@@ -266,11 +431,15 @@
         loc: loc,
         title: title,
         venue: segs[0],
-        area: prettyArea(segs[1]),
+        distinctions: (d.distinctions || []).filter(function (key) {
+          return Object.prototype.hasOwnProperty.call(DISTINCTIONS, key);
+        }),
+        areaKey: segs[1],
         kw: kw,
         kwList: kwList,
         map: map,
         titleNorm: title.toLowerCase(),
+        titleKey: window.__pnSearchTitle.key(title),
         kwNorm: kw.toLowerCase(),
         tlen: title.length
       });
@@ -305,7 +474,34 @@
     }
   }
 
-  function runSearch(q, conferences) {
+  function runSearch(q, conferences, distinction, area) {
+    var queryDistinction = window.__pnSearchTitle.distinction(q);
+    var conferenceSet = null;
+    if (conferences !== null) {
+      conferenceSet = Object.create(null);
+      for (var c = 0; c < conferences.length; c++) conferenceSet[conferences[c]] = true;
+    }
+    var areaSet = area ? new Set(area) : null;
+    function inScope(doc) {
+      if (conferenceSet && !conferenceSet[doc.venue]) return false;
+      if (areaSet && !areaSet.has(doc.areaKey)) return false;
+      if (queryDistinction && doc.distinctions.indexOf(queryDistinction) < 0) return false;
+      return !distinction || (distinction === "any"
+        ? doc.distinctions.length > 0 : doc.distinctions.indexOf(distinction) >= 0);
+    }
+    if (queryDistinction || (!q && (distinction || area))) return docsCache.filter(inScope).map(function (doc) {
+      return { doc: doc };
+    });
+    var key = window.__pnSearchTitle.key(q);
+    if (key) {
+      var exact = docsCache.filter(function (doc) {
+        return doc.titleKey === key;
+      });
+      if (exact.length) {
+        return exact.filter(inScope).map(function (doc) { return { doc: doc }; });
+      }
+    }
+
     var qn = q.toLowerCase().replace(/\s+/g, " ").trim();
     var qToks = [];
     var seen = Object.create(null);
@@ -317,15 +513,10 @@
       }
     }
     if (!qToks.length) return [];
-    var conferenceSet = null;
-    if (conferences !== null) {
-      conferenceSet = Object.create(null);
-      for (var c = 0; c < conferences.length; c++) conferenceSet[conferences[c]] = true;
-    }
     var hits = [];
     for (var d = 0; d < docsCache.length; d++) {
       var doc = docsCache[d];
-      if (conferenceSet && !conferenceSet[doc.venue]) continue;
+      if (!inScope(doc)) continue;
       var s = 0,
         matched = 0;
       for (var k = 0; k < qToks.length; k++) {
@@ -459,7 +650,154 @@
     }
   }
 
-  function searchUrl(q, page, conferences) {
+  // Site taxonomy plus legacy areas still linked from conference navigation.
+  var AREA_GROUPS = [
+    ["LLM", ["llm_reasoning", "llm_agent", "llm_alignment", "llm_safety", "ai_safety", "hallucination", "llm_evaluation", "llm_efficiency", "llm_pretraining", "knowledge_editing", "llm_nlp"]],
+    ["LLM 应用", ["nlp_understanding", "nlp_generation", "dialogue", "multilingual_mt", "information_retrieval", "code_intelligence", "knowledge_graph", "financial_nlp", "information_extraction"]],
+    ["生成与多模态", ["image_generation", "video_generation", "multimodal_vlm", "vlm_reasoning", "vlm_efficiency", "audio_speech", "aigc_detection", "generative_models", "generative_model"]],
+    ["视觉感知", ["3d_vision", "3d_reconstruction", "3d_generation", "3d_understanding", "depth_stereo", "localization_slam", "object_detection", "segmentation", "image_restoration", "remote_sensing", "anomaly_detection", "human_understanding", "video_understanding"]],
+    ["决策与具身", ["autonomous_driving", "robotics", "reinforcement_learning", "recommender", "game_theory"]],
+    ["基础与理论", ["self_supervised", "optimization", "learning_theory", "causal_inference", "interpretability", "model_compression", "graph_learning", "federated_learning", "time_series", "active_learning", "bayesian_learning", "benchmarks", "combinatorial_optimization", "distributed_training", "neural_networks", "representation_learning", "tabular"]],
+    ["科学与跨学科", ["medical_imaging", "medical_nlp", "computational_biology", "physics", "scientific_computing", "earth_science", "signal_comm", "social_computing", "ai_for_science", "healthcare", "materials_science", "neuroscience", "quantum_computing"]],
+    ["其他", ["others"]],
+  ];
+
+  function areaCheckbox(container, labelText, className) {
+    var label = document.createElement("label");
+    label.className = className;
+    var input = document.createElement("input");
+    input.type = "checkbox";
+    label.append(input, labelText);
+    container.appendChild(label);
+    return input;
+  }
+
+  function syncAreaSelection(filter) {
+    var selected = [];
+    var total = 0;
+    filter.querySelectorAll(".pn-area-group").forEach(function (group) {
+      var children = group.querySelectorAll("input[data-area]");
+      var checked = group.querySelectorAll("input[data-area]:checked");
+      var parent = group.querySelector(".pn-area-parent input");
+      total += children.length;
+      parent.checked = checked.length === children.length;
+      parent.indeterminate = checked.length > 0 && !parent.checked;
+      group.querySelector(".pn-area-count").textContent = checked.length
+        ? checked.length + "/" + children.length : children.length;
+      checked.forEach(function (input) { selected.push(input.dataset.area); });
+    });
+    return selected.length === total ? null : selected;
+  }
+
+  function getSort() {
+    var m = /[?&]sort=([^&]*)/.exec(location.search);
+    return m && m[1] === "newest" ? "newest" : "relevance";
+  }
+
+  function sortHits(hits, sortMode) {
+    if (sortMode !== "newest") return hits;
+    return hits.slice().sort(function (a, b) {
+      var ay = conferenceParts(a.doc.venue).year;
+      var by = conferenceParts(b.doc.venue).year;
+      if (by !== ay) return by - ay;
+      var sa = a.s || 0;
+      var sb = b.s || 0;
+      if (sb !== sa) return sb - sa;
+      return a.doc.venue.localeCompare(b.doc.venue) || a.doc.title.localeCompare(b.doc.title);
+    });
+  }
+
+  function updateAreaCounts(filter, conferences) {
+    var scope = new Set(conferences);
+    var counts = new Map();
+    docsCache.forEach(function (doc) {
+      if (scope.has(doc.venue)) counts.set(doc.areaKey, (counts.get(doc.areaKey) || 0) + 1);
+    });
+    filter.querySelectorAll(".pn-area-group").forEach(function (group) {
+      var groupTotal = 0;
+      group.querySelectorAll("input[data-area]").forEach(function (input) {
+        var count = counts.get(input.dataset.area) || 0;
+        groupTotal += count;
+        var badge = input.parentElement.querySelector(".pn-area-paper-count");
+        badge.textContent = count.toLocaleString(LANG);
+        badge.dataset.empty = String(count === 0);
+        badge.setAttribute("aria-label", LANG === "zh" ? count + " 篇论文" : count + " papers");
+      });
+      var parentTotal = group.querySelector(".pn-area-parent-papers");
+      if (parentTotal) parentTotal.textContent = "(" + groupTotal.toLocaleString(LANG) + ")";
+    });
+  }
+
+  function populateAreas(filter, selected) {
+    var indexed = new Set(docsCache.map(function (doc) { return doc.areaKey; }));
+    var wanted = selected === null ? null : new Set(selected);
+    var groups = AREA_GROUPS.map(function (group) {
+      group[1].forEach(function (area) { indexed.delete(area); });
+      return [group[0], group[1].slice()];
+    });
+    var other = groups[groups.length - 1][1];
+    other.push.apply(other, Array.from(indexed).sort());
+    var root = filter.querySelector(".pn-area-groups");
+    root.replaceChildren();
+    groups.forEach(function (group, index) {
+      if (!group[1].length) return;
+      var panel = document.createElement("div");
+      panel.className = "pn-area-group";
+      var header = document.createElement("div");
+      header.className = "pn-area-header";
+      var parent = areaCheckbox(header, group[0], "pn-area-parent");
+      var parentPapers = document.createElement("span");
+      parentPapers.className = "pn-area-parent-papers";
+      parent.parentElement.appendChild(parentPapers);
+      var children = document.createElement("div");
+      children.id = "pn-area-children-" + index;
+      children.className = "pn-area-children";
+      children.setAttribute("role", "group");
+      children.setAttribute("aria-label", group[0]);
+      group[1].forEach(function (area) {
+        var child = areaCheckbox(children, prettyArea(area), "pn-area-child");
+        child.dataset.area = area;
+        child.checked = wanted === null || wanted.has(area);
+        var badge = document.createElement("span");
+        badge.className = "pn-area-paper-count";
+        child.parentElement.appendChild(badge);
+      });
+      var expand = document.createElement("button");
+      expand.type = "button";
+      expand.className = "pn-area-expand";
+      expand.setAttribute("aria-controls", children.id);
+      expand.setAttribute("aria-label", LANG === "zh" ? group[0] + "的子领域" : group[0] + " subfields");
+      var count = document.createElement("span");
+      count.className = "pn-area-count";
+      expand.appendChild(count);
+      function setExpanded(open) {
+        expand.setAttribute("aria-expanded", String(open));
+        children.hidden = !open;
+      }
+      setExpanded(wanted !== null && !!children.querySelector("input:checked"));
+      expand.addEventListener("click", function () { setExpanded(children.hidden); });
+      parent.addEventListener("change", function () {
+        children.querySelectorAll("input").forEach(function (child) { child.checked = parent.checked; });
+        if (parent.checked) setExpanded(true);
+      });
+      header.appendChild(expand);
+      panel.append(header, children);
+      root.appendChild(panel);
+    });
+    filter.disabled = false;
+    return syncAreaSelection(filter);
+  }
+
+  function updateConferenceSummary(conferences) {
+    var el = document.getElementById("pn-search-venue-summary");
+    if (!el) return;
+    el.textContent = conferences.length === conferenceNames.length
+      ? T.allConferences
+      : conferences.length === 1 ? prettyConference(conferences[0])
+      : LANG === "zh" ? "已选 " + conferences.length + " 个会议" : conferences.length + " selected";
+  }
+
+  function searchUrl(q, page, conferences, distinction, area, sortMode) {
     var nq = (q || "").trim();
     var params = [];
     if (nq) params.push("q=" + encodeURIComponent(nq));
@@ -468,13 +806,16 @@
         "conference=" + encodeURIComponent(conferences.length ? conferences.join(",") : "none")
       );
     }
-    if (nq && page && page > 1) params.push("page=" + page);
+    if (area !== null) params.push("area=" + encodeURIComponent(area.length ? area.join(",") : "none"));
+    if (distinction) params.push("distinction=" + encodeURIComponent(distinction));
+    if (sortMode === "newest") params.push("sort=newest");
+    if ((nq || distinction || (area && area.length)) && page > 1) params.push("page=" + page);
     return base() + "search/" + (params.length ? "?" + params.join("&") : "");
   }
 
-  function replaceSearchUrl(q, page, conferences) {
+  function replaceSearchUrl(q, page, conferences, distinction, area, sortMode) {
     try {
-      history.replaceState(null, "", searchUrl(q, page, conferences));
+      history.replaceState(null, "", searchUrl(q, page, conferences, distinction, area, sortMode));
     } catch (e) {}
   }
 
@@ -508,7 +849,7 @@
 
   function renderPager(pager, q, conferences, page, totalPages) {
     if (!pager) return;
-    if (!q || totalPages <= 1) {
+    if (totalPages <= 1) {
       pager.innerHTML = "";
       return;
     }
@@ -549,14 +890,102 @@
     pager.innerHTML = html;
   }
 
-  function render(status, list, pager, q, page, conferences) {
+  function renderEmptyGuide(guideEl) {
+    if (!guideEl) return;
+    var recent = loadRecent();
+    var html = "";
+    if (recent.length) {
+      html += '<div class="pn-guide-section"><div class="pn-guide-title">' + esc(T.recentTitle) + '</div><div class="pn-guide-chips">' +
+        recent.map(function (term) {
+          return '<button type="button" class="pn-guide-chip" data-suggest-q="' + esc(term) + '">' + esc(term) + "</button>";
+        }).join("") +
+        "</div></div>";
+    }
+    html += '<div class="pn-guide-section"><div class="pn-guide-title">' + esc(T.hotTitle) + '</div><div class="pn-guide-chips">' +
+      T.hotQueries.map(function (term) {
+        return '<button type="button" class="pn-guide-chip" data-suggest-q="' + esc(term) + '">' + esc(term) + "</button>";
+      }).join("") +
+      "</div></div>";
+    html += '<div class="pn-guide-section"><div class="pn-guide-title">' + esc(T.tipsTitle) + '</div><ul class="pn-guide-tips">' +
+      T.tips.map(function (tip) { return "<li>" + esc(tip) + "</li>"; }).join("") +
+      "</ul></div>";
+    guideEl.innerHTML = html;
+    guideEl.hidden = false;
+  }
+
+  function renderActiveFilters(container, badgeEl, conferences, area, distinction) {
+    if (!container) return;
+    var chips = [];
+    var activeCount = 0;
+    if (conferences && conferences.length !== conferenceNames.length) {
+      activeCount += Math.max(1, conferences.length);
+      if (conferences.length === 0) {
+        chips.push('<button type="button" class="pn-filter-chip" data-clear-conferences="1">' +
+          esc(LANG === "zh" ? "会议: 未选" : "Conferences: None") +
+          '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+      } else if (conferences.length <= 4) {
+        conferences.forEach(function (v) {
+          chips.push('<button type="button" class="pn-filter-chip" data-remove-conference="' + esc(v) + '">' +
+            esc(prettyConference(v)) +
+            '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+        });
+      } else {
+        chips.push('<button type="button" class="pn-filter-chip" data-clear-conferences="1">' +
+          esc(LANG === "zh" ? "会议: 已选 " + conferences.length + " 个" : "Conferences: " + conferences.length) +
+          '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+      }
+    }
+    if (area !== null) {
+      activeCount += Math.max(1, area.length);
+      if (area.length === 0) {
+        chips.push('<button type="button" class="pn-filter-chip" data-select-all-areas="1">' +
+          esc(LANG === "zh" ? "领域: 未选" : "Fields: None") +
+          '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+      } else if (area.length <= 5) {
+        area.forEach(function (a) {
+          chips.push('<button type="button" class="pn-filter-chip" data-remove-area="' + esc(a) + '">' +
+            esc(prettyArea(a)) +
+            '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+        });
+      } else {
+        chips.push('<button type="button" class="pn-filter-chip" data-select-all-areas="1">' +
+          esc(LANG === "zh" ? "领域: 已选 " + area.length + " 个" : "Fields: " + area.length) +
+          '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+      }
+    }
+    if (distinction) {
+      activeCount += 1;
+      var dLabel = distinction === "any" ? (LANG === "zh" ? "有展示或获奖标记" : "Marked papers") : DISTINCTIONS[distinction];
+      chips.push('<button type="button" class="pn-filter-chip" data-clear-distinction="1">' +
+        esc(dLabel) +
+        '<span class="pn-filter-chip__x" aria-hidden="true">&times;</span></button>');
+    }
+    if (badgeEl) {
+      badgeEl.textContent = String(activeCount);
+      badgeEl.hidden = activeCount === 0;
+    }
+    if (!chips.length) {
+      container.innerHTML = "";
+      container.hidden = true;
+      return;
+    }
+    chips.push('<button type="button" class="pn-filter-chip pn-filter-chip--reset" data-reset-all="1">' + esc(T.clearAll) + "</button>");
+    container.innerHTML = chips.join("");
+    container.hidden = false;
+  }
+
+  function render(status, list, pager, guideEl, sortWrap, q, page, conferences, distinction, area, sortMode) {
     q = (q || "").trim();
-    if (!q) {
+    var hasAreaBrowse = Array.isArray(area);
+    if (!q && !distinction && !hasAreaBrowse) {
       status.textContent = T.empty;
       list.innerHTML = "";
       renderPager(pager, q, conferences, 1, 0);
+      if (sortWrap) sortWrap.hidden = true;
+      renderEmptyGuide(guideEl);
       return;
     }
+    if (guideEl) guideEl.hidden = true;
     status.textContent = T.loading;
     list.innerHTML = "";
     renderPager(pager, q, conferences, 1, 0);
@@ -565,23 +994,41 @@
         status.textContent = T.failed;
         return;
       }
-      var hits = runSearch(q, conferences);
+      var hits = sortHits(runSearch(q, conferences, distinction, area), sortMode);
+      var fallback = q ? " · " + deepLink(q) : "";
       if (!hits.length) {
-        replaceSearchUrl(q, 1, conferences);
-        status.innerHTML = esc(T.none) + " · " + deepLink(q);
+        replaceSearchUrl(q, 1, conferences, distinction, area, sortMode);
+        if (sortWrap) sortWrap.hidden = true;
+        var filtered = area || distinction || (conferences && conferences.length < conferenceNames.length);
+        var reset = LANG === "zh" ? "清除筛选" : "Clear filters";
+        status.innerHTML = esc(T.none) + (filtered
+          ? ' · <button type="button" class="pn-search-reset">' + esc(reset) + "</button>"
+          : "") + fallback;
         return;
       }
+      if (sortWrap) sortWrap.hidden = false;
       var totalPages = Math.ceil(hits.length / PAGE_SIZE);
       page = Math.min(Math.max(page || 1, 1), totalPages);
-      replaceSearchUrl(q, page, conferences);
+      replaceSearchUrl(q, page, conferences, distinction, area, sortMode);
       var start = (page - 1) * PAGE_SIZE;
       var end = Math.min(start + PAGE_SIZE, hits.length);
-      status.innerHTML = T.count(hits.length, start + 1, end, page, totalPages) + " · " + deepLink(q);
+      var label = distinction === "any" ? (LANG === "zh" ? "有展示或获奖标记" : "Marked papers") : DISTINCTIONS[distinction];
+      status.innerHTML = (label ? "<strong>" + esc(label) + "</strong> · " : "") +
+        T.count(hits.length, start + 1, end, page, totalPages) + fallback;
       var terms = highlightTerms(q);
       var b = base();
       var html = "";
       for (var i = start; i < end; i++) {
         var doc = hits[i].doc;
+        var venueLabel = prettyConference(doc.venue);
+        var badges = '<span class="pn-meta-badge pn-meta-badge--venue">' + esc(venueLabel) + "</span>";
+        if (doc.distinctions.length) {
+          doc.distinctions.forEach(function (key) {
+            badges += '<span class="pn-meta-badge pn-meta-badge--distinction">' + esc(DISTINCTIONS[key]) + "</span>";
+          });
+        }
+        badges += '<button type="button" class="pn-meta-badge pn-meta-badge--area" data-pick-area="' + esc(doc.areaKey) + '">' +
+          esc(prettyArea(doc.areaKey)) + "</button>";
         html +=
           '<li class="pn-hit">' +
           '<a class="pn-hit-link" href="' +
@@ -591,15 +1038,13 @@
           hl(doc.title, terms) +
           "</a>" +
           '<div class="pn-hit-meta">' +
-          esc(doc.venue) +
-          " · " +
-          esc(doc.area) +
+          badges +
           "</div>" +
           (doc.kwList && doc.kwList.length
             ? '<div class="pn-hit-kw">' +
               doc.kwList
                 .map(function (k) {
-                  return '<span class="pn-kw">' + hl(k, terms) + "</span>";
+                  return '<button type="button" class="pn-kw" data-pick-kw="' + esc(k) + '">' + hl(k, terms) + "</button>";
                 })
                 .join("") +
               "</div>"
@@ -611,99 +1056,97 @@
     });
   }
 
-  var styleInjected = false;
-  function injectStyle() {
-    if (styleInjected) return;
-    styleInjected = true;
-    var css =
-      "#pn-search-root{max-width:46rem;margin:0 auto}" +
-      "#pn-search-box{margin:.4rem 0 1rem}" +
-      "#pn-search-input{box-sizing:border-box;width:100%;min-width:0;font-size:1rem;padding:.6rem .8rem;border:1px solid var(--md-default-fg-color--lighter);border-radius:.4rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}" +
-      "#pn-search-input:focus{outline:none;border-color:var(--md-accent-fg-color)}" +
-      "#pn-search-conference-filter{min-width:0;border:0;padding:0;margin:.65rem 0 0}" +
-      "#pn-search-conference-filter legend{padding:0;color:var(--md-default-fg-color--light);font-size:.78rem;line-height:1.5}" +
-      "#pn-search-conferences{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem}" +
-      ".pn-conference-option{display:inline-flex;align-items:center;gap:.28rem;padding:.25rem .48rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.35rem;background:var(--md-default-bg-color);font-size:.76rem;line-height:1.45;white-space:nowrap;cursor:pointer}" +
-      ".pn-conference-option:hover{border-color:var(--md-accent-fg-color)}" +
-      ".pn-conference-option input{width:.85rem;height:.85rem;margin:0;accent-color:var(--md-accent-fg-color)}" +
-      ".pn-conference-option input:checked+span{color:var(--md-typeset-a-color);font-weight:600}" +
-      "#pn-search-conference-filter:disabled{opacity:.6}" +
-      "#pn-search-status{color:var(--md-default-fg-color--light);font-size:.8rem;margin-bottom:.4rem}" +
-      "#pn-search-results{list-style:none;margin:0;padding:0}" +
-      ".pn-hit{padding:.7rem 0;border-bottom:1px solid var(--md-default-fg-color--lightest)}" +
-      ".pn-hit-link{font-weight:600;font-size:1rem;line-height:1.4}" +
-      ".pn-hit-meta{font-size:.72rem;color:var(--md-default-fg-color--light);margin-top:.15rem}" +
-      ".pn-hit-kw{margin-top:.35rem;display:flex;flex-wrap:wrap;gap:.3rem}" +
-      ".pn-kw{font-size:.72rem;color:var(--md-default-fg-color--light);background:var(--md-default-fg-color--lightest);border-radius:.6rem;padding:.08rem .5rem;line-height:1.7;white-space:nowrap}" +
-      ".pn-pager{display:flex;align-items:center;justify-content:center;gap:.35rem;flex-wrap:wrap;margin:1rem 0 0}" +
-      ".pn-page{min-width:2rem;padding:.28rem .55rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.35rem;text-align:center;font-size:.78rem;line-height:1.5;background:var(--md-default-bg-color)}" +
-      "button.pn-page{font:inherit;color:var(--md-typeset-a-color);cursor:pointer}" +
-      ".pn-page:hover{border-color:var(--md-accent-fg-color);text-decoration:none}" +
-      ".pn-current{color:var(--md-primary-bg-color);background:var(--md-primary-fg-color);border-color:var(--md-primary-fg-color);font-weight:700}" +
-      ".pn-disabled,.pn-ellipsis{color:var(--md-default-fg-color--light);background:transparent}" +
-      ".pn-disabled{pointer-events:none}" +
-      // Matched-term highlight, mainstream-search style: a warm bold colour that
-      // pops on both the purple title links and the grey keyword chips, plus a
-      // faint tinted pill. All rules are scoped under `.md-typeset` so they beat
-      // Material's own `.md-typeset mark` default (blue text / yellow box) which
-      // otherwise wins on specificity. `.pn-kw .pn-mark` drops the pill inside
-      // chips (the chip already has its own background) and just recolours text.
-      ".md-typeset .pn-mark{color:#e8590c;background:rgba(232,89,12,.14);font-weight:700;border-radius:.2rem;padding:0 .12em}" +
-      ".md-typeset .pn-kw .pn-mark{background:none;padding:0}" +
-      '[data-md-color-scheme="slate"] .md-typeset .pn-mark{color:#ffa94d;background:rgba(255,169,77,.16)}' +
-      '[data-md-color-scheme="slate"] .md-typeset .pn-kw .pn-mark{background:none}' +
-      ".pn-deep{font-size:.8rem;white-space:nowrap}" +
-      "body.pn-on-search .md-search{display:none!important}" +
-      'body.pn-on-search label[for="__search"]{display:none!important}' +
-      // Hiding the header search leaves Material thinking search is "open"
-      // (#__search stays checked), which fires its
-      // `[data-md-toggle=search]:checked ~ .md-header .md-header__option{max-width:0;opacity:0}`
-      // rule and collapses the dark/light palette toggle. Force it back (our
-      // !important beats Material's non-important collapse rule).
-      "body.pn-on-search .md-header__option{max-width:none!important;opacity:1!important}";
-    var st = document.createElement("style");
-    st.textContent = css;
-    document.head.appendChild(st);
-  }
-
   function init() {
+    bindGlobalShortcut();
     var root = document.getElementById("pn-search-root");
-    document.body.classList.toggle("pn-on-search", !!root);
     if (!root) return; // not the search page
-    injectStyle();
+    if (root.dataset.pnBound === "1") return;
+    root.dataset.pnBound = "1";
     var input = document.getElementById("pn-search-input");
+    var clearInputBtn = document.getElementById("pn-search-clear-input");
+    var filterToggle = document.getElementById("pn-filter-toggle");
+    var filterBadge = document.getElementById("pn-filter-toggle-badge");
+    var sidebar = document.getElementById("pn-search-sidebar");
+    var activeFiltersEl = document.getElementById("pn-active-filters");
     var conferenceFilter = document.getElementById("pn-search-conference-filter");
+    var areaFilter = document.getElementById("pn-search-area");
+    var areaFilterInput = document.getElementById("pn-area-filter-input");
+    var areaToggleAll = areaFilter ? areaFilter.querySelector(".pn-area-toggle-all") : null;
     var status = document.getElementById("pn-search-status");
+    var sortWrap = document.getElementById("pn-sort-wrap");
+    var sortSelect = document.getElementById("pn-sort-select");
+    var guideEl = document.getElementById("pn-search-empty-guide");
     var list = document.getElementById("pn-search-results");
-    if (!input || !conferenceFilter || !status || !list) return;
+    if (!input || !conferenceFilter || !areaFilter || !status || !list) return;
     var pager = ensurePager(list);
 
     input.placeholder = T.placeholder;
 
+    var areaParam = new URLSearchParams(location.search).get("area");
+    var area = areaParam === null ? null : (areaParam === "none" ? [] : areaParam.split(",").filter(Boolean));
     var initialQ = getQ();
     var initialPage = getPage();
     var initialConferences = getConferences();
+    var sortMode = getSort();
+    var distinction = new URLSearchParams(location.search).get("distinction") || "";
+    if (distinction !== "any" && !Object.prototype.hasOwnProperty.call(DISTINCTIONS, distinction)) distinction = "";
     if (initialQ) input.value = initialQ;
+    if (sortSelect) sortSelect.value = sortMode;
+
+    function syncClearBtn() {
+      if (clearInputBtn) clearInputBtn.hidden = !input.value.trim();
+    }
+    syncClearBtn();
+
+    if (filterToggle && sidebar) {
+      if (initialQ && !area && !initialConferences && window.matchMedia("(max-width: 59.984375em)").matches) {
+        sidebar.classList.add("pn-sidebar-collapsed");
+        filterToggle.setAttribute("aria-expanded", "false");
+      } else {
+        filterToggle.setAttribute("aria-expanded", "true");
+      }
+      filterToggle.addEventListener("click", function () {
+        var collapsed = sidebar.classList.toggle("pn-sidebar-collapsed");
+        filterToggle.setAttribute("aria-expanded", String(!collapsed));
+      });
+    }
+
+    function syncToggleAllLabel() {
+      if (!areaToggleAll) return;
+      var groups = areaFilter.querySelectorAll(".pn-area-children");
+      var anyClosed = false;
+      for (var i = 0; i < groups.length; i++) {
+        if (groups[i].hidden) { anyClosed = true; break; }
+      }
+      areaToggleAll.textContent = anyClosed ? T.expandAll : T.collapseAll;
+    }
 
     var timer = null;
+    var ready = false;
     function update(immediate, page, queryOverride, conferencesOverride) {
+      if (!ready) return;
       var q = typeof queryOverride === "string" ? queryOverride : input.value;
       if (typeof queryOverride === "string" && input.value !== q) input.value = q;
+      syncClearBtn();
       var conferences = Array.isArray(conferencesOverride)
         ? applyConferenceSelection(conferenceFilter, conferencesOverride)
         : selectedConferences(conferenceFilter);
       var nq = q.trim();
-      page = nq ? page || 1 : 1;
-      replaceSearchUrl(nq, page, conferences);
+
+      page = nq || distinction || (area && area.length) ? page || 1 : 1;
+      renderActiveFilters(activeFiltersEl, filterBadge, conferences, area, distinction);
+      replaceSearchUrl(nq, page, conferences, distinction, area, sortMode);
       if (timer) {
         clearTimeout(timer);
         timer = null;
       }
       if (immediate) {
-        render(status, list, pager, q, page, conferences);
+        if (nq) saveRecent(nq);
+        render(status, list, pager, guideEl, sortWrap, q, page, conferences, distinction, area, sortMode);
       } else {
         timer = setTimeout(function () {
-          render(status, list, pager, q, page, conferences);
+          if (nq) saveRecent(nq);
+          render(status, list, pager, guideEl, sortWrap, q, page, conferences, distinction, area, sortMode);
         }, 180);
       }
     }
@@ -715,15 +1158,218 @@
       if (e.key === "Enter") {
         e.preventDefault();
         update(true, 1);
+      } else if (e.key === "Escape" && input.value) {
+        e.preventDefault();
+        input.value = "";
+        update(true, 1);
       }
     });
+    if (clearInputBtn) {
+      clearInputBtn.addEventListener("click", function () {
+        input.value = "";
+        update(true, 1);
+        input.focus();
+      });
+    }
+    if (sortSelect) {
+      sortSelect.addEventListener("change", function () {
+        sortMode = sortSelect.value === "newest" ? "newest" : "relevance";
+        update(true, 1);
+      });
+    }
+    var venuesSelectAll = document.getElementById("pn-venues-select-all");
+    var venuesClearAll = document.getElementById("pn-venues-clear-all");
+    if (venuesSelectAll) {
+      venuesSelectAll.addEventListener("click", function () {
+        var all = applyConferenceSelection(conferenceFilter, null);
+        updateConferenceSummary(all);
+        updateAreaCounts(areaFilter, all);
+        update(true, 1);
+      });
+    }
+    if (venuesClearAll) {
+      venuesClearAll.addEventListener("click", function () {
+        var none = applyConferenceSelection(conferenceFilter, []);
+        updateConferenceSummary(none);
+        updateAreaCounts(areaFilter, none);
+        update(true, 1);
+      });
+    }
     conferenceFilter.addEventListener("change", function (e) {
       if (e.target && e.target.id === "pn-search-all-conferences") {
         var inputs = conferenceInputs(conferenceFilter);
         for (var i = 0; i < inputs.length; i++) inputs[i].checked = e.target.checked;
       }
       syncAllConferences(conferenceFilter);
+      var conferences = selectedConferences(conferenceFilter);
+      updateConferenceSummary(conferences);
+      updateAreaCounts(areaFilter, conferences);
       update(true, 1);
+    });
+    areaFilter.addEventListener("change", function () {
+      area = syncAreaSelection(areaFilter);
+      syncToggleAllLabel();
+      update(true, 1);
+    });
+    if (areaToggleAll) {
+      areaToggleAll.addEventListener("click", function () {
+        var panels = areaFilter.querySelectorAll(".pn-area-group");
+        var openAll = areaToggleAll.textContent === T.expandAll;
+        panels.forEach(function (panel) {
+          var btn = panel.querySelector(".pn-area-expand");
+          var box = panel.querySelector(".pn-area-children");
+          if (btn && box) {
+            btn.setAttribute("aria-expanded", String(openAll));
+            box.hidden = !openAll;
+          }
+        });
+        syncToggleAllLabel();
+      });
+    }
+    if (areaFilterInput) {
+      areaFilterInput.addEventListener("input", function () {
+        var term = areaFilterInput.value.trim().toLowerCase();
+        areaFilter.querySelectorAll(".pn-area-group").forEach(function (panel) {
+          var headerText = (panel.querySelector(".pn-area-parent") || {}).textContent || "";
+          var groupMatches = term && headerText.toLowerCase().indexOf(term) >= 0;
+          var anyVisible = false;
+          panel.querySelectorAll(".pn-area-child").forEach(function (childLabel) {
+            var slug = (childLabel.querySelector("input[data-area]") || {}).dataset ? childLabel.querySelector("input[data-area]").dataset.area : "";
+            var match = !term || groupMatches || childLabel.textContent.toLowerCase().indexOf(term) >= 0 || slug.toLowerCase().indexOf(term) >= 0;
+            childLabel.hidden = !match;
+            if (match) anyVisible = true;
+          });
+          panel.hidden = !anyVisible;
+          if (term && anyVisible) {
+            var btn = panel.querySelector(".pn-area-expand");
+            var box = panel.querySelector(".pn-area-children");
+            if (btn && box) {
+              btn.setAttribute("aria-expanded", "true");
+              box.hidden = false;
+            }
+          } else if (!term) {
+            var btn2 = panel.querySelector(".pn-area-expand");
+            var box2 = panel.querySelector(".pn-area-children");
+            var hasChecked = !!panel.querySelector("input[data-area]:checked");
+            if (btn2 && box2) {
+              btn2.setAttribute("aria-expanded", String(hasChecked));
+              box2.hidden = !hasChecked;
+            }
+          }
+        });
+        syncToggleAllLabel();
+      });
+    }
+    function clearAreas() {
+      areaFilter.querySelectorAll("input[data-area]:checked").forEach(function (input) { input.checked = false; });
+      area = syncAreaSelection(areaFilter);
+    }
+    function selectAllAreas() {
+      areaFilter.querySelectorAll("input[data-area]").forEach(function (input) { input.checked = true; });
+      area = syncAreaSelection(areaFilter);
+    }
+    function resetAllFilters() {
+      distinction = "";
+      var all = applyConferenceSelection(conferenceFilter, null);
+      selectAllAreas();
+      updateConferenceSummary(all);
+      updateAreaCounts(areaFilter, all);
+      update(true, 1);
+      input.focus();
+    }
+    var areaSelectAllBtn = areaFilter.querySelector(".pn-area-select-all");
+    if (areaSelectAllBtn) {
+      areaSelectAllBtn.addEventListener("click", function () {
+        selectAllAreas();
+        update(true, 1);
+      });
+    }
+    areaFilter.querySelector(".pn-area-clear").addEventListener("click", function () {
+      clearAreas();
+      update(true, 1);
+      input.focus();
+    });
+    status.addEventListener("click", function (event) {
+      if (!event.target.closest(".pn-search-reset")) return;
+      resetAllFilters();
+    });
+    if (activeFiltersEl) {
+      activeFiltersEl.addEventListener("click", function (event) {
+        var btn = event.target.closest("button");
+        if (!btn) return;
+        if (btn.dataset.resetAll) {
+          resetAllFilters();
+          return;
+        }
+        if (btn.dataset.clearConferences) {
+          var all = applyConferenceSelection(conferenceFilter, null);
+          updateConferenceSummary(all);
+          updateAreaCounts(areaFilter, all);
+          update(true, 1);
+          return;
+        }
+        if (btn.dataset.removeConference) {
+          var remaining = selectedConferences(conferenceFilter).filter(function (v) { return v !== btn.dataset.removeConference; });
+          var next = applyConferenceSelection(conferenceFilter, remaining.length ? remaining : null);
+          updateConferenceSummary(next);
+          updateAreaCounts(areaFilter, next);
+          update(true, 1);
+          return;
+        }
+        if (btn.dataset.selectAllAreas) {
+          selectAllAreas();
+          update(true, 1);
+          return;
+        }
+        if (btn.dataset.removeArea) {
+          var box = areaFilter.querySelector('input[data-area="' + btn.dataset.removeArea + '"]');
+          if (box) box.checked = false;
+          area = syncAreaSelection(areaFilter);
+          update(true, 1);
+          return;
+        }
+        if (btn.dataset.clearDistinction) {
+          distinction = "";
+          update(true, 1);
+        }
+      });
+    }
+    if (guideEl) {
+      guideEl.addEventListener("click", function (event) {
+        var btn = event.target.closest("[data-suggest-q]");
+        if (!btn) return;
+        update(true, 1, btn.dataset.suggestQ);
+        input.focus();
+      });
+    }
+    list.addEventListener("click", function (event) {
+      var kwBtn = event.target.closest("[data-pick-kw]");
+      if (kwBtn) {
+        update(true, 1, kwBtn.dataset.pickKw);
+        try { input.scrollIntoView({ block: "nearest" }); } catch (e) {}
+        return;
+      }
+      var areaBtn = event.target.closest("[data-pick-area]");
+      if (areaBtn) {
+        var slug = areaBtn.dataset.pickArea;
+        areaFilter.querySelectorAll("input[data-area]").forEach(function (cb) {
+          cb.checked = cb.dataset.area === slug;
+        });
+        area = syncAreaSelection(areaFilter);
+        var targetInput = areaFilter.querySelector('input[data-area="' + slug + '"]');
+        if (targetInput) {
+          var grp = targetInput.closest(".pn-area-group");
+          if (grp) {
+            var expandBtn = grp.querySelector(".pn-area-expand");
+            var box = grp.querySelector(".pn-area-children");
+            if (expandBtn && box) {
+              expandBtn.setAttribute("aria-expanded", "true");
+              box.hidden = false;
+            }
+          }
+        }
+        update(true, 1);
+      }
     });
     pager.addEventListener("click", function (e) {
       var target = e.target.closest("[data-page]");
@@ -761,11 +1407,17 @@
         return;
       }
       initialConferences = populateConferences(conferenceFilter, initialConferences);
-      render(status, list, pager, initialQ, initialPage, initialConferences);
+      updateConferenceSummary(initialConferences);
+      area = populateAreas(areaFilter, area);
+      updateAreaCounts(areaFilter, initialConferences);
+      syncToggleAllLabel();
+      renderActiveFilters(activeFiltersEl, filterBadge, initialConferences, area, distinction);
+      ready = true;
+      render(status, list, pager, guideEl, sortWrap, input.value, input.value === initialQ ? initialPage : 1, initialConferences, distinction, area, sortMode);
     });
-    try {
-      input.focus();
-    } catch (e) {}
+    if (!distinction && !window.matchMedia("(pointer: coarse)").matches) {
+      input.focus({ preventScroll: true });
+    }
   }
 
   // Material instant navigation replaces <main> without a full reload, so hook
