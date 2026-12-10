@@ -1,6 +1,6 @@
 ---
 title: "23000+篇AI顶会论文解读 · 每篇5分钟读懂核心思想"
-description: "23000+篇 AI、LLM、NLP、CV 顶会论文解读，每篇5分钟读懂核心思想。覆盖 ACL、CVPR、ICLR、AAAI、NeurIPS、ICCV、ICML、ECCV 等12大会议55个研究领域，每篇笔记含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。"
+description: "23000+篇 AI、LLM、NLP、CV 顶会论文解读，每篇5分钟读懂核心思想。覆盖 ACL、CVPR、ICLR、AAAI、NeurIPS、ICCV、ICML、ECCV 等13大会议55个研究领域，每篇笔记含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。"
 tags:
   - "AI论文解读"
   - "顶会论文"
@@ -26,8 +26,8 @@ hide:
 <p class="hero-subtitle">AI · LLM · NLP · CV 顶会论文解读，每篇 5 分钟读懂核心思想。<br>覆盖 ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">23867</span><span class="stat-label">篇笔记</span></div>
-<div class="stat"><span class="stat-number">12</span><span class="stat-label">个会议</span></div>
+<div class="stat"><span class="stat-number">24138</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">13</span><span class="stat-label">个会议</span></div>
 <div class="stat"><span class="stat-number">55</span><span class="stat-label">个领域</span></div>
 </div>
 
@@ -36,6 +36,103 @@ hide:
 ---
 
 <div class="conf-grid" markdown>
+
+<div class="conf-card" markdown>
+
+### 🤖 [AAAI2027](AAAI2027/index.md)
+
+<div class="conf-count">271 篇 · 46 个领域</div>
+
+<div class="area-groups">
+<div class="area-group">
+<div class="area-group-label">LLM</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/llm_reasoning/">LLM Reasoning 4</a>
+<a class="area-tag" href="AAAI2027/llm_agent/">LLM Agent 13</a>
+<a class="area-tag" href="AAAI2027/llm_safety/">安全 13</a>
+<a class="area-tag" href="AAAI2027/llm_evaluation/">LLM 评测 4</a>
+<a class="area-tag" href="AAAI2027/llm_efficiency/">LLM 效率 7</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">LLM 应用</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/nlp_generation/">文本生成 2</a>
+<a class="area-tag" href="AAAI2027/dialogue/">对话系统 1</a>
+<a class="area-tag" href="AAAI2027/multilingual_mt/">多语言/翻译 1</a>
+<a class="area-tag" href="AAAI2027/information_retrieval/">信息检索/RAG 10</a>
+<a class="area-tag" href="AAAI2027/code_intelligence/">代码智能 4</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">生成与多模态</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/image_generation/">图像生成 9</a>
+<a class="area-tag" href="AAAI2027/video_generation/">视频生成 5</a>
+<a class="area-tag" href="AAAI2027/multimodal_vlm/">多模态 VLM 12</a>
+<a class="area-tag" href="AAAI2027/vlm_reasoning/">VLM Reasoning 7</a>
+<a class="area-tag" href="AAAI2027/vlm_efficiency/">VLM Efficiency 8</a>
+<a class="area-tag" href="AAAI2027/audio_speech/">音频/语音 10</a>
+<a class="area-tag" href="AAAI2027/aigc_detection/">AIGC 检测 3</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">视觉感知</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/3d_reconstruction/">重建与渲染 5</a>
+<a class="area-tag" href="AAAI2027/3d_generation/">3D 生成与编辑 2</a>
+<a class="area-tag" href="AAAI2027/3d_understanding/">3D 表示与场景理解 5</a>
+<a class="area-tag" href="AAAI2027/localization_slam/">几何匹配与定位 3</a>
+<a class="area-tag" href="AAAI2027/object_detection/">目标检测 2</a>
+<a class="area-tag" href="AAAI2027/segmentation/">语义分割 4</a>
+<a class="area-tag" href="AAAI2027/image_restoration/">图像恢复 5</a>
+<a class="area-tag" href="AAAI2027/remote_sensing/">遥感 6</a>
+<a class="area-tag" href="AAAI2027/anomaly_detection/">异常检测 7</a>
+<a class="area-tag" href="AAAI2027/human_understanding/">人体理解 3</a>
+<a class="area-tag" href="AAAI2027/video_understanding/">视频理解 6</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">决策与具身</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/autonomous_driving/">自动驾驶 3</a>
+<a class="area-tag" href="AAAI2027/robotics/">机器人/具身智能 14</a>
+<a class="area-tag" href="AAAI2027/reinforcement_learning/">强化学习 10</a>
+<a class="area-tag" href="AAAI2027/recommender/">推荐系统 6</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">基础与理论</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/optimization/">优化/理论 18</a>
+<a class="area-tag" href="AAAI2027/learning_theory/">学习理论 5</a>
+<a class="area-tag" href="AAAI2027/causal_inference/">因果推理 1</a>
+<a class="area-tag" href="AAAI2027/interpretability/">可解释性 4</a>
+<a class="area-tag" href="AAAI2027/model_compression/">模型压缩 10</a>
+<a class="area-tag" href="AAAI2027/graph_learning/">图学习 6</a>
+<a class="area-tag" href="AAAI2027/federated_learning/">联邦学习 2</a>
+<a class="area-tag" href="AAAI2027/time_series/">时间序列 11</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">科学与跨学科</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/medical_imaging/">医学图像 5</a>
+<a class="area-tag" href="AAAI2027/medical_nlp/">医疗 LLM 1</a>
+<a class="area-tag" href="AAAI2027/computational_biology/">计算生物 5</a>
+<a class="area-tag" href="AAAI2027/physics/">物理/科学计算 4</a>
+<a class="area-tag" href="AAAI2027/social_computing/">社会计算 1</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">其他</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/others/">其他 4</a>
+</div>
+</div>
+</div>
+
+</div>
 
 <div class="conf-card" markdown>
 

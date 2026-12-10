@@ -44,6 +44,399 @@ theme:
   font: false
 nav:
 - 🏠 首页: index.md
+- 🤖 AAAI2027:
+  - AAAI2027: AAAI2027/index.md
+  - LLM (41):
+    - 💡 LLM Reasoning (4):
+      - 💡 LLM Reasoning: AAAI2027/llm_reasoning/index.md
+      - Learning Structurally Terminating Indexical Policies with LLMs: AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms.md
+      - 'Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models': AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin.md
+      - Test-Time Calibration for Parallel Sampling in LLM Reasoning: AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning.md
+      - 'Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text': AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_.md
+    - 🦾 LLM Agent (13):
+      - 🦾 LLM Agent: AAAI2027/llm_agent/index.md
+      - 'AlphaCrafter: Harnessing Multi-Agent Workflows for Cross-Sectional Quantitative Trading': AAAI2027/llm_agent/alphacrafter_harnessing_multi-agent_workflows_for_cross-sectional_quantitative_t.md
+      - 'B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating': AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating.md
+      - Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms: AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms.md
+      - 'Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment': AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment.md
+      - 'Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries': AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound.md
+      - Controlled Memory Interference in Continual LLM Agents: AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents.md
+      - 'Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry': AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy.md
+      - 'Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems': AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with.md
+      - Improve Multi-Instruction Image Editing with Multimodal Structured Reasoning Runtime Control: AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run.md
+      - 'MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration': AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra.md
+      - 'RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems': AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen.md
+      - 'ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems': AAAI2027/llm_agent/remas_cross-scenario_reusable_workflow_design_for_multi-agent_systems.md
+      - 'SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits': AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits.md
+    - 🔒 安全 (13):
+      - 🔒 安全: AAAI2027/llm_safety/index.md
+      - 'BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack': AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack.md
+      - 'CASIAL: Geometric Distortion Robust Image Watermarking': AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking.md
+      - 'Detection Is Not Protection: What Public Audits Certify After LLM Reranking': AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking.md
+      - Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison: AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis.md
+      - 'LEGATO: Good Identity Unlearning Is Continuous': AAAI2027/llm_safety/legato_good_identity_unlearning_is_continuous.md
+      - Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs: AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp.md
+      - ? 'ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language
+          Models via Monitoring Perception-to-Decision Safety Dynamics'
+        : AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via.md
+      - 'Simulating the Patient, Not Just the Population: Aligning Autoregressive Patient Simulators for Clinical Faithfulness': AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s.md
+      - 'The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF': AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc.md
+      - Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation: AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again.md
+      - 'UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models': AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo.md
+      - 'Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models': AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models.md
+      - 'When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents': AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz.md
+    - 📊 LLM 评测 (4):
+      - 📊 LLM 评测: AAAI2027/llm_evaluation/index.md
+      - 'CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals': AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals.md
+      - ? How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled
+          Evaluation Protocol Applied to Tropical Cyclones
+        : AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua.md
+      - On Evaluating and Improving LLM-generated Scientific Concept Explanations: AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations.md
+      - 'When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols': AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_.md
+    - ⚡ LLM 效率 (7):
+      - ⚡ LLM 效率: AAAI2027/llm_efficiency/index.md
+      - Approximate Speculative Decoding: AAAI2027/llm_efficiency/approximate_speculative_decoding.md
+      - 'JouleShare: Request-Level Energy Attribution for Batched LLM Serving': AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving.md
+      - 'QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction': AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction.md
+      - 'RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding': AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_.md
+      - 'TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning': AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio.md
+      - 'TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving': AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving.md
+      - Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees: AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl.md
+  - LLM 应用 (18):
+    - ✍️ 文本生成 (2):
+      - ✍️ 文本生成: AAAI2027/nlp_generation/index.md
+      - 'Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation': AAAI2027/nlp_generation/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en.md
+      - 'MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process': AAAI2027/nlp_generation/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p.md
+    - 🗣️ 对话系统 (1):
+      - 🗣️ 对话系统: AAAI2027/dialogue/index.md
+      - 'MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation': AAAI2027/dialogue/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co.md
+    - 🌐 多语言/翻译 (1):
+      - 🌐 多语言/翻译: AAAI2027/multilingual_mt/index.md
+      - 'VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses': AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp.md
+    - 🔍 信息检索/RAG (10):
+      - 🔍 信息检索/RAG: AAAI2027/information_retrieval/index.md
+      - 'Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking': AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking.md
+      - 'ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks': AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s.md
+      - Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?: AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif.md
+      - 'Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction': AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi.md
+      - Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis: AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis.md
+      - 'PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation': AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt.md
+      - 'QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval': AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t.md
+      - 'Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking': AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid.md
+      - 'Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval': AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval.md
+      - 'WikiSetRisk: Bounded Graph-Conditioned Evidence-Set Retrieval for LLM-Compiled Wikis': AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi.md
+    - 💻 代码智能 (4):
+      - 💻 代码智能: AAAI2027/code_intelligence/index.md
+      - 'AgonEvolve: Co-Evolutionary LLM Code Evolution for Adversarial Game Strategy Synthesis': AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt.md
+      - 'COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation': AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation.md
+      - 'IChart2Code: Benchmarking Multimodal Large Language Models for Interactive Chart Code Generation': AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_.md
+      - 'OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents': AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents.md
+  - 生成与多模态 (54):
+    - 🎨 图像生成 (9):
+      - 🎨 图像生成: AAAI2027/image_generation/index.md
+      - 'Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors': AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila.md
+      - 'Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation': AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore.md
+      - 'Calibrate What You SHIP: Post-Selection Risk Control for Verifier-Guided Text-to-Image Generation': AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-.md
+      - 'DefaultShift: Auditing Semantic Default Shift in Accelerated Text-to-Image Models': AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models.md
+      - Optimality Diagnostics for Corrected Diffusion and Flow Models: AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models.md
+      - 'RegGraft: Region-Aware Block Reuse in Diffusion Transformers': AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers.md
+      - Region-Constrained Group Relative Policy Optimization for Flow-Based Image Editing: AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi.md
+      - 'SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations': AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat.md
+      - Training-Free Hidden-State Refinement for Flow-Matching Image Generators: AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators.md
+    - 🎬 视频生成 (5):
+      - 🎬 视频生成: AAAI2027/video_generation/index.md
+      - 'AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation': AAAI2027/video_generation/av-safetybench_a_safety_benchmark_for_text-to-audio-video_generation.md
+      - 'AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation': AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation.md
+      - 'DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze': AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze.md
+      - 'Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation': AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat.md
+      - 'VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning': AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning.md
+    - 🧩 多模态 VLM (12):
+      - 🧩 多模态 VLM: AAAI2027/multimodal_vlm/index.md
+      - 'CLEAR: Unlocking Generative Potential for Degraded Image Understanding in Unified Multimodal Models': AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified.md
+      - 'CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models': AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m.md
+      - 'CSA: Training-Free Test-Time Adaptation via Correlation Space Transformation': AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation.md
+      - 'Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating': AAAI2027/multimodal_vlm/fighting_fire_with_fire_on_the_feasibility_of_protecting_exercises_against_ai_ch.md
+      - 'FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation': AAAI2027/multimodal_vlm/fire_fisher-inspired_representation_enhancement_for_vision-language_model_adapta.md
+      - 'FVG-PT: Adaptive Foreground View-Guided Prompt Tuning for CLIP-based Vision-Language Models': AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu.md
+      - Latent Semantic Stress in Behaviorally Correct Vision-Language Decisions: AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions.md
+      - 'Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs': AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms.md
+      - 'NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models': AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal.md
+      - 'PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities': AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r.md
+      - Response-Aware Trigger Injection for MLLM Copyright Tracking: AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking.md
+      - 'VISTA: Auditing Semantic Divergence in Vision-Language Models': AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models.md
+    - 🧠 VLM Reasoning (7):
+      - 🧠 VLM Reasoning: AAAI2027/vlm_reasoning/index.md
+      - Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought: AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret.md
+      - Enhancing Visually Grounded Reasoning Through Counterfactual Cross-View Policy Optimization: AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o.md
+      - Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning: AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied.md
+      - 'MapVLM: Hierarchical Map Understanding from Spatial Perception to Route-Level Reasoning': AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea.md
+      - 'SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought': AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought.md
+      - Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning: AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning.md
+      - 'Think, Then Look: Active Spatial Reasoning for House-Scale 3D Scene Understanding': AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding.md
+    - ⚡ VLM Efficiency (8):
+      - ⚡ VLM Efficiency: AAAI2027/vlm_efficiency/index.md
+      - Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression: AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com.md
+      - 'DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs': AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_.md
+      - 'EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding': AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d.md
+      - How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning: AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele.md
+      - 'PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition': AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec.md
+      - Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs: AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i.md
+      - 'SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding': AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un.md
+      - 'StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs': AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_.md
+    - 🎵 音频/语音 (10):
+      - 🎵 音频/语音: AAAI2027/audio_speech/index.md
+      - 'ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation': AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid.md
+      - 'AnyBand: Unified Multi-Bandwidth Speech Extension via Frequency-Aware In-Context Spectral Infilling': AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_.md
+      - 'BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation': AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation.md
+      - Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation: AAAI2027/audio_speech/continual_multilingual_automatic_speech_recognition_expansion_via_identity-guide.md
+      - 'DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing': AAAI2027/audio_speech/dar-dub_a_multi-agent_director-actor-reviewer_framework_for_scenario-level_emoti.md
+      - 'Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs': AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm.md
+      - 'Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis': AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati.md
+      - ? 'Mind the Divergence: Divergence-Guided Reliability-Aware Fusion and Adaptive
+          LLM Prompting for Conversational Emotion Recognition'
+        : AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_.md
+      - 'One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning': AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning.md
+      - 'P-MUSE: Prompt-MIDI-Optional Model for Unified Instrumental Music Synthesis and Editing': AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e.md
+    - 🔎 AIGC 检测 (3):
+      - 🔎 AIGC 检测: AAAI2027/aigc_detection/index.md
+      - Hierarchical Text-mapped Visual Outlier Exposure for Open-Set Generative Model Attribution: AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a.md
+      - Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories: AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje.md
+      - 'Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets': AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets.md
+  - 视觉感知 (48):
+    - 🧱 重建与渲染 (5):
+      - 🧱 重建与渲染: AAAI2027/3d_reconstruction/index.md
+      - From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding: AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an.md
+      - ? 'Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity
+          Aware Image Reordering and Attribute-wise Sparse Adam'
+        : AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i.md
+      - 'GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting': AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting.md
+      - Physically Based Neural Inverse Rendering for Reflectance-Aware Non-Line-of-Sight Reconstruction: AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh.md
+      - 'Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data': AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data.md
+    - 🪄 3D 生成与编辑 (2):
+      - 🪄 3D 生成与编辑: AAAI2027/3d_generation/index.md
+      - 'SceneFabric: Compiling Language into Executable Dynamic Scenes': AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes.md
+      - 'TraceCAD: Trace-Guided Repair for Agentic CAD Generation': AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md
+    - 🗺️ 3D 表示与场景理解 (5):
+      - 🗺️ 3D 表示与场景理解: AAAI2027/3d_understanding/index.md
+      - 'CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation': AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md
+      - 'FlexPT: Learning Flexible Point Transformers with FlexBuckets': AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets.md
+      - 'GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding': AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding.md
+      - 'In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments': AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human.md
+      - 'ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction': AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md
+    - 🧭 几何匹配与定位 (3):
+      - 🧭 几何匹配与定位: AAAI2027/localization_slam/index.md
+      - 'PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations': AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md
+      - RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations: AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md
+      - 'StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry': AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr.md
+    - 🎯 目标检测 (2):
+      - 🎯 目标检测: AAAI2027/object_detection/index.md
+      - 'Beyond Class Balance: Concept-Aware Coreset Selection for Object Detection': AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection.md
+      - ? 'Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object
+          Detection via Explicit Feature-Domain Affine Registration'
+        : AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete.md
+    - ✂️ 语义分割 (4):
+      - ✂️ 语义分割: AAAI2027/segmentation/index.md
+      - 'Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment': AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de.md
+      - Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation: AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s.md
+      - Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation: AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe.md
+      - 'Where and How Far: Geometry-Aware Completion for Amodal Segmentation': AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation.md
+    - 🖼️ 图像恢复 (5):
+      - 🖼️ 图像恢复: AAAI2027/image_restoration/index.md
+      - 'PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics': AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio.md
+      - 'ReDiffuse: Rotation Equivariant Diffusion Model for Multi-focus Image Fusion': AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion.md
+      - ROI-First Progressive Packetization and Transmission for Learned Image Codecs over Erasure Channels: AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov.md
+      - Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring: AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring.md
+      - 'Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration': AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_.md
+    - 🛰️ 遥感 (6):
+      - 🛰️ 遥感: AAAI2027/remote_sensing/index.md
+      - ChangeFlow - Generative Remote Sensing Change Detection Using Latent Rectified Flow: AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f.md
+      - 'Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities': AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex.md
+      - 'GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality': AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality.md
+      - 'RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?': AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos.md
+      - 'SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion': AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi.md
+      - 'StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization': AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate.md
+    - 🔍 异常检测 (7):
+      - 🔍 异常检测: AAAI2027/anomaly_detection/index.md
+      - 'CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection': AAAI2027/anomaly_detection/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_.md
+      - 'DNMPL: Dual-Negative Multimodal Prompt Learning for Few-Shot Out-of-Distribution Detection': AAAI2027/anomaly_detection/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_.md
+      - 'DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection': AAAI2027/anomaly_detection/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom.md
+      - 'Focus and Supplement: Dual-Enhanced Vision Transformer for Multi-Class Anomaly Classification': AAAI2027/anomaly_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl.md
+      - 'RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs': AAAI2027/anomaly_detection/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a.md
+      - 'TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series': AAAI2027/anomaly_detection/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult.md
+      - When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis: AAAI2027/anomaly_detection/when_does_model_space_strip_nuisance_information_a_feasibility_theory_and_closed.md
+    - 🧑 人体理解 (3):
+      - 🧑 人体理解: AAAI2027/human_understanding/index.md
+      - 'FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models': AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan.md
+      - ? 'MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement
+          for Unified Motion Generation and Understanding'
+        : AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for.md
+      - Structural Priors Enhance Gait Recognition with Large Vision Models: AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models.md
+    - 📹 视频理解 (6):
+      - 📹 视频理解: AAAI2027/video_understanding/index.md
+      - Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking: AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even.md
+      - Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment: AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment.md
+      - ? 'Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark
+          and Observability-Tempered State Innovation Diffusion for RGB-T Tracking'
+        : AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob.md
+      - 'CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding': AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders.md
+      - Motion Prior Conditioning for Visual Trajectory Forecasting: AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting.md
+      - Unpaired Video-to-Point-Cloud Action Recognition via Topology-Guided Relational Alignment: AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_.md
+  - 决策与具身 (33):
+    - 🚗 自动驾驶 (3):
+      - 🚗 自动驾驶: AAAI2027/autonomous_driving/index.md
+      - 'Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy': AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close.md
+      - Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning: AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r.md
+      - 'SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction': AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_.md
+    - 🤖 机器人/具身智能 (14):
+      - 🤖 机器人/具身智能: AAAI2027/robotics/index.md
+      - A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints: AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec.md
+      - 'AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models': AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang.md
+      - 'Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation': AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode.md
+      - 'Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models': AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_.md
+      - 'CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation': AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon.md
+      - Decoupling Spatial Memory in Navigation World Models: AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models.md
+      - 'Di-BM: Distribution-Guided Expert Specialization for Multi-Task Behavior Models': AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models.md
+      - 'From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics': AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent.md
+      - 'Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies': AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion.md
+      - 'OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements': AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements.md
+      - 'Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies': AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v.md
+      - 'SPARE: Learning Safety-Aware Shared Control of Quadrotors': AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors.md
+      - 'VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning': AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re.md
+      - What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control: AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_.md
+    - 🎮 强化学习 (10):
+      - 🎮 强化学习: AAAI2027/reinforcement_learning/index.md
+      - A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs: AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps.md
+      - A Structural Theory of Actor-Critic Decoupling in Federated Offline Reinforcement Learning: AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen.md
+      - 'CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning': AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient.md
+      - ? 'Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided
+          Policy Optimization for Online Goal-Conditioned Reinforcement Learning'
+        : AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli.md
+      - Effective Participation under Local Privacy in Federated Offline Reinforcement Learning: AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l.md
+      - 'GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games': AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games.md
+      - Heterogeneous Co-Evolution Learning for Tool-Efficient Search Agents with Zero Labels: AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l.md
+      - 'Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents': AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m.md
+      - 'Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation': AAAI2027/reinforcement_learning/similarity_is_not_recurrence_self-normalized_occupancy_routing_for_continual_off.md
+      - Zero-Shot Control from Latent World Models via Compiled Transition Memory: AAAI2027/reinforcement_learning/zero-shot_control_from_latent_world_models_via_compiled_transition_memory.md
+    - 🎁 推荐系统 (6):
+      - 🎁 推荐系统: AAAI2027/recommender/index.md
+      - Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation: AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation.md
+      - ? Is Personalized Modality Weighting Actually Personalized? A Controlled Audit
+          of Personalization Claims in Multimodal Recommenders
+        : AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p.md
+      - Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance: AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog.md
+      - 'RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation': AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti.md
+      - 'Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective': AAAI2027/recommender/semantic_tokens_beat_ids_in_large_ranking_models_a_scaling_law_perspective.md
+      - 'Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation': AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re.md
+  - 基础与理论 (57):
+    - 📐 优化/理论 (18):
+      - 📐 优化/理论: AAAI2027/optimization/index.md
+      - Accelerating Discrete Langevin Samplers via Continuous Intermediates: AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates.md
+      - Adaptive Resource Pricing for Multi-Agent Path Finding via Space-Time Resource Competition: AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c.md
+      - Approximation Algorithms for Facility Activation Sequencing: AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing.md
+      - 'Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement': AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti.md
+      - Countable Conflict Hypergraphs Characterize Hidden-Seed Randomized Multiclass Robustness: AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro.md
+      - Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations: AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons.md
+      - 'LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization': AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization.md
+      - Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling: AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho.md
+      - 'Myopic Best-Response Dynamics in Ride-Hailing Mean-Field Games: Convergence, Multiplicity, and Uniqueness': AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi.md
+      - Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing: AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas.md
+      - 'Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning': AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio.md
+      - 'Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective': AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p.md
+      - 'Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching': AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman.md
+      - Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding: AAAI2027/optimization/symmetry_reasoning_for_lazy_conflict-based_search_in_multi-agent_path_finding.md
+      - 'The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads': AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif.md
+      - 'TranSMT: Joint Semantic Reasoning for String Transformation Constraints': AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints.md
+      - When Does SGD Learn a Single Neuron beyond Gaussian Inputs?: AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs.md
+      - 'When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks': AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks.md
+    - 📐 学习理论 (5):
+      - 📐 学习理论: AAAI2027/learning_theory/index.md
+      - Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention: AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention.md
+      - 'Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds': AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform.md
+      - 'Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins': AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en.md
+      - 'Memorization Justifies Spatial Cross-Validation: A Minimax Theory of Fold Geometry Under Dependence': AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr.md
+      - Verifiability by Typing for Tree Ensembles: AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles.md
+    - 🔗 因果推理 (1):
+      - 🔗 因果推理: AAAI2027/causal_inference/index.md
+      - Barycentric Fused Gromov-Wasserstein Balancing for Causal Inference under Multiple Treatments: AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip.md
+    - 🔬 可解释性 (4):
+      - 🔬 可解释性: AAAI2027/interpretability/index.md
+      - 'GLIMPSE: Holistic Cross-Modal Explainability for Large Vision-Language Models': AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models.md
+      - 'HaarSAE: A Concept Is a Neighbourhood, Not an Atom': AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom.md
+      - 'The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption': AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi.md
+      - The Direction-Radius Law: AAAI2027/interpretability/the_direction-radius_law.md
+    - 📦 模型压缩 (10):
+      - 📦 模型压缩: AAAI2027/model_compression/index.md
+      - Efficient Generative Video Compression with Causal Latent Modeling: AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling.md
+      - 'EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning': AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_.md
+      - 'GeoPaRa: Closed-Form Optimal Merging of Projection Adapters on the Grassmannian': AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian.md
+      - 'HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning': AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter.md
+      - 'LOL: A Lightweight Vision Backbone with Overview-Guided Context Integration': AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration.md
+      - 'ReGMI: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning': AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni.md
+      - 'Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning': AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene.md
+      - 'SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models': AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation.md
+      - 'TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference': AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_.md
+      - Tracing What LoRA Learns in Continual Biomedical Vision-Language Adaptation: AAAI2027/model_compression/tracing_what_lora_learns_in_continual_biomedical_vision-language_adaptation.md
+    - 🕸️ 图学习 (6):
+      - 🕸️ 图学习: AAAI2027/graph_learning/index.md
+      - 'CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt': AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l.md
+      - 'Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views': AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni.md
+      - 'Graph2Hyper: On-the-Fly Predictor Synthesis with One Hypernetwork for Drifting Graph Streams': AAAI2027/graph_learning/graph2hyper_on-the-fly_predictor_synthesis_with_one_hypernetwork_for_drifting_gr.md
+      - 'HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control': AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control.md
+      - Information Principle Guided Structure Refinement for Robust Signed Graph Learning: AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni.md
+      - ? 'MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic
+          Mixture of Experts for Class-Incremental Graph Learning'
+        : AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu.md
+    - 🤝 联邦学习 (2):
+      - 🤝 联邦学习: AAAI2027/federated_learning/index.md
+      - Dual-Space Discrepancy Sampling for Explainable Federated Active Learning: AAAI2027/federated_learning/dual-space_discrepancy_sampling_for_explainable_federated_active_learning.md
+      - 'From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning': AAAI2027/federated_learning/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede.md
+    - 📈 时间序列 (11):
+      - 📈 时间序列: AAAI2027/time_series/index.md
+      - 'Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection': AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll.md
+      - 'Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting': AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile.md
+      - Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA: AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe.md
+      - 'G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance': AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun.md
+      - 'HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling': AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_.md
+      - Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition: AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s.md
+      - 'PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting': AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_.md
+      - 'ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation': AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge.md
+      - Reconstruction-Based Sobolev Supervision for Time Series Forecasting: AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting.md
+      - 'The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization': AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization.md
+      - 'TRACE: Continual Learning for Pretrained ECG Foundation Models': AAAI2027/time_series/trace_continual_learning_for_pretrained_ecg_foundation_models.md
+  - 科学与跨学科 (16):
+    - 🏥 医学图像 (5):
+      - 🏥 医学图像: AAAI2027/medical_imaging/index.md
+      - 'A-CORE: An Artifact Coupling Operator for Accelerated Brain MRI Reconstruction': AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction.md
+      - 'ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration': AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_.md
+      - Cross-Phase-Stable Prefix Anchoring with Compensatory Suffix Diffusion for Time-Conditioned DCE-MRI Synthesis: AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-.md
+      - 'PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos': AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra.md
+      - 'SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation': AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen.md
+    - 🩺 医疗 LLM (1):
+      - 🩺 医疗 LLM: AAAI2027/medical_nlp/index.md
+      - 'Where Listening Matters Most: A Multi-Agent Framework for Adaptive Clinical Inquiry in Therapeutic Dialogue Systems': AAAI2027/medical_nlp/where_listening_matters_most_a_multi-agent_framework_for_adaptive_clinical_inqui.md
+    - 🧬 计算生物 (5):
+      - 🧬 计算生物: AAAI2027/computational_biology/index.md
+      - 'DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors': AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec.md
+      - 'DOGMA: Weaving Structural Information into Data-centric Single-cell Transcriptomics Analysis': AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi.md
+      - 'HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries': AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block.md
+      - 'MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction': AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_.md
+      - 'NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization': AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization.md
+    - ⚛️ 物理/科学计算 (4):
+      - ⚛️ 物理/科学计算: AAAI2027/physics/index.md
+      - 'Bridging Geometry and Parameters: Asymmetric Prior Distillation for Aerodynamic Operator Learning': AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o.md
+      - 'Q-REM: Hybrid Quantum-Conditioned Physics-Aware Latent Diffusion for Continuous Radio Map Generation': AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r.md
+      - 'TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design': AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_.md
+      - 'TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction': AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo.md
+    - 👥 社会计算 (1):
+      - 👥 社会计算: AAAI2027/social_computing/index.md
+      - 'CasCE: Modeling Event-Controlled Community Evolution for Information Popularity Prediction': AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p.md
+  - 其他 (4):
+    - 📂 其他 (4):
+      - 📂 其他: AAAI2027/others/index.md
+      - Answer Set Programs with Intensional Functions and Aggregates: AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates.md
+      - Combining Shapes and Rules: AAAI2027/others/combining_shapes_and_rules.md
+      - Rethinking Parameter Portability in Heterogeneous Model Transfer: AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer.md
+      - Shortcut Mitigation via Spurious-Positive Samples: AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples.md
 - 📷 CVPR2026:
   - CVPR2026: CVPR2026/index.md
   - LLM (135):
