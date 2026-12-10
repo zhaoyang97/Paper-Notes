@@ -50,6 +50,9 @@
 
 | 会议 | 完整论文清单 |
 |------|:-------------|
+| [AAAI 2027](https://papernotes.org/AAAI2027/) | [AAAI2027-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/AAAI2027-Papers.md) |
+| [NeurIPS 2026](https://papernotes.org/NeurIPS2026/) | [NeurIPS2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/NeurIPS2026-Papers.md) |
+| [EMNLP 2026](https://papernotes.org/EMNLP2026/) | [EMNLP2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/EMNLP2026-Papers.md) |
 | [ECCV 2026](https://papernotes.org/ECCV2026/) | [ECCV2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ECCV2026-Papers.md) |
 | [ICML 2026](https://papernotes.org/ICML2026/) | [ICML2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ICML2026-Papers.md) |
 | [ACL 2026](https://papernotes.org/ACL2026/) | [ACL2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ACL2026-Papers.md) |
@@ -68,9 +71,6 @@
 
 | 会议 | 录用通知时间 | 名单公布时间 | 会议召开时间 |
 |------|--------------|--------------|--------------|
-| NeurIPS 2026 | 2026-09 | 2026-09 | 2026-12 |
-| EMNLP 2026 | 2026-08 | 2026-10 | 2026-10 |
-| AAAI 2027 | 2026-11 | 2026-12 | 2027-01 |
 | ICLR 2027 | 2027-01 | 2027-01 | 2027-04 |
 | CVPR 2027 | 2027-02 | 2027-03 | 2027-06 |
 | ... | ... | ... | ... |
