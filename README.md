@@ -23,14 +23,12 @@
 
 ## 🌐 在线阅读
 
-- **GitHub 阅读包**：[NeurIPS 2026 · 949 篇高引用论文笔记](docs/NeurIPS2026/)
+- **主站入口**：[https://papernotes.org/](https://papernotes.org/)（热门会议：[CVPR 2026](https://papernotes.org/CVPR2026/) · [NeurIPS 2026](https://papernotes.org/NeurIPS2026/) · [ICLR 2026](https://papernotes.org/ICLR2026/)）
+- **跨会议各研究方向精选 Top100 论文解读**：[https://papernotes.org/topics/](https://papernotes.org/topics/)（热门方向：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/)）
 
-- **主站入口**：[https://papernotes.org/](https://papernotes.org/)
-- **跨会议分领域精选 Top100**：[https://papernotes.org/topics/](https://papernotes.org/topics/)（热门方向：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/)）
-
-<p>
+<p align="center">
   <a href="https://papernotes.org/">
-    <img src="docs/assets/site-preview.png" alt="papernotes.org 站点预览" width="100%">
+    <img src="docs/assets/site-preview.png" alt="papernotes.org 站点预览" width="560">
   </a>
 </p>
 
