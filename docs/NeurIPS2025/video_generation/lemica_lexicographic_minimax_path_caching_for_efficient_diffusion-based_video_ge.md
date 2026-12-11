@@ -144,8 +144,6 @@ LeMiCa 在所有模型上一致超越 TeaCache。LeMiCa-slow 在 Open-Sora 上 L
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

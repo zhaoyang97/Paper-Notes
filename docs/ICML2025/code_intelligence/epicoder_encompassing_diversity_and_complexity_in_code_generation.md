@@ -158,12 +158,6 @@ EpiCoder-Qwen-7B 在 7B 规模实现了 SOTA 平均表现，BCB-Hard Completion 
 | 实用价值 | ⭐⭐⭐⭐ | 代码开源，方法可直接应用于代码 LLM 的数据合成 |
 | 综合评分 | ⭐⭐⭐⭐ | 扎实的工作，在代码数据合成领域推进了一大步 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

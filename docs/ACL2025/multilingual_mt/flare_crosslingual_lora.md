@@ -139,11 +139,6 @@ FLARE 在所有模型上平均排名第一。
 ## 相关工作与启发
 - 详见论文原文 Related Work 部分的详细对比。
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ LoRA内语言融合
-- 实验充分度: ⭐⭐⭐⭐ 多任务多模型
-- 价值: ⭐⭐⭐⭐ 实用的参数高效跨语言方法
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

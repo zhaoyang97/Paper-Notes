@@ -128,8 +128,6 @@ $O(Ld_m^3)$，与 Git Re-Basin 相同（Proposition 3.2）。关键操作：SVD 
 - Ainsworth et al. (2023) Git Re-Basin
 - Ilharco et al. (2023) 任务向量
 
-## 评分
-
 ⭐⭐⭐⭐ — 两级置换策略优雅且有理论保证，问题实用
 
 ## 评分

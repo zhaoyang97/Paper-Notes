@@ -185,12 +185,6 @@ tags:
 - **vs Shi et al. (2023)**：他们最早发现多语言 ICL 在 PaLM 上有效，本文在 8 个 MLLM 上系统验证并加入不相关语言消融
 - **vs translate-test (Ahuja et al., 2023)**：翻译法在极低资源语言上不可行，multilingual ICL 不依赖翻译
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ "不相关外语也有帮助"的发现新颖，但 multilingual ICL 本身不新
-- 实验充分度: ⭐⭐⭐⭐⭐ 8 MLLM × 4 benchmarks × 4 modes + 多种消融 + 统计检验
-- 写作质量: ⭐⭐⭐⭐ 控制实验设计精良，结论清晰
-- 价值: ⭐⭐⭐⭐ 对 multilingual LLM 部署有直接指导，LRL 场景收益最大
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

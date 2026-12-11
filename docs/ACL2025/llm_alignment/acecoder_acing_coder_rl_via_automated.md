@@ -132,12 +132,6 @@ RM 训练：标准 Bradley-Terry loss。RL 训练：Reinforcement++ 算法，rol
 ## 局限与展望
 - 仅覆盖 Python。测试用例过滤后仍有残留问题。RL 训练对超参数敏感。
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 首个全自动测试合成→RM→RL 代码管线
-- 实验充分度: ⭐⭐⭐⭐⭐ Best-of-N + RL + R1-style + 多基准
-- 写作质量: ⭐⭐⭐⭐ 管线描述完整，实验设计严谨
-- 价值: ⭐⭐⭐⭐⭐ 释放了代码生成 RL 的巨大潜力
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

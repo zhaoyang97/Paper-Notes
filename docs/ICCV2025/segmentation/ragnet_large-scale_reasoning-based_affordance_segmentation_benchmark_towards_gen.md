@@ -158,12 +158,6 @@ RAGNet 是首个同时覆盖所有四大领域并支持推理指令的大规模 
 
 ## 相关工作与启发
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

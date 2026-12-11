@@ -33,12 +33,12 @@ tags:
 
 ### 现有方法的两大范式及局限
 
-#### 1. 检索增强范式（Retrieval-Augmented）
+### 1. 检索增强范式（Retrieval-Augmented）
 - 从KG中检索与查询相关的三元组或多跳路径，文本化后输入LLM
 - **关键问题**：不加区分地提取推理路径，未评估各路径对答案生成的重要性，可能引入不相关的噪声误导LLM
 - 例如：查询"Amazon的竞争对手是谁？"时，路径 $Amazon \xrightarrow{invest\_in} Retail \xrightarrow{invest\_by} Walmart$ 明确揭示竞争关系，但路径 $Amazon \xrightarrow{partner} Google \xleftarrow{partner} Walmart$ 可能误导性地暗示合作关系
 
-#### 2. 协同增强范式（Synergy-Augmented）
+### 2. 协同增强范式（Synergy-Augmented）
 - 将LLM作为agent迭代与KG交互，动态探索推理路径
 - **关键问题**：面临大搜索空间中的大量检索需求和多次LLM调用的高计算开销，严重限制可扩展性和实用性
 - 例如：ToG需要11.6次LLM调用/查询，PoG需要9.0次

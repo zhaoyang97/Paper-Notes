@@ -127,13 +127,6 @@ tags:
 - **决策理论与投票机制**: 社会选择理论（List 2022）、共识 vs 投票（Jones 1994）、Yang et al. 2024（多投票协议 LLM 对比）
 - **MALLM 框架**: Becker et al. 2025 提出多智能体 LLM 协作框架
 
-## 评分
-
-- **创新性**: ⭐⭐⭐⭐ — 首次控制变量系统化比较，方法论贡献扎实
-- **实用性**: ⭐⭐⭐⭐⭐ — 给出了明确的任务-协议选择指南，实践价值高
-- **严谨性**: ⭐⭐⭐⭐ — 多次重复实验+标准差报告，但数据子集有限
-- **综合**: ⭐⭐⭐⭐
-
 <!-- Systematic comparison of voting vs consensus decision protocols in multi-agent LLM debates -->
 
 <!-- RELATED:START -->

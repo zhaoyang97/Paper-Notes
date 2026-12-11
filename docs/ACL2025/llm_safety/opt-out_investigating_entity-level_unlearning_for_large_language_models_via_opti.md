@@ -145,12 +145,6 @@ tags:
 - **vs Jang et al.**：梯度反转容易崩溃
 - **vs TOFU**：TOFU 是实例级，Opt-Out 是实体级
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐⭐ 首次定义实体级遗忘 + Wasserstein 正则
-- 实验充分度: ⭐⭐⭐⭐ 20 实体 + 144 邻居
-- 写作质量: ⭐⭐⭐⭐ 清晰
-- 价值: ⭐⭐⭐⭐⭐ 对 LLM 隐私合规有直接价值
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

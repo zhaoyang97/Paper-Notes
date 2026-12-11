@@ -142,8 +142,6 @@ CrossTrainer 是一个两阶段训练的多模态语言模型系统。输入为�
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

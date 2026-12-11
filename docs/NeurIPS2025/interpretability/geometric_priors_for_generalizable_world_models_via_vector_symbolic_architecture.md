@@ -27,8 +27,6 @@ tags:
 
 提出将 Vector Symbolic Architecture (VSA) 中的 Fourier Holographic Reduced Representation (FHRR) 作为几何先验引入世界模型，通过 element-wise 复数乘法建模状态转移，在离散 GridWorld 上实现 87.5% 的 zero-shot 泛化准确率和 4 倍于 MLP 的噪声鲁棒性。
 
----
-
 ## 研究背景与动机
 
 ### 问题定义
@@ -50,8 +48,6 @@ tags:
 ### 核心动机
 
 生物系统利用环境中的对称性和几何结构来简化学习（如大脑中的 grid cells）。如果 latent space 本身具有群结构，那么转移就可以通过简单的代数运算完成，天然支持组合、求逆和纠错。
-
----
 
 ## 方法详解
 

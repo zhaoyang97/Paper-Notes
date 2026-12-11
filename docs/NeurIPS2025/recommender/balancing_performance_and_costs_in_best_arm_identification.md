@@ -152,12 +152,6 @@ tags:
 - **vs 固定置信度 BAI (Jamieson et al.)**：不需要预设 $\delta$。DBCARE 自适应置信区间
 - **vs Bayesian 序贯检验 (Arrow/Wald)**：扩展到 K 臂且非参数化
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐⭐ 全新的 BAI 范式 + 相变发现
-- 实验充分度: ⭐⭐⭐⭐ 模拟+真实实验+与经典方法对比
-- 写作质量: ⭐⭐⭐⭐⭐ 理论推导严谨，动机示例清晰
-- 价值: ⭐⭐⭐⭐⭐ 对 BAI 理论和实践都有重要贡献
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

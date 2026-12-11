@@ -151,8 +151,6 @@ $$d_k = \frac{\text{sign}(m_k)}{\sqrt{1 + \sigma_k^2 / m_k^2}}$$
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -141,12 +141,6 @@ CoOT 在协调密集的 Coord. Ring Multi-recipe 上把第二名（HSP-meta 30.2
 - 写作质量: ⭐⭐⭐⭐ Method 部分清晰，HU-MG 形式化干净；HSP-meta 不如 HSP 这种反直觉结果有专门的失败分析。
 - 价值: ⭐⭐⭐⭐ 给 human-AI 协作提供了真正可即插即用的方案（无需 fine-tune），人评结果让"AI 队友"的工业落地更可信。
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

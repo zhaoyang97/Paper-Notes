@@ -146,8 +146,6 @@ HAP 在 CRAFT Hard 任务上比 DreamerV3 高 15%。
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

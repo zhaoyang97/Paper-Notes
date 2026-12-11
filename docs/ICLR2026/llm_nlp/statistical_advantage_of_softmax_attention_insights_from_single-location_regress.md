@@ -26,8 +26,6 @@ tags:
 
 通过提出"单位置回归"(Single-Location Regression, SLR) 理论框架，结合统计物理中的 order parameter 方法，在高维极限下严格证明了 softmax attention 在种群层面达到 Bayes 风险而线性 attention 本质上无法做到，并在有限样本情形下证实 softmax 始终优于线性 attention，为 softmax 在检索任务中的优势提供了首个原理性解释。
 
----
-
 ## 研究背景与动机
 
 **Softmax 的实践主导地位**：当前大语言模型（LLM）的核心是 Transformer 架构中的 softmax attention，但 softmax 的二次复杂度促使大量替代方案出现（线性 attention、核化 attention、SSM 等）。
@@ -41,8 +39,6 @@ tags:
 **检索任务的形式化需求**：Needle-in-a-Haystack、Associative Recall (AR)、Multi-Query AR (MQAR) 等经典任务缺乏统一的数学框架来支撑理论分析。
 
 **弥合表达力与统计/计算优势的鸿沟**：已有工作（Arora et al., 2024）从表达力角度解释 SSM 的不足，但本文进一步深入到**统计**层面（有限样本）和**计算**层面（SGD 收敛性），提供更完整的图景。
-
----
 
 ## 方法详解
 

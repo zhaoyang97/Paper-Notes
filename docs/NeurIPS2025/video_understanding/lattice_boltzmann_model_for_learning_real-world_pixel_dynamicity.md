@@ -154,8 +154,6 @@ LBM 在 BFT 上 OWTA 达 50.3、在 OVT-B 上 TETA 达 41.2，均为无额外训
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

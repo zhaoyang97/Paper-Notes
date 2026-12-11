@@ -117,8 +117,6 @@ tags:
 - 写作质量: ⭐⭐⭐⭐ 结构清晰
 - 价值: ⭐⭐⭐⭐⭐ 即插即用的通用方案，对长视频理解有直接实用价值
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

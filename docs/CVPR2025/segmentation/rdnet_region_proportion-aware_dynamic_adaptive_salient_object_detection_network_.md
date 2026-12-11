@@ -123,12 +123,6 @@ RDNet 针对遥感图像中目标尺度剧烈变化的问题，提出区域比�
 - **vs ADSTNet**: ADSTNet 用 Transformer+CNN 双分支，RDNet 用纯 SwinTransformer 配合三个专用模块
 - **vs HFCNet**: HFCNet 的 MAE 更低但 $F_\beta$ 和 $E_\xi$ 不如 RDNet，说明 RDNet 在整体检测质量上更优
 
-## 评分
-- 新颖性: ⭐⭐⭐ 动态卷积核选择的思路直观但不算新颖，小波交互有一定新意
-- 实验充分度: ⭐⭐⭐⭐ 三个数据集、15+对比方法、t-test、消融、可视化
-- 写作质量: ⭐⭐⭐ 公式描述清晰但文字偏冗长
-- 价值: ⭐⭐⭐ 遥感 SOD 领域的增量改进，方法的通用性和迁移性有限
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

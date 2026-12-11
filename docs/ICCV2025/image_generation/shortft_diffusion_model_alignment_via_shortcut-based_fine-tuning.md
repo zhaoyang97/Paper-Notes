@@ -195,12 +195,6 @@ ShortFT 的做法：
 | 实用价值 | ⭐⭐⭐⭐ | 无需 gradient checkpointing，效率优势明显 |
 | **总分** | **⭐⭐⭐⭐** | 扎实的工作，解决了扩散模型对齐中的核心效率瓶颈 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

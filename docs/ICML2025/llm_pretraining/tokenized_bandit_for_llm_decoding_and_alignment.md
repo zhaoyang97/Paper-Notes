@@ -183,12 +183,6 @@ $$|u(x_t, \mathbf{y}:\tau) - u(x_t, \mathbf{z}:\tau)| \leq |u(x_t, \mathbf{y}) -
 - **实用价值**: ⭐⭐⭐⭐ — 理论洞察对解码策略选择有指导意义，直接工程应用还需更多工作
 - **写作质量**: ⭐⭐⭐⭐ — 结构清晰，但符号较重，需要一定 bandit 理论背景
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

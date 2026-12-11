@@ -160,12 +160,6 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{current}} + \lambda_{\text{fut
 - **写作质量**: ⭐⭐⭐⭐ 动机清晰、图表精美，整体narrative流畅
 - **价值**: ⭐⭐⭐⭐⭐ 为自动驾驶预训练开辟了"internet-scale free data"的路线，影响力大
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

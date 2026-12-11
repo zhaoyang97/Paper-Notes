@@ -121,12 +121,6 @@ tags:
 - 写作质量: ⭐⭐⭐⭐ 架构清晰，消融分析到位（包括失败消融的教训）
 - 价值: ⭐⭐⭐⭐ Spider SOTA 有说服力，但需在更难 benchmark 上验证泛化性
 
-## 评分
-- 新颖性: ⭐⭐⭐ multi-agent+error taxonomy的组合
-- 实验充分度: ⭐⭐⭐ 标准基准测试
-- 写作质量: ⭐⭐⭐
-- 价值: ⭐⭐⭐ 对text-to-SQL实践有参考价值
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

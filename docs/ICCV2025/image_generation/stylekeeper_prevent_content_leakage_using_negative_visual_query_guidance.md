@@ -173,12 +173,6 @@ $$\ddot{\epsilon}_\theta(x_t, Q_\emptyset, KV_{\text{visual}}^{\text{content}}) 
 | 写作质量 | ⭐⭐⭐⭐ | 结构清晰，图示丰富，但部分公式符号较密 |
 | **总评** | **⭐⭐⭐⭐** | 扎实的工作，在无训练视觉风格提示领域做出了有意义的推进 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

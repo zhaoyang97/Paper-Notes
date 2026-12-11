@@ -180,12 +180,6 @@ HippoRAG 2 不涉及端到端训练。其核心算法为 **Personalized PageRank
 | 实用价值 | 4 | 开源代码，可直接集成到现有 RAG 系统，但计算成本是实际部署的障碍 |
 | 总分 | 4.25 | 在 RAG 领域做了系统性的全面提升，实验设计值得学习 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

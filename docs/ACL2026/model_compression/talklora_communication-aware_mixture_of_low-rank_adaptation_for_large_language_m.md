@@ -118,12 +118,6 @@ GLUE 基准（RoBERTa-base, 0.3M 参数）：
 | 清晰度 | 7 |
 | 实验充分度 | 8 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -156,8 +156,6 @@ PBHC 在所有难度级别和所有指标上一致超越可部署基线（OmniH2
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

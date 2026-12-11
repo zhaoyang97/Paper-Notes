@@ -25,8 +25,6 @@ tags:
 
 提出 KL-Calibration 这一更强的校准度量，证明其等价于 log loss 的 swap regret，并通过非均匀离散化和新型随机取整方案实现 $\tilde{\mathcal{O}}(T^{1/3})$ 的同时 swap regret 上界，覆盖比已有工作更广的 proper loss 类。
 
----
-
 ## 研究背景与动机
 
 在线校准（online calibration）是序列概率预测中的核心问题：预测者在每个时刻给出概率预测 $p_t \in [0,1]$，对手选择二值标签 $y_t \in \{0,1\}$，目标是使预测的经验条件分布尽可能接近真实条件分布。经典的 $\ell_1$-Calibration 已知下界为 $\Omega(T^{0.54})$，无法达到理想的 $O(\sqrt{T})$；而 $\ell_2$-Calibration 可以达到 $\tilde{O}(T^{1/3})$。

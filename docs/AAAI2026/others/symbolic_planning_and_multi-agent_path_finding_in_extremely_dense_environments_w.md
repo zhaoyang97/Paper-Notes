@@ -26,7 +26,7 @@ tags:
 
 提出 Block Rearrangement Problem (BRaP) 形式化定义，并设计五种基于配置空间搜索、PDDL 符号规划和 MAPF 的求解算法，其中 BR-LaCAM 在最大 80×80 的极端密集网格上达到 92% 成功率和毫秒级求解速度。
 
-## 动机
+## 研究背景与动机
 
 1. **实际需求驱动**：Amazon Robotics 仓库使用密集存储网格提高空间利用率，但当被需要的货架（block）被深埋时，需要复杂的重排计划将其移出。
 2. **现有问题定义不足**：滑块拼图、Rush Hour、Sokoban 等经典问题与仓库重排有结构相似性，但都无法完整刻画 BRaP 特有的约束（unassigned blocks、following conflict、多目标集合等）。

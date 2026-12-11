@@ -186,12 +186,6 @@ ELMO 将梯度计算与 SGD 更新融合进单个 Triton 内核，全程在 SRAM
 | 写作质量 | 4 | 逻辑清晰，memory trace 可视化分析很直观 |
 | 总分 | **4.4** | 系统优化工作的优秀范例 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

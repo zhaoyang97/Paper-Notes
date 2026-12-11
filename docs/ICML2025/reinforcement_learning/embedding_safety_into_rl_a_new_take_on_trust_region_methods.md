@@ -179,12 +179,6 @@ $$\bar{H}_C(\theta_k) = G_K(\theta_k) + \beta \phi''(b - V_c(\theta)) \nabla_\th
 - 写作质量: ⭐⭐⭐⭐⭐ - 对 TRPO/CPO/C-TRPO 的几何直觉阐述清晰，理论与实验配合得当
 - 价值: ⭐⭐⭐⭐ - 为安全 RL 提供了简洁实用的改进方向，实现开销极低，值得在更多场景中验证
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

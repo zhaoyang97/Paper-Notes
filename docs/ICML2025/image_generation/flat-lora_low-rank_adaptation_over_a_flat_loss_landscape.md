@@ -158,12 +158,6 @@ Flat-LoRA 可以即插即用地与 DoRA、PiSSA、LoRA-GA 等结合，在这些�
 | 写作质量 | 4 | 结构清晰，Figure 1 直观易懂 |
 | **总分** | **4.2** | 高质量工作，实用价值突出 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

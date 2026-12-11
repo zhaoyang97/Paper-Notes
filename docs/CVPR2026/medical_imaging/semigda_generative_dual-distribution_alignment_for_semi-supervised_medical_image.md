@@ -172,12 +172,6 @@ $$\mathcal{L}_{total}=\mathcal{L}_{sup}+\lambda_u\mathcal{L}_{unsup}$$
 - 写作质量: ⭐⭐⭐⭐ 动机—方法—实验逻辑顺畅，公式完整；映射网络防坍塌等机制偏定性。
 - 价值: ⭐⭐⭐⭐ 思路可迁移（特征级监督、SD VAE 复用、ACR 适配），代码开源，对低标注医学分割有实用参考价值。
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

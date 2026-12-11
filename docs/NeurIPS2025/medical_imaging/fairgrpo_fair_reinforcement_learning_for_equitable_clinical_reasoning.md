@@ -267,13 +267,6 @@ FairGRPO 在 MedGemma 上将PP降低27.2%（vs. 最佳公平性基线 DRO），E
 - **启发**：奖励向量聚类的思路可推广到其他需要发现latent subgroup的RL场景
 - **关键insight**：在RL训练中，标准方法（GRPO/RLOO）的公平性会随训练**恶化**，而FairGRPO使其**持续改善**
 
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐ (首个面向VLLM的公平RL方法，隐式群体发现设计巧妙)
-- 实验充分度: ⭐⭐⭐⭐⭐ (7个数据集5种模态，2个VLLM架构，多维公平性指标)
-- 写作质量: ⭐⭐⭐⭐ (结构清晰，动机到方法到实验逻辑通顺)
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

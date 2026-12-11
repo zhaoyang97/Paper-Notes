@@ -180,12 +180,6 @@ $$\mathcal{L}^v = (1-w)(\lambda_t \mathcal{L}^v_{\text{trans}} + \lambda_r \math
 - **写作质量**: ⭐⭐⭐⭐ 结构清晰，formulation严谨，图表直观
 - **价值**: ⭐⭐⭐⭐ 对多传感器自动驾驶系统有直接应用价值，三模态基线具有参考意义
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

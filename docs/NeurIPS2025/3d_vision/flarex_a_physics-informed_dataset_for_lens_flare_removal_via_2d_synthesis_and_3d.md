@@ -132,8 +132,6 @@ Uformer 在 FlareX 上训练比 Flare7K++ 提升 **+1.84 dB PSNR**，SSIM 提高
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -130,8 +130,6 @@ Anywhere3D-Bench 包含 2,886 个表达-3D 包围盒对，来自 276 个场景�
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

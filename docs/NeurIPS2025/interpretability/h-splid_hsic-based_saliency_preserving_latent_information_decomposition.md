@@ -139,8 +139,6 @@ H-SPLID 在背景块攻击下比 Vanilla 高 **26 个百分点**。
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -118,8 +118,6 @@ $$ER_{un}(\hat{f}_{\mathcal{U}}) \leq \mathcal{O}\left[\sum_c\rho(c)\frac{K_{\ma
 - Hieu et al. (2024)：DNN 下的 CRL 泛化
 - 本文思路可启发在线学习/主动学习等非 i.i.d. 采样场景的泛化分析
 
-## 评分
-
 ⭐⭐⭐⭐ — 理论扎实，填补 CRL 非 IID 泛化分析空白，对对比学习理论社区有重要参考价值
 
 

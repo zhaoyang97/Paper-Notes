@@ -176,12 +176,6 @@ $$\text{ICC}(S_k \to \Delta Y | \tau) = \text{Unc}^{<S_k} - \text{Unc}^{\leq S_k
 - 写作质量: ⭐⭐⭐⭐⭐ - 论文结构清晰，定义-定理-实验环环相扣，示例贯穿始终
 - 价值: ⭐⭐⭐⭐ - 对多智能体责任归因有重要理论意义，实际应用还需进一步完善
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -189,12 +189,6 @@ $$\mathcal{L}_{DP4} = \mathcal{L}_{action} + \lambda_{3D} \mathcal{L}_{3D} + \la
 - **实用价值**: ⭐⭐⭐⭐ — 推理不增加额外开销，单视角即可工作，有实际部署潜力
 - **综合推荐**: ⭐⭐⭐⭐ — 扎实的工作，有效地将3D视觉和世界模型引入机器人策略学习
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

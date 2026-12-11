@@ -93,37 +93,6 @@ tags:
 **领域**: LLM可解释性 / Transformer电路分析  
 **关键词**: SVD interpretability, transformer circuits, singular vectors, mechanistic interpretability, directional masking, low-rank subfunctions
 
-## 一句话总结
-提出基于奇异向量的方向级可解释性框架，通过 SVD 分解 Transformer 注意力头与 MLP 的增广矩阵，配合可学习对角掩码（KL+L₁）优化，发现组件内部存在正交的低秩子函数——IOI 任务仅保留 ~9% 方向即可 KLD=0.21 复现模型行为，且 Head 9.6 内部沿不同奇异方向分别编码语义实体分离、实体显著性和序列初始化等独立计算原语。
-
-## 研究背景与动机
-1. **领域现状**：机械可解释性（mechanistic interpretability）通常将注意力头和 MLP 层视为不可分割的原子单元，使用因果追踪（causal tracing）、激活修补（activation patching）、归因分析（attribution）等方法对整个组件进行探测或消融（ablation）
-2. **核心问题**：这种组件级视角隐含假设"功能与组件边界一一对应"，但实际上单个头或 MLP 可能通过叠加（superposition）方式复用（multiplex）多个子函数，组件主义掩盖了内部的细粒度计算结构
-3. **前人工作局限**：merullo et al. 提出低秩视角分析头间通信（inter-component communication），展示注意力头通过 value 矩阵奇异方向在残差流中通信，但未深入单个组件内部的功能分解（intra-component decomposition）
-4. **本文切入点**：将 SVD 奇异向量作为正交的"计算方向"，统一处理注意力的 QK/OV 变换和 MLP 的 in/out 投影，揭示组件内部叠加的独立子函数，并通过可学习掩码进行方向级归因
-
-## 方法详解
-
-### 关键设计
-1. **SVD 分解**：对注意头/MLP 的增广权重矩阵进行 SVD
-2. **可学习对角掩码**：KL+L₁正则化优化，识别任务关键的正交方向
-
-## 实验关键数据
-- IOI 任务: 稀疏度 **91.32%** 仅 KLD=0.21
-- GT/GP 任务验证通用性
-- “name mover”头跨多个奇异向量编码重叠子函数
-
-## 亮点与洞察
-- 细粒度方向级解释超越组件主义的假设
-
-## 局限与展望
-- 仅在 GPT-2 Small 上验证，缺乏大规模模型评估
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ SVD 方向级可解释性新颖
-- 实验充分度: ⭐⭐⭐ 小模型验证充分但规模有限
-- 写作质量: ⭐⭐⭐⭐⭐ 统一线性框架设计精彩
-- 价值: ⭐⭐⭐⭐ 对机械可解释性研究有重要启发
 
 <!-- RELATED:START -->
 

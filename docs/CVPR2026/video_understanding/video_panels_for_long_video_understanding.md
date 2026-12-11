@@ -158,12 +158,6 @@ $$\ell_{FT}(\mathbf{x},q,y)=-\log p_\theta(y\mid \mathbf{x},q).$$
 - 写作质量: ⭐⭐⭐⭐ 动机清晰、公式简洁、消融到位，图主要在附录略可惜
 - 价值: ⭐⭐⭐⭐⭐ 零成本即插即用、重定义 baseline，对长视频社区有很强的实用与标尺意义
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

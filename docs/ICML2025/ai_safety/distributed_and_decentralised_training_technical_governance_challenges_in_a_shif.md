@@ -180,12 +180,6 @@ Prime Intellect 和 Nous Research 已成功在不同大洲的GPU上、以普通�
 | 清晰度 | ★★★★★ | 写作优秀，概念定义清晰，论证结构严谨 |
 | 综合评分 | ★★★★☆ | 高质量治理分析论文，填补了AI policy的重要空白 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

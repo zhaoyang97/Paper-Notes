@@ -202,12 +202,6 @@ $$\text{ASR} = \frac{\text{sum}\{\mathcal{J}(I, y) \geq S_\tau\}}{N_{\text{total
 | 实用价值 | ⭐⭐⭐⭐ | 对 AI 安全研究有重要警示意义，方法简单易复现 |
 | **综合** | **⭐⭐⭐⭐** | 出色的安全分析与红队测试工作，发现有深度，实验扎实 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

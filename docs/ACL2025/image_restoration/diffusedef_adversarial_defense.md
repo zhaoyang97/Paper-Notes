@@ -165,12 +165,6 @@ DiffuseDef 在编码器与分类器之间插入一个扩散去噪层，训练时
 - **vs ATINTER**: ATINTER 用 T5 重写对抗文本，DiffuseDef 直接在表示空间操作更高效
 - **vs CV 中的 DiffPure**: DiffPure 对整个输入图像做扩散净化，DiffuseDef 只在最后一层隐状态做
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 扩散去噪用于NLP对抗防御的思路新颖
-- 实验充分度: ⭐⭐⭐⭐ 3数据集+5种攻击+多基线+白盒+效率分析
-- 写作质量: ⭐⭐⭐⭐ 方法描述清晰，算法框图直观
-- 价值: ⭐⭐⭐⭐ 即插即用的防御方法，实用价值高
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -205,12 +205,6 @@ EvalPlanner 采用三阶段自训练循环：
 | 写作质量 | 4 | 结构清晰，动机阐述有说服力 |
 | **总分** | **4.2** | 扎实的系统性工作，对 LLM-as-a-Judge 领域有明确推进 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -197,12 +197,6 @@ $$f(\bm{x}) = \begin{cases} (1 - \frac{d_c}{\text{dist}(\bm{s}_0, \bm{s}_g)}) \c
 | 写作质量 | 4 | 方法阐述清晰，图表直观，与认知科学的联系有说服力 |
 | **总评** | **4.0** | 优秀的方法论贡献，将因果推理与 BO 巧妙结合 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

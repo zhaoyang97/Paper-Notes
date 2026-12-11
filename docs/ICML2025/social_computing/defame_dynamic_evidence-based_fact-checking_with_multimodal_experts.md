@@ -173,12 +173,6 @@ DEFAME 是一个**完全零样本（zero-shot）**的系统，不需要任何微
 - 写作质量: ⭐⭐⭐⭐⭐ — 清晰、结构化，方法描述详尽，Related Work 对比表极其完整
 - 价值: ⭐⭐⭐⭐ — 实际应用价值高，但依赖商业 API（GPT-4o、Serper、Google Vision）限制了开放性
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -139,12 +139,6 @@ $$\mathcal{L}_Q = \frac{1}{LN_h} \sum_{l, n_h} \frac{\sum_n w_{l,n} D(h^p_{l,n_h
 - 写作质量: ⭐⭐⭐⭐ 动机推演与符号体系清晰，IB 推导集中在附录，主文阅读节奏好。
 - 价值: ⭐⭐⭐⭐⭐ 在 3-bit 区段把 ViT DFQ 推到新 SOTA，对边缘部署与隐私敏感场景有直接工程意义。
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

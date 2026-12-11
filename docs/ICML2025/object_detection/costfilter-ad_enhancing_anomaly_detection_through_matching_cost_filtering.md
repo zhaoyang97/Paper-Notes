@@ -186,12 +186,6 @@ $$\mathcal{L} = \mathcal{L}_{\text{Focal}}(\mathcal{M}, \mathcal{M}_s, \sigma(\h
 | 写作质量 | ⭐⭐⭐⭐ | 论述清晰，图表丰富，动机阐述充分 |
 | 综合 | ⭐⭐⭐⭐ | 扎实的 ICML 级工作，在被忽视的问题上提出优雅的解决方案 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

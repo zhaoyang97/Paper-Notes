@@ -140,12 +140,6 @@ Nemotron-CC-HQ 在 1T 短训练中就超 DCLM **+5.6 MMLU**、**+3.1 均分**；
 - **vs FineWeb-Edu**: FineWeb-Edu 激进过滤到 0.2T 唯一 token，Nemotron-CC 保留 4.4T
 - **vs DSIR/QuRating**: 专注数据选择但不做合成扩展，Nemotron-CC 同时做选择和合成
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 分类器集成+合成数据+减少过滤的组合策略在预训练数据领域有新意
-- 实验充分度: ⭐⭐⭐⭐⭐ 1T和15T训练+详细消融+超越Llama 3.1
-- 写作质量: ⭐⭐⭐⭐ 清晰有条理，表格丰富
-- 价值: ⭐⭐⭐⭐⭐ 6.3T开源数据集+超越Llama 3.1的实验结果，极高实用价值
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

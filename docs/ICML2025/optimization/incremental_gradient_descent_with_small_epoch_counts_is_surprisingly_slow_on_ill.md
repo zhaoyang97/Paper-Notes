@@ -27,8 +27,6 @@ tags:
 
 系统研究了增量梯度下降（IGD）在小 epoch 体制（$K \lesssim \kappa$）下的收敛行为，证明 IGD 在此体制下比有放回 SGD 慢至少 $n$ 倍，且当分量函数非凸时收敛速度急剧恶化至指数级慢。
 
----
-
 ## 研究背景与动机
 
 **领域现状**：有限和优化问题 $\min_x F(x) = \frac{1}{n}\sum_{i=1}^n f_i(x)$ 是机器学习的核心。基于排列的 SGD（如 Random Reshuffling）因实际表现优于有放回 SGD 而被广泛使用。近年来理论研究已证明 RR 在光滑强凸目标下达到 $\mathcal{O}(1/nK^2)$ 的收敛速率，优于有放回 SGD 的 $\mathcal{O}(1/nK)$。

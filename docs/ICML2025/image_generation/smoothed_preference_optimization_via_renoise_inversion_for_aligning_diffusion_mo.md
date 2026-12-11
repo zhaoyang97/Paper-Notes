@@ -159,12 +159,6 @@ HPDv2 测试集 median score。SmPO-SDXL 对 DPO-SDXL 在 HPSv2.1 上 win-rate �
 - **写作质量**: ⭐⭐⭐⭐ — 动机清晰，推导完整，数学符号规范
 - **价值**: ⭐⭐⭐⭐⭐ — 训练效率提升 5-26 倍+性能 SOTA，对实际应用价值极大
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -113,12 +113,6 @@ tags:
 - 价值: ⭐⭐⭐⭐ 对MARL和min-max优化理论都有重要推进，开辟了cMG算法研究的新方向
 - 总体: ⭐⭐⭐⭐ 扎实的理论贡献，为后续cMG实证研究奠定了基础
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

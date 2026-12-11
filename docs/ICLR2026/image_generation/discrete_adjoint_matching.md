@@ -153,13 +153,6 @@ DAM 使用广义 KL 散度（gKL）作为匹配函数：$D_{\text{gKL}}(u,w) = \
 - **Flow Matching / Score Matching**: DAM 延续了"匹配"这一优雅的训练范式，将其推广到离散域
 - **启发**: 在微调离散生成模型时，匹配方法可能比策略梯度方法更合适，因为前者利用了生成模型的结构化先验知识
 
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐⭐
-- 实验充分度: ⭐⭐⭐
-- 写作质量: ⭐⭐⭐⭐
-- 价值: ⭐⭐⭐⭐
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

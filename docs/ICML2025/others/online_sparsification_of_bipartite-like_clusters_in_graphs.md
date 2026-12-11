@@ -212,12 +212,6 @@ $$1 - \frac{1}{1-c} \cdot \rho_{H^*}(k) \le \bar{\rho}_{\overrightarrow{G^*}}(k)
 | 写作质量 | ⭐⭐⭐⭐ | 结构清晰，定义和定理陈述严谨 |
 | **总评** | **⭐⭐⭐⭐** | 扎实的理论工作，有明确的实用价值 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

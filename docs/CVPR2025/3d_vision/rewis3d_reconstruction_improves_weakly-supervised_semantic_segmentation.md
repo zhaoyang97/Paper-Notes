@@ -126,12 +126,6 @@ Base Training 15 epochs → CMC 线性 ramp-up 5 epochs 到 $\lambda=0.1$。
 - 价值: ⭐⭐⭐⭐⭐ 实用性强，对弱监督分割有显著推动
 - **vs 纯 2D 弱监督**: 缺乏空间约束。Rewis3d 用 3D 重建提供额外几何先验
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 重建辅助弱监督的思路新颖
-- 实验充分度: ⭐⭐⭐⭐⭐ 三个数据集、多消融
-- 写作质量: ⭐⭐⭐⭐ 清晰
-- 价值: ⭐⭐⭐⭐ 新的弱监督范式
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

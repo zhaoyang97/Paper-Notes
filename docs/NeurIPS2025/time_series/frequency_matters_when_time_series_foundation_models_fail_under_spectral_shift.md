@@ -125,8 +125,6 @@ MOMENT 在所有指标上大幅落后于全监督 PatchTST（Accuracy 差 18.1%�
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

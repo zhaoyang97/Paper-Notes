@@ -231,12 +231,6 @@ AGACCI 在整体 rubric 准确率上比 baseline **高出约 12 个百分点**�
 - 写作质量: ⭐⭐⭐⭐⭐ 结构清晰，每个 Agent 的角色定义明确，附录提供完整 prompt 和运行示例，方便复现
 - 价值: ⭐⭐⭐⭐ 对教育 AI 领域有直接应用价值，角色分解模式可迁移到其他多维度评估场景，但受限于 Workshop 论文的深度
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

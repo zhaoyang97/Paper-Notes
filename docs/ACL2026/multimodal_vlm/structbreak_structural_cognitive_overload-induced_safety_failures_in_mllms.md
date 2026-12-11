@@ -121,12 +121,6 @@ flowchart TD
 | 清晰度 | 8 |
 | 实验充分度 | 9 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

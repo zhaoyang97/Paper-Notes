@@ -137,12 +137,6 @@ DeepSeek-R1-Distill-Llama-8B (MATH-500): SSSD 达到 2.29× 加速（batch=1）�
 | 实用价值 | 9 |
 | 总分 | 8.3 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

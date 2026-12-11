@@ -229,12 +229,6 @@ $$\text{RAI} = \frac{\text{Avg RI} + \text{Avg GI}}{2}$$
 | 写作质量 | ⭐⭐⭐⭐ | 结构清晰，图示信息量大 |
 | 综合评分 | ⭐⭐⭐⭐ | 问题定义好、方法简洁有效、实验扎实 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

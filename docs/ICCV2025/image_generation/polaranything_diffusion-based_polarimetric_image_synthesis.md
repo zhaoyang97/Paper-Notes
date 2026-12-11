@@ -149,12 +149,6 @@ $$\min_\theta \mathbb{E}_{x \sim \mathcal{E}_{\text{vae}}, t, \epsilon \sim \mat
 | 写作质量 | 4 | 结构清晰，motivation 讲述流畅，图表精心设计 |
 | **总分** | **4.0** | 扎实的应用驱动工作，编码策略是核心贡献，开辟了偏振数据合成新范式 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

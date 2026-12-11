@@ -199,12 +199,6 @@ $$\mathcal{L}_S = \mathbb{E} \left[ \| \mathcal{M}_\Theta(\mathbf{u}_{\text{in}}
 | 写作质量 | 8 | 架构设计动机清晰，图示直观 |
 | **综合** | **8** | 物理模拟 Transformer 架构设计的扎实工作 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

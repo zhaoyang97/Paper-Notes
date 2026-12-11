@@ -23,8 +23,8 @@ tags:
 **作者**: Jiajun Deng, Tianyu He, Li Jiang, Tianyu Wang, Feras Dayoub, Ian Reid
 
 ## 一句话总结
-提出3D-LLaVA，一个极简架构的通用3D大语言多模态模型，核心是**Omni Superpoint Transformer (OST)**作为多功能视觉连接器，同时充当视觉特征选择器、视觉提示编码器和分割掩码解码器，仅用点云输入就在ScanQA（92.6 CiDEr）、ScanRefer（43.3 mIoU）等5个基准上全面达到SOTA。
-架构遵循2D LLaVA的极简设计哲学，将3D编码器、视觉连接器和LLM组装为统一pipeline。
+
+提出3D-LLaVA，一个极简架构的通用3D大语言多模态模型，核心是**Omni Superpoint Transformer (OST)**作为多功能视觉连接器，同时充当视觉特征选择器、视觉提示编码器和分割掩码解码器，仅用点云输入就在ScanQA（92.6 CiDEr）、ScanRefer（43.3 mIoU）等5个基准上全面达到SOTA。架构遵循2D LLaVA的极简设计哲学，将3D编码器、视觉连接器和LLM组装为统一pipeline。
 
 ## 背景与动机
 现有3D LMM存在三个问题：(1) 依赖复杂pipeline——离线多视角特征提取（如Chat-Scene需要预提取2D+3D实例特征）或额外的任务特定头；(2) 视觉连接器功能单一——MLP投影或Q-Former只做特征转换，无法处理视觉提示或做分割；(3) 大多数3D LMM只能生成文本，不能接地语言到3D掩码。2D LMM领域已有LLaVA这样的简洁范式，但3D领域缺乏同等简洁且强大的基线。此外，现有方法在不同任务上往往需要单独微调，缺乏真正的统一训练方案。

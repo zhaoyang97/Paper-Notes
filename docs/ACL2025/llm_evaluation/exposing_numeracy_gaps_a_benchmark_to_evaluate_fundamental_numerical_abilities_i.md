@@ -163,12 +163,6 @@ GSM8K 测试多步数学应用题，MathBench 覆盖代数/几何等结构化问
 - **vs GSM8K**：GSM8K 测试数学推理，NumericBench 测试更基础的数值操作
 - **vs CUTE/EXECUTE**：它们测字符理解，NumericBench 测数值理解——互补方向
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 六种能力的系统评估 + 根因分析
-- 实验充分度: ⭐⭐⭐⭐ 多模型 × 6 数据集 × 真实+合成
-- 写作质量: ⭐⭐⭐⭐ 分类清晰
-- 价值: ⭐⭐⭐⭐ 对数值感知 LLM 开发有直接指导
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -169,8 +169,6 @@ SeqPO-SiMT 的 SiMT（只看到部分源文本）成绩超越了多个模型的�
 
 ## 启发与关联
 
-## 评分
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

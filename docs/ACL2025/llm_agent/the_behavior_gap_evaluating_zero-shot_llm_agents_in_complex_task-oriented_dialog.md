@@ -133,12 +133,6 @@ tags:
 - **vs Shaikh et al. (grounding 分析)**: 他们只看 grounding 一个维度，本文三维度综合
 - **vs FED (Mehri et al.)**: FED 评生成质量，本文评行为对齐，视角不同
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 行为差距评估框架是新贡献，三维度分析有系统性
-- 实验充分度: ⭐⭐⭐⭐⭐ 三数据集+三模型+因果验证+复杂度分析
-- 写作质量: ⭐⭐⭐⭐ 框架描述清晰，实验分析层次分明
-- 价值: ⭐⭐⭐⭐⭐ 为诊断和改进 LLM agent 提供了可操作的分析工具
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

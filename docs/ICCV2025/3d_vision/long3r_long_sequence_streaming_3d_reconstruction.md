@@ -178,12 +178,6 @@ $$\mathcal{L} = \mathcal{L}_{conf} + \mathcal{L}_{scale}$$
 | 实用价值 | 8 | 实时流式重建在机器人和AR/VR中有直接应用价值 |
 | 总评 | **7.5** | 扎实的系统性工作，有效解决了流式长序列3D重建的核心瓶颈 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

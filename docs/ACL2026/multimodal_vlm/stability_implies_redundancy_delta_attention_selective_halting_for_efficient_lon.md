@@ -126,12 +126,6 @@ LongBench-E (Qwen2.5-7B-Instruct-1M)：
 | 实用价值 | 8 |
 | 总分 | 8.5 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

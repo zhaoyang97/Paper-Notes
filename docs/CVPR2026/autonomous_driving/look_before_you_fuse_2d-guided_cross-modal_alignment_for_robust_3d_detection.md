@@ -184,12 +184,6 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{focal}} + \mathcal{L}_{\text{e
 - **写作质量**: ⭐⭐⭐⭐ 图1的示例非常直观，motivation讲述清晰
 - **价值**: ⭐⭐⭐⭐ BEV融合是工业界主流方案，对齐改进有直接工程价值
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

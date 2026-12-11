@@ -157,12 +157,6 @@ $$\hat{\boldsymbol{\beta}} = \arg\max_{\boldsymbol{\beta}} \sum_i \sum_{j \neq i
 | 写作质量 | ⭐⭐⭐⭐ | 逻辑清晰，图表丰富，动机阐述充分 |
 | 综合 | ⭐⭐⭐⭐ | 对 LLM 评估社区有重要指导意义的扎实工作 |
 
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

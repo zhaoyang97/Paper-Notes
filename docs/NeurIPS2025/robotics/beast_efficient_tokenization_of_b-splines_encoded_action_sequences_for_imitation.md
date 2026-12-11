@@ -166,12 +166,6 @@ BEAST 用 B 样条曲线参数化动作序列——通过岭回归估计控制�
 - **vs pi0**: flow matching 生成连续动作；BEAST 用 B 样条+离散 token 更简单同样有效
 - **vs ACT**: 预测固定长度动作块但不保证块间平滑；BEAST 的边界条件保证平滑
 
-## 评分
-- 新颖性: ⭐⭐⭐⭐ B 样条做动作 tokenization 简洁有效
-- 实验充分度: ⭐⭐⭐⭐⭐ CALVIN+LIBERO+真实世界 x 3种架构
-- 写作质量: ⭐⭐⭐⭐ 方法清晰，对比全面
-- 价值: ⭐⭐⭐⭐⭐ 101x加速+免训练 tokenizer 对机器人学习有重要实用价值
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">
