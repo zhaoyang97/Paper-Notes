@@ -69,6 +69,8 @@ PIDG由三个核心模块组成：(1) 正则哈希空间中的动态建模——
 
 ### 主实验（PIDG物理驱动数据集 + HyperNeRF）
 
+PIDG数据集包含5个场景(Balls Reaction/Mechanics Cloth/Motion Kuro/Rubber Duck/Dry Ice)，每个场景150帧、1600×900分辨率，由Blender物理求解器生成。
+
 | 方法 | PIDG-PSNR↑ | PIDG-SSIM↑ | PIDG-LPIPS↓ | HyperNeRF-PSNR↑ | HyperNeRF-MS-SSIM↑ |
 |------|-----------|-----------|------------|---------|-----------|
 | D-NeRF | 23.45 | 0.866 | 0.124 | 25.7 | 0.726 |
@@ -119,9 +121,6 @@ PIDG由三个核心模块组成：(1) 正则哈希空间中的动态建模——
 - 价值: ⭐⭐⭐⭐ 为动态3DGS提供有价值的物理归纳偏置范式，$\mathcal{L}_{\text{CMR}}$ 即插即用模块实用性强，自建PIDG数据集也有社区价值
 
 <!-- 笔记写于 2026-04-10，基于 paper_cache/AAAI2026/2511.06299.txt 全文缓存 -->
-
-<!-- 附注：PIDG数据集包含5个场景(Balls Reaction/Mechanics Cloth/Motion Kuro/Rubber Duck/Dry Ice)，
-     每个场景150帧、1600×900分辨率，由Blender物理求解器生成 -->
 
 <!-- RELATED:START -->
 

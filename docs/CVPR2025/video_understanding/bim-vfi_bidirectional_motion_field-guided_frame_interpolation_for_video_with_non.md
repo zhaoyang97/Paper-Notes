@@ -11,6 +11,10 @@ code: "https://kaist-viclab.github.io/BiM-VFI_site/"
 
 # BiM-VFI: Bidirectional Motion Field-Guided Frame Interpolation for Video with Non-uniform Motions
 
+## 一句话总结
+
+非均匀运动会让前后向光流的速度和方向不再简单对称。BiM-VFI 用幅值比和方向偏差组成双向运动描述子，约束中间帧的光流估计，再用内容感知上采样重建细节，并以知识蒸馏压缩模型。在笔记所列对比中，6.88M 参数的 BiM-VFI 在 Vimeo90K 上达到 36.01 dB PSNR，在非均匀运动基准 X-TEST 上达到 30.12 dB，高于 EMA-VFI 的 29.34 dB。
+
 ## 研究背景与动机
 
 视频帧插值（Video Frame Interpolation, VFI）旨在合成两个给定帧之间的中间帧，广泛应用于慢动作生成、视频编解码和帧率提升。现有方法主要基于**光流估计**：先估计前向和后向光流，然后通过 warping 合成中间帧。

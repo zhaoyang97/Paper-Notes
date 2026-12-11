@@ -11,6 +11,10 @@ code: "https://github.com/nv-tlabs/3dgrut"
 
 # 3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting
 
+## 一句话总结
+
+传统 3D 高斯泼溅依赖局部仿射近似，在畸变镜头或滚动快门下容易失准。3DGUT 用无迹变换传播高斯分布，统一处理非线性相机投影，并支持次级光线。在 TUM-RS 和 Unreal-RS 上，相比忽略滚动快门效应的基线，PSNR 提升约 2–4 dB。
+
 ## 研究背景与动机
 
 3D Gaussian Splatting (3DGS) 在新视角合成中取得了显著成功，但其核心的 EWA splatting 管线存在根本性限制。EWA splatting 要求将3D高斯投影到2D平面上，这一过程依赖于**仿射近似**（一阶泰勒展开），假设投影在高斯支撑范围内是局部线性的。这一假设在以下场景中严重不成立：

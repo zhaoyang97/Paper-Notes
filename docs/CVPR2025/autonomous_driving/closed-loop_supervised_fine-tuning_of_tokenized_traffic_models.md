@@ -11,6 +11,10 @@ code: "https://github.com/NVlabs/catk"
 
 # Closed-Loop Supervised Fine-Tuning of Tokenized Traffic Models
 
+## 一句话总结
+
+交通模型若只在专家轨迹上训练，闭环仿真时就不习惯自己生成的偏移。CAT-K 从模型最可能的几个后继词元中选取最接近专家轨迹的一个，构造近似闭环的训练轨迹，再做监督微调。在 WOSAC 上，微调后的 SMART-7M 的 RMM 为 0.7702，高于 SMART-102M 的 0.7614。
+
 ## 研究背景与动机
 
 自动驾驶中的**交通仿真**（traffic simulation）是评估规划算法安全性的核心工具。高质量的交通仿真需要生成真实、多样且符合物理规律的交通参与者行为轨迹。

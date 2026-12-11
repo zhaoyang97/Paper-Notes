@@ -21,6 +21,10 @@ tags:
 **领域**: LLM对齐  
 **关键词**: personalization, DPO, persona inference, abductive reasoning, preference tuning
 
+## 一句话总结
+
+一般的偏好训练把回答简单分成好坏，但同一问题的不同回答也可能分别适合不同用户。本文先从成对回答推断支持各自选择的用户画像，再把画像作为条件用于定制回答。在 600 个画像推断样本中，LLaMA-405B 的推断准确率为 91%；引入画像后，少样本提示、SFT 和 DPO 的个性化表现均有改善。
+
 ## 研究背景与动机
 
 标准偏好学习默认一个极强假设：如果在同一 prompt 下回答 A 被选中、回答 B 被拒绝，那么 A 就比 B 更好。

@@ -11,6 +11,10 @@ code: "https://byteaigc.github.io/coap/"
 
 # COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection
 
+## 一句话总结
+
+低秩梯度投影能节省优化器内存，但频繁用 SVD 重估投影空间本身很贵。COAP 利用相邻投影矩阵的相关性，平时做增量更新，仅间隔执行热启动 SVD。在笔记所列 LLaVA-7B 微调对比中，训练时间从 47.1 小时缩短到 7.6 小时，准确率从 82.4% 提升至 92.3%。
+
 ## 研究背景与动机
 
 大型语言模型（LLM）的训练面临严峻的内存瓶颈。以 LLaMA-7B 为例，模型参数本身占用约14GB（FP16），但 Adam 优化器需要维护一阶矩（momentum）和二阶矩（variance）两组与参数同等大小的状态变量，导致优化器状态额外占用约28GB显存。这使得在单张消费级GPU（如RTX 4090, 24GB）上训练中大模型几乎不可能。

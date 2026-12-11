@@ -15,6 +15,10 @@ code: "https://github.com/tardisblue9/DeDe"
 **会议**: CVPR 2025  
 **代码**: [https://github.com/tardisblue9/DeDe](https://github.com/tardisblue9/DeDe)  
 
+## 一句话总结
+
+DeDe 面向已经部署、无法读取内部权重的自监督视觉编码器，用解码器重建的一致性筛查可能触发后门的输入。在所列 BadEncoder 测试中，它检出 93.1% 的受影响样本，误报率为 3.2%，说明评估需要同时报告防护收益和对正常输入的影响。
+
 ## 研究背景与动机
 
 自监督学习（Self-Supervised Learning, SSL）预训练编码器已成为现代计算机视觉的基础设施。然而，SSL 编码器面临严重的后门攻击威胁：
