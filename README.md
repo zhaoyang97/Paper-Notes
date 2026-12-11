@@ -6,6 +6,9 @@
 </p>
 
 # 📚 AI Paper Notes
+
+> **中文** | [English Edition (`en.papernotes.org`)](https://en.papernotes.org/) · [English Repo (`Paper-Notes-en`)](https://github.com/zhaoyang97/Paper-Notes-en)
+
 <!-- [![Stars](https://img.shields.io/github/stars/zhaoyang97/Paper-Notes?style=social)](https://github.com/zhaoyang97/Paper-Notes/stargazers)
 [![Notes](https://img.shields.io/badge/笔记-13%2C628%20篇-blue)](https://papernotes.org/)
 [![Conferences](https://img.shields.io/badge/学术会议-9%20个-orange)](#-会议覆盖)
@@ -20,11 +23,24 @@
 
 ## 🌐 在线阅读
 
-**[https://papernotes.org/](https://papernotes.org/)** · [按领域精选 Top 100](https://papernotes.org/topics/)（[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/) · [经典论文深度解读](https://awesome.papernotes.org/)）
+- **主站入口**：[https://papernotes.org/](https://papernotes.org/)
+- **跨会议分领域精选 Top100**：[https://papernotes.org/topics/](https://papernotes.org/topics/)（热门方向：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/)）
+
+<p>
+  <a href="https://papernotes.org/">
+    <img src="docs/assets/site-preview.png" alt="papernotes.org 站点预览" width="100%">
+  </a>
+</p>
+
+**示例笔记预览**：
+- [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
+- [LLMs Get Lost In Multi-Turn Conversation](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)
+- [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)
+- [PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection](https://papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)
 
 ## 💬 问题反馈
 
-欢迎反馈站点使用与内容问题。如果您希望自己的论文被本站收录或从本站下架、修改相关论文解读，或有其他意见与建议，可通过以下两种方式联系我们：
+欢迎反馈站点使用与内容问题。如果您希望自己的论文被本站收录或从本站下架、修改相关论文解读，或有其他意见与建议，可通过以下方式联系我们：
 
 - 提交 [Issue](https://github.com/zhaoyang97/Paper-Notes/issues)
 - 发送邮件至 [contact@papernotes.org](mailto:contact@papernotes.org)
@@ -150,6 +166,10 @@ IJCAI 另有 8 月 15–17 日横琴卫星活动。
 ```
 docs/
 ├── index.md                          # 总索引（首页，含全站搜索）
+├── AAAI2027/
+├── NeurIPS2026/
+├── EMNLP2026/
+├── ECCV2026/
 ├── CVPR2026/
 │   ├── index.md                      # 会议索引（按领域聚合）
 │   ├── 3d_vision/
