@@ -23,6 +23,8 @@
 
 ## 🌐 在线阅读
 
+- **GitHub 阅读包**：[NeurIPS 2026 · 949 篇高引用论文笔记](docs/NeurIPS2026/)
+
 - **主站入口**：[https://papernotes.org/](https://papernotes.org/)
 - **跨会议分领域精选 Top100**：[https://papernotes.org/topics/](https://papernotes.org/topics/)（热门方向：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/)）
 
