@@ -122,7 +122,6 @@ CGI 比 Iterative SFT 高 +15.99%，比 GPT-4o 高 +28.74%。
 - 写作质量: ⭐⭐⭐⭐ 结构清晰，三个 Finding 的组织方式很好，但部分符号定义分散
 - 价值: ⭐⭐⭐⭐ Actor-Critic 语言反馈范式对 Agent 训练有实用价值，8B超越GPT-4的结论很实用
 
-## 实验关键数据
 
 <!-- RELATED:START -->
 

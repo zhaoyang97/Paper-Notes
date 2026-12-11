@@ -35,7 +35,7 @@ tags:
 
 **切入角度**：作者注意到 MDA 框架 (Hunicke 2004) 本来就是"机制如何引发动态、动态如何产生美学体验"的因果模型，把它当 CoT 模板正好能把 LLM 的隐式推理外化为可验证的三步。
 
-**核心 idea**：`[Rule, Persona] -- MDA CoT --> Critique`，其中 persona 不是 label 而是完整的语义画像写进 system prompt，强制模型把 persona 当 contextual prior 调控 Dynamics→Aesthetics 转换。
+**核心 idea**：`[Rule, Persona] -- MDA CoT → Critique`，其中 persona 不是 label 而是完整的语义画像写进 system prompt，强制模型把 persona 当 contextual prior 调控 Dynamics→Aesthetics 转换。
 
 ## 方法详解
 

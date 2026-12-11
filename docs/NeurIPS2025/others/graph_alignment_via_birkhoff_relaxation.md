@@ -25,7 +25,7 @@ tags:
 
 首次为 Birkhoff 松弛（QAP 的紧凸松弛）在高斯 Wigner 模型下建立理论保证：当噪声 $\sigma = o(n^{-1})$ 时松弛解近似真实排列，$\sigma = \Omega(n^{-0.5})$ 时松弛解远离真实排列，揭示了相变现象。
 
-## Problem
+## 研究背景与动机
 
 **图对齐问题 (Graph Alignment)**：给定两个 $n$ 个顶点的无向图 $G_1, G_2$，要找到一个顶点映射使得边重叠最大化。数学上等价于 Quadratic Assignment Problem (QAP)：
 

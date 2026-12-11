@@ -43,6 +43,8 @@ theme:
       name: 切换亮色模式
   font: false
 nav:
+- 📄 EMNLP2026:
+  - 'MemDefrag: Latent Memory Defragmentation for Large Language Models': EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models.md
 - 🏠 首页: index.md
 - 🤖 AAAI2027:
   - AAAI2027: AAAI2027/index.md

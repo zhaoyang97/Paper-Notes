@@ -1,10 +1,15 @@
 # Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process
 
+**论文**: [ACL Anthology](https://aclanthology.org/2025.acl-long.6/)
+
 | 会议 | 领域 | 关键词 |
 |------|------|--------|
 | ACL 2025 | 其他 / 对齐与微调 | LLM对齐, SFT, 偏好优化, MDP, 残差连接, 统一框架 |
 
-> **一句话总结**: 通过MDP框架统一分析SFT和偏好优化（PO），揭示SFT只是PO的特例，提出Intuitive Fine-Tuning（IFT）方法，利用时间残差连接融合SFT的数据效率和PO的对齐效果，仅用正样本和单策略模型即可实现接近或超越SFT+PO的性能。
+## 一句话总结
+
+通过MDP框架统一分析SFT和偏好优化（PO），揭示SFT只是PO的特例，提出Intuitive Fine-Tuning（IFT）方法，利用时间残差连接融合SFT的数据效率和PO的对齐效果，仅用正样本和单策略模型即可实现接近或超越SFT+PO的性能。
+
 
 ## 研究背景与动机
 
@@ -22,10 +27,16 @@
 
 ### 整体框架
 
-IFT分三步：
-1. **前向推理一步**: 对每个ground truth前缀，用当前模型预测下一个token（获取模型偏好）
-2. **直觉偏好估计**: 将模型预测token的embedding与ground truth token的embedding按$\lambda$加权混合，构建更接近模型分布的先验状态
-3. **动态关系传播**: 通过累积求和重构损失函数，使当前token的梯度受未来token准确性影响
+IFT 从普通 SFT 的正样本出发，不需要额外采集一对好坏回答。模型先对标准答案的每个前缀做一步预测，再通过**时间残差连接**把这一步预测混进下一步的训练状态。**动态关系传播**随后把从该位置到答案末尾的转移纳入目标，让学习信号不只来自紧接着的一个词元。
+
+```mermaid
+%%{init: {'flowchart': {'rankSpacing': 24, 'nodeSpacing': 28, 'padding': 6, 'wrappingWidth': 400}}}%%
+flowchart TD
+    A["正样本与标准答案前缀"] --> B["当前模型做一步预测"]
+    B --> C["时间残差连接<br/>混合预测与参考状态"]
+    C --> D["动态关系传播<br/>累计后续转移损失"]
+    D --> E["更新单个策略模型"]
+```
 
 ### 关键设计
 
@@ -33,7 +44,7 @@ IFT分三步：
 - **MDP统一视角**: 定义偏好估计（Preference Estimation）和转移优化（Transition Optimization），表明SFT偷偷假设 $T_\theta(s_{n-1}^*, \rho_0)=1$（前缀一定是模型会生成的），导致过估计
 - **仅需正样本**: 不同于DPO需要正负配对数据，IFT只需SFT同等格式和规模的数据
 
-### 损失函数
+### 损失函数 / 训练策略
 
 IFT的损失函数在标准交叉熵基础上引入累积求和实现动态关系传播：
 
