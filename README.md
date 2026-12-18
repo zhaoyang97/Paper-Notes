@@ -26,17 +26,11 @@
 - **主站入口**：[https://papernotes.org/](https://papernotes.org/)（热门会议：[CVPR 2026](https://papernotes.org/CVPR2026/) · [NeurIPS 2026](https://papernotes.org/NeurIPS2026/) · [ICLR 2026](https://papernotes.org/ICLR2026/)）
 - **跨会议各研究方向精选 Top100 论文解读**：[https://papernotes.org/topics/](https://papernotes.org/topics/)（热门方向：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/)）
 
-<p align="center">
-  <a href="https://papernotes.org/">
-    <img src="docs/assets/site-preview.png" alt="papernotes.org 站点预览" width="560">
-  </a>
-</p>
-
 **示例笔记预览**：
-- [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
-- [LLMs Get Lost In Multi-Turn Conversation](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)
-- [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)
-- [PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection](https://papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)
+- **[NeurIPS 2026 Best Paper]** [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
+- **[NeurIPS 2026 Best Paper]** [Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds](https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)
+- **[ICLR 2026 Outstanding Paper]** [LLMs Get Lost In Multi-Turn Conversation](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)
+- **[CVPR 2026 Best Paper]** [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)
 
 ## 💬 问题反馈
 
