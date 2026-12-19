@@ -138,6 +138,9 @@ hide:
 
 <div class="conf-card" markdown>
 
+
+<div class="conf-new-badge" title="新增会议">NEW</div>
+
 ### 🤖 [AAAI2027](AAAI2027/index.md)
 
 <div class="conf-count">271 篇 · 46 个领域</div>
