@@ -26,8 +26,8 @@ hide:
 <p class="hero-subtitle">AI · LLM · NLP · CV 顶会论文解读，每篇 5 分钟读懂核心思想。<br>覆盖 ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">24138</span><span class="stat-label">篇笔记</span></div>
-<div class="stat"><span class="stat-number">13</span><span class="stat-label">个会议</span></div>
+<div class="stat"><span class="stat-number">24803</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">14</span><span class="stat-label">个会议</span></div>
 <div class="stat"><span class="stat-number">55</span><span class="stat-label">个领域</span></div>
 </div>
 
@@ -36,6 +36,105 @@ hide:
 ---
 
 <div class="conf-grid" markdown>
+
+<div class="conf-card" markdown>
+
+<div class="conf-new-badge" title="新增会议">NEW</div>
+
+### 🔬 [ICLR2027](ICLR2027/index.md)
+
+<div class="conf-count">665 篇 · 46 个领域</div>
+
+<div class="area-groups">
+<div class="area-group">
+<div class="area-group-label">LLM</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/llm_reasoning/">LLM Reasoning 20</a>
+<a class="area-tag" href="ICLR2027/llm_agent/">LLM Agent 45</a>
+<a class="area-tag" href="ICLR2027/llm_alignment/">对齐 / RLHF 12</a>
+<a class="area-tag" href="ICLR2027/llm_safety/">安全 38</a>
+<a class="area-tag" href="ICLR2027/llm_evaluation/">LLM 评测 23</a>
+<a class="area-tag" href="ICLR2027/llm_efficiency/">LLM 效率 28</a>
+<a class="area-tag" href="ICLR2027/llm_pretraining/">预训练 20</a>
+<a class="area-tag" href="ICLR2027/llm_nlp/">LLM 其他 1</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">LLM 应用</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/nlp_generation/">文本生成 8</a>
+<a class="area-tag" href="ICLR2027/multilingual_mt/">多语言/翻译 1</a>
+<a class="area-tag" href="ICLR2027/information_retrieval/">信息检索/RAG 2</a>
+<a class="area-tag" href="ICLR2027/code_intelligence/">代码智能 10</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">生成与多模态</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/image_generation/">图像生成 34</a>
+<a class="area-tag" href="ICLR2027/video_generation/">视频生成 19</a>
+<a class="area-tag" href="ICLR2027/multimodal_vlm/">多模态 VLM 15</a>
+<a class="area-tag" href="ICLR2027/vlm_reasoning/">VLM Reasoning 8</a>
+<a class="area-tag" href="ICLR2027/vlm_efficiency/">VLM Efficiency 5</a>
+<a class="area-tag" href="ICLR2027/audio_speech/">音频/语音 6</a>
+<a class="area-tag" href="ICLR2027/aigc_detection/">AIGC 检测 5</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">视觉感知</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/3d_reconstruction/">重建与渲染 11</a>
+<a class="area-tag" href="ICLR2027/3d_generation/">3D 生成与编辑 4</a>
+<a class="area-tag" href="ICLR2027/3d_understanding/">3D 表示与场景理解 3</a>
+<a class="area-tag" href="ICLR2027/localization_slam/">几何匹配与定位 4</a>
+<a class="area-tag" href="ICLR2027/segmentation/">语义分割 1</a>
+<a class="area-tag" href="ICLR2027/image_restoration/">图像恢复 11</a>
+<a class="area-tag" href="ICLR2027/remote_sensing/">遥感 3</a>
+<a class="area-tag" href="ICLR2027/human_understanding/">人体理解 2</a>
+<a class="area-tag" href="ICLR2027/video_understanding/">视频理解 10</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">决策与具身</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/autonomous_driving/">自动驾驶 4</a>
+<a class="area-tag" href="ICLR2027/robotics/">机器人/具身智能 35</a>
+<a class="area-tag" href="ICLR2027/reinforcement_learning/">强化学习 47</a>
+<a class="area-tag" href="ICLR2027/recommender/">推荐系统 1</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">基础与理论</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/self_supervised/">自监督/表示学习 7</a>
+<a class="area-tag" href="ICLR2027/optimization/">优化/理论 61</a>
+<a class="area-tag" href="ICLR2027/learning_theory/">学习理论 33</a>
+<a class="area-tag" href="ICLR2027/causal_inference/">因果推理 6</a>
+<a class="area-tag" href="ICLR2027/interpretability/">可解释性 30</a>
+<a class="area-tag" href="ICLR2027/model_compression/">模型压缩 23</a>
+<a class="area-tag" href="ICLR2027/graph_learning/">图学习 8</a>
+<a class="area-tag" href="ICLR2027/time_series/">时间序列 13</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">科学与跨学科</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/medical_imaging/">医学图像 4</a>
+<a class="area-tag" href="ICLR2027/computational_biology/">计算生物 18</a>
+<a class="area-tag" href="ICLR2027/physics/">物理/科学计算 18</a>
+<a class="area-tag" href="ICLR2027/scientific_computing/">科学计算 2</a>
+<a class="area-tag" href="ICLR2027/earth_science/">地球科学 3</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">其他</div>
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/others/">其他 3</a>
+</div>
+</div>
+</div>
+
+</div>
 
 <div class="conf-card" markdown>
 

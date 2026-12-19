@@ -48,11 +48,44 @@
 }
 
 .conf-card {
+  position: relative;
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 8px;
   padding: 1.2rem 1.5rem;
   transition: box-shadow 0.2s, transform 0.15s;
   background: var(--md-default-bg-color--light, var(--md-default-bg-color));
+}
+
+.conf-card .conf-new-badge {
+  position: absolute;
+  top: 0.78rem;
+  right: 0.82rem;
+  padding: 0.24rem 0.46rem 0.2rem;
+  border: 2px solid #d9364e;
+  border-radius: 2px;
+  background: rgba(217, 54, 78, 0.04);
+  box-shadow: 2px 2px 0 rgba(217, 54, 78, 0.16);
+  color: #d9364e;
+  font-size: 0.6rem;
+  font-weight: 900;
+  line-height: 1;
+  transform: rotate(5deg);
+}
+
+.conf-card .conf-new-badge::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border: 1px solid currentColor;
+  opacity: 0.48;
+  pointer-events: none;
+}
+
+[data-md-color-scheme="slate"] .conf-card .conf-new-badge {
+  border-color: #ff5d73;
+  background: rgba(255, 93, 115, 0.05);
+  box-shadow: 2px 2px 0 rgba(255, 93, 115, 0.18);
+  color: #ff6b7f;
 }
 
 .conf-card:hover {

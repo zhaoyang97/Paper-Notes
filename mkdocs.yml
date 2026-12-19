@@ -332,6 +332,779 @@ nav:
     - 'Jasper-Flash: Elastic Token Compression and Progressive Distillation for Inference-Scalable Text Embedding Models': EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc.md
     - 'TraceProbe: An Execution-Based Benchmark for Diagnosing Safety Failures in LLM Agents': EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag.md
 - 🏠 首页: index.md
+- 🔬 ICLR2027:
+  - ICLR2027: ICLR2027/index.md
+  - LLM (187):
+    - 💡 LLM Reasoning (20):
+      - 💡 LLM Reasoning: ICLR2027/llm_reasoning/index.md
+      - Aligning Faithfulness for Theory-Scale Autoformalization: ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization.md
+      - 'Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks': ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks.md
+      - 'Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling': ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling.md
+      - Diversifying RLVR Rollouts via First-Token Exploration: ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration.md
+      - 'Explore Broadly, Reason Sharply: Push Small Models Toward the Frontier via Sampling': ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin.md
+      - 'Future-KL Regularized GRPO: Process-Level Credit Assignment from $f$-Divergence Regularization': ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg.md
+      - 'h1: A Taste of the Bitter Lesson in Automated Theorem Proving': ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving.md
+      - 'LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning': ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md
+      - 'LeanPolish: Verified Supervision for Lean Proof Compression': ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression.md
+      - 'Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training': ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_.md
+      - Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale: ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult.md
+      - 'Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space': ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten.md
+      - 'Nice Fold or Hero Call: Learning Budget-Efficient Thinking under Policy-Dependent Solvability': ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent.md
+      - Steering Recurrent Reasoners at Inference Time with Readout Feedback: ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback.md
+      - 'Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning': ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning.md
+      - Test-Time Adaptation of Reasoning Strategies with Bayesian Nonparametric Memory: ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory.md
+      - 'The Missing Primitive: Diagnosing and Repairing Mathematical Reasoning in Large Language Models': ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l.md
+      - 'Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning': ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg.md
+      - 'Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation': ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat.md
+      - 'When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain': ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i.md
+    - 🦾 LLM Agent (45):
+      - 🦾 LLM Agent: ICLR2027/llm_agent/index.md
+      - 'Agent-Reflex: Teaching Language Agents to Act Reflectively': ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively.md
+      - 'AgentBaton: Efficient Model Collaboration in Agentic Tasks': ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks.md
+      - 'AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?': ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks.md
+      - 'AgentTime: Can Agents Estimate and Control Their Own Runtime?': ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime.md
+      - 'ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning': ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning.md
+      - 'AssemblyWorld: Rethinking 3D Assembly with General-Purpose Agents': ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents.md
+      - 'Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?': ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo.md
+      - Can It Actually Work? Synthesizing Functional CAD Mechanisms: ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms.md
+      - 'CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments': ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments.md
+      - 'CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline': ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable.md
+      - Co-Evolving Acting and Forecasting for Language Agents: ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents.md
+      - Context Language Models: ICLR2027/llm_agent/context_language_models.md
+      - 'DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents': ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t.md
+      - Emergent Collusion in Long-Horizon LLM Agent Interaction: ICLR2027/llm_agent/emergent_collusion_in_long-horizon_llm_agent_interaction.md
+      - 'EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment': ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment.md
+      - 'EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?': ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness.md
+      - Focused Omni-Modal GUI Agents: ICLR2027/llm_agent/focused_omni-modal_gui_agents.md
+      - 'From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls': ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func.md
+      - 'From Uncertainty to Action: Learning to Steer LLM Agents': ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents.md
+      - 'JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution': ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution.md
+      - 'Learning from Research: Toward Lifelong Agent Harness Evolution': ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution.md
+      - Learning to Simulate Individuals from Macro Social Signals: ICLR2027/llm_agent/learning_to_simulate_individuals_from_macro_social_signals.md
+      - 'Learning What to Remember: Long-horizon Counterfactual Memory Optimization': ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md
+      - 'Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks': ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi.md
+      - 'LongHarness: Advancing Agentic Reasoning over 100M-Token Corpora via Stateful Evidence Management': ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi.md
+      - 'LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles': ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles.md
+      - 'Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents': ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents.md
+      - 'MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling': ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en.md
+      - 'My Fault: Self-Diagnosis as Credit Assignment in Self-Evolving Agentic Reinforcement Learning': ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem.md
+      - 'OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools': ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app.md
+      - 'OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models': ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew.md
+      - 'OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks': ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks.md
+      - 'Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents': ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents.md
+      - 'ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost': ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost.md
+      - Personal AI Agent for Camera Roll VQA: ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa.md
+      - Prompted Identity Degrades Cooperation in Multi-Agent LLM Systems: ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems.md
+      - 'RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents': ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age.md
+      - 'RRSI: Regularized Recursive Self-Improvement of Agent Harnesses': ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses.md
+      - Scaling Multi-Agent Intelligence with Substrate-Centric Coordination: ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination.md
+      - 'Schema: Discovering Unknown Environments via Agentic Program Induction': ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction.md
+      - 'ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?': ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience.md
+      - 'SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation': ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation.md
+      - 'The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark': ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve.md
+      - 'The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators': ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators.md
+      - 'Web$hell: A Unified Interface for Agentic Web Access': ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access.md
+    - ⚖️ 对齐 / RLHF (12):
+      - ⚖️ 对齐 / RLHF: ICLR2027/llm_alignment/index.md
+      - Calibrating LLM Explanations to Human Decisions with Reinforcement Learning: ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning.md
+      - Can You Trust Your Preference Models? Stackelberg Games for Alignment: ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment.md
+      - 'CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning': ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning.md
+      - Dynamic Minimax Regret Optimization for Robust LLM Post-Training: ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training.md
+      - Efficient Best-of-N Policy Evaluation for Inference-Time Alignment: ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment.md
+      - 'HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL': ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end.md
+      - Interactive Task Alignment as a POMDP: ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp.md
+      - Metropolis-Hastings Dominates Importance Resampling for Policy Composition: ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition.md
+      - 'One Token Away from Collapse: The Fragility of Instruction-Tuned Helpfulness': ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness.md
+      - 'Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning': ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun.md
+      - Post-Training Leaves Behavioral Shadows on Unrelated Decisions: ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions.md
+      - Weak-to-Strong On-Policy Distillation: ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation.md
+    - 🔒 安全 (38):
+      - 🔒 安全: ICLR2027/llm_safety/index.md
+      - 'Agent Harness Distillation: Inference-Time Harness Extraction and Exploitation in Autonomous Multi-Agent Systems': ICLR2027/llm_safety/agent_harness_distillation_inference-time_harness_extraction_and_exploitation_in.md
+      - Auditing Agent Harness Safety: ICLR2027/llm_safety/auditing_agent_harness_safety.md
+      - Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents: ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md
+      - Can AI Agents Covertly Sabotage the Training of Their Successors?: ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors.md
+      - Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs: ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md
+      - 'CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs': ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms.md
+      - 'CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak': ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak.md
+      - 'DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection': ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_.md
+      - 'Deception by Omission: Language Models Knowingly Hide Their Mistakes': ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes.md
+      - 'DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents': ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md
+      - 'Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models': ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo.md
+      - 'Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time': ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time.md
+      - Differentially Private Mixing of Public Datasets Improves Private Learning: ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning.md
+      - Differentially Private Synthetic Data from Sliced Chebyshev Moments: ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments.md
+      - Et Tu, Brute? Economic Misalignment in Personal AI Agents: ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents.md
+      - 'From Pixels to Privacy-Sensitive Features: An Information-Theoretic Framework for Reconstruction Bounds': ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for.md
+      - 'Hidden in Memory: Sleeper Memory Poisoning in LLM Agents': ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md
+      - 'INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems': ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst.md
+      - Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models: ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models.md
+      - 'LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse': ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi.md
+      - Mass Producing Training Data with Surprising Side Effects: ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects.md
+      - 'Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors': ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors.md
+      - 'OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models': ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen.md
+      - 'Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning': ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning.md
+      - 'PrivacyAlign: Contextual Privacy Alignment for LLM Agents': ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents.md
+      - 'READER: Dynamic LLM Provenance from Query-Varying Interactions': ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions.md
+      - 'Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models': ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo.md
+      - Securing Computer-Use Agents Against Branch Steering Attacks: ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks.md
+      - Sequential Data Poisoning in LLM Post-Training: ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training.md
+      - Shift-Aware Score Transport for Privacy Auditing Without Retraining: ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining.md
+      - Shutdown Sabotage Propensities in Multi-Agent Systems: ICLR2027/llm_safety/shutdown_sabotage_propensities_in_multi-agent_systems.md
+      - Tight End-to-End Accounting for Differentially Private Synthetic Data: ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data.md
+      - Towards Safe Autonomy for Computer Use: ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use.md
+      - 'TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking': ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking.md
+      - 'Unmerge: Efficient Machine Unlearning via Task Arithmetic': ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic.md
+      - 'What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media': ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_.md
+      - 'Where You Inject Matters: The Trust Region Effect in LLM Agents': ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents.md
+      - 'ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models': ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models.md
+    - 📊 LLM 评测 (23):
+      - 📊 LLM 评测: ICLR2027/llm_evaluation/index.md
+      - Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?: ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition.md
+      - 'Beneath the Surface: Investigating LLMs'' Capabilities for Communicating with Subtext': ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte.md
+      - 'Beyond Tables: Doc2DB-Bench for Relationally Faithful Document-to-Database Construction': ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr.md
+      - 'Calibrate, Don''t Curate: Label-Efficient Estimation from Noisy LLM Judges': ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges.md
+      - 'Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters': ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec.md
+      - 'CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds': ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox.md
+      - Dataset Signatures in Human-LLM Interactions and User Modeling: ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling.md
+      - Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods: ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee.md
+      - 'EUDAIMONIA: Evaluating Undesirable Dynamics in AI': ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai.md
+      - 'EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights': ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights.md
+      - Evaluating Alignment of Behavioral Dispositions in LLMs: ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms.md
+      - 'ExplorationBench: Measuring AI Systems'' Exploration in Verifiable Alien Worlds': ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds.md
+      - 'FastKernels: Benchmarking GPU Kernel Generation in Production': ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production.md
+      - Interaction-as-a-Judge: ICLR2027/llm_evaluation/interaction-as-a-judge.md
+      - 'JudgeProfile: Understanding and Steering Subjectivity in LLM Judges': ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges.md
+      - 'LLM-as-a-Verifier: A General-Purpose Verification Framework': ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework.md
+      - Measuring Combinatorial Creativity in LLMs: ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms.md
+      - Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification: ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver.md
+      - 'Oracle Gaps in Reliability Coverage: Sampling Noise or Policy Specialization?': ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization.md
+      - Predictable performance is suboptimal, and what it means for model routing: ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing.md
+      - 'Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models?': ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models.md
+      - 'Unsatz: Evaluating Scientific Discovery Without a Given Ansatz': ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz.md
+      - You Don't Need to Run Every Eval: ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval.md
+    - ⚡ LLM 效率 (28):
+      - ⚡ LLM 效率: ICLR2027/llm_efficiency/index.md
+      - 'BasisKV: Value Latents for Communication and Key Routing': ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing.md
+      - 'Canzona: A Unified, Asynchronous, and Load-Balanced Framework for Distributed Matrix-based Optimizers': ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri.md
+      - 'CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention': ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention.md
+      - 'D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding': ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding.md
+      - 'DEdit: Iterative Draft Editing for Speculative Decoding': ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding.md
+      - 'Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding': ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat.md
+      - 'Early-Bird Decoding: Accelerating Diffusion LLMs with Learnable Block Sizes and Parallel Sampling': ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p.md
+      - 'EchoPress: Query-Agnostic KV Cache Pruning via Virtual Context Reconstruction': ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction.md
+      - 'HARP: Efficient Data Selection for Finetuning Large Language Models': ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models.md
+      - 'History Replays Itself: Unleashing Long-Context Capability in Linear Attention': ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention.md
+      - 'Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration': ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration.md
+      - 'Kalman Delta Networks: Uncertainty-aware Associative Memory': ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory.md
+      - KVpop - Key-Value Cache Compression with Predictive Online Pruning: ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning.md
+      - 'LazyFlash: Forward-Dense, Backward-Sparse Attention for Accelerated Long-Context Fine-Tuning': ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f.md
+      - Learning to Predict Distributions over Weight Updates for Test-Time Adaptation: ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation.md
+      - Length-Independent State Tracking Under a Parallel Scan: ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan.md
+      - 'LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding': ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d.md
+      - 'LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention': ICLR2027/llm_efficiency/litetopk_exploiting_the_curse_of_dimensionality_for_a_fused_indexer-topk_kernel_.md
+      - 'LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute': ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute.md
+      - 'LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers': ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers.md
+      - 'LT2: Linear-Time Looped Transformers': ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers.md
+      - 'MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models': ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo.md
+      - 'MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens': ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100.md
+      - 'On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction': ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com.md
+      - 'RACE: RoPE-Aligned Attention Compression Based On Query-Key Activation Energies': ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies.md
+      - 'SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL': ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl.md
+      - 'Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head': ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-.md
+      - Variable-Width Transformers: ICLR2027/llm_efficiency/variable-width_transformers.md
+    - 📚 预训练 (20):
+      - 📚 预训练: ICLR2027/llm_pretraining/index.md
+      - 'Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training': ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t.md
+      - Convergent Emergence of In-Context Learning Across Modalities: ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities.md
+      - Copy-Paste Language Models: ICLR2027/llm_pretraining/copy-paste_language_models.md
+      - 'CORTEX: Learning to Share and Specialize in Dense Language Models': ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models.md
+      - 'Delta-Matching: Closing the Final Gap of Native 8-bit Training for LLMs': ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms.md
+      - Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining: ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md
+      - 'Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width': ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi.md
+      - 'Latent Taxonomies: How Property Induction Develops in Language Model Pre-training': ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md
+      - 'LinMix: Data Mixing as Linear Domain Attribution': ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution.md
+      - Matryoshka Language Model Suites: ICLR2027/llm_pretraining/matryoshka_language_model_suites.md
+      - Nested Sparsity for Scalable Pretraining and Continual Learning: ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning.md
+      - Pretraining Latent Information Feedback Transformers with Teacher Supervision: ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision.md
+      - Scaling Laws for Looped Mixture of Experts: ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts.md
+      - Self-Play Pretraining with Zero Data: ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data.md
+      - 'Skaling: Chinchilla''s Exponents Meet Kaplan''s Coupling': ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling.md
+      - 'Small-Scale Experiments: Are We There Yet?': ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet.md
+      - 'SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers': ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers.md
+      - Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior: ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior.md
+      - Tapered Language Models: ICLR2027/llm_pretraining/tapered_language_models.md
+      - 'UltraBERT: Beyond the Limit of BERT Pre-Training': ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training.md
+    - 💬 LLM 其他 (1):
+      - 💬 LLM 其他: ICLR2027/llm_nlp/index.md
+      - Stochastic Estimation of Transduced Language Models: ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models.md
+  - LLM 应用 (21):
+    - ✍️ 文本生成 (8):
+      - ✍️ 文本生成: ICLR2027/nlp_generation/index.md
+      - 'Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models': ICLR2027/nlp_generation/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode.md
+      - Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting: ICLR2027/nlp_generation/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin.md
+      - 'Gacha Decoding: Eliciting Diverse Generations Through Instruction Following': ICLR2027/nlp_generation/gacha_decoding_eliciting_diverse_generations_through_instruction_following.md
+      - Learned Relay Representations for Forward-Thinking Discrete Diffusion Models: ICLR2027/nlp_generation/learned_relay_representations_for_forward-thinking_discrete_diffusion_models.md
+      - On Trajectory-Aware Training for Masked Diffusion Language Models: ICLR2027/nlp_generation/on_trajectory-aware_training_for_masked_diffusion_language_models.md
+      - One-Step Text Generation by Seq-Drifting: ICLR2027/nlp_generation/one-step_text_generation_by_seq-drifting.md
+      - Online Class Posteriors for Interpretable and Controllable Discrete Diffusion: ICLR2027/nlp_generation/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion.md
+      - Self-Conditioned Flow Map Language Models via Fixed-Point Flows: ICLR2027/nlp_generation/self-conditioned_flow_map_language_models_via_fixed-point_flows.md
+    - 🌐 多语言/翻译 (1):
+      - 🌐 多语言/翻译: ICLR2027/multilingual_mt/index.md
+      - Multilinguality in Hybrid Attention LLMs: ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms.md
+    - 🔍 信息检索/RAG (2):
+      - 🔍 信息检索/RAG: ICLR2027/information_retrieval/index.md
+      - 'Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries': ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries.md
+      - 'SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation': ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment.md
+    - 💻 代码智能 (10):
+      - 💻 代码智能: ICLR2027/code_intelligence/index.md
+      - '4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes': ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes.md
+      - Database Context Compression for Text-to-SQL on Real-World Large Databases: ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases.md
+      - 'DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis': ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis.md
+      - 'DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate': ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat.md
+      - 'Isomorphism Is Not Enough: An Agentic Audit of Verified Code Generation in Lean': ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean.md
+      - 'Knowing When to Stop: The Evidence–Action Gap in Coding Agents': ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents.md
+      - LLM-Evolved Domain-Independent Heuristics for Symbolic AI Planning: ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning.md
+      - 'SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions': ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi.md
+      - 'TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases': ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases.md
+      - 'Understanding Scattered Forest Search: A Version-Space Perspective on Multi-Turn Program Correction': ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_.md
+  - 生成与多模态 (92):
+    - 🎨 图像生成 (34):
+      - 🎨 图像生成: ICLR2027/image_generation/index.md
+      - A Latent Distribution Perspective on Evaluating and Improving Latent Generative Models: ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_.md
+      - A Unified Reasoning Framework for World Knowledge-Aligned Image Generation and Editing: ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e.md
+      - 'AffineTok: Semantic Affine Consistency for Diffusion-Friendly Visual Tokenizer': ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer.md
+      - 'AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers': ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_.md
+      - 'CAT-Flow: Curvature-Adaptive sTeps for Flow Matching': ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching.md
+      - Distilling Drifting Transformers with Representation Autoencoders: ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders.md
+      - 'FeaTok: Feature-Loss Tokenization for Image Generation': ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation.md
+      - 'FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows': ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows.md
+      - 'From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models': ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode.md
+      - 'GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code': ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code.md
+      - 'Getting Space Right: Agentic Rewards for Image Generation': ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation.md
+      - Improved Training of Strong Stochastic Flow Maps: ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps.md
+      - Learning Clean Generative Processes from Noisy Measurements: ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements.md
+      - 'LensErase: A Foundation Model for Erase Anything': ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything.md
+      - 'MACRO: Advancing Multi-Reference Image Generation with Structured Long-Context Data': ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da.md
+      - 'MoETok: Sparse Expert Routing for 1D Visual Tokenizers': ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers.md
+      - 'Moore, Escher, Penrose: A Conformal Golden Braid': ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid.md
+      - 'MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing': ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing.md
+      - 'NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning': ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear.md
+      - One-Step Generative Modeling via Unbalanced Optimal Transport: ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport.md
+      - One-Step Generative Modeling via Wasserstein Gradient Flows: ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows.md
+      - 'Purify Before You Align: Improving Representation Alignment for Diffusion Models': ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models.md
+      - 'Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network': ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w.md
+      - Registers Matter for Pixel-Space Diffusion Transformers: ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers.md
+      - Rethinking Generative Image Compression at Extremely Low Bitrates: ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates.md
+      - 'SALD: Self-Referenced Advantage Learning for Diffusion Models': ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models.md
+      - Scaling Transformer Energy-Based Models for High Quality Image Synthesis: ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis.md
+      - Simplifying and Improving On-Policy Distillation for Few-Step Diffusion: ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion.md
+      - 'There and Back Again: Bidirectional Diffusion Bridges for Multimodality Translation': ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati.md
+      - Tilted Schrödinger Bridge Matching: ICLR2027/image_generation/tilted_schrödinger_bridge_matching.md
+      - 'Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models': ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode.md
+      - 'UniBioTransfer: A Unified Framework for Multiple Biometrics Transfer': ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer.md
+      - 'VibeEdit: Image Editing with Canvas Instructions': ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions.md
+      - 'WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing': ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an.md
+    - 🎬 视频生成 (19):
+      - 🎬 视频生成: ICLR2027/video_generation/index.md
+      - Can Video World Models Track Unobserved World States?: ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states.md
+      - Enhancing Autoregressive Video Generation via Representation Adversarial Distillation: ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill.md
+      - 'Geometry as Address: Routing Attention to Visual Memory for Long-Horizon Camera-Controlled Video Generation': ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c.md
+      - 'L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory': ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md
+      - 'LabInstruct: Benchmarking Situated Instructional Video Generation for Lab Procedures': ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu.md
+      - Learning the 4D World through Point Trajectory Forecasting: ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting.md
+      - 'Memento: Reconstruct to Remember for Consistent Long Video Generation': ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation.md
+      - 'MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation': ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation.md
+      - 'MoviEdit: Long-form Multi-Shot Video Editing Made Easy': ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy.md
+      - 'Orbia: Do Generated Videos Form a Consistent 3D World?': ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world.md
+      - Parallel Decoding Distillation for Fast Image and Video Generation: ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation.md
+      - 'PDMD: Projected Distribution Matching Distillation for Video Diffusion Models': ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models.md
+      - 'PhiZero: A World Model Built Around Physical Language': ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language.md
+      - 'Proxy2World: Learning to Generate Worlds from Lightweight Proxies without Seeing Them': ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_.md
+      - 'The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation': ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video.md
+      - 'Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars': ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata.md
+      - 'VR-JEPA: Learning Contrastive-State Latent Guidance for Generation-based Video Reasoning': ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re.md
+      - 'WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation': ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati.md
+      - WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation: ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation.md
+    - 🧩 多模态 VLM (15):
+      - 🧩 多模态 VLM: ICLR2027/multimodal_vlm/index.md
+      - 'AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding': ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding.md
+      - 'Confidence Falls Short: Asymmetric Certainty Gains from Optimization Hinder Multimodal Classification': ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi.md
+      - 'MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models': ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models.md
+      - 'PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles': ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles.md
+      - Preserve-and-Compose Training for Composed Image Retrieval: ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval.md
+      - Region-Level Policy Optimization for Fine-grained MLLM Perception: ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception.md
+      - 'RISE: Reliable Improvement in Self-Evolving Vision-Language Models': ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models.md
+      - Self-correction Optimization for Interleaved Multimodal Generation: ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation.md
+      - 'SIMIT: Self-Improving Vision-Language Models via Imagination at Test-Time': ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time.md
+      - 'VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric': ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric.md
+      - Vision as Unified Multimodal Generation: ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation.md
+      - Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models: ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu.md
+      - 'Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes': ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s.md
+      - 'Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis': ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno.md
+      - 'Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval': ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den.md
+    - 🧠 VLM Reasoning (8):
+      - 🧠 VLM Reasoning: ICLR2027/vlm_reasoning/index.md
+      - 'Asking the World: Generalist Physical Reasoning through Agentic World Modeling and Probing': ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an.md
+      - 'GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning': ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning.md
+      - 'Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models': ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu.md
+      - 'Mind the Spatial Gap: A Benchmark for Geospatial Reasoning and Constrained Spatial Editing': ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia.md
+      - 'PRISM: A Category-Theoretic Framework for Measuring and Refining Multimodal Analogies': ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo.md
+      - Reason Through the Latent! Making Latent Visual Reasoning Necessary: ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary.md
+      - 'ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions': ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions.md
+      - 'VisualTrust: Video Reasoning under On-Screen Claim Framing': ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing.md
+    - ⚡ VLM Efficiency (5):
+      - ⚡ VLM Efficiency: ICLR2027/vlm_efficiency/index.md
+      - 'Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs': ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms.md
+      - 'Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models': ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models.md
+      - 'Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation': ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil.md
+      - 'VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs': ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll.md
+      - 'WIRE: Weight Space Implicit Representation Encoding of Frozen Video LLMs': ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms.md
+    - 🎵 音频/语音 (6):
+      - 🎵 音频/语音: ICLR2027/audio_speech/index.md
+      - 'AudioFM: Towards General Purpose Audio Representation Learning': ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning.md
+      - 'GSLM2: Multi-Stream Speech Representation Learning and Generative Spoken Language Modeling': ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language.md
+      - 'MMAE: A Massive Multitask Audio Editing Benchmark': ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark.md
+      - 'MuLA-Bench: A Multilingual Long-Form Audio Understanding Benchmark via Multi-Tier Auditing': ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier.md
+      - Phonological Interference in Multilingual Speech Models: ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models.md
+      - Why Full-Duplex Speech Models Collapse in Long Conversations: ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations.md
+    - 🔎 AIGC 检测 (5):
+      - 🔎 AIGC 检测: ICLR2027/aigc_detection/index.md
+      - 'IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection': ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection.md
+      - 'MELD: Multi-Task Equilibrated Learning Detector for AI-Generated Text': ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text.md
+      - Relative Patch Response Learning for Generalizable AI-Generated Image Detection: ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection.md
+      - 'Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech': ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech.md
+      - 'Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos': ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos.md
+  - 视觉感知 (49):
+    - 🧱 重建与渲染 (11):
+      - 🧱 重建与渲染: ICLR2027/3d_reconstruction/index.md
+      - 'Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction': ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md
+      - Light Field Primitive for Novel View Synthesis: ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis.md
+      - 'LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning': ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md
+      - 'RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction': ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr.md
+      - 'ReDT: Resolution-Decoupled Visual Geometry Transformer': ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer.md
+      - 'ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction': ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md
+      - 'RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting': ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting.md
+      - 'T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images': ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f.md
+      - 'USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation': ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f.md
+      - 'VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering': ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering.md
+      - 'WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention': ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention.md
+    - 🪄 3D 生成与编辑 (4):
+      - 🪄 3D 生成与编辑: ICLR2027/3d_generation/index.md
+      - 'CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation': ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md
+      - 'GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation': ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation.md
+      - 'Procedura: Agentic 3D Modeling with Procedural Control': ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control.md
+      - 'WorldSculpt: Generating Compositional Worlds from Grounded Videos': ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos.md
+    - 🗺️ 3D 表示与场景理解 (3):
+      - 🗺️ 3D 表示与场景理解: ICLR2027/3d_understanding/index.md
+      - 'Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection': ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md
+      - 'S4VY: Segment Anything in Feed-Forward 4D Visual Geometry': ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry.md
+      - Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting: ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting.md
+    - 🧭 几何匹配与定位 (4):
+      - 🧭 几何匹配与定位: ICLR2027/localization_slam/index.md
+      - 'Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery': ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md
+      - 'TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations': ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md
+      - 'UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching': ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md
+      - 'UniPose9D: Universal Category-Agnostic Object Pose Estimation': ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation.md
+    - ✂️ 语义分割 (1):
+      - ✂️ 语义分割: ICLR2027/segmentation/index.md
+      - 'Diffuse2Seg: Diffusion Models Can Segment Anything Without Supervision': ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision.md
+    - 🖼️ 图像恢复 (11):
+      - 🖼️ 图像恢复: ICLR2027/image_restoration/index.md
+      - 'BAM! Bayesian Anything Model: a foundation model for generative computational imaging': ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag.md
+      - 'Generative Refocusing: Flexible Defocus Control from a Single Image': ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image.md
+      - Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling: ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam.md
+      - 'JLD: Perceptual Distance through a Jacobian Lens': ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens.md
+      - 'Livin'' on a Prior: Likelihood Score Approximation for Inverse Problems': ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems.md
+      - 'LyapuFlow: Controlling Generative Flows with Lyapunov Feedback for Inverse Problems': ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble.md
+      - 'MambaVF: State Space Model for Efficient Video Fusion': ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion.md
+      - Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data: ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da.md
+      - 'RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution': ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re.md
+      - 'Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate': ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate.md
+      - Super-Resolving Unseen Hyperspectral Sensors at Any Scale via Spatial Operators: ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators.md
+    - 🛰️ 遥感 (3):
+      - 🛰️ 遥感: ICLR2027/remote_sensing/index.md
+      - 'ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest': ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest.md
+      - Towards Active Cross-View Object Geo-Localization: ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization.md
+      - 'UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs': ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation.md
+    - 🧑 人体理解 (2):
+      - 🧑 人体理解: ICLR2027/human_understanding/index.md
+      - 'IMU4D: 4D Human-Object Understanding from Wearable IMUs': ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus.md
+      - 'PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video': ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video.md
+    - 📹 视频理解 (10):
+      - 📹 视频理解: ICLR2027/video_understanding/index.md
+      - 'CogniRoute: Learning to Route Social Evidence in Omni-Modal Models': ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models.md
+      - 'Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams': ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia.md
+      - 'MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories': ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories.md
+      - 'OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction': ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video.md
+      - 'SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking': ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking.md
+      - Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning: ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning.md
+      - 'VEDJE: Video-Efficient Discriminative Joint Encoder for Scalable Video-Text Retrieval': ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri.md
+      - 'VideoSeeker: Incentivizing Instance-level Video Understanding via Native Agentic Tool Invocation': ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_.md
+      - 'VTrajEmbed: Aligning Text with Video Object Trajectories via Spatiotemporal Embeddings': ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed.md
+      - When Left Is Right? Camera-Motion Understanding beyond Screen: ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen.md
+  - 决策与具身 (87):
+    - 🚗 自动驾驶 (4):
+      - 🚗 自动驾驶: ICLR2027/autonomous_driving/index.md
+      - 'Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving': ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving.md
+      - 'GeoWAM: Visual Geometry World Action Models for Autonomous Driving': ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving.md
+      - 'Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving': ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence.md
+      - 'MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens': ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens.md
+    - 🤖 机器人/具身智能 (35):
+      - 🤖 机器人/具身智能: ICLR2027/robotics/index.md
+      - 'ArticulateArena: A Metric for Articulated Kinematics': ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics.md
+      - 'BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL': ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl.md
+      - 'Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds': ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev.md
+      - 'Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining': ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md
+      - Brain-Conditioned Action Policies for Neural Motor Decoding: ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding.md
+      - 'Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence': ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence.md
+      - 'CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces': ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i.md
+      - 'Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary': ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md
+      - 'Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration': ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration.md
+      - 'DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning': ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md
+      - Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning: ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con.md
+      - 'EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos': ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum.md
+      - 'FastOPD: On-Policy Distillation for Lightweight VLA Deployment': ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment.md
+      - 'FlowWAM: Optical Flow as a Unified Action Representation for World Action Models': ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md
+      - 'ForagerSim: Evaluating Embodied Map-Based Reasoning in Large-Scale Dynamic Worlds': ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds.md
+      - 'Long-WAM: Scaling the Context of World-Action Models': ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models.md
+      - Manifold-Stable Flow Matching: ICLR2027/robotics/manifold-stable_flow_matching.md
+      - 'Mem4Act: Learning Effective Latent Memory for Long-Horizon Robotic Manipulation': ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation.md
+      - 'MOON: Learning When to Forget and How to Move On in Vision-and-Language Navigation': ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio.md
+      - 'OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework': ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-.md
+      - 'OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining': ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai.md
+      - 'P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning': ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi.md
+      - 'Perceive, Predict, and Plan: A Unified World Action Model for Egocentric Dexterous Manipulation': ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_.md
+      - Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment: ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment.md
+      - Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning: ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn.md
+      - 'Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies': ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol.md
+      - 'ROMA: LLM System for Real-World Object-Centric Multi-Sensory Active Perception': ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception.md
+      - 'SimpleVLN: Towards Simple and Frontier Vision-Language Navigation': ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation.md
+      - 'TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback': ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback.md
+      - The Low-Rank Structure of VLA Reinforcement Learning: ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning.md
+      - Uncertainty Quantification for Flow-Based Generalist Robot Policies: ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies.md
+      - 'Video Prediction Policy 2: Predict Better, Act Better': ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better.md
+      - 'VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method': ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method.md
+      - When Do Discrete Actions Make Good Continuous Controllers?: ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers.md
+      - World Action Modeling with Progressive Visual Planning: ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning.md
+    - 🎮 强化学习 (47):
+      - 🎮 强化学习: ICLR2027/reinforcement_learning/index.md
+      - A Finite-Sample Analysis of Quantile Temporal-Difference Learning: ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning.md
+      - An analysis of Mirror-Descent Soft Actor-Critic: ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic.md
+      - 'Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization': ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o.md
+      - Beyond Uniform Token-Level Trust Region in LLM Reinforcement Learning: ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning.md
+      - 'Bilinear World Models: Learning Representations with Structured Dynamics for Efficient Control': ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi.md
+      - Defeating the Training-Inference Mismatch via FP16: ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16.md
+      - Directional-Clamp PPO: ICLR2027/reinforcement_learning/directional-clamp_ppo.md
+      - Factorization Regret mediates compositional generalization in latent space: ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space.md
+      - ? 'Fine-Tuning on Self-Generated and Reward-Weighted Data: Learning Dynamics,
+          Convergence Rates, and Benefits of Off-Policyness'
+        : ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg.md
+      - 'FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies': ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol.md
+      - 'From Dueling Bandits to Episodic MDPs: Learning with Adversarial Preference Feedback': ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb.md
+      - 'GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents': ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents.md
+      - 'Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies': ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies.md
+      - Hierarchical Cooperative GFlowNets: ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets.md
+      - Hyperbolic Inverse Reinforcement Learning: ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning.md
+      - 'IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models': ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models.md
+      - Independent Reinforcement Learning in Discounted Markov Games: ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games.md
+      - 'ISO: An RLVR-Native Optimization Stack': ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack.md
+      - Latent World Models Should Plan with Distances Along the Latent Manifold: ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold.md
+      - Learning Commute-Time-Preserving World Models for Planning: ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning.md
+      - 'Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm': ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_.md
+      - Mastering Atari 2600 Games With Discovered Options: ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options.md
+      - Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration: ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration.md
+      - Near-Optimal Reinforcement Learning with Multi-Step Transition Lookahead: ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead.md
+      - Nonstationary Generalized Linear Bandits with Discounted Online Mirror Descent: ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent.md
+      - Normal-Form Correlation in Markov Games: ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games.md
+      - On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity: ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity.md
+      - Outperforming 1000 Euclidean Layers With Hyperbolic Contrastive RL: ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl.md
+      - 'PlatoLTL: Scaling LTL-Guided Multi-Task RL': ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl.md
+      - Prior-Data Fitted Networks for In-Context Off-Policy Evaluation: ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation.md
+      - 'Privileged Likelihood is not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation': ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i.md
+      - Rate-Optimal Algorithm for Learning Adversarial Linear CMDPs: ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps.md
+      - Regret Analysis of Retry-Based Bandits: ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits.md
+      - 'Rethinking GFlowNet Training: Negative Reinforce Dynamics': ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics.md
+      - 'Revealing After Overwriting: An Exponential POMDP OPE Lower Bound under History-Dependent Logging': ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d.md
+      - Scaling Empowered Agents: ICLR2027/reinforcement_learning/scaling_empowered_agents.md
+      - ? Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications
+          to Generative Online Reinforcement Learning
+        : ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications.md
+      - Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games: ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto.md
+      - 'Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models': ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag.md
+      - Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning: ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning.md
+      - Tail-Likelihood Reinforcement Learning: ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning.md
+      - Taylor Representations for Model-Free RL in Networked MDPs: ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps.md
+      - 'Three Steps at a Time: Learning Representations from Action Sequences in Contrastive RL': ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast.md
+      - Tropical Reinforcement Learning: ICLR2027/reinforcement_learning/tropical_reinforcement_learning.md
+      - Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning: ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning.md
+      - Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits: ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch.md
+      - 'When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR': ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr.md
+    - 🎁 推荐系统 (1):
+      - 🎁 推荐系统: ICLR2027/recommender/index.md
+      - 'UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents': ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age.md
+  - 基础与理论 (181):
+    - 🔄 自监督/表示学习 (7):
+      - 🔄 自监督/表示学习: ICLR2027/self_supervised/index.md
+      - 'From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows': ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows.md
+      - Global Average Precision for Representation Learning: ICLR2027/self_supervised/global_average_precision_for_representation_learning.md
+      - 'Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection': ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection.md
+      - Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data: ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long.md
+      - 'SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations': ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati.md
+      - Scalable Patch-Level Self-Supervised Learning: ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning.md
+      - World Modeling Through Spectral Alignment: ICLR2027/self_supervised/world_modeling_through_spectral_alignment.md
+    - 📐 优化/理论 (61):
+      - 📐 优化/理论: ICLR2027/optimization/index.md
+      - A Banach-Space Theory of Markovian Halpern Iteration for Non-Expansive Maps: ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps.md
+      - A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization: ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o.md
+      - Acceleration and its Limits in Gaussian Variational Inference: ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference.md
+      - Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning: ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin.md
+      - Agentic Bayesian Optimization through Surrogate-Augmented Autoresearch: ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch.md
+      - 'AHEAD: Adaptive Neural Acceleration for Large-Scale Linear Programming': ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming.md
+      - AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games: ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games.md
+      - 'Bandit Submodular Maximization under Matroid Constraints: Learning Compressed Exchange Policy': ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc.md
+      - 'BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks': ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll.md
+      - Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult: ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization.md
+      - 'Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent': ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen.md
+      - Characterizing the Separability Gap in Prior-Data Fitted Networks: ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks.md
+      - Constant Regret in Finite Games via Higher-Order Optimism: ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism.md
+      - Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining: ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra.md
+      - 'DCEmbed: Scalable Optimization over Neural Surrogates': ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates.md
+      - 'Diffusion Removes Langevin''s Conditioning Dependence: A Sharp Gaussian Analysis': ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis.md
+      - 'Dion3: Full-Stack Orthogonal Updates': ICLR2027/optimization/dion3_full-stack_orthogonal_updates.md
+      - 'e-means: Outperforming k-means (in one-tenth the epochs)': ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs.md
+      - Efficient Long-Horizon Learning for Learned Optimization: ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization.md
+      - 'ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation': ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat.md
+      - Equivariance Breaks the Learning Rate: ICLR2027/optimization/equivariance_breaks_the_learning_rate.md
+      - 'ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training': ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training.md
+      - 'From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences': ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence.md
+      - Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence: ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v.md
+      - 'HapBO: Harnessed α–π Bayesian Optimization via Expert Natural Language Priors': ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors.md
+      - Interacting Particle Guidance for Sampling Reward-tilted Generative Priors: ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors.md
+      - 'LatentFlow: A General Framework for Conditioning Stochastic Processes': ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes.md
+      - 'Learn Feasibility Once, Optimize All Objectives: Derivative-Free Diffusion Models for Chance-Constrained Programming': ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_.md
+      - 'Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning': ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t.md
+      - Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets: ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets.md
+      - Mapping the Emergence of Regularization-Driven Dynamics in Grokking: ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking.md
+      - Mapping the Solution-Set Structure of Grokking on Latin Squares: ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares.md
+      - Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation: ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation.md
+      - Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning: ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning.md
+      - Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs: ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms.md
+      - 'Muon is Not That Special: Random or Inverted Spectra Work Just as Well': ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well.md
+      - 'Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization': ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md
+      - On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives: ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_.md
+      - On the Stability and Convergence of Flow Map Training: ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training.md
+      - Online Automated Algorithm Design with Large Language Models: ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models.md
+      - Optimality in Decentralized Optimization under Bandwidth Constraints: ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints.md
+      - 'Performative Privacy: When Differential Privacy Maximizes Utility': ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility.md
+      - 'PLADOS: A Parameter-free Landing Algorithm for Decentralized Optimization on the Stiefel Manifold': ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_.md
+      - Predictive Dual Smoothing for Column Generation: ICLR2027/optimization/predictive_dual_smoothing_for_column_generation.md
+      - Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models: ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec.md
+      - Recognizing Signomial Convexity is Hard: ICLR2027/optimization/recognizing_signomial_convexity_is_hard.md
+      - Riemannian Newton Methods with Statistical Inference: ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference.md
+      - 'Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization': ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz.md
+      - Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design: ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri.md
+      - 'Spectra: Exact Component Transport for Test-Time Prior Adaptation in Simulation-Based Inference': ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b.md
+      - Steering Diffusion Models to Rare Events with Sequential Monte Carlo: ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo.md
+      - Stochastic Non-Smooth Convex Optimization with Unbounded Gradients: ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients.md
+      - 'TACIT: Optimization Models that Learn from Their Mistakes': ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes.md
+      - 'TestBED: An Open-Source Toolkit for Bayesian Experimental Design': ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design.md
+      - 'The Road Taken: The Role of Optimizers at the Edge of Stability': ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability.md
+      - 'To Use or not to Use Muon: How Simplicity Bias in Optimizers Matters': ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters.md
+      - Transformers Can Implement Preconditioned Richardson Iteration for In-Context Gaussian Kernel Regression: ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga.md
+      - Traversing the solution space of neural networks with Hessian Null Space Continuation: ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu.md
+      - Vertical Sliced Wasserstein Distances for Meta-Measures: ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures.md
+      - 'Weight Decay and Neuron Condensation: A Three-Stage Analysis of Two-Layer ReLU Networks': ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne.md
+      - Whitening Improves Robustness to Spurious Correlations in Linear Probes: ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes.md
+    - 📐 学习理论 (33):
+      - 📐 学习理论: ICLR2027/learning_theory/index.md
+      - Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity: ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi.md
+      - 'Bandits with Multiple Optimal Arms: Minimax Regret and Non-Adaptivity': ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity.md
+      - 'Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory': ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory.md
+      - Benign Overfitting Does Not Occur in Diffusion Models: ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models.md
+      - 'Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference': ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference.md
+      - 'Classification with Abstention under Class-Conditional Error Constraints: Minimax Rate and Algorithm': ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax.md
+      - Compositional Generalization in Autoregressive Models via Logit Composition: ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition.md
+      - Computing Equilibria in Games with Stochastic Action Sets: ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets.md
+      - Consistent Learning-to-Defer with Expert-Conditional Advice: ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice.md
+      - '"Deep lifts": Neural networks can generalize even with the dumbest optimizer': ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer.md
+      - Defensive Boosting for Online Probabilistic Forecasting: ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting.md
+      - Dirichlet Follow-the-Leader Closes the Gap in Simultaneous Multiclass U-Calibration: ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat.md
+      - Factorized AdaBoost.MH Achieves the Same Convergence Rate as AdaBoost.MH: ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh.md
+      - How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks: ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network.md
+      - Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention: ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at.md
+      - Intelligence from Learnable Novelty: ICLR2027/learning_theory/intelligence_from_learnable_novelty.md
+      - Learnability and Competition in High-Dimensional Multi-Component ICA: ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica.md
+      - Limitations on Autoregressive Token Generation via Sequential Sampling: ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling.md
+      - 'Martingalized U-statistics-based sequential inference: a blessing of degeneracy': ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy.md
+      - Mistake-Bounded Language Generation: ICLR2027/learning_theory/mistake-bounded_language_generation.md
+      - 'Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification': ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst.md
+      - Optimal VC Dimension of Contrastive Learning With Margin: ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin.md
+      - Parallelism, critical windows, and separations among diffusion language models: ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models.md
+      - Provable Compositional Reasoning via Curriculum Learning: ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning.md
+      - 'Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones': ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin.md
+      - Split Conformal Interval Length under Huber Contamination: ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination.md
+      - Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections: ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in.md
+      - Tree Search With Distributional Predictions: ICLR2027/learning_theory/tree_search_with_distributional_predictions.md
+      - Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size: ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio.md
+      - Universal interpolation for deep residual self-attention networks: ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks.md
+      - Universal Online Convex Optimization With Delayed Feedback: ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback.md
+      - Weighting Schedules Govern What and When Score-Based Generative Models Learn from Multimodal Data: ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro.md
+      - When do data mixtures improve scaling laws? Insights from high-dimensional regression.: ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres.md
+    - 🔗 因果推理 (6):
+      - 🔗 因果推理: ICLR2027/causal_inference/index.md
+      - 'CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists': ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien.md
+      - 'CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery': ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery.md
+      - Counterfactual Predictions in Scientific Emulators Without Controlled Experiments: ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment.md
+      - Discrete Score Matching Enables Causal Discovery from Count Data: ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data.md
+      - 'From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification': ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i.md
+      - Hessian Rank Constraint for Learning Structure of Nonlinear Latent Variable Models: ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode.md
+    - 🔬 可解释性 (30):
+      - 🔬 可解释性: ICLR2027/interpretability/index.md
+      - A Theory of Platonic Representations in Language Models: ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models.md
+      - 'Beliefs in feedback: Factored representations of interacting agents in transformers': ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme.md
+      - Bilinear autoencoders find interpretable manifolds: ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds.md
+      - 'CANS: Capability-Preserving Neuron Steering for Large Language Models': ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models.md
+      - Causal and Interpretable Structures in LLM Compositional Tasks: ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks.md
+      - Cognitive Expert Language Models Better Align with the Corresponding Brain Systems: ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste.md
+      - 'D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders': ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md
+      - 'dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale': ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_.md
+      - Disentangling Latent Embeddings with Sparse Linear Concept Cones (SLiCC): ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc.md
+      - Efficiency and robustness partition the solution space for memory in recurrent networks: ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n.md
+      - 'Emergent World Models in Grid Walkers: An Exactly Solvable Case Study': ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study.md
+      - 'From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models': ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan.md
+      - How Depth Growth and Looping Shape In-Context Learning in Language Models: ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models.md
+      - Interaction-Aware Influence Functions for Group Attribution: ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution.md
+      - Language Model Activations Inhabit Privileged Error-Correcting Basins: ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins.md
+      - Language models recognize dropout and Gaussian noise applied to their activations: ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation.md
+      - LLM Priors and the Direction of Ignorance: ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance.md
+      - 'Matryoshka attribution: Learning to attribute language model outputs to representations and weights': ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent.md
+      - Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks: ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks.md
+      - 'Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression': ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression.md
+      - Principled Nonlinear Concept Erasure and Steering: ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering.md
+      - 'ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams': ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where.md
+      - Steering Language Model Goals with Value Transplant: ICLR2027/interpretability/steering_language_model_goals_with_value_transplant.md
+      - 'STR: Supervised Transcoder Replacement for Reducing Steering Side Effects': ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects.md
+      - 'Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data': ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait.md
+      - 'The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning': ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso.md
+      - Towards interpreting any residual stream direction by scaling activation inversion: ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi.md
+      - Understanding Mamba-3 through Oscillatory Dynamics: ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics.md
+      - 'When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting': ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting.md
+      - 'WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing': ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing.md
+    - 📦 模型压缩 (23):
+      - 📦 模型压缩: ICLR2027/model_compression/index.md
+      - 'Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models': ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres.md
+      - 'Disaggregated Quantization: Specializing LLM Prefill and Decode': ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode.md
+      - Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores: ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el.md
+      - Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?: ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod.md
+      - Does the VGGT Family Need All Its Layers?: ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers.md
+      - 'From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation': ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio.md
+      - ? 'Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework
+          for Deconstructing Learned Representations in Deep Networks'
+        : ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco.md
+      - 'JARQ: Joint Alternating Refinement for Quantization': ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization.md
+      - 'LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization': ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization.md
+      - 'LinQuant: Functional Invariances for Low-Precision Linear Recurrences': ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences.md
+      - 'LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking': ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking.md
+      - 'MatGPTQ: Efficient and Accurate Inference over Nested Quantized Models': ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models.md
+      - 'Not How Many, But Which: Parameter Placement in Low-Rank Adaptation': ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation.md
+      - On State Reduction in Linear Attention: ICLR2027/model_compression/on_state_reduction_in_linear_attention.md
+      - Parameter-Efficient Temporal Domain Generalization: ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization.md
+      - 'ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery': ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery.md
+      - 'Routing the Lottery: Adaptive Subnetworks for Heterogeneous Data': ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data.md
+      - 'SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability': ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability.md
+      - 'SparseSAM: Structured Sparsification of Activations in Segment Anything Models': ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models.md
+      - Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization: ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q.md
+      - 'UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation': ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation.md
+      - 'WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-Factored Hessians': ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w.md
+      - 'XOR-Trellis: Ultra-Low-Complexity Dequantization and Curvature-Aware Hadamard-Free LLM Quantization': ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre.md
+    - 🕸️ 图学习 (8):
+      - 🕸️ 图学习: ICLR2027/graph_learning/index.md
+      - Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture: ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture.md
+      - Constant-Factor Local Approximation for Bipartite Densest Subgraph: ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph.md
+      - Graph Hierarchical Recurrence for Long-Range Generalization: ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization.md
+      - 'GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning': ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin.md
+      - 'Multi-Attractor GNNs: Set-Valued Expressivity Beyond Unique Equilibria': ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria.md
+      - Path Laplacian Encodings for Directed Graphs: ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs.md
+      - 'Trajectory Matching: Discrete Flow Matching with Structured Actions': ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions.md
+      - 'When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models': ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models.md
+    - 📈 时间序列 (13):
+      - 📈 时间序列: ICLR2027/time_series/index.md
+      - 'CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting': ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore.md
+      - Deep Time-series Forecasting Needs Kernelized Moment Balancing: ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing.md
+      - Extending SSMs with the Exponentially Weighted Signature: ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature.md
+      - 'Gaussian Flow Dynamics: Simulation-Free Neural SDE Learning Beyond One-Time Marginals': ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi.md
+      - 'Language Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series': ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t.md
+      - Learning Collective Dynamics with Differentiable Gaussian Representations: ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations.md
+      - Learning Continuous Patient Trajectories from Electronic Health Records: ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records.md
+      - 'MUSE: Dependency-Aware Adaptation of a Frozen Vision Backbone for Multivariate Time Series Forecasting': ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti.md
+      - On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models: ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod.md
+      - 'SPECTOR: Spectral Tree Operator Realization for Time-Series Priors': ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors.md
+      - 'TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting': ICLR2027/time_series/timevista_exploring_and_exploiting_vision-language_models_as_judges_for_time_ser.md
+      - 'TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models': ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode.md
+      - 'WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting': ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting.md
+  - 科学与跨学科 (45):
+    - 🏥 医学图像 (4):
+      - 🏥 医学图像: ICLR2027/medical_imaging/index.md
+      - A Common Measure of Communication for Speech Brain-Computer Interfaces: ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces.md
+      - 'LD-RSVIS: A Large-Scale and Diverse Benchmark for Referring Surgical Video Instrument Segmentation': ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru.md
+      - 'SCOPE-4D: Endoscopic 4D Geometry Foundation Models': ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models.md
+      - 'Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation': ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta.md
+    - 🧬 计算生物 (18):
+      - 🧬 计算生物: ICLR2027/computational_biology/index.md
+      - 'BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings': ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i.md
+      - 'CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction': ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper.md
+      - Co-folding with a Soup of Representations: ICLR2027/computational_biology/co-folding_with_a_soup_of_representations.md
+      - Continuous Variational Synthesis: ICLR2027/computational_biology/continuous_variational_synthesis.md
+      - 'CRNDiff: Count-Native Diffusion Framework via Chemical Reaction Networks': ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks.md
+      - Designing Protein Structures from Natural Language: ICLR2027/computational_biology/designing_protein_structures_from_natural_language.md
+      - 'Evolutionary One-Step Generators: Fast and Diverse Sampling for Discrete Design': ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design.md
+      - Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity: ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity.md
+      - 'Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference': ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_.md
+      - 'GEMS: MOLECULAR STRUCTURE ELUCIDATION AS LEARNED SEARCH OVER ISOMER GRAPHS': ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs.md
+      - 'KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots': ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d.md
+      - Neural Petri flows for chemical reactions: ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions.md
+      - 'RAGenome: Scaling Retrieval-Based Genomic Language Models to Long Contexts': ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts.md
+      - Scalable Diffusion SBI for Compositional Inference under Simulator Misspecification: ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat.md
+      - 'SIGMA: Semantic Identifier Grouping for Molecular Autoregression': ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression.md
+      - 'SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems': ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems.md
+      - 'TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome': ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome.md
+      - When Do Biological Reasoning Models Use Their Biological Inputs?: ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs.md
+    - ⚛️ 物理/科学计算 (18):
+      - ⚛️ 物理/科学计算: ICLR2027/physics/index.md
+      - Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems: ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem.md
+      - Continuous-Time Trajectory Generation from Discrete Observations with Stochasticity: ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic.md
+      - Debiased Neural Operators: ICLR2027/physics/debiased_neural_operators.md
+      - 'Differentiate the Solver, Not the Equation: Reverse-Sweep Adjoints for Block Implicit Simulation': ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli.md
+      - 'Generative Forecasting from Coarse Observations: Does Cascading Help?': ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help.md
+      - Grand Canonical Generators: ICLR2027/physics/grand_canonical_generators.md
+      - Identifiability Guarantees for Drivers and Dynamics of Delayed Physical Systems: ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems.md
+      - 'Langevin Flow Maps: Efficient Molecular Dynamics and Transition Path Sampling': ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling.md
+      - 'Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space': ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi.md
+      - 'LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs': ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips.md
+      - 'OPINE: Orthogonal Projection in Invertible Nonlinear Embeddings for Turbulent Flows': ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo.md
+      - 'OxiGen: Oxidation-State-Aware Crystal Generation': ICLR2027/physics/oxigen_oxidation-state-aware_crystal_generation.md
+      - Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction: ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict.md
+      - Scaling Density Functional Theory with Gaussian Splatting: ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting.md
+      - 'SPLICE: Sparse Physics Library Identification and Compositional Expansion': ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion.md
+      - 'Test-Time Forecasting: Recurrent Depth Enables In-Context Dynamics Prediction': ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction.md
+      - 'VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective': ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object.md
+      - 'Walking the Score Manifold: Continuous-time Generative Dynamics on Learned Data Manifolds': ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m.md
+    - 🧮 科学计算 (2):
+      - 🧮 科学计算: ICLR2027/scientific_computing/index.md
+      - 'Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression': ICLR2027/scientific_computing/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression.md
+      - 'SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception': ICLR2027/scientific_computing/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception.md
+    - 🌍 地球科学 (3):
+      - 🌍 地球科学: ICLR2027/earth_science/index.md
+      - 'RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling': ICLR2027/earth_science/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling.md
+      - 'SPBench: A Multi-Task Evaluation Benchmark for Exploration Seismic Processing': ICLR2027/earth_science/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing.md
+      - Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting: ICLR2027/earth_science/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona.md
+  - 其他 (3):
+    - 📂 其他 (3):
+      - 📂 其他: ICLR2027/others/index.md
+      - 'Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation': ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation.md
+      - Reasoning with Neural Cellular Automata: ICLR2027/others/reasoning_with_neural_cellular_automata.md
+      - 'Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping': ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto.md
 - 🤖 AAAI2027:
   - AAAI2027: AAAI2027/index.md
   - LLM (41):
