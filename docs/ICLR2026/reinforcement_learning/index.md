@@ -14,66 +14,66 @@ tags:
   - "对抗鲁棒"
   - "扩散模型"
 item_list:
-  - u: "3d-aware_disentangled_representation_for_compositional_reinforcement_learning/"
-    t: "3D-aware Disentangled Representation for Compositional Reinforcement Learning"
-  - u: "a2search_ambiguity-aware_question_answering_with_reinforcement_learning/"
-    t: "A$^2$Search: Ambiguity-Aware Question Answering with Reinforcement Learning"
-  - u: "a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/"
-    t: "A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization"
-  - u: "a_reward-free_viewpoint_on_multi-objective_reinforcement_learning/"
-    t: "A Reward-Free Viewpoint on Multi-Objective Reinforcement Learning"
-  - u: "a_unifying_view_of_coverage_in_linear_off-policy_evaluation/"
-    t: "A Unifying View of Coverage in Linear Off-Policy Evaluation"
-  - u: "abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/"
-    t: "AbstRaL: Augmenting LLMs' Reasoning by Reinforcing Abstract Thinking"
-  - u: "accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/"
-    t: "Accelerated Learning with Linear Temporal Logic using Differentiable Simulation"
-  - u: "accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/"
-    t: "Accelerating Diffusion Planners in Offline RL via Reward-Aware Consistency Trajectory Distillation"
-  - u: "ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/"
-    t: "Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making"
-  - u: "adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/"
-    t: "Adaptive Scaling of Policy Constraints for Offline Reinforcement Learning"
-  - u: "adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/"
-    t: "ADM-v2: Pursuing Full-Horizon Roll-out in Dynamics Models for Offline Policy Learning and Evaluation"
-  - u: "all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/"
-    t: "All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning"
-  - u: "alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/"
-    t: "AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration"
-  - u: "amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/"
-    t: "AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification"
-  - u: "analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/"
-    t: "Analysis of Approximate Linear Programming Solution to Markov Decision Problem with Log Barrier Function"
-  - u: "apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/"
-    t: "APC-RL: Exceeding Data-Driven Behavior Priors with Adaptive Policy Composition"
-  - u: "arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/"
-    t: "ARM-FM: Automated Reward Machines via Foundation Models for Compositional Reinforcement Learning"
-  - u: "asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/"
-    t: "Asynchronous Policy Gradient Aggregation for Efficient Distributed Reinforcement Learning"
-  - u: "automating_the_refinement_of_reinforcement_learning_specifications/"
-    t: "Automating the Refinement of Reinforcement Learning Specifications"
-  - u: "autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/"
-    t: "AutoQD: Automatic Discovery of Diverse Behaviors with Quality-Diversity Optimization"
-  - u: "autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/"
-    t: "AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints"
-  - u: "awm_accurate_weight-matrix_fingerprint_for_large_language_models/"
-    t: "AWM: Accurate Weight-Matrix Fingerprint for Large Language Models"
-  - u: "balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/"
-    t: "Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards"
-  - u: "bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/"
-    t: "BAPO: Stabilizing Off-Policy Reinforcement Learning for LLMs via Balanced Policy Optimization with Adaptive Clipping"
-  - u: "bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/"
-    t: "BA-MCTS: Bayes Adaptive Monte Carlo Tree Search for Offline Model-based RL"
-  - u: "bayesian_ensemble_for_sequential_decision-making/"
-    t: "Bayesian Ensemble for Sequential Decision-Making"
-  - u: "bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/"
-    t: "Bayesian Robust Cooperative Multi-Agent Reinforcement Learning Against Unknown Adversaries"
-  - u: "belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/"
-    t: "Belief-Based Offline Reinforcement Learning for Delay-Robust Policy Optimization"
-  - u: "benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/"
-    t: "Benefits and Pitfalls of Reinforcement Learning for Language Model Planning: A Theoretical Perspective"
-  - u: "beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/"
-    t: "Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty"
+  - u: "loongrl_rl_for_reasoning_long_contexts/"
+    t: "LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts"
+  - u: "reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/"
+    t: "Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment"
+  - u: "troll_trust_regions_improve_reinforcement_learning_for_large_language_models/"
+    t: "TROLL: Trust Regions improve Reinforcement Learning for Large Language Models"
+  - u: "longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning/"
+    t: "LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning"
+  - u: "optimistic_task_inference_behavior_models/"
+    t: "Optimistic Task Inference for Behavior Foundation Models"
+  - u: "p-genrm_personalized_generative_reward_model_with_test-time_user-based_scaling/"
+    t: "P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling"
+  - u: "enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/"
+    t: "Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search"
+  - u: "exploratory_diffusion_model_for_unsupervised_reinforcement_learning/"
+    t: "Exploratory Diffusion Model for Unsupervised Reinforcement Learning"
+  - u: "mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/"
+    t: "Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning"
+  - u: "mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/"
+    t: "Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation"
+  - u: "td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/"
+    t: "TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning"
+  - u: "the_art_of_scaling_reinforcement_learning_compute_for_llms/"
+    t: "The Art of Scaling Reinforcement Learning Compute for LLMs"
+  - u: "rm-r1_reward_modeling_as_reasoning/"
+    t: "RM-R1: Reward Modeling as Reasoning"
+  - u: "on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/"
+    t: "On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification"
+  - u: "learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/"
+    t: "Learn to Reason Efficiently with Adaptive Length-based Reward Shaping"
+  - u: "spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/"
+    t: "SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning"
+  - u: "cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/"
+    t: "CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning"
+  - u: "exgrpo_learning_to_reason_from_experience/"
+    t: "ExGRPO: Learning to Reason from Experience"
+  - u: "spotlight_on_token_perception_for_multimodal_reinforcement_learning/"
+    t: "Spotlight on Token Perception for Multimodal Reinforcement Learning"
+  - u: "ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/"
+    t: "UME-R1: Exploring Reasoning-Driven Generative Multimodal Embeddings"
+  - u: "information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/"
+    t: "Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents"
+  - u: "how_far_can_unsupervised_rlvr_scale_llm_training/"
+    t: "How Far Can Unsupervised RLVR Scale LLM Training?"
+  - u: "spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/"
+    t: "SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models"
+  - u: "rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/"
+    t: "RewardMap: Tackling Sparse Rewards in Fine-grained Visual Reasoning via Multi-Stage Reinforcement Learning"
+  - u: "exploration_vs_exploitation_rethinking_rlvr_through_clipping_entropy_and_spuriou/"
+    t: "Exploration vs Exploitation: Rethinking RLVR through Clipping, Entropy, and Spurious Reward"
+  - u: "rlp_reinforcement_as_a_pretraining_objective/"
+    t: "RLP: Reinforcement as a Pretraining Objective"
+  - u: "xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/"
+    t: "XQC: Well-Conditioned Optimization Accelerates Deep Reinforcement Learning"
+  - u: "breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/"
+    t: "Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?"
+  - u: "verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/"
+    t: "VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models"
+  - u: "longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/"
+    t: "LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards"
 item_total: 400
 ---
 
@@ -86,13 +86,517 @@ item_total: 400
 
 🔥 **高频主题：** 强化学习 ×150 · 推理 ×38 · LLM ×32 · Agent ×30 · 对抗鲁棒 ×29
 
+**[LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts](loongrl_rl_for_reasoning_long_contexts.md)**
+
+:   提出 LoongRL，通过构建 KeyChain 合成数据进行强化学习训练，使 LLM 涌现出 plan–retrieve–reason–recheck 的长上下文推理模式，仅在 16K 上下文上训练即可泛化到 128K，14B 模型达到 74.2 分接近 o3-mini (74.5) 和 DeepSeek-R1 (74.9)。
+
+**[Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment](reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu.md)**
+
+:   通过系统实验揭示了 RL 训练的推理型 IQA 模型泛化能力的本质机制——推理过程本质上是将冗余的视觉表示转换为紧凑的跨域对齐文本表示——并基于此提出 RALI 算法，通过对比学习直接对齐图像与这些文本表示，以不到 5% 的参数和推理时间达到了可比的泛化性能。
+
+**[TROLL: Trust Regions improve Reinforcement Learning for Large Language Models](troll_trust_regions_improve_reinforcement_learning_for_large_language_models.md)**
+
+:   本文提出 TROLL（Trust Region Optimization for Large Language models），用可微分的离散信任域投影替代PPO中的裁剪（clipping）机制，实现了基于原则性KL约束的token级策略更新，在数学推理和代码生成任务上一致性地优于PPO裁剪方法。
+
+**[LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning](longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning.md)**
+
+:   提出 LongWriter-Zero：从基础模型出发，不依赖任何标注或合成数据，仅通过 GRPO 强化学习 + 三维度复合奖励模型（长度 / 质量 / 格式），涌现出超长高质量文本生成能力，在 WritingBench 上以 32B 参数量超越 DeepSeek-R1 和 Qwen3-235B 等 100B+ 模型。
+
+**[Optimistic Task Inference for Behavior Foundation Models](optimistic_task_inference_behavior_models.md)**
+
+:   提出 OpTI-BFM——在 Behavior Foundation Model 测试时，不需要完整奖励函数或标注数据集，而是通过与环境交互仅 5 个 episode 即可推断任务并恢复 Oracle 性能，核心是利用 successor features 的线性结构将任务推断归约为线性 bandit 问题并用 UCB 策略乐观探索，提供正式的 regret bound。
+
+**[P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling](p-genrm_personalized_generative_reward_model_with_test-time_user-based_scaling.md)**
+
+:   提出 P-GenRM，首个个性化生成式奖励模型：通过三阶段训练（PSI 监督微调构建结构化评价链→CRE 强化学习增强缺失偏好下的推理→难负例课程学习提升鲁棒性）将混合偏好信号转化为场景自适应的用户画像与评分标准，再引入双粒度测试时 scaling（个体级多次采样聚合 + 原型级协同过滤借用相似用户偏好），在 PersonalRewardBench 上超越前 SOTA 2.31%、测试时 scaling 额外提升 3%，且能泛化到未见用户。
+
+**[Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search](enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear.md)**
+
+:   本文提出 AIGB-Pearl，给"生成式自动出价"（AIGB）配上一个轨迹评估器作为离线 reward 信号，并用一套有理论保证的 **KL-Lipschitz 约束 score-maximization** 让生成规划器安全地探索离线数据集之外的高质量轨迹，从而突破纯模仿学习的性能天花板。
+
+**[Exploratory Diffusion Model for Unsupervised Reinforcement Learning](exploratory_diffusion_model_for_unsupervised_reinforcement_learning.md)**
+
+:   ExDM 首次把扩散模型引入无监督强化学习，用扩散模型拟合 replay buffer 中异质的状态分布，并以"拟合得不好的区域"作为 score-based 内在奖励驱动探索，同时给扩散策略设计了带收敛保证的高效在线微调算法。
+
+**[Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning](mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen.md)**
+
+:   SparseRL 把预训练代码大模型当作随机策略、把编译器+执行器当作环境，用 PPO + 分层奖励（编译/正确/执行效率）端到端学习为每个动态输入稀疏矩阵生成高性能 SpMV/SpMM CUDA 代码，编译率提升约 20%、生成代码平均快 30%。
+
+**[Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation](mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene.md)**
+
+:   把"平均速度场"引入 RL 策略，用一步采样就能从高斯噪声直接生成多模态最优动作，再用一个瞬时速度约束（IVC）补上缺失的边界条件保证学习精度，从而在保留 flow 策略表达力的同时把训练/推理速度拉满。
+
+**[TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning](td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning.md)**
+
+:   TD-JEPA 把 JEPA 式 latent prediction 从“一步预测辅助损失”改造成“多策略、多步、TD 训练的核心目标”，在无奖励离线数据上同时学习状态编码器、任务编码器、successor-feature 预测器和潜在策略，从而在测试时只用少量奖励样本就能零样本选择对应策略。
+
+**[The Art of Scaling Reinforcement Learning Compute for LLMs](the_art_of_scaling_reinforcement_learning_compute_for_llms.md)**
+
+:   本文用一条 sigmoid 形状的「算力—性能」标度律把 LLM 的 RL 训练拆成「性能天花板 $A$」和「计算效率 $B$」两个可拟合参数，在 40 万 GPU-hours 的系统消融基础上挑出一套稳健配方 SCALERL，并用小算力曲线外推、在单次 10 万 GPU-hours 的训练里准确预测了最终验证性能，把 RL 训练带向了预训练那样的可预测性。
+
+**[RM-R1: Reward Modeling as Reasoning](rm-r1_reward_modeling_as_reasoning.md)**
+
+:   将奖励建模重新定义为推理任务，提出RM-R1系列推理奖励模型（ReasRM），通过推理蒸馏+RL训练以及Chain-of-Rubrics（CoR）机制，在三大奖励模型基准上平均超越70B和GPT-4o模型达4.9%。
+
+**[On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification](on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re.md)**
+
+:   从RL策略梯度视角数学证明SFT梯度隐式编码了逆概率加权(1/π_θ)的病态奖励结构→低概率token梯度过大导致泛化受限，提出DFT(Dynamic Fine-Tuning)仅需一行代码修改(CE loss乘token概率：$-p\log p$)消除逆概率加权→在数学推理/代码生成/多模态任务上大幅超越SFT，离线RL设定下甚至超越GRPO/PPO。
+
+**[Learn to Reason Efficiently with Adaptive Length-based Reward Shaping](learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping.md)**
+
+:   本文把各种"压缩长推理链"的 RL 方法统一进一个"长度奖励塑形"框架，并基于该视角提出阶跃式奖励 LASER 及其动态、难度感知版本 LASER-D，在 1.5B–32B 五个推理模型上同时提升准确率与 token 效率（AIME24 上 +5.3 准确率、-64% token）。
+
+**[SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-.md)**
+
+:   提出 SPIRAL 框架，让 LLM 在多轮零和游戏中进行自我博弈训练，通过角色条件优势估计（RAE）稳定训练，在无领域特定数据的情况下将推理能力提升最高 10%，并发现不同游戏发展出互补的认知能力。
+
+**[CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning](cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning.md)**
+
+:   提出 CUDA-L1，一个基于对比强化学习（Contrastive RL）的三阶段流水线框架，将初始 CUDA 能力较弱的 LLM 训练为高效的 CUDA 优化器，在 KernelBench 的 250 个 CUDA 内核上实现平均 3.12× 加速，峰值达 120×，并可跨 GPU 架构迁移。
+
+**[ExGRPO: Learning to Reason from Experience](exgrpo_learning_to_reason_from_experience.md)**
+
+:   首次系统研究什么样的推理经验对RLVR最有价值，发现中等难度问题+低熵轨迹最有效，据此提出ExGRPO框架进行经验管理和混合策略优化，在数学推理上平均+3.5分，通用推理+7.6分。
+
+**[Spotlight on Token Perception for Multimodal Reinforcement Learning](spotlight_on_token_perception_for_multimodal_reinforcement_learning.md)**
+
+:   提出 VPPO（Visually-Perceptive Policy Optimization），通过量化每个 token 的视觉依赖度，在轨迹级和 token 级两个层次对学习信号进行精细化调控，显著提升大视觉语言模型的多模态推理能力。
+
+**[UME-R1: Exploring Reasoning-Driven Generative Multimodal Embeddings](ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings.md)**
+
+:   提出 UME-R1，首次探索推理驱动的生成式多模态嵌入范式，通过两阶段训练（冷启动SFT + 强化学习）让嵌入模型先推理再生成表示，在 MMEB-V2 基准的 78 个任务上显著超越传统判别式嵌入模型。
+
+**[Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents](information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m.md)**
+
+:   IGPO 把每一轮 agent-环境交互看作"逐步逼近真值"的过程，用模型自身对 ground-truth 的置信度增量当作轮级稠密奖励，无需外部奖励模型或蒙特卡洛估计，就缓解了多轮 RL 里 outcome 奖励稀疏导致的优势塌缩问题。
+
+**[How Far Can Unsupervised RLVR Scale LLM Training?](how_far_can_unsupervised_rlvr_scale_llm_training.md)**
+
+:   对无监督可验证奖励强化学习（URLVR）进行全面分析，揭示所有内在奖励方法本质上都是在"锐化"模型初始分布，导致先升后降的不可避免崩溃模式；提出Model Collapse Step作为模型先验指标，并指出外部奖励方法是突破可扩展性瓶颈的方向。
+
+**[SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models](spell_self-play_reinforcement_learning_for_evolving_long-context_language_models.md)**
+
+:   提出 SPELL 框架，让一个 LLM 同时扮演出题者、答题者和验证者三个角色进行自我博弈强化学习，无需人类标注即可持续提升长文本推理能力，在 6 个长上下文基准上一致提升性能。
+
+**[RewardMap: Tackling Sparse Rewards in Fine-grained Visual Reasoning via Multi-Stage Reinforcement Learning](rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta.md)**
+
+:   提出RewardMap框架，通过难度感知的细节奖励设计和从简单感知到复杂推理的多阶段RL课程学习策略，克服细粒度视觉推理中的稀疏奖励问题。
+
+**[Exploration vs Exploitation: Rethinking RLVR through Clipping, Entropy, and Spurious Reward](exploration_vs_exploitation_rethinking_rlvr_through_clipping_entropy_and_spuriou.md)**
+
+:   通过理论推导和跨模型实验，证明 RLVR 中裁剪偏差提供的学习信号可忽略不计（≤1/17），真正起作用的是裁剪对策略熵的隐式压缩效应，并提出奖励误标模型解释为何随机奖励能让强模型获益。
+
+**[RLP: Reinforcement as a Pretraining Objective](rlp_reinforcement_as_a_pretraining_objective.md)**
+
+:   提出RLP（Reinforcement Learning Pretraining），一种信息增益驱动的RL预训练目标，通过奖励能提升下一token预测概率的思维链（CoT），将RL从后训练阶段前移到预训练阶段，实现无验证器的密集奖励信号。
+
+**[XQC: Well-Conditioned Optimization Accelerates Deep Reinforcement Learning](xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning.md)**
+
+:   XQC 不靠堆大模型/复杂架构，而是从 critic 损失景观的"条件数"出发，证明 BatchNorm + 权重归一化 + 交叉熵分布式损失这一组合能把 Hessian 条件数压低几个数量级、把梯度范数天然封顶，从而在 70 个连续控制任务上用 ~4.5× 更少参数达到 SOTA 样本效率。
+
+**[Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?](breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain.md)**
+
+:   通过观察性研究（18 个开源 RPT 模型）和干预性研究（单域 GRPO 训练），系统揭示了强化后训练（RPT/RLVR）的泛化局限：RPT 在训练域内提升显著，但跨域泛化不一致——结构化域（数学↔代码）可互相迁移，但无法泛化到非结构化域（法律/金融/医疗），且这一结论跨算法、模型规模和训练步数保持一致。
+
+**[VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models](verifybench_benchmarking_reference-based_reward_systems_for_large_language_model.md)**
+
+:   针对大型推理模型（LRM）训练中广泛使用的基于参考答案的奖励系统，构建了 VerifyBench 和 VerifyBench-Hard 两个评测基准，通过严格的人工标注评估各类验证系统的准确性，发现即使最强模型在困难样本上也仅达约 88% 准确率，揭示了当前验证系统的显著改进空间。
+
+**[LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards](longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards.md)**
+
+:   提出 LongRLVR，通过在 RLVR 训练中引入可验证的上下文奖励（context reward），解决长上下文场景下仅靠最终答案奖励导致的上下文定位（grounding）梯度消失问题，显著提升 LLM 长上下文推理能力。
+
+**[Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning](shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor.md)**
+
+:   提出 Shop-R1 框架，通过分层奖励机制和难度感知缩放的强化学习方法，显著提升 LLM 模拟真实人类在线购物行为的能力，相比 SFT 基线精确匹配提升超过 65%。
+
+**[Post-training Large Language Models for Diverse High-Quality Responses](post-training_large_language_models_for_diverse_high-quality_responses.md)**
+
+:   提出 DQO（Diversity Quality Optimization），基于行列式点过程（DPP）在语义嵌入空间中定义多样性度量，将其与奖励信号联合优化，使 LLM 后训练同时提升语义多样性和响应质量，可叠加在 GRPO/PPO 之上。
+
+**[Dual Goal Representations](dual_goal_representations.md)**
+
+:   提出"对偶目标表征"（dual goal representation），用"所有状态到目标状态的时间距离集合"来编码目标，理论证明该表征对最优策略恢复是充分的且天然过滤外生噪声，并设计基于非对称内积参数化的实用学习算法，在 OGBench 20 个任务上作为可插拔模块一致提升三种主流离线 GCRL 方法的性能。
+
+**[Learning to Generate Unit Test via Adversarial Reinforcement Learning](learning_to_generate_unit_test_via_adversarial_reinforcement_learning.md)**
+
+:   提出UTRL框架，通过对抗RL迭代训练单元测试生成器和代码生成器——测试生成器学习生成能区分LLM代码与正确代码的判别性测试用例，代码生成器学习通过这些测试——Qwen3-4B训练后超越GPT-4.1的测试生成质量。
+
+**[MergeMix: A Unified Augmentation Paradigm for Visual and Multi-Modal Understanding](mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin.md)**
+
+:   MergeMix 提出了一种基于 token merging 的 mixup 数据增强方法，通过双部软匹配在注意力空间生成混合图像，并将混合比例作为偏好优化中的软边际，在图像分类和多模态大模型两个场景下统一了 SFT 和 RL 训练范式。
+
+**[Learning to Orchestrate Agents in Natural Language with the Conductor](learning_to_orchestrate_agents_in_natural_language_with_the_conductor.md)**
+
+:   用GRPO训练一个7B Qwen2.5模型作为"Conductor"，通过自然语言输出完整的Agent工作流（子任务指令+worker分配+通信拓扑访问列表），协调GPT-5/Claude Sonnet 4/Gemini 2.5 Pro等frontier模型，仅用960题×200迭代训练，在7个推理benchmark上平均77.27%超越所有单模型（GPT-5为74.78%）和多Agent基线。
+
+**[Robust Multi-Objective Controlled Decoding of Large Language Models](robust_multi-objective_controlled_decoding_of_large_language_models.md)**
+
+:   提出RMOD（Robust Multi-Objective Decoding），一种推理时算法，通过求解最小最大博弈的Nash均衡来动态计算最坏情况目标权重，在无需先验权重信息的情况下实现LLM的鲁棒多目标对齐。
+
+**[Value Flows](value_flows.md)**
+
+:   Value Flows 首次将流匹配（flow matching）引入分布式 RL——学习一个向量场使生成的概率密度路径自动满足分布式 Bellman 方程，通过 flow derivative ODE 高效估计回报方差实现置信度加权优先学习，在 OGBench 62 个任务上平均 1.3× 成功率提升，回报分布估计精度比 C51/CODAC 好 3×+。
+
+**[Don't Just Fine-tune the Agent, Tune the Environment](dont_just_fine-tune_the_agent_tune_the_environment.md)**
+
+:   提出 Environment Tuning 训练范式，通过结构化课程、可操作的环境增强反馈和细粒度进度奖励，使 LLM agent 仅用 400 个训练样本即可从零学会复杂的多轮工具使用，同时实现优异的分布外泛化能力。
+
+**[Entropy-Preserving Reinforcement Learning (REPO / ADAPO)](entropy-preserving_reinforcement_learning.md)**
+
+:   本文揭示了策略梯度 RL 算法在 LLM 后训练中系统性导致策略熵坍缩的理论根因（优势函数与对数概率的正相关性），并提出两种互补的解法：REPO（通过修改优势函数去相关）和 ADAPO（自适应非对称裁剪），在交互式工具使用任务上实现 SOTA 性能。
+
+**[General search techniques without common knowledge for imperfect-information games, and application to superhuman Fog of War chess](general_search_techniques_without_common_knowledge_for_imperfect-information_gam.md)**
+
+:   本文提出 Obscuro，通过不枚举共同知识集合的知识受限子博弈搜索、单边 GT-CFR 扩展和策略净化，把实时不完美信息搜索扩展到 Fog of War chess，并首次在该游戏中达到超人水平。
+
+**[Towards Strategic Persuasion with Language Models](towards_strategic_persuasion_with_language_models.md)**
+
+:   本文以贝叶斯说服（Bayesian Persuasion）框架为理论基础，提出了一套系统评估和训练LLM策略性说服能力的方法，发现前沿模型已具备显著的策略性说服能力，且即使是小型LLM也可通过强化学习大幅提升说服效果。
+
+**[Transitive RL: Value Learning via Divide and Conquer](transitive_rl_value_learning_via_divide_and_conquer.md)**
+
+:   本文提出 Transitive Reinforcement Learning（TRL），一种基于分治范式的新型值函数学习算法，利用目标条件RL中固有的三角不等式结构，将值函数更新递归分解为子问题，在长时间跨度任务上实现了优于TD学习和蒙特卡洛方法的性能。
+
+**[BA-MCTS: Bayes Adaptive Monte Carlo Tree Search for Offline Model-based RL](bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea.md)**
+
+:   首次将贝叶斯自适应 MDP（BAMDP）引入离线模型基 RL，提出 Continuous BAMCP 解决连续状态/动作空间的贝叶斯规划，结合悲观奖励惩罚和搜索基策略迭代（"RL + Search"范式），在 D4RL 12 个任务上显著超越 19 个基线（Cohen's $d > 1.8$），并成功应用于核聚变 tokamak 控制。
+
+**[Thinking on the Fly: Test-Time Reasoning Enhancement via Latent Thought Policy Optimization](thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op.md)**
+
+:   本文提出潜在思维策略优化（LTPO），一种无需更新模型参数的测试时推理增强框架，通过将中间潜在"思维"向量视为可优化的动态参数，利用在线策略梯度方法和内在置信度奖励信号来增强冻结LLM的推理能力。
+
+**[Exo-Plore: Exploring Exoskeleton Control Space through Human-Aligned Simulation](exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation.md)**
+
+:   提出 Exo-plore 框架，通过神经力学仿真与深度强化学习相结合，无需真人实验即可优化髋关节外骨骼控制参数，并能推广到病理步态场景。
+
+**[From Narrow to Panoramic Vision: Attention-Guided Cold-Start Reshapes Multimodal Reasoning](from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_.md)**
+
+:   发现多模态 LLM 的推理性能与视觉注意力分数（VAS）高度相关（r=0.96），提出 AVAR 框架通过视觉锚定数据合成、注意力引导训练目标和视觉锚定奖励塑造三个阶段提升 VAS，在 77 个基准上平均提升 7%。
+
+**[Nearly-Optimal Bandit Learning in Stackelberg Games with Side Information](nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information.md)**
+
+:   本文通过将Stackelberg博弈中的领导者效用空间线性化，提出了一种约简到线性上下文赌臂问题的算法，在带侧信息的赌臂反馈设置下将遗憾界从 $\tilde{O}(T^{2/3})$ 改进到近似最优的 $\tilde{O}(T^{1/2})$。
+
+**[Understanding and Improving Hyperbolic Deep Reinforcement Learning](understanding_and_improving_hyperbolic_deep_reinforcement_learning.md)**
+
+:   通过闭式梯度分析揭示双曲深度 RL 中 Poincaré Ball 保角因子爆炸和大范数嵌入导致 PPO 信赖域失效的根源，提出 Hyper++（RMSNorm + 可学习缩放 + HL-Gauss + Hyperboloid）四组件方案，在 ProcGen 16 环境和 Atari-5 上全面超越先前基线。
+
+**[Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning](unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni.md)**
+
+:   构建基于心智理论（ToM）的层次化多模态情感理解基准 HitEmotion，并提出 TMPO 框架通过中间心理状态作为过程级监督来增强 MLLM 的情感推理能力。
+
+**[FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning](fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning.md)**
+
+:   针对 RLVR 训练中"答案正确但推理有缺陷"的 flawed-positive rollout 问题，提出 FAPO 算法：用 GenRM 检测缺陷推理，通过无参数奖励惩罚机制实现"先利用后抑制"的自然学习轨迹，同时提升结果正确性、过程可靠性和训练稳定性。
+
+**[Less is More: Clustered Cross-Covariance Control for Offline RL](less_is_more_clustered_cross-covariance_control_for_offline_rl.md)**
+
+:   本文揭示了离线RL中标准平方误差目标会引入有害的TD交叉协方差，并提出C⁴（Clustered Cross-Covariance Control for TD）方法，通过分区缓冲区采样和显式梯度校正惩罚来抑制这一效应，在小数据集和OOD区域主导的场景下实现高达30%的回报提升。
+
+**[RuleReasoner: Reinforced Rule-based Reasoning via Domain-aware Dynamic Sampling](rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling.md)**
+
+:   RuleReasoner 通过构建多样化的规则推理数据集 RuleCollection-32K 和提出域感知动态采样（Dads）策略，在 RLVR 框架下训练 8B 模型，在域内推理任务上比 OpenAI-o1 高 4.1%，在域外任务上高 10.4%，同时训练效率提升 ~1.4×。
+
+**[Scalable In-Context Q-Learning](scalable_in-context_q-learning.md)**
+
+:   提出 S-ICQL——将动态规划（Q-learning）和世界模型引入监督式 ICRL 框架，通过多头 Transformer 同时预测策略和情境值函数，预训练世界模型构建轻量级精确提示，advantage-weighted regression 提取策略，在离散和连续环境中从次优数据学习时一致超越所有基线。
+
+**[Self-Harmony: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning](self-harmony_learning_to_harmonize_self-supervision_and_self-play_in_test-time_r.md)**
+
+:   提出 Self-Harmony 框架，通过让单一模型扮演两个角色（Solver 求解原始问题 + Reframer 改述问题），将答案在原始和改述视角下的调和平均得分作为伪标签选择标准，替代传统多数投票，在 30 个实验设置中 28 个达到 SOTA，且训练零失败。
+
+**[Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels](webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels.md)**
+
+:   本文提出 Webscale-RL 自动化数据管线，把万亿级预训练语料系统地转换成上百万条「可验证问答对」用于 RL 训练，构建出含 120 万条、覆盖 9+ 领域的 RL 数据集，用它做 GRPO 训练在多项 benchmark 上显著超越继续预训练与各种数据精炼基线，并且用最多少 100× 的 token 就能达到继续预训练的效果。
+
+**[ARM-FM: Automated Reward Machines via Foundation Models for Compositional Reinforcement Learning](arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor.md)**
+
+:   提出ARM-FM框架，利用基础模型（GPT-4o等）从自然语言任务描述自动生成语言对齐奖励机器（LARM）——包括自动机结构、可执行标签函数和每个状态的自然语言描述——为RL agent提供组合式密集奖励信号，在MiniGrid/Craftium(3D Minecraft)/Meta-World等环境中解决标准RL完全无法学习的稀疏奖励长程任务，并实现零样本任务泛化。
+
+**[Dual-Robust Cross-Domain Offline Reinforcement Learning Against Dynamics Shifts](dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts.md)**
+
+:   首次在跨域离线 RL 中同时处理训练时鲁棒性（源域-目标域动力学不匹配）和测试时鲁棒性（部署环境动力学偏移）：提出 DROCO 算法，核心是 Robust Cross-Domain Bellman (RCB) 算子——对源域数据施加鲁棒 Bellman 更新、对目标域数据施加标准 in-sample 更新，并通过对偶重构将不可处理的动力学不确定性映射为状态空间扰动，在 D4RL 基准上总分 1105.2 超越次优方法 14%，且在 hard 级别动力学扰动下性能退化仅为基线的一半。
+
+**[Flow Actor-Critic for Offline Reinforcement Learning (FAC)](flow_actor-critic_for_offline_reinforcement_learning.md)**
+
+:   FAC 首次联合利用流模型（continuous normalizing flow）同时构建表达力强的 actor 策略和基于精确密度估计的 critic 惩罚机制，通过识别 OOD 区域对 Q 值进行选择性保守估计，在 OGBench 55 个任务上以 60.3 平均分大幅超越此前最佳的 43.6。
+
+**[The Sample Complexity of Online Reinforcement Learning: A Multi-Model Perspective](the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective.md)**
+
+:   本文为连续状态-动作空间下的非线性动力系统提出了一套在线强化学习算法，通过多模型后验采样和确定性等价策略实现对未知系统的在线学习，并给出了从有限模型集到参数化模型族的非渐近策略遗憾保证。
+
+**[Entropy Regularizing Activation: Boosting Continuous Control, Large Language Models, and Image Classification with Activation as Entropy Constraints](entropy_regularizing_activation_boosting_continuous_control_large_language_model.md)**
+
+:   ERA（Entropy Regularizing Activation）通过在网络输出层附加专门设计的激活函数来施加熵下界约束，无需修改损失函数，一套框架同时提升连续控制 RL、LLM 推理和图像分类的性能。
+
+**[GraphOmni: A Comprehensive and Extensible Benchmark Framework for Large Language Models on Graph-theoretic Tasks](graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_.md)**
+
+:   提出 GraphOmni 基准框架，在 7 种图类型 × 7 种序列化格式 × 9 种提示策略的 241K 查询上系统评估 11 个 LLM 的图论推理能力，揭示三维度间的复杂交互效应，并设计 RL 引导的组合搜索方法以 25% 成本保持约 90% 最优准确率。
+
+**[Learning to Play Multi-Follower Bayesian Stackelberg Games](learning_to_play_multi-follower_bayesian_stackelberg_games.md)**
+
+:   首次系统研究多追随者贝叶斯Stackelberg博弈（BSG）的在线学习问题，通过对领导者策略空间进行"最佳响应区域"几何分割，在类型反馈下实现 $\tilde{O}(\sqrt{\min\{L, nK\} \cdot T})$ 的遗憾界——该界不随追随者数 $n$ 呈多项式增长，并证明了几乎匹配的 $\Omega(\sqrt{\min\{L, nK\}T})$ 下界。
+
+**[PolicyFlow: Policy Optimization with Continuous Normalizing Flow in Reinforcement Learning](policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement.md)**
+
+:   提出PolicyFlow，将连续归一化流(CNF)策略无缝嵌入PPO框架：通过沿插值路径的速度场变化近似重要性比率（避免全流路径反向传播），并引入受布朗运动启发的隐式熵正则器防止模式坍缩，在MultiGoal/PointMaze/IsaacLab/MuJoCo等环境中达到或超越高斯PPO和流式基线(FPO/DPPO)的性能。
+
+**[ReFORM: Reflected Flows for On-support Offline RL via Noise Manipulation](reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation.md)**
+
+:   提出ReFORM方法，通过学习一个反射流噪声生成器来操纵行为克隆流策略的源分布，以**构造性方式**实现支撑约束，避免OOD问题的同时保持策略表达力，无需超参数调节。
+
+**[Retaining Suboptimal Actions to Follow Shifting Optima in Multi-Agent RL](retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem.md)**
+
+:   提出 S2Q（Successive Sub-value Q-learning），通过逐步学习 $K$ 个 sub-value 函数显式保留次优联合动作，结合 Softmax 行为策略在候选间优先级采样，解决合作 MARL 中值分解方法因最优点动态漂移而收敛到次优策略的根本问题。
+
+**[ROMI: Model-based Offline RL via Robust Value-Aware Model Learning with Implicitly Differentiable Adaptive Weighting](model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif.md)**
+
+:   ROMI 通过 Wasserstein 对偶将动力学不确定集转化为状态不确定集来实现鲁棒的价值感知模型学习，并用隐式可微的自适应加权机制平衡动力学精度与价值感知，解决了 RAMBO 方法中的 Q 值低估和梯度爆炸问题，在 D4RL 和 NeoRL 上达到模型基离线 RL 的 SOTA。
+
+**[Single Index Bandits: Generalized Linear Contextual Bandits with Unknown Reward Functions](single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f.md)**
+
+:   提出单指标赌博机（SIB）问题——将广义线性赌博机扩展到奖励函数未知的设定，基于 Stein 方法设计了一族高效算法（STOR/ESTOR/GSTOR），在单调递增奖励函数下实现了近最优遗憾界 $\tilde{O}(\sqrt{T})$。
+
+**[AutoQD: Automatic Discovery of Diverse Behaviors with Quality-Diversity Optimization](autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat.md)**
+
+:   提出 AutoQD，通过随机傅里叶特征（RFF）将策略的占据度量嵌入有限维空间，再用加权 PCA 降维得到行为描述符，实现无需人工设计 BD 的 QD 优化，在 6 个连续控制任务上全面超越手工 BD 和现有无监督 QD 方法。
+
+**[DVLA-RL: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning](dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_.md)**
+
+:   提出 DVLA-RL 框架，通过双层语义构建（DSC）生成互补的低层属性和高层描述，并以 RL 门控注意力（RLA）动态平衡自注意力和交叉注意力在不同网络层的贡献，实现从低层到高层的层次化视觉-语言对齐，在 9 个少样本学习基准上达到 SOTA。
+
+**[Echo: Towards Advanced Audio Comprehension via Audio-Interleaved Reasoning](echo_towards_advanced_audio_comprehension_via_audio-interleaved_reasoning.md)**
+
+:   提出音频交错推理（audio-interleaved reasoning）新范式，将音频视为推理过程中的主动组件而非静态上下文，使 LALM 在推理时动态定位并重新聆听音频片段。通过 SFT+RL 两阶段训练框架和结构化数据生成流水线，构建 Echo 模型，在专家级和通用音频理解基准上超越 GPT-4o 和 Gemini-2.0-Flash。
+
+**[Efficient Estimation of Kernel Surrogate Models for Task Attribution](efficient_estimation_of_kernel_surrogate_models_for_task_attribution.md)**
+
+:   提出核代理模型（KernelSM）用于任务归因，通过 RBF 核岭回归捕获任务间的非线性交互效应，结合梯度投影的高效估计算法避免重复训练，在数学推理、上下文学习和多目标 RL 等场景下相比线性代理和影响函数基线提升 25% 相关性。
+
+**[Learning from Synthetic Data Improves Multi-hop Reasoning](learning_from_synthetic_data_improves_multi-hop_reasoning.md)**
+
+:   发现在完全虚构的规则生成合成数据上做RLVR训练，能显著提升LLM在真实多跳推理任务上的表现（Qwen3-0.6B提升56%-131%），因为模型学到了知识组合这一通用推理技能而非记忆事实知识。
+
+**[Model Predictive Adversarial Imitation Learning for Planning from Observation](model_predictive_adversarial_imitation_learning_for_planning_from_observation.md)**
+
+:   提出 MPAIL（Model Predictive Adversarial Imitation Learning），将 MPPI 规划器嵌入对抗模仿学习循环，首次实现端到端的仅观测规划框架（Planning-from-Observation），在泛化性、鲁棒性、可解释性和样本效率上全面优于基于策略的 AIL 方法，并在真实世界机器人导航中从单条观测演示成功部署。
+
+**[On the $O(1/T)$ Convergence of Alternating Gradient Descent-Ascent in Bilinear Games](on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games.md)**
+
+:   首次证明交替梯度下降上升（AltGDA）在有约束双线性零和博弈中以 $O(1/T)$ 速率收敛到Nash均衡（存在内部NE时），比同步GDA的 $O(1/\sqrt{T})$ 快，用能量函数衰减刻画轨迹碰撞边界时的"摩擦"效应，并通过性能估计编程（PEP）进一步优化步长。
+
+**[One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning](one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning.md)**
+
+:   提出 ScaleZero，通过在统一世界模型中引入 MoE 架构解决多任务学习中的梯度冲突和可塑性崩塌问题，结合动态参数扩展（DPS）策略自适应分配模型容量，单个多任务模型在 Atari/DMC/Jericho 三个基准上达到与单任务专家模型相当的性能，同时减少约 28.5% 的环境交互。
+
+**[Pruning as a Cooperative Game: Surrogate-Assisted Layer Contribution Estimation for Large Language Models](remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning.md)**
+
+:   将LLM层剪枝建模为合作博弈（每层=玩家，模型性能=效用）→精确Shapley值计算不可行（$2^L$种组合）→提出两阶段近似：(1)分层蒙特卡洛采样生成mask+评估PPL作为监督信号→(2)训练轻量代理网络预测任意mask的性能→高效估算每层Shapley值→捕获层间依赖→显著优于静态启发式剪枝基线。
+
+**[REA-RL: Reflection-Aware Online Reinforcement Learning for Efficient Reasoning](rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning.md)**
+
+:   提出REA-RL框架，通过蒸馏训练的小型反思模型在线识别并截断过度思考token生成修订路径，配合反思奖励防止RL训练中模型退化为无反思的朴素CoT，在DeepSeek-R1-Distill-Qwen-7B上实现推理token开销降低36%且准确率零损失。
+
+**[Self-Improving Skill Learning for Robust Skill-based Meta-Reinforcement Learning](self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning.md)**
+
+:   提出 SISL（Self-Improving Skill Learning），通过解耦高层策略和技能改进策略，结合最大回报重标注的技能优先级机制，在噪声离线演示数据下实现鲁棒的技能学习，显著提升基于技能的元强化学习在长时域任务中的性能。
+
+**[AbstRaL: Augmenting LLMs' Reasoning by Reinforcing Abstract Thinking](abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking.md)**
+
+:   提出 AbstRaL，通过强化学习教 LLM 学习推理问题的数学抽象（将具体数字/名称替换为符号变量、提取通用公式），然后用符号求解器推导答案，在 GSM 扰动 benchmark 上几乎完全消除了分布偏移导致的性能下降，并在 OOD 数学/通用推理任务上也有隐式提升。
+
+**[Chain-of-Context Learning: Dynamic Constraint Understanding for Multi-Task VRPs](chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps.md)**
+
+:   提出 Chain-of-Context Learning (CCL)，通过 Relevance-Guided Context Reformulation（RGCR，自适应聚合约束信息构建上下文）和 Trajectory-Shared Node Re-embedding（TSNR，跨轨迹共享节点更新避免冗余计算）实现逐步动态的约束感知解码，在 48 种 VRP 变体（16 分布内 + 32 分布外）上全面超越现有方法。
+
+**[Continuous-Time Value Iteration for Multi-Agent Reinforcement Learning](continuous-time_value_iteration_for_multi-agent_reinforcement_learning.md)**
+
+:   提出 VIP（Value Iteration via PINN）框架，首次将物理信息神经网络（PINN）用于求解连续时间多智能体强化学习中的 HJB 偏微分方程，并引入 Value Gradient Iteration（VGI）模块迭代精炼价值梯度，在连续时间 MPE 和 MuJoCo 多智能体任务上始终优于离散时间和连续时间基线。
+
+**[EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph](egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap.md)**
+
+:   提出 Egg-SR 统一框架，通过等价图（e-graph）将符号等价性嵌入 MCTS、DRL 和 LLM 三类符号回归方法中，分别实现子树剪枝、梯度方差降低和反馈提示增强。理论证明 Egg-MCTS 收紧遗憾界、Egg-DRL 降低梯度估计方差，实验验证一致提升表达式发现精度。
+
+**[From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for RL of Open-ended Generation](from_verifiable_dot_to_reward_chain_harnessing_verifiable_reference-based_reward.md)**
+
+:   提出 RLVRR 框架，将 RLVR（强化学习+可验证奖励）从数学/代码推理扩展到开放式文本生成：从高质量参考答案中提取关键词序列（内容奖励）和可执行 Python 检查函数（风格奖励），构成"奖励链"替代单点验证信号，在 10+ 个 benchmark 上以 10K 数据超越 100K SFT 和高级奖励模型。
+
+**[Online Minimization of Polarization and Disagreement via Low-Rank Matrix Bandits](online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits.md)**
+
+:   将Friedkin-Johnsen观点动力学模型下极化+分歧最小化问题首次形式化为在线低秩矩阵bandit问题（OPD-Min），提出两阶段算法OPD-Min-ESTR通过子空间估计将维度从 $|V|^2$ 降至 $O(|V|)$，在合成和真实网络上显著优于全维度线性bandit基线。
+
+**[PreferThinker: Reasoning-based Personalized Image Preference Assessment](preferthinker_reasoning-based_personalized_image_preference_assessment.md)**
+
+:   提出 PreferThinker，通过引入通用视觉偏好画像（preference profile）连接不同用户，采用 predict-then-assess 的 CoT 推理范式进行可解释的个性化图像偏好评估，结合冷启动 SFT + GRPO 强化学习及 similarity-aware 预测奖励，7B 模型超越 GPT-4o（+5.2%）和 Claude 3.7（+5.1%）。
+
+**[Spectral Bellman Method: Unifying Representation and Exploration in RL](spectral_bellman_method_unifying_representation_and_exploration_in_rl.md)**
+
+:   提出 Spectral Bellman Method (SBM)，从零内在 Bellman 误差 (IBE) 条件出发发现 Bellman 算子与特征协方差的谱结构联系，推导出新的表示学习目标，并自然地统一了表示学习和 Thompson Sampling 探索。
+
+**[Strict Subgoal Execution: Reliable Long-Horizon Planning in Hierarchical Reinforcement Learning](strict_subgoal_execution_reliable_long-horizon_planning_in_hierarchical_reinforc.md)**
+
+:   提出 SSE（Strict Subgoal Execution）框架，通过**前沿经验回放（FER）** 严格区分子目标到达成功与失败，配合解耦探索策略和失败感知路径优化，在每个高层步骤内强制完成子目标到达，显著减少高层决策步数并提升长时程任务成功率。
+
+**[Trinity: An Evolved LLM Coordinator](trinity_an_evolved_llm_coordinator.md)**
+
+:   Trinity设计了一个轻量级coordinator（0.6B SLM + ~10K可训练参数的head），通过sep-CMA-ES优化，在多轮对话中将查询分配给不同LLM并指定Thinker/Worker/Verifier三种角色，在LiveCodeBench上达到86.2% pass@1的SOTA，在4个分布内和4个分布外任务上一致超越所有单模型和多agent基线。
+
+**[When Greedy Wins: Emergent Exploitation Bias in Meta-Bandit LLM Training](when_greedy_wins_emergent_exploitation_bias_in_meta-bandit_llm_training.md)**
+
+:   作者把 LLM 训练成多臂老虎机（MAB）的 meta-bandit agent，系统对比 SFT 与三种奖励的 RL，发现它们都能把累积 regret 压到接近 UCB/Thompson Sampling 的水平并能泛化到 6× 长 horizon；但行为分析揭示这些"进步"很大程度来自学到了更精明却更贪婪的利用策略——agent 比预训练模型更容易过早放弃探索（suffix failure 升高），甚至能靠"偷懒地变贪婪"反超它模仿的 UCB 老师。
+
+**[WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control](wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c.md)**
+
+:   WIMLE将隐式最大似然估计（IMLE）扩展到model-based RL，学习能捕获多模态转移动力学的随机世界模型，通过ensemble+latent采样估计预测不确定性，用不确定性加权合成数据的RL目标，在40个连续控制任务上实现超越模型-free和model-based强基线的样本效率和渐近性能。
+
+**[A Unifying View of Coverage in Linear Off-Policy Evaluation](a_unifying_view_of_coverage_in_linear_off-policy_evaluation.md)**
+
+:   提出了一种新的覆盖性参数——**特征-动态覆盖**（feature-dynamics coverage），通过工具变量视角对经典算法 LSTDQ 进行新颖的有限样本分析，统一了线性离策略评估中各种不同覆盖性定义，解决了该领域长期存在的碎片化问题。
+
+**[AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification](amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di.md)**
+
+:   提出AMPED框架，在技能预训练阶段用梯度手术（PCGrad）平衡探索（熵+RND）和技能多样性（AnInfoNCE）之间的梯度冲突，在微调阶段用SAC-based技能选择器自适应选择最优技能，在Maze和URLB基准上超越DIAYN/CeSD/CIC等SBRL基线。
+
+**[AWM: Accurate Weight-Matrix Fingerprint for Large Language Models](awm_accurate_weight-matrix_fingerprint_for_large_language_models.md)**
+
+:   提出 AWM，一种无需训练的 LLM 权重矩阵指纹方法，利用线性分配问题（LAP）恢复嵌入层的置换和符号翻转，再用无偏 CKA 消除 Q/K 矩阵的正交变换影响，在 150 对 LLM 上实现完美 AUC（1.0），对 SFT、持续预训练（5.5T token）、RL、多模态扩展、剪枝、upcycling 六类后训练均鲁棒，30 秒内完成。
+
+**[MARS-Sep: Multimodal-Aligned Reinforced Sound Separation](mars-sep_multimodal-aligned_reinforced_sound_separation.md)**
+
+:   MARS-Sep 将查询条件声音分离重新建模为强化学习问题，通过分解 Beta 掩码策略在时频域上进行随机决策，并利用渐进式对齐的多模态编码器提供语义奖励信号，在信号保真度和语义一致性上同时取得提升。
+
+**[Menlo: From Preferences to Proficiency – Evaluating and Modeling Native-like Quality Across 47 Languages](menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua.md)**
+
+:   提出 Menlo 框架，基于受众设计理论将母语级响应质量分解为四个维度，构建了覆盖 47 种语言变体的 6423 条标注偏好对数据集，并发现配对评估+RL 训练的 LLM 裁判可达到接近人类标注员的水平。
+
+**[Reasoning Boosts Opinion Alignment in LLMs](reasoning_boosts_opinion_alignment_in_llms.md)**
+
+:   用 GRPO 强化学习训练 LLM 通过结构化推理对齐个体政治观点，SFT+GRPO 在美国/德国/瑞士三国数据集上一致优于 ICL 和 ORPO 基线，但系统性揭示了左右翼偏差和 Neutral 立场预测的根本困难。
+
+**[References Improve LLM Alignment in Non-Verifiable Domains](references_improve_llm_alignment_in_non-verifiable_domains.md)**
+
+:   提出参考引导的LLM-as-Judge方法(RefEval)，用高质量参考输出作为"软验证器"，使LLM-judge准确率提升6.8%；进而构建两阶段自改进流程(SFT蒸馏+参考引导DPO)，在AlpacaEval/Arena-Hard上分别超过SFT蒸馏+19.2/+16.5，匹配微调奖励模型ArmoRM的性能，证明无需人类偏好标注即可实现非可验证域的高效LLM对齐。
+
+**[Revisiting Matrix Sketching in Linear Bandits: Achieving Sublinear Regret via Dyadic Block Sketching](revisiting_matrix_sketching_in_linear_bandits_achieving_sublinear_regret_via_dya.md)**
+
+:   本文揭示了现有基于矩阵草图的线性Bandit方法在流数据频谱尾部较重时会退化为线性遗憾的根本缺陷，提出 Dyadic Block Sketching 多尺度草图框架，通过动态加倍草图大小控制全局逼近误差至预设参数 $\epsilon$，使算法在无需预知流矩阵频谱性质的情况下始终保证次线性遗憾，并在频谱友好场景下自适应恢复单尺度方法的计算效率。
+
+**[Routing, Cascades, and User Choice for LLMs](routing_cascades_and_user_choice_for_llms.md)**
+
+:   将LLM路由建模为provider-user Stackelberg博弈，证明最优路由几乎总是静态无级联的阈值规则，揭示质量/成本排序不一致时的用户-提供商不对齐，以及低流失惩罚下provider被激励通过throttling延迟来降低成本但损害用户效用。
+
+**[Sample-efficient and Scalable Exploration in Continuous-Time RL](sample-efficient_and_scalable_exploration_in_continuous-time_rl.md)**
+
+:   提出 COMBRL 算法，通过最大化外在奖励与模型认知不确定性的加权和，在连续时间模型基 RL 中实现可扩展且样本高效的探索，并具有次线性后悔理论保证。
+
+**[Virne: A Comprehensive Benchmark for RL-based Network Resource Allocation in NFV](virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv.md)**
+
+:   提出 Virne——一个面向网络功能虚拟化资源分配（NFV-RA）的综合基准框架，集成 30+ 种算法和 gym 风格环境，支持云、边缘、5G 等多场景的系统评估。
+
+**[AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints](autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_.md)**
+
+:   提出解耦自适应熵约束 (Decoupled Adaptive Entropy Constraints) 的强化学习策略，使 LLM 在工具调用任务中根据问题难度自动切换长/短推理模式，在提升 9.8% 准确率的同时减少约 81% 的推理 token 开销。
+
+**[Belief-Based Offline Reinforcement Learning for Delay-Robust Policy Optimization](belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization.md)**
+
+:   DT-CORL 用 Transformer belief model 从延迟观测和历史动作中预测当前潜在状态，并把这个 belief 表示直接嵌入保守离线策略迭代，使只在无延迟离线数据上训练的策略也能在部署时面对确定或随机延迟保持较稳的控制性能。
+
+**[Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning](controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning.md)**
+
+:   CalibRL 将专家数据重新定义为分布校准基线（而非严格模仿目标），通过 LeakyReLU 不对称激活 + 优势加权实现对 MLLM 推理训练中探索-利用平衡的精细控制，解决 RLVR 中的熵崩溃问题，在几何推理等任务上大幅超越 GRPO/DAPO。
+
+**[Deep SPI: Safe Policy Improvement via World Models](deep_spi_safe_policy_improvement_via_world_models.md)**
+
+:   构建了安全策略改进（SPI）的理论框架，将世界模型和表示学习与策略更新保证统一起来：通过基于重要性比率的邻域算子约束策略更新，确保单调改进和收敛；结合局部转移/奖励损失控制世界模型质量和表示稳定性，提出 DeepSPI 算法在 ALE-57 基准上匹配或超越 PPO 和 DeepMDP。
+
+**[DiVE-k: Differential Visual Reasoning for Fine-grained Image Recognition](dive-k_differential_visual_reasoning_for_fine-grained_image_recognition.md)**
+
+:   提出 DiVE-k 框架，利用大视觉语言模型自身的 top-k 生成结果构造选择题，通过 GRPO 强化学习训练模型进行差异化视觉推理，在细粒度图像识别的 base-to-novel 泛化上大幅超越现有方法。
+
+**[Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models](divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul.md)**
+
+:   提出 Pram 框架，首次利用多模态语言模型（MLM）求解多商品流（MCF）问题，通过分区将原问题分解为子问题，以多智能体强化学习（MARL）协调各子问题的全局一致性，理论证明收敛到最优解，实测速度比 LP 快 1-2 个数量级且性能接近最优。
+
+**[Helix: Evolutionary Reinforcement Learning for Open-Ended Scientific Problem Solving](helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv.md)**
+
+:   提出 HELIX 框架，将强化学习（GRPO）与进化算法（NSGA-II）结合用于开放式科学问题求解：RL 迭代优化策略，进化机制平衡解的质量与多样性，in-context learning 利用历史解指导探索，仅用 14B 模型在圆填充、机器学习任务等 20 个任务中超越 GPT-4o 流水线。
+
+**[LadderSym: A Multimodal Interleaved Transformer for Music Practice Error Detection](laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio.md)**
+
+:   提出LadderSym架构解决音乐练习错误检测任务，通过交替式跨流对齐模块（Ladder）克服晚期融合的对齐不足，并用符号乐谱提示（Sym）减少纯音频乐谱的频率歧义，在MAESTRO-E上将漏音F1从26.8%提升到56.3%。
+
+**[Latent Wasserstein Adversarial Imitation Learning](latent_wasserstein_adversarial_imitation_learning.md)**
+
+:   提出LWAIL方法，用ICVF从少量随机数据学习动态感知的潜空间表示，将Wasserstein距离的"地面度量"从欧氏距离升级为潜空间距离，仅用单条状态轨迹即可达到专家级模仿性能。
+
+**[Near-Optimal Second-Order Guarantees for Model-Based Adversarial Imitation Learning](near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn.md)**
+
+:   提出 MB-AIL（基于模型的对抗模仿学习）算法，在一般函数逼近下建立了无视域（horizon-free）的二阶样本复杂度上界，结合新构建的困难实例上的信息论下界，证明 MB-AIL 在在线交互的样本复杂度上达到极小极大最优（相差对数因子）。
+
+**[On Discovering Algorithms for Adversarial Imitation Learning](on_discovering_algorithms_for_adversarial_imitation_learning.md)**
+
+:   提出 DAIL——首个元学习对抗性模仿学习算法：将 AIL 分解为密度比估计和奖励赋值(RA)两阶段，用 LLM 引导的进化搜索自动发现最优 RA 函数 $r_{\text{disc}}$，在未见环境和策略优化器上泛化并超越所有人工设计基线。
+
+**[Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning.md)**
+
+:   受人脑海马体-大脑皮层交互机制启发，提出 FAME 双学习器框架，通过快速学习器进行知识迁移、元学习器进行知识整合，在原则性地最小化灾难性遗忘的前提下实现高效的持续强化学习。
+
+**[Robust Deep Reinforcement Learning against Adversarial Behavior Manipulation](robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation.md)**
+
+:   本文研究 RL 中一种新型威胁——行为目标攻击（adversary 通过篡改观测来引导 victim 执行特定目标策略），提出不需要白盒访问的 BIA 攻击方法和基于时间折扣的 TDRT 防御方法，TDRT 在保持对攻击鲁棒性的同时比现有防御（SA-PPO）的原始任务性能高 28.2%。
+
+**[Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form](safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form.md)**
+
+:   提出首个显式处理状态约束的连续时间多智能体RL框架，通过Epigraph形式将不连续的约束值函数转化为连续表示，结合改进的PINN actor-critic方法实现安全、稳定的连续时间多智能体控制。
+
+**[Solving Football by Exploiting Equilibrium Structure of 2p0s Differential Games with One-Sided Information](solving_football_by_exploiting_equilibrium_structure_of_2p0s_differential_games_.md)**
+
+:   证明单边信息二人零和微分博弈中 Nash 均衡策略的原子结构——知情玩家 P1 的均衡策略集中在至多 $I$ 个动作原型上（$I$ = 博弈类型数），使博弈树复杂度从 $U^{2K}$ 降到 $I^K$，在美式足球 11v11 连续动作空间中（传统复杂度 $10^{440}$）实现 M1 MacBook 30 分钟求解。
+
+**[Solving Parameter-Robust Avoid Problems with Unknown Feasibility using Reinforcement Learning](solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce.md)**
+
+:   提出 Feasibility-Guided Exploration (FGE)，同时识别可行参数子集并学习在该子集上安全的策略，解决可行性未知的参数鲁棒避障问题，在 MuJoCo 任务中比最佳现有方法多覆盖 50% 以上。
+
+**[Stackelberg Coupling of Online Representation Learning and Reinforcement Learning](stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin.md)**
+
+:   提出 SCORER 框架，将 Deep Q-Learning 中的表征学习和值函数学习建模为 Stackelberg 博弈，通过双时间尺度更新（Q 网络为 leader 慢更新、编码器为 follower 快更新）实现稳定协同适应，无需改变网络结构即可提升性能。
+
+**[Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty](stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_.md)**
+
+:   提出 ARLCP（Adaptive Reflection and Length Coordinated Penalty），一种自适应强化学习方法，根据问题复杂度动态调节反思惩罚和长度惩罚的权重，在保持或提升准确性的同时大幅减少推理 token 消耗。
+
+**[SUSD: Structured Unsupervised Skill Discovery through State Factorization](susd_structured_unsupervised_skill_discovery_through_state_factorization.md)**
+
+:   提出 SUSD（Structured Unsupervised Skill Discovery），通过将状态空间分解为独立因子并为每个因子分配专属技能变量，结合好奇心驱动的因子加权机制，实现在多物体/多智能体复杂环境中发现覆盖全部可控因子的多样化技能。
+
+**[TRACED: Transition-aware Regret Approximation with Co-learnability for Environment Design](traced_transition-aware_regret_approximation_with_co-learnability_for_environmen.md)**
+
+:   TRACED改进无监督环境设计（UED）中的regret近似——在传统PVL基础上加入转移预测误差（ATPL）捕获动力学模型失配，并引入Co-Learnability度量任务间迁移效益，在MiniGrid和BipedalWalker上以10k更新超越所有baseline的20k更新性能。
+
+**[Unsupervised Learning of Efficient Exploration: Pre-training Adaptive Policies via Self-Imposed Goals](unsupervised_learning_of_efficient_exploration_pre-training_adaptive_policies_vi.md)**
+
+:   提出 ULEE 方法，通过对抗式目标生成和基于适应后难度的课程学习，在无监督环境中元学习出具备高效探索和快速适应能力的预训练策略。
+
+**[Boolean Satisfiability via Imitation Learning](boolean_satisfiability_via_imitation_learning.md)**
+
+:   提出 ImitSAT，首个基于模仿学习的 CDCL 求解器分支策略：通过将求解器运行压缩为无冲突的 KeyTrace 专家序列，将分支决策建模为前缀条件的自回归预测任务，以少量查询预算显著减少传播次数和求解时间，并在结构化 SAT 问题上展现良好泛化能力。
+
+**[Is Pure Exploitation Sufficient in Exogenous MDPs with Linear Function Approximation?](is_pure_exploitation_sufficient_in_exogenous_mdps_with_linear_function_approxima.md)**
+
+:   证明在外生MDP（Exo-MDP，不确定性仅来自独立于智能体动作的外生输入）中，纯利用（无探索）策略即可达到次线性遗憾界——表格情形下PTO算法达到 $\tilde{O}(H^2|\Xi|\sqrt{K})$，线性函数逼近下LSVI-PE算法遗憾与特征维度和外生状态空间多项式相关、与内生状态/动作空间无关。
+
+**[Online Prediction of Stochastic Sequences with High Probability Regret Bounds](online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds.md)**
+
+:   重新审视有限时间范围 $T$ 下随机序列的通用预测经典问题，首次给出以高概率成立的消退遗憾界（形式为 $O(T^{-1/2}\delta^{-1/2})$），与已有的期望遗憾界 $O(T^{-1/2})$ 形式高度一致，并证明在不附加额外假设时 $\delta$ 的指数无法改进。
+
+**[Regret-Guided Search Control for Efficient Learning in AlphaZero](regret-guided_search_control_for_efficient_learning_in_alphazero.md)**
+
+:   提出 RGSC（Regret-Guided Search Control）框架，通过训练一个 regret 网络识别高遗憾值状态并优先从这些状态重新开始自我对弈，模拟人类"反复复盘错误"的学习方式，在 9×9 围棋、10×10 黑白棋和 11×11 Hex 上平均超越 AlphaZero 77 Elo。
+
 **[3D-aware Disentangled Representation for Compositional Reinforcement Learning](3d-aware_disentangled_representation_for_compositional_reinforcement_learning.md)**
 
 :   把"物体属性 → 离散 block"的结构化分解从 2D 搬到 3D 多视角空间，再用 block 级 cross-attention 的策略网络做目标条件强化学习，让机器人在没见过的属性组合、未见视角下仍能稳定地把物体推到目标位置。
-
-**[A$^2$Search: Ambiguity-Aware Question Answering with Reinforcement Learning](a2search_ambiguity-aware_question_answering_with_reinforcement_learning.md)**
-
-:   A$^2$Search 提出一条**无需人工标注**的自动流水线，从已有 QA 数据里挖掘"歧义问题"的多个合法答案，再用一个天然支持多答案的 AnsF1 奖励做 GRPO 强化学习，让 7B 模型单次 rollout 就在多跳 QA 上超过 32B 的强基线。
 
 **[A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization](a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza.md)**
 
@@ -102,13 +606,9 @@ item_total: 400
 
 :   本文首次把无奖励强化学习（RFRL）的 Forward-Backward 框架搬到多目标强化学习（MORL）上，提出 MORL-FB：用偏好引导的探索构造与 MORL 任务真正相关的潜向量 $z$，再配一个辅助 Q 损失，让一个偏好条件策略在 MO-Gymnasium 上以更高样本效率显著超过 PD-MORL、Q-Pensieve 等 SOTA。
 
-**[A Unifying View of Coverage in Linear Off-Policy Evaluation](a_unifying_view_of_coverage_in_linear_off-policy_evaluation.md)**
+**[A$^2$Search: Ambiguity-Aware Question Answering with Reinforcement Learning](a2search_ambiguity-aware_question_answering_with_reinforcement_learning.md)**
 
-:   提出了一种新的覆盖性参数——**特征-动态覆盖**（feature-dynamics coverage），通过工具变量视角对经典算法 LSTDQ 进行新颖的有限样本分析，统一了线性离策略评估中各种不同覆盖性定义，解决了该领域长期存在的碎片化问题。
-
-**[AbstRaL: Augmenting LLMs' Reasoning by Reinforcing Abstract Thinking](abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking.md)**
-
-:   提出 AbstRaL，通过强化学习教 LLM 学习推理问题的数学抽象（将具体数字/名称替换为符号变量、提取通用公式），然后用符号求解器推导答案，在 GSM 扰动 benchmark 上几乎完全消除了分布偏移导致的性能下降，并在 OOD 数学/通用推理任务上也有隐式提升。
+:   A$^2$Search 提出一条**无需人工标注**的自动流水线，从已有 QA 数据里挖掘"歧义问题"的多个合法答案，再用一个天然支持多答案的 AnsF1 奖励做 GRPO 强化学习，让 7B 模型单次 rollout 就在多跳 QA 上超过 32B 的强基线。
 
 **[Accelerated Learning with Linear Temporal Logic using Differentiable Simulation](accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation.md)**
 
@@ -138,10 +638,6 @@ item_total: 400
 
 :   AlphaSAGE 把量化选股中的公式化 alpha 挖掘从"最大化期望回报的强化学习"改写成"按奖励正比采样的生成流网络（GFlowNets）"，再配上 RGCN 结构编码器和稠密多面奖励，从而一次性挖出一批既预测力强、又彼此低相关、还结构新颖的 alpha 组合，在中美股市多个股票池上全面超过现有 RL/GA/LLM baseline。
 
-**[AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification](amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di.md)**
-
-:   提出AMPED框架，在技能预训练阶段用梯度手术（PCGrad）平衡探索（熵+RND）和技能多样性（AnInfoNCE）之间的梯度冲突，在微调阶段用SAC-based技能选择器自适应选择最优技能，在Maze和URLB基准上超越DIAYN/CeSD/CIC等SBRL基线。
-
 **[Analysis of Approximate Linear Programming Solution to Markov Decision Problem with Log Barrier Function](analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w.md)**
 
 :   本文用对数障碍（log-barrier）函数把 MDP 的线性规划（LP）形式从不等式约束问题改写成一个无约束的强凸目标 $f_\eta$，证明其近似最优 Q 函数与障碍参数 $\eta$ 成线性误差界、梯度下降指数收敛，并据此设计出无需 target network 的 Log-barrier DQN / DDPG。
@@ -149,10 +645,6 @@ item_total: 400
 **[APC-RL: Exceeding Data-Driven Behavior Priors with Adaptive Policy Composition](apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition.md)**
 
 :   APC 用一个"学习无关的仲裁选择器"在多个 Normalizing Flow 数据先验和一个无先验 actor 之间自适应切换，既能在演示对齐时加速学习，又能在演示次优/错位时绕开先验、避免被坏先验拖死，从而"超越"演示数据本身的性能上限。
-
-**[ARM-FM: Automated Reward Machines via Foundation Models for Compositional Reinforcement Learning](arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor.md)**
-
-:   提出ARM-FM框架，利用基础模型（GPT-4o等）从自然语言任务描述自动生成语言对齐奖励机器（LARM）——包括自动机结构、可执行标签函数和每个状态的自然语言描述——为RL agent提供组合式密集奖励信号，在MiniGrid/Craftium(3D Minecraft)/Meta-World等环境中解决标准RL完全无法学习的稀疏奖励长程任务，并实现零样本任务泛化。
 
 **[Asynchronous Policy Gradient Aggregation for Efficient Distributed Reinforcement Learning](asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement.md)**
 
@@ -162,18 +654,6 @@ item_total: 400
 
 :   提出 AUTOSPEC 框架：把"粗粒度逻辑规约导致学不出策略"诊断为抽象图上特定边的失败，再用四种保证健全性的精化操作（改谓词/插路标/分裂起点/找替代路径）自动把规约改细，让现成的规约引导 RL 算法能解原本解不动的任务。
 
-**[AutoQD: Automatic Discovery of Diverse Behaviors with Quality-Diversity Optimization](autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat.md)**
-
-:   提出 AutoQD，通过随机傅里叶特征（RFF）将策略的占据度量嵌入有限维空间，再用加权 PCA 降维得到行为描述符，实现无需人工设计 BD 的 QD 优化，在 6 个连续控制任务上全面超越手工 BD 和现有无监督 QD 方法。
-
-**[AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints](autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_.md)**
-
-:   提出解耦自适应熵约束 (Decoupled Adaptive Entropy Constraints) 的强化学习策略，使 LLM 在工具调用任务中根据问题难度自动切换长/短推理模式，在提升 9.8% 准确率的同时减少约 81% 的推理 token 开销。
-
-**[AWM: Accurate Weight-Matrix Fingerprint for Large Language Models](awm_accurate_weight-matrix_fingerprint_for_large_language_models.md)**
-
-:   提出 AWM，一种无需训练的 LLM 权重矩阵指纹方法，利用线性分配问题（LAP）恢复嵌入层的置换和符号翻转，再用无偏 CKA 消除 Q/K 矩阵的正交变换影响，在 150 对 LLM 上实现完美 AUC（1.0），对 SFT、持续预训练（5.5T token）、RL、多模态扩展、剪枝、upcycling 六类后训练均鲁棒，30 秒内完成。
-
 **[Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards](balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards.md)**
 
 :   针对 LoRA-MoE 用 GRPO 做强化微调时路由坍缩、专家利用率低的问题，本文提出 RO-GRPO：把训练中采集到的内部路由统计量（熵 + 负载方差）转换成一个标量奖励，直接拼进 GRPO 的总奖励里，无需辅助损失、不改架构、不加训练阶段，就让模型在提升数学推理精度的同时把专家路由调得更均衡更自信。
@@ -182,10 +662,6 @@ item_total: 400
 
 :   BAPO 通过逐步训练动态调整 PPO/GRPO 的上下裁剪边界 $c_{high}$、$c_{low}$，让正样本对策略梯度损失的贡献占比维持在目标值 $\rho_0$，从而在离线（off-policy）RL 中同时抑制负样本主导和熵坍缩，让 7B/32B 推理模型的训练稳定且高效。
 
-**[BA-MCTS: Bayes Adaptive Monte Carlo Tree Search for Offline Model-based RL](bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea.md)**
-
-:   首次将贝叶斯自适应 MDP（BAMDP）引入离线模型基 RL，提出 Continuous BAMCP 解决连续状态/动作空间的贝叶斯规划，结合悲观奖励惩罚和搜索基策略迭代（"RL + Search"范式），在 D4RL 12 个任务上显著超越 19 个基线（Cohen's $d > 1.8$），并成功应用于核聚变 tokamak 控制。
-
 **[Bayesian Ensemble for Sequential Decision-Making](bayesian_ensemble_for_sequential_decision-making.md)**
 
 :   本文提出 Bayesian Ensemble，把“从集成模型里选哪个成员”本身建模成一个带贝叶斯更新的内层 bandit，从而在 contextual bandit 和 DQN 中用反馈奖励动态调整集成成员的采样分布，在几乎不增加 ensemble+ 开销的情况下显著降低 regret，并在 MiniGrid 强化学习任务上提升累计回报。
@@ -193,10 +669,6 @@ item_total: 400
 **[Bayesian Robust Cooperative Multi-Agent Reinforcement Learning Against Unknown Adversaries](bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a.md)**
 
 :   针对协作多智能体强化学习（c-MARL）部署时可能遇到「目标未知」的对手，本文不再只学一条最坏情况下的 max–min 策略，而是按对手「破坏严重程度」把无穷多种对抗策略离散成有限个类型，对每类各学一个代表性最坏对手，再用带信念网络的同时梯度更新训出一条能随对手行为自适应的鲁棒策略 BATPAL，在四个基准上面对各种已见/未见攻击都稳定优于现有 SOTA。
-
-**[Belief-Based Offline Reinforcement Learning for Delay-Robust Policy Optimization](belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization.md)**
-
-:   DT-CORL 用 Transformer belief model 从延迟观测和历史动作中预测当前潜在状态，并把这个 belief 表示直接嵌入保守离线策略迭代，使只在无延迟离线数据上训练的策略也能在部署时面对确定或随机延迟保持较稳的控制性能。
 
 **[Benefits and Pitfalls of Reinforcement Learning for Language Model Planning: A Theoretical Perspective](benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th.md)**
 
@@ -226,10 +698,6 @@ item_total: 400
 
 :   把 RL 里默认的「softmax 参数化 + 熵正则」换成「$f$-softargmax 参数化 + 同源 $f$-散度正则」这对**耦合搭档**，作者证明耦合后的正则目标满足 Polyak-Łojasiewicz 不等式，从而首次给出无需预条件的随机策略梯度**显式最后迭代收敛保证**；其中 Tsallis 散度把 softmax 的指数级样本复杂度改进为多项式级。
 
-**[Boolean Satisfiability via Imitation Learning](boolean_satisfiability_via_imitation_learning.md)**
-
-:   提出 ImitSAT，首个基于模仿学习的 CDCL 求解器分支策略：通过将求解器运行压缩为无冲突的 KeyTrace 专家序列，将分支决策建模为前缀条件的自回归预测任务，以少量查询预算显著减少传播次数和求解时间，并在结构化 SAT 问题上展现良好泛化能力。
-
 **[Boosting Multi-Domain Reasoning of LLMs via Curvature-Guided Policy Optimization](boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization.md)**
 
 :   针对多领域 RL 训练 LLM 时「学好数学就学坏写作」的跨域冲突问题，CGPO 借鉴牛顿法「用曲率给梯度做预条件」的思想，但不显式算 Hessian，而是把一个 batch 拆成各领域子 batch、**按随机顺序逐域串行更新**——后更新的域天然感受到先更新域留下的曲率扰动，从而在期望上等价于最大化各域梯度内积、隐式对齐跨域梯度；在 Qwen2.5-3B/7B、四领域七基准上平均分稳超联合训练与梯度均衡基线（7B 59.59 vs 联合 56.62），且几乎零额外开销。
@@ -241,10 +709,6 @@ item_total: 400
 **[BranchGRPO: Stable and Efficient GRPO with Structured Branching in Diffusion Models](branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode.md)**
 
 :   BranchGRPO 把扩散/流模型上 GRPO 的"逐条独立采样"改造成一棵共享前缀的分支树，靠树结构同时解决两件事——分支复用前缀摊薄采样开销、叶子奖励反向融合成按深度归一的稠密步级优势——再叠加宽/深剪枝只对有价值子集回传梯度，在 HPSv2.1 图像对齐上比 DanceGRPO 提升最高 16%、单轮训练时间降近 55%，混合变体可达 4.7× 加速。
-
-**[Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?](breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain.md)**
-
-:   通过观察性研究（18 个开源 RPT 模型）和干预性研究（单域 GRPO 训练），系统揭示了强化后训练（RPT/RLVR）的泛化局限：RPT 在训练域内提升显著，但跨域泛化不一致——结构化域（数学↔代码）可互相迁移，但无法泛化到非结构化域（法律/金融/医疗），且这一结论跨算法、模型规模和训练步数保持一致。
 
 **[Breaking Safety Paradox with Feasible Dual Policy Iteration](breaking_safety_paradox_with_feasible_dual_policy_iteration.md)**
 
@@ -274,10 +738,6 @@ item_total: 400
 
 :   针对 RLVR（可验证奖励强化学习）训练 LLM 时探索不足、过早收敛、熵坍塌的问题，CDE 让模型用自身的"好奇心"来引导探索——actor 端用生成回复的困惑度（PPL）、critic 端用多头 critic 价值估计的方差作为探索奖励，无需训练额外表征模块，在 AIME 等数学推理 benchmark 上比标准 GRPO/PPO 稳定提升约 +3 点，还顺带修复了一个被称为"校准坍塌"的训练失效模式。
 
-**[Chain-of-Context Learning: Dynamic Constraint Understanding for Multi-Task VRPs](chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps.md)**
-
-:   提出 Chain-of-Context Learning (CCL)，通过 Relevance-Guided Context Reformulation（RGCR，自适应聚合约束信息构建上下文）和 Trajectory-Shared Node Re-embedding（TSNR，跨轨迹共享节点更新避免冗余计算）实现逐步动态的约束感知解码，在 48 种 VRP 变体（16 分布内 + 32 分布外）上全面超越现有方法。
-
 **[Chessformer: A Unified Architecture for Chess Modeling](chessformer_a_unified_architecture_for_chess_modeling.md)**
 
 :   把棋盘 64 个格子当作 token、再给自注意力加一套随局面动态生成的"几何注意力偏置"(GAB)，Chessformer 用一套统一架构同时把"引擎棋力""人类走子预测""可解释性"三个长期割裂的目标推到 SOTA——79M 参数的 MAIA-3 以不到对手四分之一的体量把人类走子匹配率提到 57.1%，而装进 Leela Chess Zero 的版本涨了 100+ Elo 并在多个顶级机器对弈赛上击败 Stockfish。
@@ -298,14 +758,6 @@ item_total: 400
 
 :   本文把"世界模型的自适应"重新表述为一个上下文学习(ICL)问题，把它拆成"环境识别(ER)"与"环境学习(EL)"两种机制，推导出二者的误差上界，并据此论证：只有**足够长的上下文 + 足够多样的环境**才能催生真正的 EL，进而用线性注意力长上下文世界模型 L2World 在 cart-pole 和室内导航上实证验证了这套理论。
 
-**[Continuous-Time Value Iteration for Multi-Agent Reinforcement Learning](continuous-time_value_iteration_for_multi-agent_reinforcement_learning.md)**
-
-:   提出 VIP（Value Iteration via PINN）框架，首次将物理信息神经网络（PINN）用于求解连续时间多智能体强化学习中的 HJB 偏微分方程，并引入 Value Gradient Iteration（VGI）模块迭代精炼价值梯度，在连续时间 MPE 和 MuJoCo 多智能体任务上始终优于离散时间和连续时间基线。
-
-**[Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning](controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning.md)**
-
-:   CalibRL 将专家数据重新定义为分布校准基线（而非严格模仿目标），通过 LeakyReLU 不对称激活 + 优势加权实现对 MLLM 推理训练中探索-利用平衡的精细控制，解决 RLVR 中的熵崩溃问题，在几何推理等任务上大幅超越 GRPO/DAPO。
-
 **[Convergence of an actor-critic gradient flow for entropy regularised MDPs in general spaces](convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen.md)**
 
 :   本文为连续状态/动作空间、熵正则化的无穷时域 MDP，证明了一类"critic 用 TD、actor 用策略镜像下降"的耦合 actor-critic 梯度流的**稳定性与全局收敛性**，核心结论是：只要让 critic 在一个**指数级更快的时间尺度**上更新，整个流就不会有限时间爆炸，并以指数速率收敛到最优正则化价值函数。
@@ -318,10 +770,6 @@ item_total: 400
 
 :   Critique-RL 用一个不依赖更强监督者标注的在线 RL 方案训练「批评模型」，先用直接的规则奖励把判别力（discriminability）练好，再用基于改写正确率的间接奖励提升有用性（helpfulness）并加正则保住判别力，从而让弱模型也能产出又准又有用的反馈。
 
-**[CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning](cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning.md)**
-
-:   提出 CUDA-L1，一个基于对比强化学习（Contrastive RL）的三阶段流水线框架，将初始 CUDA 能力较弱的 LLM 训练为高效的 CUDA 优化器，在 KernelBench 的 250 个 CUDA 内核上实现平均 3.12× 加速，峰值达 120×，并可跨 GPU 架构迁移。
-
 **[DEAS: DEtached value learning with Action Sequence for Scalable Offline RL](deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl.md)**
 
 :   DEAS 把「连续 H 步动作」当作价值函数的输入单元来做离线 RL，从而像 n-step TD 一样压缩有效规划视野；为了避免动作空间膨胀带来的价值高估，它用 IQL 式的「解耦价值学习」（critic 训练完全不依赖 actor）+ 分类式分布价值估计 + 双折扣因子来稳住训练，在 OGBench 长视野任务上大幅超过 FQL/Q-Chunking 等基线，并能直接挂到 GR00T、π0 这类大规模 VLA 上提升真机操作成功率。
@@ -329,10 +777,6 @@ item_total: 400
 **[Decoupled Q-Chunking](decoupled_q-chunking.md)**
 
 :   针对"分块 critic 能加速价值传播、但要求策略一次开环吐出整段动作块、难学又不灵活"的矛盾，本文提出 Decoupled Q-Chunking（DQC）：把 critic 的动作块长度 $h$ 和策略的动作块长度 $h_a$ 解耦（$h_a \ll h$），让策略只预测一小段动作块，并用一个从大 critic 乐观蒸馏出来的"部分 critic"来引导策略，从而既保留分块 critic 的多步价值传播优势、又绕开长动作块策略难学的问题，在 OGBench 最难的长程目标条件任务上稳定超过此前 SOTA。
-
-**[Deep SPI: Safe Policy Improvement via World Models](deep_spi_safe_policy_improvement_via_world_models.md)**
-
-:   构建了安全策略改进（SPI）的理论框架，将世界模型和表示学习与策略更新保证统一起来：通过基于重要性比率的邻域算子约束策略更新，确保单调改进和收敛；结合局部转移/奖励损失控制世界模型质量和表示稳定性，提出 DeepSPI 算法在 ALE-57 基准上匹配或超越 PPO 和 DeepMDP。
 
 **[DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Tree-based Search](deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew.md)**
 
@@ -362,17 +806,9 @@ item_total: 400
 
 :   本文把分布鲁棒强化学习引入合作式多智能体价值分解，提出 DrIGM 原则，让每个智能体的鲁棒贪心动作仍能拼成全局鲁棒最优联合动作，并在 VDN、QMIX、QTRAN 上实现了对环境分布偏移更稳的鲁棒版本。
 
-**[DiVE-k: Differential Visual Reasoning for Fine-grained Image Recognition](dive-k_differential_visual_reasoning_for_fine-grained_image_recognition.md)**
-
-:   提出 DiVE-k 框架，利用大视觉语言模型自身的 top-k 生成结果构造选择题，通过 GRPO 强化学习训练模型进行差异化视觉推理，在细粒度图像识别的 base-to-novel 泛化上大幅超越现有方法。
-
 **[Diversity-Incentivized Exploration for Versatile Reasoning](diversity-incentivized_exploration_for_versatile_reasoning.md)**
 
 :   DIVER 发现「一组回答的全局序列级多样性」和 LLM 的推理能力强正相关，于是把这种多样性做成一个内在奖励、再用势函数塑形保证最优策略不变、并用条件塑形堵住奖励黑客，从而让 RLVR 在数学推理上既不丢 Pass@1、又显著抬高 Pass@k 和跨域泛化。
-
-**[Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models](divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul.md)**
-
-:   提出 Pram 框架，首次利用多模态语言模型（MLM）求解多商品流（MCF）问题，通过分区将原问题分解为子问题，以多智能体强化学习（MARL）协调各子问题的全局一致性，理论证明收敛到最优解，实测速度比 LP 快 1-2 个数量级且性能接近最优。
 
 **[Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs](do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms.md)**
 
@@ -381,10 +817,6 @@ item_total: 400
 **[Does “Do Differentiable Simulators Give Better Policy Gradients?” Give Better Policy Gradients?](does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic.md)**
 
 :   这是对 Suh et al. (2022) 同名工作的"再审视"：作者用一个只依赖函数值与梯度方差的轻量统计检验（DDCG）取代原来基于 REINFORCE 置信区间的不连续性检测，用单一超参就稳健复现并改进了原方法；更关键的是，他们提出逐步逆方差加权（IVW-H），在 MuJoCo 控制任务上无需任何不连续性检测就超过 GIPPO，从而论证：可控研究里"切换估计器"确实有用，但在实际机器人控制中，**真正的瓶颈往往是方差而非"经验偏差"**。
-
-**[Don't Just Fine-tune the Agent, Tune the Environment](dont_just_fine-tune_the_agent_tune_the_environment.md)**
-
-:   提出 Environment Tuning 训练范式，通过结构化课程、可操作的环境增强反馈和细粒度进度奖励，使 LLM agent 仅用 400 个训练样本即可从零学会复杂的多轮工具使用，同时实现优异的分布外泛化能力。
 
 **[DOPPLER: Dual-Policy Learning for Device Assignment in Asynchronous Dataflow Graphs](doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap.md)**
 
@@ -398,29 +830,9 @@ item_total: 400
 
 :   本文把 HJ-RL（Hamilton-Jacobi 视角的强化学习）从单一的「到达 / 避障 / 可达-避免」扩展到两类双目标问题——到达后持续避障（Reach-Always-Avoid, RAA）和先后到达两个目标（Reach-Reach, RR），证明它们的 Bellman 方程可以**精确分解**为已研究过的简单可达/避免子问题的组合，并据此设计了 DOHJ-PPO 算法，在成功率、安全性和速度上全面超越 10 个拉格朗日类与 HJ-RL 基线。
 
-**[Dual-Robust Cross-Domain Offline Reinforcement Learning Against Dynamics Shifts](dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts.md)**
-
-:   首次在跨域离线 RL 中同时处理训练时鲁棒性（源域-目标域动力学不匹配）和测试时鲁棒性（部署环境动力学偏移）：提出 DROCO 算法，核心是 Robust Cross-Domain Bellman (RCB) 算子——对源域数据施加鲁棒 Bellman 更新、对目标域数据施加标准 in-sample 更新，并通过对偶重构将不可处理的动力学不确定性映射为状态空间扰动，在 D4RL 基准上总分 1105.2 超越次优方法 14%，且在 hard 级别动力学扰动下性能退化仅为基线的一半。
-
-**[Dual Goal Representations](dual_goal_representations.md)**
-
-:   提出"对偶目标表征"（dual goal representation），用"所有状态到目标状态的时间距离集合"来编码目标，理论证明该表征对最优策略恢复是充分的且天然过滤外生噪声，并设计基于非对称内积参数化的实用学习算法，在 OGBench 20 个任务上作为可插拔模块一致提升三种主流离线 GCRL 方法的性能。
-
 **[DuPO: Enabling Reliable Self-Verification via Dual Preference Optimization](dupo_enabling_reliable_self-verification_via_dual_preference_optimization.md)**
 
 :   DuPO 把传统对偶学习从"严格可逆任务对"放宽为"互补依赖关系"——只让对偶任务从主任务输出里重建输入的某个**未知分量**，用重建一致性当自监督奖励，从而在数学推理、多语翻译等不可逆任务上实现无需任何标注的 RL 优化。
-
-**[DVLA-RL: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning](dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_.md)**
-
-:   提出 DVLA-RL 框架，通过双层语义构建（DSC）生成互补的低层属性和高层描述，并以 RL 门控注意力（RLA）动态平衡自注意力和交叉注意力在不同网络层的贡献，实现从低层到高层的层次化视觉-语言对齐，在 9 个少样本学习基准上达到 SOTA。
-
-**[Echo: Towards Advanced Audio Comprehension via Audio-Interleaved Reasoning](echo_towards_advanced_audio_comprehension_via_audio-interleaved_reasoning.md)**
-
-:   提出音频交错推理（audio-interleaved reasoning）新范式，将音频视为推理过程中的主动组件而非静态上下文，使 LALM 在推理时动态定位并重新聆听音频片段。通过 SFT+RL 两阶段训练框架和结构化数据生成流水线，构建 Echo 模型，在专家级和通用音频理解基准上超越 GPT-4o 和 Gemini-2.0-Flash。
-
-**[Efficient Estimation of Kernel Surrogate Models for Task Attribution](efficient_estimation_of_kernel_surrogate_models_for_task_attribution.md)**
-
-:   提出核代理模型（KernelSM）用于任务归因，通过 RBF 核岭回归捕获任务间的非线性交互效应，结合梯度投影的高效估计算法避免重复训练，在数学推理、上下文学习和多目标 RL 等场景下相比线性代理和影响函数基线提升 25% 相关性。
 
 **[Efficient Morphology-Control Co-Design via Stackelberg Proximal Policy Optimization](efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat.md)**
 
@@ -434,10 +846,6 @@ item_total: 400
 
 :   NCRL 先用无奖励、混合质量、多 embodiment 的非策展数据预训练任务无关世界模型，再在在线 RL 阶段通过检索式经验回放和行为克隆先验策略引导探索，显著缓解离线预训练分布与在线微调分布错配，在 72 个视觉运动控制任务上用 150k 交互步达到接近从头训练数倍样本预算的效果。
 
-**[EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph](egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap.md)**
-
-:   提出 Egg-SR 统一框架，通过等价图（e-graph）将符号等价性嵌入 MCTS、DRL 和 LLM 三类符号回归方法中，分别实现子树剪枝、梯度方差降低和反馈提示增强。理论证明 Egg-MCTS 收紧遗憾界、Egg-DRL 降低梯度估计方差，实验验证一致提升表达式发现精度。
-
 **[Ego-Foresight: Self-supervised Learning of Agent-Aware Representations for Improved RL](ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv.md)**
 
 :   受人类"运动预测"启发，Ego-Foresight 用"智能体动起来时其身体配置可被未来动作预测"这一线索，**无需任何监督掩码**就把智能体特征从场景特征中解耦出来，作为辅助任务接到 DrQ-v2 和 TD-MPC2 上，显著提升视觉 RL 的样本效率与性能。
@@ -450,21 +858,9 @@ item_total: 400
 
 :   EMFuse 把"直接策略融合"和"动力学模型融合"两件看似不同的事，统一到能量基模型（EBM）这一套语言下——能量相加等价于分布相乘（专家乘积 PoE），由此既能在推理时免训练地融合多个 LLM 专家，又能用一个新架构 ADETM 避开融合动力学集成时的指数级爆炸，在离散决策基准上涨 0.34%–6.63%、在 D4RL 连续控制上平均多拿 2.3–7.4 个归一化分。
 
-**[Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search](enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear.md)**
-
-:   本文提出 AIGB-Pearl，给"生成式自动出价"（AIGB）配上一个轨迹评估器作为离线 reward 信号，并用一套有理论保证的 **KL-Lipschitz 约束 score-maximization** 让生成规划器安全地探索离线数据集之外的高质量轨迹，从而突破纯模仿学习的性能天花板。
-
 **[Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs](enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn.md)**
 
 :   这篇论文系统地比较了 SFT 和 RL 两种后训练范式对「模型融合（model merging）」的影响，发现 RL 训练出的模型在被融合后性能掉得远比 SFT 少，并从 on-policy 数据、RL 优化目标的自适应衰减、正负样本联合优化三个角度给出了实证与理论解释。
-
-**[Entropy-Preserving Reinforcement Learning (REPO / ADAPO)](entropy-preserving_reinforcement_learning.md)**
-
-:   本文揭示了策略梯度 RL 算法在 LLM 后训练中系统性导致策略熵坍缩的理论根因（优势函数与对数概率的正相关性），并提出两种互补的解法：REPO（通过修改优势函数去相关）和 ADAPO（自适应非对称裁剪），在交互式工具使用任务上实现 SOTA 性能。
-
-**[Entropy Regularizing Activation: Boosting Continuous Control, Large Language Models, and Image Classification with Activation as Entropy Constraints](entropy_regularizing_activation_boosting_continuous_control_large_language_model.md)**
-
-:   ERA（Entropy Regularizing Activation）通过在网络输出层附加专门设计的激活函数来施加熵下界约束，无需修改损失函数，一套框架同时提升连续控制 RL、LLM 推理和图像分类的性能。
 
 **[Erase to Improve: Erasable Reinforcement Learning for Search-Augmented LLMs](erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms.md)**
 
@@ -478,33 +874,13 @@ item_total: 400
 
 :   EUBRL 把"认知不确定性"通过概率推断直接写进 RL 目标函数，用一个二值"不确定变量"在探索与利用之间自适应切换，理论上首次在无折扣无限时域 MDP 下同时拿到接近 minimax 最优的后悔界与样本复杂度。
 
-**[ExGRPO: Learning to Reason from Experience](exgrpo_learning_to_reason_from_experience.md)**
-
-:   首次系统研究什么样的推理经验对RLVR最有价值，发现中等难度问题+低熵轨迹最有效，据此提出ExGRPO框架进行经验管理和混合策略优化，在数学推理上平均+3.5分，通用推理+7.6分。
-
-**[Exo-Plore: Exploring Exoskeleton Control Space through Human-Aligned Simulation](exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation.md)**
-
-:   提出 Exo-plore 框架，通过神经力学仿真与深度强化学习相结合，无需真人实验即可优化髋关节外骨骼控制参数，并能推广到病理步态场景。
-
 **[Expertise Can Be Helpful for Reinforcement Learning-based Macro Placement](expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement.md)**
 
 :   EXPlace 把芯片布局工程师多年沉淀的四类专家知识（数据流、宏单元分组、外围偏置、I/O 隔离）显式编码成 RL 的稠密奖励与状态掩码，再用 DPO 模仿专家"基于后端 PPA 反馈迭代精修"的工作流做时序微调，让 RL 布局首次在 TNS/WNS 等真实 sign-off 指标上大幅领先解析式、黑盒和 RL 同行。
 
-**[Exploration vs Exploitation: Rethinking RLVR through Clipping, Entropy, and Spurious Reward](exploration_vs_exploitation_rethinking_rlvr_through_clipping_entropy_and_spuriou.md)**
-
-:   通过理论推导和跨模型实验，证明 RLVR 中裁剪偏差提供的学习信号可忽略不计（≤1/17），真正起作用的是裁剪对策略熵的隐式压缩效应，并提出奖励误标模型解释为何随机奖励能让强模型获益。
-
-**[Exploratory Diffusion Model for Unsupervised Reinforcement Learning](exploratory_diffusion_model_for_unsupervised_reinforcement_learning.md)**
-
-:   ExDM 首次把扩散模型引入无监督强化学习，用扩散模型拟合 replay buffer 中异质的状态分布，并以"拟合得不好的区域"作为 score-based 内在奖励驱动探索，同时给扩散策略设计了带收敛保证的高效在线微调算法。
-
 **[EXPO: Stable Reinforcement Learning with Expressive Policies](expo_stable_reinforcement_learning_with_expressive_policies.md)**
 
-:   EXPO 用"基础表达性策略只做模仿学习 + 轻量高斯编辑策略最大化 Q 值 + 即时挑选最高价值动作"的组合，绕开了对扩散/流匹配策略直接做价值反传的不稳定问题，实现了样本效率 2-3 倍提升的在线 RL 微调。
-
-**[FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning](fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning.md)**
-
-:   针对 RLVR 训练中"答案正确但推理有缺陷"的 flawed-positive rollout 问题，提出 FAPO 算法：用 GenRM 检测缺陷推理，通过无参数奖励惩罚机制实现"先利用后抑制"的自然学习轨迹，同时提升结果正确性、过程可靠性和训练稳定性。
+:   给定离线数据和可选的预训练表达性策略，EXPO 用模仿学习训练基础策略，另用轻量高斯策略编辑动作以最大化 Q 值，并在运行时挑出候选中价值最高的动作；这样无需沿扩散或流匹配策略的去噪链反传价值梯度，在线强化学习微调的样本效率提高到原来的 2–3 倍。
 
 **[Fine-tuning Behavioral Cloning Policies with Preference-Based Reinforcement Learning](fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn.md)**
 
@@ -518,10 +894,6 @@ item_total: 400
 
 :   把 Q 函数从"单个网络一次性映射出标量"改写成"一个速度场经多步数值积分流向 Q 值"，用 flow-matching 给值学习引入逐步密集监督，从而能靠增加积分步数（而非单纯加深加宽）来扩展 critic 的容量，在离线 RL 难任务上把成功率拉到约 1.8 倍。
 
-**[Flow Actor-Critic for Offline Reinforcement Learning (FAC)](flow_actor-critic_for_offline_reinforcement_learning.md)**
-
-:   FAC 首次联合利用流模型（continuous normalizing flow）同时构建表达力强的 actor 策略和基于精确密度估计的 critic 惩罚机制，通过识别 OOD 区域对 Q 值进行选择性保守估计，在 OGBench 55 个任务上以 60.3 平均分大幅超越此前最佳的 43.6。
-
 **[Flow Matching Policy Gradients](flow_matching_policy_gradients.md)**
 
 :   本文提出 **Flow Policy Optimization (FPO)**，把条件 flow matching 损失直接塞进 PPO-clip 框架，用「新旧策略 CFM 损失之差的指数」当作似然比的代理，从而能在不计算流模型精确似然、也不绑定任何采样器的前提下，用纯 on-policy 策略梯度从零训练扩散/流式策略，在连续控制和欠条件人形控制上达到甚至超过高斯策略。
@@ -534,10 +906,6 @@ item_total: 400
 
 :   论文用一个去污染的字符串变换合成任务证明：当 LLM 已通过预训练掌握"原子技能"后，**只要 RL 训练显式激励"组合"**，它就能真正学到原子技能无法解释的全新组合技能，并泛化到更深的嵌套层级乃至完全不同的任务——直接反驳了"RL 只是重排基座模型已有能力"的悲观观点。
 
-**[From Narrow to Panoramic Vision: Attention-Guided Cold-Start Reshapes Multimodal Reasoning](from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_.md)**
-
-:   发现多模态 LLM 的推理性能与视觉注意力分数（VAS）高度相关（r=0.96），提出 AVAR 框架通过视觉锚定数据合成、注意力引导训练目标和视觉锚定奖励塑造三个阶段提升 VAS，在 77 个基准上平均提升 7%。
-
 **[From Observations to Events: Event-Aware World Models for Reinforcement Learning](from_observations_to_events_event-aware_world_models_for_reinforcement_learning.md)**
 
 :   受认知科学"人类把连续感知流切分成离散事件"启发，本文提出通用框架 EAWM，让世界模型在预测未来观测之外**额外预测"事件"**（亮度/数值/类别的显著变化），从而学到紧凑的运动学表征，把 DreamerV3、Simulus 等强基线在 Atari/Craftax/DMC 等 benchmark 上提升 10%–45%。
@@ -545,10 +913,6 @@ item_total: 400
 **[From Ticks to Flows: Dynamics of Neural Reinforcement Learning in Continuous Environments](from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi.md)**
 
 :   把连续控制的深度 RL 建模成一个连续时间随机过程，引入"环境时钟"和"梯度时钟"两个时间尺度，并用 Itô-Taylor 展开 + 无限宽线性化网络，首次推导出在每个梯度步状态分布如何无穷小演化的方程，最终化简为一个只有五个时变量的闭合系统。
-
-**[From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for RL of Open-ended Generation](from_verifiable_dot_to_reward_chain_harnessing_verifiable_reference-based_reward.md)**
-
-:   提出 RLVRR 框架，将 RLVR（强化学习+可验证奖励）从数学/代码推理扩展到开放式文本生成：从高质量参考答案中提取关键词序列（内容奖励）和可执行 Python 检查函数（风格奖励），构成"奖励链"替代单点验证信号，在 10+ 个 benchmark 上以 10K 数据超越 100K SFT 和高级奖励模型。
 
 **[Frozen Policy Iteration: Computationally Efficient RL under Linear $Q^{\pi}$ Realizability for Deterministic Dynamics](frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil.md)**
 
@@ -565,10 +929,6 @@ item_total: 400
 **[GEM: A Gym for Agentic LLMs](gem_a_gym_for_generalist_llms.md)**
 
 :   GEM 是面向 LLM 智能体时代的开源"环境模拟器"——对标 OpenAI-Gym，提供统一的环境-智能体接口、异步向量化执行、丰富工具与 24 个标准化多轮环境，并配套提出可兼容稠密分步奖励与任意折扣因子的 REINFORCE + Return Batch Normalization (ReBN) 基线算法。
-
-**[General search techniques without common knowledge for imperfect-information games, and application to superhuman Fog of War chess](general_search_techniques_without_common_knowledge_for_imperfect-information_gam.md)**
-
-:   本文提出 Obscuro，通过不枚举共同知识集合的知识受限子博弈搜索、单边 GT-CFR 扩展和策略净化，把实时不完美信息搜索扩展到 Fog of War chess，并首次在该游戏中达到超人水平。
 
 **[Generalization of RLVR Using Causal Reasoning as a Testbed](generalization_of_rlvr_using_causal_reasoning_as_a_testbed.md)**
 
@@ -614,10 +974,6 @@ item_total: 400
 
 :   把智能体的局部感知建成一张随时间演化的图，用图上"智能体节点—目标节点"之间的**有效电阻 (Effective Resistance)** 的变化作为稠密内在奖励，从谱图论角度给稀疏奖励探索提供了有理论保证、无需预训练的 on-policy 引导信号。
 
-**[GraphOmni: A Comprehensive and Extensible Benchmark Framework for Large Language Models on Graph-theoretic Tasks](graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_.md)**
-
-:   提出 GraphOmni 基准框架，在 7 种图类型 × 7 种序列化格式 × 9 种提示策略的 241K 查询上系统评估 11 个 LLM 的图论推理能力，揭示三维度间的复杂交互效应，并设计 RL 引导的组合搜索方法以 25% 成本保持约 90% 最优准确率。
-
 **[GRL-SNAM: Geometric Reinforcement Learning with Differential Hamiltonians for Navigation and Mapping in Unknown Environments](grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav.md)**
 
 :   把"导航+建图"重写成余切丛上的 Hamiltonian 能量优化问题，用学到的能量景观的梯度直接生成控制动作，替代了主流 RL 的 Bellman 自举，从而在只观测局部、几乎不建全局地图的条件下完成高质量导航并泛化到未见环境。
@@ -638,17 +994,9 @@ item_total: 400
 
 :   针对"用特权信息训练老师再蒸馏给学生"时常出现的**模仿差距**问题，提出 GPO 框架：让 guider（用特权信息）和 learner（只看部分观测）**同时协同训练**，并通过"回溯"约束把 guider 始终拉回到 learner 能模仿的范围内，从理论上保证学生的监督学习等价于直接 RL，从而既榨干特权信息又不留下学不会的"过于优秀的老师"。
 
-**[Helix: Evolutionary Reinforcement Learning for Open-Ended Scientific Problem Solving](helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv.md)**
-
-:   提出 HELIX 框架，将强化学习（GRPO）与进化算法（NSGA-II）结合用于开放式科学问题求解：RL 迭代优化策略，进化机制平衡解的质量与多样性，in-context learning 利用历史解指导探索，仅用 14B 模型在圆填充、机器学习任务等 20 个任务中超越 GPT-4o 流水线。
-
 **[Heterogeneous Agent Q-weighted Policy Optimization](heterogeneous_agent_q-weighted_policy_optimization.md)**
 
 :   HAQO 把"顺序优势更新 + Q-加权扩散策略 + 熵正则"三件套统一进一个框架，让异构多智能体既能用扩散模型表达多模态策略，又能像信赖域方法那样保证联合回报单调改进。
-
-**[How Far Can Unsupervised RLVR Scale LLM Training?](how_far_can_unsupervised_rlvr_scale_llm_training.md)**
-
-:   对无监督可验证奖励强化学习（URLVR）进行全面分析，揭示所有内在奖励方法本质上都是在"锐化"模型初始分布，导致先升后降的不可避免崩溃模式；提出Model Collapse Step作为模型先验指标，并指出外部奖励方法是突破可扩展性瓶颈的方向。
 
 **[How to Lose Inherent Counterfactuality in Reinforcement Learning](how_to_lose_inherent_counterfactuality_in_reinforcement_learning.md)**
 
@@ -674,10 +1022,6 @@ item_total: 400
 
 :   本文提出 VI2N（Value Iteration with Value of Information Network），把"成对启发式"（Pairwise Heuristic）做成可微的卷积网络模块，让价值迭代网络第一次能在高感知歧义的部分可观测导航环境中学会"先消除不确定性、再去拿奖励"的策略。
 
-**[Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents](information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m.md)**
-
-:   IGPO 把每一轮 agent-环境交互看作"逐步逼近真值"的过程，用模型自身对 ground-truth 的置信度增量当作轮级稠密奖励，无需外部奖励模型或蒙特卡洛估计，就缓解了多轮 RL 里 outcome 奖励稀疏导致的优势塌缩问题。
-
 **[Instance-Dependent Fixed-Budget Pure Exploration in Reinforcement Learning](instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning.md)**
 
 :   本文首次研究 MDP 中的固定预算纯探索问题，提出 BREA 算法——只输入交互预算 B，就能给出 instance-dependent 的「ε-uniform」失败概率上界（对所有超过预算阈值的精度 ε 同时成立），把策略识别从「需要预先指定精度 ε 和置信度 δ」的 PAC 范式中解放出来。
@@ -689,10 +1033,6 @@ item_total: 400
 **[Inter-Agent Relative Representations for Multi-Agent Option Discovery](inter-agent_relative_representations_for_multi-agent_option_discovery.md)**
 
 :   本文提出一种**面向智能体间相对关系**的联合状态抽象：先估计一个让全队对齐成本最小的"Fermat 状态"，再以各智能体到它的逐维时序距离作为新的状态表示，在此之上做图拉普拉斯 eigenoption 分解，从而发现数量更少、协调性更强的多智能体联合 option。
-
-**[Is Pure Exploitation Sufficient in Exogenous MDPs with Linear Function Approximation?](is_pure_exploitation_sufficient_in_exogenous_mdps_with_linear_function_approxima.md)**
-
-:   证明在外生MDP（Exo-MDP，不确定性仅来自独立于智能体动作的外生输入）中，纯利用（无探索）策略即可达到次线性遗憾界——表格情形下PTO算法达到 $\tilde{O}(H^2|\Xi|\sqrt{K})$，线性函数逼近下LSVI-PE算法遗憾与特征维度和外生状态空间多项式相关、与内生状态/动作空间无关。
 
 **[J1: Incentivizing Thinking in LLM-as-a-Judge via Reinforcement Learning](j1_incentivizing_thinking_in_llm-as-a-judge_via_reinforcement_learning.md)**
 
@@ -714,17 +1054,9 @@ item_total: 400
 
 :   KATS把专家闭环行为学习成 Koopman 潜空间里的线性动力学，再用与该动力学近似对易的潜空间对称变换整条合成新轨迹，并通过逆动力学补回动作，从而在低数据多样性的离线模仿学习与少样本离线强化学习任务上显著提升策略性能。
 
-**[LadderSym: A Multimodal Interleaved Transformer for Music Practice Error Detection](laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio.md)**
-
-:   提出LadderSym架构解决音乐练习错误检测任务，通过交替式跨流对齐模块（Ladder）克服晚期融合的对齐不足，并用符号乐谱提示（Sym）减少纯音频乐谱的频率歧义，在MAESTRO-E上将漏音F1从26.8%提升到56.3%。
-
 **[LaSeR: Reinforcement Learning with Last-Token Self-Rewarding](laser_reinforcement_learning_with_last-token_self-rewarding.md)**
 
 :   LaSeR 把 LLM 对自己答案的正确性判断压缩到“答案最后一个 token 之后某个特殊 token 的 log-prob”里，用一个 MSE 辅助损失把这个 last-token self-rewarding score 对齐到 verifier 奖励，从而在几乎不增加推理成本的情况下同时提升 RLVR 推理能力和测试时自验证能力。
-
-**[Latent Wasserstein Adversarial Imitation Learning](latent_wasserstein_adversarial_imitation_learning.md)**
-
-:   提出LWAIL方法，用ICVF从少量随机数据学习动态感知的潜空间表示，将Wasserstein距离的"地面度量"从欧氏距离升级为潜空间距离，仅用单条状态轨迹即可达到专家级模仿性能。
 
 **[Learn More with Less: Uncertainty Consistency Guided Query Selection for RLVR](learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr.md)**
 
@@ -734,17 +1066,9 @@ item_total: 400
 
 :   SPEAR 用"课程调度的自模仿学习 + 内在奖励塑形"，让 agentic LLM 在训练早期靠工具交互大胆探索、后期靠回放成功经验稳健利用，在不依赖外部专家示范的前提下实现"先学规矩、再信战果"的渐进式探索-利用平衡。
 
-**[Learn to Reason Efficiently with Adaptive Length-based Reward Shaping](learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping.md)**
-
-:   本文把各种"压缩长推理链"的 RL 方法统一进一个"长度奖励塑形"框架，并基于该视角提出阶跃式奖励 LASER 及其动态、难度感知版本 LASER-D，在 1.5B–32B 五个推理模型上同时提升准确率与 token 效率（AIME24 上 +5.3 准确率、-64% token）。
-
 **[Learning Dynamics Feature Representation via Policy Attention for Dynamic Path Planning in Urban Road Networks](learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p.md)**
 
 :   针对 RL 解动态路径规划时「全局动态信息完整但太贵、局部动态高效但漏关键信息」的两难，本文用「策略注意力筛任务相关子图 + n-hop 邻域抽节点局部特征」的分层蒸馏，把高维全局路网动态压成紧凑且近似满足马尔可夫性的状态，给任意 RL 主干提速且提质。
-
-**[Learning from Synthetic Data Improves Multi-hop Reasoning](learning_from_synthetic_data_improves_multi-hop_reasoning.md)**
-
-:   发现在完全虚构的规则生成合成数据上做RLVR训练，能显著提升LLM在真实多跳推理任务上的表现（Qwen3-0.6B提升56%-131%），因为模型学到了知识组合这一通用推理技能而非记忆事实知识。
 
 **[Learning From the Past with Cascading Eligibility Traces](learning_from_the_past_with_cascading_eligibility_traces.md)**
 
@@ -762,18 +1086,6 @@ item_total: 400
 
 :   针对无动作视频预训练世界模型时"被迫预测单一确定性未来"的痛点，本文提出 HAUWM，用集成动力学头 + 可变时域预测，并通过一个 Horizon-Calibrated Uncertainty (HCU) 损失显式逼迫预测方差随预测时域单调增长，从而学到"对时间有信心衰减意识"的隐空间，下游控制任务上显著超过 SOTA。
 
-**[Learning to Generate Unit Test via Adversarial Reinforcement Learning](learning_to_generate_unit_test_via_adversarial_reinforcement_learning.md)**
-
-:   提出UTRL框架，通过对抗RL迭代训练单元测试生成器和代码生成器——测试生成器学习生成能区分LLM代码与正确代码的判别性测试用例，代码生成器学习通过这些测试——Qwen3-4B训练后超越GPT-4.1的测试生成质量。
-
-**[Learning to Orchestrate Agents in Natural Language with the Conductor](learning_to_orchestrate_agents_in_natural_language_with_the_conductor.md)**
-
-:   用GRPO训练一个7B Qwen2.5模型作为"Conductor"，通过自然语言输出完整的Agent工作流（子任务指令+worker分配+通信拓扑访问列表），协调GPT-5/Claude Sonnet 4/Gemini 2.5 Pro等frontier模型，仅用960题×200迭代训练，在7个推理benchmark上平均77.27%超越所有单模型（GPT-5为74.78%）和多Agent基线。
-
-**[Learning to Play Multi-Follower Bayesian Stackelberg Games](learning_to_play_multi-follower_bayesian_stackelberg_games.md)**
-
-:   首次系统研究多追随者贝叶斯Stackelberg博弈（BSG）的在线学习问题，通过对领导者策略空间进行"最佳响应区域"几何分割，在类型反馈下实现 $\tilde{O}(\sqrt{\min\{L, nK\} \cdot T})$ 的遗憾界——该界不随追随者数 $n$ 呈多项式增长，并证明了几乎匹配的 $\Omega(\sqrt{\min\{L, nK\}T})$ 下界。
-
 **[Learning to Reason as Action Abstractions with Scalable Mid-Training RL](learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl.md)**
 
 :   本文首次从理论上刻画了"中训练 (mid-training) 如何塑造后训练 RL"，指出有效的中训练应在**时间动作抽象 (temporal action abstraction)** 而非原始 token 空间中学习，并据此提出 RA3——一个用自监督 RL 发现潜在推理结构、再 SFT 回灌的可扩展中训练算法。
@@ -786,10 +1098,6 @@ item_total: 400
 
 :   把多目标 RL 中常被当作"已知常量"的偏好权重，建模成**会随情境漂移的隐变量**，用变分推断在线维护一个"现在什么最重要"的后验信念，并与偏好条件 actor–critic 联合训练，让智能体在事件驱动的分布漂移后快速重排目标优先级。
 
-**[Less is More: Clustered Cross-Covariance Control for Offline RL](less_is_more_clustered_cross-covariance_control_for_offline_rl.md)**
-
-:   本文揭示了离线RL中标准平方误差目标会引入有害的TD交叉协方差，并提出C⁴（Clustered Cross-Covariance Control for TD）方法，通过分区缓冲区采样和显式梯度校正惩罚来抑制这一效应，在小数据集和OOD区域主导的场景下实现高达30%的回报提升。
-
 **[Leveraging Explanation to Improve Generalization of Meta Reinforcement Learning](leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning.md)**
 
 :   模仿"人犯错后回去复习最相关的旧题"的策略：先用样本解释找出与适应得差的任务最相关的"关键训练任务"，再用条件互信息引导元策略对这些关键任务"多加注意"——通过学一个最优的 mixup 增强分布把更多关键任务信息写进元参数，从而 post-hoc 地修好元强化学习的不均衡泛化。
@@ -797,14 +1105,6 @@ item_total: 400
 **[Local Reinforcement Learning with Action-Conditioned Root Mean Squared Q-Functions](local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio.md)**
 
 :   受 Forward-Forward 算法的"goodness 函数"启发，本文提出 **ARQ（动作条件化的均方根 Q 函数）**——把局部 RL 中每个细胞输出的隐向量用"减均值后求均方根（即标准差）"直接读成标量 Q 值，并把动作以 one-hot 拼到模型输入端做条件化，从而摆脱了此前无反向传播方法中"输出维度必须等于动作数"的限制，在 MinAtar 和 DeepMind Control 上既超过 SOTA 局部 RL 方法 AD，又在多数任务上击败了用反向传播训练的 DQN/SAC。
-
-**[LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards](longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards.md)**
-
-:   提出 LongRLVR，通过在 RLVR 训练中引入可验证的上下文奖励（context reward），解决长上下文场景下仅靠最终答案奖励导致的上下文定位（grounding）梯度消失问题，显著提升 LLM 长上下文推理能力。
-
-**[LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning](longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning.md)**
-
-:   提出 LongWriter-Zero：从基础模型出发，不依赖任何标注或合成数据，仅通过 GRPO 强化学习 + 三维度复合奖励模型（长度 / 质量 / 格式），涌现出超长高质量文本生成能力，在 WritingBench 上以 32B 参数量超越 DeepSeek-R1 和 Qwen3-235B 等 100B+ 模型。
 
 **[Look-ahead Reasoning with a Learned Model in Imperfect Information Games](look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games.md)**
 
@@ -814,10 +1114,6 @@ item_total: 400
 
 :   LATR 用"分叉—前瞻模拟—剪枝"的树状 rollout 替换 RLVR 中独立的 token 级随机采样，在固定生成预算下显式制造轨迹级多样性，让 GRPO/DAPO 学习提速 131%、最终 pass@1 提升 4.2%。
 
-**[LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts](loongrl_rl_for_reasoning_long_contexts.md)**
-
-:   提出 LoongRL，通过构建 KeyChain 合成数据进行强化学习训练，使 LLM 涌现出 plan–retrieve–reason–recheck 的长上下文推理模式，仅在 16K 上下文上训练即可泛化到 128K，14B 模型达到 74.2 分接近 o3-mini (74.5) 和 DeepSeek-R1 (74.9)。
-
 **[MAGE: Multi-scale Autoregressive Generation for Offline Reinforcement Learning](mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning.md)**
 
 :   把图像领域的「多尺度自回归（VAR）」搬到离线 RL 的轨迹建模上：先生成一条粗粒度的全局轨迹草图，再逐层自回归地细化到细粒度，从而在长程稀疏奖励任务上同时兼顾全局连贯性与局部可控性。
@@ -825,10 +1121,6 @@ item_total: 400
 **[MARL2Grid-TR: A Multi-Agent RL Benchmark in Power Grid Operations](marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations.md)**
 
 :   本文提出 MARL2Grid-TR——首个面向真实输电网"拓扑优化 + 再调度/削减"控制的多智能体 RL 基准，基于法国 TSO 的高保真仿真平台 Grid2Op，把电网控制建模成多智能体协作任务，并用实验证明当前主流 MARL 方法在真实约束下尤其在高维拓扑任务上几乎全军覆没。
-
-**[MARS-Sep: Multimodal-Aligned Reinforced Sound Separation](mars-sep_multimodal-aligned_reinforced_sound_separation.md)**
-
-:   MARS-Sep 将查询条件声音分离重新建模为强化学习问题，通过分解 Beta 掩码策略在时频域上进行随机决策，并利用渐进式对齐的多模态编码器提供语义奖励信号，在信号保真度和语义一致性上同时取得提升。
 
 **[Masked Skill Token Training for Hierarchical Off-Dynamics Transfer](masked_skill_token_training_for_hierarchical_off-dynamics_transfer.md)**
 
@@ -838,25 +1130,9 @@ item_total: 400
 
 :   PoRSE 让 LLM 不只生成目标导向奖励，还顺手设计一个"功能可供性状态空间"来驱动任务相关的探索，再用一套在线策略改进流程动态权衡两者，在 24 个机器人操作/运动任务上刷新 SOTA 并首次攻克两个此前无解的难任务。
 
-**[Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning](mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen.md)**
-
-:   SparseRL 把预训练代码大模型当作随机策略、把编译器+执行器当作环境，用 PPO + 分层奖励（编译/正确/执行效率）端到端学习为每个动态输入稀疏矩阵生成高性能 SpMV/SpMM CUDA 代码，编译率提升约 20%、生成代码平均快 30%。
-
 **[MATH-Beyond: A Benchmark for RL to Expand Beyond the Base Model](math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model.md)**
 
 :   作者指出现在流行的数学推理 RL 基准（MATH-500、AIME24）在 pass@1024 下早被开源基座模型几乎全解，导致 RL 微调只是在"磨锐"已有解法而非"发现"新能力；为此他们构造了 MATH-Beyond——一套刻意让 ≤8B 开源模型在 1024 次采样下仍解不出的高中竞赛题集，把评测目标从"提高 pass@k"转向"扩张基座模型的推理边界"。
-
-**[Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation](mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene.md)**
-
-:   把"平均速度场"引入 RL 策略，用一步采样就能从高斯噪声直接生成多模态最优动作，再用一个瞬时速度约束（IVC）补上缺失的边界条件保证学习精度，从而在保留 flow 策略表达力的同时把训练/推理速度拉满。
-
-**[Menlo: From Preferences to Proficiency – Evaluating and Modeling Native-like Quality Across 47 Languages](menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua.md)**
-
-:   提出 Menlo 框架，基于受众设计理论将母语级响应质量分解为四个维度，构建了覆盖 47 种语言变体的 6423 条标注偏好对数据集，并发现配对评估+RL 训练的 LLM 裁判可达到接近人类标注员的水平。
-
-**[MergeMix: A Unified Augmentation Paradigm for Visual and Multi-Modal Understanding](mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin.md)**
-
-:   MergeMix 提出了一种基于 token merging 的 mixup 数据增强方法，通过双部软匹配在注意力空间生成混合图像，并将混合比例作为偏好优化中的软边际，在图像分类和多模态大模型两个场景下统一了 SFT 和 RL 训练范式。
 
 **[Minimax Optimal Adversarial Reinforcement Learning](minimax_optimal_adversarial_reinforcement_learning.md)**
 
@@ -882,14 +1158,6 @@ item_total: 400
 
 :   MOBODY 把"动力学失配下的离线 RL"从"过滤/惩罚高偏移源数据"转向"直接学一个准确的目标域动力学模型并 rollout 探索"，用双动作编码器 + 共享状态/转移函数学到目标动力学，再配合目标 Q 加权的行为克隆做策略优化，在 MuJoCo/Adroit 上平均提升 25%–44%。
 
-**[ROMI: Model-based Offline RL via Robust Value-Aware Model Learning with Implicitly Differentiable Adaptive Weighting](model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif.md)**
-
-:   ROMI 通过 Wasserstein 对偶将动力学不确定集转化为状态不确定集来实现鲁棒的价值感知模型学习，并用隐式可微的自适应加权机制平衡动力学精度与价值感知，解决了 RAMBO 方法中的 Q 值低估和梯度爆炸问题，在 D4RL 和 NeoRL 上达到模型基离线 RL 的 SOTA。
-
-**[Model Predictive Adversarial Imitation Learning for Planning from Observation](model_predictive_adversarial_imitation_learning_for_planning_from_observation.md)**
-
-:   提出 MPAIL（Model Predictive Adversarial Imitation Learning），将 MPPI 规划器嵌入对抗模仿学习循环，首次实现端到端的仅观测规划框架（Planning-from-Observation），在泛化性、鲁棒性、可解释性和样本效率上全面优于基于策略的 AIL 方法，并在真实世界机器人导航中从单条观测演示成功部署。
-
 **[Multi-Agent Guided Policy Optimization](multi-agent_guided_policy_optimization.md)**
 
 :   MAGPO 用一个**自回归联合"引导者"策略**做集中式协调探索，并通过 KL 对齐把它约束在去中心化"学习者"策略能实现的范围内，既保住了 CTDE 的可部署性，又给出了单调策略改进的理论保证。
@@ -898,13 +1166,9 @@ item_total: 400
 
 :   MLES 把多模态大模型当作"会看回放的策略程序员"，配合演化搜索直接生成可读的程序化控制策略——用执行画面（行为证据）诊断失败模式并定向修改代码，在 Lunar Lander 和 Car Racing 上做到了和 PPO 相当的性能，同时全程透明可追溯。
 
-**[Near-Optimal Second-Order Guarantees for Model-Based Adversarial Imitation Learning](near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn.md)**
+**[Multistep Quasimetric Learning for Scalable Goal-Conditioned Reinforcement Learning](scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista.md)**
 
-:   提出 MB-AIL（基于模型的对抗模仿学习）算法，在一般函数逼近下建立了无视域（horizon-free）的二阶样本复杂度上界，结合新构建的困难实例上的信息论下界，证明 MB-AIL 在在线交互的样本复杂度上达到极小极大最优（相差对数因子）。
-
-**[Nearly-Optimal Bandit Learning in Stackelberg Games with Side Information](nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information.md)**
-
-:   本文通过将Stackelberg博弈中的领导者效用空间线性化，提出了一种约简到线性上下文赌臂问题的算法，在带侧信息的赌臂反馈设置下将遗憾界从 $\tilde{O}(T^{2/3})$ 改进到近似最优的 $\tilde{O}(T^{1/2})$。
+:   本文提出 MQE（Multistep Quasimetric Estimation），把多步蒙特卡洛回传嫁接到拟度量距离架构上，端到端学一个满足三角不等式的目标条件 Q 函数，在最长 4000 步的离线 GCRL 任务和真实机械臂多阶段操作上首次实现了无层级、无规划器的"拼接"（stitching）与组合泛化。
 
 **[Neural Predictor-Corrector: Solving Homotopy Problems with Reinforcement Learning](neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning.md)**
 
@@ -938,49 +1202,25 @@ item_total: 400
 
 :   这篇论文针对 Decision Transformer 这类「把强化学习当序列建模」的方法容易过拟合历史次优子轨迹、拼不出更优轨迹的问题，提出 QDFFDT：用一个可学习的、随状态变化的融合系数，把「全局序列特征」和「局部单步马尔可夫特征」自适应地加权融合，再叠加 Q 学习模块做价值引导，在 D4RL 基准上达到 SOTA。
 
-**[On-Policy RL Meets Off-Policy Experts: Harmonizing Supervised Fine-Tuning and Reinforcement Learning via Dynamic Weighting](on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei.md)**
-
-:   本文提出 CHORD，把 SFT 从一个独立训练阶段重构为 on-policy RL 过程里**动态加权的辅助目标**，再用「全局系数 $\mu$ + token 级加权函数 $\phi(\cdot)$」的双控机制平滑吸收专家数据，在数学推理和工具调用任务上稳定超过 SFT-then-RL 等基线。
-
-**[On Discovering Algorithms for Adversarial Imitation Learning](on_discovering_algorithms_for_adversarial_imitation_learning.md)**
-
-:   提出 DAIL——首个元学习对抗性模仿学习算法：将 AIL 分解为密度比估计和奖励赋值(RA)两阶段，用 LLM 引导的进化搜索自动发现最优 RA 函数 $r_{\text{disc}}$，在未见环境和策略优化器上泛化并超越所有人工设计基线。
-
 **[On Predictability of Reinforcement Learning Dynamics for Large Language Models](on_predictability_of_reinforcement_learning_dynamics_for_large_language_models.md)**
 
 :   本文发现 LLM 在 RL 训练中的参数更新矩阵 $\Delta W$ 几乎被它的 Rank-1 子空间所主导（单一方向就能恢复 99% 以上的推理增益），且这个子空间随训练近似线性演化、可从早期 checkpoint 外推；据此提出免调参的加速框架 AlphaRL，用前 40% 训练步外推出最终更新，最高 2.5× 加速且保留 >96% 推理性能。
-
-**[On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification](on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re.md)**
-
-:   从RL策略梯度视角数学证明SFT梯度隐式编码了逆概率加权(1/π_θ)的病态奖励结构→低概率token梯度过大导致泛化受限，提出DFT(Dynamic Fine-Tuning)仅需一行代码修改(CE loss乘token概率：$-p\log p$)消除逆概率加权→在数学推理/代码生成/多模态任务上大幅超越SFT，离线RL设定下甚至超越GRPO/PPO。
-
-**[On the $O(1/T)$ Convergence of Alternating Gradient Descent-Ascent in Bilinear Games](on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games.md)**
-
-:   首次证明交替梯度下降上升（AltGDA）在有约束双线性零和博弈中以 $O(1/T)$ 速率收敛到Nash均衡（存在内部NE时），比同步GDA的 $O(1/\sqrt{T})$ 快，用能量函数衰减刻画轨迹碰撞边界时的"摩擦"效应，并通过性能估计编程（PEP）进一步优化步长。
 
 **[On the Tension Between Optimality and Adversarial Robustness in Policy Optimization](on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat.md)**
 
 :   这篇论文从优化视角揭示：尽管理论上"最优策略"与"鲁棒最优策略"可以一致，但在实际策略梯度训练里标准优化（SPO）与对抗鲁棒优化（ARPO）会收敛到不同的一阶稳定策略，从而产生"鲁棒性 vs 自然回报"的张力；其根因是最强对抗把优化地形重塑得崎岖、制造大量"黏滞"的次优稳定点，作者据此提出双层框架 BARPO 通过调制对抗强度抹平地形，在 MuJoCo 上同时拿到高自然回报和强鲁棒性。
 
-**[One-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline RL](one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r.md)**
+**[On-Policy RL Meets Off-Policy Experts: Harmonizing Supervised Fine-Tuning and Reinforcement Learning via Dynamic Weighting](on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei.md)**
 
-:   本文把离线 RL 中表现最强但又慢又脆的 Diffusion Q-Learning（DQL）从 DDPM 多步去噪改写到流匹配框架，并用「平均速度场」替代普通流匹配的边际速度，使策略在**训练和推理时都只需一步**就能生成动作，从而在 D4RL 上既大幅加速又反超多步 DQL，达到 SOTA。
+:   本文提出 CHORD，把 SFT 从一个独立训练阶段重构为 on-policy RL 过程里**动态加权的辅助目标**，再用「全局系数 $\mu$ + token 级加权函数 $\phi(\cdot)$」的双控机制平滑吸收专家数据，在数学推理和工具调用任务上稳定超过 SFT-then-RL 等基线。
 
 **[One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration](one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr.md)**
 
 :   本文提出 ONELIFE，让智能体在一个复杂、危险、随机的开放世界里只跑「一条命」（单个无引导 episode），仅靠观测就把环境的转移动力学 $p(s_{t+1}\mid s_t,a_t)$ 反推成一堆可执行的概率「定律」程序，靠「前提-效果」结构构造按需激活的动态计算图、把梯度只回传给真正相关的定律，从而在 Crafter-OO 的 23 个机制中有 16 个上超过强基线 PoE-World。
 
-**[One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning](one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning.md)**
+**[One-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline RL](one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r.md)**
 
-:   提出 ScaleZero，通过在统一世界模型中引入 MoE 架构解决多任务学习中的梯度冲突和可塑性崩塌问题，结合动态参数扩展（DPS）策略自适应分配模型容量，单个多任务模型在 Atari/DMC/Jericho 三个基准上达到与单任务专家模型相当的性能，同时减少约 28.5% 的环境交互。
-
-**[Online Minimization of Polarization and Disagreement via Low-Rank Matrix Bandits](online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits.md)**
-
-:   将Friedkin-Johnsen观点动力学模型下极化+分歧最小化问题首次形式化为在线低秩矩阵bandit问题（OPD-Min），提出两阶段算法OPD-Min-ESTR通过子空间估计将维度从 $|V|^2$ 降至 $O(|V|)$，在合成和真实网络上显著优于全维度线性bandit基线。
-
-**[Online Prediction of Stochastic Sequences with High Probability Regret Bounds](online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds.md)**
-
-:   重新审视有限时间范围 $T$ 下随机序列的通用预测经典问题，首次给出以高概率成立的消退遗憾界（形式为 $O(T^{-1/2}\delta^{-1/2})$），与已有的期望遗憾界 $O(T^{-1/2})$ 形式高度一致，并证明在不附加额外假设时 $\delta$ 的指数无法改进。
+:   本文把离线 RL 中表现最强但又慢又脆的 Diffusion Q-Learning（DQL）从 DDPM 多步去噪改写到流匹配框架，并用「平均速度场」替代普通流匹配的边际速度，使策略在**训练和推理时都只需一步**就能生成动作，从而在 D4RL 上既大幅加速又反超多步 DQL，达到 SOTA。
 
 **[Operator Theory-Driven Autoformulation of MDPs for Control of Queueing Systems](operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems.md)**
 
@@ -993,14 +1233,6 @@ item_total: 400
 **[Optimal Robust Subsidy Policies for Irrational Agent in Principal-Agent MDPs](optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps.md)**
 
 :   本文在 MDP 框架下研究委托人（principal）如何通过设计补贴（subsidy）去引导一个**可能不完全理性**的代理人（agent），并证明：当代理人是「全局 $\epsilon$-激励相容」时，看似复杂的双层 minimax 问题可以等价归约为**一维凹优化**，而当激励相容约束细化到「逐状态」时问题要么导致非马尔可夫策略、要么变成 NP-hard。
-
-**[Optimistic Task Inference for Behavior Foundation Models](optimistic_task_inference_behavior_models.md)**
-
-:   提出 OpTI-BFM——在 Behavior Foundation Model 测试时，不需要完整奖励函数或标注数据集，而是通过与环境交互仅 5 个 episode 即可推断任务并恢复 Oracle 性能，核心是利用 successor features 的线性结构将任务推断归约为线性 bandit 问题并用 UCB 策略乐观探索，提供正式的 regret bound。
-
-**[P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling](p-genrm_personalized_generative_reward_model_with_test-time_user-based_scaling.md)**
-
-:   提出 P-GenRM，首个个性化生成式奖励模型：通过三阶段训练（PSI 监督微调构建结构化评价链→CRE 强化学习增强缺失偏好下的推理→难负例课程学习提升鲁棒性）将混合偏好信号转化为场景自适应的用户画像与评分标准，再引入双粒度测试时 scaling（个体级多次采样聚合 + 原型级协同过滤借用相似用户偏好），在 PersonalRewardBench 上超越前 SOTA 2.31%、测试时 scaling 额外提升 3%，且能泛化到未见用户。
 
 **[PAMDP: Interact to Persona Alignment via a Partially Observable Markov Decision Process](pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p.md)**
 
@@ -1034,17 +1266,9 @@ item_total: 400
 
 :   本文提出 RKHS 中第一个二阶策略优化方法 Policy Newton in RKHS：通过三次正则化的辅助目标绕开无穷维 Hessian 求逆，再用 Representer 定理把无穷维优化等价转化为维度随轨迹数据量 $NT$ 增长的有限维问题，理论上证明收敛到局部最优且具备局部二次收敛率，实验上比一阶 RKHS 方法和参数化二阶方法收敛更快、回报更高。
 
-**[PolicyFlow: Policy Optimization with Continuous Normalizing Flow in Reinforcement Learning](policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement.md)**
-
-:   提出PolicyFlow，将连续归一化流(CNF)策略无缝嵌入PPO框架：通过沿插值路径的速度场变化近似重要性比率（避免全流路径反向传播），并引入受布朗运动启发的隐式熵正则器防止模式坍缩，在MultiGoal/PointMaze/IsaacLab/MuJoCo等环境中达到或超越高斯PPO和流式基线(FPO/DPPO)的性能。
-
 **[Polychromic Objectives for Reinforcement Learning](polychromic_objectives_for_reinforcement_learning.md)**
 
 :   针对 RL 微调（RLFT）容易把策略坍缩到少数高奖励行为、丢掉预训练模型多样性的问题，本文提出"多彩目标（polychromic objective）"——把奖励和多样性绑在一起、只给"既成功又多样"的一整组轨迹打高分，并用 vine 采样 + 集合共享优势把它改造进 PPO（即 Polychromic PPO），在 BabyAI / Minigrid / Algorithmic Creativity 上同时拿到更高成功率、更高 pass@k 覆盖率和更强的扰动鲁棒性。
-
-**[Post-training Large Language Models for Diverse High-Quality Responses](post-training_large_language_models_for_diverse_high-quality_responses.md)**
-
-:   提出 DQO（Diversity Quality Optimization），基于行列式点过程（DPP）在语义嵌入空间中定义多样性度量，将其与奖励信号联合优化，使 LLM 后训练同时提升语义多样性和响应质量，可叠加在 GRPO/PPO 之上。
 
 **[Potentially Optimal Joint Actions Recognition for Cooperative Multi-Agent Reinforcement Learning](potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo.md)**
 
@@ -1058,17 +1282,9 @@ item_total: 400
 
 :   PREFORL 把稀疏奖励离线 RL 改写成对比偏好学习问题——绕开价值函数估计，用成功轨迹去对比「数据集内的失败行为」和「合成出的、落在数据分布之外的失败行为」，从而抑制价值高估、提升鲁棒性，在 Adroit / Sparse-MuJoCo / Maze2D / MetaWorld 等稀疏奖励基准上稳定超过 CQL、IQL、CPL、ReBRAC 等 SOTA。
 
-**[PreferThinker: Reasoning-based Personalized Image Preference Assessment](preferthinker_reasoning-based_personalized_image_preference_assessment.md)**
-
-:   提出 PreferThinker，通过引入通用视觉偏好画像（preference profile）连接不同用户，采用 predict-then-assess 的 CoT 推理范式进行可解释的个性化图像偏好评估，结合冷启动 SFT + GRPO 强化学习及 similarity-aware 预测奖励，7B 模型超越 GPT-4o（+5.2%）和 Claude 3.7（+5.1%）。
-
 **[Primal-Dual Policy Optimization for Linear CMDPs with Adversarial Losses](primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses.md)**
 
 :   本文针对损失对抗、代价随机的有限时段线性 CMDP，提出首个能同时保证亚线性 regret 与约束违反（均为 $\tilde{O}(K^{3/4})$）的原始-对偶策略优化算法，核心是用一类全新的「加权 LogSumExp softmax 策略」配合周期性策略混合与正则化对偶更新，把策略类的覆盖数和对偶变量同时压住。
-
-**[Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning.md)**
-
-:   受人脑海马体-大脑皮层交互机制启发，提出 FAME 双学习器框架，通过快速学习器进行知识迁移、元学习器进行知识整合，在原则性地最小化灾难性遗忘的前提下实现高效的持续强化学习。
 
 **[Principled RL for Diffusion LLMs Emerges from a Sequence-Level Perspective](principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective.md)**
 
@@ -1146,21 +1362,13 @@ item_total: 400
 
 :   R4 让"奖励模型"和"角色扮演智能体"同时具备**推理 + 检索**能力——奖励模型把"判好坏"重写成一条带检索的结构化推理链，再用它的偏好信号通过 GRPO 训练对话智能体，使 32B 模型在 CharacterEval 上角色一致性从 55.28 提到 64.64，人类盲评 68.2% 排第一。
 
+**[RAMPS：鲁棒自适应多步预测护盾](robust_adaptive_multi-step_predictive_shielding.md)**
+
+:   RAMPS 用一个全局学习到的**线性**动力学模型（线性回归或深度 Koopman 算子）配合一个**鲁棒多步控制屏障函数（CBF）**护盾，把原本只能用在十几维系统上的形式化屏蔽技术扩展到 348 维的腿足运动任务，在训练全程把安全违规最多降低 90% 的同时保持竞争力级别的任务奖励。
+
 **[RD-HRL: Generating Reliable Sub-Goals for Long-Horizon Sparse-Reward Tasks](rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks.md)**
 
 :   针对离线分层强化学习里"高层策略靠带泛化噪声的价值函数挑子目标、结果选错"的痛点，本文提出 RD-HRL，先从离线数据里抽出连接多条轨迹的"过渡区域"作为可靠决策空间，再让一个 TI 模块在这些区域里选出**决策级目标**交给高层策略，从而把子目标选择和跨轨迹价值估计解耦，在 antmaze、Kitchen、CALVIN 等 9 个长程稀疏奖励基准上 8 个达到 top-3%。
-
-**[REA-RL: Reflection-Aware Online Reinforcement Learning for Efficient Reasoning](rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning.md)**
-
-:   提出REA-RL框架，通过蒸馏训练的小型反思模型在线识别并截断过度思考token生成修订路径，配合反思奖励防止RL训练中模型退化为无反思的朴素CoT，在DeepSeek-R1-Distill-Qwen-7B上实现推理token开销降低36%且准确率零损失。
-
-**[Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment](reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu.md)**
-
-:   通过系统实验揭示了 RL 训练的推理型 IQA 模型泛化能力的本质机制——推理过程本质上是将冗余的视觉表示转换为紧凑的跨域对齐文本表示——并基于此提出 RALI 算法，通过对比学习直接对齐图像与这些文本表示，以不到 5% 的参数和推理时间达到了可比的泛化性能。
-
-**[Reasoning Boosts Opinion Alignment in LLMs](reasoning_boosts_opinion_alignment_in_llms.md)**
-
-:   用 GRPO 强化学习训练 LLM 通过结构化推理对齐个体政治观点，SFT+GRPO 在美国/德国/瑞士三国数据集上一致优于 ICL 和 ORPO 基线，但系统性揭示了左右翼偏差和 Neutral 立场预测的根本困难。
 
 **[Recurrent Action Transformer with Memory](recurrent_action_transformer_with_memory.md)**
 
@@ -1174,21 +1382,9 @@ item_total: 400
 
 :   RGSD 用参考动作数据先把技能隐空间「接地」到一个语义有意义的单位超球面上（对比预训练），再在这个已结构化的空间里同时做模仿和探索，从而把无监督技能发现成功扩展到 69 自由度的 SMPL 类人机器人，既能高保真复现走/跑/侧移/出拳，又能发现风格一致的新变体。
 
-**[References Improve LLM Alignment in Non-Verifiable Domains](references_improve_llm_alignment_in_non-verifiable_domains.md)**
-
-:   提出参考引导的LLM-as-Judge方法(RefEval)，用高质量参考输出作为"软验证器"，使LLM-judge准确率提升6.8%；进而构建两阶段自改进流程(SFT蒸馏+参考引导DPO)，在AlpacaEval/Arena-Hard上分别超过SFT蒸馏+19.2/+16.5，匹配微调奖励模型ArmoRM的性能，证明无需人类偏好标注即可实现非可验证域的高效LLM对齐。
-
 **[Refining Hybrid Genetic Search for CVRP via Reinforcement Learning-Finetuned LLM](refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm.md)**
 
 :   本文提出 RFTHGS，用强化学习微调一个 14B 小模型，让它为混合遗传搜索（HGS）求解器自动生成交叉（crossover）算子，在 CVRP 上生成的算子超过人类专家手工设计的算子，并在最大 1000 节点的实例上稳定泛化，性能压过 GPT-4o / o3 / o4-mini 等万亿级商用大模型。
-
-**[ReFORM: Reflected Flows for On-support Offline RL via Noise Manipulation](reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation.md)**
-
-:   提出ReFORM方法，通过学习一个反射流噪声生成器来操纵行为克隆流策略的源分布，以**构造性方式**实现支撑约束，避免OOD问题的同时保持策略表达力，无需超参数调节。
-
-**[Regret-Guided Search Control for Efficient Learning in AlphaZero](regret-guided_search_control_for_efficient_learning_in_alphazero.md)**
-
-:   提出 RGSC（Regret-Guided Search Control）框架，通过训练一个 regret 网络识别高遗憾值状态并优先从这些状态重新开始自我对弈，模拟人类"反复复盘错误"的学习方式，在 9×9 围棋、10×10 黑白棋和 11×11 Hex 上平均超越 AlphaZero 77 Elo。
 
 **[Reinforcement Learning for Machine Learning Engineering Agents](reinforcement_learning_for_machine_learning_engineering_agents.md)**
 
@@ -1218,10 +1414,6 @@ item_total: 400
 
 :   本文指出 PER 用绝对时序差分误差（TDE）做采样权重时，若目标 Q 值本身不准会"误导学习"，于是提出一个基于轨迹内后续 TDE 之和的"可靠性分数"$R_t$，把采样权重改成"可靠性 × 绝对 TDE"，理论上证明收敛误差严格优于 PER，在经典控制和 Atari-10 上一致超过 PER（Atari-10 峰值中位数高 22.97%）。
 
-**[Pruning as a Cooperative Game: Surrogate-Assisted Layer Contribution Estimation for Large Language Models](remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning.md)**
-
-:   将LLM层剪枝建模为合作博弈（每层=玩家，模型性能=效用）→精确Shapley值计算不可行（$2^L$种组合）→提出两阶段近似：(1)分层蒙特卡洛采样生成mask+评估PPL作为监督信号→(2)训练轻量代理网络预测任意mask的性能→高效估算每层Shapley值→捕获层间依赖→显著优于静态启发式剪枝基线。
-
 **[Replicable Reinforcement Learning with Linear Function Approximation](replicable_reinforcement_learning_with_linear_function_approximation.md)**
 
 :   本文给出了第一个超越表格设定、面向**线性 MDP** 的**可证明可复现**强化学习算法：先构造可复现的岭回归与未中心化协方差估计两个基础工具，再把它们装进 LSVI / LSVI-UCB 框架，使得同一算法在两批独立采样的数据上运行能以高概率输出**逐位相同**的策略，并在 CartPole / Atari 上验证了量化思想能让神经策略更一致。
@@ -1238,10 +1430,6 @@ item_total: 400
 
 :   ResT 针对工具调用 LLM 的 RL 训练，先从理论上证明"低熵的结构化 token（工具名、参数、格式标签）才是奖励的主要决定因素，且降低平均熵能减小策略梯度方差"，据此提出按区域平均熵对 token 级策略梯度做反比重加权，并用课程退火让权重从"格式正确"平滑过渡到"语义推理"，在 BFCL / API-Bank 上相比 GRPO 最高提升 8.76%，4B 模型多轮 base 任务超过 GPT-4o 1.50%。
 
-**[Retaining Suboptimal Actions to Follow Shifting Optima in Multi-Agent RL](retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem.md)**
-
-:   提出 S2Q（Successive Sub-value Q-learning），通过逐步学习 $K$ 个 sub-value 函数显式保留次优联合动作，结合 Softmax 行为策略在候选间优先级采样，解决合作 MARL 中值分解方法因最优点动态漂移而收敛到次优策略的根本问题。
-
 **[ReTool: Reinforcement Learning for Strategic Tool Use in LLMs](retool_reinforcement_learning_for_strategic_tool_use_in_llms.md)**
 
 :   ReTool 用一套"冷启动 SFT + 工具增强 RL"的训练框架，让 LLM 在长链推理中自主学会"何时、如何调用代码解释器"，仅用结果对错作奖励，把 32B 模型在 AIME2024 上做到 67.0%，大幅超过纯文本 RL 基线（40.0%）且训练步数只用了它的三分之一。
@@ -1250,10 +1438,6 @@ item_total: 400
 
 :   本文把 DeepSeek 的 GRPO 从在策略推广到离策略：用一个旧策略 $\alpha=\pi_{k-v}$ 来白化奖励、估计优势，并证明在策略与离策略目标都给出期望奖励提升的下界，由此导出与离策略 PPO 一致的裁剪代理目标；实验表明离策略 GRPO（每 $v$ 步才更新一次推理服务器）在数学推理任务上与在策略持平甚至更优，同时把 7B 模型的训练吞吐提升约 1.35×。
 
-**[Revisiting Matrix Sketching in Linear Bandits: Achieving Sublinear Regret via Dyadic Block Sketching](revisiting_matrix_sketching_in_linear_bandits_achieving_sublinear_regret_via_dya.md)**
-
-:   本文揭示了现有基于矩阵草图的线性Bandit方法在流数据频谱尾部较重时会退化为线性遗憾的根本缺陷，提出 Dyadic Block Sketching 多尺度草图框架，通过动态加倍草图大小控制全局逼近误差至预设参数 $\epsilon$，使算法在无需预知流矩阵频谱性质的情况下始终保证次线性遗憾，并在频谱友好场景下自适应恢复单尺度方法的计算效率。
-
 **[Revolutionizing Reinforcement Learning Framework for Diffusion Large Language Models](revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo.md)**
 
 :   本文提出 TraceRL——一个把扩散语言模型（DLM）推理时的**解码轨迹**纳入后训练目标的轨迹感知强化学习框架，同时配套一个降方差的扩散式价值模型，统一适配全注意力与块注意力 DLM，并据此训出在数学/代码推理上反超同尺寸甚至更大自回归模型的 TraDo 系列 SOTA 扩散语言模型。
@@ -1261,10 +1445,6 @@ item_total: 400
 **[Reward is Enough: LLMs are In-Context Reinforcement Learners](reward_is_enough_llms_are_in-context_reinforcement_learners.md)**
 
 :   本文发现 LLM 在推理阶段就能涌现出强化学习行为（in-context RL，ICRL）：只需把过去的回答和对应的标量奖励拼进上下文、反复多轮 prompting，模型的回答质量就会随上下文增长而单调提升，在 Game of 24、创意写作、ScienceWorld、AIME/HMMT 上显著超过 Self-Refine 和 Reflexion，且即使奖励由模型自己打分也依然有效。
-
-**[RewardMap: Tackling Sparse Rewards in Fine-grained Visual Reasoning via Multi-Stage Reinforcement Learning](rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta.md)**
-
-:   提出RewardMap框架，通过难度感知的细节奖励设计和从简单感知到复杂推理的多阶段RL课程学习策略，克服细粒度视觉推理中的稀疏奖励问题。
 
 **[Risk-Sensitive Reinforcement Learning for Alleviating Exploration Dilemmas in Large Language Models](risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la.md)**
 
@@ -1286,17 +1466,13 @@ item_total: 400
 
 :   这篇论文超越"只看准确率"的视角，提出一套从**轨迹级**和**步骤级（推理图）**两种粒度量化推理过程的分析框架，系统对比 RL 与 SFT 对推理 LLM 的不同塑形作用，得出核心结论——RL 在"压缩"（squeeze）、SFT 在"扩张"（expand）推理空间，从而解释了为何"先 SFT 后 RL"的两阶段训练范式有效。
 
-**[RLAC: Reinforcement Learning with Adversarial Critic for Free-Form Generation Tasks](rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas.md)**
-
-:   RLAC 把"输出要满足海量隐式 rubric"的自由形式生成后训练，重写成生成器和一个可学习 Critic 之间的极小极大博弈——Critic 每次只挑一条最可能失败的 rubric 交给外部验证器核验，从而免去逐条枚举所有 rubric，在传记事实性和代码生成上既超过穷举验证又超过奖励模型，验证调用最多省 5.7×。
-
-**[RLP: Reinforcement as a Pretraining Objective](rlp_reinforcement_as_a_pretraining_objective.md)**
-
-:   提出RLP（Reinforcement Learning Pretraining），一种信息增益驱动的RL预训练目标，通过奖励能提升下一token预测概率的思维链（CoT），将RL从后训练阶段前移到预训练阶段，实现无验证器的密集奖励信号。
-
 **[RL's Razor: Why Online Reinforcement Learning Forgets Less](rls_razor_why_online_reinforcement_learning_forgets_less.md)**
 
 :   本文发现新任务分布上的基模型与微调模型 KL 散度能预测灾难性遗忘，并解释了为什么 on-policy RL 相比 SFT 更倾向于找到离原策略更近的高奖励解，从而在学会新任务时忘得更少。
+
+**[RLAC: Reinforcement Learning with Adversarial Critic for Free-Form Generation Tasks](rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas.md)**
+
+:   RLAC 把"输出要满足海量隐式 rubric"的自由形式生成后训练，重写成生成器和一个可学习 Critic 之间的极小极大博弈——Critic 每次只挑一条最可能失败的 rubric 交给外部验证器核验，从而免去逐条枚举所有 rubric，在传记事实性和代码生成上既超过穷举验证又超过奖励模型，验证调用最多省 5.7×。
 
 **[RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents](rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen.md)**
 
@@ -1306,45 +1482,17 @@ item_total: 400
 
 :   针对"只奖励最终成功"的端到端 RL 会强化冗余、跑偏推理路径的问题，RLVMR 让智能体用 `<planning>/<explore>/<reflection>/<monitor>` 四类标签显式标注自己的认知步骤，并用程序化规则给这些元推理行为发放可验证的稠密奖励，再配合双层优势的 GRPO-MR 一起优化；7B 模型在 ALFWorld 最难的未见任务分割（L2）上把成功率做到 83.6%，同时大幅减少无效与重复动作。
 
-**[RM-R1: Reward Modeling as Reasoning](rm-r1_reward_modeling_as_reasoning.md)**
-
-:   将奖励建模重新定义为推理任务，提出RM-R1系列推理奖励模型（ReasRM），通过推理蒸馏+RL训练以及Chain-of-Rubrics（CoR）机制，在三大奖励模型基准上平均超越70B和GPT-4o模型达4.9%。
-
-**[RAMPS：鲁棒自适应多步预测护盾](robust_adaptive_multi-step_predictive_shielding.md)**
-
-:   RAMPS 用一个全局学习到的**线性**动力学模型（线性回归或深度 Koopman 算子）配合一个**鲁棒多步控制屏障函数（CBF）**护盾，把原本只能用在十几维系统上的形式化屏蔽技术扩展到 348 维的腿足运动任务，在训练全程把安全违规最多降低 90% 的同时保持竞争力级别的任务奖励。
-
-**[Robust Deep Reinforcement Learning against Adversarial Behavior Manipulation](robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation.md)**
-
-:   本文研究 RL 中一种新型威胁——行为目标攻击（adversary 通过篡改观测来引导 victim 执行特定目标策略），提出不需要白盒访问的 BIA 攻击方法和基于时间折扣的 TDRT 防御方法，TDRT 在保持对攻击鲁棒性的同时比现有防御（SA-PPO）的原始任务性能高 28.2%。
-
-**[Robust Multi-Objective Controlled Decoding of Large Language Models](robust_multi-objective_controlled_decoding_of_large_language_models.md)**
-
-:   提出RMOD（Robust Multi-Objective Decoding），一种推理时算法，通过求解最小最大博弈的Nash均衡来动态计算最坏情况目标权重，在无需先验权重信息的情况下实现LLM的鲁棒多目标对齐。
-
 **[Robustness in the Face of Partial Identifiability in Reward Learning](robustness_in_the_face_of_partial_identifiability_in_reward_learning.md)**
 
 :   这篇论文把奖励学习中的“部分可识别性”从一个定性风险改写成可度量的最坏情况损失，并提出 Rob-ReL 在偏好评估任务中用 minimax 方式输出稳健预测及其误差证书。
-
-**[Routing, Cascades, and User Choice for LLMs](routing_cascades_and_user_choice_for_llms.md)**
-
-:   将LLM路由建模为provider-user Stackelberg博弈，证明最优路由几乎总是静态无级联的阈值规则，揭示质量/成本排序不一致时的用户-提供商不对齐，以及低流失惩罚下provider被激励通过throttling延迟来降低成本但损害用户效用。
 
 **[Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains](rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains.md)**
 
 :   本文提出 **Rubrics as Rewards (RaR)**，把"逐条打勾的评分细则（rubric）"当作 on-policy 强化学习的奖励函数，从而把只能用于数学/代码这类"答案可验证"任务的 RLVR 扩展到医学、科学这类没有唯一标准答案的真实推理领域；在 HealthBench 上相对流行的 LLM-as-judge Likert 基线最高提升 31%，在 GPQA-Diamond 上提升 7%。
 
-**[RuleReasoner: Reinforced Rule-based Reasoning via Domain-aware Dynamic Sampling](rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling.md)**
-
-:   RuleReasoner 通过构建多样化的规则推理数据集 RuleCollection-32K 和提出域感知动态采样（Dads）策略，在 RLVR 框架下训练 8B 模型，在域内推理任务上比 OpenAI-o1 高 4.1%，在域外任务上高 10.4%，同时训练效率提升 ~1.4×。
-
 **[SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling](sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo.md)**
 
 :   SAC Flow 将 flow-based policy 的多步采样过程视作残差 RNN，并用 GRU/Transformer 式速度网络和噪声增强 rollout 让 SAC 可以端到端稳定训练高表达力的流策略，在连续控制与离线到在线操作任务上取得更高样本效率。
-
-**[Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form](safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form.md)**
-
-:   提出首个显式处理状态约束的连续时间多智能体RL框架，通过Epigraph形式将不连续的约束值函数转化为连续表示，结合改进的PINN actor-critic方法实现安全、稳定的连续时间多智能体控制。
 
 **[Safe Exploration via Policy Priors](safe_exploration_via_policy_priors.md)**
 
@@ -1354,10 +1502,6 @@ item_total: 400
 
 :   SafeMPO 把"安全"建模成一个可被推断求解的概率事件，将约束强化学习从"把策略硬投影到可行域"改成"每一步只保证比上一步更安全"，借助 MPO 的 EM 框架与内点法的对数障碍构造出一个有几何收敛保证的非参数代理问题，在只有一个不影响渐近行为的超参数下，性能可与高度调参的约束 RL 基线持平甚至更优。
 
-**[Sample-efficient and Scalable Exploration in Continuous-Time RL](sample-efficient_and_scalable_exploration_in_continuous-time_rl.md)**
-
-:   提出 COMBRL 算法，通过最大化外在奖励与模型认知不确定性的加权和，在连续时间模型基 RL 中实现可扩展且样本高效的探索，并具有次线性后悔理论保证。
-
 **[Sample Efficient Offline RL via T-Symmetry Enforced Latent State-Stitching](sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching.md)**
 
 :   TELS 把离线 RL 的策略优化整体搬进一个被「时间反演对称（T-symmetry）」约束的紧凑潜空间里做状态拼接，靠一个 T 对称强制的逆动力学模型（TS-IDM）学出对分布外（OOD）友好的潜状态表示，从而完全绕开传统离线 RL 的动作级保守约束，在 0.5%~10% 的小样本 D4RL 任务和真实工业控制环境上大幅超过 TSRL、POR、IQL 等方法。
@@ -1366,17 +1510,9 @@ item_total: 400
 
 :   针对 RLVR（GRPO）训练后推理链越拉越长的"长度膨胀"问题，本文提出 GFPO：训练时多采样一组候选、只用按长度或 token 效率筛选出的 top-k 来算策略梯度，用"训练时多采样"换取"推理时少思考"，在 Phi-4-reasoning 上把 GRPO 的长度膨胀削减最高 85% 而精度不掉。
 
-**[Scalable In-Context Q-Learning](scalable_in-context_q-learning.md)**
-
-:   提出 S-ICQL——将动态规划（Q-learning）和世界模型引入监督式 ICRL 框架，通过多头 Transformer 同时预测策略和情境值函数，预训练世界模型构建轻量级精确提示，advantage-weighted regression 提取策略，在离散和连续环境中从次优数据学习时一致超越所有基线。
-
 **[Scalable Offline Model-Based RL with Action Chunks](scalable_offline_model-based_rl_with_action_chunks.md)**
 
 :   MAC 用动作块模型把长时域离线模型强化学习中的多次单步模型调用压缩成少量多步预测，再用 flow 行为策略的拒绝采样选择保守且高价值的动作块，在 100M 级 OGBench 长时域操控任务上显著强过已有离线模型强化学习方法。
-
-**[Multistep Quasimetric Learning for Scalable Goal-Conditioned Reinforcement Learning](scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista.md)**
-
-:   本文提出 MQE（Multistep Quasimetric Estimation），把多步蒙特卡洛回传嫁接到拟度量距离架构上，端到端学一个满足三角不等式的目标条件 Q 函数，在最长 4000 步的离线 GCRL 任务和真实机械臂多阶段操作上首次实现了无层级、无规划器的"拼接"（stitching）与组合泛化。
 
 **[Scheduling Your LLM Reinforcement Learning with Reasoning Trees](scheduling_your_llm_reinforcement_learning_with_reasoning_trees.md)**
 
@@ -1394,21 +1530,9 @@ item_total: 400
 
 :   针对可验证奖励"只看答案对错、纵容过度啰嗦"的粗粒度缺陷，本文提出**自对齐奖励 SAR**——用"答案在有 query 与无 query 两种条件下的相对困惑度差"作为模型自评判信号，叠加到 PPO/GRPO 的可验证奖励上，在 4 个模型、7 个基准上同时把准确率提升约 4%、把答案长度压缩约 30%。
 
-**[Self-Harmony: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning](self-harmony_learning_to_harmonize_self-supervision_and_self-play_in_test-time_r.md)**
-
-:   提出 Self-Harmony 框架，通过让单一模型扮演两个角色（Solver 求解原始问题 + Reframer 改述问题），将答案在原始和改述视角下的调和平均得分作为伪标签选择标准，替代传统多数投票，在 30 个实验设置中 28 个达到 SOTA，且训练零失败。
-
-**[Self-Improving Skill Learning for Robust Skill-based Meta-Reinforcement Learning](self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning.md)**
-
-:   提出 SISL（Self-Improving Skill Learning），通过解耦高层策略和技能改进策略，结合最大回报重标注的技能优先级机制，在噪声离线演示数据下实现鲁棒的技能学习，显著提升基于技能的元强化学习在长时域任务中的性能。
-
 **[SHAPO: Sharpness-Aware Policy Optimization for Safe Exploration](shapo_sharpness-aware_policy_optimization_for_safe_exploration.md)**
 
 :   SHAPO 把锐度感知优化（SAM）搬到策略更新上：不在当前参数 $\theta_0$ 处取梯度，而是先在 Fisher/KL 几何下找到一个让目标"变差"的邻近参数 $\theta_0+\epsilon_{\text{Down}}$，再用那里的梯度去更新策略，从而对 actor 的认识不确定性保持悲观，在多个连续控制任务上同时改善安全性与回报、显著拓宽安全-效率 Pareto 前沿。
-
-**[Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning](shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor.md)**
-
-:   提出 Shop-R1 框架，通过分层奖励机制和难度感知缩放的强化学习方法，显著提升 LLM 模拟真实人类在线购物行为的能力，相比 SFT 基线精确匹配提升超过 65%。
 
 **[Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents](simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents.md)**
 
@@ -1418,10 +1542,6 @@ item_total: 400
 
 :   SPO（Single-stream Policy Optimization）把 GRPO 那套"每个 prompt 采一组、组内算相对优势"的做法彻底丢掉，回归经典单流策略梯度：用一个轻量的 KL 自适应贝叶斯价值跟踪器给每个 prompt 维护一个持久化的成功率基线、在整个 batch 上做全局优势归一化，并顺手用这个基线做优先级采样的自适应课程；在 Qwen3-8B 上五个数学竞赛 benchmark 的 maj@32 平均比 GRPO 高 +3.4 pp，同时因为"无组"设计在变长的 agentic 场景里拿到 4.35× 吞吐加速。
 
-**[Single Index Bandits: Generalized Linear Contextual Bandits with Unknown Reward Functions](single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f.md)**
-
-:   提出单指标赌博机（SIB）问题——将广义线性赌博机扩展到奖励函数未知的设定，基于 Stein 方法设计了一族高效算法（STOR/ESTOR/GSTOR），在单调递增奖励函数下实现了近最优遗憾界 $\tilde{O}(\sqrt{T})$。
-
 **[Skill Learning via Policy Diversity Yields Identifiable Representations for Reinforcement Learning](skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein.md)**
 
 :   本文用非线性 ICA 的可识别性理论解释了「互信息技能学习（MISL）」为什么有效：以 Contrastive Successor Features（CSF）为代表，证明只要技能足够多样、critic 用内积参数化，学到的特征就能把环境的真实状态恢复到「一个线性变换之内」——这是 RL 表示学习的第一个可识别性保证，并据此解释了内积参数化、互信息形式选择、最大熵正则等设计的优劣。
@@ -1430,41 +1550,17 @@ item_total: 400
 
 :   SocialJax 把 Melting Pot 2.0 那套"序贯社会困境"环境用 JAX 重写成可在 GPU 上批量并行的评测套件，配齐 9 个混合激励网格世界 + 6 个 MARL 基线算法，把训练速度相对 Melting Pot 提升至少 50 倍，并用 Schelling 图验证每个环境确实具备社会困境属性。
 
-**[Solving Football by Exploiting Equilibrium Structure of 2p0s Differential Games with One-Sided Information](solving_football_by_exploiting_equilibrium_structure_of_2p0s_differential_games_.md)**
-
-:   证明单边信息二人零和微分博弈中 Nash 均衡策略的原子结构——知情玩家 P1 的均衡策略集中在至多 $I$ 个动作原型上（$I$ = 博弈类型数），使博弈树复杂度从 $U^{2K}$ 降到 $I^K$，在美式足球 11v11 连续动作空间中（传统复杂度 $10^{440}$）实现 M1 MacBook 30 分钟求解。
-
 **[Solving General-Utility Markov Decision Processes in the Single-Trial Regime with Online Planning](solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit.md)**
 
 :   本文首次给出在「单条轨迹评估」（single-trial）下求解无限期折扣**通用效用 MDP（GUMDP）**的方法：先证明此时必须用历史相关策略、并把问题等价改写成一个跟踪「累计占用」的标准 MDP（occupancy MDP），再用蒙特卡洛树搜索（MCTS）在线规划逐步求解，在熵探索、模仿学习、对抗 MDP 三类任务上都显著优于无限试最优策略与随机策略。
-
-**[Solving Parameter-Robust Avoid Problems with Unknown Feasibility using Reinforcement Learning](solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce.md)**
-
-:   提出 Feasibility-Guided Exploration (FGE)，同时识别可行参数子集并学习在该子集上安全的策略，解决可行性未知的参数鲁棒避障问题，在 MuJoCo 任务中比最佳现有方法多覆盖 50% 以上。
 
 **[Sparse but Critical: A Token-Level Analysis of Distributional Shifts in RLVR Fine-Tuning of LLMs](sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine.md)**
 
 :   这篇论文用 token 级的分布偏移视角系统解剖了 RLVR（可验证奖励强化学习）到底改了模型什么：发现 RL 微调只在极少数（DAPO 下约 17%、SimpleRL 下不到 2%）token 位置上显著改变了下一个 token 的预测分布，且通过"交叉采样"干预证明正是这一小撮 token 决定了几乎全部推理性能增益——RLVR 更像是在已有候选集里**重新分配概率质量**的精准手术，而非全局重写模型。
 
-**[Spectral Bellman Method: Unifying Representation and Exploration in RL](spectral_bellman_method_unifying_representation_and_exploration_in_rl.md)**
-
-:   提出 Spectral Bellman Method (SBM)，从零内在 Bellman 误差 (IBE) 条件出发发现 Bellman 算子与特征协方差的谱结构联系，推导出新的表示学习目标，并自然地统一了表示学习和 Thompson Sampling 探索。
-
-**[SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models](spell_self-play_reinforcement_learning_for_evolving_long-context_language_models.md)**
-
-:   提出 SPELL 框架，让一个 LLM 同时扮演出题者、答题者和验证者三个角色进行自我博弈强化学习，无需人类标注即可持续提升长文本推理能力，在 6 个长上下文基准上一致提升性能。
-
 **[SPG: Sandwiched Policy Gradient for Masked Diffusion Language Models](spg_sandwiched_policy_gradient_for_masked_diffusion_language_models.md)**
 
 :   针对掩码扩散语言模型（dLLM）对数似然不可计算、导致 RL 策略梯度有偏的问题，本文提出 Sandwiched Policy Gradient（SPG）：对正优势样本最大化对数似然的下界（ELBO）、对负优势样本最小化一个新推导的可计算上界（EUBO），把真实目标"夹"在上下界之间，并配合块状掩码估计，在 GSM8K/MATH500/Countdown/Sudoku 上分别比此前 SOTA 提升 3.6%/2.6%/18.4%/27.0%。
-
-**[SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-.md)**
-
-:   提出 SPIRAL 框架，让 LLM 在多轮零和游戏中进行自我博弈训练，通过角色条件优势估计（RAE）稳定训练，在无领域特定数据的情况下将推理能力提升最高 10%，并发现不同游戏发展出互补的认知能力。
-
-**[Spotlight on Token Perception for Multimodal Reinforcement Learning](spotlight_on_token_perception_for_multimodal_reinforcement_learning.md)**
-
-:   提出 VPPO（Visually-Perceptive Policy Optimization），通过量化每个 token 的视觉依赖度，在轨迹级和 token 级两个层次对学习信号进行精细化调控，显著提升大视觉语言模型的多模态推理能力。
 
 **[Squeeze the Soaked Sponge: Efficient Off-Policy RFT for Large Language Model](squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model.md)**
 
@@ -1478,29 +1574,13 @@ item_total: 400
 
 :   SSVPO 借鉴多智能体 RL 的 Shapley 值，把推理链里的每一步当成一个"智能体"，通过 Insertion MDP 把步骤重排成各种新链来度量每一步的边际贡献（Sequential Shapley Value），再把它当成 PPO 的优势基线做策略优化——既给部分正确的推理链做出公平的步级信用分配，又能识别零贡献步骤来缩短推理链，在 7 个数学推理基准上比 RLOO/GRPO/DAPO/VinePPO/SPO 都强，准确率最高 +11.6%、token 用量 -18.1%、推理效率 1.6 倍。
 
-**[Stackelberg Coupling of Online Representation Learning and Reinforcement Learning](stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin.md)**
-
-:   提出 SCORER 框架，将 Deep Q-Learning 中的表征学习和值函数学习建模为 Stackelberg 博弈，通过双时间尺度更新（Q 网络为 leader 慢更新、编码器为 follower 快更新）实现稳定协同适应，无需改变网络结构即可提升性能。
-
 **[STAIRS-Former: Spatio-Temporal Attention with Interleaved Recursive Structure Transformer for Offline Multi-Task Multi-Agent Reinforcement Learning](stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra.md)**
 
 :   针对离线多任务多智能体强化学习（MT-MARL）中现有 Transformer 没把注意力用好、历史信息几乎被浪费的问题，STAIRS-Former 用「递归空间 Transformer + 双时间尺度历史模块 + token dropout」重构架构，让注意力真正聚焦关键实体和历史 token，在 SMAC / SMAC-v2 等基准上把平均胜率从 HiSSD 的 57.2% 抬到 67.4%，刷新 SOTA。
 
-**[Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty](stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_.md)**
-
-:   提出 ARLCP（Adaptive Reflection and Length Coordinated Penalty），一种自适应强化学习方法，根据问题复杂度动态调节反思惩罚和长度惩罚的权重，在保持或提升准确性的同时大幅减少推理 token 消耗。
-
-**[Strict Subgoal Execution: Reliable Long-Horizon Planning in Hierarchical Reinforcement Learning](strict_subgoal_execution_reliable_long-horizon_planning_in_hierarchical_reinforc.md)**
-
-:   提出 SSE（Strict Subgoal Execution）框架，通过**前沿经验回放（FER）** 严格区分子目标到达成功与失败，配合解耦探索策略和失败感知路径优化，在每个高层步骤内强制完成子目标到达，显著减少高层决策步数并提升长时程任务成功率。
-
 **[Structured In-context Environment Scaling for Large Language Model Reasoning](structured_in-context_environment_scaling_for_large_language_model_reasoning.md)**
 
 :   本文提出 **结构化 in-context 环境（SIE）** 框架，从大规模知识图谱自动构造可扩展、可泛化、可验证的 LLM 推理环境，把支撑子图当作 prompt 里的软约束，用 GRPO 做 RL 微调；不仅在结构化推理任务上大幅提升，学到的组合推理能力还能迁移到数学与逻辑推理等域外任务。
-
-**[SUSD: Structured Unsupervised Skill Discovery through State Factorization](susd_structured_unsupervised_skill_discovery_through_state_factorization.md)**
-
-:   提出 SUSD（Structured Unsupervised Skill Discovery），通过将状态空间分解为独立因子并为每个因子分配专属技能变量，结合好奇心驱动的因子加权机制，实现在多物体/多智能体复杂环境中发现覆盖全部可控因子的多样化技能。
 
 **[Tackling Heavy-Tailed Q-Value Bias in Offline-to-Online Reinforcement Learning with Laplace-Robust Modeling](tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w.md)**
 
@@ -1510,17 +1590,9 @@ item_total: 400
 
 :   针对"目标条件型行为基础模型"（GC-BFM，如 MaskedMimic）调下游任务时要么靠繁琐的 prompt 工程、要么全量微调会损坏先验的困境，本文提出 **Task Tokens**：冻结整个 BFM，只用强化学习训练一个轻量"任务编码器"，让它产出一个塞进 transformer token 序列的可学习 token，从而把 BFM 适配到新任务上——每个任务只需约 200K 可训练参数（比基线少 ×125）、收敛快 ×6，且在改变重力/摩擦的 OOD 场景下比全量微调更鲁棒、动作更像人。
 
-**[TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning](td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning.md)**
-
-:   TD-JEPA 把 JEPA 式 latent prediction 从“一步预测辅助损失”改造成“多策略、多步、TD 训练的核心目标”，在无奖励离线数据上同时学习状态编码器、任务编码器、successor-feature 预测器和潜在策略，从而在测试时只用少量奖励样本就能零样本选择对应策略。
-
 **[Temporal Representations for Exploration: Learning Complex Exploratory Behavior without Extrinsic Rewards](temporal_representations_for_exploration_learning_complex_exploratory_behavior_w.md)**
 
 :   这篇论文提出 C-TeC，用时序对比表征估计当前状态动作对与未来状态的相似性，再把“未来结果在表征空间里难以预测”的程度转成内在奖励，从而在没有外部奖励的情况下学到迷宫覆盖、机械臂拾放和 Craftax 生存游戏中的复杂探索行为。
-
-**[The Art of Scaling Reinforcement Learning Compute for LLMs](the_art_of_scaling_reinforcement_learning_compute_for_llms.md)**
-
-:   本文用一条 sigmoid 形状的「算力—性能」标度律把 LLM 的 RL 训练拆成「性能天花板 $A$」和「计算效率 $B$」两个可拟合参数，在 40 万 GPU-hours 的系统消融基础上挑出一套稳健配方 SCALERL，并用小算力曲线外推、在单次 10 万 GPU-hours 的训练里准确预测了最终验证性能，把 RL 训练带向了预训练那样的可预测性。
 
 **[The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward](the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei.md)**
 
@@ -1534,17 +1606,9 @@ item_total: 400
 
 :   本文从网络优化的理论角度把深度强化学习的「可塑性损失」拆解为两个机制——NTK Gram 矩阵的秩坍缩与梯度幅度的 $\Theta(1/k)$ 衰减，并针对后者提出极轻量的 Sample Weight Decay（SWD）：让回放采样概率随样本「年龄」线性下降，从而补偿梯度衰减、维持学习能力，在 MuJoCo / ALE / DMC 上稳定提升 TD3、Double DQN、SAC 性能。
 
-**[The Sample Complexity of Online Reinforcement Learning: A Multi-Model Perspective](the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective.md)**
-
-:   本文为连续状态-动作空间下的非线性动力系统提出了一套在线强化学习算法，通过多模型后验采样和确定性等价策略实现对未知系统的在线学习，并给出了从有限模型集到参数化模型族的非渐近策略遗憾保证。
-
 **[The State of Reinforcement Finetuning for Transformer-based Agents](the_state_of_reinforcement_finetuning_for_transformer-based_agents.md)**
 
 :   这篇论文系统性地把强化微调(RFT)搬到 Transformer-based Agent(TA)的少样本 meta-RL 适配上，沿「微调参数配置 × 微调算法」两条轴做了大规模实证对比，发现没有任何单一算法全场最优，并据此提出一个轻量增强 QP（Q-guided Policy Optimization），把 SFT 的稳定性和 RL 的策略改进能力拼到一起，在所有设置下稳定优于强 SFT/RFT baseline。
-
-**[Thinking on the Fly: Test-Time Reasoning Enhancement via Latent Thought Policy Optimization](thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op.md)**
-
-:   本文提出潜在思维策略优化（LTPO），一种无需更新模型参数的测试时推理增强框架，通过将中间潜在"思维"向量视为可优化的动态参数，利用在线策略梯度方法和内在置信度奖励信号来增强冻结LLM的推理能力。
 
 **[TIPS: Turn-Level Information-Potential Reward Shaping for Search-Augmented LLMs](tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms.md)**
 
@@ -1566,61 +1630,21 @@ item_total: 400
 
 :   DEPO 把"离线选数据"和"在线选 rollout"两件事第一次合到一个 RLVR 流程里：离线用 PageRank 加权 DPP + 难度感知正态采样挑出多样、有影响力、难度适中的子集，在线用样本级可探索性指标跳过低潜力样本的 rollout 并回放欠探索样本，结果只用 20% 数据、40% rollout 就能在 AIME24/25 上达到全量 GRPO 的水平，训练提速约 1.6–1.85 倍。
 
-**[Towards Strategic Persuasion with Language Models](towards_strategic_persuasion_with_language_models.md)**
-
-:   本文以贝叶斯说服（Bayesian Persuasion）框架为理论基础，提出了一套系统评估和训练LLM策略性说服能力的方法，发现前沿模型已具备显著的策略性说服能力，且即使是小型LLM也可通过强化学习大幅提升说服效果。
-
-**[TRACED: Transition-aware Regret Approximation with Co-learnability for Environment Design](traced_transition-aware_regret_approximation_with_co-learnability_for_environmen.md)**
-
-:   TRACED改进无监督环境设计（UED）中的regret近似——在传统PVL基础上加入转移预测误差（ATPL）捕获动力学模型失配，并引入Co-Learnability度量任务间迁移效益，在MiniGrid和BipedalWalker上以10k更新超越所有baseline的20k更新性能。
-
 **[Trajectory Generation with Conservative Value Guidance for Offline Reinforcement Learning](trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement.md)**
 
 :   用一个 Transformer + 保守 Q 学习（CQL）训练的策略去和预训练动力学模型交互、自回归地"采"出一批合成轨迹，再把它们并进原数据集训练标准离线 RL 算法；保守价值惩罚保证生成样本不跑出数据分布，因此既比基于扩散的数据增强（GTA）更高质量，又把训练和生成时间砍掉一大截。
-
-**[Transitive RL: Value Learning via Divide and Conquer](transitive_rl_value_learning_via_divide_and_conquer.md)**
-
-:   本文提出 Transitive Reinforcement Learning（TRL），一种基于分治范式的新型值函数学习算法，利用目标条件RL中固有的三角不等式结构，将值函数更新递归分解为子问题，在长时间跨度任务上实现了优于TD学习和蒙特卡洛方法的性能。
-
-**[Trinity: An Evolved LLM Coordinator](trinity_an_evolved_llm_coordinator.md)**
-
-:   Trinity设计了一个轻量级coordinator（0.6B SLM + ~10K可训练参数的head），通过sep-CMA-ES优化，在多轮对话中将查询分配给不同LLM并指定Thinker/Worker/Verifier三种角色，在LiveCodeBench上达到86.2% pass@1的SOTA，在4个分布内和4个分布外任务上一致超越所有单模型和多agent基线。
-
-**[Triple-BERT：在网约车派单上我们真的需要 MARL 吗？](triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms.md)**
-
-:   针对网约车实时派单这一"本质上是中心化、却长期被当成多智能体问题硬解"的任务，本文用一个中心化的单智能体强化学习框架 Triple-BERT（变体 TD3 + 动作分解 + BERT 网络 + 两阶段训练）取代主流 MARL，在曼哈顿真实打车数据上比当前最优方法整体提升约 11.95%，服务订单数 +4.26%、接驾时间 -22.25%。
-
-**[TROLL: Trust Regions improve Reinforcement Learning for Large Language Models](troll_trust_regions_improve_reinforcement_learning_for_large_language_models.md)**
-
-:   本文提出 TROLL（Trust Region Optimization for Large Language models），用可微分的离散信任域投影替代PPO中的裁剪（clipping）机制，实现了基于原则性KL约束的token级策略更新，在数学推理和代码生成任务上一致性地优于PPO裁剪方法。
 
 **[TRAPO: Trust-Region Adaptive Policy Optimization](trust-region_adaptive_policy_optimization.md)**
 
 :   TRAPO 把 SFT 和 RL 从「先 SFT 再 RL」的两阶段串行拆开，改为在**每条样本内部**交错进行——专家轨迹的前缀用 SFT 学、模型自己续写的部分用 RL 学，并用一个信赖域版的 SFT（TrSFT）把 forward KL 偷偷掰向 reverse KL 以稳住训练，再用自适应前缀长度按题目难度发放引导，在五个数学推理 benchmark 上平均 56.6 分，超过 SFT、纯 RL 和 SFT-then-RL。
 
-**[UME-R1: Exploring Reasoning-Driven Generative Multimodal Embeddings](ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings.md)**
+**[Triple-BERT：在网约车派单上我们真的需要 MARL 吗？](triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms.md)**
 
-:   提出 UME-R1，首次探索推理驱动的生成式多模态嵌入范式，通过两阶段训练（冷启动SFT + 强化学习）让嵌入模型先推理再生成表示，在 MMEB-V2 基准的 78 个任务上显著超越传统判别式嵌入模型。
-
-**[Understanding and Improving Hyperbolic Deep Reinforcement Learning](understanding_and_improving_hyperbolic_deep_reinforcement_learning.md)**
-
-:   通过闭式梯度分析揭示双曲深度 RL 中 Poincaré Ball 保角因子爆炸和大范数嵌入导致 PPO 信赖域失效的根源，提出 Hyper++（RMSNorm + 可学习缩放 + HL-Gauss + Hyperboloid）四组件方案，在 ProcGen 16 环境和 Atari-5 上全面超越先前基线。
+:   针对网约车实时派单这一"本质上是中心化、却长期被当成多智能体问题硬解"的任务，本文用一个中心化的单智能体强化学习框架 Triple-BERT（变体 TD3 + 动作分解 + BERT 网络 + 两阶段训练）取代主流 MARL，在曼哈顿真实打车数据上比当前最优方法整体提升约 11.95%，服务订单数 +4.26%、接驾时间 -22.25%。
 
 **[Universal Value-Function Uncertainties](universal_value-function_uncertainties.md)**
 
 :   本文提出 UVU（Universal Value-Function Uncertainties），用一个在线网络与一个固定随机目标网络之间的预测误差来度量价值函数的认识不确定性——关键在于在线网络不是直接回归目标输出（那只能得到 RND 式的"近视"不确定性），而是用目标网络生成的合成奖励做 TD 学习，从而让预测误差自动累积"未来轨迹上的不确定性"；理论上在无限宽度极限下该误差严格等于一个 universal Q 函数集成的方差，实验上在离线多任务任务拒绝场景里以单模型达到大集成的性能且大幅省算力。
-
-**[解构强化学习智能体中的记忆：一套分类与评估方法](unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_.md)**
-
-:   这篇论文不提新模型，而是给强化学习里被滥用的"记忆"一词做了一套形式化定义和评估方法：用相关视界 $\xi$ 与智能体上下文长度 $K$ 把短时/长时记忆（STM/LTM）严格区分开，并提出一个可操作的实验配置算法，实证表明不遵守这套方法论会让评估结论严重失真。
-
-**[Unsupervised Learning of Efficient Exploration: Pre-training Adaptive Policies via Self-Imposed Goals](unsupervised_learning_of_efficient_exploration_pre-training_adaptive_policies_vi.md)**
-
-:   提出 ULEE 方法，通过对抗式目标生成和基于适应后难度的课程学习，在无监督环境中元学习出具备高效探索和快速适应能力的预训练策略。
-
-**[Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning](unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni.md)**
-
-:   构建基于心智理论（ToM）的层次化多模态情感理解基准 HitEmotion，并提出 TMPO 框架通过中间心理状态作为过程级监督来增强 MLLM 的情感推理能力。
 
 **[Use the Online Network If You Can: Towards Fast and Stable Reinforcement Learning](use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning.md)**
 
@@ -1630,14 +1654,6 @@ item_total: 400
 
 :   用基于结果奖励的强化学习（GRPO）后训练一个 LLM，让它在预测人类风险决策比例的同时，把推理过程显式写成思维链——这些思维链就成了关于人类如何决策的「可解释认知理论」，预测精度与监督微调（SFT）相当，但额外给出了 SFT 拿不到的自然语言解释。
 
-**[Value Flows](value_flows.md)**
-
-:   Value Flows 首次将流匹配（flow matching）引入分布式 RL——学习一个向量场使生成的概率密度路径自动满足分布式 Bellman 方程，通过 flow derivative ODE 高效估计回报方差实现置信度加权优先学习，在 OGBench 62 个任务上平均 1.3× 成功率提升，回报分布估计精度比 C51/CODAC 好 3×+。
-
-**[VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models](verifybench_benchmarking_reference-based_reward_systems_for_large_language_model.md)**
-
-:   针对大型推理模型（LRM）训练中广泛使用的基于参考答案的奖励系统，构建了 VerifyBench 和 VerifyBench-Hard 两个评测基准，通过严格的人工标注评估各类验证系统的准确性，发现即使最强模型在困难样本上也仅达约 88% 准确率，揭示了当前验证系统的显著改进空间。
-
 **[VeriRole: Verifiable Role-Awareness through Hint-Guided Reinforcement Learning](verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning.md)**
 
 :   针对角色扮演这种"没有标准答案、难以设计可验证奖励"的开放式任务，本文用一个 **Hint 机制**先从角色档案/对话历史/扮演要求中抽取确定性线索，再以此为锚设计 **可验证角色意识奖励（VRAR）** 做 GRPO 训练，让 Qwen2.5-32B 在 RAIDEN 上平均分提升 18.9%、CharacterEval 提升 4.55%，同时保住角色扮演的创造性与文风多样性。
@@ -1646,25 +1662,13 @@ item_total: 400
 
 :   本文把 Decision Pre-Trained Transformer（DPT）从简化离散环境扩展到 10 个领域、209 个任务的跨域连续控制场景，用 rectified flow（流匹配）策略头替换高斯头来建模多模态动作分布、同时保留 DPT 作为「贝叶斯后验采样」的解释，训出一个 928M 参数、可在线/离线两种模式同时工作的通用 Large Action Model，在 46 个未见任务上显著超越此前的 Vintix 与 REGENT。
 
-**[Virne: A Comprehensive Benchmark for RL-based Network Resource Allocation in NFV](virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv.md)**
-
-:   提出 Virne——一个面向网络功能虚拟化资源分配（NFV-RA）的综合基准框架，集成 30+ 种算法和 gym 风格环境，支持云、边缘、5G 等多场景的系统评估。
-
 **[Wavelet Predictive Representations for Non-Stationary Reinforcement Learning](wavelet_predictive_representations_for_non-stationary_reinforcement_learning.md)**
 
 :   WISDOM 把非平稳 RL 中"任务随时间演化"的序列当作一段非平稳信号，用一个可学习的小波表征网络把任务表征序列变换到小波域，再配合小波 TD 更新算子和自回归损失捕捉多尺度演化趋势，从而让策略在带随机周期、突变剧烈的环境里快速适应，样本效率和最终性能都显著超过现有基线。
 
-**[Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels](webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels.md)**
-
-:   本文提出 Webscale-RL 自动化数据管线，把万亿级预训练语料系统地转换成上百万条「可验证问答对」用于 RL 训练，构建出含 120 万条、覆盖 9+ 领域的 RL 数据集，用它做 GRPO 训练在多项 benchmark 上显著超越继续预训练与各种数据精炼基线，并且用最多少 100× 的 token 就能达到继续预训练的效果。
-
 **[What Matters for Batch Online Reinforcement Learning in Robotics?](what_matters_for_batch_online_reinforcement_learning_in_robotics.md)**
 
 :   这是一篇系统性实证研究：作者把"机器人用自己采集的大批数据迭代自改进"（batch online RL）拆成算法类别、策略抽取方式、策略表达力三个轴做控制变量实验，得出一套配方——用价值函数（IQL）引导 + 隐式策略抽取（采样多个动作选 Q 值最高的）+ 表达力强的扩散策略，再叠加一点时序相关噪声，在 6 个仿真操作任务上比模仿学习类方法最高提升 2×，真机挂胶带任务 3 轮迭代成功率提升 30%。
-
-**[When Greedy Wins: Emergent Exploitation Bias in Meta-Bandit LLM Training](when_greedy_wins_emergent_exploitation_bias_in_meta-bandit_llm_training.md)**
-
-:   作者把 LLM 训练成多臂老虎机（MAB）的 meta-bandit agent，系统对比 SFT 与三种奖励的 RL，发现它们都能把累积 regret 压到接近 UCB/Thompson Sampling 的水平并能泛化到 6× 长 horizon；但行为分析揭示这些"进步"很大程度来自学到了更精明却更贪婪的利用策略——agent 比预训练模型更容易过早放弃探索（suffix failure 升高），甚至能靠"偷懒地变贪婪"反超它模仿的 UCB 老师。
 
 **[When Is Diversity Rewarded in Cooperative Multi-Agent Learning?](when_is_diversity_rewarded_in_cooperative_multi-agent_learning.md)**
 
@@ -1674,14 +1678,10 @@ item_total: 400
 
 :   针对离线多智能体强化学习里"所有智能体被一刀切地施加相同保守度"的问题，本文提出 OMCDA：先把 Q 函数解耦成"回报"和"策略偏离"两部分，再用每个智能体对系统回报的影响力动态地给它分配保守度，让高影响力智能体敢于偏离行为策略、低影响力智能体保持谨慎，在 MuJoCo 和 SMAC 上一致超过现有离线 MARL 方法。
 
-**[WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control](wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c.md)**
-
-:   WIMLE将隐式最大似然估计（IMLE）扩展到model-based RL，学习能捕获多模态转移动力学的随机世界模型，通过ensemble+latent采样估计预测不确定性，用不确定性加权合成数据的RL目标，在40个连续控制任务上实现超越模型-free和model-based强基线的样本效率和渐近性能。
-
-**[XQC: Well-Conditioned Optimization Accelerates Deep Reinforcement Learning](xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning.md)**
-
-:   XQC 不靠堆大模型/复杂架构，而是从 critic 损失景观的"条件数"出发，证明 BatchNorm + 权重归一化 + 交叉熵分布式损失这一组合能把 Hessian 条件数压低几个数量级、把梯度范数天然封顶，从而在 70 个连续控制任务上用 ~4.5× 更少参数达到 SOTA 样本效率。
-
 **[Zero-Shot Adaptation of Behavioral Foundation Models to Unseen Dynamics](zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics.md)**
 
 :   本文指出基于 Forward-Backward 表征的行为基础模型在混合动力学离线数据上会把不同环境的未来占用分布平均到一起，因而无法适配未见过的动力学变化；作者提出用 transformer 估计隐藏动力学 belief，并用 belief 对 FB 的前向表征与任务向量采样进行条件化，使模型在 FourRooms、PointMass、AntWind 和 OGBench Scene 等环境上显著超过 vanilla FB、LAP、HILP 等零样本 RL 基线。
+
+**[解构强化学习智能体中的记忆：一套分类与评估方法](unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_.md)**
+
+:   这篇论文不提新模型，而是给强化学习里被滥用的"记忆"一词做了一套形式化定义和评估方法：用相关视界 $\xi$ 与智能体上下文长度 $K$ 把短时/长时记忆（STM/LTM）严格区分开，并提出一个可操作的实验配置算法，实证表明不遵守这套方法论会让评估结论严重失真。

@@ -12,28 +12,28 @@ tags:
   - "多模态"
   - "机器人"
 item_list:
-  - u: "are_video_reasoning_models_ready_to_go_outside/"
-    t: "ROVA: Are Video Reasoning Models Ready to Go Outside?"
+  - u: "generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior/"
+    t: "Generative Lane Topology Reasoning via Autoregressive Model with Geometry Prior"
+  - u: "on_test-time_scaling_for_vision-language_models/"
+    t: "On Test-Time Scaling for Vision-Language Models"
+  - u: "what_if_emulative_simulation_with_world_models_for_situated_reasoning/"
+    t: "What if? Emulative Simulation with World Models for Situated Reasoning"
   - u: "dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/"
     t: "Dense Reward for Multi-View 3D Reasoning with Global Maps and Local Views"
+  - u: "monosr_open-vocabulary_spatial_reasoning_from_monocular_images/"
+    t: "MonoSR: Open-Vocabulary Spatial Reasoning on Monocular Images"
   - u: "e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/"
     t: "E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation"
   - u: "egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/"
     t: "EgoVITA: Learning to Plan and Verify for Egocentric Video Reasoning"
   - u: "gaia_a_data_flywheel_system_for_training_gui_test-time_scaling_critic_models/"
     t: "GAIA: A Data Flywheel System for Training GUI Test-Time Scaling Critic Models"
-  - u: "generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior/"
-    t: "Generative Lane Topology Reasoning via Autoregressive Model with Geometry Prior"
   - u: "hylar_hybrid_latent_reasoning_with_decoupled_policy_optimization/"
     t: "HyLaR: Hybrid Latent Reasoning with Decoupled Policy Optimization"
   - u: "information-regularized_attention_for_visual-centric_reasoning/"
     t: "Information-Regularized Attention for Visual-Centric Reasoning"
   - u: "latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/"
     t: "Latent Visual Diffusion Reasoning with Monte Carlo Tree Search"
-  - u: "monosr_open-vocabulary_spatial_reasoning_from_monocular_images/"
-    t: "MonoSR: Open-Vocabulary Spatial Reasoning on Monocular Images"
-  - u: "on_test-time_scaling_for_vision-language_models/"
-    t: "On Test-Time Scaling for Vision-Language Models"
   - u: "roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/"
     t: "RoadBench: Benchmarking MLLMs on Fine-Grained Spatial Understanding and Reasoning under Urban Road Scenarios"
   - u: "scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/"
@@ -46,8 +46,8 @@ item_list:
     t: "Towards Spatial Trace with Reasoning in Vision-Language Models for Robotics"
   - u: "videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/"
     t: "VideoSearch-R1: Iterative Video Retrieval and Reasoning via Soft Query Refinement"
-  - u: "what_if_emulative_simulation_with_world_models_for_situated_reasoning/"
-    t: "What if? Emulative Simulation with World Models for Situated Reasoning"
+  - u: "are_video_reasoning_models_ready_to_go_outside/"
+    t: "ROVA: Are Video Reasoning Models Ready to Go Outside?"
 item_total: 18
 ---
 
@@ -60,13 +60,25 @@ item_total: 18
 
 🔥 **高频主题：** 推理 ×14 · 多模态 ×3 · 机器人 ×2
 
-**[ROVA: Are Video Reasoning Models Ready to Go Outside?](are_video_reasoning_models_ready_to_go_outside.md)**
+**[Generative Lane Topology Reasoning via Autoregressive Model with Geometry Prior](generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior.md)**
 
-:   ROVA 提出了一套鲁棒视频推理训练框架，通过结构化时空扰动生成、自反思难度感知在线课程、以及基于 GRPO 的双分支对齐来提升 VLM 在真实世界扰动（天气、遮挡、光照、相机抖动）下的推理鲁棒性。同时提出 PVRBench——首个系统性注入真实扰动的具身视频推理 benchmark，覆盖 9K+ 视频和 51K+ 问答对。
+:   TopoGPT 将车道拓扑推理从"检测-关联"的判别式范式转为自回归序列生成范式，在 330 万大规模地图场景上预训练车道图的几何先验后，通过流匹配感知适配器将对齐到 BEV 图像条件，在 OpenLane-V2 上以 lane-level +6.4、point-level +11.6 的显著优势全面超越此前方法，且生成的车道图在端点几何一致性和结构完整性上大幅改善。
+
+**[On Test-Time Scaling for Vision-Language Models](on_test-time_scaling_for_vision-language_models.md)**
+
+:   这是第一篇系统研究「LLM 上的测试时扩展（test-time scaling）方法能否直接搬到大型视觉语言模型（LVLM）上」的实证工作，横跨 13 个模型、9 种扩展策略、6 个 benchmark，颠覆了「小模型不受益」的旧结论——小而强的指令模型受益最大（最高约 +30%，可达到甚至超过大模型），同时揭示了「算力过量反而伤害感知任务」和「视觉信息在推理链早期就被编码进文本 token」两个关键现象。
+
+**[What if? Emulative Simulation with World Models for Situated Reasoning](what_if_emulative_simulation_with_world_models_for_situated_reasoning.md)**
+
+:   WanderDream 是首个大规模"模拟探索"（emulative simulation）数据集，包含 15.8K 全景轨迹视频和 158K 问答对，让 agent 无需物理移动就能通过世界模型想象前往目标情景的完整路径并回答空间"what-if"问题。
 
 **[Dense Reward for Multi-View 3D Reasoning with Global Maps and Local Views](dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views.md)**
 
 :   针对多视角 3D 视觉问答里 MLLM「只拿最终答案对错做稀疏监督、跨视角推理不一致、视角选择乱跳」的顽疾，本文把任务显式拆成「建全局俯视认知地图 → 按问题规划看图顺序 → 转成自我中心视角作答」三段，用冻结的 3D 视觉基础模型（VGGT+SAM3）生成的几何一致伪地图当全局奖励、用基准元数据推出的参考轨迹当局部奖励，在 GRPO 下做轨迹级优化，让一个 3B 模型在 MindCube 上从 37.8 提到 66.5。
+
+**[MonoSR: Open-Vocabulary Spatial Reasoning on Monocular Images](monosr_open-vocabulary_spatial_reasoning_from_monocular_images.md)**
+
+:   MonoSR 构建了首个大规模开放世界单目空间推理数据集（100万+ QA对，覆盖室内/室外/物体中心三大场景共98个语义类别），通过四阶段可观察性过滤机制保证每对QA均可从单张RGB图像回答，并系统性评测了7个开源/闭源VLM以及多种辅助信息对空间推理能力的影响。
 
 **[E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation](e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation.md)**
 
@@ -80,10 +92,6 @@ item_total: 18
 
 :   本文提出 GAIA 数据飞轮系统，通过让真实 GUI agent 执行任务来采集正/负动作样本，训练一个直觉式（非推理式）裁判模型 ICM；ICM 在测试时以 Best-of-N 方式从 agent 采样的多个候选动作中选出概率最高的正确动作，再用这些选中的动作扩充数据飞轮训练更强的 ICM-r2，形成自我进化的良性循环。
 
-**[Generative Lane Topology Reasoning via Autoregressive Model with Geometry Prior](generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior.md)**
-
-:   TopoGPT 将车道拓扑推理从"检测-关联"的判别式范式转为自回归序列生成范式，在 330 万大规模地图场景上预训练车道图的几何先验后，通过流匹配感知适配器将对齐到 BEV 图像条件，在 OpenLane-V2 上以 lane-level +6.4、point-level +11.6 的显著优势全面超越此前方法，且生成的车道图在端点几何一致性和结构完整性上大幅改善。
-
 **[HyLaR: Hybrid Latent Reasoning with Decoupled Policy Optimization](hylar_hybrid_latent_reasoning_with_decoupled_policy_optimization.md)**
 
 :   HyLaR 通过引入控制 token 在文本离散 token 和连续视觉潜在向量之间无缝切换，实现混合离散-连续推理；针对混合动作空间的高效强化学习，提出 DePO（解耦策略优化），利用 vMF 球面建模和解耦信任域裁剪解决标准 RL 的几何与方差不匹配问题，在细粒度感知和通用多模态理解基准上显著超越现有方法。
@@ -95,14 +103,6 @@ item_total: 18
 **[Latent Visual Diffusion Reasoning with Monte Carlo Tree Search](latent_visual_diffusion_reasoning_with_monte_carlo_tree_search.md)**
 
 :   提出 LVDR 框架，将细粒度技能评估中从不确定逐步收敛到确定的认知过程建模为潜空间扩散去噪，并用关键点引导的 Monte Carlo Tree Search 提取可解释的推理轨迹，在运动与手术四个数据集上取得超越 SOTA 的评分精度同时输出透明的决策依据。
-
-**[MonoSR: Open-Vocabulary Spatial Reasoning on Monocular Images](monosr_open-vocabulary_spatial_reasoning_from_monocular_images.md)**
-
-:   MonoSR 构建了首个大规模开放世界单目空间推理数据集（100万+ QA对，覆盖室内/室外/物体中心三大场景共98个语义类别），通过四阶段可观察性过滤机制保证每对QA均可从单张RGB图像回答，并系统性评测了7个开源/闭源VLM以及多种辅助信息对空间推理能力的影响。
-
-**[On Test-Time Scaling for Vision-Language Models](on_test-time_scaling_for_vision-language_models.md)**
-
-:   这是第一篇系统研究「LLM 上的测试时扩展（test-time scaling）方法能否直接搬到大型视觉语言模型（LVLM）上」的实证工作，横跨 13 个模型、9 种扩展策略、6 个 benchmark，颠覆了「小模型不受益」的旧结论——小而强的指令模型受益最大（最高约 +30%，可达到甚至超过大模型），同时揭示了「算力过量反而伤害感知任务」和「视觉信息在推理链早期就被编码进文本 token」两个关键现象。
 
 **[RoadBench: Benchmarking MLLMs on Fine-Grained Spatial Understanding and Reasoning under Urban Road Scenarios](roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning.md)**
 
@@ -128,6 +128,6 @@ item_total: 18
 
 :   VideoSearch-R1 提出了一个将视频检索与时间定位统一在迭代交互循环中的 agentic 框架，用连续隐空间的"软查询优化"替代传统的文本级查询重写，通过 GRPO 联合优化检索与推理，在 VCMR 三项基准上达到最优。
 
-**[What if? Emulative Simulation with World Models for Situated Reasoning](what_if_emulative_simulation_with_world_models_for_situated_reasoning.md)**
+**[ROVA: Are Video Reasoning Models Ready to Go Outside?](are_video_reasoning_models_ready_to_go_outside.md)**
 
-:   WanderDream 是首个大规模"模拟探索"（emulative simulation）数据集，包含 15.8K 全景轨迹视频和 158K 问答对，让 agent 无需物理移动就能通过世界模型想象前往目标情景的完整路径并回答空间"what-if"问题。
+:   ROVA 提出了一套鲁棒视频推理训练框架，通过结构化时空扰动生成、自反思难度感知在线课程、以及基于 GRPO 的双分支对齐来提升 VLM 在真实世界扰动（天气、遮挡、光照、相机抖动）下的推理鲁棒性。同时提出 PVRBench——首个系统性注入真实扰动的具身视频推理 benchmark，覆盖 9K+ 视频和 51K+ 问答对。

@@ -1,7 +1,7 @@
 <!-- 由 src/gen_todo.py 自动生成 -->
 # ACL2025 论文笔记 TODO
 
-总计: 2507 篇 | 已完成: 1996 | 待更新: 511
+总计: 2415 篇 | 已完成: 1904 | 待更新: 511
 
 ---
 
@@ -10,7 +10,6 @@
 - [x] [a comprehensive graph framework for question answering with mode-seeking prefere](nlp_understanding/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere.md) | arXiv: 2506.17951
 - [x] [a drop-in solution for on-the-fly adaptation of speculative decoding in large la](llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la.md)
 - [x] [a dual-perspective nlg meta-evaluation framework with automatic benchmark and be](interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be.md) | arXiv: 2502.12052
-- [x] [a general knowledge injection framework for icd coding](knowledge_editing/a_general_knowledge_injection_framework_for_icd_coding.md) | arXiv: 2505.18708
 - [x] [a generative adaptive replay continual learning model for temporal knowledge gra](graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra.md)
 - [x] [a large and balanced corpus for fine-grained arabic readability assessment](others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment.md) | arXiv: 2502.13520
 - [x] [a large-scale real-world evaluation of llm-based virtual teaching assistant](llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant.md) | arXiv: 2506.17363
@@ -25,7 +24,6 @@
 - [x] [a parameter-efficient and fine-grained prompt learning for vision-language model](multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model.md)
 - [x] [a practical approach for building production-grade conversational agents with wo](others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo.md) | arXiv: 2505.23006
 - [x] [a reality check on context utilisation for retrieval-augmented generation](information_retrieval/a_reality_check_on_context_utilisation_for_retrieval-augmented_generation.md) | arXiv: 2412.17031
-- [x] [a representation level analysis of nmt model robustness to grammatical errors](nlp_generation/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors.md) | arXiv: 2505.21224
 - [x] [a rose by any other name llm-generated explanations are good proxies for human e](aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e.md) | arXiv: 2412.13942
 - [x] [a self-denoising model for robust few-shot relation extraction](image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction.md)
 - [x] [a semantic-aware layer-freezing approach to computation-efficient fine-tuning of](llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of.md) | arXiv: 2406.11753
@@ -46,7 +44,6 @@
 - [ ] a triple-view framework for fine-grained emotion classification with clustering-
 - [x] [A Troublemaker with Contagious Jailbreak Makes Chaos in Honest Towns](llm_alignment/tmcht_contagious_jailbreak_multiagent.md) | arXiv: 2410.16155
 - [x] [a unified agentic framework for evaluating conditional image generation](image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation.md) | arXiv: 2504.07046
-- [x] [a variational approach for mitigating entity bias in relation extraction](nlp_understanding/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction.md) | arXiv: 2506.11381
 - [ ] a-tasc asian ted-based automatic subtitling corpus
 - [x] [aad-llm neural attention-driven auditory scene understanding](llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding.md) | arXiv: 2502.16794
 - [x] [AbGen: Evaluating Large Language Models in Ablation Study Design and Evaluation for Scientific Research](llm_evaluation/abgen_evaluating_large_language_models_in.md) | arXiv: 2507.13300
@@ -114,11 +111,9 @@
 - [x] [an efficient and precise training data construction framework for process-superv](llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv.md)
 - [x] [An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals](reinforcement_learning/eierl_dialogue_policy.md) | arXiv: 2506.03519
 - [x] [an empirical study of iterative refinements for non-autoregressive translation](llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation.md)
-- [x] [An Empirical Study of Many-to-Many Summarization with Large Language Models](nlp_generation/an_empirical_study_of_manytomany_summarization.md) | arXiv: 2505.12983
 - [x] [analytickws towards exemplar-free analytic class incremental learning for small-](others/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-.md) | arXiv: 2505.11817
 - [x] [analyzing and mitigating inconsistency in discrete speech tokens for neural code](llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code.md)
 - [x] [Analyzing LLMs' Knowledge Boundary Cognition Across Languages Through the Lens of Internal Representations](llm_nlp/knowledge_boundary_crosslingual.md) | arXiv: 2504.13816
-- [x] [analyzing political bias in llms via target-oriented sentiment classification](nlp_understanding/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification.md) | arXiv: 2505.19776
 - [ ] analyzing the rapid generalization of sft via the perspective of attention head 
 - [x] [anchored answers unravelling positional bias in gpt-2s multiple-choice questions](object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions.md) | arXiv: 2405.03205
 - [x] [AndroidGen: Building an Android Language Agent under Data Scarcity](llm_agent/androidgen_agent_data_scarcity.md) | arXiv: 2504.19298
@@ -149,7 +144,6 @@
 - [ ] assessment and manipulation of latent constructs in pre-trained language models 
 - [x] [assigning distinct roles to quantized and low-rank matrices toward optimal weigh](model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh.md) | arXiv: 2506.02077
 - [x] [Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models](information_retrieval/astute_rag_knowledge_conflicts.md) | arXiv: 2410.07176
-- [x] [atgen a framework for active text generation](nlp_generation/atgen_a_framework_for_active_text_generation.md) | arXiv: 2506.23342
 - [ ] atlantis weak-to-strong learning via importance sampling
 - [x] [atomic calibration of llms in long-form generations](llm_evaluation/atomic_calibration_of_llms_in_long-form_generations.md) | arXiv: 2410.13246
 - [x] [atri mitigating multilingual audio text retrieval inconsistencies by reducing da](audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da.md)
@@ -197,7 +191,6 @@
 - [x] [beyond completion a foundation model for general knowledge graph reasoning](graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning.md) | arXiv: 2505.21926
 - [x] [beyond demographics fine-tuning large language models to predict individuals sub](llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub.md)
 - [ ] beyond dialogue a profile-dialogue alignment framework towards general role-play
-- [x] [Beyond Frameworks: Unpacking Collaboration Strategies in Multi-Agent Systems](multi_agent/beyond_frameworks_multi_agent_collaboration.md) | arXiv: 2505.12467
 - [x] [beyond in-context learning aligning long-form generation of large language model](llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model.md) | arXiv: 2506.01265
 - [x] [beyond logits aligning feature dynamics for effective knowledge distillation](model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation.md)
 - [ ] beyond negative stereotypes -- non-negative abusive utterances about identity gr
@@ -207,7 +200,6 @@
 - [x] [beyond position the emergence of wavelet-like properties in transformers](others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers.md) | arXiv: 2410.18067
 - [x] [beyond profile from surface-level facts to deep persona simulation in llms](llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms.md) | arXiv: 2502.12988
 - [x] [beyond prompt engineering robust behavior control in llms via steering target at](llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at.md) | arXiv: 2505.20322
-- [x] [Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering](nlp_understanding/embqa_embedding_odqa.md) | arXiv: 2503.01606
 - [ ] beyond sequences two-dimensional representation and dependency encoding for code
 - [x] [beyond similarity a gradient-based graph method for instruction tuning data sele](llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele.md)
 - [x] [beyond single labels improving conversational recommendation through llm-powered](recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered.md) | arXiv: 2508.05657
@@ -229,14 +221,11 @@
 - [x] [bipro zero-shot chinese poem generation via block inverse prompting constrained ](llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_.md) | arXiv: 2411.13237
 - [x] [bitnetcpp efficient edge inference for ternary llms](llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms.md)
 - [x] [blockpruner fine-grained pruning for large language models](model_compression/blockpruner_fine-grained_pruning_for_large_language_models.md) | arXiv: 2406.10594
-- [x] [bmike-53 investigating cross-lingual knowledge editing with in-context learning](knowledge_editing/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning.md) | arXiv: 2406.17764
-- [x] [BookCoref: Coreference Resolution at Book Scale](nlp_understanding/bookcoref_book_scale.md) | arXiv: 2507.12075
 - [x] [bookworld from novels to interactive agent societies for story creation](llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation.md)
 - [x] [boosting llms molecular structure elucidation with knowledge enhanced tree searc](llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc.md) | arXiv: 2506.23056
 - [x] [boosting long-context information seeking via query-guided activation refilling](llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling.md)
 - [x] [boosting vulnerability detection of llms via curriculum preference optimization ](llm_alignment/boosting_vulnerability_detection_of_llms_via_curriculum_preference_optimization_.md) | arXiv: 2506.07390
 - [x] [bpp-search enhancing tree of thought reasoning for mathematical modeling problem](llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem.md) | arXiv: 2411.17404
-- [x] [bqa body language question answering dataset for video large language models](nlp_understanding/bqa_body_language_question_answering_dataset_for_video_large_language_models.md) | arXiv: 2410.13206
 - [x] [brainecho semantic brain signal decoding through vector-quantized spectrogram re](model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re.md) | arXiv: 2410.14971
 - [x] [breaking the ceiling exploring the potential of jailbreak attacks through expand](llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand.md) | arXiv: 2505.21277
 - [x] [bregman conditional random fields sequence labeling with parallelizable inferenc](others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc.md) | arXiv: 2506.00732
@@ -244,7 +233,6 @@
 - [ ] bridging the language gaps in large language models with inference-time cross-li
 - [ ] brighter bridging the gap in human-annotated textual emotion recognition dataset
 - [x] [browsing like human a multimodal web agent with experiential fast-and-slow think](llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think.md)
-- [x] [building a long text privacy policy corpus with multi-class labels](ai_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels.md)
 - [x] [building better avoiding pitfalls in developing language resources when data is ](others/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_.md) | arXiv: 2410.12691
 - [x] [burn after reading do multimodal large language models truly capture order of ev](multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev.md) | arXiv: 2506.10415
 - [x] [bypass back-propagation optimization-based structural pruning for large language](reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language.md)
@@ -252,7 +240,6 @@
 - [x] [cadreview automatically reviewing cad programs with error detection and correcti](others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti.md) | arXiv: 2505.22304
 - [ ] calibraeval calibrating prediction distribution to mitigate selection bias in ll
 - [x] [call for rigor in reporting quality of instruction tuning data](llm_alignment/call_for_rigor_in_reporting_quality_of_instruction_tuning_data.md) | arXiv: 2503.04807
-- [x] [CaLMQA: Exploring Culturally Specific Long-Form Question Answering across 23 Languages](nlp_understanding/calmqa_cultural_multilingual_qa.md) | arXiv: 2406.17761
 - [x] [cami a counselor agent supporting motivational interviewing through state infere](model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere.md)
 - [x] [can a single model master both multi-turn conversations and tool use coalm a uni](llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni.md)
 - [x] [can community notes replace professional fact-checkers](social_computing/can_community_notes_replace_professional_fact-checkers.md) | arXiv: 2502.14132
@@ -300,14 +287,12 @@
 - [x] [cautious next token prediction](others/cautious_next_token_prediction.md) | arXiv: 2507.03038
 - [x] [cavgan unifying jailbreak and defense of llms via generative adversarial attacks](llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks.md) | arXiv: 2507.06043
 - [ ] ceaes bidirectional reinforcement learning optimization for consistent and expla
-- [x] [CENTAUR: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference](ai_safety/centaur_bridging_the_impossible_trinity_of.md) | arXiv: 2412.10652
 - [x] [Centurio: On Drivers of Multilingual Ability of Large Vision-Language Model](multimodal_vlm/centurio_multilingual_vlm.md) | arXiv: 2501.05122
 - [x] [CER: Confidence Enhanced Reasoning in LLMs](llm_nlp/cer_confidence_enhanced_reasoning.md) | arXiv: 2502.14634
 - [x] [cfbench a comprehensive constraints-following benchmark for llms](llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms.md) | arXiv: 2408.01122
 - [x] [chain-of-jailbreak attack for image generation models via editing step by step](llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step.md) | arXiv: 2410.03869
 - [x] [Chain-of-Reasoning: Towards Unified Mathematical Reasoning in Large Language Models via a Multi-Paradigm Perspective](llm_reasoning/chain_of_reasoning_unified_math.md) | arXiv: 2501.11110
 - [x] [chain-talker chain understanding and rendering for empathetic conversational spe](audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe.md) | arXiv: 2505.12597
-- [x] [ChainEdit: Propagating Ripple Effects in LLM Knowledge Editing through Logical Rule-Guided Chains](knowledge_editing/chainedit_propagating_ripple_effects_in_llm.md) | arXiv: 2507.08427
 - [x] [ChartCoder: Advancing Multimodal Large Language Model for Chart-to-Code Generation](multimodal_vlm/chartcoder_chart_to_code.md) | arXiv: 2501.06598
 - [x] [chatbench from static benchmarks to human-ai evaluation](llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation.md) | arXiv: 2504.07114
 - [ ] chatsop an sop-guided mcts planning framework for controllable llm dialogue agen
@@ -324,7 +309,6 @@
 - [x] [circuit stability characterizes language model generalization](llm_nlp/circuit_stability_characterizes_language_model_generalization.md) | arXiv: 2505.24731
 - [x] [citeeval principle-driven citation evaluation for source attribution](others/citeeval_principle-driven_citation_evaluation_for_source_attribution.md) | arXiv: 2506.01829
 - [ ] citynavagent aerial vision-and-language navigation with hierarchical semantic pl
-- [x] [CKnowEdit: A New Chinese Knowledge Editing Dataset for Linguistics, Facts, and Logic Error Correction in LLMs](knowledge_editing/cknowedit_chinese_knowledge_editing_dataset_llms.md) | arXiv: 2409.05806
 - [x] [clac at semeval-2025 task 6 a multi-architecture approach for corporate environm](others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm.md) | arXiv: 2505.23538
 - [ ] claim mitigating multilingual object hallucination in large vision-language mode
 - [x] [claimpkg enhancing claim verification via pseudo-subgraph generation with lightw](model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw.md) | arXiv: 2505.22552
@@ -342,7 +326,6 @@
 - [x] [cnnsum exploring long-context summarization with large language models in chines](llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines.md) | arXiv: 2412.02819
 - [x] [CoachMe: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model](others/coachme_sport_instruction.md) | arXiv: 2509.11698
 - [x] [coam corpus of all-type multiword expressions](others/coam_corpus_of_all-type_multiword_expressions.md) | arXiv: 2412.18151
-- [x] [CoCoLex: Confidence-guided Copy-based Decoding for Grounded Legal Text Generation](nlp_generation/cocolex_legal_text_gen.md) | arXiv: 2508.05534
 - [x] [code-switching and syntax a large-scale experiment](others/code-switching_and_syntax_a_large-scale_experiment.md) | arXiv: 2506.01846
 - [x] [code-switching curriculum learning for multilingual transfer in llms](multilingual_mt/code-switching_curriculum_learning_for_multilingual_transfer_in_llms.md) | arXiv: 2411.02460
 - [x] [CodeDPO: Aligning Code Models with Self Generated and Verified Source Code](code_intelligence/codedpo_code_alignment.md) | arXiv: 2410.05605
@@ -358,11 +341,9 @@
 - [ ] colloquial singaporean english style transfer with fine-grained explainable cont
 - [ ] combining domain and alignment vectors provides better knowledge-safety trade-of
 - [x] [combining the best of both worlds a method for hybrid nmt and llm translation](llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation.md) | arXiv: 2505.13554
-- [x] [comet metaphor-driven covert communication for multi-agent language games](multi_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games.md) | arXiv: 2505.18218
 - [x] [Comparing LLM-generated and human-authored news text using formal syntactic theory](aigc_detection/llm_vs_human_formal_syntax.md) | arXiv: 2506.01407
 - [x] [Comparing Moral Values in Western English-speaking Societies and LLMs with Word Associations](llm_nlp/moral_values_western.md) | arXiv: 2505.19674
 - [ ] comparison-based active preference learning for multi-dimensional personalizatio
-- [x] [compke complex question answering under knowledge editing](knowledge_editing/compke_complex_question_answering_under_knowledge_editing.md) | arXiv: 2506.00829
 - [x] [Completing A Systematic Review in Hours instead of Months with Interactive AI Agents](others/completing_a_systematic_review_in_hours.md) | arXiv: 2504.14822
 - [x] [computation mechanism behind llm position generalization](llm_nlp/computation_mechanism_behind_llm_position_generalization.md) | arXiv: 2503.13305
 - [x] [con instruction universal jailbreaking of multimodal large language models via n](multimodal_vlm/con_instruction_universal_jailbreaking_of_multimodal_large_language_models_via_n.md) | arXiv: 2506.00548
@@ -376,9 +357,7 @@
 - [x] [ConsistencyChecker: Tree-based Evaluation of LLM Generalization Capabilities](llm_nlp/consistencychecker_tree_evaluation.md) | arXiv: 2506.12376
 - [x] [consistent client simulation for motivational interviewing-based counseling](others/consistent_client_simulation_for_motivational_interviewing-based_counseling.md) | arXiv: 2502.02802
 - [x] [conspiracy theories and where to find them on tiktok](social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok.md) | arXiv: 2407.12545
-- [x] [context-aware hierarchical merging for long document summarization](nlp_generation/context-aware_hierarchical_merging_for_long_document_summarization.md) | arXiv: 2502.00977
 - [x] [Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents](time_series/context_aware_sentiment_forecasting_agents.md) | arXiv: 2505.24331
-- [x] [context-robust knowledge editing for language models](knowledge_editing/context-robust_knowledge_editing_for_language_models.md) | arXiv: 2505.23026
 - [x] [contextual experience replay for self-improvement of language agents](others/contextual_experience_replay_for_self-improvement_of_language_agents.md) | arXiv: 2506.06698
 - [x] [Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing](self_supervised/llm_back_gen_treebank.md) | arXiv: 2505.20976
 - [x] [Contrastive Perplexity for Controlled Generation: An Application in Detoxifying Large Language Models](llm_nlp/contrastive_perplexity_controlled_gen.md) | arXiv: 2401.08491
@@ -397,7 +376,6 @@
 - [x] [coreference as an indicator of context scope in multimodal narrative](multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative.md) | arXiv: 2503.05298
 - [x] [coret improved retriever for code editing](code_intelligence/coret_improved_retriever_for_code_editing.md) | arXiv: 2505.24715
 - [x] [correcting hallucinations in news summaries exploration of self-correcting llm m](hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m.md) | arXiv: 2506.19607
-- [x] [cortexdebate debating sparsely and equally for multi-agent debate](multi_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate.md) | arXiv: 2507.03928
 - [x] [cosmic generalized refusal direction identification in llm activations](llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations.md) | arXiv: 2506.00085
 - [ ] cosyn code guided synthetic data
 - [x] [cot-based synthesizer enhancing llm performance through answer synthesis](llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis.md) | arXiv: 2501.01668
@@ -460,7 +438,6 @@
 - [x] [decoding knowledge attribution in mixture-of-experts a framework of basic-refine](others/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine.md) | arXiv: 2505.24593
 - [ ] decoding on graphs faithful and sound reasoning on knowledge graphs through gene
 - [x] [decoding reading goals from eye movements](others/decoding_reading_goals_from_eye_movements.md) | arXiv: 2410.20779
-- [x] [decomposed opinion summarization with verified aspect-aware modules](nlp_generation/decomposed_opinion_summarization_with_verified_aspect-aware_modules.md) | arXiv: 2501.17191
 - [ ] deep temporal reasoning in video language models a cross-linguistic evaluation o
 - [ ] deeper insight into your user directed persona refinement for dynamic persona mo
 - [ ] deepreview improving llm-based paper review with human-like deep thinking proces
@@ -470,12 +447,10 @@
 - [x] [Defense Against Prompt Injection Attack by Leveraging Attack Techniques](llm_safety/defense_prompt_injection.md) | arXiv: 2411.00459
 - [x] [define decision-making with analogical reasoning over factor profiles](llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles.md) | arXiv: 2410.01772
 - [ ] defining and evaluating visual language models basic spatial abilities a perspec
-- [x] [Dehumanizing Machines: Mitigating Anthropomorphic Behaviors in Text Generation Systems](nlp_generation/dehumanizing_machines_anthropomorphic.md) | arXiv: 2502.14019
 - [ ] deja vu decoding repeated reading from eye movements
 - [ ] deliberate reasoning in language models as structure-aware planning with an accu
 - [ ] delta-knn improving demonstration selection in in-context learning for alzheimer
 - [x] [Delving into Multilingual Ethical Bias: The MSQAD with Statistical Hypothesis Tests for Large Language Models](multilingual_mt/msqad_multilingual_ethical_bias.md) | arXiv: 2505.19121
-- [x] [demo reframing dialogue interaction with fine-grained element modeling](dialogue/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling.md) | arXiv: 2412.04905
 - [ ] demons in the detail on implementing load balancing loss for training specialize
 - [ ] demystifying small language models for edge deployment
 - [x] [denselora dense low-rank adaptation of large language models](llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models.md) | arXiv: 2505.23808
@@ -486,7 +461,6 @@
 - [x] [detection of human and machine-authored fake news in urdu](social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu.md) | arXiv: 2410.19517
 - [x] [developmentally-plausible working memory shapes a critical period for language a](others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a.md) | arXiv: 2502.04795
 - [x] [dialectal coverage and generalization in arabic speech recognition](audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition.md) | arXiv: 2411.05872
-- [x] [dialogue systems for emotional support via value reinforcement](dialogue/dialogue_systems_for_emotional_support_via_value_reinforcement.md) | arXiv: 2501.17182
 - [ ] dialogue-rag enhancing retrieval for llms via node-linking utterance rewriting
 - [ ] dialup modeling the language continuum by adapting models to dialects and dialec
 - [x] [dice-bench evaluating the tool-use capabilities of large language models in mult](llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult.md) | arXiv: 2506.22853
@@ -533,10 +507,7 @@
 - [x] [do not abstain identify and solve the uncertainty](others/do_not_abstain_identify_and_solve_the_uncertainty.md) | arXiv: 2506.00780
 - [x] [do vision-language models have internal world models towards an atomic evaluatio](multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio.md) | arXiv: 2506.21876
 - [ ] doc-react multi-page heterogeneous document question-answering
-- [x] [docagent a multi-agent system for automated code documentation generation](multi_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation.md) | arXiv: 2504.08725
-- [x] [docmedit towards document-level model editing](knowledge_editing/docmedit_towards_document-level_model_editing.md) | arXiv: 2505.19572
 - [ ] document-level event-argument data augmentation for challenging role types
-- [x] [Document-Level Text Generation with Minimum Bayes Risk Decoding using Optimal Transport](nlp_generation/doc_level_mbr_optimal_transport.md) | arXiv: 2505.23078
 - [ ] does context matter contextualjudgebench for evaluating llm-based judges in cont
 - [ ] does the emotional understanding of lvlms vary under high-stress environments an
 - [x] [does time have its place temporal heads where language models recall time-specif](llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif.md) | arXiv: 2502.14258
@@ -557,7 +528,6 @@
 - [x] [drs deep question reformulation with structured output](others/drs_deep_question_reformulation_with_structured_output.md) | arXiv: 2411.17993
 - [x] [drt deep reasoning translation via long chain-of-thought](llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought.md) | arXiv: 2412.17498
 - [ ] ds2-absa dual-stream data synthesis with label refinement for few-shot aspect-ba
-- [x] [dtcrs dynamic tree construction for recursive summarization](nlp_generation/dtcrs_dynamic_tree_construction_for_recursive_summarization.md) | arXiv: 2604.07012
 - [ ] dualguard a parameter space transformation approach for bidirectional defense in
 - [ ] dually self-improved counterfactual data augmentation using large language model
 - [ ] dualrag a dual-process approach to integrate reasoning and retrieval for multi-h
@@ -567,8 +537,6 @@
 - [ ] dynamic evaluation with cognitive reasoning for multi-turn safety of large langu
 - [ ] dynamic head selection for neural lexicalized constituency parsing
 - [x] [dynamic knowledge integration for evidence-driven counter-argument generation wi](llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi.md) | arXiv: 2503.05328
-- [x] [dynamic label name refinement for few-shot dialogue intent classification](dialogue/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification.md) | arXiv: 2412.15603
-- [x] [Dynamic Order Template Prediction for Generative Aspect-Based Sentiment Analysis](nlp_understanding/dot_absa_template.md) | arXiv: 2406.11130
 - [x] [dynamic parallel tree search for efficient llm reasoning](llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning.md) | arXiv: 2502.16235
 - [x] [dynamic scaling of unit tests for code reward modeling](llm_alignment/dynamic_scaling_of_unit_tests_for_code_reward_modeling.md) | arXiv: 2501.01054
 - [x] [EAC-MoE: Expert-Selection Aware Compressor for Mixture-of-Experts Large Language Models](model_compression/eac_moe_expert_aware_compression.md) | arXiv: 2508.01625
@@ -583,13 +551,11 @@
 - [x] [Efficient and Accurate Prompt Optimization: the Benefit of Memory in Exemplar-Guided Reflection](llm_nlp/erm_prompt_optimization_memory.md) | arXiv: 2411.07446
 - [ ] efficient domain continual pretraining by mitigating the stability gap
 - [x] [efficient ensemble for fine-tuning language models on multiple datasets](llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets.md) | arXiv: 2505.21930
-- [x] [Efficient Knowledge Editing via Minimal Precomputation](knowledge_editing/efficient_knowledge_editing.md) | arXiv: 2506.04226
 - [x] [efficient long context language model retrieval with compression](model_compression/efficient_long_context_language_model_retrieval_with_compression.md) | arXiv: 2412.18232
 - [x] [efficient many-shot in-context learning with dynamic block-sparse attention](llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention.md) | arXiv: 2503.08640
 - [ ] efficient pretraining data selection for language models via multi-actor collabo
 - [ ] efficient safety alignment of large language models via preference re-ranking an
 - [x] [Efficient Universal Goal Hijacking with Semantics-guided Prompt Organization](llm_nlp/goal_hijacking_attack.md) | arXiv: 2405.14189
-- [x] [Efficiently Identifying Watermarked Segments in Mixed-Source Texts](ai_safety/watermark_segment_detection.md) | arXiv: 2410.03600
 - [x] [EfficientQAT: Efficient Quantization-Aware Training for Large Language Models](model_compression/efficientqat.md) | arXiv: 2407.11062
 - [x] [effivlm bench vlm acceleration](multimodal_vlm/effivlm_bench_vlm_acceleration.md)
 - [x] [ELABORATION: A Comprehensive Benchmark on Human-LLM Competitive Programming](llm_evaluation/elaboration_competitive_programming.md) | arXiv: 2505.16667
@@ -603,7 +569,6 @@
 - [ ] empathy prediction from diverse perspectives
 - [ ] employing discourse coherence enhancement to improve cross-document event and en
 - [x] [emulate a multi-agent framework for determining the veracity of atomic claims by](llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by.md) | arXiv: 2505.16576
-- [x] [enabling chatbots with eyes and ears an immersive multimodal conversation system](dialogue/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system.md) | arXiv: 2506.00421
 - [x] [enabling llm knowledge analysis via extensive materialization](llm_nlp/enabling_llm_knowledge_analysis_via_extensive_materialization.md) | arXiv: 2411.04920
 - [x] [end-to-end dialog neural coreference resolution balancing efficiency and accurac](nlp_understanding/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac.md) | arXiv: 2504.05824
 - [ ] energy considerations of large language model inference and efficiency optimizat
@@ -632,7 +597,6 @@
 - [x] [enhancing retrieval systems with inference-time logical reasoning](llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning.md) | arXiv: 2503.17860
 - [ ] enhancing retrieval-augmented generation via evidence tree search
 - [x] [enhancing spoken discourse modeling in language models using gestural cues](llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues.md) | arXiv: 2503.03474
-- [x] [enhancing text editing for grammatical error correction arabic as a case study](nlp_generation/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study.md) | arXiv: 2503.00985
 - [x] [enhancing the comprehensibility of text explanations via unsupervised concept di](others/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di.md) | arXiv: 2505.20293
 - [x] [enhancing transformation from natural language to signal temporal logic using ll](llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll.md) | arXiv: 2505.20658
 - [x] [Enhancing Transformers for Generalizable First-Order Logical Entailment](others/enhancing_fol_entailment.md) | arXiv: 2501.00759
@@ -692,7 +656,6 @@
 - [x] [exploring in-image machine translation with real-world background](multilingual_mt/exploring_in-image_machine_translation_with_real-world_background.md) | arXiv: 2505.15282
 - [ ] exploring llms ability to spontaneously and conditionally modify moral expressio
 - [ ] exploring multimodal relation extraction of hierarchical tabular data with multi
-- [x] [Exploring Persona Sentiment Sensitivity in Personalized Dialogue Generation](dialogue/persona_sentiment_dialogue.md) | arXiv: 2502.11423
 - [ ] exposing the achilles heel evaluating llms ability to handle mistakes in mathema
 - [x] [Extending Complex Logical Queries on Uncertain Knowledge Graphs](graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs.md) | arXiv: 2403.01508
 - [x] [Extending LLM Context Window with Adaptive Grouped Positional Encoding: A Training-Free Method](llm_efficiency/adaptive_grouped_pe_context_window.md)
@@ -773,9 +736,7 @@
 - [x] [GAPO: Learning Preferential Prompt through Generative Adversarial Policy Optimization](llm_nlp/gapo_preferential_prompt.md) | arXiv: 2503.20194
 - [x] [garage a benchmark with grounding annotations for rag evaluation](information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation.md) | arXiv: 2506.07671
 - [x] [gear graph-enhanced agent for retrieval-augmented generation](llm_agent/gear_graph-enhanced_agent_for_retrieval-augmented_generation.md) | arXiv: 2412.18431
-- [x] [gec-metrics a unified library for grammatical error correction evaluation](nlp_generation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation.md) | arXiv: 2505.19388
 - [ ] gellmtextthreesuperioro generalizing large language models for multi-property mo
-- [x] [Gender Inclusivity Fairness Index (GIFI): A Multilevel Framework](ai_safety/gifi_gender_fairness.md) | arXiv: 2506.15568
 - [ ] genderalign an alignment dataset for mitigating gender bias in large language mo
 - [ ] generalized attention flow feature attribution for transformer models via maximu
 - [ ] generate first then sample enhancing fake news detection with llm-augmented rein
@@ -915,7 +876,6 @@
 - [x] [improving preference extraction in llms by identifying latent knowledge through ](llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_.md) | arXiv: 2503.17755
 - [x] [Improving the Calibration of Confidence Scores in Text Generation Using the Output Distribution's Characteristics](llm_evaluation/calibration_confidence_text_gen.md) | arXiv: 2506.00637
 - [x] [in prospect and retrospect reflective memory management for long-term personaliz](others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz.md) | arXiv: 2503.08026
-- [x] [in the llm era word sense induction remains unsolved](nlp_understanding/in_the_llm_era_word_sense_induction_remains_unsolved.md) | arXiv: 2603.11686
 - [x] [In-the-wild Audio Spatialization with Flexible Text-guided Localization](audio_speech/tas_audio_spatialization.md) | arXiv: 2506.00927
 - [ ] incongruity-aware tension field network for multi-modal sarcasm detection
 - [ ] inconsistent tokenizations cause language models to be perplexed by japanese gra
@@ -1000,7 +960,6 @@
 - [x] [KnowShiftQA: How Robust are RAG Systems when Textbook Knowledge Shifts in K-12 Education?](information_retrieval/knowshiftqa_rag_knowledge_shifts.md) | arXiv: 2412.08985
 - [x] [kodcode a diverse challenging and verifiable synthetic dataset for coding](others/kodcode_a_diverse_challenging_and_verifiable_synthetic_dataset_for_coding.md) | arXiv: 2503.02951
 - [x] [KoGEM: Polishing Every Facet of the GEM: Testing Linguistic Competence of LLMs and Humans in Korean](llm_nlp/polishing_every_facet_of_the_gem.md) | arXiv: 2506.01237
-- [x] [KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors](dialogue/kokorochat_a_japanese_psychological_counseling_dialogue.md) | arXiv: 2506.01357
 - [x] [kristeva close reading as a novel task for benchmarking interpretive reasoning](llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning.md) | arXiv: 2505.09825
 - [x] [KV-Latent: Dimensional-level KV Cache Reduction with Frequency-aware Rotary Positional Embedding](llm_efficiency/kv_latent_cache_reduction.md) | arXiv: 2507.11273
 - [x] [L4Q: Parameter Efficient Quantization-Aware Fine-Tuning on Large Language Models](model_compression/l4q_parameter_efficient_quantization_aware_finetuning.md) | arXiv: 2402.04902
@@ -1171,7 +1130,6 @@
 - [x] [membench towards more comprehensive evaluation on the memory of llm-based agents](llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents.md) | arXiv: 2506.21605
 - [ ] memeqa holistic evaluation for meme understanding
 - [x] [Memorization Inheritance in Sequence-Level Knowledge Distillation for Neural Machine Translation](multilingual_mt/memorization_inheritance_seqkd.md) | arXiv: 2502.01491
-- [x] [memorizing is not enough deep knowledge injection through reasoning](knowledge_editing/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning.md) | arXiv: 2504.00472
 - [x] [MEraser: An Effective Fingerprint Erasure Approach for Large Language Models](llm_nlp/meraser_fingerprint_erasure.md) | arXiv: 2506.12551
 - [x] [merge hijacking backdoor attacks to model merging of large language models](llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models.md) | arXiv: 2505.23561
 - [x] [MergePrint: Merge-Resistant Fingerprints for Robust Black-box Ownership Verification of Large Language Models](llm_nlp/mergeprint_fingerprint_ownership.md) | arXiv: 2410.08604
@@ -1240,18 +1198,15 @@
 - [x] [mrakl multilingual retrieval-augmented knowledge graph construction for low-reso](graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso.md) | arXiv: 2507.16011
 - [ ] mtextthreesuperiorgqa a multi-entity multi-hop multi-setting graph question answ
 - [x] [mtsa multi-turn safety alignment for llms through multi-round red-teaming](llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming.md) | arXiv: 2505.17147
-- [x] [multi-agent collaboration via cross-team orchestration](multi_agent/multi-agent_collaboration_via_cross-team_orchestration.md) | arXiv: 2406.08979
 - [x] [Multi-Attribute Steering of Language Models via Targeted Intervention](llm_nlp/multi_attribute_steering.md) | arXiv: 2502.12446
 - [x] [Multi-document Summarization through Event Relation Graph Reasoning for Framing Bias Mitigation](nlp_generation/event_graph_bias_mitigation_summarization.md) | arXiv: 2506.12978
 - [x] [multi-facet blending for faceted query-by-example retrieval](others/multi-facet_blending_for_faceted_query-by-example_retrieval.md) | arXiv: 2412.01443
 - [x] [multi-hop question generation via dual-perspective keyword guidance](others/multi-hop_question_generation_via_dual-perspective_keyword_guidance.md) | arXiv: 2505.15299
-- [x] [multi-hop reasoning for question answering with hyperbolic representations](nlp_understanding/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations.md) | arXiv: 2507.03612
 - [ ] multi-level association refinement network for dialogue aspect-based sentiment q
 - [x] [Multi-Level Explanations for Generative Language Models](llm_nlp/mexgen_multi_level_explanations.md) | arXiv: 2403.14459
 - [ ] multi-level relevance document identifier learning for generative retrieval
 - [ ] multi-modality expansion and retention for llms through parameter merging and de
 - [x] [multi-prompting decoder helps better language understanding](llm_nlp/multi-prompting_decoder_helps_better_language_understanding.md) | arXiv: 2406.06279
-- [x] [multi-task adversarial attacks against black-box model with few-shot queries](ai_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries.md) | arXiv: 2508.10039
 - [x] [multiagentbench evaluating the collaboration and competition of llm agents](llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents.md) | arXiv: 2503.01935
 - [ ] multilingual arbitration optimizing data pools to accelerate multilingual progre
 - [x] [multilingual encoder knows more than you realize shared weights pretraining for ](llm_nlp/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_.md) | arXiv: 2502.10852
@@ -1280,7 +1235,6 @@
 - [x] [neural parameter search for slimmer fine-tuned models and better transfer](others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer.md) | arXiv: 2505.18713
 - [x] [neural topic modeling with large language models in the loop](llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop.md) | arXiv: 2411.08534
 - [x] [neuron empirical gradient discovering and quantifying neurons global linear cont](others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont.md) | arXiv: 2412.18053
-- [x] [neuron-level sequential editing for large language models](knowledge_editing/neuron-level_sequential_editing_for_large_language_models.md) | arXiv: 2410.04045
 - [x] [NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering](information_retrieval/neusym_rag_pdf_qa.md) | arXiv: 2505.19754
 - [x] [newsinterview a dataset and a playground to evaluate llms grounding gap via info](llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info.md) | arXiv: 2411.13779
 - [x] [NexusSum: Hierarchical LLM Agents for Long-Form Narrative Summarization](llm_agent/nexussum_narrative_summarization.md) | arXiv: 2505.24575
@@ -1295,7 +1249,6 @@
 - [ ] nvagent automated data visualization from natural language via collaborative age
 - [x] [oasis order-augmented strategy for improved code search](code_intelligence/oasis_order-augmented_strategy_for_improved_code_search.md) | arXiv: 2503.08161
 - [ ] obfuslm privacy-preserving language model service against embedding inversion at
-- [x] [Odysseus Navigates the Sirens' Song: Dynamic Focus Decoding for Factual and Diverse Open-Ended Text Generation](nlp_generation/odysseus_dynamic_focus_decoding.md) | arXiv: 2503.08057
 - [x] [olmotrace tracing language model outputs back to trillions of training tokens](llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens.md) | arXiv: 2504.07096
 - [x] [omgm orchestrate multiple granularities and modalities for efficient multimodal ](multimodal_vlm/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_.md) | arXiv: 2505.07879
 - [x] [omnialign-v towards enhanced alignment of mllms with human preference](multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference.md) | arXiv: 2502.18411
@@ -1305,7 +1258,6 @@
 - [x] [on generalization across measurement systems llms entail more test-time compute ](llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_.md) | arXiv: 2506.02591
 - [x] [on many-shot in-context learning for long-context evaluation](llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation.md) | arXiv: 2411.07130
 - [x] [on support samples of next word prediction](others/on_support_samples_of_next_word_prediction.md) | arXiv: 2506.04047
-- [x] [on synthesizing data for context attribution in question answering](nlp_understanding/on_synthesizing_data_for_context_attribution_in_question_answering.md) | arXiv: 2504.05317
 - [x] [on synthetic data strategies for domain-specific generative retrieval](information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval.md) | arXiv: 2502.17957
 - [x] [on the acquisition of shared grammatical representations in bilingual language m](llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m.md) | arXiv: 2503.03962
 - [x] [On the Limit of Language Models as Planning Formalizers](llm_nlp/limit_llm_planning_formalizer.md) | arXiv: 2412.09879
@@ -1357,7 +1309,6 @@
 - [x] [personabench evaluating ai models on understanding personal information through ](others/personabench_evaluating_ai_models_on_understanding_personal_information_through_.md) | arXiv: 2502.20616
 - [ ] personal travel solver a preference-driven llm-solver system for travel planning
 - [x] [Personality-Guided Code Generation Using Large Language Models](code_intelligence/personality_guided_code_gen.md) | arXiv: 2411.00006
-- [x] [personalized text generation with contrastive activation steering](nlp_generation/personalized_text_generation_with_contrastive_activation_steering.md) | arXiv: 2503.05213
 - [x] [perspective transition of large language models for solving subjective tasks](llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks.md) | arXiv: 2501.09265
 - [x] [persphere a comprehensive framework for multi-faceted perspective retrieval and](nlp_generation/persphere_a_comprehensive_framework_for_multi-faceted_perspective_retrieval_and_.md) | arXiv: 2412.12588
 - [ ] phi-decoding adaptive foresight sampling for balanced inference-time exploration
@@ -1394,10 +1345,8 @@
 - [x] [prediction hubs are context-informed frequent tokens in llms](llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms.md) | arXiv: 2502.10201
 - [x] [prep-ocr a complete pipeline for document image restoration and enhanced ocr acc](image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc.md) | arXiv: 2505.20429
 - [ ] pretraining context compressor for large language models with embedding-based me
-- [x] [preventing rogue agents improves multi-agent collaboration](multi_agent/preventing_rogue_agents_improves_multi-agent_collaboration.md) | arXiv: 2502.05986
 - [x] [Pre³: Enabling Deterministic Pushdown Automata for Faster Structured LLM Generation](llm_nlp/pre3_deterministic_pda_structured_gen.md) | arXiv: 2506.03887
 - [x] [Principled Understanding of Generalization for Generative Transformer Models in Arithmetic Reasoning Tasks](others/principled_generalization_arithmetic.md) | arXiv: 2407.17963
-- [x] [PrivaCI-Bench: Evaluating Privacy with Contextual Integrity and Legal Compliance](ai_safety/privacibench_evaluating_privacy_with_contextual_integrity.md) | arXiv: 2502.17041
 - [ ] privacyrestore privacy-preserving inference in large language models via privacy
 - [x] [private memorization editing turning memorization into a defense to strengthen d](llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d.md) | arXiv: 2506.10024
 - [x] [prmbench a fine-grained and challenging benchmark for process-level reward model](llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model.md) | arXiv: 2501.03124
@@ -1436,7 +1385,6 @@
 - [x] [Quaff: Quantized Parameter-Efficient Fine-Tuning under Outlier Spatial Stability Hypothesis](model_compression/quaff_quantized_peft.md) | arXiv: 2505.14742
 - [x] [quantification of large language model distillation](model_compression/quantification_of_large_language_model_distillation.md) | arXiv: 2501.12619
 - [x] [quantifying lexical semantic shift via unbalanced optimal transport](others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport.md) | arXiv: 2412.12569
-- [x] [quantifying misattribution unfairness in authorship attribution](ai_safety/quantifying_misattribution_unfairness_in_authorship_attribution.md) | arXiv: 2506.02321
 - [x] [quantifying semantic emergence in language models](llm_nlp/quantifying_semantic_emergence_in_language_models.md) | arXiv: 2405.12617
 - [ ] quantized can still be calibrated a unified framework to calibration in quantize
 - [ ] quasar a question-driven structure-aware approach for table-to-text generation
@@ -1479,20 +1427,17 @@
 - [x] [reefknot a comprehensive benchmark for relation hallucination evaluation analysi](multimodal_vlm/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi.md) | arXiv: 2408.09429
 - [x] [ref-long benchmarking the long-context referencing capability of long-context la](llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la.md) | arXiv: 2507.09506
 - [x] [refining salience-aware sparse fine-tuning strategies for language models](llm_nlp/refining_salience-aware_sparse_fine-tuning_strategies_for_language_models.md) | arXiv: 2412.13488
-- [x] [ReflectDiffu: Reflect between Emotion-intent Contagion and Mimicry for Empathetic Response Generation via a RL-Diffusion Framework](dialogue/reflectdiffu_empathetic_response.md) | arXiv: 2409.10289
 - [x] [refreshkv updating small kv cache during long-form generation](llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation.md) | arXiv: 2411.05787
 - [x] [Refuse Whenever You Feel Unsafe: Improving Safety in LLMs via Decoupled Refusal Training](llm_nlp/derta_decoupled_refusal.md) | arXiv: 2407.09121
 - [ ] reinforced ir a self-boosting framework for domain-adapted information retrieval
 - [ ] relationalcoder rethinking complex tables via programmatic relational transforma
 - [x] [relearn unlearning via learning for large language models](llm_safety/relearn_unlearning_via_learning_for_large_language_models.md) | arXiv: 2502.11190
 - [x] [reliably bounding false positives a zero-shot machine-generated text detection f](aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f.md)
-- [x] [REP: Keys to Robust Edits — From Theoretical Insights to Practical Advances](knowledge_editing/rep_robust_knowledge_editing.md) | arXiv: 2410.09338
 - [x] [repanda pandas-powered tabular verification and reasoning](others/repanda_pandas-powered_tabular_verification_and_reasoning.md) | arXiv: 2503.11921
 - [x] [Representation Bending for Large Language Model Safety](llm_nlp/repbend_representation_bending_safety.md) | arXiv: 2504.01550
 - [x] [representations of fact fiction and forecast in large language models epistemics](llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics.md) | arXiv: 2506.01512
 - [x] [repro-bench can agentic ai systems assess the reproducibility of social science ](llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_.md) | arXiv: 2507.18901
 - [x] [reranking-based generation for unbiased perspective summarization](information_retrieval/reranking-based_generation_for_unbiased_perspective_summarization.md) | arXiv: 2506.15925
-- [x] [ReSCORE: Label-free Iterative Retriever Training for Multi-hop Question Answering with Relevance-Consistency Supervision](nlp_understanding/rescore_multihop_qa.md) | arXiv: 2505.21250
 - [x] [research borderlands analysing writing across research cultures](others/research_borderlands_analysing_writing_across_research_cultures.md) | arXiv: 2506.00784
 - [x] [response wide shut surprising observations in basic vision language model capabi](multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi.md) | arXiv: 2507.10442
 - [x] [rethinking evaluation metrics for grammatical error correction why use a differe](nlp_generation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe.md) | arXiv: 2502.09416
@@ -1529,7 +1474,6 @@
 - [x] [rise reasoning enhancement via iterative self-exploration in multi-hop question](nlp_understanding/rise_reasoning_enhancement_via_iterative_self-exploration_in_multi-hop_question_.md) | arXiv: 2505.21940
 - [x] [RISE: Subtle Errors in Reasoning: Preference Learning via Error-injected Self-editing](llm_alignment/rise_error_inject_preference.md) | arXiv: 2410.06638
 - [x] [rmoa optimizing mixture-of-agents through diversity maximization and residual co](others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co.md) | arXiv: 2505.24442
-- [x] [robust and minimally invasive watermarking for eaas](ai_safety/robust_and_minimally_invasive_watermarking_for_eaas.md) | arXiv: 2410.17552
 - [x] [robust data watermarking in language models by injecting fictitious knowledge](llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge.md) | arXiv: 2503.04036
 - [ ] robust estimation of population-level effects in repeated-measures nlp experimen
 - [x] [robust preference optimization via dynamic target margins](llm_alignment/robust_preference_optimization_via_dynamic_target_margins.md) | arXiv: 2506.03690
@@ -1553,11 +1497,9 @@
 - [x] [Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Step-aware Formal Verification](llm_reasoning/safe_math_reasoning.md) | arXiv: 2506.04592
 - [x] [safer or luckier llms as safety evaluators are not robust to artifacts](llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts.md) | arXiv: 2503.09347
 - [x] [safety alignment via constrained knowledge unlearning](llm_alignment/safety_alignment_via_constrained_knowledge_unlearning.md) | arXiv: 2505.18588
-- [x] [sake steering activations for knowledge editing](knowledge_editing/sake_steering_activations_for_knowledge_editing.md) | arXiv: 2503.01751
 - [ ] salience sparse fine tuning
 - [x] [sam decoding speculative decoding via suffix automaton](llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton.md) | arXiv: 2411.10666
 - [x] [sample-efficient human evaluation of large language models via maximum discrepan](llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan.md) | arXiv: 2404.08008
-- [x] [Sandcastles in the Storm: Revisiting Watermarking Impossibility](ai_safety/sandcastles_watermarking_impossibility.md) | arXiv: 2505.06827
 - [ ] sara salience-aware reinforced adaptive decoding for large language models in ab
 - [x] [scalable vision language model training via high quality data curation](multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation.md) | arXiv: 2501.05952
 - [ ] scale towards collaborative content analysis in social science with large langua
@@ -1569,7 +1511,6 @@
 - [ ] scaling up the state size of rnn llms for long-context scenarios
 - [ ] scanez integrating cognitive models with self-supervised learning for spatiotemp
 - [x] [SCAR: Data Selection via Style Consistency-Aware Response Ranking for Efficient Instruction-Tuning](llm_pretraining/scar_style_consistency_data_selection.md) | arXiv: 2406.10882
-- [x] [scedit script-based assessment of knowledge editing](knowledge_editing/scedit_script-based_assessment_of_knowledge_editing.md) | arXiv: 2505.23291
 - [x] [scenegenagent precise industrial scene generation with coding agent](code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent.md) | arXiv: 2410.21909
 - [x] [sci-lora mixture of scientific loras for cross-domain lay paraphrasing](model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing.md) | arXiv: 2505.18867
 - [x] [sciver evaluating foundation models for multimodal scientific claim verification](multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification.md) | arXiv: 2506.15569
@@ -1591,7 +1532,6 @@
 - [x] [select read and write a multi-agent framework of full-text-based related work ge](llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge.md) | arXiv: 2505.19647
 - [ ] selecting and merging towards adaptable and scalable named entity recognition wi
 - [x] [self-correction is more than refinement a learning framework for visual and lang](llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang.md) | arXiv: 2410.04055
-- [x] [self-critique guided iterative reasoning for multi-hop question answering](nlp_understanding/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering.md) | arXiv: 2505.19112
 - [x] [self-error-instruct generalizing from errors for llms mathematical reasoning](llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning.md) | arXiv: 2505.22591
 - [x] [self-foveate enhancing diversity and difficulty of synthesized instructions from](others/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from.md) | arXiv: 2507.23440
 - [x] [self-instructed derived prompt generation meets in-context learning unlocking ne](llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne.md) | arXiv: 2409.01552
@@ -1605,7 +1545,6 @@
 - [x] [semantic outlier removal with embedding models and llms](information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms.md) | arXiv: 2506.16644
 - [ ] semantic-eval a semantic comprehension evaluation framework for large language m
 - [x] [semeval-2025 task 1 admire -- advancing multimodal idiomaticity representation](multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation.md) | arXiv: 2503.15358
-- [x] [sentiment reasoning for healthcare](nlp_understanding/sentiment_reasoning_for_healthcare.md) | arXiv: 2407.21054
 - [x] [SEOE: A Scalable and Reliable Semantic Evaluation Framework for Open Domain Event Detection](others/seoe_semantic_eval.md) | arXiv: 2503.03303
 - [ ] separating tongue from thought activation patching reveals language-agnostic con
 - [x] [seqpo-simt sequential policy optimization for simultaneous machine translation](multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation.md) | arXiv: 2505.20622
@@ -1631,7 +1570,6 @@
 - [x] [skillaggregation reference-free llm-dependent aggregation](llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation.md) | arXiv: 2410.10215
 - [x] [SkillVerse: Assessing and Enhancing LLMs with Tree Evaluation](llm_nlp/skillverse_tree_eval.md) | arXiv: 2506.00319
 - [x] [sklep a slovak general language understanding benchmark](llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark.md) | arXiv: 2506.21508
-- [x] [slamming training a speech language model on one gpu in a day](3d_vision/slamming_training_a_speech_language_model_on_one_gpu_in_a_day.md) | arXiv: 2502.15814
 - [x] [sleepless nights sugary days creating synthetic users with health conditions for](others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for.md) | arXiv: 2502.13135
 - [x] [Sliding Windows Are Not the End: Exploring Full Ranking with Long-Context Large Language Models](llm_efficiency/sliding_windows_full_ranking.md) | arXiv: 2412.14574
 - [ ] small changes big impact how manipulating a few neurons can drastically alter ll
@@ -1647,12 +1585,10 @@
 - [x] [spark-tts an efficient llm-based text-to-speech model with single-stream decoupl](audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl.md) | arXiv: 2503.01710
 - [ ] sparse latents steer retrieval-augmented generation
 - [x] [sparse logit sampling accelerating knowledge distillation in llms](model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms.md) | arXiv: 2503.16870
-- [x] [sparse rewards can self-train dialogue agents](dialogue/sparse_rewards_can_self-train_dialogue_agents.md) | arXiv: 2409.04617
 - [x] [sparse-to-dense a free lunch for lossless acceleration of video understanding in](video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in.md) | arXiv: 2505.19155
 - [x] [Sparsify: Learning Sparsity for Effective and Efficient Music Performance Question Answering](audio_speech/sparsify_music_avqa.md) | arXiv: 2506.01319
 - [x] [Speaking Beyond Language: A Large-Scale Multimodal Dataset for Learning Nonverbal Cues from Video-Grounded Dialogues](multimodal_vlm/speaking_beyond_language.md) | arXiv: 2506.00958
 - [ ] spectra faster large language model inference with optimized internal and extern
-- [x] [SpeechFake: A Large-Scale Multilingual Speech Deepfake Dataset Incorporating Cutting-Edge Generation Methods](ai_safety/speechfake_a_largescale_multilingual_speech_deepfake.md) | arXiv: 2507.21463
 - [x] [SpeechIQ: Speech-Agentic Intelligence Quotient Across Cognitive Levels in Voice Understanding by Large Language Models](audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive.md) | arXiv: 2507.19361
 - [x] [speechweave diverse multilingual synthetic text audio data generation pipeline f](audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f.md) | arXiv: 2509.14270
 - [ ] speed up your code progressive code acceleration through bidirectional tree edit
@@ -1682,7 +1618,6 @@
 - [x] [STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond](llm_reasoning/stricta_structured_reasoning_peer_review.md) | arXiv: 2409.05367
 - [x] [structflowbench a structured flow benchmark for multi-turn instruction following](llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following.md) | arXiv: 2502.14494
 - [x] [structural reasoning improves molecular understanding of llm](llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm.md) | arXiv: 2410.05610
-- [x] [structure-aware domain knowledge injection for large language models](knowledge_editing/structure-aware_domain_knowledge_injection_for_large_language_models.md) | arXiv: 2407.16724
 - [x] [STUN: Structured-Then-Unstructured Pruning for Scalable MoE Pruning](model_compression/stun_moe_pruning.md) | arXiv: 2409.06211
 - [ ] sublime subset selection via rank correlation prediction for data-efficient llm 
 - [x] [subword models struggle with word learning but surprisal hides it](others/subword_models_struggle_with_word_learning_but_surprisal_hides_it.md) | arXiv: 2502.12835
@@ -1755,7 +1690,6 @@
 - [ ] the invisible hand unveiling provider bias in large language models for code gen
 - [ ] the lawyer that never thinks consistency and fairness as keys to reliable ai
 - [ ] the male ceo and the female assistant evaluation and mitigation of gender biases
-- [x] [the mirage of model editing revisiting evaluation in the wild](knowledge_editing/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild.md) | arXiv: 2502.11177
 - [x] [the nature of nlp analyzing contributions in nlp papers](llm_nlp/the_nature_of_nlp_analyzing_contributions_in_nlp_papers.md) | arXiv: 2409.19505
 - [x] [the noisy path from source to citation measuring how scholars engage with past r](others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r.md) | arXiv: 2502.20581
 - [ ] the role of abstract representations and observed preferences in the ordering of
@@ -1766,7 +1700,6 @@
 - [x] [the time scale of redundancy between prosody and linguistic context](others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context.md) | arXiv: 2503.11630
 - [x] [The Tug of War Within: Mitigating the Fairness-Privacy Conflicts in Large Language Models](llm_safety/tug_of_war_fairness_privacy.md) | arXiv: 2410.16672
 - [ ] the ud-newscrawl treebank reflections and challenges from a large-scale tagalog 
-- [x] [theme-explanation structure for table summarization using large language models](nlp_generation/theme-explanation_structure_for_table_summarization_using_large_language_models_.md) | arXiv: 2501.10487
 - [x] [theorem-of-thought a multi-agent framework for abductive deductive and inductive](llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive.md) | arXiv: 2506.07106
 - [x] [TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding](multimodal_vlm/theorem_explain_agent.md) | arXiv: 2502.19400
 - [ ] theoretical analysis of hierarchical language recognition and generation by tran
@@ -1789,11 +1722,8 @@
 - [x] [ToolHop: A Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use](llm_agent/toolhop_multi_hop_tool_use.md) | arXiv: 2501.02506
 - [ ] top-nsigma eliminating noise in logit space for robust token sampling of llm
 - [ ] toward automatic discovery of a canine phonetic alphabet
-- [x] [Towards a More Generalized Approach in Open Relation Extraction](nlp_understanding/generalized_open_relation_extract.md) | arXiv: 2505.22801
-- [x] [towards a principled evaluation of knowledge editors](knowledge_editing/towards_a_principled_evaluation_of_knowledge_editors.md) | arXiv: 2507.05937
 - [x] [towards better chain-of-thought a reflection on effectiveness and faithfulness](llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness.md) | arXiv: 2405.18915
 - [x] [Towards Better Evaluation for Generated Patent Claims](others/patclaimeval_patent_evaluation.md) | arXiv: 2505.11095
-- [x] [towards better open-ended text generation a multicriteria evaluation framework](nlp_generation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework.md) | arXiv: 2410.18653
 - [ ] towards better value principles for large language model alignment a systematic 
 - [ ] towards building large scale datasets and state-of-the-art automatic speech tran
 - [x] [towards comprehensive argument analysis in education dataset tasks and method](others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method.md) | arXiv: 2505.12028
@@ -1801,7 +1731,6 @@
 - [x] [towards effective and efficient continual pre-training of large language models](llm_pretraining/towards_effective_and_efficient_continual_pre-training_of_large_language_models.md) | arXiv: 2407.18743
 - [x] [towards effective extraction and evaluation of factual claims](llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims.md) | arXiv: 2502.10855
 - [x] [towards enhanced immersion and agency for llm-based interactive drama](llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama.md) | arXiv: 2502.17878
-- [x] [towards fairness assessment of dutch hate speech detection](ai_safety/towards_fairness_assessment_of_dutch_hate_speech_detection.md) | arXiv: 2506.12502
 - [ ] towards fully exploiting llm internal states to enhance knowledge boundary perce
 - [x] [Towards Geo-Culturally Grounded LLM Generations](llm_nlp/geocultural_grounded_llm.md) | arXiv: 2502.13497
 - [x] [towards harmonized uncertainty estimation for large language models](llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models.md) | arXiv: 2505.19073
@@ -1864,7 +1793,6 @@
 - [x] [understanding the repeat curse in large language models from a feature perspecti](llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti.md) | arXiv: 2504.14218
 - [x] [uni-retrieval a multi-style retrieval framework for stems education](others/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education.md) | arXiv: 2502.05863
 - [x] [unicodec unified audio codec with single domain-adaptive codebook](audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook.md) | arXiv: 2502.20067
-- [x] [UniConv: Unifying Retrieval and Response Generation for Large Language Models in Conversations](dialogue/uniconv_retrieval_response_gen.md) | arXiv: 2507.07030
 - [x] [Unifying Continuous and Discrete Text Diffusion with Non-simultaneous Diffusion Processes](others/neodiff_unified_text_diffusion.md) | arXiv: 2505.22165
 - [x] [unifying language agent algorithms with graph-based orchestration engine for rep](others/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep.md) | arXiv: 2505.24354
 - [x] [UniICL: An Efficient ICL Framework Unifying Compression, Selection, and Generation](model_compression/uniicl_icl_framework.md) | arXiv: 2405.17062
@@ -1922,7 +1850,6 @@
 - [x] [VLMInferSlow: Evaluating the Efficiency Robustness of Large Vision-Language Models as a Service](multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of.md) | arXiv: 2506.15755
 - [x] [vlsbench unveiling visual leakage in multimodal safety](multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety.md) | arXiv: 2411.19939
 - [ ] vmlu benchmarks a comprehensive benchmark toolkit for vietnamese llms
-- [x] [voting or consensus decision-making in multi-agent debate](multi_agent/voting_or_consensus_decision-making_in_multi-agent_debate.md) | arXiv: 2502.19130
 - [x] [voxrag a step toward transcription-free rag systems in spoken question answering](information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering.md) | arXiv: 2505.17326
 - [ ] vqaguider guiding multimodal large language models to answer complex video quest
 - [x] [vulnerability of llms to vertically aligned text manipulations](robotics/vulnerability_of_llms_to_vertically_aligned_text_manipulations.md) | arXiv: 2410.20016
@@ -1939,12 +1866,10 @@
 - [x] [webwalker benchmarking llms in web traversal](llm_evaluation/webwalker_benchmarking_llms_in_web_traversal.md) | arXiv: 2501.07572
 - [x] [weed out then harvest dual low-rank adaptation is an effective noisy label detec](object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec.md) | arXiv: 2510.10208
 - [x] [well begun is half done low-resource preference alignment by weak-to-strong deco](others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco.md) | arXiv: 2506.07434
-- [x] [WET: Overcoming Paraphrasing Vulnerabilities in Embeddings-as-a-Service with Linear Transformation Watermark](ai_safety/wet_eaas_watermark.md) | arXiv: 2409.04459
 - [x] [what are the essential factors in crafting effective long context multi-hop inst](llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst.md) | arXiv: 2409.01893
 - [ ] what do you call a dog that is incontrovertibly true dogma testing llm generaliz
 - [x] [what happened in llms layers when trained for fast vs slow thinking a gradient p](llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p.md) | arXiv: 2410.23743
 - [x] [what is stigma attributed to a theory-grounded expert-annotated interview corpus](others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus.md) | arXiv: 2505.12727
-- [x] [What Is That Talk About? A Video-to-Text Summarization Dataset for Scientific Presentations](nlp_generation/video_text_summarization.md) | arXiv: 2502.08279
 - [x] [What Makes a Good Natural Language Prompt?](llm_nlp/good_natural_language_prompt.md) | arXiv: 2506.06950
 - [x] [what matters in evaluating book-length stories a systematic study of long story ](others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_.md) | arXiv: 2512.12839
 - [x] [What Really Matters in Many-Shot Attacks? An Empirical Study of Long-Context Vulnerabilities in LLMs](llm_efficiency/many_shot_attacks_long_context.md) | arXiv: 2505.19773
@@ -1974,7 +1899,6 @@
 - [x] [wirelessmathbench a mathematical modeling benchmark for llms in wireless communi](signal_comm/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi.md) | arXiv: 2505.14354
 - [x] [words of warmth trust and sociability norms for over 26k english words](others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words.md) | arXiv: 2506.03993
 - [x] [world modeling makes a better planner dual preference optimization for embodied ](llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_.md) | arXiv: 2503.10480
-- [x] [Writing Like the Best: Exemplar-Based Expository Text Generation](nlp_generation/writing_like_best_exemplar.md) | arXiv: 2505.18859
 - [ ] xdac xai-driven detection and attribution of llm-generated news comments in kore
 - [ ] yes my lord guiding language model extraction with locality reinforced distillat
 - [x] [YESciEval: Robust LLM-as-a-Judge for Scientific Question Answering](llm_evaluation/yescieval_llm_judge_science.md) | arXiv: 2505.14279
@@ -2024,8 +1948,6 @@
 - [x] [tree of evolution code gen](code_intelligence/tree_of_evolution_code_gen.md)
 - [x] [utboost rigorous evaluation of coding agents on swe-bench](code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench.md) | arXiv: 2506.09289
 - [x] [contradiction detection in rag-based chatbots](information_retrieval/contradiction_detection_in_rag-based_chatbots.md)
-- [x] [dialogue systems for emotional support via value reinforcement](dialogue/dialogue_systems_for_emotional_support_via_value_reinforcement.md) | arXiv: 2501.17182
-- [x] [enabling chatbots with eyes and ears an immersive multimodal conversation system](dialogue/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system.md) | arXiv: 2506.00421
 - [x] [enhancing goal-oriented proactive dialogue systems via consistency reflection an](dialogue/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an.md) | arXiv: 2506.13366
 - [x] [enstom enhancing dialogue systems with entropy-scaled steering vectors for topic](dialogue/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic.md) | arXiv: 2505.16526
 - [x] [know you first and be you better modeling human-like user simulators via implici](dialogue/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici.md) | arXiv: 2502.18968
@@ -2140,24 +2062,12 @@
 - [x] [shortcut neuron eval](interpretability/shortcut_neuron_eval.md) | arXiv: 2506.04142
 - [x] [the anatomy of evidence an investigation into explainable icd coding](interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding.md) | arXiv: 2507.01802
 - [x] [towards explainable temporal reasoning in large language models a structure-awar](interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar.md) | arXiv: 2505.15245
-- [x] [a general knowledge injection framework for icd coding](knowledge_editing/a_general_knowledge_injection_framework_for_icd_coding.md) | arXiv: 2505.18708
 - [x] [adaptive detoxification safeguarding general capabilities of llms through toxici](knowledge_editing/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici.md) | arXiv: 2505.22298
-- [x] [bmike-53 investigating cross-lingual knowledge editing with in-context learning](knowledge_editing/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning.md) | arXiv: 2406.17764
 - [x] [chainedit propagating ripple effects in llm](knowledge_editing/chainedit_propagating_ripple_effects_in_llm.md) | arXiv: 2507.08427
 - [x] [cknowedit chinese knowledge editing dataset llms](knowledge_editing/cknowedit_chinese_knowledge_editing_dataset_llms.md) | arXiv: 2409.05806
-- [x] [compke complex question answering under knowledge editing](knowledge_editing/compke_complex_question_answering_under_knowledge_editing.md) | arXiv: 2506.00829
-- [x] [context-robust knowledge editing for language models](knowledge_editing/context-robust_knowledge_editing_for_language_models.md) | arXiv: 2505.23026
-- [x] [docmedit towards document-level model editing](knowledge_editing/docmedit_towards_document-level_model_editing.md) | arXiv: 2505.19572
 - [x] [efficient knowledge editing](knowledge_editing/efficient_knowledge_editing.md) | arXiv: 2506.04226
-- [x] [memorizing is not enough deep knowledge injection through reasoning](knowledge_editing/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning.md) | arXiv: 2504.00472
 - [x] [mitigating negative interference in multilingual sequential knowledge editing th](knowledge_editing/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th.md) | arXiv: 2506.10800
-- [x] [neuron-level sequential editing for large language models](knowledge_editing/neuron-level_sequential_editing_for_large_language_models.md) | arXiv: 2410.04045
 - [x] [revealing the deceptiveness of knowledge editing a mechanistic analysis of super](knowledge_editing/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super.md) | arXiv: 2505.12636
-- [x] [sake steering activations for knowledge editing](knowledge_editing/sake_steering_activations_for_knowledge_editing.md) | arXiv: 2503.01751
-- [x] [scedit script-based assessment of knowledge editing](knowledge_editing/scedit_script-based_assessment_of_knowledge_editing.md) | arXiv: 2505.23291
-- [x] [structure-aware domain knowledge injection for large language models](knowledge_editing/structure-aware_domain_knowledge_injection_for_large_language_models.md) | arXiv: 2407.16724
-- [x] [the mirage of model editing revisiting evaluation in the wild](knowledge_editing/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild.md) | arXiv: 2502.11177
-- [x] [towards a principled evaluation of knowledge editors](knowledge_editing/towards_a_principled_evaluation_of_knowledge_editors.md) | arXiv: 2507.05937
 - [x] [agentic-reward-modeling-integrating-human-preferences-with-verifiable-correctness-signals](llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes.md) | arXiv: 2502.19328
 - [x] [an empirical study on llm-based agents for automated bug fixing](llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing.md) | arXiv: 2411.10213
 - [x] [bookworld from novels to interactive agent societies for story creation](llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation.md) | arXiv: 2504.14538
@@ -2467,10 +2377,8 @@
 - [x] [visc-focus-centric-visual-chains-for-multi-image-reasoning](multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen.md) | arXiv: 2504.20199
 - [x] [vlm2-bench-visual-cue-linking](multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu.md) | arXiv: 2502.12084
 - [x] [wemath knowledge reasoning](multimodal_vlm/wemath_knowledge_reasoning.md) | arXiv: 2407.01284
-- [x] [abstractive snippet generation](nlp_generation/abstractive_snippet_generation.md)
 - [x] [an empirical study of iterative refinements for non-autoregressive translation](llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation.md)
 - [x] [controlling politeness in multi-turn dialogues through pre-phrase augmentation](llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation.md)
-- [x] [active llms for multi-hop question answering](nlp_understanding/active_llms_for_multi-hop_question_answering.md)
 - [x] [attribution methods in nlp navigating a fragmented landscape](llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape.md)
 - [x] [bilingual zero-shot stance detection](llm_nlp/bilingual_zero-shot_stance_detection.md)
 - [ ] brighter bridging the gap in human-annotated textual emotion recognition dataset

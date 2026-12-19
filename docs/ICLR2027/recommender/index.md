@@ -19,7 +19,7 @@ item_total: 1
 
 **🔬 ICLR2027** · **1** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (6)](../../AAAI2027/recommender/index.md) · [🧠 NeurIPS2026 (26)](../../NeurIPS2026/recommender/index.md) · [💬 EMNLP2026 (6)](../../EMNLP2026/recommender/index.md) · [🔬 ICLR2026 (24)](../../ICLR2026/recommender/index.md) · [💬 ACL2026 (22)](../../ACL2026/recommender/index.md) · [🧪 ICML2026 (11)](../../ICML2026/recommender/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (6)](../../AAAI2027/recommender/index.md) · [🧠 NeurIPS2026 (5)](../../NeurIPS2026/recommender/index.md) · [🔬 ICLR2026 (24)](../../ICLR2026/recommender/index.md) · [💬 ACL2026 (22)](../../ACL2026/recommender/index.md) · [🧪 ICML2026 (11)](../../ICML2026/recommender/index.md) · [🤖 AAAI2026 (27)](../../AAAI2026/recommender/index.md)
 
 **[UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents](userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age.md)**
 

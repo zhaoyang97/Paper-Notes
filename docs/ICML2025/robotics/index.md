@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICML2025 机器人/具身智能论文汇总 · 20篇论文解读
+  ICML2025 机器人/具身智能论文汇总 · 21篇论文解读
 description: >-
-  20篇ICML2025的机器人/具身智能方向论文解读，涵盖机器人、强化学习、Agent、模型压缩等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  21篇ICML2025的机器人/具身智能方向论文解读，涵盖机器人、强化学习、Agent、模型压缩等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICML2025"
   - "机器人/具身智能"
@@ -13,6 +13,14 @@ tags:
   - "Agent"
   - "模型压缩"
 item_list:
+  - u: "learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle/"
+    t: "Learning Dynamics under Environmental Constraints via Measurement-Induced Bundle Structures"
+  - u: "star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/"
+    t: "STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization"
+  - u: "commvq_commutative_vector_quantization_for_kv_cache_compression/"
+    t: "CommVQ: Commutative Vector Quantization for KV Cache Compression"
+  - u: "geometric_contact_flows_contactomorphisms_for_dynamics_and_control/"
+    t: "Geometric Contact Flows: Contactomorphisms for Dynamics and Control"
   - u: "action-constrained_imitation_learning/"
     t: "Action-Constrained Imitation Learning"
   - u: "beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/"
@@ -21,26 +29,18 @@ item_list:
     t: "BiAssemble: Learning Collaborative Affordance for Bimanual Geometric Assembly"
   - u: "closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/"
     t: "Closed-loop Long-horizon Robotic Planning via Equilibrium Sequence Modeling"
-  - u: "commvq_commutative_vector_quantization_for_kv_cache_compression/"
-    t: "CommVQ: Commutative Vector Quantization for KV Cache Compression"
   - u: "efficient_robotic_policy_learning_via_latent_space_backward_planning/"
     t: "Efficient Robotic Policy Learning via Latent Space Backward Planning"
   - u: "flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/"
     t: "Flow of Reasoning: Training LLMs for Divergent Reasoning with Minimal Examples"
   - u: "founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/"
     t: "FOUNDER: Grounding Foundation Models in World Models for Open-Ended Embodied Decision Making"
-  - u: "geometric_contact_flows_contactomorphisms_for_dynamics_and_control/"
-    t: "Geometric Contact Flows: Contactomorphisms for Dynamics and Control"
   - u: "gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/"
     t: "Gradual Transition from Bellman Optimality Operator to Bellman Operator in Online Reinforcement Learning"
   - u: "graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/"
     t: "Graph-Assisted Stitching for Offline Hierarchical Reinforcement Learning"
   - u: "hi_robot_open-ended_instruction_following_with_hierarchical_vision-language-acti/"
     t: "Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models"
-  - u: "learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle/"
-    t: "Learning Dynamics under Environmental Constraints via Measurement-Induced Bundle Structures"
-  - u: "learning_to_stop_deep_learning_for_mean_field_optimal_stopping/"
-    t: "Learning to Stop: Deep Learning for Mean Field Optimal Stopping"
   - u: "maximum_total_correlation_reinforcement_learning/"
     t: "Maximum Total Correlation Reinforcement Learning"
   - u: "robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/"
@@ -49,21 +49,39 @@ item_list:
     t: "SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models"
   - u: "sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/"
     t: "Sketch-Plan-Generalize: Learning and Planning with Neuro-Symbolic Programmatic Representations for Inductive Spatial Concepts"
-  - u: "star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/"
-    t: "STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization"
   - u: "x_hacking_the_threat_of_misguided_automl/"
     t: "X-Hacking: The Threat of Misguided AutoML"
-item_total: 20
+  - u: "learning_to_stop_deep_learning_for_mean_field_optimal_stopping/"
+    t: "Learning to Stop: Deep Learning for Mean Field Optimal Stopping"
+  - u: "se3-equivariant_diffusion_policy_in_spherical_fourier_space/"
+    t: "SE(3)-Equivariant Diffusion Policy in Spherical Fourier Space"
+item_total: 21
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🤖 机器人/具身智能
 
-**🧪 ICML2025** · **20** 篇论文解读
+**🧪 ICML2025** · **21** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (146)](../../CVPR2026/robotics/index.md) · [🔬 ICLR2026 (162)](../../ICLR2026/robotics/index.md) · [💬 ACL2026 (11)](../../ACL2026/robotics/index.md) · [🧪 ICML2026 (53)](../../ICML2026/robotics/index.md) · [🤖 AAAI2026 (30)](../../AAAI2026/robotics/index.md) · [🧠 NeurIPS2025 (75)](../../NeurIPS2025/robotics/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (35)](../../ICLR2027/robotics/index.md) · [🤖 AAAI2027 (14)](../../AAAI2027/robotics/index.md) · [🧠 NeurIPS2026 (59)](../../NeurIPS2026/robotics/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/robotics/index.md) · [🎞️ ECCV2026 (16)](../../ECCV2026/robotics/index.md) · [📷 CVPR2026 (163)](../../CVPR2026/robotics/index.md)
 
 🔥 **高频主题：** 机器人 ×5 · 强化学习 ×4 · Agent ×3 · 模型压缩 ×2
+
+**[Learning Dynamics under Environmental Constraints via Measurement-Induced Bundle Structures](learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle.md)**
+
+:   提出一种几何框架，利用测量过程自然诱导的纤维丛结构统一处理测量不确定性、系统约束和动力学学习：在纤维丛上定义测量感知控制屏障函数(mCBF)，结合Neural ODE学习连续时间动力学，在三个机器人控制任务上实现96.3%成功率和99.3%约束满足率。
+
+**[STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization](star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector.md)**
+
+:   提出STAR框架，通过旋转增强残差技能量化（RaRSQ）解决VQ-VAE的codebook坍塌问题，并通过因果技能Transformer（CST）建模技能间依赖关系，在LIBERO基准上整体成功率达93.6%，比此前SOTA QueST提升约12%。
+
+**[CommVQ: Commutative Vector Quantization for KV Cache Compression](commvq_commutative_vector_quantization_for_kv_cache_compression.md)**
+
+:   提出 CommVQ——通过可加向量量化压缩 KV cache，创新性地设计与 RoPE 可交换的码本并用 EM 算法训练，在 2-bit 下几乎无损、1-bit 下仍保持可用精度，使 LLaMA-3.1 8B 在单张 RTX 4090 上支持 128K 上下文。
+
+**[Geometric Contact Flows: Contactomorphisms for Dynamics and Control](geometric_contact_flows_contactomorphisms_for_dynamics_and_control.md)**
+
+:   提出 Geometric Contact Flows (GCF)，利用黎曼几何和接触几何作为归纳偏置，通过接触微分同胚（contactomorphisms）将具有稳定性/能量守恒等期望性质的潜在接触哈密顿动力学映射到目标动力学，同时利用集成不确定性驱动测地线实现鲁棒泛化和避障。
 
 **[Action-Constrained Imitation Learning](action-constrained_imitation_learning.md)**
 
@@ -81,10 +99,6 @@ item_total: 20
 
 :   将 LLM 的自精炼规划过程建模为不动点问题（深度均衡模型），通过隐式微分实现端到端监督训练，无需额外验证器或 RL，并设计嵌套均衡求解实现闭环长程机器人规划。
 
-**[CommVQ: Commutative Vector Quantization for KV Cache Compression](commvq_commutative_vector_quantization_for_kv_cache_compression.md)**
-
-:   提出 CommVQ——通过可加向量量化压缩 KV cache，创新性地设计与 RoPE 可交换的码本并用 EM 算法训练，在 2-bit 下几乎无损、1-bit 下仍保持可用精度，使 LLaMA-3.1 8B 在单张 RTX 4090 上支持 128K 上下文。
-
 **[Efficient Robotic Policy Learning via Latent Space Backward Planning](efficient_robotic_policy_learning_via_latent_space_backward_planning.md)**
 
 :   提出潜在空间反向规划（LBP），从最终目标出发递归预测越来越接近当前状态的中间子目标，在保持任务对齐的同时大幅提升规划效率，在 LIBERO-LONG 仿真和真实机器人长时域任务上达到 SOTA。
@@ -97,10 +111,6 @@ item_total: 20
 
 :   提出 FOUNDER 框架，通过学习映射函数将 Foundation Model (FM) 的多模态任务表示对齐到 World Model (WM) 的状态空间，结合时间距离预测器生成奖励信号，实现无需环境奖励的开放式多任务具身决策。
 
-**[Geometric Contact Flows: Contactomorphisms for Dynamics and Control](geometric_contact_flows_contactomorphisms_for_dynamics_and_control.md)**
-
-:   提出 Geometric Contact Flows (GCF)，利用黎曼几何和接触几何作为归纳偏置，通过接触微分同胚（contactomorphisms）将具有稳定性/能量守恒等期望性质的潜在接触哈密顿动力学映射到目标动力学，同时利用集成不确定性驱动测地线实现鲁棒泛化和避障。
-
 **[Gradual Transition from Bellman Optimality Operator to Bellman Operator in Online Reinforcement Learning](gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin.md)**
 
 :   提出 Annealed Q-learning (AQ-L)，通过期望分位损失（expectile loss）的参数 τ 从接近1退火至0.5，实现从 Bellman 最优算子到 Bellman 算子的平滑过渡，在连续动作空间中既加速了早期学习又抑制了后期过估计偏差，与 TD3/SAC 结合后在多种运动控制和操控任务上显著优于基线。
@@ -112,14 +122,6 @@ item_total: 20
 **[Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models](hi_robot_open-ended_instruction_following_with_hierarchical_vision-language-acti.md)**
 
 :   提出 Hi Robot，一个层次化 VLM 系统：高层 VLM 将复杂用户指令/反馈推理为原子命令，低层 VLA (π0) 执行动作，结合合成数据生成方案，在三类机器人平台上实现了远超 GPT-4o 和扁平 VLA 的开放式指令跟随能力。
-
-**[Learning Dynamics under Environmental Constraints via Measurement-Induced Bundle Structures](learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle.md)**
-
-:   提出一种几何框架，利用测量过程自然诱导的纤维丛结构统一处理测量不确定性、系统约束和动力学学习：在纤维丛上定义测量感知控制屏障函数(mCBF)，结合Neural ODE学习连续时间动力学，在三个机器人控制任务上实现96.3%成功率和99.3%约束满足率。
-
-**[Learning to Stop: Deep Learning for Mean Field Optimal Stopping](learning_to_stop_deep_learning_for_mean_field_optimal_stopping.md)**
-
-:   首次在离散时间有限状态空间下形式化并计算求解平均场最优停止（MFOS）问题，证明 MFOS 以 $O(1/N)$ 速率逼近多智能体最优停止（MAOS），并提出两种深度学习算法（直接法 DA 和动态规划法 DPP），在维度高达 300 的 6 个场景中验证有效性。
 
 **[Maximum Total Correlation Reinforcement Learning](maximum_total_correlation_reinforcement_learning.md)**
 
@@ -137,10 +139,14 @@ item_total: 20
 
 :   提出 SPG（Sketch-Plan-Generalize）——一种神经符号智能体框架，将归纳式概念学习分解为三阶段流水线：概念签名推断（Sketch）、基于 MCTS 的 grounded 动作序列搜索（Plan）、以及 LLM 驱动的程序归纳泛化（Generalize），在从少量演示中学习可组合、可泛化的空间抽象概念方面显著优于纯 LLM 和纯神经方法。
 
-**[STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization](star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector.md)**
-
-:   提出STAR框架，通过旋转增强残差技能量化（RaRSQ）解决VQ-VAE的codebook坍塌问题，并通过因果技能Transformer（CST）建模技能间依赖关系，在LIBERO基准上整体成功率达93.6%，比此前SOTA QueST提升约12%。
-
 **[X-Hacking: The Threat of Misguided AutoML](x_hacking_the_threat_of_misguided_automl.md)**
 
 :   揭示了XAI(可解释AI)领域的新安全威胁"X-hacking"：通过AutoML的管道搜索能力，对抗者可在Rashomon模型集中寻找支持预定结论的解释性结果，Bayesian优化比随机搜索快3倍。
+
+**[Learning to Stop: Deep Learning for Mean Field Optimal Stopping](learning_to_stop_deep_learning_for_mean_field_optimal_stopping.md)**
+
+:   首次在离散时间有限状态空间下形式化并计算求解平均场最优停止（MFOS）问题，证明 MFOS 以 $O(1/N)$ 速率逼近多智能体最优停止（MAOS），并提出两种深度学习算法（直接法 DA 和动态规划法 DPP），在维度高达 300 的 6 个场景中验证有效性。
+
+**[SE(3)-Equivariant Diffusion Policy in Spherical Fourier Space](se3-equivariant_diffusion_policy_in_spherical_fourier_space.md)**
+
+:   提出在球面 Fourier 空间中构建 SE(3) 等变扩散策略，利用球谐函数的等变性质使策略对输入场景的刚体变换保持等变，在机器人操作任务上实现更好的空间泛化。

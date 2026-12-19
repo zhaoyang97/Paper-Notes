@@ -11,12 +11,12 @@ tags:
   - "时序预测"
   - "压缩/编码"
 item_list:
-  - u: "competition-aware_cpc_forecasting_with_near-market_coverage/"
-    t: "Competition-Aware CPC Forecasting with Near-Market Coverage"
-  - u: "dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/"
-    t: "DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification"
   - u: "flavc_learned_video_compression_with_feature_level_attention/"
     t: "FLAVC: Learned Video Compression with Feature Level Attention"
+  - u: "dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/"
+    t: "DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification"
+  - u: "competition-aware_cpc_forecasting_with_near-market_coverage/"
+    t: "Competition-Aware CPC Forecasting with Near-Market Coverage"
   - u: "l2gtx_from_local_to_global_time_series_explanations/"
     t: "L2GTX: From Local to Global Time Series Explanations"
   - u: "learning_extremely_high_density_crowds_as_active_matters/"
@@ -33,17 +33,17 @@ item_total: 5
 
 🔥 **高频主题：** 时序预测 ×2
 
-**[Competition-Aware CPC Forecasting with Near-Market Coverage](competition-aware_cpc_forecasting_with_near-market_coverage.md)**
+**[FLAVC: Learned Video Compression with Feature Level Attention](flavc_learned_video_compression_with_feature_level_attention.md)**
 
-:   将付费搜索CPC预测重构为"部分可观测竞争下的预测"问题，通过语义邻域（Transformer嵌入）、行为邻域（DTW对齐）和地理意图三类竞争代理逼近不可观测的竞争状态，在1811个关键词×127周的Google Ads数据上显示竞争感知增强在中长期预测（6/12周）上显著优于单变量和弱上下文baseline。
+:   提出 FLAVC，在学习型视频压缩（LVC）框架中引入 Feature-level Attention（FLA）模块，通过将高层局部 patch embedding 转换为一维批次向量并替换传统注意力权重为全局上下文矩阵，实现全帧级全局感知，配合 Dense Overlapping Patcher 和 Transformer-CNN 混合编码器，在四个视频压缩数据集上取得 SOTA 率失真性能。
 
 **[DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification](dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification.md)**
 
 :   提出 DejaVid，一种编码器无关的轻量级视频分类增强方法：将视频表示为变长时序嵌入序列 (TSE) 而非单个嵌入，通过学习每个时间步、每个特征维度的重要性权重，结合改进的可微分 DTW 算法做时序对齐分类，仅增加 <1.8% 参数就在 SSV2 达到 77.2%、K400 达到 89.1% 的 SOTA。
 
-**[FLAVC: Learned Video Compression with Feature Level Attention](flavc_learned_video_compression_with_feature_level_attention.md)**
+**[Competition-Aware CPC Forecasting with Near-Market Coverage](competition-aware_cpc_forecasting_with_near-market_coverage.md)**
 
-:   提出 FLAVC，在学习型视频压缩（LVC）框架中引入 Feature-level Attention（FLA）模块，通过将高层局部 patch embedding 转换为一维批次向量并替换传统注意力权重为全局上下文矩阵，实现全帧级全局感知，配合 Dense Overlapping Patcher 和 Transformer-CNN 混合编码器，在四个视频压缩数据集上取得 SOTA 率失真性能。
+:   将付费搜索CPC预测重构为"部分可观测竞争下的预测"问题，通过语义邻域（Transformer嵌入）、行为邻域（DTW对齐）和地理意图三类竞争代理逼近不可观测的竞争状态，在1811个关键词×127周的Google Ads数据上显示竞争感知增强在中长期预测（6/12周）上显著优于单变量和弱上下文baseline。
 
 **[L2GTX: From Local to Global Time Series Explanations](l2gtx_from_local_to_global_time_series_explanations.md)**
 

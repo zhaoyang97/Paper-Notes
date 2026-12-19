@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 优化/理论论文汇总 · 220篇论文解读
+  ICLR2026 优化/理论论文汇总 · 223篇论文解读
 description: >-
-  220篇ICLR2026的优化/理论方向论文解读，涵盖联邦学习、LLM、对抗鲁棒、布局/合成、压缩/编码、对齐/RLHF等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  223篇ICLR2026的优化/理论方向论文解读，涵盖联邦学习、LLM、对抗鲁棒、布局/合成、压缩/编码、对齐/RLHF等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "优化/理论"
@@ -15,85 +15,305 @@ tags:
   - "压缩/编码"
   - "对齐/RLHF"
 item_list:
-  - u: "a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/"
-    t: "A Block Coordinate Descent Method for Nonsmooth Composite Optimization under Orthogonality Constraints"
-  - u: "a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/"
-    t: "A Convergence Analysis of Adaptive Optimizers under Floating-Point Quantization"
-  - u: "a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/"
-    t: "A Memory-Efficient Hierarchical Algorithm for Large-scale Optimal Transport Problems"
-  - u: "a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/"
-    t: "A Scalable Constant-Factor Approximation Algorithm for $W_p$ Optimal Transport"
-  - u: "a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/"
-    t: "A Schrödinger Eigenfunction Method for Long-Horizon Stochastic Optimal Control"
-  - u: "a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/"
-    t: "A Tale of Two Geometries: Adaptive Optimizers and Non-Euclidean Descent"
-  - u: "activation_function_design_sustains_plasticity_in_continual_learning/"
-    t: "Activation Function Design Sustains Plasticity in Continual Learning"
-  - u: "adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/"
-    t: "Adaptive Acquisition Selection for Bayesian Optimization with Large Language Models"
-  - u: "adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/"
-    t: "Adaptive gradient descent on Riemannian manifolds and its applications to Gaussian variational inference"
-  - u: "adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/"
-    t: "Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)"
-  - u: "align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/"
-    t: "Align-SAM: Seeking Flatter Minima for Better Cross-Subset Alignment"
-  - u: "angle_k-means/"
-    t: "Angle k-means：用角度关系加速精确 k-means"
-  - u: "arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/"
-    t: "Arbitrary-Order Block SignSGD for Memory-Efficient LLM Fine-Tuning"
+  - u: "the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/"
+    t: "The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm"
+  - u: "wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/"
+    t: "WSM: Decay-free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training"
   - u: "autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/"
     t: "AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms"
-  - u: "bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/"
-    t: "Bayesian Evidence-Driven Prototype Evolution for Federated Domain Adaptation"
-  - u: "bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/"
-    t: "Bayesian Parameter Shift Rules in Variational Quantum Eigensolvers"
-  - u: "beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/"
-    t: "Beyond Aggregation: Guiding Clients in Heterogeneous Federated Learning"
-  - u: "beyond_short_steps_in_frank-wolfe_algorithms/"
-    t: "Beyond Short Steps in Frank-Wolfe Algorithms"
-  - u: "beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/"
-    t: "Beyond the Heatmap: A Rigorous Evaluation of Component Impact in MCTS-Based TSP Solvers"
-  - u: "bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/"
-    t: "Bi-LoRA: Efficient Sharpness-Aware Minimization for Fine-Tuning Large-Scale Models"
-  - u: "bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/"
-    t: "Bilevel Optimization with Lower-Level Uniform Convexity: Theory and Algorithm"
-  - u: "binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/"
-    t: "Binomial Gradient-Based Meta-Learning for Enhanced Meta-Gradient Estimation"
-  - u: "birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/"
-    t: "Birch SGD: A Tree Graph Framework for Local and Asynchronous SGD Methods"
-  - u: "bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/"
-    t: "BoGrape: Bayesian optimization over graphs with shortest-path encoded"
-  - u: "byzantine-robust_federated_learning_with_learnable_aggregation_weights/"
-    t: "Byzantine-Robust Federated Learning with Learnable Aggregation Weights"
-  - u: "calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/"
-    t: "CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design"
-  - u: "cautious_optimizers_improving_training_with_one_line_of_code/"
-    t: "Cautious Optimizers: Improving Training with One Line of Code"
-  - u: "cautious_weight_decay/"
-    t: "Cautious Weight Decay"
-  - u: "celo2_towards_learned_optimization_free_lunch/"
-    t: "Celo2: Towards Learned Optimization Free Lunch"
-  - u: "clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/"
-    t: "Clipped Gradient Methods for Nonsmooth Convex Optimization under Heavy-Tailed Noise: A Refined Analysis"
-item_total: 220
+  - u: "conformal_robustness_control_a_new_strategy_for_robust_decision/"
+    t: "Conformal Robustness Control: A New Strategy for Robust Decision"
+  - u: "differentiable_model_predictive_control_on_the_gpu/"
+    t: "Differentiable Model Predictive Control on the GPU"
+  - u: "fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/"
+    t: "FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff"
+  - u: "hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/"
+    t: "Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport"
+  - u: "non-convex_federated_optimization_under_cost-aware_client_selection/"
+    t: "Non-Convex Federated Optimization under Cost-Aware Client Selection"
+  - u: "on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/"
+    t: "On the Surprising Effectiveness of a Single Global Merging in Decentralized Learning"
+  - u: "convergence_of_muon_with_newton-schulz/"
+    t: "Convergence of Muon with Newton-Schulz"
+  - u: "pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/"
+    t: "Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers"
+  - u: "adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/"
+    t: "Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)"
+  - u: "saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/"
+    t: "Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures"
+  - u: "frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/"
+    t: "FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization"
+  - u: "generalizable_heuristic_generation_through_llms_with_meta-optimization/"
+    t: "Generalizable Heuristic Generation Through LLMs with Meta-Optimization"
+  - u: "a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/"
+    t: "A Convergence Analysis of Adaptive Optimizers under Floating-Point Quantization"
+  - u: "cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/"
+    t: "COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics"
+  - u: "scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/"
+    t: "Scaling Laws of SignSGD in Linear Regression: When Does It Outperform SGD?"
+  - u: "sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/"
+    t: "Sobolev Gradient Ascent for Optimal Transport: Barycenter Optimization and Convergence Analysis"
+  - u: "fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/"
+    t: "Fast Estimation of Wasserstein Distances via Regression on Sliced Wasserstein Distances"
+  - u: "a_step_to_decouple_optimization_in_3dgs/"
+    t: "A Step to Decouple Optimization in 3DGS"
+  - u: "cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/"
+    t: "CogFlow: Bridging Perception and Reasoning through Knowledge Internalization for Visual Mathematical Problem Solving"
+  - u: "convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/"
+    t: "Convex Dominance in Deep Learning I: A Scaling Law of Loss and Learning Rate"
+  - u: "deepafl_deep_analytic_federated_learning/"
+    t: "DeepAFL: Deep Analytic Federated Learning"
+  - u: "directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/"
+    t: "Directional Sheaf Hypergraph Networks: Unifying Learning on Directed and Undirected Hypergraphs"
+  - u: "dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/"
+    t: "Dual Optimistic Ascent (PI Control) is the Augmented Lagrangian Method in Disguise"
+  - u: "mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/"
+    t: "MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates"
+  - u: "nrgpt_an_energy-based_alternative_for_gpt/"
+    t: "NRGPT: An Energy-based Alternative for GPT"
+  - u: "exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/"
+    t: "Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering"
+  - u: "generalization_below_the_edge_of_stability_the_role_of_data_geometry/"
+    t: "Generalization Below the Edge of Stability: The Role of Data Geometry"
+item_total: 223
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📐 优化/理论
 
-**🔬 ICLR2026** · **220** 篇论文解读
+**🔬 ICLR2026** · **223** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (22)](../../CVPR2026/optimization/index.md) · [🧪 ICML2026 (88)](../../ICML2026/optimization/index.md) · [🤖 AAAI2026 (21)](../../AAAI2026/optimization/index.md) · [🧠 NeurIPS2025 (126)](../../NeurIPS2025/optimization/index.md) · [📹 ICCV2025 (7)](../../ICCV2025/optimization/index.md) · [🧪 ICML2025 (61)](../../ICML2025/optimization/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (61)](../../ICLR2027/optimization/index.md) · [🤖 AAAI2027 (20)](../../AAAI2027/optimization/index.md) · [🧠 NeurIPS2026 (32)](../../NeurIPS2026/optimization/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/optimization/index.md) · [📷 CVPR2026 (37)](../../CVPR2026/optimization/index.md) · [🧪 ICML2026 (91)](../../ICML2026/optimization/index.md)
 
 🔥 **高频主题：** 联邦学习 ×16 · LLM ×10 · 对抗鲁棒 ×5 · 布局/合成 ×4 · 压缩/编码 ×4
 
-**[A Block Coordinate Descent Method for Nonsmooth Composite Optimization under Orthogonality Constraints](a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort.md)**
+**[The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm](the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_.md)**
 
-:   本文提出 OBCD，一种在正交约束（Stiefel 流形）下求解"光滑 + 非光滑"复合优化的块坐标下降算法：每次只更新解矩阵的 $k\ge 2$ 行、把问题压成一个 $k\times k$ 的小型正交约束子问题精确求解，从而做到天然可行、单步开销低，同时给出比经典临界点更强的"block-$k$ 稳定点"最优性、$O(1/\epsilon)$ 迭代复杂度以及 KL 条件下的末迭代收敛率。
+:   Polar Express 把 Muon 中的极分解近似从启发式 Newton-Schulz 系数搜索，改成每轮求解最坏误差最优的奇多项式组合，在保持纯矩阵乘法和 bfloat16 友好的前提下，让 GPT-2 训练中的 Muon 更新方向更快、更稳地逼近有效的极因子。
+
+**[WSM: Decay-free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training](wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin.md)**
+
+:   WSM 把"学习率衰减"和"checkpoint 加权平均"从理论上画了等号——只要恒定学习率训练，再把最近若干个 checkpoint 按推导出的权重合并，就能模拟出余弦/线性/1-sqrt 等任意衰减曲线，从而彻底去掉训练中的 decay 阶段，并在 MATH/HumanEval/MMLU-Pro 等基准上稳定超过主流的 WSD 方案。
+
+**[AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms](autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo.md)**
+
+:   AutoEP 把"在线探索性景观分析(ELA)量化指标"喂给一条多 LLM 推理链，让大模型在**零训练**前提下逐代动态调节遗传算法/PSO/蚁群等元启发式的超参数，靠数据接地避免幻觉，使开源 30B 模型也能逼平 GPT-4 的调参效果。
+
+**[Conformal Robustness Control: A New Strategy for Robust Decision](conformal_robustness_control_a_new_strategy_for_robust_decision.md)**
+
+:   针对"用保形预测做鲁棒决策"中"覆盖约束过保守"的痛点，本文提出 Conformal Robustness Control（CRC），把预测集的构造**直接放到显式鲁棒性约束下优化**（而非要求覆盖率），用光滑代理 + 拉格朗日交替梯度求解，并给出非渐近理论保证与测试时有限样本校准，在组合投资、股票、电池储能等任务上拿到更低的风险证书和决策损失，同时把鲁棒性精准卡在目标水平。
+
+**[Differentiable Model Predictive Control on the GPU](differentiable_model_predictive_control_on_the_gpu.md)**
+
+:   作者提出 DiffMPC——一个把可微模型预测控制（MPC）彻底搬上 GPU 的求解器：用序列二次规划（SQP）做前向、用带 stair 预条件子的共轭梯度（PCG）在时间维上并行求解 KKT 线性系统、再用隐函数定理复用同一 KKT 矩阵算梯度，相比 mpc.pytorch / trajax / Theseus 等基线在 GPU 上取得 4–7× 提速，并用它通过强化学习自动调参，让一辆丰田 Supra 稳健地漂移穿过路面水洼。
+
+**[FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff](fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t.md)**
+
+:   FIRE 把"该把权重往回重置多少"这个长期靠手调的难题，重写成一个有闭式解的约束优化问题——在保持与旧权重最接近（最小化 Frobenius 误差）的前提下，把权重投影到正交（等距）流形上恢复可塑性，用 Newton–Schulz 迭代高效近似，几乎零调参地在视觉/语言/RL 三类持续学习任务上同时压过 naive 训练和标准重初始化方法。
+
+**[Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport](hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor.md)**
+
+:   这篇论文提出 Hyperparameter Trajectory Inference (HTI)：把连续超参数看成“时间”，用条件 Lagrangian 最优传输学习神经网络输出分布随超参数变化的轨迹，从而在不重新训练原模型的情况下近似得到未观测超参数设置下的输出。
+
+**[Non-Convex Federated Optimization under Cost-Aware Client Selection](non-convex_federated_optimization_under_cost-aware_client_selection.md)**
+
+:   为联邦优化提出一个把「不同客户端选择策略对应不同通信成本」显式建模的代价感知框架，并基于不精确复合梯度法 (I-CGM) 配上新的 RG-SAGA 梯度估计器，得到在该模型下非凸优化通信与本地计算复杂度均最优的方法。
+
+**[On the Surprising Effectiveness of a Single Global Merging in Decentralized Learning](on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear.md)**
+
+:   在通信极度受限、数据高度异质的去中心化训练里，作者发现训练末期来一次「全局合并」（把所有节点模型平均一下）就能把全局测试性能拉到接近联邦学习的水平，并首次从理论上证明：去中心化 SGD 的全局合并模型可以达到并行 SGD 的收敛速率——关键在于把过去被当成「有害噪声」的节点间差异，重新解读为匹配该速率所必需的「建设性成分」。
+
+**[Convergence of Muon with Newton-Schulz](convergence_of_muon_with_newton-schulz.md)**
+
+:   首次为实际使用的 Muon 优化器（使用 Newton-Schulz 近似而非精确 SVD 极坐标分解）提供非凸收敛保证：证明收敛速率匹配 SVD 理想化版本（差一个常数因子），该因子随 Newton-Schulz 步数 $q$ 双指数衰减，且 Muon 比向量对应物 SGD-M 少 $\sqrt{r}$ 倍秩损失。
+
+**[Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers](pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay.md)**
+
+:   提出 Πnet 架构，通过在神经网络输出层附加基于 Douglas-Rachford 算子分裂的正交投影层来保证凸约束的严格满足，并利用隐函数定理进行高效反向传播，在训练时间、求解质量和超参数鲁棒性上大幅超越现有方法。
+
+**[Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)](adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re.md)**
+
+:   提出 VIP（Variance-Informed Predictive allocation），通过高斯过程预测每个 prompt 的成功概率，据此用凸优化在计算预算约束下分配 rollout 数量以最小化梯度方差，在数学推理任务上一致提升 GRPO/RLOO 的采样效率，AIME24/25 上 Pass@32 最高提升 12.3 个点。
+
+**[Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures](saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi.md)**
+
+:   提出统一的理论框架，通过 saddle-to-saddle 学习动力学解释多种神经网络架构（全连接、卷积、注意力）中普遍存在的 simplicity bias——即梯度下降倾向于先学习简单解再逐步学习复杂解的现象。
+
+**[FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization](frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for.md)**
+
+:   FrontierCO 是一个涵盖 8 类组合优化问题（TSP、MIS、CVRP 等）的大规模真实世界基准测试，评估了 16 个 ML 求解器（神经网络方法 + LLM Agent）与 SOTA 传统求解器的差距，发现 ML 方法在结构复杂和极大规模实例上仍显著落后于传统方法，但在部分场景有超越潜力。
+
+**[Generalizable Heuristic Generation Through LLMs with Meta-Optimization](generalizable_heuristic_generation_through_llms_with_meta-optimization.md)**
+
+:   MoH 把 LLM 生成启发式的层级从"用固定进化算法演化启发式"上抬一层，让 LLM 在外层迭代地"造优化器"——通过自调用产生一群多样的启发式优化器，再用多任务效用挑出最优的当作下一轮的元优化器，从而摆脱手工预设进化框架的约束、显著提升跨规模泛化能力。
 
 **[A Convergence Analysis of Adaptive Optimizers under Floating-Point Quantization](a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization.md)**
 
 :   本文建立了首个在浮点量化下分析自适应优化器收敛性的理论框架，对梯度、权重和优化器状态（动量、二阶矩）同时施加相对误差量化模型，证明了量化 Adam 和 Muon 在尾数长度仅需对数增长于迭代次数时即可保持与全精度相同的 $\tilde{O}(T^{-1/4})$ 收敛率，并揭示了 Adam 对权重和二阶矩量化高度敏感而 Muon 更为鲁棒的理论机制。
+
+**[COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics](cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam.md)**
+
+:   提出 COLD-Steer，通过近似梯度下降在上下文示例上产生的表征变化来实现无训练的 LLM 激活转向，在仅用 50 分之一样本量的情况下达到 95% 的转向效果。
+
+**[Scaling Laws of SignSGD in Linear Regression: When Does It Outperform SGD?](scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd.md)**
+
+:   在幂律随机特征（Power-Law Random Features）模型下，系统分析了 SignSGD 的缩放定律，揭示了 SignSGD 相对于 SGD 的两个独特效应——漂移归一化和噪声重塑，并证明在噪声主导的情形下 SignSGD 的计算最优斜率可以超过 SGD。
+
+**[Sobolev Gradient Ascent for Optimal Transport: Barycenter Optimization and Convergence Analysis](sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver.md)**
+
+:   这篇论文把精确 Wasserstein barycenter 写成一个无约束的凹对偶问题，并在 $\dot H^1$ Sobolev 几何中直接做梯度上升，从而省掉昂贵的 $c$-concavity 投影，同时给出与经典非光滑凸优化同阶的全局 $O(T^{-1/2})$ 收敛保证。
+
+**[Fast Estimation of Wasserstein Distances via Regression on Sliced Wasserstein Distances](fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di.md)**
+
+:   利用 Sliced Wasserstein（SW）距离既能提供 Wasserstein 距离的下界、lifted SW 距离又能提供上界这一数学性质，构建极简的线性回归模型（RG 框架），仅用少量分布对的精确 Wasserstein 作为监督信号就能训练出高精度的 Wasserstein 代理估计器，在低数据场景下全面碾压 Transformer 方法 Wasserstein Wormhole。
+
+**[A Step to Decouple Optimization in 3DGS](a_step_to_decouple_optimization_in_3dgs.md)**
+
+:   深入分析 3DGS 优化中被忽视的更新步耦合（不可见视点下的隐式更新和动量重缩放）和梯度耦合（正则化与光度损失在 Adam 动量中的耦合），通过解耦和重组提出 AdamW-GS 优化器，在不引入额外剪枝操作的情况下同时提升重建质量和减少冗余原语。
+
+**[CogFlow: Bridging Perception and Reasoning through Knowledge Internalization for Visual Mathematical Problem Solving](cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_.md)**
+
+:   CogFlow 提出认知启发的三阶段视觉数学推理框架（感知→内化→推理），通过 Synergistic Visual Rewards 增强感知、Knowledge Internalization Reward 桥接感知与推理、Visual-Gated Policy Optimization 锚定视觉推理，解决了现有方法中"感知正确但推理漂移"的核心问题。
+
+**[Convex Dominance in Deep Learning I: A Scaling Law of Loss and Learning Rate](convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate.md)**
+
+:   从凸优化理论出发，证明深度学习训练损失以 O(1/sqrt(T)) 速率收敛，最优学习率以 1/sqrt(T) 缩放，在 GPT-2 到 12.5B 参数模型上验证了该缩放律（R^2 >= 0.978），并实现了 80 倍训练步数的学习率外推。
+
+**[DeepAFL: Deep Analytic Federated Learning](deepafl_deep_analytic_federated_learning.md)**
+
+:   提出 DeepAFL，通过设计无梯度的解析残差块并引入逐层联邦训练协议，首次实现了具有表征学习能力的深度解析联邦学习模型，既保持了对数据异质性的理想不变性，又突破了现有解析方法仅限于单层线性模型的局限，在三个基准数据集上超越 SOTA 5.68%-8.42%。
+
+**[Directional Sheaf Hypergraph Networks: Unifying Learning on Directed and Undirected Hypergraphs](directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect.md)**
+
+:   本文提出 Directional Sheaf Hypergraph Networks (DSHN)，通过将 Cellular Sheaf 理论与有向超图的方向信息结合，构造了一种复值 Hermitian Laplacian 算子，统一并推广了现有的图和超图 Laplacian，在 7 个真实数据集上相对准确率提升 2%–20%。
+
+**[Dual Optimistic Ascent (PI Control) is the Augmented Lagrangian Method in Disguise](dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise.md)**
+
+:   证明了约束深度学习中广泛使用的 dual optimistic ascent（PI 控制）在单步一阶更新体制下数学等价于经典的增广拉格朗日方法（ALM），从而将 ALM 的鲁棒收敛保证（线性收敛到所有严格局部解）转移至 PI 控制，并为乐观系数 $\omega$ 提供了原则性调参指导。
+
+**[MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates](mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates.md)**
+
+:   提出 MT-DAO，一种多时间尺度分布式自适应优化器，通过引入慢动量（高 $\beta$）来解决低频通信训练中标准动量衰减过快导致的时间尺度失配问题，首次提供了收敛保证，在语言模型预训练中消除了与全同步 DDP 的性能差距，同时减少 6-27% 的端到端训练时间。
+
+**[NRGPT: An Energy-based Alternative for GPT](nrgpt_an_energy-based_alternative_for_gpt.md)**
+
+:   提出NRGPT（eNeRgy-GPT），对标准GPT进行最小修改使其成为能量基模型：设计注意力能量和前馈能量函数，使每层前向传播等价于token在能量landscape上的梯度下降步，证明了渐近能量下降和稳定收敛性质，在ListOps/Shakespeare/OpenWebText上验证了与标准GPT可比的性能。
+
+**[Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering](exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin.md)**
+
+:   提出 STARS（Stiefel-based Activation Steering for Diverse ReaSoning），一种 training-free 的推理时激活转向方法，在每个 token 解码时于 Stiefel 流形上联合优化 N 条并行生成路径的正交 steering 方向，最大化隐状态的几何体积以促进发散的激活轨迹，在测试用例生成（TestEval）和科学发现（LiveIdeaBench）上以极低延迟一致超越温度采样的多样性，且不损失质量。
+
+**[Generalization Below the Edge of Stability: The Role of Data Geometry](generalization_below_the_edge_of_stability_the_role_of_data_geometry.md)**
+
+:   提出"数据可碎性"（data shatterability）原理统一解释数据几何如何控制梯度下降在稳定性边缘（EoS）附近的隐式正则化强度：对 Beta(α) 径向分布族推导出依赖 α 的泛化上下界谱，对低维子空间混合分布证明泛化率适应内在维度 $m$ 而非环境维度 $d$。
+
+**[Gradient-Sign Masking for Task Vector Transport Across Pre-Trained Models](gradient-sign_masking_for_task_vector_transport_across_pre-trained_models.md)**
+
+:   提出 GradFix 方法，利用目标预训练模型上极少量样本计算的梯度符号构建二值掩码，逐坐标过滤源模型的任务向量，仅保留与目标损失景观下降方向一致的分量，在无需任何微调的情况下实现跨预训练模型的任务知识迁移，理论上提供严格的一阶下降保证，在视觉与语言基准上均大幅超越朴素迁移和少样本微调。
+
+**[Incentives in Federated Learning with Heterogeneous Agents](incentives_in_federated_learning_with_heterogeneous_agents.md)**
+
+:   从博弈论视角分析异构联邦学习中的激励问题，证明在异构数据分布和 PAC 准确率目标下纯策略纳什均衡的存在性，并提出基于线性规划的近似算法来确定最优贡献量。
+
+**[Markovian Transformers for Informative Language Modeling](markovian_transformers_for_informative_language_modeling.md)**
+
+:   提出马尔可夫语言模型(MLM)框架，通过**结构约束**（答案预测时移除原始问题，仅从CoT推导）强制CoT成为因果必要的推理瓶颈——类似自编码器的窄潜层，配合GRPO风格策略梯度训练，在GSM8K上从19.6%提升到57.1%，且学到的CoT可跨模型架构（Llama→Mistral/Phi/GPT-2）迁移，证明CoT编码了自然语言推理而非隐写术。
+
+**[Neural Networks Learn Generic Multi-Index Models Near Information-Theoretic Limit](neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi.md)**
+
+:   证明在通用非退化假设下，标准两层神经网络通过分层梯度下降可以用 $\tilde{O}(d)$ 样本和 $\tilde{O}(d^2)$ 时间学习通用高斯 Multi-Index 模型 $f(\bm{x})=g(\bm{U}\bm{x})$，样本和时间复杂度都达到信息论最优，首次证明神经网络可以高效学习层次化函数。
+
+**[Personalized Collaborative Learning with Affinity-Based Variance Reduction](personalized_collaborative_learning_with_affinity-based_variance_reduction.md)**
+
+:   提出个性化协作学习框架 AffPCL，通过偏差校正和重要性校正机制，让异质智能体在无需先验知识的情况下协作学习个性化解，实现 $O(t^{-1} \cdot \max\{n^{-1}, \delta\})$ 的自适应收敛率——智能体相似时获得线性加速，差异大时不差于独立学习。
+
+**[Rethinking Consistent Multi-Label Classification Under Inexact Supervision](rethinking_consistent_multi-label_classification_under_inexact_supervision.md)**
+
+:   提出 COMES 框架，通过一阶（Hamming loss）和二阶（Ranking loss）策略，为不精确监督下的多标签分类提供一致性风险估计器，无需估计标签生成过程或均匀分布假设。
+
+**[Entropic Confinement and Mode Connectivity in Overparameterized Neural Networks](entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks.md)**
+
+:   揭示了低损失路径上曲率的系统性增长会产生熵力屏障，即使路径能量平坦，SGD噪声也会将优化动力学约束在最小值附近的平坦区域，从而解释了"模式连通但动力学受限"的悖论。
+
+**[Faster Gradient Methods for Highly-Smooth Stochastic Bilevel Optimization](faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization.md)**
+
+:   通过将 F2SA 方法重新解释为前向差分近似 hyper-gradient，提出利用高阶有限差分的 F2SA-p 方法族，在高阶光滑条件下将随机双层优化的 SFO 复杂度从 $\tilde{\mathcal{O}}(\epsilon^{-6})$ 改进至 $\tilde{\mathcal{O}}(p\epsilon^{-4-2/p})$，并证明了 $\Omega(\epsilon^{-4})$ 下界表明该方法在 $p$ 足够大时近乎最优。
+
+**[Hinge Regression Tree: A Newton Method for Oblique Regression Tree Splitting](hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting.md)**
+
+:   把斜回归树每个节点的劈分重写成"两个线性预测器取 max/min 包络"的非线性最小二乘问题，并证明交替拟合恰好等价于固定划分下的**阻尼牛顿（高斯-牛顿）法**，从而用带回溯线搜索的迭代更新得到既快又稳、还带 $O(\delta^2)$ 通用逼近率的紧凑斜回归树。
+
+**[Implicit Bias of Per-sample Adam on Separable Data: Departure from the Full-batch Regime](implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch.md)**
+
+:   首次证明mini-batch Adam的隐式偏差与full-batch不同：构造数据集使单样本Adam收敛到 $\ell_2$ 最大间隔分类器（而full-batch Adam收敛到 $\ell_\infty$），并通过AdamProxy刻画一般数据集上的数据自适应Mahalanobis范数间隔最大化行为。
+
+**[Non-Asymptotic Analysis of Efficiency in Conformalized Regression](non-asymptotic_analysis_of_efficiency_in_conformalized_regression.md)**
+
+:   首次建立保形分位数回归（CQR）和保形中位数回归（CMR）在 SGD 训练下的非渐近效率界，明确刻画了预测集长度偏差与训练样本量 $n$、校准样本量 $m$ 和误覆盖率 $\alpha$ 的联合依赖关系。
+
+**[Rapid Training of Hamiltonian Graph Networks using Random Features](rapid_training_of_hamiltonian_graph_networks_using_random_features.md)**
+
+:   本文提出 RF-HGN，通过随机特征采样（ELM/SWIM）构建 dense 层参数并求解线性最小二乘问题来训练哈密顿图网络，完全绕过梯度下降迭代优化，在 N 体物理系统上实现 150-600 倍加速，同时保持可比精度和强零样本泛化能力。
+
+**[Unifying Formal Explanations: A Complexity-Theoretic Perspective](unifying_formal_explanations_a_complexity-theoretic_perspective.md)**
+
+:   提出统一框架将充分理由和对比理由（局部/全局、概率/非概率）归结为对统一概率值函数的最小化问题，揭示全局值函数具有单调性、子模性/超模性等组合优化关键性质，从而证明全局解释在多项式时间内可计算——即使对应的局部解释是 NP-hard 的。
+
+**[Celo2: Towards Learned Optimization Free Lunch](celo2_towards_learned_optimization_free_lunch.md)**
+
+:   提出 Celo2——一个仅用 4.5 GPU 小时元训练的学习型优化器，通过归一化 MLP 更新规则和任务增强等简单配方，实现了到 10 亿参数级别模型（GPT-3 XL 1.3B）的稳定泛化（比元训练分布大 6 个数量级），性能超越了此前耗费 4000 TPU-month 的 VeLO 和精心调优的 AdamW 基线。
+
+**[Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming](constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_.md)**
+
+:   提出基于约束缩减的 MILP 模型简化框架：定义固定约束强度 $\rho$ 并用信息增益 $\Delta H=-\log\rho$ 识别关键紧约束（CTC），设计融合实例级双部图与抽象级类型图的多模态 GNN 表征来预测 CTC，在 4 个大规模基准上解质量（$\text{gap}_\text{abs}$）平均提升 51.06%、收敛速度（PDI）平均加快 17.47%。
+
+**[FedDAG: Clustered Federated Learning via Global Data and Gradient Integration for Heterogeneous Environments](feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for.md)**
+
+:   提出 FedDAG 聚类联邦学习框架，通过融合数据和梯度信息进行加权类别级相似度计算来实现更准确的客户端聚类，并通过双编码器架构实现跨集群特征迁移，在多种异构性设置下一致超越现有基线。
+
+**[Learning to Recall with Transformers Beyond Orthogonal Embeddings](learning_to_recall_with_transformers_beyond_orthogonal_embeddings.md)**
+
+:   在随机（非正交）嵌入条件下分析单层 Transformer 在 token 检索任务上经验梯度下降的"早期阶段"，推导出模型存储容量的显式公式，揭示了样本量 N、嵌入维度 d 和序列长度 L 之间的乘法依赖关系，并证明这一缩放关系是信息论下界固有的。
+
+**[Learning to Solve Orienteering Problem with Time Windows and Variable Profits](learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits.md)**
+
+:   提出DeCoST——一种学习式两阶段框架，将OPTWVP中耦合的离散路线决策和连续服务时间分配解耦：第一阶段并行解码器联合生成路径+初始服务时间，第二阶段LP精确优化服务时间(全局最优)，通过pTAR反馈实现跨阶段协调。在50-500节点OPTWVP上优化间隙仅0.83%-3.31%，推理速度比元启发式快最高45倍。
+
+**[Minor First, Major Last: A Depth-Induced Implicit Bias of Sharpness-Aware Minimization](minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza.md)**
+
+:   深入分析了 SAM 在线性对角网络上训练时的隐式偏差，揭示深度从 $L=1$ 到 $L=2$ 引发的质变：$\ell_\infty$-SAM 的极限方向对初始化高度敏感，$\ell_2$-SAM 则展现出"先弱后强"的**序列特征放大**（sequential feature amplification）现象，指出仅关注 $t\to\infty$ 极限的分析不足以揭示 SAM 的完整动态行为。
+
+**[Optimizer Choice Matters for the Emergence of Neural Collapse](optimizer_choice_matters_for_the_emergence_of_neural_collapse.md)**
+
+:   通过 3,900+ 次训练实验和理论分析，揭示了优化器选择（特别是权重衰减的耦合方式）对 Neural Collapse 现象涌现起关键决定性作用——AdamW（解耦权重衰减）无法产生 Neural Collapse，而 SGD 和 Adam（耦合权重衰减）可以。
+
+**[Provable and Practical In-Context Policy Optimization for Self-Improvement](provable_and_practical_in-context_policy_optimization_for_self-improvement.md)**
+
+:   提出 In-Context Policy Optimization (ICPO) 框架，理论证明单层线性自注意力 Transformer 经充分预训练后可在上下文中模拟策略优化算法，并设计实用的 ME-ICPO 算法通过最小熵选择和自评估奖励实现测试时多轮自反思，在数学推理任务上取得显著提升（AIME 2024 上 Qwen2.5-Math-7B 从 11% 提升到 30%）。
+
+**[Reducing Class-Wise Performance Disparity via Margin Regularization](reducing_class-wise_performance_disparity_via_margin_regularization.md)**
+
+:   提出 MR2（Margin Regularization for performance disparity Reduction），通过在 logit 和表征空间动态调整类别相关的 margin，基于理论推导的泛化界减少类间性能差异，同时提升整体准确率。
+
+**[SCRAPL: Scattering Transform with Random Paths for Machine Learning](scrapl_scattering_transform_with_random_paths_for_machine_learning.md)**
+
+:   针对多变量散射变换(ST)作为可微损失函数时因路径数P过多导致计算代价过高的问题，提出SCRAPL——每步仅随机采样一条路径并通过P-Adam（路径自适应动量）、P-SAGA（路径随机平均梯度）和θ-重要性采样三种方差缩减技术来稳定梯度，在无监督声音匹配任务上以接近全路径ST的精度、MSS级别的低计算成本实现了Pareto最优。
+
+**[Directional Convergence, Benign Overfitting of Gradient Descent in leaky ReLU two-layer Neural Networks](directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two.md)**
+
+:   首次证明了梯度下降（gradient descent）在 leaky ReLU 两层神经网络中的方向收敛性（directional convergence），并据此在远超近正交数据（nearly orthogonal data）的更广泛混合数据设定下建立了 benign overfitting 的充分条件，同时发现了一个新的相变（phase transition）现象。
+
+**[LCA: Local Classifier Alignment for Continual Learning](lca_local_classifier_alignment_for_continual_learning.md)**
+
+:   提出 Local Classifier Alignment (LCA) 损失函数，通过在类原型高斯分布的局部区域内同时最小化分类损失和损失灵敏度，解决持续学习中 backbone 增量合并后分类器不匹配的问题，配合增量 PEFT 合并策略 (IM)，在 7 个基准数据集上达到整体 85.6% 的平均精度，大幅超越 SOTA。
+
+**[$\mu$LO: Compute-Efficient Meta-Generalization of Learned Optimizers](mulo_compute-efficient_meta-generalization_of_learned_optimizers.md)**
+
+:   本文为两种 SOTA 学习优化器（small_fc_lopt 与 VeLO）推导了最大更新参数化（$\mu$P），并配上一套低成本的"多宽度单任务"元训练配方，使得只在小 MLP 上元训练的优化器，能在零额外算力开销下泛化到远超训练规模的更宽、更深、训练更久的未见任务。
+
+**[A Block Coordinate Descent Method for Nonsmooth Composite Optimization under Orthogonality Constraints](a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort.md)**
+
+:   本文提出 OBCD，一种在正交约束（Stiefel 流形）下求解"光滑 + 非光滑"复合优化的块坐标下降算法：每次只更新解矩阵的 $k\ge 2$ 行、把问题压成一个 $k\times k$ 的小型正交约束子问题精确求解，从而做到天然可行、单步开销低，同时给出比经典临界点更强的"block-$k$ 稳定点"最优性、$O(1/\epsilon)$ 迭代复杂度以及 KL 条件下的末迭代收敛率。
 
 **[A Memory-Efficient Hierarchical Algorithm for Large-scale Optimal Transport Problems](a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob.md)**
 
@@ -123,10 +343,6 @@ item_total: 220
 
 :   本文提出 RAdaGD——一族无需线搜索的黎曼流形自适应梯度下降方法，通过在线估计局部光滑常数自动调步长，在"局部测地光滑 + 广义测地凸"的弱假设下取得非遍历收敛率 $f(x_k)-f(x^\star)\le O(1/k)$，并据此给出高斯变分推断在目标对数密度**不满足全局 L-光滑**时的首个收敛保证。
 
-**[Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)](adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re.md)**
-
-:   提出 VIP（Variance-Informed Predictive allocation），通过高斯过程预测每个 prompt 的成功概率，据此用凸优化在计算预算约束下分配 rollout 数量以最小化梯度方差，在数学推理任务上一致提升 GRPO/RLOO 的采样效率，AIME24/25 上 Pass@32 最高提升 12.3 个点。
-
 **[Align-SAM: Seeking Flatter Minima for Better Cross-Subset Alignment](align-sam_seeking_flatter_minima_for_better_cross-subset_alignment.md)**
 
 :   Align-SAM 把"泛化"重新理解为"同分布两个随机子集上的更新要彼此一致"，在 SAM 寻找平坦极小值的基础上，额外引入一个辅助 mini-batch，让主训练 batch 的梯度与辅助 batch 的梯度变得更"同向"（congruent），从而在分类、噪声标签、小样本迁移、元学习等多种设定下稳定地小幅超过 SAM/ASAM。
@@ -138,10 +354,6 @@ item_total: 220
 **[Arbitrary-Order Block SignSGD for Memory-Efficient LLM Fine-Tuning](arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning.md)**
 
 :   本文提出 ABSignSGD——把 SignSGD 和"任意顺序的块坐标更新"结合起来的优化器：每步只更新一个 Transformer 层块、只存这一块的状态、只用梯度的符号更新，从而把全参数微调的显存压到接近推理水平，同时配一个深度偏置的块选择策略再省 20% 运行时；并给出统一的 $O(1/\sqrt{K})$ 收敛证明和一个只传符号、通信量降 960× 的多卡 majority-vote 变体。
-
-**[AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms](autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo.md)**
-
-:   AutoEP 把"在线探索性景观分析(ELA)量化指标"喂给一条多 LLM 推理链，让大模型在**零训练**前提下逐代动态调节遗传算法/PSO/蚁群等元启发式的超参数，靠数据接地避免幻觉，使开源 30B 模型也能逼平 GPT-4 的调参效果。
 
 **[Bayesian Evidence-Driven Prototype Evolution for Federated Domain Adaptation](bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation.md)**
 
@@ -199,21 +411,9 @@ item_total: 220
 
 :   本文提出 Cautious Weight Decay（CWD），一行代码、与优化器无关的改动：只在「优化器更新方向」与「参数符号」一致的坐标上施加权重衰减，从而保留原始损失目标（不再隐式优化一个被正则化/约束的代理目标），并在到达驻点流形后产生滑模动力学、趋向局部 Pareto 最优的小范数解；在 ADAMW / LION / MUON 上不加新超参即可一致降低语言模型预训练和 ImageNet 的最终 loss 与提升精度。
 
-**[Celo2: Towards Learned Optimization Free Lunch](celo2_towards_learned_optimization_free_lunch.md)**
-
-:   提出 Celo2——一个仅用 4.5 GPU 小时元训练的学习型优化器，通过归一化 MLP 更新规则和任务增强等简单配方，实现了到 10 亿参数级别模型（GPT-3 XL 1.3B）的稳定泛化（比元训练分布大 6 个数量级），性能超越了此前耗费 4000 TPU-month 的 VeLO 和精心调优的 AdamW 基线。
-
 **[Clipped Gradient Methods for Nonsmooth Convex Optimization under Heavy-Tailed Noise: A Refined Analysis](clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no.md)**
 
 :   这篇论文对重尾噪声下的 Clipped SGD 给出一套更精细的收敛分析：通过更聪明地使用 Freedman 不等式、给出更紧的裁剪误差界，把已知最优的高概率收敛率再提速一个 $\mathrm{poly}(1/d_{\mathrm{eff}})$ 因子（$d_{\mathrm{eff}}$ 是作者定义的"广义有效维数"），并在期望收敛上得到能**突破已知下界**、且与作者新证下界**完全匹配**（即最优）的新速率。
-
-**[CogFlow: Bridging Perception and Reasoning through Knowledge Internalization for Visual Mathematical Problem Solving](cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_.md)**
-
-:   CogFlow 提出认知启发的三阶段视觉数学推理框架（感知→内化→推理），通过 Synergistic Visual Rewards 增强感知、Knowledge Internalization Reward 桥接感知与推理、Visual-Gated Policy Optimization 锚定视觉推理，解决了现有方法中"感知正确但推理漂移"的核心问题。
-
-**[COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics](cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam.md)**
-
-:   提出 COLD-Steer，通过近似梯度下降在上下文示例上产生的表征变化来实现无训练的 LLM 激活转向，在仅用 50 分之一样本量的情况下达到 95% 的转向效果。
 
 **[Combination-of-Experts with Knowledge Sharing for Cross-Task Vehicle Routing Problems](combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro.md)**
 
@@ -239,33 +439,17 @@ item_total: 220
 
 :   这篇论文提出 Abduction Transformer，把 few-shot 抽象推理任务中的隐藏规则表示为可变大小的非参数潜在混合分布，并在测试时对潜在假设做梯度搜索，从而在 1-D ARC、SRAVEN 和语言系统性任务上显著提升 OOD 组合泛化能力。
 
-**[Conformal Robustness Control: A New Strategy for Robust Decision](conformal_robustness_control_a_new_strategy_for_robust_decision.md)**
-
-:   针对"用保形预测做鲁棒决策"中"覆盖约束过保守"的痛点，本文提出 Conformal Robustness Control（CRC），把预测集的构造**直接放到显式鲁棒性约束下优化**（而非要求覆盖率），用光滑代理 + 拉格朗日交替梯度求解，并给出非渐近理论保证与测试时有限样本校准，在组合投资、股票、电池储能等任务上拿到更低的风险证书和决策损失，同时把鲁棒性精准卡在目标水平。
-
 **[ConRep4CO: Contrastive Representation Learning of Combinatorial Optimization Instances across Types](conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst.md)**
 
 :   ConRep4CO 把不同类型的组合优化（CO）实例统一归约成 SAT 形式作为"中介模态"，再以"原始实例 ↔ 其 SAT 形式"为正对做免增强的对比预训练，从而学到跨问题类型通用的表示，把它嫁接进 MVC/MIS/MC/MDS 等专用神经求解器后，目标值 gap 平均缩小 32%~61%。
-
-**[Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming](constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_.md)**
-
-:   提出基于约束缩减的 MILP 模型简化框架：定义固定约束强度 $\rho$ 并用信息增益 $\Delta H=-\log\rho$ 识别关键紧约束（CTC），设计融合实例级双部图与抽象级类型图的多模态 GNN 表征来预测 CTC，在 4 个大规模基准上解质量（$\text{gap}_\text{abs}$）平均提升 51.06%、收敛速度（PDI）平均加快 17.47%。
 
 **[Contextual Causal Bayesian Optimisation](contextual_causal_bayesian_optimisation.md)**
 
 :   本文提出 CoCa-BO，把"在哪些变量上做干预"（因果作用域选择）和"干预到什么值"（上下文贝叶斯优化）统一进同一个搜索过程，用多臂老虎机在所有"可能最优混合策略作用域"（POMPS）之间挑作用域、用高斯过程在每个作用域内部挑干预值，并给出了首个同时覆盖因果 BO 与上下文 BO 的亚线性后悔界。
 
-**[Convergence of Muon with Newton-Schulz](convergence_of_muon_with_newton-schulz.md)**
-
-:   首次为实际使用的 Muon 优化器（使用 Newton-Schulz 近似而非精确 SVD 极坐标分解）提供非凸收敛保证：证明收敛速率匹配 SVD 理想化版本（差一个常数因子），该因子随 Newton-Schulz 步数 $q$ 双指数衰减，且 Muon 比向量对应物 SGD-M 少 $\sqrt{r}$ 倍秩损失。
-
 **[Convergence of Regret Matching in Potential Games and Constrained Optimization](convergence_of_regret_matching_in_potential_games_and_constrained_optimization.md)**
 
 :   本文首次证明了遗憾匹配 +（RM+）在「单纯形乘积上的约束优化」（含势博弈作为特例）中是一个**可靠且快速的一阶优化器**——$O_\epsilon(1/\epsilon^4)$ 步收敛到 $\epsilon$-KKT 点；与此同时反向证明原始遗憾匹配（RM）在二人同利益博弈里都可能要指数步才能收敛，给出了 RM 与 RM+ 之间首个最坏情况（且是指数级）的分离。
-
-**[Convex Dominance in Deep Learning I: A Scaling Law of Loss and Learning Rate](convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate.md)**
-
-:   从凸优化理论出发，证明深度学习训练损失以 O(1/sqrt(T)) 速率收敛，最优学习率以 1/sqrt(T) 缩放，在 GPT-2 到 12.5B 参数模型上验证了该缩放律（R^2 >= 0.978），并实现了 80 倍训练步数的学习率外推。
 
 **[Corner Gradient Descent](corner_gradient_descent.md)**
 
@@ -287,17 +471,13 @@ item_total: 220
 
 :   本文提出 GT-NSGDm——把梯度归一化、动量方差缩减与梯度跟踪三者结合的去中心化算法，首次在去中心化非凸设置下、仅假设梯度噪声有有限 $p$ 阶矩（$p\in(1,2]$）时，证明期望梯度范数能达到与中心化下界一致的最优收敛率 $O(1/T^{(p-1)/(3p-2)})$。
 
-**[Deep-ICE: The First Globally Optimal Algorithm for Minimizing 0–1 Loss in Two-Layer ReLU and Maxout Networks](deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of.md)**
-
-:   本文用构造式算法学（list homomorphism + fusion law）推导出第一个对两层 ReLU/Maxout 网络在 **0-1 损失**下做经验风险最小化（ERM）的**全局最优算法 Deep-ICE**，最坏复杂度约 $O(N D^{K+1})$，并在 11 个 UCI 数据集上用配套的 coreset 启发式做到了比 SVM 和梯度下降训练的 MLP 更高的训练与测试精度。
-
 **[Deep Latent Variable Model based Vertical Federated Learning with Flexible Alignment and Labeling Scenarios](deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align.md)**
 
 :   把纵向联邦学习中"用户对不齐"的问题重新解释成经典的"块状缺失数据"问题，用一个深度潜变量模型 + 两阶段（无监督预训练 / 有监督微调）训练，第一次在多方场景下同时吃下不对齐、无标签、任意缺失机制（MCAR/MAR/MNAR）的数据，在 168 个配置里有 160 个超过最强基线，平均领先 9.6 个百分点。
 
-**[DeepAFL: Deep Analytic Federated Learning](deepafl_deep_analytic_federated_learning.md)**
+**[Deep-ICE: The First Globally Optimal Algorithm for Minimizing 0–1 Loss in Two-Layer ReLU and Maxout Networks](deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of.md)**
 
-:   提出 DeepAFL，通过设计无梯度的解析残差块并引入逐层联邦训练协议，首次实现了具有表征学习能力的深度解析联邦学习模型，既保持了对数据异质性的理想不变性，又突破了现有解析方法仅限于单层线性模型的局限，在三个基准数据集上超越 SOTA 5.68%-8.42%。
+:   本文用构造式算法学（list homomorphism + fusion law）推导出第一个对两层 ReLU/Maxout 网络在 **0-1 损失**下做经验风险最小化（ERM）的**全局最优算法 Deep-ICE**，最坏复杂度约 $O(N D^{K+1})$，并在 11 个 UCI 数据集上用配套的 coreset 启发式做到了比 SVM 和梯度下降训练的 MLP 更高的训练与测试精度。
 
 **[DeMo: Decoupled Momentum Optimization](demo_decoupled_momentum_optimization.md)**
 
@@ -319,21 +499,9 @@ item_total: 220
 
 :   本文把"预测编码"这套生物启发的局部学习框架改造成**完全脉冲原生**的训练算法 DiffPC：层间不再传稠密浮点数，而是只在状态发生变化时发出稀疏的三值脉冲（-1/0/1），在 MNIST 99.3%、Fashion-MNIST 89.6%、CIFAR-10 上超过反向传播基线的同时，把训练时的通信量压低了两个数量级以上。
 
-**[Differentiable Model Predictive Control on the GPU](differentiable_model_predictive_control_on_the_gpu.md)**
-
-:   作者提出 DiffMPC——一个把可微模型预测控制（MPC）彻底搬上 GPU 的求解器：用序列二次规划（SQP）做前向、用带 stair 预条件子的共轭梯度（PCG）在时间维上并行求解 KKT 线性系统、再用隐函数定理复用同一 KKT 矩阵算梯度，相比 mpc.pytorch / trajax / Theseus 等基线在 GPU 上取得 4–7× 提速，并用它通过强化学习自动调参，让一辆丰田 Supra 稳健地漂移穿过路面水洼。
-
 **[Diffusion-DFL: Decision-focused Diffusion Models for Stochastic Optimization](diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization.md)**
 
 :   这篇论文首次把扩散模型塞进决策聚焦学习（DFL）框架，用条件扩散模型刻画不确定参数的完整分布、再用从分布采样的样本求解随机优化，并给出两套端到端梯度算法——精确但吃显存的重参数化估计器，和用 ELBO 梯度近似评分函数、显存从 60.75 GB 砍到 0.13 GB 的轻量评分函数估计器；在三个真实优化任务上决策质量稳定超过所有基线。
-
-**[Directional Convergence, Benign Overfitting of Gradient Descent in leaky ReLU two-layer Neural Networks](directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two.md)**
-
-:   首次证明了梯度下降（gradient descent）在 leaky ReLU 两层神经网络中的方向收敛性（directional convergence），并据此在远超近正交数据（nearly orthogonal data）的更广泛混合数据设定下建立了 benign overfitting 的充分条件，同时发现了一个新的相变（phase transition）现象。
-
-**[Directional Sheaf Hypergraph Networks: Unifying Learning on Directed and Undirected Hypergraphs](directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect.md)**
-
-:   本文提出 Directional Sheaf Hypergraph Networks (DSHN)，通过将 Cellular Sheaf 理论与有向超图的方向信息结合，构造了一种复值 Hermitian Laplacian 算子，统一并推广了现有的图和超图 Laplacian，在 7 个真实数据集上相对准确率提升 2%–20%。
 
 **[Distributionally Robust Linear Regression with Block Lewis Weights](distributionally_robust_linear_regression_with_block_lewis_weights.md)**
 
@@ -350,10 +518,6 @@ item_total: 220
 **[DR-Submodular Maximization with Stochastic Biased Gradients: Classical and Quantum Gradient Algorithms](dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu.md)**
 
 :   本文系统研究"随机有偏梯度"下的连续 DR-submodular 最大化：把分析用的 Lyapunov 框架从精确梯度推广到带偏差+噪声的梯度，借此为一类新约束（带最大元的凸集）证明 $1/e$ 近似、突破一般凸约束 $1/4$ 的 hardness，并给出经典（$O(\epsilon^{-3})$ 迭代）和量子（$O(\epsilon^{-1})$ 迭代）两套零阶算法，从理论和数值上展示量子加速。
-
-**[Dual Optimistic Ascent (PI Control) is the Augmented Lagrangian Method in Disguise](dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise.md)**
-
-:   证明了约束深度学习中广泛使用的 dual optimistic ascent（PI 控制）在单步一阶更新体制下数学等价于经典的增广拉格朗日方法（ALM），从而将 ALM 的鲁棒收敛保证（线性收敛到所有严格局部解）转移至 PI 控制，并为乐观系数 $\omega$ 提供了原则性调参指导。
 
 **[Efficient Algorithms for Incremental Metric Bipartite Matching](efficient_algorithms_for_incremental_metric_bipartite_matching.md)**
 
@@ -379,10 +543,6 @@ item_total: 220
 
 :   本文提出 Rockafellian Relaxation Method (RRM)，把任意监督训练损失包成一个可重加权的 min-min 优化问题，通过自动下调高损失可疑样本的权重，在真实噪声、合成噪声和部分对抗扰动场景下提升分类模型的鲁棒性。
 
-**[Entropic Confinement and Mode Connectivity in Overparameterized Neural Networks](entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks.md)**
-
-:   揭示了低损失路径上曲率的系统性增长会产生熵力屏障，即使路径能量平坦，SGD噪声也会将优化动力学约束在最小值附近的平坦区域，从而解释了"模式连通但动力学受限"的悖论。
-
 **[Error Feedback for Muon and Friends](error_feedback_for_muon_and_friends.md)**
 
 :   本文提出 **EF21-Muon**——首个把 error feedback 推广到非欧几里得几何的、带严格收敛保证的通信高效分布式 LMO 优化器，关掉压缩即退化为 Muon/Scion/Gluon，在 NanoGPT 上实现最高 7× 通信节省且精度无损。
@@ -390,10 +550,6 @@ item_total: 220
 **[Evaluating Data Influence in Meta Learning](evaluating_data_influence_in_meta_learning.md)**
 
 :   把影响函数从单层 M-estimator 推广到元学习的双层优化结构，提出 task-IF 和 instance-IF 两套闭式公式，用「总梯度 / 总 Hessian」精确刻画一个任务或一条样本对元参数的直接与间接贡献，并用 EK-FAC + Neumann 级数加速，实现免重训的有害数据识别与模型编辑。
-
-**[Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering](exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin.md)**
-
-:   提出 STARS（Stiefel-based Activation Steering for Diverse ReaSoning），一种 training-free 的推理时激活转向方法，在每个 token 解码时于 Stiefel 流形上联合优化 N 条并行生成路径的正交 steering 方向，最大化隐状态的几何体积以促进发散的激活轨迹，在测试用例生成（TestEval）和科学发现（LiveIdeaBench）上以极低延迟一致超越温度采样的多样性，且不损失质量。
 
 **[Exploring Mode Connectivity in Krylov Subspace for Domain Generalization](exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization.md)**
 
@@ -415,14 +571,6 @@ item_total: 220
 
 :   把 Frank–Wolfe 算法从"梯度 Lipschitz + 凸"的经典假设里解放出来——只要目标函数对某个核生成距离满足"相对光滑(L-smad)"且弱凸，本文用自适应 Bregman 步长就能在凸/非凸下给出从次线性到线性的收敛保证，并首次为一类非凸问题证明了 FW 的局部线性收敛。
 
-**[Faster Gradient Methods for Highly-Smooth Stochastic Bilevel Optimization](faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization.md)**
-
-:   通过将 F2SA 方法重新解释为前向差分近似 hyper-gradient，提出利用高阶有限差分的 F2SA-p 方法族，在高阶光滑条件下将随机双层优化的 SFO 复杂度从 $\tilde{\mathcal{O}}(\epsilon^{-6})$ 改进至 $\tilde{\mathcal{O}}(p\epsilon^{-4-2/p})$，并证明了 $\Omega(\epsilon^{-4})$ 下界表明该方法在 $p$ 足够大时近乎最优。
-
-**[FedDAG: Clustered Federated Learning via Global Data and Gradient Integration for Heterogeneous Environments](feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for.md)**
-
-:   提出 FedDAG 聚类联邦学习框架，通过融合数据和梯度信息进行加权类别级相似度计算来实现更准确的客户端聚类，并通过双编码器架构实现跨集群特征迁移，在多种异构性设置下一致超越现有基线。
-
 **[Federated Learning with Profile Mapping under Distribution Shifts and Drifts](federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts.md)**
 
 :   FEROMA 把"模型该和谁聚合"这件事从"客户端/簇身份"解耦到"数据分布画像"上：每个客户端提取一个轻量、差分隐私的分布 profile，用 profile 间的相似度自动决定本轮该走聚类聚合、个性化还是全局聚合，从而在客户端间分布漂移（shift）和时间漂移（drift）同时存在时都能稳健工作，且开销与 FedAvg 相当。
@@ -434,10 +582,6 @@ item_total: 220
 **[FedMuon: Federated Learning with Bias-corrected LMO-based Optimization](fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization.md)**
 
 :   本文指出把 Muon（基于线性最小化预言机 LMO 的优化器）直接当作 FedAvg 的本地优化器无法收敛（因为 LMO 是有偏算子），提出用类 SCAFFOLD 控制变量做偏差校正的 FedMuon，并首次证明它对任意次数的 Newton-Schulz 迭代都能收敛、迭代越多收敛越快。
-
-**[FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff](fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t.md)**
-
-:   FIRE 把"该把权重往回重置多少"这个长期靠手调的难题，重写成一个有闭式解的约束优化问题——在保持与旧权重最接近（最小化 Frobenius 误差）的前提下，把权重投影到正交（等距）流形上恢复可塑性，用 Newton–Schulz 迭代高效近似，几乎零调参地在视觉/语言/RL 三类持续学习任务上同时压过 naive 训练和标准重初始化方法。
 
 **[FMIP: Joint Continuous-Integer Flow for Mixed-Integer Linear Programming](fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming.md)**
 
@@ -455,10 +599,6 @@ item_total: 220
 
 :   把"比较型排序算法"重新解读为排列的特征生成器，从而把 SOTA 的 Mallows 核统一为枚举排序的特例，并用归并排序导出长度只有 $\Theta(n\log n)$ 的 **Merge Kernel**，在高维排列贝叶斯优化中以数量级更小的特征维度大幅超越 Mallows 核。
 
-**[FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization](frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for.md)**
-
-:   FrontierCO 是一个涵盖 8 类组合优化问题（TSP、MIS、CVRP 等）的大规模真实世界基准测试，评估了 16 个 ML 求解器（神经网络方法 + LLM Agent）与 SOTA 传统求解器的差距，发现 ML 方法在结构复杂和极大规模实例上仍显著落后于传统方法，但在部分场景有超越潜力。
-
 **[FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed](fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad.md)**
 
 :   FZOO 用「批量单边估计 + Rademacher（±1）扰动」把零阶优化器拉到接近 Adam 的收敛速度——既靠批损失标准差自适应步长把收敛所需前向次数砍掉一个量级，又靠 ±1 扰动把多次前向并成一次批量矩阵乘，让单卡全参数微调 LLM 在推理级显存下变得现实。
@@ -466,14 +606,6 @@ item_total: 220
 **[Gen-DFL: Decision-Focused Generative Learning for Robust Decision Making](gen-dfl_decision-focused_generative_learning_for_robust_decision_making.md)**
 
 :   Gen-DFL 把传统决策聚焦学习（DFL）里的"单点预测"换成一个条件生成模型，让模型直接学出优化参数的完整条件分布并从尾部高风险区域采样，再用 CVaR 目标做端到端训练，从而在高维、风险敏感的决策问题上显著降低决策后悔（regret）。
-
-**[Generalizable Heuristic Generation Through LLMs with Meta-Optimization](generalizable_heuristic_generation_through_llms_with_meta-optimization.md)**
-
-:   MoH 把 LLM 生成启发式的层级从"用固定进化算法演化启发式"上抬一层，让 LLM 在外层迭代地"造优化器"——通过自调用产生一群多样的启发式优化器，再用多任务效用挑出最优的当作下一轮的元优化器，从而摆脱手工预设进化框架的约束、显著提升跨规模泛化能力。
-
-**[Generalization Below the Edge of Stability: The Role of Data Geometry](generalization_below_the_edge_of_stability_the_role_of_data_geometry.md)**
-
-:   提出"数据可碎性"（data shatterability）原理统一解释数据几何如何控制梯度下降在稳定性边缘（EoS）附近的隐式正则化强度：对 Beta(α) 径向分布族推导出依赖 α 的泛化上下界谱，对低维子空间混合分布证明泛化率适应内在维度 $m$ 而非环境维度 $d$。
 
 **[Generative Bayesian Optimization: Generative Models as Acquisition Functions](generative_bayesian_optimization_generative_models_as_acquisition_functions.md)**
 
@@ -487,6 +619,10 @@ item_total: 220
 
 :   本文把数学物理里的 **resurgence（再现/复活）理论**搬进神经网络优化：先算参数空间配分函数 $Z(g)=\int e^{-L(\theta)/g}\,d\theta$ 的发散渐近级数，再用 Borel 变换把级数的奇点一一对应到损失函数所有临界点的取值，从而为局部梯度优化器提供"目标损失值"这一**全局信息**，包成可即插的学习率调度器 SURGE。
 
+**[Gradient Descent with Large Step Sizes: Chaos and Fractal Convergence Region](gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region.md)**
+
+:   本文在矩阵分解问题上严格证明：当梯度下降使用接近临界的大步长时，参数空间会出现分形收敛边界与混沌动力学——最终收敛到哪个极小值（甚至是否收敛）对初始化极度敏感，常被假设的"平坦/最小范数/平衡"等隐式偏置统统失效。
+
 **[Gradient-Based Diversity Optimization with Differentiable Top-$k$ Objective](gradient-based_diversity_optimization_with_differentiable_top-k_objective.md)**
 
 :   把"top-$k$ 集合的多样性"这个本来不可导的目标，用可微排序（soft-rank）松弛成可以直接塞进梯度训练的损失，再用 MGDA 自适应地平衡"相关性 vs 多样性"两个对立梯度，从而无需改模型结构、无需后处理就能在训练里同时优化两者；在五个推荐数据集上以几乎不掉精度的代价显著提升多样性。
@@ -494,14 +630,6 @@ item_total: 220
 **[Gradient-Normalized Smoothness for Optimization with Approximate Hessians](gradient-normalized_smoothness_for_optimization_with_approximate_hessians.md)**
 
 :   本文提出"梯度归一化光滑性"(Gradient-Normalized Smoothness)这一与具体问题类无关的局部刻画，让带梯度正则化、使用近似 Hessian 的牛顿型方法自动适配到正确的光滑性类，从而在凸/非凸目标上恢复精确牛顿法的最优全局收敛率。
-
-**[Gradient-Sign Masking for Task Vector Transport Across Pre-Trained Models](gradient-sign_masking_for_task_vector_transport_across_pre-trained_models.md)**
-
-:   提出 GradFix 方法，利用目标预训练模型上极少量样本计算的梯度符号构建二值掩码，逐坐标过滤源模型的任务向量，仅保留与目标损失景观下降方向一致的分量，在无需任何微调的情况下实现跨预训练模型的任务知识迁移，理论上提供严格的一阶下降保证，在视觉与语言基准上均大幅超越朴素迁移和少样本微调。
-
-**[Gradient Descent with Large Step Sizes: Chaos and Fractal Convergence Region](gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region.md)**
-
-:   本文在矩阵分解问题上严格证明：当梯度下降使用接近临界的大步长时，参数空间会出现分形收敛边界与混沌动力学——最终收敛到哪个极小值（甚至是否收敛）对初始化极度敏感，常被假设的"平坦/最小范数/平衡"等隐式偏置统统失效。
 
 **[Harmonized Cone for Feasible and Non-conflict Directions in Training Physics-Informed Neural Networks](harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf.md)**
 
@@ -519,6 +647,10 @@ item_total: 220
 
 :   本文为 Kronecker 压缩感知（KCS）提出"分层观测"视角，指出 Kronecker 积测量矩阵的每个因子矩阵实际在不同层级上探测信号稀疏，由此设计出一个把高维恢复拆成逐层 MMV 子问题的多阶段恢复框架（MSR），能统一处理标准/分层/Kronecker 支撑三种稀疏模型，并给出统一的 $(s,N)$-RIP 理论保证；在精度持平 SOTA 的同时把运行时间降低一到三个数量级。
 
+**[High Probability Bounds for Non-Convex Stochastic Optimization with Momentum](high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum.md)**
+
+:   本文为带动量的随机梯度下降（SGDM）在非凸设定下补齐了**高概率**的收敛界与泛化界：通过把噪声放宽到 sub-Weibull 重尾、并逐级叠加 PL 与 Bernstein 结构假设，得到一条从 $\tilde O(1/\sqrt T)$、$\tilde O(1/T)$ 到维度无关 $\tilde O(1/n^2)$ 的完整界层级，其中 SGDM 的泛化界属业界首次。
+
 **[High-dimensional limit theorems for SGD: Momentum and Adaptive Step-sizes](high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes.md)**
 
 :   本文把 Ben Arous 等人的"有效动力学"高维标度极限框架推广到带 Polyak 动量的 SGD（SGD-M）和带标量预条件的自适应步长 SGD，证明 SGD-M 在临界步长下会放大高维涨落、与在线 SGD 仅差一个时间重标定，而一个把梯度归一化为单位范数的简单预条件（SGD-U）反而能拓宽可收敛步长范围、把不动点推得更靠近总体最优。
@@ -530,14 +662,6 @@ item_total: 220
 **[High-Probability Bounds for the Last Iterate of Clipped SGD](high-probability_bounds_for_the_last_iterate_of_clipped_sgd.md)**
 
 :   本文首次证明了 Clipped-SGD 在凸光滑目标、重尾噪声（仅有限 $\alpha$ 阶矩，$\alpha\in(1,2]$）下**末次迭代**（last iterate）的高概率收敛速率，并给出一套把"高概率界"转换成"期望界"的通用技术。
-
-**[High Probability Bounds for Non-Convex Stochastic Optimization with Momentum](high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum.md)**
-
-:   本文为带动量的随机梯度下降（SGDM）在非凸设定下补齐了**高概率**的收敛界与泛化界：通过把噪声放宽到 sub-Weibull 重尾、并逐级叠加 PL 与 Bernstein 结构假设，得到一条从 $\tilde O(1/\sqrt T)$、$\tilde O(1/T)$ 到维度无关 $\tilde O(1/n^2)$ 的完整界层级，其中 SGDM 的泛化界属业界首次。
-
-**[Hinge Regression Tree: A Newton Method for Oblique Regression Tree Splitting](hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting.md)**
-
-:   把斜回归树每个节点的劈分重写成"两个线性预测器取 max/min 包络"的非线性最小二乘问题，并证明交替拟合恰好等价于固定划分下的**阻尼牛顿（高斯-牛顿）法**，从而用带回溯线搜索的迭代更新得到既快又稳、还带 $O(\delta^2)$ 通用逼近率的紧凑斜回归树。
 
 **[HOTA: Hamiltonian Framework for Optimal Transport Advection](hota_hamiltonian_framework_for_optimal_transport_advection.md)**
 
@@ -554,14 +678,6 @@ item_total: 220
 **[Hyperbolic Aware Minimization: Implicit Bias for Sparsity](hyperbolic_aware_minimization_implicit_bias_for_sparsity.md)**
 
 :   HAM 用一个轻量的"双曲镜像步"和普通优化器步交替执行，在不增加任何参数/显存的前提下复现了 `m⊙w` 逐点过参数化带来的稀疏隐式偏置，同时修好了它在原点附近"逆度量塌缩、参数卡死无法翻符号"的老毛病，让稠密训练和稀疏训练都涨点。
-
-**[Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport](hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor.md)**
-
-:   这篇论文提出 Hyperparameter Trajectory Inference (HTI)：把连续超参数看成“时间”，用条件 Lagrangian 最优传输学习神经网络输出分布随超参数变化的轨迹，从而在不重新训练原模型的情况下近似得到未观测超参数设置下的输出。
-
-**[Implicit Bias of Per-sample Adam on Separable Data: Departure from the Full-batch Regime](implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch.md)**
-
-:   首次证明mini-batch Adam的隐式偏差与full-batch不同：构造数据集使单样本Adam收敛到 $\ell_2$ 最大间隔分类器（而full-batch Adam收敛到 $\ell_\infty$），并通过AdamProxy刻画一般数据集上的数据自适应Mahalanobis范数间隔最大化行为。
 
 **[Implicit Regularization of SGD Reduces Shortcut Learning](implicit_regularization_of_sgd_reduces_shortcut_learning.md)**
 
@@ -587,10 +703,6 @@ item_total: 220
 
 :   TAMO 把多目标黑盒优化从“每个新任务重新拟合 surrogate + 优化 acquisition”的 MOBO 流程，改成一个离线训练好的维度无关 Transformer policy，在测试时只靠历史观测和候选池做一次前向传播就给出下一次查询，并在多个合成与真实任务上保持接近或更好的 Pareto 质量，同时把提案时间降低约 $50\times$ 到 $1000\times$。
 
-**[Incentives in Federated Learning with Heterogeneous Agents](incentives_in_federated_learning_with_heterogeneous_agents.md)**
-
-:   从博弈论视角分析异构联邦学习中的激励问题，证明在异构数据分布和 PAC 准确率目标下纯策略纳什均衡的存在性，并提出基于线性规划的近似算法来确定最优贡献量。
-
 **[Incorporating Expert Priors into Bayesian Optimization via Dynamic Mean Decay](incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay.md)**
 
 :   把专家先验（关于最优点位置的分布 $\pi(x)$）直接塞进高斯过程的**均值函数**里，再用一个随迭代衰减的权重让它早期发力、后期淡出，从而得到一个与任意采集函数兼容、几乎零额外开销、且对坏先验鲁棒的 prior-informed 贝叶斯优化框架 DynMeanBO。
@@ -607,10 +719,6 @@ item_total: 220
 
 :   当流形只能通过数据样本隐式给出时，本文用扩散模型学到的 score 函数及其 Jacobian 来近似流形上的「最近点投影」和「切空间投影」，从而把经典黎曼优化搬到了只有数据、没有显式几何的场景，并给出两个推理期算法（DLF / DRGD）与非渐近收敛保证。
 
-**[LCA: Local Classifier Alignment for Continual Learning](lca_local_classifier_alignment_for_continual_learning.md)**
-
-:   提出 Local Classifier Alignment (LCA) 损失函数，通过在类原型高斯分布的局部区域内同时最小化分类损失和损失灵敏度，解决持续学习中 backbone 增量合并后分类器不匹配的问题，配合增量 PEFT 合并策略 (IM)，在 7 个基准数据集上达到整体 85.6% 的平均精度，大幅超越 SOTA。
-
 **[LDT: Layer-Decomposition Training Makes Networks More Generalizable](ldt_layer-decomposition_training_makes_networks_more_generalizable.md)**
 
 :   LDT 把网络层按梯度方差细分为稳定层和不稳定层，再用双分支交叉冻结与动态 EMA 更新切断不稳定层对稳定层的梯度扰动，从而在超分、分类、语义分割和 NLP 域泛化任务上提升跨域泛化能力。
@@ -622,14 +730,6 @@ item_total: 220
 **[Learning of Population Dynamics: Inverse Optimization Meets JKO Scheme](learning_of_population_dynamics_inverse_optimization_meets_jko_scheme.md)**
 
 :   本文提出 iJKOnet，把"从离散时刻的种群快照反推能量泛函"这件事重写成一个**逆优化（inverse optimization）问题**——通过最大化 JKO 步的最优值与真实测度处取值之间的间隙，得到一个 min-max 目标，用常规对抗式端到端训练即可学到驱动 Wasserstein 梯度流的能量泛函，无需输入凸神经网络、也无需预先计算最优传输耦合。
-
-**[Learning to Recall with Transformers Beyond Orthogonal Embeddings](learning_to_recall_with_transformers_beyond_orthogonal_embeddings.md)**
-
-:   在随机（非正交）嵌入条件下分析单层 Transformer 在 token 检索任务上经验梯度下降的"早期阶段"，推导出模型存储容量的显式公式，揭示了样本量 N、嵌入维度 d 和序列长度 L 之间的乘法依赖关系，并证明这一缩放关系是信息论下界固有的。
-
-**[Learning to Solve Orienteering Problem with Time Windows and Variable Profits](learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits.md)**
-
-:   提出DeCoST——一种学习式两阶段框架，将OPTWVP中耦合的离散路线决策和连续服务时间分配解耦：第一阶段并行解码器联合生成路径+初始服务时间，第二阶段LP精确优化服务时间(全局最优)，通过pTAR反馈实现跨阶段协调。在50-500节点OPTWVP上优化间隙仅0.83%-3.31%，推理速度比元启发式快最高45倍。
 
 **[LEGACY: A Lightweight Dynamic Gradient Compression Strategy for Distributed Deep Learning](legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_.md)**
 
@@ -651,10 +751,6 @@ item_total: 220
 
 :   把 LoRA 的低秩更新当作"固定秩流形上的一个点"来直接优化，从而把 Muon 优化器搬上黎曼流形（称为 Riemannion），从根上消除 LoRA 因子分解带来的参数化歧义，并配套一套梯度对齐初始化和单次反传实现，在 LLM 与扩散模型微调上同时提升收敛速度和最终精度。
 
-**[Markovian Transformers for Informative Language Modeling](markovian_transformers_for_informative_language_modeling.md)**
-
-:   提出马尔可夫语言模型(MLM)框架，通过**结构约束**（答案预测时移除原始问题，仅从CoT推导）强制CoT成为因果必要的推理瓶颈——类似自编码器的窄潜层，配合GRPO风格策略梯度训练，在GSM8K上从19.6%提升到57.1%，且学到的CoT可跨模型架构（Llama→Mistral/Phi/GPT-2）迁移，证明CoT编码了自然语言推理而非隐写术。
-
 **[MASAM: Multimodal Adaptive Sharpness-Aware Minimization for Heterogeneous Data Fusion](masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu.md)**
 
 :   把单模态里用来找平坦极小值的 SAM 改造成「模态自适应」版本：用一个自适应扰动分数挑出当前最强势的模态、只对它施加沿融合梯度方向的解耦扰动，从而在异构融合中同时缓解模态不平衡、把每个模态的编码器都拽进平坦区。
@@ -666,18 +762,6 @@ item_total: 220
 **[MILPnet: A Multi-Scale Architecture with Geometric Feature Sequence Representations for Advancing MILP Problems](milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio.md)**
 
 :   把 MILP 实例从「二部图」改写成「几何特征序列」，再用多尺度混合注意力建模，从根上绕开 GNN 受 Weisfeiler-Lehman 测试限制而无法区分 Foldable MILP 的表达力瓶颈，并给出可行性/最优解/最优值映射的逼近理论保证。
-
-**[Minor First, Major Last: A Depth-Induced Implicit Bias of Sharpness-Aware Minimization](minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza.md)**
-
-:   深入分析了 SAM 在线性对角网络上训练时的隐式偏差，揭示深度从 $L=1$ 到 $L=2$ 引发的质变：$\ell_\infty$-SAM 的极限方向对初始化高度敏感，$\ell_2$-SAM 则展现出"先弱后强"的**序列特征放大**（sequential feature amplification）现象，指出仅关注 $t\to\infty$ 极限的分析不足以揭示 SAM 的完整动态行为。
-
-**[MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates](mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates.md)**
-
-:   提出 MT-DAO，一种多时间尺度分布式自适应优化器，通过引入慢动量（高 $\beta$）来解决低频通信训练中标准动量衰减过快导致的时间尺度失配问题，首次提供了收敛保证，在语言模型预训练中消除了与全同步 DDP 的性能差距，同时减少 6-27% 的端到端训练时间。
-
-**[$\mu$LO: Compute-Efficient Meta-Generalization of Learned Optimizers](mulo_compute-efficient_meta-generalization_of_learned_optimizers.md)**
-
-:   本文为两种 SOTA 学习优化器（small_fc_lopt 与 VeLO）推导了最大更新参数化（$\mu$P），并配上一套低成本的"多宽度单任务"元训练配方，使得只在小 MLP 上元训练的优化器，能在零额外算力开销下泛化到远超训练规模的更宽、更深、训练更久的未见任务。
 
 **[Multi-Action Self-Improvement for Neural Combinatorial Optimization](multi-action_self-improvement_for_neural_combinatorial_optimization.md)**
 
@@ -711,10 +795,6 @@ item_total: 220
 
 :   用**单个**偏好条件化的注意力网络 + 分解式 PPO，一次训练就能为多目标柔性作业车间调度（MOFJSP）生成覆盖各种 trade-off 的整条 Pareto 前沿，效果和速度都远超进化算法。
 
-**[Neural Networks Learn Generic Multi-Index Models Near Information-Theoretic Limit](neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi.md)**
-
-:   证明在通用非退化假设下，标准两层神经网络通过分层梯度下降可以用 $\tilde{O}(d)$ 样本和 $\tilde{O}(d^2)$ 时间学习通用高斯 Multi-Index 模型 $f(\bm{x})=g(\bm{U}\bm{x})$，样本和时间复杂度都达到信息论最优，首次证明神经网络可以高效学习层次化函数。
-
 **[Neural Optimal Transport Meets Multivariate Conformal Prediction](neural_optimal_transport_meets_multivariate_conformal_prediction.md)**
 
 :   用**神经最优传输**学一个连续、循环单调的「向量分位数函数」（把参考分布搬运到条件分布），再把它诱导出的**多元秩**当作共形分数，构造出既有有限样本覆盖保证、又能自适应条件分布几何形状的多元预测区域。
@@ -739,18 +819,6 @@ item_total: 220
 
 :   NExCO 把「自适应扩展」从外挂在全局预测器上的包装器，重写成 CO 专用掩码扩散模型自身的内在解码机制：扩散的每一个中间态都是合法的部分解，模型通过逐步「解掩」高置信度变量并做可行性投影来构造完整解，在 TSP/MIS/CVRP 上同时拿到约 50% 的质量提升和最高 4× 的推理加速。
 
-**[Non-Asymptotic Analysis of Efficiency in Conformalized Regression](non-asymptotic_analysis_of_efficiency_in_conformalized_regression.md)**
-
-:   首次建立保形分位数回归（CQR）和保形中位数回归（CMR）在 SGD 训练下的非渐近效率界，明确刻画了预测集长度偏差与训练样本量 $n$、校准样本量 $m$ 和误覆盖率 $\alpha$ 的联合依赖关系。
-
-**[Non-Convex Federated Optimization under Cost-Aware Client Selection](non-convex_federated_optimization_under_cost-aware_client_selection.md)**
-
-:   为联邦优化提出一个把「不同客户端选择策略对应不同通信成本」显式建模的代价感知框架，并基于不精确复合梯度法 (I-CGM) 配上新的 RG-SAGA 梯度估计器，得到在该模型下非凸优化通信与本地计算复杂度均最优的方法。
-
-**[NRGPT: An Energy-based Alternative for GPT](nrgpt_an_energy-based_alternative_for_gpt.md)**
-
-:   提出NRGPT（eNeRgy-GPT），对标准GPT进行最小修改使其成为能量基模型：设计注意力能量和前馈能量函数，使每层前向传播等价于token在能量landscape上的梯度下降步，证明了渐近能量下降和稳定收敛性质，在ListOps/Shakespeare/OpenWebText上验证了与标准GPT可比的性能。
-
 **[On the Convergence Behavior of Preconditioned Gradient Descent Toward the Rich Learning Regime](on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l.md)**
 
 :   本文从神经正切核（NTK）的特征值动力学出发，用理论与实验说明 Gauss-Newton / Levenberg-Marquardt 这类预条件梯度下降（PGD）能把谱偏置导致的"各频率模式收敛速度悬殊"拉平成均匀收敛，从而大幅压缩 grokking 的延迟泛化窗口；但 PGD 会粘在惰性（lazy）NTK 子空间里、最终泛化偏弱，需要在惰性阶段耗尽后切回一阶方法（如 Adam）才能恢复泛化。
@@ -759,33 +827,13 @@ item_total: 220
 
 :   本文证明：当梯度下降（GD）收敛到一个局部强凸极小点时，它的轨迹并不是朝任意方向逼近，而是要么**对齐到一个固定方向**（小学习率），要么**沿一条直线来回振荡收敛**（大学习率），分界线恰好是 $\eta = 2/(\lambda_1+\lambda_n)$；这个离散版"梯度猜想"还顺带为 Edge of Stability 里 sharpness 的振荡现象给出了一个解释。
 
-**[On the Surprising Effectiveness of a Single Global Merging in Decentralized Learning](on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear.md)**
-
-:   在通信极度受限、数据高度异质的去中心化训练里，作者发现训练末期来一次「全局合并」（把所有节点模型平均一下）就能把全局测试性能拉到接近联邦学习的水平，并首次从理论上证明：去中心化 SGD 的全局合并模型可以达到并行 SGD 的收敛速率——关键在于把过去被当成「有害噪声」的节点间差异，重新解读为匹配该速率所必需的「建设性成分」。
-
 **[Online Black-Box Prompt Optimization with Regret Guarantees under Noisy Feedback](online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback.md)**
 
 :   本文提出 AOZPT，首个把黑盒提示优化放进**在线学习 + 含噪反馈**场景的零阶方法：用一个自适应不确定性尺度调整机制压住「生成模型输出噪声 + 零阶梯度高方差」这两类不确定性，并在非凸设定下证明可达到**亚线性 regret**，在文本和图像生成任务上比离线/在线基线更稳更好。
 
-**[Optimizer Choice Matters for the Emergence of Neural Collapse](optimizer_choice_matters_for_the_emergence_of_neural_collapse.md)**
-
-:   通过 3,900+ 次训练实验和理论分析，揭示了优化器选择（特别是权重衰减的耦合方式）对 Neural Collapse 现象涌现起关键决定性作用——AdamW（解耦权重衰减）无法产生 Neural Collapse，而 SGD 和 Adam（耦合权重衰减）可以。
-
-**[Personalized Collaborative Learning with Affinity-Based Variance Reduction](personalized_collaborative_learning_with_affinity-based_variance_reduction.md)**
-
-:   提出个性化协作学习框架 AffPCL，通过偏差校正和重要性校正机制，让异质智能体在无需先验知识的情况下协作学习个性化解，实现 $O(t^{-1} \cdot \max\{n^{-1}, \delta\})$ 的自适应收敛率——智能体相似时获得线性加速，差异大时不差于独立学习。
-
-**[Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers](pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay.md)**
-
-:   提出 Πnet 架构，通过在神经网络输出层附加基于 Douglas-Rachford 算子分裂的正交投影层来保证凸约束的严格满足，并利用隐函数定理进行高效反向传播，在训练时间、求解质量和超参数鲁棒性上大幅超越现有方法。
-
 **[Predictive Differential Training Guided by Training Dynamics](predictive_differential_training_guided_by_training_dynamics.md)**
 
 :   把 DNN 的训练过程当成一个高维权重空间上的非线性动力系统，用 Koopman/DMD 直接预测几个 epoch 之后的权重来跳过 SGD 迭代，并通过一套"动态一致性分析"掩码只采纳那些局部动态与全局动态一致的高保真预测权重，从而作为即插即用插件给各种优化器（SGD/Adam/LAMB 等）提速 10–40%、且不掉精度。
-
-**[Provable and Practical In-Context Policy Optimization for Self-Improvement](provable_and_practical_in-context_policy_optimization_for_self-improvement.md)**
-
-:   提出 In-Context Policy Optimization (ICPO) 框架，理论证明单层线性自注意力 Transformer 经充分预训练后可在上下文中模拟策略优化算法，并设计实用的 ME-ICPO 算法通过最小熵选择和自评估奖励实现测试时多轮自反思，在数学推理任务上取得显著提升（AIME 2024 上 Qwen2.5-Math-7B 从 11% 提升到 30%）。
 
 **[Provably Accelerated Imaging with Restarted Inertia and Score-based Image Priors](provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors.md)**
 
@@ -795,17 +843,9 @@ item_total: 220
 
 :   这篇论文证明：在经典联邦学习（中心化分布式优化）里，一旦把"服务器→worker"方向的通信代价 $\tau_s$ 算进来，再用无偏稀疏化压缩器也无法让"通信项 $\tau_s d L\Delta/\varepsilon$"和"方差项 $h\sigma^2 L\Delta/\varepsilon^2$"同时随 worker 数 $n$ 改善——即便在所有 worker 共享同一函数的同质（i.i.d.）设定下，二者的可改善幅度也最多只有 $n$ 的多项式对数 $\mathrm{poly}\log n$ 倍；为此作者造了一个全新的链式 worst-case 函数并发展了把下界归约成"随机和集中不等式"的证明框架。
 
-**[Rapid Training of Hamiltonian Graph Networks using Random Features](rapid_training_of_hamiltonian_graph_networks_using_random_features.md)**
-
-:   本文提出 RF-HGN，通过随机特征采样（ELM/SWIM）构建 dense 层参数并求解线性最小二乘问题来训练哈密顿图网络，完全绕过梯度下降迭代优化，在 N 体物理系统上实现 150-600 倍加速，同时保持可比精度和强零样本泛化能力。
-
 **[Reducing Contextual Stochastic Bilevel Optimization via Structured Function Approximation](reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr.md)**
 
 :   本文用一组表达力足够的基函数把上下文相关的下层解 $y^\star(x,\xi)$ 参数化成 $W(x)\Phi(\xi)$，从而把难解的上下文随机双层优化（CSBO）化归为一个标准随机双层优化（SBO）问题，既摆脱了对条件采样 oracle 的依赖，又把 CSBO 的样本复杂度从 $\tilde O(\epsilon^{-4})$ 一举改进到与 SBO 持平的近最优 $\tilde O(\epsilon^{-3})$。
-
-**[Rethinking Consistent Multi-Label Classification Under Inexact Supervision](rethinking_consistent_multi-label_classification_under_inexact_supervision.md)**
-
-:   提出 COMES 框架，通过一阶（Hamming loss）和二阶（Ranking loss）策略，为不精确监督下的多标签分类提供一致性风险估计器，无需估计标签生成过程或均匀分布假设。
 
 **[Riemannian Federated Learning via Averaging Gradient Streams](riemannian_federated_learning_via_averaging_gradient_streams.md)**
 
@@ -823,10 +863,6 @@ item_total: 220
 
 :   Ringleader ASGD 用“梯度表 + 分轮缓冲 + 每轮每个 worker 恰好更新一次”的异步机制，在非凸随机优化和任意数据异质场景下避免快设备主导训练，并在固定计算时间模型中达到并行一阶随机方法的最优时间复杂度。
 
-**[Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures](saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi.md)**
-
-:   提出统一的理论框架，通过 saddle-to-saddle 学习动力学解释多种神经网络架构（全连接、卷积、注意力）中普遍存在的 simplicity bias——即梯度下降倾向于先学习简单解再逐步学习复杂解的现象。
-
 **[Scalable and Adaptive Trust-Region Learning via Projection Convex Hull](scalable_and_adaptive_trust-region_learning_via_projection_convex_hull.md)**
 
 :   这篇论文提出 Projection Convex Hull（PCH），把难解的凸包信赖域学习 MINLP 转成带权重投影的可微代理优化，迭代学习少量支撑超平面，从而在高维数据中得到既紧、又可解释、还能直接嵌入下游优化模型的多面体信赖域。
@@ -835,17 +871,9 @@ item_total: 220
 
 :   本文把带非负约束的低秩 K-means SDP 松弛重写成一个**乘积流形上的无约束光滑优化**问题，用立方正则化的黎曼牛顿法求解，并通过流形分解把每步牛顿子问题的代价降到关于样本数 $n$ 的线性级，从而在 $n\cdot\epsilon^{-3/2}\cdot\mathrm{poly}(r,d)$ 时间内收敛到二阶临界点（在良性非凸假设下即全局最优），比一阶 SOTA 方法快 2–4 倍且统计精度相当。
 
-**[Scaling Laws of SignSGD in Linear Regression: When Does It Outperform SGD?](scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd.md)**
-
-:   在幂律随机特征（Power-Law Random Features）模型下，系统分析了 SignSGD 的缩放定律，揭示了 SignSGD 相对于 SGD 的两个独特效应——漂移归一化和噪声重塑，并证明在噪声主导的情形下 SignSGD 的计算最优斜率可以超过 SGD。
-
 **[Scaling Multi-Task Bayesian Optimization with Large Language Models](scaling_multi-task_bayesian_optimization_with_large_language_models.md)**
 
 :   BOLT 把大量历史贝叶斯优化轨迹蒸馏进 LLM，让 LLM 为新任务生成高质量初始解，再交给标准单任务 BO 继续搜索，从而在数据库查询计划优化和抗菌肽设计中突破传统多任务 BO 随任务数增加而收益饱和的问题。
-
-**[SCRAPL: Scattering Transform with Random Paths for Machine Learning](scrapl_scattering_transform_with_random_paths_for_machine_learning.md)**
-
-:   针对多变量散射变换(ST)作为可微损失函数时因路径数P过多导致计算代价过高的问题，提出SCRAPL——每步仅随机采样一条路径并通过P-Adam（路径自适应动量）、P-SAGA（路径随机平均梯度）和θ-重要性采样三种方差缩减技术来稳定梯度，在无监督声音匹配任务上以接近全路径ST的精度、MSS级别的低计算成本实现了Pareto最优。
 
 **[Seesaw: Accelerating Training by Balancing Learning Rate and Batch Size Scheduling](seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin.md)**
 
@@ -866,10 +894,6 @@ item_total: 220
 **[Single-Loop Byzantine-Resilient Federated Bilevel Optimization](single-loop_byzantine-resilient_federated_bilevel_optimization.md)**
 
 :   这篇论文研究有拜占庭客户端时的联邦双层优化，先给出由上下层异质性共同决定的渐近误差下界，再提出单循环算法 BR-FedBi 及 Momentum/PAGE 变体，用辅助变量估计超梯度并结合鲁棒聚合，在理论上达到最优拜占庭鲁棒性或最优样本复杂度，实验上明显优于需要子循环的 BILANTINE。
-
-**[Sobolev Gradient Ascent for Optimal Transport: Barycenter Optimization and Convergence Analysis](sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver.md)**
-
-:   这篇论文把精确 Wasserstein barycenter 写成一个无约束的凹对偶问题，并在 $\dot H^1$ Sobolev 几何中直接做梯度上升，从而省掉昂贵的 $c$-concavity 投影，同时给出与经典非光滑凸优化同阶的全局 $O(T^{-1/2})$ 收敛保证。
 
 **[Solving the 2-norm k-hyperplane clustering problem via multi-norm formulations](solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations.md)**
 
@@ -894,10 +918,6 @@ item_total: 220
 **[Taming Curvature: Architecture Warm-up for Stable Transformer Training](taming_curvature_architecture_warm-up_for_stable_transformer_training.md)**
 
 :   本文先用「热启动幂迭代」把十亿参数 Transformer 的（预条件）Hessian 最大特征值在线追踪成本压到每步 <5 次 HVP，借此确认训练 loss 尖峰确实伴随曲率飙升、且曲率随深度增长，进而提出「架构预热」——训练早期把多数层冻结为恒等、随学习率衰减再逐步解冻——在不拖慢收敛的前提下显著压制大模型训练的发散与尖峰。
-
-**[The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm](the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_.md)**
-
-:   Polar Express 把 Muon 中的极分解近似从启发式 Newton-Schulz 系数搜索，改成每轮求解最坏误差最优的奇多项式组合，在保持纯矩阵乘法和 bfloat16 友好的前提下，让 GPT-2 训练中的 Muon 更新方向更快、更稳地逼近有效的极因子。
 
 **[The Potential of Second-Order Optimization for LLMs: A Study with Full Gauss-Newton](the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt.md)**
 
@@ -943,10 +963,6 @@ item_total: 220
 
 :   本文为层次联邦学习（HFL）的四种两层拓扑（Star-Star / Star-Ring / Ring-Star / Ring-Ring）建立了**首个统一的非凸收敛框架**，用同一套假设和"有效学习率"把它们的收敛界放进同一张表里直接比较，进而推导出三条可落地的拓扑选择原则，并在 CIFAR-10/CINIC-10/Fashion-MNIST/SST-2 上验证。
 
-**[Unifying Formal Explanations: A Complexity-Theoretic Perspective](unifying_formal_explanations_a_complexity-theoretic_perspective.md)**
-
-:   提出统一框架将充分理由和对比理由（局部/全局、概率/非概率）归结为对统一概率值函数的最小化问题，揭示全局值函数具有单调性、子模性/超模性等组合优化关键性质，从而证明全局解释在多项式时间内可计算——即使对应的局部解释是 NP-hard 的。
-
 **[Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery](unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti.md)**
 
 :   LGBO 把 LLM 对“哪里更值得试”的语义偏好持续转成 GP 代理模型的可控均值偏移，让 Bayesian optimization 在科学发现任务中既能借用领域知识加速冷启动，又不把最终选点权交给可能不稳定的 LLM。
@@ -962,7 +978,3 @@ item_total: 220
 **[Weight Decay May Matter More Than µP for Learning Rate Transfer in Practice](weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice.md)**
 
 :   这篇论文用一个"相对更新"统一框架重新审视大模型训练里的学习率迁移，发现 µP 赖以成立的对齐假设在实际训练中很快失效，真正在大部分训练时间里稳住跨宽度特征学习、让学习率得以迁移的其实是**独立形式的 weight decay**；而 µP 的学习率缩放实质只起到了一个"隐式学习率 warmup"的作用，可以用更强的显式 warmup 大体替代。
-
-**[WSM: Decay-free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training](wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin.md)**
-
-:   WSM 把"学习率衰减"和"checkpoint 加权平均"从理论上画了等号——只要恒定学习率训练，再把最近若干个 checkpoint 按推导出的权重合并，就能模拟出余弦/线性/1-sqrt 等任意衰减曲线，从而彻底去掉训练中的 decay 阶段，并在 MATH/HumanEval/MMLU-Pro 等基准上稳定超过主流的 WSD 方案。

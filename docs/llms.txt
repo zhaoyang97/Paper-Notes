@@ -1,0 +1,61 @@
+# AI Paper Notes（中文站）
+
+> 收录 26,003 篇 AI 顶会论文结构化中文解读，覆盖 16 场顶会、48 个研究方向。每篇笔记包含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
+
+全站按「会议 -> 研究领域」两级组织，并提供按荣誉、引用与年份综合排序的跨会议 Top 100 专题页。如果你是 Coding / Research Agent，建议优先使用下方的本地 MCP 服务检索语料。
+
+## 核心入口
+
+- [首页](https://papernotes.org/): 全站会议卡片与领域导航
+- [站内搜索](https://papernotes.org/search/): 按论文标题、关键词与会议检索
+- [跨会议 Top 100 专题](https://papernotes.org/topics/): 按研究方向汇总高影响顶会论文
+- [AI 术语表](https://papernotes.org/glossary/): 常见模型、算法与指标概念解释
+- [关于本站](https://papernotes.org/about/): 站点定位与维护说明
+
+## 会议目录
+
+- [ICLR2027](https://papernotes.org/ICLR2027/): 665 篇论文笔记，覆盖 43 个领域
+- [AAAI2027](https://papernotes.org/AAAI2027/): 271 篇论文笔记，覆盖 43 个领域
+- [NeurIPS2026](https://papernotes.org/NeurIPS2026/): 945 篇论文笔记，覆盖 46 个领域
+- [EMNLP2026](https://papernotes.org/EMNLP2026/): 255 篇论文笔记，覆盖 23 个领域
+- [ECCV2026](https://papernotes.org/ECCV2026/): 420 篇论文笔记，覆盖 34 个领域
+- [CVPR2026](https://papernotes.org/CVPR2026/): 4,062 篇论文笔记，覆盖 42 个领域
+- [ICLR2026](https://papernotes.org/ICLR2026/): 5,307 篇论文笔记，覆盖 48 个领域
+- [ACL2026](https://papernotes.org/ACL2026/): 1,409 篇论文笔记，覆盖 32 个领域
+- [ICML2026](https://papernotes.org/ICML2026/): 1,843 篇论文笔记，覆盖 47 个领域
+- [AAAI2026](https://papernotes.org/AAAI2026/): 1,380 篇论文笔记，覆盖 48 个领域
+- [NeurIPS2025](https://papernotes.org/NeurIPS2025/): 2,529 篇论文笔记，覆盖 48 个领域
+- [ICCV2025](https://papernotes.org/ICCV2025/): 1,315 篇论文笔记，覆盖 44 个领域
+- [ICML2025](https://papernotes.org/ICML2025/): 1,061 篇论文笔记，覆盖 46 个领域
+- [ACL2025](https://papernotes.org/ACL2025/): 1,855 篇论文笔记，覆盖 40 个领域
+- [CVPR2025](https://papernotes.org/CVPR2025/): 1,818 篇论文笔记，覆盖 45 个领域
+- [ECCV2024](https://papernotes.org/ECCV2024/): 868 篇论文笔记，覆盖 42 个领域
+
+## 热门 Top 100 专题
+
+- [LLM 推理](https://papernotes.org/topics/llm_reasoning/)
+- [LLM Agent](https://papernotes.org/topics/llm_agent/)
+- [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/)
+- [LLM 效率优化](https://papernotes.org/topics/llm_efficiency/)
+- [LLM 安全](https://papernotes.org/topics/llm_safety/)
+- [LLM 对齐与后训练](https://papernotes.org/topics/llm_alignment/)
+- [图像生成](https://papernotes.org/topics/image_generation/)
+- [视频生成](https://papernotes.org/topics/video_generation/)
+- [3D 重建与渲染](https://papernotes.org/topics/3d_reconstruction/)
+- [机器人与具身智能](https://papernotes.org/topics/robotics/)
+
+## Agent 与 MCP 接入
+
+- [Paper Notes MCP](https://github.com/zhaoyang97/paper-notes-mcp): 本地离线 MCP Server（提供 `search_notes` / `get_note` / `find_similar`），支持 Claude Code、Codex、Cursor、Copilot 等客户端
+- [Papers With Notes](https://github.com/zhaoyang97/papers-with-notes): 顶会录用论文清单（含 arXiv、代码与双语笔记链接）
+
+## 关联站点
+
+- [项目门户](https://home.papernotes.org/): 全站总导航与更新日志
+- [English Edition](https://en.papernotes.org/): 英文版论文笔记站
+- [Awesome AI Papers](https://awesome.papernotes.org/): 130+ 篇经典 AI 论文深度解读
+
+## Optional
+
+- [精选 Sitemap](https://papernotes.org/sitemap-focus.xml): 索引页与重点论文列表
+- [全量 Sitemap](https://papernotes.org/sitemap.xml): 全站完整 URL 列表

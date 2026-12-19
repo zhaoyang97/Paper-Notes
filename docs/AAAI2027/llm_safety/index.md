@@ -1,8 +1,8 @@
 ---
 title: >-
-  AAAI2027 安全论文汇总 · 13篇论文解读
+  AAAI2027 安全论文汇总 · 14篇论文解读
 description: >-
-  13篇AAAI2027的安全方向论文解读，涵盖对抗鲁棒、LLM、水印/隐写等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  14篇AAAI2027的安全方向论文解读，涵盖对抗鲁棒、LLM、水印/隐写、多模态等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "AAAI2027"
   - "安全"
@@ -11,6 +11,7 @@ tags:
   - "对抗鲁棒"
   - "LLM"
   - "水印/隐写"
+  - "多模态"
 item_list:
   - u: "badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/"
     t: "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack"
@@ -18,6 +19,8 @@ item_list:
     t: "CASIAL: Geometric Distortion Robust Image Watermarking"
   - u: "detection_is_not_protection_what_public_audits_certify_after_llm_reranking/"
     t: "Detection Is Not Protection: What Public Audits Certify After LLM Reranking"
+  - u: "dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/"
+    t: "DNMPL: Dual-Negative Multimodal Prompt Learning for Few-Shot Out-of-Distribution Detection"
   - u: "does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/"
     t: "Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison"
   - u: "legato_good_identity_unlearning_is_continuous/"
@@ -38,17 +41,17 @@ item_list:
     t: "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models"
   - u: "when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/"
     t: "When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents"
-item_total: 13
+item_total: 14
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🔒 安全
 
-**🤖 AAAI2027** · **13** 篇论文解读
+**🤖 AAAI2027** · **14** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🎞️ ECCV2026 (5)](../../ECCV2026/llm_safety/index.md) · [📷 CVPR2026 (12)](../../CVPR2026/llm_safety/index.md) · [🔬 ICLR2026 (184)](../../ICLR2026/llm_safety/index.md) · [💬 ACL2026 (115)](../../ACL2026/llm_safety/index.md) · [🤖 AAAI2026 (41)](../../AAAI2026/llm_safety/index.md) · [🧠 NeurIPS2025 (81)](../../NeurIPS2025/llm_safety/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (38)](../../ICLR2027/llm_safety/index.md) · [🧠 NeurIPS2026 (48)](../../NeurIPS2026/llm_safety/index.md) · [💬 EMNLP2026 (21)](../../EMNLP2026/llm_safety/index.md) · [🎞️ ECCV2026 (13)](../../ECCV2026/llm_safety/index.md) · [📷 CVPR2026 (166)](../../CVPR2026/llm_safety/index.md) · [🔬 ICLR2026 (329)](../../ICLR2026/llm_safety/index.md)
 
-🔥 **高频主题：** 对抗鲁棒 ×5 · LLM ×4 · 水印/隐写 ×2
+🔥 **高频主题：** 对抗鲁棒 ×5 · LLM ×4 · 水印/隐写 ×2 · 多模态 ×2
 
 **[BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack.md)**
 
@@ -62,9 +65,13 @@ item_total: 13
 
 :   本文在固定候选池上计算通过审计的记录所能证明的最低正确率，并区分公开汇总、承诺后挑战和直接目标证据各自能排除哪类不确定性。
 
+**[DNMPL: Dual-Negative Multimodal Prompt Learning for Few-Shot Out-of-Distribution Detection](dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_.md)**
+
+:   DNMPL 在冻结的 CLIP 上用互补视觉分支和混淆引导负语义联合判断图像是否分布外，在 ImageNet-1K 的近分布外基准上，相对所比较的少样本基线逐指标最优值将 FPR95 降低 4.81 个百分点、将 AUROC 提高 3.39 个百分点。
+
 **[Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison](does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis.md)**
 
-:   在授权的内部评估中，两套基准上的近似遗忘检查点仍表现出较强的集合级区分信号，
+:   在授权的内部评估中，两套基准上的近似遗忘检查点仍表现出较强的集合级区分信号，而仅保留集重训之间的负对照在 TOFU 上接近随机水平。
 
 **[LEGATO: Good Identity Unlearning Is Continuous](legato_good_identity_unlearning_is_continuous.md)**
 
@@ -88,7 +95,7 @@ item_total: 13
 
 **[Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation](tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again.md)**
 
-:   在受控的文本检索增强生成基准中，开启检索时可观察到合成标记泄露，
+:   在受控的文本检索增强生成基准中，开启检索时可观察到合成标记泄露，且受测的生成端防御并未消除语料内容的残余暴露。
 
 **[UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models](uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo.md)**
 

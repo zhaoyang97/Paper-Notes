@@ -14,18 +14,18 @@ tags:
   - "翻译"
   - "推理"
 item_list:
-  - u: "asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/"
-    t: "ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text"
-  - u: "can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/"
-    t: "Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content"
   - u: "classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/"
     t: "Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code"
+  - u: "can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/"
+    t: "Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content"
+  - u: "jutters/"
+    t: "\"Jutters\""
+  - u: "asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/"
+    t: "ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text"
   - u: "clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/"
     t: "CLAWS: Creativity Detection for LLM-Generated Solutions Using Attention Window of Sections"
   - u: "duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/"
     t: "DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code"
-  - u: "jutters/"
-    t: "\"Jutters\""
   - u: "qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/"
     t: "QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code"
   - u: "reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/"
@@ -44,17 +44,21 @@ item_total: 9
 
 🔥 **高频主题：** LLM ×4 · Agent ×2
 
-**[ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text](asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te.md)**
+**[Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code](classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar.md)**
 
-:   提出 ASCIIBench，首个公开可用的 ASCII 艺术理解与生成基准（5,315 张图像，752 类），系统评估发现视觉模态显著优于文本模态，多模态融合反而不帮忙，且 CLIP 对 ASCII 结构的表征能力存在根本性瓶颈——只有内部一致性高的类别才能被有效区分。
+:   提出让 LLM **生成域相关启发式函数的 Python 代码**（而非直接生成计划），通过 $n$ 次采样获得候选启发式池并在训练集上选优，将最优启发式注入 Python 规划器 Pyperplan 配合 GBFS 使用，在 IPC 2023 基准 8 个域上以纯 Python 实现超越了所有 C++ Fast Downward 传统启发式，且与 SOTA 学习型规划器 $h^{\mathrm{WLF}}_{\mathrm{GPR}}$ 持平，同时保证所有找到的计划 100% 正确。
 
 **[Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content](can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con.md)**
 
 :   提出双Agent（定量+定性）评估框架，从神学准确性、引用完整性和文体恰当性三个维度系统评估 GPT-4o、Ansari AI 和 Fanar 在伊斯兰内容生成任务上的忠实度，发现即使最优模型也在引用可靠性上存在显著不足。
 
-**[Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code](classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar.md)**
+**["Jutters"](jutters.md)**
 
-:   提出让 LLM **生成域相关启发式函数的 Python 代码**（而非直接生成计划），通过 $n$ 次采样获得候选启发式池并在训练集上选优，将最优启发式注入 Python 规划器 Pyperplan 配合 GBFS 使用，在 IPC 2023 基准 8 个域上以纯 Python 实现超越了所有 C++ Fast Downward 传统启发式，且与 SOTA 学习型规划器 $h^{\mathrm{WLF}}_{\mathrm{GPR}}$ 持平，同时保证所有找到的计划 100% 正确。
+:   通过荷兰传统"jutters"（海岸拾荒者）的隐喻，构建了一个融合真实海滩碎片与AI生成图像/视频的沉浸式装置艺术，引导参观者以拾荒者心态反思如何对待AI生成内容。
+
+**[ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text](asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te.md)**
+
+:   提出 ASCIIBench，首个公开可用的 ASCII 艺术理解与生成基准（5,315 张图像，752 类），系统评估发现视觉模态显著优于文本模态，多模态融合反而不帮忙，且 CLIP 对 ASCII 结构的表征能力存在根本性瓶颈——只有内部一致性高的类别才能被有效区分。
 
 **[CLAWS: Creativity Detection for LLM-Generated Solutions Using Attention Window of Sections](clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_.md)**
 
@@ -63,10 +67,6 @@ item_total: 9
 **[DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code](duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_.md)**
 
 :   提出 DuoLens，一种基于 CodeBERT + CodeBERTa 双编码器融合的 AI 生成内容检测框架，在多语言文本（8 种语言）和源代码（7 种编程语言）检测上以极低计算成本（延迟降低 8-12×，VRAM 降低 3-5×）实现 AUROC 0.97-0.99，远超 GPT-4o 等大模型。
-
-**["Jutters"](jutters.md)**
-
-:   通过荷兰传统"jutters"（海岸拾荒者）的隐喻，构建了一个融合真实海滩碎片与AI生成图像/视频的沉浸式装置艺术，引导参观者以拾荒者心态反思如何对待AI生成内容。
 
 **[QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code](qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code.md)**
 

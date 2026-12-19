@@ -13,6 +13,24 @@ tags:
   - "推理"
   - "对齐/RLHF"
 item_list:
+  - u: "hallucination_begins_where_saliency_drops/"
+    t: "Hallucination Begins Where Saliency Drops"
+  - u: "enhancing_hallucination_detection_through_noise_injection/"
+    t: "Enhancing Hallucination Detection through Noise Injection"
+  - u: "lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals/"
+    t: "LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge Signals"
+  - u: "look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/"
+    t: "Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation"
+  - u: "shield_suppressing_hallucinations_in_lvlm_encoders_via_bias_and_vulnerability_de/"
+    t: "SHIELD: Suppressing Hallucinations In LVLM Encoders via Bias and Vulnerability Defense"
+  - u: "dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/"
+    t: "Dynamic Multimodal Activation Steering for Hallucination Mitigation in Large Vision-Language Models"
+  - u: "token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/"
+    t: "Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding"
+  - u: "veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/"
+    t: "VeriTrail: Closed-Domain Hallucination Detection with Traceability"
+  - u: "copy-paste_to_mitigate_large_language_model_hallucinations/"
+    t: "Copy-Paste to Mitigate Large Language Model Hallucinations"
   - u: "after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/"
     t: "AFTER: 用自适应事实引导的激活编辑缓解 LVLM 的物体幻觉"
   - u: "barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/"
@@ -25,16 +43,10 @@ item_list:
     t: "ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations"
   - u: "cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/"
     t: "CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift"
-  - u: "copy-paste_to_mitigate_large_language_model_hallucinations/"
-    t: "Copy-Paste to Mitigate Large Language Model Hallucinations"
   - u: "critical_confabulation_can_llms_hallucinate_for_social_good/"
     t: "Critical Confabulation: Can LLMs Hallucinate for Social Good?"
-  - u: "dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/"
-    t: "Dynamic Multimodal Activation Steering for Hallucination Mitigation in Large Vision-Language Models"
   - u: "emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/"
     t: "EmotionHallucer: Evaluating Emotion Hallucinations in Multimodal Large Language Models"
-  - u: "enhancing_hallucination_detection_through_noise_injection/"
-    t: "Enhancing Hallucination Detection through Noise Injection"
   - u: "estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/"
     t: "Estimating Semantic Alphabet Size for LLM Uncertainty Quantification"
   - u: "freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/"
@@ -43,12 +55,10 @@ item_list:
     t: "GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs"
   - u: "grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/"
     t: "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation"
-  - u: "hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/"
-    t: "Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models"
-  - u: "hallucination_begins_where_saliency_drops/"
-    t: "Hallucination Begins Where Saliency Drops"
   - u: "hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/"
     t: "Hallucination Reduction with CASAL: Contrastive Activation Steering for Amortized Learning"
+  - u: "hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/"
+    t: "Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models"
   - u: "halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/"
     t: "HalluGuard: Demystifying Data-Driven and Reasoning-Driven Hallucinations in LLMs"
   - u: "harp_hallucination_detection_via_reasoning_subspace_projection/"
@@ -61,18 +71,8 @@ item_list:
     t: "Learning to Reason for Hallucination Span Detection"
   - u: "leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/"
     t: "Leveraging Pretrained Knowledge at Inference Time: LoRA-Gated Contrastive Decoding for Multilingual Factual Language Generation in Adapted LLMs"
-  - u: "look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/"
-    t: "Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation"
-  - u: "lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals/"
-    t: "LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge Signals"
   - u: "mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/"
     t: "Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models"
-  - u: "micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/"
-    t: "Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models"
-  - u: "mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/"
-    t: "Mitigating Hallucination in Vision-Language Model with Depth and Spatial-aware Key-Value Refinement"
-  - u: "ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/"
-    t: "NDAD: Negative-Direction Aware Decoding for Large Language Models via Controllable Hallucination Signal Injection"
 item_total: 40
 ---
 
@@ -84,6 +84,42 @@ item_total: 40
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (33)](../../CVPR2026/hallucination/index.md) · [💬 ACL2026 (28)](../../ACL2026/hallucination/index.md) · [🧪 ICML2026 (21)](../../ICML2026/hallucination/index.md) · [🤖 AAAI2026 (15)](../../AAAI2026/hallucination/index.md) · [🧠 NeurIPS2025 (17)](../../NeurIPS2025/hallucination/index.md) · [📹 ICCV2025 (5)](../../ICCV2025/hallucination/index.md)
 
 🔥 **高频主题：** 多模态 ×9 · LLM ×7 · 推理 ×5 · 对齐/RLHF ×2
+
+**[Hallucination Begins Where Saliency Drops](hallucination_begins_where_saliency_drops.md)**
+
+:   提出 LVLMs-Saliency 梯度感知诊断框架来量化每个输出 token 的视觉锚定强度，发现"当先前输出 token 对下一个 token 预测的显著性降低时，幻觉就会产生"的关键规律，并基于此设计了 SGRS（显著性引导的拒绝采样）+ LocoRE（局部一致性增强）双机制推理时框架，在多个 LVLM 上显著降低幻觉率。
+
+**[Enhancing Hallucination Detection through Noise Injection](enhancing_hallucination_detection_through_noise_injection.md)**
+
+:   在 LLM 中间层的 MLP 激活中注入均匀噪声来近似贝叶斯后验，捕获认知不确定性（epistemic uncertainty），与采样温度捕获的偶然不确定性（aleatoric uncertainty）互补，将 GSM8K 上的幻觉检测 AUROC 从 71.56 提升到 76.14。
+
+**[LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge Signals](lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals.md)**
+
+:   提出 Lumina 框架，通过"上下文-知识信号"检测RAG系统中的幻觉：用MMD度量**外部上下文利用**程度，用跨层token预测演化度量**内部知识利用**程度，无需超参调优即可泛化。
+
+**[Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation](look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model.md)**
+
+:   提出 AIR（Adaptive vIsual Reinforcement）框架，通过原型距离的 token 精简 + 最优传输引导的 patch 选择性增强，在推理时无训练地减少 MLLM 幻觉（LLaVA-1.5-7B CHAIR_S: 22→18.4，POPE 准确率 +5.3%），同时保持多模态通用能力。
+
+**[SHIELD: Suppressing Hallucinations In LVLM Encoders via Bias and Vulnerability Defense](shield_suppressing_hallucinations_in_lvlm_encoders_via_bias_and_vulnerability_de.md)**
+
+:   首次将LVLM对象幻觉系统性追溯到视觉编码器，识别出统计偏差（高频模式token过度强调）、固有偏差（预训练主导对象的残余表示）、脆弱性（微小扰动即导致特征失真）三大问题，并提出SHIELD——一个完全免训练的框架，通过token重加权、token减法和对比解码三策略协同防御，在LLaVA-1.5/InstructBLIP/Qwen-VL上全面超越VCD和OPERA等方法。
+
+**[Dynamic Multimodal Activation Steering for Hallucination Mitigation in Large Vision-Language Models](dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis.md)**
+
+:   提出动态多模态激活引导（DMAS），通过构建基于语义的真实性引导向量数据库和视觉感知引导向量，在推理时动态选择最相关的引导向量对关键注意力头进行干预，无需训练即可显著缓解LVLM幻觉，在MME上提升94.66分，在CHAIR上降低20.2%幻觉率。
+
+**[Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding](token-guard_towards_token-level_hallucination_control_via_self-checking_decoding.md)**
+
+:   提出 Token-Guard，一种基于自检验解码的 token 级幻觉控制方法，通过隐空间中的 token 级/段级评分和迭代修正机制，在解码过程中检测并抑制幻觉生成，F1 平均提升 16.3%。
+
+**[VeriTrail: Closed-Domain Hallucination Detection with Traceability](veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes.md)**
+
+:   提出 VeriTrail——首个为多步生成过程（MGS）提供可追溯性的闭域幻觉检测方法，建模生成过程为 DAG 并沿路径逐层验证，同时构建了首批包含所有中间输出和人工标注的 MGS 数据集。
+
+**[Copy-Paste to Mitigate Large Language Model Hallucinations](copy-paste_to_mitigate_large_language_model_hallucinations.md)**
+
+:   提出 Copy-Paste 生成范式，通过训练 LLM 优先直接复制检索上下文中的片段来生成回答，而非自由改写，配合高复制偏好的 DPO 训练，在反事实 RAG 基准上将忠实度从 80.2% 提升到 92.8%。
 
 **[AFTER: 用自适应事实引导的激活编辑缓解 LVLM 的物体幻觉](after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac.md)**
 
@@ -109,25 +145,13 @@ item_total: 40
 
 :   把 LLM 事实性控制中固定不变的"共形阈值"换成随测试分布在线漂移而自适应调整的阈值，用在线密度比估计动态对校准集重加权，从而在 prompt 流持续协变量漂移、且拿不到测试标签的现实场景下，依然保证幻觉率不超过用户设定的 α。
 
-**[Copy-Paste to Mitigate Large Language Model Hallucinations](copy-paste_to_mitigate_large_language_model_hallucinations.md)**
-
-:   提出 Copy-Paste 生成范式，通过训练 LLM 优先直接复制检索上下文中的片段来生成回答，而非自由改写，配合高复制偏好的 DPO 训练，在反事实 RAG 基准上将忠实度从 80.2% 提升到 92.8%。
-
 **[Critical Confabulation: Can LLMs Hallucinate for Social Good?](critical_confabulation_can_llms_hallucinate_for_social_good.md)**
 
 :   本文把"幻觉"重新框定为一种可用资源：提出 **critical confabulation（批判性虚构）**，让 LLM 在证据约束下"填补"历史档案中被结构性抹除的空白，并用一个基于未出版黑人历史语料的"叙事完形填空"任务系统评估了 19 个模型，证明受控、良定义的幻觉可以服务于知识生产而不坍缩成虚假。
 
-**[Dynamic Multimodal Activation Steering for Hallucination Mitigation in Large Vision-Language Models](dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis.md)**
-
-:   提出动态多模态激活引导（DMAS），通过构建基于语义的真实性引导向量数据库和视觉感知引导向量，在推理时动态选择最相关的引导向量对关键注意力头进行干预，无需训练即可显著缓解LVLM幻觉，在MME上提升94.66分，在CHAIR上降低20.2%幻觉率。
-
 **[EmotionHallucer: Evaluating Emotion Hallucinations in Multimodal Large Language Models](emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m.md)**
 
 :   EmotionHallucer 是一个面向 MLLM 情绪理解的幻觉评测基准，它把情绪幻觉拆成“情绪心理学知识”和“真实多模态情绪感知”两大维度，用成对的 basic / hallucinated 二元问答检测模型是否既能做基本情绪判断、又能拒绝看似合理但错误的情绪描述，并进一步提出 PEP-MEK 推理框架让模型在多模态情绪感知子集上平均提升 9.90%。
-
-**[Enhancing Hallucination Detection through Noise Injection](enhancing_hallucination_detection_through_noise_injection.md)**
-
-:   在 LLM 中间层的 MLP 激活中注入均匀噪声来近似贝叶斯后验，捕获认知不确定性（epistemic uncertainty），与采样温度捕获的偶然不确定性（aleatoric uncertainty）互补，将 GSM8K 上的幻觉检测 AUROC 从 71.56 提升到 76.14。
 
 **[Estimating Semantic Alphabet Size for LLM Uncertainty Quantification](estimating_semantic_alphabet_size_for_llm_uncertainty_quantification.md)**
 
@@ -145,17 +169,13 @@ item_total: 40
 
 :   本文首次研究手语翻译（SLT）中的幻觉问题，提出一个 token 级"可靠性"分数，用特征敏感度 + 反事实扰动量化解码器到底是"看视频接地"还是"靠语言先验猜测"，从而无需参考译文即可预测幻觉风险，并揭示 gloss-free 模型为何更容易幻觉。
 
-**[Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models](hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo.md)**
-
-:   HIRE 不重训也不做双前向，而是在 LVLM 中间表征层"就地编辑"——用对偶编码器把幻觉成分从语义里剥离出来、沿"减幻觉方向"做一次平移，再用轻量 Router 只对高风险 token 出手，在三个基准上以接近原始推理的开销刷到 SOTA，还能通过一个超参反向放大幻觉做可控生成。
-
-**[Hallucination Begins Where Saliency Drops](hallucination_begins_where_saliency_drops.md)**
-
-:   提出 LVLMs-Saliency 梯度感知诊断框架来量化每个输出 token 的视觉锚定强度，发现"当先前输出 token 对下一个 token 预测的显著性降低时，幻觉就会产生"的关键规律，并基于此设计了 SGRS（显著性引导的拒绝采样）+ LocoRE（局部一致性增强）双机制推理时框架，在多个 LVLM 上显著降低幻觉率。
-
 **[Hallucination Reduction with CASAL: Contrastive Activation Steering for Amortized Learning](hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized.md)**
 
 :   CASAL 把推理时的激活引导（activation steering）"摊销"进模型权重——只训练单层的一个子模块、只用表示损失（不用交叉熵），就能让 LLM "知道的答、不知道的弃答"，在多个短问答基准上把幻觉率降低 30%–40%，且比 LoRA 类基线省 ~30× 算力、~20× 数据。
+
+**[Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models](hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo.md)**
+
+:   HIRE 不重训也不做双前向，而是在 LVLM 中间表征层"就地编辑"——用对偶编码器把幻觉成分从语义里剥离出来、沿"减幻觉方向"做一次平移，再用轻量 Router 只对高风险 token 出手，在三个基准上以接近原始推理的开销刷到 SOTA，还能通过一个超参反向放大幻觉做可控生成。
 
 **[HalluGuard: Demystifying Data-Driven and Reasoning-Driven Hallucinations in LLMs](halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms.md)**
 
@@ -180,14 +200,6 @@ item_total: 40
 **[Leveraging Pretrained Knowledge at Inference Time: LoRA-Gated Contrastive Decoding for Multilingual Factual Language Generation in Adapted LLMs](leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin.md)**
 
 :   LGCD 用 SVD 把"原始预训练模型 vs 语言适配模型"的 FFN 权重差分解成一组 LoRA 矩阵，在解码时按 token 置信度动态判断是否触发对比解码，把适配过程中被灾难性遗忘掉的事实知识"重新注入"回来——全程无需训练、无需原始预训练数据。
-
-**[Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation](look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model.md)**
-
-:   提出 AIR（Adaptive vIsual Reinforcement）框架，通过原型距离的 token 精简 + 最优传输引导的 patch 选择性增强，在推理时无训练地减少 MLLM 幻觉（LLaVA-1.5-7B CHAIR_S: 22→18.4，POPE 准确率 +5.3%），同时保持多模态通用能力。
-
-**[LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge Signals](lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals.md)**
-
-:   提出 Lumina 框架，通过"上下文-知识信号"检测RAG系统中的幻觉：用MMD度量**外部上下文利用**程度，用跨层token预测演化度量**内部知识利用**程度，无需超参调优即可泛化。
 
 **[Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models](mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models.md)**
 
@@ -225,21 +237,9 @@ item_total: 40
 
 :   针对语义熵检测幻觉时忽略「token 序列概率本身有多大随机波动」这一盲区，本文把序列概率的核均值嵌入看成一个量子张量网络（QTN）的波函数，用微扰理论一次性算出每条概率的局部不确定度，再用「熵最大化 + 按不确定度反比加权的 KL 惩罚」校准概率，得到对混淆（confabulation）更敏感、且可解释的语义 Rényi 熵；在 4 个数据集、8 个模型、3 档量化的 116 组实验里 AUROC/AURAC 稳定超过 SOTA。
 
-**[SHIELD: Suppressing Hallucinations In LVLM Encoders via Bias and Vulnerability Defense](shield_suppressing_hallucinations_in_lvlm_encoders_via_bias_and_vulnerability_de.md)**
-
-:   首次将LVLM对象幻觉系统性追溯到视觉编码器，识别出统计偏差（高频模式token过度强调）、固有偏差（预训练主导对象的残余表示）、脆弱性（微小扰动即导致特征失真）三大问题，并提出SHIELD——一个完全免训练的框架，通过token重加权、token减法和对比解码三策略协同防御，在LLaVA-1.5/InstructBLIP/Qwen-VL上全面超越VCD和OPERA等方法。
-
-**[Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding](token-guard_towards_token-level_hallucination_control_via_self-checking_decoding.md)**
-
-:   提出 Token-Guard，一种基于自检验解码的 token 级幻觉控制方法，通过隐空间中的 token 级/段级评分和迭代修正机制，在解码过程中检测并抑制幻觉生成，F1 平均提升 16.3%。
-
 **[TraceDet: Hallucination Detection from the Decoding Trace of Diffusion Large Language Models](tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang.md)**
 
 :   针对扩散大语言模型（D-LLM）多步去噪过程中暴露出的幻觉信号，本文把去噪轨迹建模成一条"动作轨迹"，用信息瓶颈原理自动挑出对幻觉最有信息量的子轨迹来训练分类器，在两个开源 D-LLM、三个 QA 数据集上把幻觉检测 AUROC 平均提升 15.2%。
-
-**[VeriTrail: Closed-Domain Hallucination Detection with Traceability](veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes.md)**
-
-:   提出 VeriTrail——首个为多步生成过程（MGS）提供可追溯性的闭域幻觉检测方法，建模生成过程为 DAG 并沿路径逐层验证，同时构建了首批包含所有中间输出和人工标注的 MGS 数据集。
 
 **[Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow](visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow.md)**
 

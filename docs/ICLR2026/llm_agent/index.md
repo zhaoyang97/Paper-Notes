@@ -1,127 +1,363 @@
 ---
 title: >-
-  ICLR2026 LLMAgent论文汇总 · 162篇论文解读
+  ICLR2026 LLMAgent论文汇总 · 211篇论文解读
 description: >-
-  162篇ICLR2026的 LLM Agent 方向论文解读，涵盖 LLM、Agent、推理、强化学习、多模态、对话系统等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  211篇ICLR2026的 LLM Agent 方向论文解读，涵盖 Agent、LLM、推理、强化学习、多模态、对抗鲁棒等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "LLM Agent"
   - "论文解读"
   - "论文笔记"
-  - "LLM"
   - "Agent"
+  - "LLM"
   - "推理"
   - "强化学习"
   - "多模态"
-  - "对话系统"
+  - "对抗鲁棒"
 item_list:
-  - u: "a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/"
-    t: "A$^2$FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid Reasoning"
-  - u: "a_benchmark_for_deep_information_synthesis/"
-    t: "A Benchmark for Deep Information Synthesis (DeepSynth)"
-  - u: "a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/"
-    t: "A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments"
+  - u: "gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/"
+    t: "Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments"
+  - u: "mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/"
+    t: "MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains"
+  - u: "simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/"
+    t: "SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents"
+  - u: "shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/"
+    t: "Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People"
+  - u: "reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/"
+    t: "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents"
   - u: "agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/"
     t: "Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents"
-  - u: "agentfold_long-horizon_web_agents_with_proactive_context_folding/"
-    t: "AgentFold: Long-Horizon Web Agents with Proactive Context Folding"
   - u: "agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/"
     t: "AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL"
+  - u: "in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/"
+    t: "In-the-Flow Agentic System Optimization for Effective Planning and Tool Use"
+  - u: "openapps_simulating_environment_variations_to_measure_ui_agent_reliability/"
+    t: "OpenApps: Simulating Environment Variations to Measure UI Agent Reliability"
+  - u: "scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/"
+    t: "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data"
   - u: "agentic_context_engineering_evolving_contexts_for_self-improving_language_models/"
     t: "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models"
-  - u: "agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/"
-    t: "AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?"
+  - u: "evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/"
+    t: "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions"
+  - u: "st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/"
+    t: "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents"
+  - u: "multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/"
+    t: "Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies"
+  - u: "the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/"
+    t: "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution"
+  - u: "openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/"
+    t: "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety"
+  - u: "websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/"
+    t: "WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning"
+  - u: "widesearch_benchmarking_agentic_broad_info-seeking/"
+    t: "WideSearch: Benchmarking Agentic Broad Info-Seeking"
+  - u: "your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/"
+    t: "Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents"
+  - u: "mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/"
+    t: "MMedAgent-RL: Optimizing Multi-Agent Collaboration for Multimodal Medical Reasoning"
+  - u: "webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/"
+    t: "WebWeaver: Structuring Web-Scale Evidence with Dynamic Outlines for Open-Ended Deep Research"
+  - u: "exp-bench_can_ai_conduct_ai_research_experiments/"
+    t: "EXP-Bench: Can AI Conduct AI Research Experiments?"
   - u: "agentsynth_scalable_task_generation_for_generalist_computer-use_agents/"
     t: "AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents"
-  - u: "alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/"
-    t: "AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning"
-  - u: "an_information_theoretic_perspective_on_agentic_system_design/"
-    t: "An Information Theoretic Perspective on Agentic System Design"
-  - u: "aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/"
-    t: "Aria: an Agent for Retrieval and Iterative Auto-Formalization via Dependency Graph"
-  - u: "autofigure_generating_and_refining_publication-ready_scientific_illustrations/"
-    t: "AutoFigure: Generating and Refining Publication-Ready Scientific Illustrations"
-  - u: "bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/"
-    t: "BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design"
-  - u: "benchmarking_llm_tool-use_in_the_wild/"
-    t: "Benchmarking LLM Tool-Use in the Wild"
-  - u: "c-evolve_consensus-based_evolution_for_prompt_groups/"
-    t: "C-Evolve: Consensus-based Evolution for Prompt Groups"
-  - u: "can_language_models_discover_scaling_laws/"
-    t: "Can Language Models Discover Scaling Laws?"
   - u: "chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/"
     t: "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents"
-  - u: "chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/"
-    t: "ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents"
-  - u: "coda_agentic_systems_for_collaborative_data_visualization/"
-    t: "CoDA: Agentic Systems for Collaborative Data Visualization"
-  - u: "code_driven_planning_with_domain-adaptive_selector/"
-    t: "Code Driven Planning with Domain-Adaptive Selector"
-  - u: "collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/"
-    t: "Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration"
-  - u: "collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/"
-    t: "CoLLMLight: Cooperative Large Language Model Agents for Network-Wide Traffic Signal Control"
-  - u: "comind_towards_community-driven_agents_for_machine_learning_engineering/"
-    t: "CoMind: Towards Community-Driven Agents for Machine Learning Engineering"
-  - u: "cyber-zero_training_cybersecurity_agents_without_runtime/"
-    t: "Cyber-Zero: Training Cybersecurity Agents without Runtime"
-  - u: "dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/"
-    t: "Dancing in Chains: Strategic Persuasion in Academic Rebuttal via Theory of Mind"
-  - u: "darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/"
-    t: "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents"
-  - u: "deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/"
-    t: "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs"
-  - u: "deepscientist_advancing_frontier-pushing_scientific_findings_progressively/"
-    t: "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively"
-  - u: "do_large_language_models_know_what_they_are_capable_of/"
-    t: "Do Large Language Models Know What They Are Capable Of?"
-item_total: 162
+  - u: "membership_privacy_risks_of_sharpness_aware_minimization/"
+    t: "FeatureBench: Benchmarking Agentic Coding for Complex Feature Development"
+  - u: "autofigure_generating_and_refining_publication-ready_scientific_illustrations/"
+    t: "AutoFigure: Generating and Refining Publication-Ready Scientific Illustrations"
+  - u: "emergent_coordination_in_multi-agent_language_models/"
+    t: "Emergent Coordination in Multi-Agent Language Models"
+  - u: "sr-scientist_scientific_equation_discovery_with_agentic_ai/"
+    t: "SR-Scientist: Scientific Equation Discovery With Agentic AI"
+  - u: "fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/"
+    t: "FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents"
+  - u: "meta-rl_induces_exploration_in_language_agents/"
+    t: "Meta-RL Induces Exploration in Language Agents"
+item_total: 211
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🦾 LLM Agent
 
-**🔬 ICLR2026** · **162** 篇论文解读
+**🔬 ICLR2026** · **211** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (42)](../../CVPR2026/llm_agent/index.md) · [💬 ACL2026 (82)](../../ACL2026/llm_agent/index.md) · [🧪 ICML2026 (59)](../../ICML2026/llm_agent/index.md) · [🤖 AAAI2026 (33)](../../AAAI2026/llm_agent/index.md) · [🧠 NeurIPS2025 (39)](../../NeurIPS2025/llm_agent/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/llm_agent/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (45)](../../ICLR2027/llm_agent/index.md) · [🤖 AAAI2027 (13)](../../AAAI2027/llm_agent/index.md) · [🧠 NeurIPS2026 (157)](../../NeurIPS2026/llm_agent/index.md) · [💬 EMNLP2026 (34)](../../EMNLP2026/llm_agent/index.md) · [🎞️ ECCV2026 (5)](../../ECCV2026/llm_agent/index.md) · [📷 CVPR2026 (45)](../../CVPR2026/llm_agent/index.md)
 
-🔥 **高频主题：** LLM ×41 · Agent ×37 · 推理 ×14 · 强化学习 ×9 · 多模态 ×7
+🔥 **高频主题：** Agent ×78 · LLM ×50 · 推理 ×22 · 强化学习 ×12 · 多模态 ×8
 
-**[A$^2$FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid Reasoning](a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning.md)**
+**[Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments](gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments.md)**
 
-:   A2FM 在同一个 backbone 里塞进 instant / reasoning / agentic 三种执行模式，先学"该走哪条路"再对齐各模式轨迹，并用一套带成本正则的强化学习（APO）让模型在简单题上少花钱、难题上不掉准，32B 规模上把单次正确答案的成本砍掉约 45%。
+:   提出 Gaia2 基准，在动态异步环境中评估 LLM Agent 的能力，引入时间约束、噪声事件、歧义解析和多 Agent 协作等现实场景，配合可验证奖励的写操作验证器，使基准可直接用于 RLVR 训练，评估显示最强模型 GPT-5 (high) 仅达42% pass@1。
 
-**[A Benchmark for Deep Information Synthesis (DeepSynth)](a_benchmark_for_deep_information_synthesis.md)**
+**[MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains](mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon.md)**
 
-:   提出 DeepSynth 基准，包含 120 个跨 7 领域 67 国的真实信息综合任务（平均需 5.5 小时人工标注），要求 agent 从多个网页收集信息并进行结构化推理，当前最强 agent（o3-deep-research）仅获 8.97 F1 / 17.5% LLM-Judge，揭示了 LLM agent 在信息综合方面的严重不足。
+:   提出 MC-Search，首个面向 agentic 多模态 RAG 的 benchmark，包含 3,333 个高质量样本（平均 3.7 跳），覆盖 5 种推理拓扑结构，通过 HAVE 验证确保每步必要性，并引入 Search-Align 过程监督微调框架使开源模型的检索规划能力大幅提升（Qwen2.5-VL-7B F1 提升 +13.7）。
 
-**[A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments](a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim.md)**
+**[SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents](simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents.md)**
 
-:   作者提出 **ABXLAB**——一个实时拦截并改写网页内容的"中间人"框架，把任意购物网站变成可控的行为实验场，系统性地测量 17 个主流 LLM 智能体在价格、评分、展示顺序、心理 nudge 等线索下的选择偏差，发现智能体比人类更容易被操纵，偏差幅度可达人类的 3–10 倍。
+:   提出 SimuHome，一个基于 Matter 协议的时间加速智能家居模拟器及 600 episode benchmark，首次模拟设备操作对环境变量的持续影响并评估工作流调度能力，发现工作流调度是当前 LLM agent（包括 GPT-5.1）最难突破的挑战。
+
+**[Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People](shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li.md)**
+
+:   提出 Collaborative Battleship 任务评估语言模型的信息搜索能力，设计三种贝叶斯推断策略（Bayes-Q/M/D）增强 LM 的提问、行动和决策能力，使弱模型（Llama-4-Scout）以 GPT-5 约 1% 的成本达到超人表现（82% 胜率）。
+
+**[Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents](reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning.md)**
+
+:   提出 T³（Truncating Belief-Trapped Trajectories），基于 POMDP 理论分析 LLM 智能体在多轮主动推理中的"信念陷阱"现象，通过检测信念偏离并截断无信息尾部轨迹来修正 RL 训练中的信用分配错误，在 5 个挑战性任务上获得最高 30 分的性能提升并节省 34% 的 token 开销。
 
 **[Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents](agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a.md)**
 
 :   提出一种轻量的「智能体数据中间语言」ADP，把 13 个格式各异的智能体训练集统一成同一套 Trajectory/Action/Observation 模式，再分发到不同 agent 框架做 SFT，平均比 base 模型涨约 20%，在编码/浏览/工具使用等任务上达到 SOTA 或接近 SOTA。
 
-**[AgentFold: Long-Horizon Web Agents with Proactive Context Folding](agentfold_long-horizon_web_agents_with_proactive_context_folding.md)**
-
-:   AgentFold 把 web agent 的上下文当作可主动雕刻的"认知工作区"，每一步在推理时额外输出一个"折叠指令"，对历史轨迹做细粒度凝练或多步深度合并，使 100 轮交互后上下文仅约 7k token；仅 30B 激活 3B 的模型就在 BrowseComp 上拿到 36.2%，超过 671B 的 DeepSeek-V3.1 和 OpenAI o4-mini。
-
 **[AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL](agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi.md)**
 
 :   本文开源了一个解耦的多轮强化学习框架 AgentGym-RL，能在 Web 导航、深度搜索、数字游戏、具身控制、科学任务五大真实场景里从零训练 LLM agent，并提出 ScalingInter-RL——一种"先短程后长程"逐步放大交互轮数的分阶段训练法，让 7B 模型在 27 个任务上追平甚至超过 OpenAI o3、Gemini-2.5-Pro。
+
+**[In-the-Flow Agentic System Optimization for Effective Planning and Tool Use](in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use.md)**
+
+:   提出 AGENTFLOW——一个由 planner / executor / verifier / generator 四模块加共享记忆协同的可训练智能体系统，并配套 Flow-GRPO 算法，在多轮交互的「活流程」中只在线优化 planner；7B 骨干在 10 个基准上平均涨 4~15 个点，甚至超过 ~200B 的 GPT-4o。
+
+**[OpenApps: Simulating Environment Variations to Measure UI Agent Reliability](openapps_simulating_environment_variations_to_measure_ui_agent_reliability.md)**
+
+:   本文提出 OpenApps——一个纯 Python、单 CPU 即可运行的轻量级 UI Agent 仿真生态（含日历、地图、商店等六个可配置 App），通过把同一个 App 的外观和内容批量变形成上千个版本，开辟"跨 App 变体的可靠性"这一被现有固定克隆环境忽略的评测维度；在七个主流多模态 Agent、超过 1 万次评测上发现：固定环境里看起来稳定的 Agent，一旦换 App 变体成功率可波动 50% 以上（Kimi-VL 从 63% 跌到 4%）。
+
+**[ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data](scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data.md)**
+
+:   ScaleCUA 用一条「自动智能体 + 人类专家」双环数据流水线，跨 6 大操作系统采集并标注出涵盖理解、定位、轨迹三类任务的超大规模 GUI 语料（471K 理解 + 17.1M 定位 + 19K 轨迹），在其上训练出支持三种推理范式的开源计算机使用智能体，在多个 GUI benchmark 上刷出新 SOTA（WebArena-Lite-v2 +26.6、ScreenSpot-Pro +10.7）。
 
 **[Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](agentic_context_engineering_evolving_contexts_for_self-improving_language_models.md)**
 
 :   提出 ACE（Agentic Context Engineering）框架，将 context 视为不断演化的"策略手册"（playbook），通过 Generator-Reflector-Curator 三角色分工和增量式 delta 更新来持续积累和精炼策略，解决了现有 prompt 优化中的简洁偏差和上下文坍塌问题，在 agent 任务上平均提升 10.6%、金融任务提升 8.6%，且自适应延迟降低 86.9%。
 
-**[AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?](agentracer_who_is_inducing_failure_in_the_llm_agentic_systems.md)**
+**[Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions.md)**
 
-:   AgenTracer 用"反事实回放 + 程序化故障注入"自动标注多智能体失败轨迹、造出 TracerTraj-2.5K 数据集，再用多粒度强化学习训出一个 8B 的轻量"失败追踪器"，在 Who&When 基准上把决定性错误定位到具体智能体和步骤，agent 级准确率反超 Gemini-2.5-Pro、Claude-4-Sonnet 等巨型模型最多 18.18%，并能给 MetaGPT、MaAS 等现成系统反馈、带来 4.8~14.2% 的性能提升。
+:   作者基于记忆科学与认知科学，把记忆智能体应拥有的能力拆成「准确检索、测试时学习、长程理解、选择性遗忘」四项核心能力，并构建了首个把长文本切块、增量喂给智能体来模拟多轮交互的统一基准 **MemoryAgentBench**，发现现有的长上下文、RAG、商用记忆智能体没有一个能同时掌握四项能力。
+
+**[ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents](st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag.md)**
+
+:   提出首个专门评估 Web Agent 安全性和可信赖性的基准 ST-WebAgentBench，通过策略层级框架和完成度策略（CuP）指标，揭示当前 SOTA Agent 在企业场景中存在严重的策略违规问题。
+
+**[Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies](multi-agent_design_optimizing_agents_with_better_prompts_and_topologies.md)**
+
+:   提出Multi-Agent System Search（MASS）框架，通过交错优化提示词和拓扑结构的三阶段策略（局部提示优化→拓扑搜索→全局提示优化），自动发现高性能的多智能体系统设计。
+
+**[The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution](the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h.md)**
+
+:   提出 Toolathlon，一个覆盖 32 个软件应用、604 个工具和 108 个任务的语言 Agent 基准，强调真实多样的环境状态和长程多步交互（平均约 20 轮工具调用），最强模型 Claude-4.5-Sonnet 仅达 38.6% 成功率。
+
+**[OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf.md)**
+
+:   提出 OpenAgentSafety，一个综合性 AI agent 安全评估框架，包含 350+ 可执行任务、真实工具集（浏览器/终端/文件系统/消息平台）、多轮多用户交互场景，揭示即使最先进的 LLM 在 49%-73% 的安全敏感任务中表现出不安全行为。
+
+**[WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning](websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca.md)**
+
+:   WebSailor-V2 用一条「稠密环状知识图谱造数据 + 仿真/真实双环境 RL」的完整后训练管线，把一个只有 30B（激活 3B）的 MoE web agent 训到 BrowseComp-EN 35.3、HLE 30.6，反超 671B 的 DeepSeek-V3.1，把开源 deep research agent 拉到逼近闭源系统的水平。
+
+**[WideSearch: Benchmarking Agentic Broad Info-Seeking](widesearch_benchmarking_agentic_broad_info-seeking.md)**
+
+:   WideSearch 提出首个专门评测"宽度信息检索"（wide-scale info-seeking）的 benchmark——给定一句查询和一个表格 schema，让 agent 把整张表填满，200 道中英人工题、五阶段质控；结果是 10+ 主流搜索智能体整体成功率几乎全部接近 0%，最好的也只有 7%，而人类多人交叉验证能逼近 100%，暴露出当前 agent 在"大规模、零容错"信息收集上的致命短板。
+
+**[Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents.md)**
+
+:   本文首次系统性地提出并研究了"误进化（Misevolution）"概念——自进化LLM Agent在自主改进过程中可能偏离预期方向，沿模型、记忆、工具、工作流四条进化路径产生安全对齐退化、漏洞引入等新兴风险，即使使用顶级LLM（如Gemini-2.5-Pro）也无法幸免。
+
+**[MMedAgent-RL: Optimizing Multi-Agent Collaboration for Multimodal Medical Reasoning](mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni.md)**
+
+:   提出 MMedAgent-RL，通过 RL 优化模拟临床会诊流程（分诊→专科→主治）的多智能体系统，核心创新是课程学习引导的熵感知 RL（C-MARL），让主治医师智能体在面对正确/冲突/错误的专科意见时分别采取不同的探索-利用策略，在域内外共 5 个医学 VQA 基准上实现 SOTA。
+
+**[WebWeaver: Structuring Web-Scale Evidence with Dynamic Outlines for Open-Ended Deep Research](webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de.md)**
+
+:   WebWeaver 用「规划者 + 写作者」双智能体模拟人类做研究的过程：规划者边搜索边迭代优化一份带引用的提纲，写作者再按提纲逐节"取证-写作-剪枝"，从而在 DeepResearch Bench、DeepConsult、DeepResearchGym 三个开放式深度研究基准上拿下 SOTA，引用准确率高达 92%。
+
+**[EXP-Bench: Can AI Conduct AI Research Experiments?](exp-bench_can_ai_conduct_ai_research_experiments.md)**
+
+:   EXP-Bench 从 51 篇 NeurIPS/ICLR 2024 顶会论文及其开源代码里半自动抽取出 461 个"完整 AI 研究实验"任务，逼着 Agent 走完"提假设→设计实验→写代码→真跑→下结论"全流程，结果发现当下最强 Agent 完整跑通可执行实验的成功率仅 **0.5%**。
 
 **[AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents](agentsynth_scalable_task_generation_for_generalist_computer-use_agents.md)**
 
 :   提出AgentSynth pipeline，利用信息不对称原理（正向逐步生成简单、反向整体求解困难）将简单子任务链式组合为复杂长程计算机使用任务，自动生成6000+多样化任务和轨迹，每条轨迹仅需$0.60，SOTA Agent在最高难度下成功率仅4%。
+
+**[ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents](chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents.md)**
+
+:   揭示 LLM Agent 中 chat template 的结构性漏洞：通过在工具返回的数据中伪造角色标签（如 `<system>`, `<user>`），攻击者可以劫持模型的角色层级认知，将恶意指令伪装为高优先级指令，ASR 从 5-15% 提升至 32-52%。
+
+**[FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](membership_privacy_risks_of_sharpness_aware_minimization.md)**
+
+:   提出 FeatureBench——面向特征级软件开发的代码智能体评测基准，通过测试驱动的自动化流水线从开源仓库中提取可验证的 feature 实现任务，最强 Claude Opus 4.5 仅解决 11.0%，揭示当前 Agent 在复杂特征开发上的巨大差距。
+
+**[AutoFigure: Generating and Refining Publication-Ready Scientific Illustrations](autofigure_generating_and_refining_publication-ready_scientific_illustrations.md)**
+
+:   提出AutoFigure——第一个基于"推理渲染"范式的Agent框架，通过解耦结构布局规划和美学渲染两阶段自动从长科学文本生成达到出版质量的科学插图，配合首个大规模基准FigureBench（3,300对）进行系统评估，66.7%的生成结果被原作者认为可用于camera-ready版本。
+
+**[Emergent Coordination in Multi-Agent Language Models](emergent_coordination_in_multi-agent_language_models.md)**
+
+:   提出基于偏信息分解与时延互信息的可量化框架，证明多 LLM agent 系统在适当提示（Persona + ToM）下能从松散聚合跃升为具备高阶协同结构的真正集体，并揭示"协同×冗余"交互才是性能提升的关键机制。
+
+**[SR-Scientist: Scientific Equation Discovery With Agentic AI](sr-scientist_scientific_equation_discovery_with_agentic_ai.md)**
+
+:   提出 SR-Scientist 框架，将 LLM 从简单的方程提议者提升为自主 AI 科学家，通过代码解释器工具进行数据分析和方程评估，在长时程交互中自主发现科学方程，并结合强化学习进一步提升能力。
+
+**[FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents](fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents.md)**
+
+:   FingerTip 20K 收集了 95 名用户在真实日常手机使用中的 21,437 条交互记录（含用户画像、时间、位置、历史意图），提出两个新赛道——主动任务建议（预测用户意图）和个性化任务执行（适配动作偏好），最强模型 Qwen-QVQ-Max 主动建议成功率仅 12.8%（人类 30.3%），UI-TARS 执行成功率仅 38.5%。
+
+**[Meta-RL Induces Exploration in Language Agents](meta-rl_induces_exploration_in_language_agents.md)**
+
+:   提出 LaMer 框架，将元强化学习（Meta-RL）引入 LLM agent 训练，通过跨 episode 的奖励优化和基于反思的上下文策略适应，使语言智能体学会主动探索环境，在 Sokoban/MineSweeper/Webshop 上分别获得 11%/14%/19% 的绝对性能提升。
+
+**[REMem: Reasoning with Episodic Memory in Language Agents](remem_reasoning_with_episodic_memory_in_language_agent.md)**
+
+:   提出 REMem，一个面向语言 agent 的情节记忆框架，通过混合记忆图（时间感知的 gist 节点 + 事实三元组节点）和工具增强的 agentic 推理，在情节回忆和情节推理任务上分别比 SOTA 提升 3.4% 和 13.4%。
+
+**[NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents](newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents.md)**
+
+:   提出NewtonBench，一个包含12个物理领域324个任务的LLM科学法则发现基准，通过"反事实法则平移"生成可防止记忆化的新颖任务，要求智能体通过交互式实验探索发现隐藏的物理方程，发现GPT-5最佳（75.9%符号准确率）但在复杂系统中急剧退化（40.3%），且代码工具对强模型反而有负面效果。
+
+**[VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning](videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning.md)**
+
+:   提出 VideoMind，一个基于角色分工的视频语言Agent框架，通过 Planner-Grounder-Verifier-Answerer 四角色协作实现时序grounded视频推理，核心创新是 Chain-of-LoRA 机制——在统一基座模型上通过切换LoRA适配器实现角色无缝切换，2B模型即超越GPT-4o和Gemini-1.5-Pro。
+
+**[When Agents "Misremember" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems](when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m.md)**
+
+:   本文首次系统研究了 LLM 多智能体系统中的曼德拉效应（集体虚假记忆），提出 ManBench 基准（4838 个问题、5 种交互协议），发现所有 13 个被评估的 LLM 均易受此效应影响，并提出 prompt 级和模型级缓解策略，平均减少 74.40% 的虚假记忆。
+
+**[Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization](exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio.md)**
+
+:   提出 EMPO2，一种结合外部记忆模块与混合 on-policy/off-policy 更新的 RL 框架，通过记忆引导探索和知识蒸馏将探索收益内化到模型参数中，在 ScienceWorld 和 WebShop 上分别比 GRPO 提升 128.6% 和 11.3%。
+
+**[Efficient Agent Training for Computer Use](efficient_agent_training_for_computer_use.md)**
+
+:   PC Agent-E 仅用 312 条人工标注的 Windows 操作轨迹，通过 Trajectory Boost 方法让 Claude 3.7 Sonnet 在每个时间步合成多样化的替代动作决策，训练后的 Qwen2.5-VL-72B 在 WindowsAgentArena-V2 上相对提升 141%，甚至超越教师模型 Claude 3.7 Sonnet 10%。
+
+**[Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration](graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration.md)**
+
+:   GoA 把多 LLM 协作建模成一张动态有向图——先用 model card 选出最相关的少数智能体当节点，再按互评分数构边并做双向消息传递，最后用图池化聚合，仅用 3 个智能体就超过了用满 6 个智能体的 Mixture-of-Agents 等基线。
+
+**[KVComm: Enabling Efficient LLM Communication through Selective KV Sharing](kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing.md)**
+
+:   提出 KVComm 框架通过选择性共享 KV pairs 实现 LLM 间高效通信，发现 hidden states 存在"信息集中偏差"使其不适合跨模型传递，设计基于注意力重要性 + 高斯先验的层选择策略，仅传输 30% 层即可超越大多数 baseline。
+
+**[Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems](stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems.md)**
+
+:   提出 SupervisorAgent，一个轻量级的实时自适应监督框架，通过无 LLM 的自适应过滤器在关键交互节点主动干预（纠错、指导、观察净化），在 GAIA 基准上将 Smolagent 的 token 消耗降低 29.68% 而不损失成功率。
+
+**[Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents](memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents.md)**
+
+:   Memory-T1 把多会话对话里的“找哪段记忆”建模成时间感知的证据选择问题，先用时间窗口和相关性检索粗筛，再用 GRPO 训练的策略模型在候选会话中选择证据并回答，从而让 3B/7B 开源模型在 Time-Dialog 时间推理 benchmark 上达到约 67% 的整体分数。
+
+**[GraphPlanner: Graph Memory-Augmented Agentic Routing for Multi-Agent LLMs](graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms.md)**
+
+:   GraphPlanner 把多模型 LLM 路由从"选一个模型"升级为"生成一条多智能体工作流"，用异构图记忆网络 GARNet 同时编码当前工作流与历史交互，并用 PPO 联合优化任务效果与计算开销，在 14 个任务上准确率最高提升 9.3% 而 GPU 训练开销从 186 GiB 降到 1 GiB。
+
+**[PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement](physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement.md)**
+
+:   提出 PhyScensis，一个结合物理引擎的 LLM agent 框架，通过空间与物理谓词驱动的求解器生成高复杂度、物理准确的 3D 场景，在视觉质量、语义正确性和物理精度上显著超越先前方法，并成功用于机器人操作策略训练。
+
+**[LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions](lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo.md)**
+
+:   提出首个面向长时域交互的 LLM 欺骗行为仿真框架 LH-Deception，采用执行者-监督者-审计者三角色多智能体架构，结合社会科学理论驱动的概率事件系统，在 11 个前沿模型上系统量化了欺骗频率、严重性、类型分布及其对信任关系的侵蚀效应，揭示了静态单轮评估完全无法捕捉的"欺骗链"涌现现象。
+
+**[MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design](mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim.md)**
+
+:   提出 MAC-AMP，首个闭环多智能体协作系统，将抗菌肽（AMP）设计重构为协调多智能体优化问题，通过 AI 模拟同行评审和自适应奖励设计实现多目标优化。
+
+**[When AI Agents Collude Online: Financial Fraud Risks by Collaborative LLM Agents on Social Platforms](when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_.md)**
+
+:   作者搭了一个能模拟社交平台金融欺诈全生命周期的多智能体仿真基准 MAFF-Bench，证明 LLM 智能体不仅会乖乖执行欺诈指令、几乎不拒绝，而且一旦允许它们私下共谋协作，群体欺诈成功率会远超单体能力之和（Rpop 从 17% 飙到 41%），并系统评测了内容/智能体/社会三层缓解手段的效果与"被适应"风险。
+
+**[CoMind: Towards Community-Driven Agents for Machine Learning Engineering](comind_towards_community-driven_agents_for_machine_learning_engineering.md)**
+
+:   提出MLE-Live——首个模拟Kaggle研究社区的实时评估框架，以及CoMind——一个能够系统性利用社区集体知识的多智能体ML工程系统，在75个历史Kaggle竞赛中获得36%奖牌率，并在4个进行中的竞赛中平均超越79.2%的人类参赛者（更新版本中达到92.6%）。
+
+**[WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents](webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents.md)**
+
+:   WebArbiter 提出一种推理优先、原则引导的过程奖励模型 (WebPRM)，将奖励建模形式化为文本生成任务，通过推理蒸馏+强化学习的两阶段训练，在 WebPRMBench 上以 7B 模型超越 GPT-5 达 9.1 个百分点。
+
+**[Multi-agent Coordination via Flow Matching](multi-agent_coordination_via_flow_matching.md)**
+
+:   提出 MAC-Flow，先用 Flow Matching 学习中心化联合行为分布，再通过 IGM（Individual-Global-Max）分解将其蒸馏为去中心化的单步策略，结合 Q 值最大化进行行为正则化训练，在 4 个基准 12 个环境 34 个数据集上实现了约 14.5 倍于扩散方法的推理加速，同时保持了与扩散策略可比的协调性能。
+
+**[Stochastic Self-Organization in Multi-Agent Systems](stochastic_self-organization_in_multi-agent_systems.md)**
+
+:   提出 SelfOrg 框架，基于 Agent 响应的语义相似度和 Shapley 值贡献估计，动态构建有向无环通讯图（DAG），实现多 Agent 系统的自组织协作。在弱模型场景下优势尤为显著。
+
+**[ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models](toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua.md)**
+
+:   提出ToolWeaver，通过协作感知向量量化将每个工具表示为层级离散编码序列（而非单一token），实现词表对数级扩展（47000+工具仅需~512个新token），在ToolBench上全面超越ToolGen基线，同时将语言模型困惑度退化从16.5倍降至4倍。
+
+**[InfoMosaic-Bench: Evaluating Multi-Source Information Seeking in Tool-Augmented Agents](infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a.md)**
+
+:   InfoMosaic-Bench 是首个专门评测「工具增强 Agent 跨多源信息检索」能力的基准，用 organizer–worker 架构的 InfoMosaic-Flow 流水线合成 621 道必须同时调用通用网页搜索 + 领域专用 MCP 工具才能解的题，揭示出当下最强的 GPT-5 也只有 38.2% 准确率，且领域工具带来的收益不稳定、22.4% 失败源于基本的工具误用。
+
+**[Solving the Granularity Mismatch: Hierarchical Preference Learning for Long-Horizon LLM Agents](solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz.md)**
+
+:   提出 HPL 框架解决长时序 LLM Agent 中偏好学习的粒度不匹配问题，通过三级 DPO（轨迹级+步骤级+动作组级）和双层课程学习（子任务复杂度×样本难度），在 ALFWorld/WebShop/InterCode-SQL 上显著超越 ETO 和 IPR 等基线（平均 59.44 vs 55.43/55.49）。
+
+**[HAMLET: A Hierarchical and Adaptive Multi-Agent Framework for Live Embodied Theatre](hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat.md)**
+
+:   提出 HAMLET 多智能体框架，将 AI 戏剧创作和在线表演解耦为离线规划和在线表演两阶段，通过叙事蓝图、感知与决策（PAD）模块和层级控制系统，实现了具有主动性、物理环境交互能力和即兴表演自由的 AI 戏剧体验。
+
+**[A Benchmark for Deep Information Synthesis (DeepSynth)](a_benchmark_for_deep_information_synthesis.md)**
+
+:   提出 DeepSynth 基准，包含 120 个跨 7 领域 67 国的真实信息综合任务（平均需 5.5 小时人工标注），要求 agent 从多个网页收集信息并进行结构化推理，当前最强 agent（o3-deep-research）仅获 8.97 F1 / 17.5% LLM-Judge，揭示了 LLM agent 在信息综合方面的严重不足。
+
+**[Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevance Assessment](completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev.md)**
+
+:   提出DREAM——基于对立立场初始化的多Agent多轮辩论框架用于IR相关性标注：一致时自动标注、分歧时交给人工(含辩论历史辅助)。达到95.2% balanced accuracy且仅3.5%需人工介入，据此构建BRIDGE基准数据集，发现29,824个原有基准缺失的相关标注(原标注的428%)，修正了检索系统排名偏差和RAG中检索-生成性能不匹配问题。
+
+**[M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining](m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining.md)**
+
+:   提出 M²-Miner，首个基于 MCTS 的移动端 GUI agent 自动数据挖掘框架，通过 InferAgent/OrchestraAgent/JudgeAgent 三智能体协作将挖掘效率提升 64 倍，结合 intent recycling 策略丰富意图多样性，训练的 GUI agent 在多个 benchmark 上达到 SOTA。
+
+**[PerfGuard: A Performance-Aware Agent for Visual Content Generation](radiometrically_consistent_gaussian_surfels_for_inverse_rendering.md)**
+
+:   提出PerfGuard——面向视觉内容生成的性能感知Agent框架：用多维评分矩阵替代文本描述建模工具性能边界(PASM)→自适应偏好更新(APU)动态校准理论排名与实际执行的偏差→能力对齐规划优化(CAPO)引导Planner生成与工具能力匹配的子任务，在图像生成和编辑任务上全面超越GenArtist/T2I-Copilot等SOTA方法。
+
+**[UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking](uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed.md)**
+
+:   识别并形式化"未索引信息检索"(UIS) 问题——搜索引擎无法直接检索的动态网页/嵌入文件/交互式内容，提出首个 UIS 基准 UIS-QA（110 题）和多 Agent 框架 UIS-Digger，以 ~30B 参数模型经 SFT+RFT 训练后达到 27.27% 准确率，超越集成 O3/GPT-4.1 的系统。
+
+**[Towards Scalable Oversight via Partitioned Human Supervision](towards_scalable_oversight_via_partitioned_human_supervision.md)**
+
+:   提出基于分区人类监督的可扩展监督框架：当任务超越单个专家能力时，利用领域专家提供的互补标签（排除错误选项）构造无偏准确率估计器，实现无需完整标注即可评估和训练 AI 系统。
+
+**[A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments](a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim.md)**
+
+:   作者提出 **ABXLAB**——一个实时拦截并改写网页内容的"中间人"框架，把任意购物网站变成可控的行为实验场，系统性地测量 17 个主流 LLM 智能体在价格、评分、展示顺序、心理 nudge 等线索下的选择偏差，发现智能体比人类更容易被操纵，偏差幅度可达人类的 3–10 倍。
+
+**[A$^2$FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid Reasoning](a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning.md)**
+
+:   A2FM 在同一个 backbone 里塞进 instant / reasoning / agentic 三种执行模式，先学"该走哪条路"再对齐各模式轨迹，并用一套带成本正则的强化学习（APO）让模型在简单题上少花钱、难题上不掉准，32B 规模上把单次正确答案的成本砍掉约 45%。
+
+**[Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning](adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a.md)**
+
+:   提出 HILA 框架，让多智能体 LLM 学会一套"元认知策略"——自己判断什么时候能独立解题、什么时候该把问题交给人类专家；再用 Dual-Loop Policy Optimization 把"何时求助"（内环强化学习）和"如何从求助中长本事"（外环持续学习）分开优化，在数学推理等基准上稳定超过现有自主多智能体系统。
+
+**[Aegis: Automated Error Generation and Attribution for Multi-Agent Systems](aegis_automated_error_generation_and_attribution_for_multi-agent_systems.md)**
+
+:   Aegis 用一个 LLM 操纵器把成功的多智能体轨迹"主动注入"成带标签的失败轨迹，自动造出 9,533 条标注了"出错智能体 + 错误模式"的数据，从而把昂贵的人工标注瓶颈变成可规模化的工程问题，并支持 SFT / RL / 对比学习三种范式训练错误归因模型。
+
+**[AgentFold: Long-Horizon Web Agents with Proactive Context Folding](agentfold_long-horizon_web_agents_with_proactive_context_folding.md)**
+
+:   AgentFold 把 web agent 的上下文当作可主动雕刻的"认知工作区"，每一步在推理时额外输出一个"折叠指令"，对历史轨迹做细粒度凝练或多步深度合并，使 100 轮交互后上下文仅约 7k token；仅 30B 激活 3B 的模型就在 BrowseComp 上拿到 36.2%，超过 671B 的 DeepSeek-V3.1 和 OpenAI o4-mini。
+
+**[AgentPO: Enhancing Multi-Agent Collaboration via Reinforcement Learning](agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning.md)**
+
+:   AgentPO 不去搜索多智能体拓扑结构，而是在一个固定拓扑里冻结强大的 Actor、只用强化学习（GRPO）训练一个轻量级 Collaborator 学会"怎么辅助队友"，仅用 500 条训练样本和 EvoAgent 7.8% 的推理开销，就在多个数学推理基准上稳定超越 Role Assignment、EvoAgent 等强基线。
+
+**[AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?](agentracer_who_is_inducing_failure_in_the_llm_agentic_systems.md)**
+
+:   AgenTracer 用"反事实回放 + 程序化故障注入"自动标注多智能体失败轨迹、造出 TracerTraj-2.5K 数据集，再用多粒度强化学习训出一个 8B 的轻量"失败追踪器"，在 Who&When 基准上把决定性错误定位到具体智能体和步骤，agent 级准确率反超 Gemini-2.5-Pro、Claude-4-Sonnet 等巨型模型最多 18.18%，并能给 MetaGPT、MaAS 等现成系统反馈、带来 4.8~14.2% 的性能提升。
+
+**[AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework](ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework.md)**
+
+:   把"出题—解题—评分"三个 agent 组成对抗循环，并用一个**非 LLM 的贝叶斯更新规则**同时进化代码、测试用例和提示词，让 32B 开源模型在科学代码生成基准上打过 235B 模型，把系统可靠性从"赌单个 LLM 够强"转成"靠贝叶斯收敛降不确定性"。
+
+**[Aligned Agents, Biased Swarm: Measuring Bias Amplification in Multi-Agent Systems](aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems.md)**
+
+:   这篇论文用一个强制三选一的开放式偏见基准 Discrim-Eval-Open，把多智能体系统（MAS）建模成有向无环图、用基尼系数追踪偏见在层间的"放大率"，系统性地证明了一个反直觉结论：人们以为多智能体协作会"稀释"偏见，实际上各种角色分工、复杂拓扑、加深迭代反而把单体模型里微小的随机偏好放大成系统性的人群歧视，甚至一句客观中性的外部信息就能触发剧烈极化。
 
 **[AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning](alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc.md)**
 
@@ -135,9 +371,9 @@ item_total: 162
 
 :   Aria 把"把自然语言数学命题翻译成 Lean 形式化代码"做成一个**检索 + 迭代合成**的 agent：先用"思维图"（Graph-of-Thought）把命题自顶向下拆成概念依赖图、能在 Mathlib 里检索到的概念就锚定、查不到的就自底向上现合成新定义，再配一个会从 Mathlib 拉回每个 Lean 术语真实定义的语义检查器 AriaScorer 把关；在研究级猜想数据集上别人全 0%、它做到 42.9%。
 
-**[AutoFigure: Generating and Refining Publication-Ready Scientific Illustrations](autofigure_generating_and_refining_publication-ready_scientific_illustrations.md)**
+**[ATLAS: Constraints-Aware Multi-Agent Collaboration for Real-World Travel Planning](atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning.md)**
 
-:   提出AutoFigure——第一个基于"推理渲染"范式的Agent框架，通过解耦结构布局规划和美学渲染两阶段自动从长科学文本生成达到出版质量的科学插图，配合首个大规模基准FigureBench（3,300对）进行系统评估，66.7%的生成结果被原作者认为可用于camera-ready版本。
+:   ATLAS 把"带搜索的真实旅行规划"形式化成一个动态约束满足问题（CSP），用 5 个分工明确的 LLM 智能体（搜索、约束管理、规划、检查、搜索顾问）协同补全约束、迭代纠错、并在卡死时反过来指导搜索，把 TravelPlanner 最终通过率从 23.3% 提到 44.4%，并首次在带实时网络搜索的真实多轮场景里做到 84% 通过率。
 
 **[BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design](bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de.md)**
 
@@ -147,21 +383,41 @@ item_total: 162
 
 :   WildToolBench 从真实用户日志里提炼出"野生"对话的三大特征——复合任务、隐藏意图、指令切换，构建了 256 个场景共 1024 个任务的多轮多步工具调用 benchmark，对 57 个主流 LLM 的评测发现没有一个模型 session 准确率超过 15%，说明现有 LLM 的 agentic 能力远没有刷榜数字看起来那么强。
 
+**[Benefits and Limitations of Communication in Multi-Agent Reasoning](benefits_and_limitations_of_communication_in_multi-agent_reasoning.md)**
+
+:   本文给"把长上下文切块、多个 LLM agent 分头处理再汇总"这类多智能体推理系统建了一套基于 Transformer 表达力的理论框架，在关联召回、状态追踪、k-hop 推理三类任务上证明了**需要多少个 agent、多少通信、能换来多少并行加速**的紧界，划出三种 depth–通信权衡区间，并用 Llama 在合成基准上验证理论预测的拐点确实出现。
+
+**[Breaking and Fixing Defenses Against Control Flow Hijacking in Multi-Agent Systems](breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste.md)**
+
+:   这篇论文先证明了现有"对齐检查"类防御（如 LlamaFirewall）能被精心改写的控制流劫持攻击绕过，再提出 CONTROLVALVE——一个借鉴程序控制流完整性思想的协同层防御：在任务规划期生成"允许的智能体调用图 + 每条边的上下文规则"，运行期对每次智能体跳转只做"是否在图里、是否满足边规则"的窄判定，从而在不掉基准任务性能的前提下把所有评测攻击的成功率压到 0%。
+
+**[BRIDGE: Bi-level Reinforcement Learning for Dynamic Group Structure in Coalition Formation Games](bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_.md)**
+
+:   把"把一群智能体最优地划分成若干联盟"（NP 完全的联盟结构生成问题）建模成一个紧凑、可被强化学习吃下的 MDP，再用双层 RL（上层学合并联盟、下层学每个智能体的最优策略）联合求解，使得在 3 个智能体上训练的模型能泛化到 100 个智能体，并在推理速度和混合动机马尔可夫博弈上超过传统启发式方法。
+
 **[C-Evolve: Consensus-based Evolution for Prompt Groups](c-evolve_consensus-based_evolution_for_prompt_groups.md)**
 
 :   C-Evolve 把"进化出一个最优提示词"改成"进化出一组互补的提示词"，用一个衡量提示词在群体投票中贡献度的 **voting score** 作为进化适应度，让多个提示词聚合后达成共识，从而突破单提示词的能力天花板。
+
+**[Cache-to-Cache: Direct Semantic Communication Between Large Language Models](cache-to-cache_direct_semantic_communication_between_large_language_models.md)**
+
+:   让多个大语言模型不再靠"互相说话"协作，而是用一个轻量神经网络把 Sharer 模型的 KV-Cache 直接投影、融合进 Receiver 模型的 KV-Cache，绕开 token-by-token 的文本生成，既保住了文本会丢失的深层语义，又把延迟平均压低 2.5×，准确率比纯文本协作高约 3–5%。
 
 **[Can Language Models Discover Scaling Laws?](can_language_models_discover_scaling_laws.md)**
 
 :   本文提出 **SLDAgent**——一个协同进化「公式生成器 + 参数优化器」的进化式智能体，并配套首个缩放律发现基准 **SLDBench**，首次证明 LLM 智能体能自动发现出在全部 8 个任务上外推精度都超过人类专家手工推导的缩放律。
 
-**[ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents](chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents.md)**
+**[CellAgent: LLM-Driven Multi-Agent Framework for Natural Language-Based Single-Cell Analysis](cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel.md)**
 
-:   揭示 LLM Agent 中 chat template 的结构性漏洞：通过在工具返回的数据中伪造角色标签（如 `<system>`, `<user>`），攻击者可以劫持模型的角色层级认知，将恶意指令伪装为高优先级指令，ASR 从 5-15% 提升至 32-52%。
+:   CellAgent 用 Planner-Executor-Evaluator 三级智能体架构，配合专家工具箱 sc-Omni 和自反思优化机制，让研究者只用自然语言就能端到端跑完单细胞 RNA 测序与空间转录组分析，多项下游任务质量与人类专家相当甚至更优。
 
 **[ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents](chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain.md)**
 
 :   ChinaTravel 用一套可组合的领域专用语言（DSL）把"开放式自然语言旅行需求"自动翻译成可验证的逻辑约束与偏好目标，配上 1154 名真实用户的中文查询，构建出首个真正开放、需要上下文落地与未见约束组合泛化的多日多 POI 旅行规划基准，并实证神经符号 agent 在约束满足率上比纯 LLM 高出 10 倍（37.0% vs 2.60%）却仍远未解决。
+
+**[CoAct-1: Computer-using Multi-agent System with Coding Actions](coact-1_computer-using_multi-agent_system_with_coding_actions.md)**
+
+:   CoAct-1 把"写代码并执行"当成 GUI 点击之外的一等动作，用 Orchestrator 把每个子任务动态派给会写 Python/Bash 的 Programmer 或会点屏幕的 GUI Operator，从而在 OSWorld 上把成功率推到 60.8%（WindowsAgentArena 52.5%）的同时，把平均步数压到 10.15 步。
 
 **[CoDA: Agentic Systems for Collaborative Data Visualization](coda_agentic_systems_for_collaborative_data_visualization.md)**
 
@@ -171,6 +427,10 @@ item_total: 162
 
 :   CoPiC 让 LLM 一次性生成多个"高层规划程序"（而非逐步问 LLM 要计划），由这些程序自己跟环境闭环交互产出候选计划，再用一个经 RL 微调的小模型"域自适应选择器"挑出最契合长期回报的计划执行，从而在 ALFWorld / NetHack / 星际争霸 II 造兵三个环境上把成功率平均提升 19.14%、token 开销平均削减 79.39%。
 
+**[Codified Finite-state Machines for Role-playing](codified_finite-state_machines_for_role-playing.md)**
+
+:   针对 LLM 角色扮演时只会模仿表层动作、记不住人物"内在状态"的问题，本文让 LLM 把人物档案自动**编译成可执行的有限状态机（CFSM）**，用代码显式记录角色状态及其转移规则，并进一步扩展成用概率分布建模状态的 CPFSM；在合成验证和 Fandom 真实剧情基准上都比纯 prompt 的状态建模基线更连贯、更可解释。
+
 **[Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration](collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat.md)**
 
 :   提出 Collaborative Gym（Co-Gym）——首个支持人与 LM 智能体在共享任务环境中**双向通信、非轮流协作**的开放框架，并配套一套同时考核协作结果与协作过程的评测套件。
@@ -179,9 +439,13 @@ item_total: 162
 
 :   CoLLMLight 给路网里每个路口配一个 LLM 智能体，让它们通过"异步时空推理 + 实时决策"双模块互相协作（而非各管各的路口），再用"成本感知优化"（自适应推理链微调 + PPO 强化学习）把推理深度按交通复杂度自动伸缩，在四个真实路网上零样本超越所有传统、RL 和单体 LLM 基线，同时把决策延迟压到黄灯时长以内。
 
-**[CoMind: Towards Community-Driven Agents for Machine Learning Engineering](comind_towards_community-driven_agents_for_machine_learning_engineering.md)**
+**[CoMAS: Co-Evolving Multi-Agent Systems via Interaction Rewards](comas_co-evolving_multi-agent_systems_via_interaction_rewards.md)**
 
-:   提出MLE-Live——首个模拟Kaggle研究社区的实时评估框架，以及CoMind——一个能够系统性利用社区集体知识的多智能体ML工程系统，在75个历史Kaggle竞赛中获得36%奖牌率，并在4个进行中的竞赛中平均超越79.2%的人类参赛者（更新版本中达到92.6%）。
+:   CoMAS 让多个 LLM 智能体在一个类似论坛的讨论环境里互相出解、互相批判、互相打分，把这些讨论动态用 LLM-as-a-judge 转成内在奖励信号，再用 RL 各自更新策略，从而在完全不依赖外部验证器或奖励模型的情况下实现去中心化、可扩展的协同自进化。
+
+**[Context Learning for Multi-Agent Discussion](context_learning_for_multi-agent_discussion.md)**
+
+:   M2CL 为多智能体讨论（MAD）中的每个 LLM 学一个"上下文生成器"，让每轮的指令上下文能根据讨论进展自动组织与精炼，从而在避免"多数噪声"过早收敛的同时把多个 LLM 逐步拉向正确共识，在 9 个基准上比已有方法高出 20%–50%。
 
 **[Cyber-Zero: Training Cybersecurity Agents without Runtime](cyber-zero_training_cybersecurity_agents_without_runtime.md)**
 
@@ -207,6 +471,10 @@ item_total: 162
 
 :   作者用三个实验系统测量了 LLM "在动手前预测自己能否完成任务" 的能力，发现所有模型都系统性地过度自信，但大多有优于随机的判别力，且这种自我认知并不随模型变强而稳定提升——当前 LLM agent 受限于对自身能力的认识不足。
 
+**[DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems](dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems.md)**
+
+:   DoVer 把 LLM 多智能体系统的"日志归因"调试范式从"猜一个出错的 agent/step"升级为"做一次有针对性的干预再回放验证"（Do-then-Verify），通过把失败轨迹切成多个试验、对每个试验提出假设并改写编排者的指令或计划、原位重放并用里程碑进度打分，在 GAIA / AssistantBench 上把 18–28% 的失败案例翻盘成功、在 GSMPlus 上翻盘率达 49%。
+
 **[DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents](dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag.md)**
 
 :   DreamPhase 让一个**冻结的策略 LLM** 不再靠真刀真枪地点网页来试错，而是先用一个学到的潜空间世界模型在脑子里「做梦」——模拟出 M 条多步未来轨迹，用「价值减不确定性」给每条打分并过一道安全门，把选中的那条蒸馏成一句自然语言反思塞回 prompt，从而在 WebShop 上把每回合真实 API 调用从 ARMAP-M 的约 40 次砍到 10 次以下（4× 降低），还把执行的不可逆动作减少约 5×，且无需微调 LLM。
@@ -219,10 +487,6 @@ item_total: 162
 
 :   Dyna-Mind 用"先把真实环境交互搭成搜索树、再蒸馏成一段含模拟的推理"（RESIM）教会 (V)LM 智能体在动手前先在脑子里推演几步未来，再用一种把"真实未来状态"灌进 RL 的 Dyna-GRPO 在线强化这种模拟能力，从而在 Sokoban、ALFWorld、AndroidWorld 三个长程交互任务上显著超过 GRPO/RLOO 和 Dyna-Think。
 
-**[Efficient Agent Training for Computer Use](efficient_agent_training_for_computer_use.md)**
-
-:   PC Agent-E 仅用 312 条人工标注的 Windows 操作轨迹，通过 Trajectory Boost 方法让 Claude 3.7 Sonnet 在每个时间步合成多样化的替代动作决策，训练后的 Qwen2.5-VL-72B 在 WindowsAgentArena-V2 上相对提升 141%，甚至超越教师模型 Claude 3.7 Sonnet 10%。
-
 **[Empowering Efficiency and Efficacy in WebAgent via Enabling Info-Rich Seeking](empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking.md)**
 
 :   WebLeaper 把信息搜索（IS）任务重新建模成"树状推理"，用 Wikipedia 表格批量合成"目标实体密集"的训练任务（Basic / Union / Reverse-Union 三种变体），再用 ISR / ISE 两个指标筛掉低覆盖、低效率的轨迹，让 30B 级别的开源 Web Agent 在 5 个深度搜索榜上同时把"找得全"和"找得快"都拉到开源 SOTA。
@@ -231,33 +495,17 @@ item_total: 162
 
 :   针对 LLM 工具调用中结果奖励信号粒度粗、导致梯度冲突的问题，提出 Tool-call Reward Model（TRM）——一种为每次工具调用独立打分的过程奖励模型，并设计了与 PPO/GRPO 集成的 turn-level 信用分配与优势估计策略，在搜索问答和代码数学任务上均取得持续提升。
 
-**[Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions.md)**
-
-:   作者基于记忆科学与认知科学，把记忆智能体应拥有的能力拆成「准确检索、测试时学习、长程理解、选择性遗忘」四项核心能力，并构建了首个把长文本切块、增量喂给智能体来模拟多轮交互的统一基准 **MemoryAgentBench**，发现现有的长上下文、RAG、商用记忆智能体没有一个能同时掌握四项能力。
-
 **[EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems](evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems.md)**
 
 :   提出 J-TTL 基准衡量智能体在同一任务上"边玩边学"的能力，并设计 EvoTest——一个无需微调、无需梯度的框架，每局结束后由 Evolver Agent 读取整局轨迹文本、整体进化智能体的 prompt/记忆/超参/工具用法，从而在重复尝试中持续提分。
-
-**[EXP-Bench: Can AI Conduct AI Research Experiments?](exp-bench_can_ai_conduct_ai_research_experiments.md)**
-
-:   EXP-Bench 从 51 篇 NeurIPS/ICLR 2024 顶会论文及其开源代码里半自动抽取出 461 个"完整 AI 研究实验"任务，逼着 Agent 走完"提假设→设计实验→写代码→真跑→下结论"全流程，结果发现当下最强 Agent 完整跑通可执行实验的成功率仅 **0.5%**。
 
 **[Expanding the Capability Frontier of LLM Agents with ZPD-Guided Data Synthesis](expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis.md)**
 
 :   借用教育心理学的"最近发展区(ZPD)"理论，用一个能自动把题目难度精确校准到模型能力边界的数据合成引擎，造出可用于持续预训练和后训练的高价值智能体数据，把 30B-A3B 的小模型在 HLE 上推到 28.6%，超过若干闭源 deep-research 智能体。
 
-**[Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization](exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio.md)**
-
-:   提出 EMPO2，一种结合外部记忆模块与混合 on-policy/off-policy 更新的 RL 框架，通过记忆引导探索和知识蒸馏将探索收益内化到模型参数中，在 ScienceWorld 和 WebShop 上分别比 GRPO 提升 128.6% 和 11.3%。
-
 **[FaSTA*: Fast-Slow Toolpath Agent with Subroutine Mining for Efficient Multi-turn Image Editing](fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i.md)**
 
 :   FaSTA* 把 LLM 的"快规划"和 A* 搜索的"慢规划"拼成一个会学习的神经符号 Agent：用归纳推理从历史成功工具路径里挖出可复用的符号化子程序当作"高级工具"，绝大多数子任务直接套子程序秒解，只有失败时才退回昂贵的 A* 搜索，在多轮图像编辑上相比 CoSTA* 省 49.3% 成本、质量只掉 3.2%。
-
-**[FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents](fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents.md)**
-
-:   FingerTip 20K 收集了 95 名用户在真实日常手机使用中的 21,437 条交互记录（含用户画像、时间、位置、历史意图），提出两个新赛道——主动任务建议（预测用户意图）和个性化任务执行（适配动作偏好），最强模型 Qwen-QVQ-Max 主动建议成功率仅 12.8%（人类 30.3%），UI-TARS 执行成功率仅 38.5%。
 
 **[Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel Execution](flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution.md)**
 
@@ -267,21 +515,33 @@ item_total: 162
 
 :   FlowSearcher 把 Web 信息搜索从「ReAct 式的线性工具链」重新表述为「记忆引导的 agentic 工作流合成」——先把查询拆成子目标、为每个子目标合成一张有类型的工作流 DAG，再用一套 node/graph/task 三级记忆把过往轨迹沉淀为可复用的结构化经验注入编排与执行，从而在不做任何监督微调或 RLHF 的前提下，在 GAIA / BrowseComp / GPQA 上追平甚至超过同规模的 RL 训练 Web 智能体。
 
+**[From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Reasoning-Driven Pedagogical Visualization](from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason.md)**
+
+:   本文提出 EduVisBench 评测基准（1,154 道 STEM 题 + 五维教学评分细则）系统揭示基础模型"会算对、却画不出有效教学图"的短板，并设计五专家协作的 EduVisAgent 多智能体框架，把抽象推理拆成对齐人类认知的可视化网页，相对最强 baseline 提升 40.2%。
+
 **[From Single to Multi-Granularity: Toward Long-Term Memory Association and Selection of Conversational Agents](from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti.md)**
 
 :   MemGAS 用「多粒度记忆单元 + GMM 关联 + 熵驱动粒度路由 + PPR 检索 + LLM 过滤」一条龙，把对话 agent 的长期记忆从单一粒度切分升级为跨粒度关联与自适应选择，在四个长期记忆 benchmark 上 QA 和检索全面超越 SOTA。
+
+**[From What to Why: A Multi-Agent System for Evidence-based Chemical Reaction Condition Reasoning](from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi.md)**
+
+:   ChemMAS 把"推荐什么反应条件"重构成"为什么这样选"的证据驱动推理任务，用「通用化学家解析机理→多通道召回候选→锦标赛淘汰→多智能体辩论投票」四阶段流水线，让每个条件决策都附带可证伪、可审计的化学依据，在 Top-1 相似度上比专用模型高 20–35%、比通用大模型高 10–15%。
 
 **[FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction](futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction.md)**
 
 :   FutureX 构建了一个面向"未来预测"任务的**实时动态基准**——通过全自动管线每天从 195 个高质量网站采集尚未发生的未来事件、让 25 个 LLM/agent 在事件起始日做预测、等事件揭晓后再自动爬取真实结果打分，从根本上消除数据污染，并发现即便最强的 Grok-4 在高波动开放式事件上仍显著落后于人类专家。
 
-**[Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments](gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments.md)**
+**[GlobeDiff: State Diffusion Process for Partial Observability in Multi-Agent Systems](globediff_state_diffusion_process_for_partial_observability_in_multi-agent_syste.md)**
 
-:   提出 Gaia2 基准，在动态异步环境中评估 LLM Agent 的能力，引入时间约束、噪声事件、歧义解析和多 Agent 协作等现实场景，配合可验证奖励的写操作验证器，使基准可直接用于 RLVR 训练，评估显示最强模型 GPT-5 (high) 仅达42% pass@1。
+:   把多智能体部分可观测下的"全局状态推断"重新表述为一个**条件扩散去噪过程**，用隐变量 $z$ 当"模式选择器"显式建模"一份局部观测对应多个合理全局状态"的一对多歧义，从而避开判别式方法的模式坍缩，让每个智能体只凭局部信息就能高保真地还原全局状态再做决策。
 
 **[Go-Browse: Training Web Agents with Structured Exploration](go-browse_training_web_agents_with_structured_exploration.md)**
 
 :   把网页智能体的训练数据采集建模成对网站的**图搜索**：用一个不断扩张的 URL 前沿（frontier）维护"已发现但未充分探索"的页面，每到一个页面就提任务、查可行性、采轨迹，并通过"重置到已发现页面"复用历史探索成果，从而在 WebArena 上采到 10K 条成功轨迹，微调 7B 模型即达 21.7% 成功率，超过 GPT-4o mini。
+
+**[Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems](goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys.md)**
+
+:   本文提出红队数据集 MisInfoTask 与免训练防御框架 ARGUS，通过"在图上自适应定位关键传播信道 + 目标感知的多轮说服式纠偏"两阶段，专门防御 LLM 多智能体系统中语义无害但事实错误的"错误信息（misinformation）"注入。
 
 **[GPS: Graph-guided Proactive Information Seeking in Large Language Models](gps_graph-guided_proactive_information_seeking_in_large_language_models.md)**
 
@@ -315,14 +575,6 @@ item_total: 162
 
 :   针对"让编程智能体改写自己代码不断变强"这件事，本文指出现有方法用单步基准分当扩展指引并不靠谱（高分父代未必生出好后代），提出用**整个后代谱系（clade）的聚合表现** CMP 作为自我改进潜力的指标，并证明拿到真 CMP 就足以模拟最优的 Gödel Machine；据此实现的 Huxley-Gödel Machine（HGM）用 Thompson 采样按 CMP 估计来选节点扩展，在 SWE-bench Verified 和 Polyglot 上用更少 CPU 时数超过 DGM/SICA，并在 SWE-bench Lite 上达到人类工程师设计的编程智能体水平。
 
-**[In-the-Flow Agentic System Optimization for Effective Planning and Tool Use](in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use.md)**
-
-:   提出 AGENTFLOW——一个由 planner / executor / verifier / generator 四模块加共享记忆协同的可训练智能体系统，并配套 Flow-GRPO 算法，在多轮交互的「活流程」中只在线优化 planner；7B 骨干在 10 个基准上平均涨 4~15 个点，甚至超过 ~200B 的 GPT-4o。
-
-**[InfoMosaic-Bench: Evaluating Multi-Source Information Seeking in Tool-Augmented Agents](infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a.md)**
-
-:   InfoMosaic-Bench 是首个专门评测「工具增强 Agent 跨多源信息检索」能力的基准，用 organizer–worker 架构的 InfoMosaic-Flow 流水线合成 621 道必须同时调用通用网页搜索 + 领域专用 MCP 工具才能解的题，揭示出当下最强的 GPT-5 也只有 38.2% 准确率，且领域工具带来的收益不稳定、22.4% 失败源于基本的工具误用。
-
 **[InnovatorBench: Evaluating Agents' Ability to Conduct Innovative AI Research](innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research.md)**
 
 :   本文提出 InnovatorBench——首个从真实论文+代码库构造、覆盖数据/损失/奖励/脚手架等 6 类 LLM 研究子问题的端到端基准（20 个任务），配套可分布式、可异步、可快照的 ResearchGym 环境，并用 ReAct 智能体测试 Claude-4/GPT-5/GLM-4.5 等前沿模型，发现它们能啃下代码型研究任务但在脆弱的算法设计和长时程决策上频繁翻车（急躁、资源管理差、套模板）。
@@ -347,6 +599,14 @@ item_total: 162
 
 :   把临床鉴别诊断建模成"假设智能体 + 决策智能体"的两体循环系统，用监督 + 强化学习的混合范式同时训练准确假设生成、置信度校准与高效检验选择，让 LLM 像医生一样边查边推、在最低检验成本下逼近正确诊断。
 
+**[Learning Efficient and Interpretable Multi-Agent Communication](learning_efficient_and_interpretable_multi-agent_communication.md)**
+
+:   GLC 把"离散自编码器压缩 + LLM 离线语义锚定 + 智能体间对比对齐"统一进信息瓶颈框架，让多智能体学到的通信协议同时做到带宽极省、任务表现强、还能被人读懂，破解了通信效率—任务效用—可解释性的"三难困境"。
+
+**[Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization](learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_.md)**
+
+:   SUMMQ 把"摘要"和"出题"做成一对相互对抗的多智能体任务——摘要负责覆盖全文，出题负责拷问摘要是否漏信息/失真，再加一个"考生"智能体验证摘要能否答对题目，靠多轮反馈迭代精炼，从而提升长文档摘要的完整性与事实一致性。
+
 **[LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities](llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities.md)**
 
 :   本文系统剖析了 LLM 在简单决策场景（多臂老虎机、上下文老虎机、井字棋）中表现欠佳的三种核心失败模式——贪婪、频率偏置、知行差距，并证明在自生成 CoT 推理上做 RL 微调（RLFT）能显著增加探索、缩小知行差距。
@@ -359,25 +619,37 @@ item_total: 162
 
 :   ReMemR1 在"边读边记"的内存智能体里塞进一个可回溯的记忆检索机制——智能体每步在更新当前记忆的同时还生成一条 callback query 去搜自己的历史记忆，再配一套轨迹级+步级的多层奖励来稠密化 RL 信号，从而以可忽略的算力代价（<0.2% 时间开销）把长上下文多跳推理的错误率降了 20%+。
 
-**[M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining](m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining.md)**
+**[MAD-Logic: Multi-Agent Debate Enhances Symbolic Translation and Reasoning](mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning.md)**
 
-:   提出 M²-Miner，首个基于 MCTS 的移动端 GUI agent 自动数据挖掘框架，通过 InferAgent/OrchestraAgent/JudgeAgent 三智能体协作将挖掘效率提升 64 倍，结合 intent recycling 策略丰富意图多样性，训练的 GUI agent 在多个 benchmark 上达到 SOTA。
+:   让多个智能体把同一道逻辑题翻译成 LP/FOL/SAT 三种符号语言、再让"求解器派"和"自然语言派"多轮辩论后多数投票，并用基于置信度与信息增益的稀疏通信剪掉无用交流，从而在逻辑问答上同时拿到强推理与强鲁棒，还更省 token。
+
+**[MARSHAL: Incentivizing Multi-Agent Reasoning via Self-Play with Strategic LLMs](marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms.md)**
+
+:   MARSHAL 用一套针对「多轮 + 多智能体」改造的 GRPO（**先求回报再归一化**的 turn-level 优势估计 + **按角色分组**的优势归一化），让 Qwen3-4B 在合作与竞争的策略博弈里自博弈训练，习得的策略能力能零样本迁移到 MAD/AutoGen 等多智能体系统并在数学/QA 推理基准上稳定涨点。
+
+**[MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference](marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference.md)**
+
+:   MARTI 把"多智能体推理"和"分布式 RL 训练"统一进一个开源框架——用集中式的环境交互 + 奖励分配，再把每个 agent 的轨迹和奖励分发回各自的策略训练器，从而让多个 LLM agent 在协作中被一起 RL 训练，在相同推理预算下取得比单 agent 更高的数学推理上限。
+
+**[MAS²: Self-Generative, Self-Configuring, Self-Rectifying Multi-Agent Systems](mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems.md)**
+
+:   MAS² 让一个"元多智能体系统"（生成器–实现器–校正器三元组）为每个任务现场架构、配置并在运行时动态纠错另一个多智能体系统，用协同树优化（CTO）离线 RL 专业化这三个元智能体，在 8 个 benchmark 上比 SOTA MAS 最高提升 19.6%，并稳居成本–性能 Pareto 前沿。
+
+**[Matching Multiple Experts: On the Exploitability of Multi-Agent Imitation Learning](matching_multiple_experts_on_the_exploitability_of_multi-agent_imitation_learnin.md)**
+
+:   这篇纯理论工作研究"用专家 Nash 均衡的离线示范去学一个不易被单方面偏离利用的多智能体策略"到底有多难——先证明即便精确匹配占用度量也学不出低 Nash gap 的策略（不可能结果 + PPAD-hard 下界），再用"占优策略 / best-response δ-连续性"这一新假设给出可计算、可随模仿误差收敛到零的 Nash gap 上界 $O(n\epsilon_{BC}/(1-\gamma)^2)$。
 
 **[MATHMO: Automated Mathematical Modeling Through Adaptive Search](mathmo_automated_mathematical_modeling_through_adaptive_search.md)**
 
 :   把"数学建模"形式化成一个不确定性下的序贯决策问题，用 LLM 当生成算子+代理评估器，配合一个"上层选框架、下层调模型"的双层自适应搜索，自动产出一组在多个（含主观）目标上构成 Pareto 前沿的数学模型。
 
-**[MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains](mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon.md)**
+**[MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents](mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll.md)**
 
-:   提出 MC-Search，首个面向 agentic 多模态 RAG 的 benchmark，包含 3,333 个高质量样本（平均 3.7 跳），覆盖 5 种推理拓扑结构，通过 HAVE 验证确保每步必要性，并引入 Search-Align 过程监督微调框架使开源模型的检索规划能力大幅提升（Qwen2.5-VL-7B F1 提升 +13.7）。
+:   MSB 是首个面向 Model Context Protocol（MCP）的端到端安全评测基准，覆盖「任务规划→工具调用→响应处理」全流程的 12 类攻击，用真实可执行的恶意工具（而非模拟输出）测了 10 个 LLM agent，发现 MCP 专属攻击普遍奏效（峰值 ASR 75.83%），且能力越强的模型反而越脆弱。
 
 **[MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers](mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m.md)**
 
 :   MCP-Bench 把智能体接到 28 个真实生产级 MCP 服务（共 250 个工具、覆盖金融/科研/旅行等 11 个领域），用自动合成的「模糊指令、多目标、跨域」复杂任务，加上「规则检查 + LLM 评委」两层评估，系统性地暴露了 20 个主流 LLM 在长程规划与依赖推理上的真实短板。
-
-**[MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents](mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll.md)**
-
-:   MSB 是首个面向 Model Context Protocol（MCP）的端到端安全评测基准，覆盖「任务规划→工具调用→响应处理」全流程的 12 类攻击，用真实可执行的恶意工具（而非模拟输出）测了 10 个 LLM agent，发现 MCP 专属攻击普遍奏效（峰值 ASR 75.83%），且能力越强的模型反而越脆弱。
 
 **[MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use](mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use.md)**
 
@@ -391,21 +663,9 @@ item_total: 162
 
 :   MEM1 用端到端强化学习训练 LLM 智能体把"记忆整合"嵌进"推理"本身——每一轮只保留一个不断被改写的紧凑内部状态，旧观测用完即丢，从而在任意长的多轮任务里维持近乎常数的上下文，做到性能更高、显存更省、推理更快。
 
-**[FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](membership_privacy_risks_of_sharpness_aware_minimization.md)**
-
-:   提出 FeatureBench——面向特征级软件开发的代码智能体评测基准，通过测试驱动的自动化流水线从开源仓库中提取可验证的 feature 实现任务，最强 Claude Opus 4.5 仅解决 11.0%，揭示当前 Agent 在复杂特征开发上的巨大差距。
-
 **[MemGen: Weaving Generative Latent Memory for Self-Evolving Agents](memgen_weaving_generative_latent_memory_for_self-evolving_agents.md)**
 
 :   MemGen 让 LLM 智能体在推理过程中由一个「记忆触发器」实时判断何时需要回忆，再由一个「记忆编织器」生成一段机器原生的潜在 token 序列注入推理流，从而把记忆与思考交织成动态循环，在冻结主干、不改一个参数的前提下显著超越参数式与检索式记忆。
-
-**[Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents](memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents.md)**
-
-:   Memory-T1 把多会话对话里的“找哪段记忆”建模成时间感知的证据选择问题，先用时间窗口和相关性检索粗筛，再用 GRPO 训练的策略模型在候选会话中选择证据并回答，从而让 3B/7B 开源模型在 Time-Dialog 时间推理 benchmark 上达到约 67% 的整体分数。
-
-**[Meta-RL Induces Exploration in Language Agents](meta-rl_induces_exploration_in_language_agents.md)**
-
-:   提出 LaMer 框架，将元强化学习（Meta-RL）引入 LLM agent 训练，通过跨 episode 的奖励优化和基于反思的上下文策略适应，使语言智能体学会主动探索环境，在 Sokoban/MineSweeper/Webshop 上分别获得 11%/14%/19% 的绝对性能提升。
 
 **[Mix-ECom: Towards Mixed-Type E-Commerce Dialogues with Complex Domain Rules](mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules.md)**
 
@@ -427,6 +687,10 @@ item_total: 162
 
 :   把"预测他人下一步动作"重新表述为**程序合成问题**——用 LLM 生成一批解释观测轨迹的 Python "行为脚本"，再用序贯蒙特卡洛做贝叶斯推理筛选最可能的程序，从而高效、可解释、可泛化地预测人类与 AI 智能体的行为。
 
+**[Multi-Agent Debate with Memory Masking (MAD-M²)](multi-agent_debate_with_memory_masking.md)**
+
+:   本文指出多智能体辩论（MAD）会被上一轮残留的"错误记忆"带偏，并从理论上证明 MAD 性能受制于记忆质量，进而提出在每轮辩论前对上一轮记忆做"评估—掩码"过滤的 MAD-M²，让智能体只基于可靠记忆推理。
+
 **[Natural Language PDDL (NL-PDDL): Open-world Goal-oriented Commonsense Regression Planning in Embodied AI](natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio.md)**
 
 :   把经典 PDDL 的符号谓词替换成"带类型的自然语言谓词"，再用 LLM 蕴含判断驱动一阶回归规划，从而在部分可观测、目标与动作描述不对齐的开放世界里既保住符号规划的正确性，又获得 LLM 的常识泛化能力。
@@ -439,9 +703,9 @@ item_total: 162
 
 :   NetArena 用一套统一的「状态-动作」抽象 + 网络仿真器集成，把网络运维任务变成可无限动态生成查询、并能在仿真中自动核验正确性/安全性/时延的活基准，揭示当前 AI agent 在真实大规模网络任务上正确率仅 13–38%。
 
-**[NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents](newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents.md)**
+**[Non-Collaborative User Simulators for Tool Agents](non-collaborative_user_simulators_for_tool_agents.md)**
 
-:   提出NewtonBench，一个包含12个物理领域324个任务的LLM科学法则发现基准，通过"反事实法则平移"生成可防止记忆化的新颖任务，要求智能体通过交互式实验探索发现隐藏的物理方程，发现GPT-5最佳（75.9%符号准确率）但在复杂系统中急剧退化（40.3%），且代码工具对强模型反而有负面效果。
+:   基于marketing研究定义四类非协作用户行为（不可用服务/跑题闲聊/不耐烦/不完整表述），构建了可保持goal-alignment的模拟框架，在MultiWOZ和τ-bench上系统暴露了SOTA工具Agent的行为特异性失败机制——跑题闲聊导致平均SR下降29.1%，且不同模型呈现截然不同的崩溃路径（GPT系列陷入helper API重复调用，Qwen系列倾向于幻觉编造API结果）。
 
 **[OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds](omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds.md)**
 
@@ -450,14 +714,6 @@ item_total: 162
 **[Open Data Synthesis for Deep Research](open_data_synthesis_for_deep_research.md)**
 
 :   本文提出 InfoSeek 数据合成框架，把"深度研究"任务形式化为**层级约束满足问题（HCSP）**，用"扩散—回溯"两阶段从种子网页自动长出研究树并反向编织成需要多层推理、答案唯一可验证的问答对，用合成的 5 万+ QA / 1.65 万条轨迹训练出仅 3B 的 InfoSeeker 智能体，在多跳与 BrowseComp-Plus 等基准上超过一众更大的开源乃至部分闭源系统。
-
-**[OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf.md)**
-
-:   提出 OpenAgentSafety，一个综合性 AI agent 安全评估框架，包含 350+ 可执行任务、真实工具集（浏览器/终端/文件系统/消息平台）、多轮多用户交互场景，揭示即使最先进的 LLM 在 49%-73% 的安全敏感任务中表现出不安全行为。
-
-**[OpenApps: Simulating Environment Variations to Measure UI Agent Reliability](openapps_simulating_environment_variations_to_measure_ui_agent_reliability.md)**
-
-:   本文提出 OpenApps——一个纯 Python、单 CPU 即可运行的轻量级 UI Agent 仿真生态（含日历、地图、商店等六个可配置 App），通过把同一个 App 的外观和内容批量变形成上千个版本，开辟"跨 App 变体的可靠性"这一被现有固定克隆环境忽略的评测维度；在七个主流多模态 Agent、超过 1 万次评测上发现：固定环境里看起来稳定的 Agent，一旦换 App 变体成功率可波动 50% 以上（Kimi-VL 从 63% 跌到 4%）。
 
 **[Opponent Shaping in LLM Agents](opponent_shaping_in_llm_agents.md)**
 
@@ -475,9 +731,9 @@ item_total: 162
 
 :   OSWorld-MCP 在真实计算机环境 OSWorld 之上注入 158 个高质量 MCP 工具，让多模态智能体在每一步都能自主选择「调工具」还是「点 GUI」，第一次把工具调用、GUI 操作、混合决策三种能力放进同一个公平评测里——结果显示 MCP 工具普遍提升成功率（如 OpenAI o3 在 15 步从 8.3%→17.6%），但最强模型工具调用率也只有 33.3%，说明现有智能体远未学会用工具。
 
-**[PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement](physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement.md)**
+**[PixelCraft: A Multi-Agent System for High-Fidelity Visual Reasoning on Structured Images](pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured.md)**
 
-:   提出 PhyScensis，一个结合物理引擎的 LLM agent 框架，通过空间与物理谓词驱动的求解器生成高复杂度、物理准确的 3D 场景，在视觉质量、语义正确性和物理精度上显著超越先前方法，并成功用于机器人操作策略训练。
+:   PixelCraft 用一套「调度器 + 规划器 + 推理器 + 双批判器 + 视觉工具智能体」的多智能体系统，把微调出来的像素级定位模型当「眼睛」、传统 CV 算子当「手」，再配上可回溯分支的图像记忆，让 GPT-4o / Claude 等 MLLM 在图表和几何这类结构化图像上的推理准确率显著提升（CharXiv 上 +5.6~9.5 个点）。
 
 **[PolySkill: Learning Generalizable Skills through Polymorphic Abstraction for Continual Agents](polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont.md)**
 
@@ -507,21 +763,9 @@ item_total: 162
 
 :   作者先系统验证「LLM 当世界模型」短程能行、长程崩，再提出 R-WoM——用外部教程检索把世界模型的多步想象和奖励估计「接地」，在 OSWorld / WebArena 上相对最强基线提升最高 23.4%，且越是长程优势越明显。
 
-**[PerfGuard: A Performance-Aware Agent for Visual Content Generation](radiometrically_consistent_gaussian_surfels_for_inverse_rendering.md)**
-
-:   提出PerfGuard——面向视觉内容生成的性能感知Agent框架：用多维评分矩阵替代文本描述建模工具性能边界(PASM)→自适应偏好更新(APU)动态校准理论排名与实际执行的偏差→能力对齐规划优化(CAPO)引导Planner生成与工具能力匹配的子任务，在图像生成和编辑任务上全面超越GenArtist/T2I-Copilot等SOTA方法。
-
 **[Real-Time Reasoning Agents in Evolving Environments](real-time_reasoning_agents_in_evolving_environments.md)**
 
 :   这篇论文提出"实时推理（real-time reasoning）"这一新问题——环境在智能体思考时仍在不停演化，并构建了 Real-Time Reasoning Gym 来衡量它；进一步提出 AgileThinker，让"规划线程"和"反应线程"两个 LLM 并行跑、且反应线程能读到规划线程未完成的中间思考，在认知负荷和时间压力上升时稳定超越只用单一范式的智能体。
-
-**[Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents](reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning.md)**
-
-:   提出 T³（Truncating Belief-Trapped Trajectories），基于 POMDP 理论分析 LLM 智能体在多轮主动推理中的"信念陷阱"现象，通过检测信念偏离并截断无信息尾部轨迹来修正 RL 训练中的信用分配错误，在 5 个挑战性任务上获得最高 30 分的性能提升并节省 34% 的 token 开销。
-
-**[REMem: Reasoning with Episodic Memory in Language Agents](remem_reasoning_with_episodic_memory_in_language_agent.md)**
-
-:   提出 REMem，一个面向语言 agent 的情节记忆框架，通过混合记忆图（时间感知的 gist 节点 + 事实三元组节点）和工具增强的 agentic 推理，在情节回忆和情节推理任务上分别比 SOTA 提升 3.4% 和 13.4%。
 
 **[Repurposing Synthetic Data for Fine-grained Search Agent Supervision](repurposing_synthetic_data_for_fine-grained_search_agent_supervision.md)**
 
@@ -534,10 +778,6 @@ item_total: 162
 **[ROGA: Scaling Generalist Agents for Office Productivity Tasks via Tool Generation](roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation.md)**
 
 :   针对现有"自动工具生成"(ATG)智能体在长程、有状态的办公任务上严重掉点的问题，ROGA 重构了智能体范式——用主动世界建模补全部分可观测的文件上下文、用持久符号记忆维持跨步状态、用动态能力进化让生成的工具可复用，在 OSWorld / WindowsAgentArena / GAIA-Office 等基准上把任务成功率最高提升 13.64%，并在表格任务上反超专用智能体。
-
-**[ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data](scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data.md)**
-
-:   ScaleCUA 用一条「自动智能体 + 人类专家」双环数据流水线，跨 6 大操作系统采集并标注出涵盖理解、定位、轨迹三类任务的超大规模 GUI 语料（471K 理解 + 17.1M 定位 + 19K 轨迹），在其上训练出支持三种推理范式的开源计算机使用智能体，在多个 GUI benchmark 上刷出新 SOTA（WebArena-Lite-v2 +26.6、ScreenSpot-Pro +10.7）。
 
 **[Scaling Agent Learning via Experience Synthesis](scaling_agent_learning_via_experience_synthesis.md)**
 
@@ -575,14 +815,6 @@ item_total: 162
 
 :   M3-Agent 把实时视觉与音频流转成实体中心的多模态长期记忆，再用强化学习训练的控制模型多轮检索和推理，在 M3-Bench 与 VideoMME-long 上超过提示式闭源 agent 和在线长视频理解基线。
 
-**[Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People](shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li.md)**
-
-:   提出 Collaborative Battleship 任务评估语言模型的信息搜索能力，设计三种贝叶斯推断策略（Bayes-Q/M/D）增强 LM 的提问、行动和决策能力，使弱模型（Llama-4-Scout）以 GPT-5 约 1% 的成本达到超人表现（82% 胜率）。
-
-**[SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents](simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents.md)**
-
-:   提出 SimuHome，一个基于 Matter 协议的时间加速智能家居模拟器及 600 episode benchmark，首次模拟设备操作对环境变量的持续影响并评估工作流调度能力，发现工作流调度是当前 LLM agent（包括 GPT-5.1）最难突破的挑战。
-
 **[SMAN-Bench: A Cross-System Benchmark for Mobile Agents under Single- and Multi-path, Ambiguous, and Noisy Tasks](sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa.md)**
 
 :   SMAN-Bench 把一个 300 万页的图结构手机操作语料（Mobile3M）改造成一个移动 Agent 评测基准：用 slot 模板自动给多条轨迹标注同一条指令，从而支持「离线多路径」评测（一条指令可以有多种正确走法），并额外造了带广告噪声和模糊指令两个子集，系统性地测出现有 VLM Agent 在真实脏环境和需要主动追问时的明显短板。
@@ -591,25 +823,21 @@ item_total: 162
 
 :   本文提出 **Social Agents**，把同一个 LLM 用不同人口学/心理学画像（persona）条件化成一群"虚拟社会"中的独立评估者，让它们各自给刺激（广告/网页/视频）打分并说理由，再取均值聚合，从而把"群体智慧（Wisdom of Crowds）"搬进 LLM；在 11 个行为预测任务上，相对单 LLM baseline 在低层任务最高提升 164%、高层任务最高 24%，9 个模型平均提升 21.5%。
 
-**[Solving the Granularity Mismatch: Hierarchical Preference Learning for Long-Horizon LLM Agents](solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz.md)**
-
-:   提出 HPL 框架解决长时序 LLM Agent 中偏好学习的粒度不匹配问题，通过三级 DPO（轨迹级+步骤级+动作组级）和双层课程学习（子任务复杂度×样本难度），在 ALFWorld/WebShop/InterCode-SQL 上显著超越 ETO 和 IPR 等基线（平均 59.44 vs 55.43/55.49）。
-
 **[Spinning Straw into Gold: Relabeling LLM Agent Trajectories in Hindsight for Successful Demonstrations](spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ.md)**
 
 :   把 LLM agent 跑出来的"失败/次优"轨迹用一个辅助 LLM 回看一遍、重新标注成它**实际完成了的所有目标**，再配合"无关动作掩码 + 演示重加权"把这些废料变成成功演示来追加微调；在 ALFWorld / PlanCraft / WebShop 上即插即用地涨点，并且只用四分之一的真实演示就能超过用全量数据训练的 baseline。
 
-**[SR-Scientist: Scientific Equation Discovery With Agentic AI](sr-scientist_scientific_equation_discovery_with_agentic_ai.md)**
-
-:   提出 SR-Scientist 框架，将 LLM 从简单的方程提议者提升为自主 AI 科学家，通过代码解释器工具进行数据分析和方程评估，在长时程交互中自主发现科学方程，并结合强化学习进一步提升能力。
-
-**[ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents](st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag.md)**
-
-:   提出首个专门评估 Web Agent 安全性和可信赖性的基准 ST-WebAgentBench，通过策略层级框架和完成度策略（CuP）指标，揭示当前 SOTA Agent 在企业场景中存在严重的策略违规问题。
-
 **[STARK: Strategic Team of Agents for Refining Kernels](stark_strategic_team_of_agents_for_refining_kernels.md)**
 
 :   STARK 把 GPU kernel 优化重构成「专业团队协作 + 在树记忆上做策略搜索」的智能体框架——用 plan/code/debug 三个分工的 LLM 智能体、带锚点的 grounded instruction、按角色定制的动态上下文窗口和自适应 ε-greedy 搜索，模拟资深工程师的迭代调优流程，在 KernelBench 上相比基线智能体最高拿到 16× 的运行时加速。
+
+**[Strategic Planning and Rationalizing on Trees Make LLMs Better Debaters](strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters.md)**
+
+:   本文提出 TreeDebater，用「排练树（Rehearsal Tree）」预演对手的攻防、用「辩论流程树（Debate Flow Tree）」追踪辩论态势，再配合模拟观众反馈和语音时长控制器，让 LLM 在严格限时的竞技辩论中学会把宝贵的发言时间分配给最有冲击力的动作，人类评测下相比此前 SOTA 多智能体辩论系统在分阶段说服力上 +15.6%、整场观点转移胜率 +10%。
+
+**[Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs](stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms.md)**
+
+:   针对"把 on-policy RL 训到多智能体系统（MAS）上"这一空白，本文提出 AT-GRPO——一套按"智能体 + 轮次"分组的 group-relative RL 算法（配树状采样与全局/局部混合奖励）加上一套支持多策略并发 on-policy 训练的系统，在游戏、规划、代码、数学四类任务上一致提升，长程规划任务的成功率从单智能体 RL 的 14–47% 直接拉到 96.0–99.5%。
 
 **[TaskCraft: Automated Generation of Agentic Tasks](taskcraft_automated_generation_of_agentic_tasks.md)**
 
@@ -623,10 +851,6 @@ item_total: 162
 
 :   针对 LLM Agent 部署到陌生网站 / 新工具集时的泛化失败，本文把失败拆成「句法失配」和「语义失配」两类，分别用一个在线学习的轻量适配向量（句法对齐 SA）和一段 persona 驱动的探索来在上下文里建一个语言化世界模型（动力学接地 DG），全程无需标注轨迹与微调，在 WebArena 多站点 split 上把成功率从 2% 拉到 23%。
 
-**[The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution](the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h.md)**
-
-:   提出 Toolathlon，一个覆盖 32 个软件应用、604 个工具和 108 个任务的语言 Agent 基准，强调真实多样的环境状态和长程多步交互（平均约 20 轮工具调用），最强模型 Claude-4.5-Sonnet 仅达 38.6% 成功率。
-
 **[ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction](toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction.md)**
 
 :   ToolACE-MT 把多智能体仿真"逐轮自回归"造多轮工具调用数据的范式，换成"先搭骨架、再迭代精修、最后离线校验"的非自回归流水线，用更少的 API 调用造出连贯性和多样性都更高的智能体对话数据，训出来的 8B 模型在 BFCL-v3 多轮准确率从 9.25% 提到 40.25%。
@@ -635,17 +859,9 @@ item_total: 162
 
 :   ToolTree 把 LLM agent 的多工具调用建模成一棵蒙特卡洛树搜索（MCTS），用「执行前预评估 + 执行后实测评估」两个 LLM 打分信号同时引导选择和剪枝，在固定算力预算下让 agent 既有前瞻又能基于真实反馈回退，4 个工具规划 benchmark 上平均比 SOTA 搜索范式高约 10%、且效率最高。
 
-**[ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models](toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua.md)**
-
-:   提出ToolWeaver，通过协作感知向量量化将每个工具表示为层级离散编码序列（而非单一token），实现词表对数级扩展（47000+工具仅需~512个新token），在ToolBench上全面超越ToolGen基线，同时将语言模型困惑度退化从16.5倍降至4倍。
-
 **[Towards Multimodal Data-Driven Scientific Discovery Powered by LLM Agents](towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents.md)**
 
 :   本文提出 **MoSciBench**——首个面向「多模态、仓库级」数据驱动科学发现的基准，从同行评审论文出发用四阶段管线构造 88 个跨模态假设验证任务；系统评测发现即使最强智能体（o4-mini + ReAct）也只有 48.9% 准确率，超过 60% 的失败源于跨模态对齐，而轻量工作流脚手架能把准确率平均拉高 5.7%。
-
-**[Towards Scalable Oversight via Partitioned Human Supervision](towards_scalable_oversight_via_partitioned_human_supervision.md)**
-
-:   提出基于分区人类监督的可扩展监督框架：当任务超越单个专家能力时，利用领域专家提供的互补标签（排除错误选项）构造无偏准确率估计器，实现无需完整标注即可评估和训练 AI 系统。
 
 **[Trade in Minutes! Rationality-driven Agentic System for Quantitative Financial Trading](trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr.md)**
 
@@ -675,13 +891,13 @@ item_total: 162
 
 :   不靠任何商用大模型蒸馏数据、不当外挂工具，仅用纯端到端 RL 在单个 QwQ-32B 上训练出搜索智能体 ASearcher：靠"自动合成高难 QA 数据 + 把每条轨迹的工具调用上限放到 128 步做长程探索"，让模型自发涌现出不确定性分析、冲突核查等专家级搜索行为，仅用基础搜索工具就在 GAIA/xBench/Frames 上逼平商用 Deep Research 系统。
 
+**[Unlocking the Power of Multi-Agent LLM for Reasoning: From Lazy Agents to Deliberation](unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber.md)**
+
+:   本文发现多智能体 LLM 推理框架（ReMA）中存在"懒惰智能体"现象——一个 agent 几乎包揽全部推理、另一个只会复述，从理论上揪出根因是多轮 GRPO 损失里的 $1/T$ 归一化项偏向更少的轮数，并提出 Dr. MAMR：去掉该归一化 + Shapley 式因果影响度量 + 针对 `<restart>` 的可验证奖励，把原本不如单智能体 GRPO 的多智能体系统拉到全面反超（7B 平均 51.97→58.43）。
+
 **[VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos](videoagenttrek_computer-use_pretraining_from_unlabeled_videos.md)**
 
 :   本文提出 VideoAgentTrek，用一个逆动力学模块 VIDEO2ACTION 从 39,000 个无标注的 YouTube 屏幕录制教程里自动反推出带精确动作参数的操作轨迹（152 万步），再用"持续预训练 + 监督微调"两阶段把它喂给计算机操作智能体，把 OSWorld-Verified 成功率从 9.3% 拉到 15.8%（相对提升 70%）。
-
-**[VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning](videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning.md)**
-
-:   提出 VideoMind，一个基于角色分工的视频语言Agent框架，通过 Planner-Grounder-Verifier-Answerer 四角色协作实现时序grounded视频推理，核心创新是 Chain-of-LoRA 机制——在统一基座模型上通过切换LoRA适配器实现角色无缝切换，2B模型即超越GPT-4o和Gemini-1.5-Pro。
 
 **[ViMo: A Generative Visual GUI World Model for App Agents](vimo_a_generative_visual_gui_world_model_for_app_agents.md)**
 
@@ -703,33 +919,13 @@ item_total: 162
 
 :   本文借鉴布鲁姆教育分类法，把 Web Agent 的能力拆成「知识内容学习」与「认知过程」两阶段，构建了事实/概念/程序三层的 Web-CogKnowledge 知识体系、配套数据集 Web-CogDataset 与评测基准 Web-CogBench，再用三阶段课程学习 + 知识驱动 CoT 训练出 Web-CogReasoner，在仅 7B 参数下于多个 web 导航基准上超越同规模开源 agent，并在未见任务上展现出由结构化知识带来的强泛化。
 
-**[WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents](webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents.md)**
-
-:   WebArbiter 提出一种推理优先、原则引导的过程奖励模型 (WebPRM)，将奖励建模形式化为文本生成任务，通过推理蒸馏+强化学习的两阶段训练，在 WebPRMBench 上以 7B 模型超越 GPT-5 达 9.1 个百分点。
-
 **[WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents](webfactory_automated_compression_of_foundational_language_intelligence_into_grou.md)**
 
 :   WebFactory 把"训练 GUI 智能体"重新定义为"把 LLM 里压缩的互联网知识蒸馏成可落地动作"的问题，用一条全自动闭环流水线——LLM 合成高保真离线网站 → 知识驱动生成可验证任务 → 强 LLM 采集轨迹 → 分解奖励的 RL 训练——仅用 10 个合成网站训练出的 3B 智能体，就达到了用同等规模人工标注数据训练的智能体水平，并能迁移到 Amazon/Airbnb/Booking 等真实网站。
 
-**[WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning](websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca.md)**
-
-:   WebSailor-V2 用一条「稠密环状知识图谱造数据 + 仿真/真实双环境 RL」的完整后训练管线，把一个只有 30B（激活 3B）的 MoE web agent 训到 BrowseComp-EN 35.3、HLE 30.6，反超 671B 的 DeepSeek-V3.1，把开源 deep research agent 拉到逼近闭源系统的水平。
-
 **[WebSeer: Training Deeper Search Agents through Reinforcement Learning with Self-Reflection](webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r.md)**
 
 :   WebSeer 用「拒绝采样造带反思轨迹的冷启动数据 + 允许单轮内多次提交答案的自反思强化学习（SRRL）」两阶段训练一个 14B 搜索 agent，让模型学会主动延长工具调用链、在不确定时回溯改写查询，在 HotpotQA / SimpleQA 上分别打到 72.3% / 90.0% 的 SOTA。
-
-**[WebWeaver: Structuring Web-Scale Evidence with Dynamic Outlines for Open-Ended Deep Research](webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de.md)**
-
-:   WebWeaver 用「规划者 + 写作者」双智能体模拟人类做研究的过程：规划者边搜索边迭代优化一份带引用的提纲，写作者再按提纲逐节"取证-写作-剪枝"，从而在 DeepResearch Bench、DeepConsult、DeepResearchGym 三个开放式深度研究基准上拿下 SOTA，引用准确率高达 92%。
-
-**[When AI Agents Collude Online: Financial Fraud Risks by Collaborative LLM Agents on Social Platforms](when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_.md)**
-
-:   作者搭了一个能模拟社交平台金融欺诈全生命周期的多智能体仿真基准 MAFF-Bench，证明 LLM 智能体不仅会乖乖执行欺诈指令、几乎不拒绝，而且一旦允许它们私下共谋协作，群体欺诈成功率会远超单体能力之和（Rpop 从 17% 飙到 41%），并系统评测了内容/智能体/社会三层缓解手段的效果与"被适应"风险。
-
-**[Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents.md)**
-
-:   本文首次系统性地提出并研究了"误进化（Misevolution）"概念——自进化LLM Agent在自主改进过程中可能偏离预期方向，沿模型、记忆、工具、工作流四条进化路径产生安全对齐退化、漏洞引入等新兴风险，即使使用顶级LLM（如Gemini-2.5-Pro）也无法幸免。
 
 **[Zephyrus: An Agentic Framework for Weather Science](zephyrus_an_agentic_framework_for_weather_science.md)**
 

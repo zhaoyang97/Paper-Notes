@@ -30,7 +30,7 @@ item_total: 5
 
 **🔬 ICLR2027** · **5** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (8)](../../AAAI2027/vlm_efficiency/index.md) · [🧠 NeurIPS2026 (11)](../../NeurIPS2026/vlm_efficiency/index.md) · [💬 EMNLP2026 (4)](../../EMNLP2026/vlm_efficiency/index.md) · [🎞️ ECCV2026 (62)](../../ECCV2026/vlm_efficiency/index.md) · [📷 CVPR2026 (63)](../../CVPR2026/vlm_efficiency/index.md) · [🔬 ICLR2026 (18)](../../ICLR2026/vlm_efficiency/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (8)](../../AAAI2027/vlm_efficiency/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/vlm_efficiency/index.md) · [🎞️ ECCV2026 (8)](../../ECCV2026/vlm_efficiency/index.md) · [📷 CVPR2026 (63)](../../CVPR2026/vlm_efficiency/index.md) · [🔬 ICLR2026 (18)](../../ICLR2026/vlm_efficiency/index.md) · [💬 ACL2026 (6)](../../ACL2026/vlm_efficiency/index.md)
 
 🔥 **高频主题：** 多模态 ×2
 

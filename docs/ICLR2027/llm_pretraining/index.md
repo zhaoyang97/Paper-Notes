@@ -58,7 +58,7 @@ item_total: 20
 
 **🔬 ICLR2027** · **20** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🧠 NeurIPS2026 (53)](../../NeurIPS2026/llm_pretraining/index.md) · [💬 EMNLP2026 (9)](../../EMNLP2026/llm_pretraining/index.md) · [🎞️ ECCV2026 (15)](../../ECCV2026/llm_pretraining/index.md) · [📷 CVPR2026 (6)](../../CVPR2026/llm_pretraining/index.md) · [🔬 ICLR2026 (79)](../../ICLR2026/llm_pretraining/index.md) · [💬 ACL2026 (12)](../../ACL2026/llm_pretraining/index.md)
+📌 **同领域跨会议浏览：** [🧠 NeurIPS2026 (17)](../../NeurIPS2026/llm_pretraining/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/llm_pretraining/index.md) · [📷 CVPR2026 (6)](../../CVPR2026/llm_pretraining/index.md) · [🔬 ICLR2026 (79)](../../ICLR2026/llm_pretraining/index.md) · [💬 ACL2026 (13)](../../ACL2026/llm_pretraining/index.md) · [🧪 ICML2026 (27)](../../ICML2026/llm_pretraining/index.md)
 
 **[Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training](broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t.md)**
 

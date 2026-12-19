@@ -15,66 +15,66 @@ tags:
   - "对抗鲁棒"
   - "推理"
 item_list:
-  - u: "3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/"
-    t: "3DCS: Datasets and Benchmark for Evaluating Conformational Sensitivity in Molecular Representations"
-  - u: "a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/"
-    t: "A Cross-Species Neural Foundation Model for End-to-End Speech Decoding"
-  - u: "a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/"
-    t: "A Diffusion Model to Shrink Proteins While Maintaining Their Function"
-  - u: "a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/"
-    t: "A Foundation Model with Multi-Variate Parallel Attention to Generate Neuronal Activity"
-  - u: "a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/"
-    t: "A Genetic Algorithm for Navigating Synthesizable Molecular Spaces"
-  - u: "a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/"
-    t: "A Joint Diffusion Model with Pre-Trained Priors for RNA Sequence-Structure Co-Design"
-  - u: "a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/"
-    t: "A New Paradigm for Genome-wide DNA Methylation Prediction Without Methylation Input"
-  - u: "a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/"
-    t: "A Resolution-Agnostic Geometric Transformer for Chromosome Modeling Using Inertial Frame"
-  - u: "a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/"
-    t: "A tale of two tails: Preferred and anti-preferred natural stimuli in visual cortex"
-  - u: "adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/"
-    t: "Adaptive Data-Knowledge Alignment in Genetic Perturbation Prediction"
-  - u: "align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/"
-    t: "Align Your Structures: Generating Trajectories with Structure Pretraining for Molecular Dynamics"
-  - u: "animal_behavioral_analysis_and_neural_encoding_with_transformer-based_self-super/"
-    t: "Animal behavioral analysis and neural encoding with transformer-based self-supervised pretraining"
+  - u: "extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/"
+    t: "Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction"
+  - u: "dcfold_efficient_protein_structure_generation_with_single_forward_pass/"
+    t: "DCFold: Efficient Protein Structure Generation with Single Forward Pass"
+  - u: "exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/"
+    t: "Exploring Synthesizable Chemical Space with Iterative Pathway Refinements"
+  - u: "driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/"
+    t: "DriftLite: Lightweight Drift Control for Inference-Time Scaling of Diffusion Models"
+  - u: "heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/"
+    t: "HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data"
+  - u: "vcworld_a_biological_world_model_for_virtual_cell_simulation/"
+    t: "VCWorld: A Biological World Model for Virtual Cell Simulation"
+  - u: "scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/"
+    t: "scDFM: Distributional Flow Matching for Robust Single-Cell Perturbation Prediction"
+  - u: "ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/"
+    t: "Ultra-Fast Language Generation via Discrete Diffusion Divergence Instruct"
+  - u: "heurekabench_a_benchmarking_framework_for_ai_co-scientist/"
+    t: "HeurekaBench: A Benchmarking Framework for AI Co-scientist"
+  - u: "discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/"
+    t: "Discrete Diffusion Trajectory Alignment via Stepwise Decomposition"
+  - u: "distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/"
+    t: "DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials"
   - u: "antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo/"
     t: "Antibody: Strengthening Defense Against Harmful Fine-Tuning for Large Language Models via Attenuating Harmful Gradient Influence"
-  - u: "antigenlm_structure-aware_dna_language_modeling_for_influenza/"
-    t: "AntigenLM: Structure-Aware DNA Language Modeling for Influenza"
-  - u: "automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/"
-    t: "Automatic and Structure-Aware Sparsification of Hybrid Neural ODEs with Application to Glucose Prediction"
-  - u: "automatic_image-level_morphological_trait_annotation_for_organismal_images/"
-    t: "Automatic Image-Level Morphological Trait Annotation for Organismal Images"
-  - u: "beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/"
-    t: "Beyond Ensembles: Simulating All-Atom Protein Dynamics in a Learned Latent Space"
-  - u: "beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/"
-    t: "Beyond Grid-Locked Voxels: Neural Response Functions for Continuous Brain Encoding"
-  - u: "biobo_biology-informed_bayesian_optimization_for_perturbation_design/"
-    t: "BioBO: Biology-informed Bayesian Optimization for Perturbation Design"
-  - u: "biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/"
-    t: "BioMD: All-atom Generative Model for Biomolecular Dynamics Simulation"
-  - u: "capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/"
-    t: "CAPSUL: A Comprehensive Human Protein Benchmark for Subcellular Localization"
-  - u: "cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/"
-    t: "CDBridge: A Cross-omics Post-training Bridge Strategy for Context-aware Biological Modeling"
-  - u: "cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/"
-    t: "CellDuality: Unlocking Biological Reasoning in LLMs with Self-Supervised RLVR"
-  - u: "clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/"
-    t: "Clustering by Denoising: Latent Plug-and-Play Diffusion for Single-Cell Embeddings"
-  - u: "confhit_conformal_generative_design_with_oracle_free_guarantees/"
-    t: "ConfHit: Conformal Generative Design with Oracle Free Guarantees"
-  - u: "constrained_diffusion_for_protein_design_with_hard_structural_constraints/"
-    t: "Constrained Diffusion for Protein Design with Hard Structural Constraints"
-  - u: "continuous_multinomial_logistic_regression_for_neural_decoding/"
-    t: "Continuous Multinomial Logistic Regression for Neural Decoding"
-  - u: "controllable_diffusion-based_generation_for_multi-channel_biological_data/"
-    t: "Controllable Diffusion-based Generation for Multi-channel Biological Data"
-  - u: "controllable_sequence_editing_for_biological_and_clinical_trajectories/"
-    t: "Controllable Sequence Editing for Biological and Clinical Trajectories"
+  - u: "wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/"
+    t: "WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport"
+  - u: "a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/"
+    t: "A Genetic Algorithm for Navigating Synthesizable Molecular Spaces"
+  - u: "verifier-constrained_flow_expansion_for_discovery_beyond_the_data/"
+    t: "Verifier-Constrained Flow Expansion for Discovery Beyond the Data"
   - u: "controlling_repetition_in_protein_language_models/"
     t: "Controlling Repetition in Protein Language Models"
+  - u: "protein_structure_tokenization_via_geometric_byte_pair_encoding/"
+    t: "Protein Structure Tokenization via Geometric Byte Pair Encoding"
+  - u: "syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/"
+    t: "SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling"
+  - u: "thompson_sampling_via_fine-tuning_of_llms/"
+    t: "Thompson Sampling via Fine-Tuning of LLMs"
+  - u: "enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/"
+    t: "Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions"
+  - u: "learning_molecular_chirality_via_chiral_determinant_kernels/"
+    t: "Learning Molecular Chirality via Chiral Determinant Kernels"
+  - u: "cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/"
+    t: "CryoNet.Refine: A One-step Diffusion Model for Rapid Refinement of Structural Models with Cryo-EM Density Map Restraints"
+  - u: "fine-tuning_diffusion_models_via_intermediate_distribution_shaping/"
+    t: "Fine-Tuning Diffusion Models via Intermediate Distribution Shaping"
+  - u: "fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/"
+    t: "Fusing Pixels and Genes: Spatially-Aware Learning in Computational Pathology"
+  - u: "scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/"
+    t: "Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics"
+  - u: "structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/"
+    t: "Structural Prognostic Event Modeling for Multimodal Cancer Survival Analysis"
+  - u: "unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/"
+    t: "Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge"
+  - u: "reverse_distillation_consistently_scaling_protein_language_model_representations/"
+    t: "Reverse Distillation: Consistently Scaling Protein Language Model Representations"
+  - u: "confhit_conformal_generative_design_with_oracle_free_guarantees/"
+    t: "ConfHit: Conformal Generative Design with Oracle Free Guarantees"
+  - u: "diffusion_alignment_as_variational_expectation-maximization/"
+    t: "Diffusion Alignment as Variational Expectation-Maximization"
 item_total: 155
 ---
 
@@ -86,6 +86,134 @@ item_total: 155
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (21)](../../CVPR2026/computational_biology/index.md) · [💬 ACL2026 (5)](../../ACL2026/computational_biology/index.md) · [🧪 ICML2026 (51)](../../ICML2026/computational_biology/index.md) · [🤖 AAAI2026 (20)](../../AAAI2026/computational_biology/index.md) · [🧠 NeurIPS2025 (76)](../../NeurIPS2025/computational_biology/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/computational_biology/index.md)
 
 🔥 **高频主题：** 生物分子 ×65 · 扩散模型 ×23 · 对齐/RLHF ×7 · 多模态 ×5 · 对抗鲁棒 ×4
+
+**[Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction](extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda.md)**
+
+:   挑战基因表达预测中"越长越好"的长序列建模范式，发现当前 SSM 模型本质上只利用近端信息；进而识别出背景染色质信号（DNase-seq/Hi-C）作为混杂变量引入虚假关联，提出 Prism 框架通过后门调整去混杂，仅用 2k 短序列即超越 200k 长序列的 SOTA。
+
+**[DCFold: Efficient Protein Structure Generation with Single Forward Pass](dcfold_efficient_protein_structure_generation_with_single_forward_pass.md)**
+
+:   DCFold 把 AlphaFold3 的两大迭代瓶颈（多步扩散 + Pairformer 循环）同时用"双一致性"蒸馏掉，再配一个针对变长蛋白序列设计的 Temporal Geodesic Matching 调度器，做到单次前向就能达到 AlphaFold3 级别的结构预测精度，推理提速约 15×（平均 133s → 9s）。
+
+**[Exploring Synthesizable Chemical Space with Iterative Pathway Refinements](exploring_synthesizable_chemical_space_with_iterative_pathway_refinements.md)**
+
+:   ReaSyn 把"给分子找可合成类似物"建模成一个搜索/推理问题：用单个自回归 Transformer 同时支持自底向上与自顶向下生成合成树，并叠加一个整体级的离散流编辑器（Edit Bridge），通过"自底向上解码→自顶向下解码→整体编辑"的迭代循环，大幅提升可合成化学空间的覆盖率与重构率。
+
+**[DriftLite: Lightweight Drift Control for Inference-Time Scaling of Diffusion Models](driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode.md)**
+
+:   DriftLite 提出在 Fokker-Planck 方程中利用漂移-势函数的自由度，通过轻量级线性系统求解最优控制漂移来主动稳定粒子权重，以最小代价解决 Sequential Monte Carlo 中的权重退化问题，在高斯混合、分子系统和蛋白质-配体共折叠任务上大幅超越 Guidance-SMC 基线。
+
+**[HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data](heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data.md)**
+
+:   HEIST 把组织建模成「空间细胞图 + 每个细胞内部的基因共表达网络」双层层次图，通过跨层级有向注意力让基因表征受空间微环境调制、细胞表征受内部转录态影响，从而摆脱固定基因词表、零样本迁移到蛋白质组学，并在临床预测、细胞注释、基因填补等任务上刷新 SOTA。
+
+**[VCWorld: A Biological World Model for Virtual Cell Simulation](vcworld_a_biological_world_model_for_virtual_cell_simulation.md)**
+
+:   提出 VCWorld，一个细胞级白盒模拟器，整合结构化生物知识图谱与大语言模型的迭代推理能力，以数据高效的方式模拟药物扰动引发的信号级联，生成可解释的逐步预测和显式机制假说，在药物扰动基准上达到 SOTA。
+
+**[scDFM: Distributional Flow Matching for Robust Single-Cell Perturbation Prediction](scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre.md)**
+
+:   提出 scDFM，基于条件流匹配（CFM）的生成式框架，通过 MMD 正则化保证分布级保真度，并设计 PAD-Transformer 骨干处理噪声稀疏的单细胞数据，在组合扰动预测上比最强基线 CellFlow 的 MSE 降低 19.6%。
+
+**[Ultra-Fast Language Generation via Discrete Diffusion Divergence Instruct](ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct.md)**
+
+:   提出 DiDi-Instruct，一种基于积分 KL 散度 (IKL) 最小化的蒸馏框架，将预训练的扩散大语言模型 (dLLM) 蒸馏为少步学生模型，通过对抗性密度比估计 + 分组奖励归一化 + 分数分解 + 奖励引导祖先采样器 (RGAS) 四大关键设计，在 OpenWebText 上仅用 16 步即超越 1024 步教师模型的 PPL，实现最高 64× 推理加速，同时训练成本仅需 1 GPU 小时。
+
+**[HeurekaBench: A Benchmarking Framework for AI Co-scientist](heurekabench_a_benchmarking_framework_for_ai_co-scientist.md)**
+
+:   提出 HeurekaBench，一个基于真实科学工作流构建评测基准的框架，通过多LLM流水线从论文中提取可验证的科学洞见并生成开放式研究问题，用于评估AI co-scientist在数据驱动科学发现中的端到端能力。
+
+**[Discrete Diffusion Trajectory Alignment via Stepwise Decomposition](discrete_diffusion_trajectory_alignment_via_stepwise_decomposition.md)**
+
+:   提出 SDPO（Stepwise Decomposition Preference Optimization），将离散扩散模型的轨迹对齐问题分解为逐步后验对齐子问题，避免了在整条去噪链上反传梯度的困难，在 DNA 序列设计、蛋白质逆折叠和语言建模三个任务上均显著超越现有方法。
+
+**[DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials](distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten.md)**
+
+:   提出 DistMLIP 分布式推理平台，基于零冗余图级并行化策略（graph-level parallelization），解决现有机器学习原子间势（MLIP）缺乏多 GPU 支持的问题，在 8 GPU 上实现接近百万原子的模拟，比空间分区方法快达 8 倍且能模拟 3.4 倍更大的系统。
+
+**[Antibody: Strengthening Defense Against Harmful Fine-Tuning for Large Language Models via Attenuating Harmful Gradient Influence](antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo.md)**
+
+:   提出Antibody防御框架：在对齐阶段通过平坦度正则化使模型处于有害损失的平坦区域（梯度小→难被攻击），在微调阶段用基于模型安全知识的样本加权方案（对比目标完成 vs 拒绝的似然比）抑制有害样本的学习，平均Harmful Score从15.29%降至7.04%。
+
+**[WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport](wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport.md)**
+
+:   WFR-FM 把 flow matching 扩展到「质量不守恒」的动态不平衡最优传输：在 Wasserstein–Fisher–Rao（WFR）几何下，同时回归一个位移速度场和一个标量生长率函数，用解析的 Dirac-to-Dirac 测地线构造条件路径，从而**无需 ODE 仿真**就能恢复带细胞增殖/凋亡的单细胞动力学，在轨迹推断的精度、稳定性和效率上全面超过现有 ODE/FM 基线。
+
+**[A Genetic Algorithm for Navigating Synthesizable Molecular Spaces](a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces.md)**
+
+:   提出 SynGA，一种直接在合成路线（合成树）上操作的遗传算法，通过自定义的交叉和变异算子将搜索严格约束在可合成分子空间内，结合 ML 驱动的构建块过滤实现 SOTA 的可合成类似物搜索和属性优化性能。
+
+**[Verifier-Constrained Flow Expansion for Discovery Beyond the Data](verifier-constrained_flow_expansion_for_discovery_beyond_the_data.md)**
+
+:   提出Flow Expander (FE)，通过验证器约束的熵最大化在概率空间中扩展预训练流模型的覆盖范围，使其生成超越训练数据分布但保持有效性的设计样本，在分子构象设计中增加多样性同时保持化学有效性。
+
+**[Controlling Repetition in Protein Language Models](controlling_repetition_in_protein_language_models.md)**
+
+:   首次系统性研究蛋白质语言模型（PLM）中的病态重复问题，提出统一的重复度量指标 $R(x)$ 和效用指标 $U(x)$，并设计 UCCS（Utility-Controlled Contrastive Steering）方法，通过在隐层注入与重复解耦的引导向量，在不重训模型的前提下有效抑制重复同时保持折叠可信度。
+
+**[Protein Structure Tokenization via Geometric Byte Pair Encoding](protein_structure_tokenization_via_geometric_byte_pair_encoding.md)**
+
+:   提出 GeoBPE——首个将 BPE（字节对编码）从离散文本扩展到连续蛋白质骨架几何的 tokenizer，通过交替执行"局部合并（k-medoids聚类+量化）"和"全局校正（可微逆运动学）"构建层次化结构 motif 词汇表，以 >10× 压缩比和 >10× 数据效率超越 VQ-VAE 类 PST，在 12 个下游任务 24 个测试集上排名第一。
+
+**[SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling](syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_.md)**
+
+:   SynCoGen 提出了一种结合掩码图扩散和流匹配的多模态生成框架，能够同时采样分子构建块反应图和3D原子坐标，在保证合成可行性的同时实现高质量的3D分子生成。
+
+**[Thompson Sampling via Fine-Tuning of LLMs](thompson_sampling_via_fine-tuning_of_llms.md)**
+
+:   提出 ToSFiT，通过微调大语言模型直接参数化最大概率（Probability of Maximality），将 Thompson Sampling 扩展到大规模非结构化离散空间，避免了获取函数最大化的难题。
+
+**[Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions](enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int.md)**
+
+:   提出 DeMol 双图增强多尺度交互框架，通过并行的原子中心图和键中心图通道以及 Double-Helix Blocks 显式建模原子-原子、原子-键、键-键三类交互，在 PCQM4Mv2、OC20、QM9 等基准上取得 SOTA。
+
+**[Learning Molecular Chirality via Chiral Determinant Kernels](learning_molecular_chirality_via_chiral_determinant_kernels.md)**
+
+:   提出手性行列式核(ChiDeK)来编码 SE(3) 不变的手性矩阵，首次在 GNN 框架中统一处理中心手性和轴向手性，结合交叉注意力传播立体化学信息，在新构建的轴向手性基准上准确率提升 >7%。
+
+**[CryoNet.Refine: A One-step Diffusion Model for Rapid Refinement of Structural Models with Cryo-EM Density Map Restraints](cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode.md)**
+
+:   提出CryoNet.Refine——首个基于AI的冷冻电镜(cryo-EM)原子模型精修框架：设计单步扩散模型(初始化自Boltz-2权重)→创新可微分密度生成器(物理模拟合成密度图)→首次将密度图相关性作为可微损失函数(余弦相似度)→联合Ramachandran/Rotamer/键角等几何约束损失→测试时优化策略逐案定制→在120个蛋白质/DNA-RNA复合物上全面超越Phenix.real_space_refine(CC_mask 0.59 vs 0.54, Ramachandran favored 98.92%)。
+
+**[Fine-Tuning Diffusion Models via Intermediate Distribution Shaping](fine-tuning_diffusion_models_via_intermediate_distribution_shaping.md)**
+
+:   统一拒绝采样微调方法为GRAFT框架并证明其隐式执行KL正则化奖励最大化，进而提出P-GRAFT在中间去噪步骤做分布整形（偏差-方差权衡更优），以及Inverse Noise Correction无需奖励即可改进流模型质量，在T2I上VQAScore提升8.81%。
+
+**[Fusing Pixels and Genes: Spatially-Aware Learning in Computational Pathology](fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology.md)**
+
+:   本文提出 Stamp 框架，利用空间转录组学基因表达数据作为监督信号，通过空间感知基因编码器预训练和层次化多尺度对比对齐，实现病理图像与空间转录组数据的联合表示学习，在 6 个数据集 4 个下游任务上取得 SOTA。
+
+**[Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics](scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics.md)**
+
+:   提出 STAR-MD，一个 SE(3) 等变的因果扩散 Transformer，通过联合时空注意力和上下文噪声扰动实现微秒级蛋白质动力学轨迹生成，在 ATLAS 基准上所有指标达到 SOTA，且能稳定外推到训练中未见的微秒时间尺度。
+
+**[Structural Prognostic Event Modeling for Multimodal Cancer Survival Analysis](structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis.md)**
+
+:   SlotSPE 将病理 WSI 与转录组通路特征压缩成患者自适应的少量 prognostic event slots，再用选择性激活、跨模态重建和迭代 slot 交互完成生存风险预测，在 10 个 TCGA 癌种上取得平均 C-index 0.721，并在基因组缺失时仍保持 0.704 的整体表现。
+
+**[Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge](unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge.md)**
+
+:   PVB（Pretrained Variational Bridge）通过编码器-解码器架构结合增强桥匹配，统一了单结构预训练和配对轨迹微调的训练目标，实现了跨领域生物分子轨迹生成，并通过RL微调加速蛋白质-配体holo态探索。
+
+**[Reverse Distillation: Consistently Scaling Protein Language Model Representations](reverse_distillation_consistently_scaling_protein_language_model_representations.md)**
+
+:   针对蛋白质语言模型（PLM）"模型越大性能不一定越好"的反常缩放现象，提出反向蒸馏框架：以小模型表示为基底、用SVD提取大模型正交残差信息，构造Matryoshka嵌套嵌入，使得更大的反向蒸馏模型一致优于更小的，ESM-2 15B经反向蒸馏后首次成为全家族最强。
+
+**[ConfHit: Conformal Generative Design with Oracle Free Guarantees](confhit_conformal_generative_design_with_oracle_free_guarantees.md)**
+
+:   提出 ConfHit 框架，利用密度比加权的共形排列 p 值实现"认证"（判断生成批次是否包含 hit）和"设计"（精简候选集同时保持统计保证），在无需实验验证 oracle 和存在分布偏移的条件下，为生成式分子设计提供有限样本 $1-\alpha$ 覆盖保证。
+
+**[Diffusion Alignment as Variational Expectation-Maximization](diffusion_alignment_as_variational_expectation-maximization.md)**
+
+:   将扩散模型对齐形式化为变分 EM 算法：E-step 用 test-time search（soft Q 引导 + 重要性采样）探索高奖励多模态轨迹，M-step 通过 forward-KL 蒸馏将搜索结果写入模型参数，在图像生成和 DNA 序列设计上同时实现高奖励和高多样性。
+
+**[Intrinsic Lorentz Neural Network](intrinsic_lorentz_neural_network.md)**
+
+:   提出完全内禀（fully intrinsic）的双曲神经网络 ILNN，所有运算均在 Lorentz 模型内完成，消除了现有方法中混合欧几里得操作的几何不一致性，在图像分类、基因组学和图分类上取得 SOTA。
+
+**[AntigenLM: Structure-Aware DNA Language Modeling for Influenza](antigenlm_structure-aware_dna_language_modeling_for_influenza.md)**
+
+:   AntigenLM 是一个保留基因组功能单元完整性的 GPT-2 风格 DNA 语言模型，通过在流感病毒全基因组上预训练并微调，能够自回归预测未来流行毒株的抗原序列，在氨基酸错配率上显著优于进化模型 beth-1 和通用基因组模型。
 
 **[3DCS: Datasets and Benchmark for Evaluating Conformational Sensitivity in Molecular Representations](3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul.md)**
 
@@ -102,10 +230,6 @@ item_total: 155
 **[A Foundation Model with Multi-Variate Parallel Attention to Generate Neuronal Activity](a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac.md)**
 
 :   本文提出多变量并行注意力（MVPA），把注意力解耦为内容、时间、通道三路并行分量，从而无视通道数量与排布的差异，并以此构建首个开源、开权重、开数据的颅内脑电（iEEG）基础模型 MVPFormer，在癫痫检测与脑活动解码上达到专家级 SOTA。
-
-**[A Genetic Algorithm for Navigating Synthesizable Molecular Spaces](a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces.md)**
-
-:   提出 SynGA，一种直接在合成路线（合成树）上操作的遗传算法，通过自定义的交叉和变异算子将搜索严格约束在可合成分子空间内，结合 ML 驱动的构建块过滤实现 SOTA 的可合成类似物搜索和属性优化性能。
 
 **[A Joint Diffusion Model with Pre-Trained Priors for RNA Sequence-Structure Co-Design](a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de.md)**
 
@@ -134,14 +258,6 @@ item_total: 155
 **[Animal behavioral analysis and neural encoding with transformer-based self-supervised pretraining](animal_behavioral_analysis_and_neural_encoding_with_transformer-based_self-super.md)**
 
 :   BEAST 用「掩码自编码 + 时序对比学习」双目标，在单个实验装置自己采集的无标注行为视频上预训练一个 ViT backbone，让同一个模型在神经编码、姿态估计、动作分割三类神经行为学任务上都打过需要大量标注的专用模型。
-
-**[Antibody: Strengthening Defense Against Harmful Fine-Tuning for Large Language Models via Attenuating Harmful Gradient Influence](antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo.md)**
-
-:   提出Antibody防御框架：在对齐阶段通过平坦度正则化使模型处于有害损失的平坦区域（梯度小→难被攻击），在微调阶段用基于模型安全知识的样本加权方案（对比目标完成 vs 拒绝的似然比）抑制有害样本的学习，平均Harmful Score从15.29%降至7.04%。
-
-**[AntigenLM: Structure-Aware DNA Language Modeling for Influenza](antigenlm_structure-aware_dna_language_modeling_for_influenza.md)**
-
-:   AntigenLM 是一个保留基因组功能单元完整性的 GPT-2 风格 DNA 语言模型，通过在流感病毒全基因组上预训练并微调，能够自回归预测未来流行毒株的抗原序列，在氨基酸错配率上显著优于进化模型 beth-1 和通用基因组模型。
 
 **[Automatic and Structure-Aware Sparsification of Hybrid Neural ODEs with Application to Glucose Prediction](automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat.md)**
 
@@ -183,10 +299,6 @@ item_total: 155
 
 :   把"即插即用扩散去噪"搬到单细胞场景，提出 DICE：在低维隐空间里跑扩散先验做去噪、却在原始高维观测空间里重注噪声来"导航"采样轨迹，从而避开 PCA 隐空间把不同细胞类型挤在一起的塌缩问题，用一份高质量参考数据去噪另一份更脏的目标数据，显著提升聚类与细胞类型可分性。
 
-**[ConfHit: Conformal Generative Design with Oracle Free Guarantees](confhit_conformal_generative_design_with_oracle_free_guarantees.md)**
-
-:   提出 ConfHit 框架，利用密度比加权的共形排列 p 值实现"认证"（判断生成批次是否包含 hit）和"设计"（精简候选集同时保持统计保证），在无需实验验证 oracle 和存在分布偏移的条件下，为生成式分子设计提供有限样本 $1-\alpha$ 覆盖保证。
-
 **[Constrained Diffusion for Protein Design with Hard Structural Constraints](constrained_diffusion_for_protein_design_with_hard_structural_constraints.md)**
 
 :   把约束扩散重新解释成"随机近端优化"，在每一步**预测出的干净结构**上施加可行性修正、再加噪回到数据流形（predict-prox-renoise），并用 ADMM 把局部立体化学与全局拓扑约束解耦，从而在蛋白质 motif scaffolding 和空腔设计任务上做到**键长键角约束 100% 严格满足**，可用率远超 RFDiffusion 系列基线。
@@ -202,10 +314,6 @@ item_total: 155
 **[Controllable Sequence Editing for Biological and Clinical Trajectories](controllable_sequence_editing_for_biological_and_clinical_trajectories.md)**
 
 :   提出 Clef，一个基于"时间概念"（temporal concepts）的可控序列编辑模型，能够在给定条件（如药物、手术）下对生物/临床多变量轨迹进行即时和延迟编辑，在细胞重编程和患者实验室检测数据上，即时编辑 MAE 提升 16.28%，延迟编辑提升 26.73%，零样本反事实生成提升达 62.84%。
-
-**[Controlling Repetition in Protein Language Models](controlling_repetition_in_protein_language_models.md)**
-
-:   首次系统性研究蛋白质语言模型（PLM）中的病态重复问题，提出统一的重复度量指标 $R(x)$ 和效用指标 $U(x)$，并设计 UCCS（Utility-Controlled Contrastive Steering）方法，通过在隐层注入与重复解耦的引导向量，在不重训模型的前提下有效抑制重复同时保持折叠可信度。
 
 **[Convex Efficient Coding](convex_efficient_coding.md)**
 
@@ -227,17 +335,9 @@ item_total: 155
 
 :   CryoLVM 把联合嵌入预测架构（JEPA）+ SCUNet 主干引入 cryo-EM 三维密度图领域，用 EMDB 上 7,302 张真实实验密度图做表征空间的自监督预训练，再配一个新颖的直方图分布对齐损失做微调，在密度图锐化、超分辨、缺失楔补全三个下游任务上一致超越 DeepEMhancer、EMReady、EM-GAN、IsoNet 等专用方法。
 
-**[CryoNet.Refine: A One-step Diffusion Model for Rapid Refinement of Structural Models with Cryo-EM Density Map Restraints](cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode.md)**
-
-:   提出CryoNet.Refine——首个基于AI的冷冻电镜(cryo-EM)原子模型精修框架：设计单步扩散模型(初始化自Boltz-2权重)→创新可微分密度生成器(物理模拟合成密度图)→首次将密度图相关性作为可微损失函数(余弦相似度)→联合Ramachandran/Rotamer/键角等几何约束损失→测试时优化策略逐案定制→在120个蛋白质/DNA-RNA复合物上全面超越Phenix.real_space_refine(CC_mask 0.59 vs 0.54, Ramachandran favored 98.92%)。
-
 **[CryoSplat: Gaussian Splatting for Cryo-EM Homogeneous Reconstruction](cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction.md)**
 
 :   CryoSplat 把 3D 高斯泼溅改造成符合冷冻电镜成像物理的可微渲染器，用各向异性高斯混合模型（GMM）从随机初始化、无需任何外部共识图或原子模型，就能直接从原始噪声粒子图稳定地完成 cryo-EM 同质重建，在四个真实数据集上的分辨率全面超越 cryoSPARC 和 cryoDRGN，且内存/速度都更优。
-
-**[DCFold: Efficient Protein Structure Generation with Single Forward Pass](dcfold_efficient_protein_structure_generation_with_single_forward_pass.md)**
-
-:   DCFold 把 AlphaFold3 的两大迭代瓶颈（多步扩散 + Pairformer 循环）同时用"双一致性"蒸馏掉，再配一个针对变长蛋白序列设计的 Temporal Geodesic Matching 调度器，做到单次前向就能达到 AlphaFold3 级别的结构预测精度，推理提速约 15×（平均 133s → 9s）。
 
 **[Decoding Dynamic Visual Experience from Calcium Imaging via Cell-Pattern-Aware Pretraining](decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p.md)**
 
@@ -247,10 +347,6 @@ item_total: 155
 
 :   DeepSADR 把“药物-患者是否响应”建模成药物子结构与基因功能子序列之间的二部交互图，再用图自编码器和 Set Transformer 自适应读出把细胞系中的丰富响应知识迁移到样本稀缺的临床患者数据，在 5 种临床药物上取得平均 AUC 0.856、AUPR 0.862。
 
-**[Diffusion Alignment as Variational Expectation-Maximization](diffusion_alignment_as_variational_expectation-maximization.md)**
-
-:   将扩散模型对齐形式化为变分 EM 算法：E-step 用 test-time search（soft Q 引导 + 重要性采样）探索高奖励多模态轨迹，M-step 通过 forward-KL 蒸馏将搜索结果写入模型参数，在图像生成和 DNA 序列设计上同时实现高奖励和高多样性。
-
 **[Discovering heterogeneous synaptic plasticity rules via large-scale neural evolution](discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu.md)**
 
 :   这篇论文把小鼠初级视觉皮层 V1 建成一个可塑的脉冲神经网络，在由脉冲、资格迹和奖赏预测误差信号组成的巨大可解释规则空间中，用多目标进化算法搜索不同突触类型各自的学习规则，发现多种数学形式很不一样的规则都能同时保持生物合理性、视觉变化检测能力、少样本适应性和跨网络规模泛化。
@@ -259,25 +355,13 @@ item_total: 155
 
 :   针对 GFlowNet 在指数级搜索空间里"按奖励正比采样"会被海量次优物体淹没掉极少数高奖励物体的问题，本文提出一个把软 Bellman、mellowmax、soft mellowmax 三类软 RL 算子统一起来的 general mellowmax 算子（用一个参数 $q$ 在"累积"和"稀释"两种偏差之间插值），并据此导出一个简单易用的轨迹级算法 TGM，在 DNA/蛋白质等真实生物序列设计任务上比 GFN/PPO/SAC 找到奖励更高且仍然多样的候选。
 
-**[Discrete Diffusion Trajectory Alignment via Stepwise Decomposition](discrete_diffusion_trajectory_alignment_via_stepwise_decomposition.md)**
-
-:   提出 SDPO（Stepwise Decomposition Preference Optimization），将离散扩散模型的轨迹对齐问题分解为逐步后验对齐子问题，避免了在整条去噪链上反传梯度的困难，在 DNA 序列设计、蛋白质逆折叠和语言建模三个任务上均显著超越现有方法。
-
 **[Distilling Causal Signals for One-Shot Directed Evolution of Antibodies](distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies.md)**
 
 :   AFFINITYENHANCER 提出在「只给一条先导抗体序列、不给抗原信息、不微调、不用抗原-抗体复合物结构」的极端单次（one-shot）设定下做抗体亲和力成熟：通过在跨抗原数据集中构造「同抗原、低亲和力→高亲和力」的近邻配对，让一个残差图 Transformer 在冻结的序列-结构 embedding 空间里学习「把低亲和力 embedding 推向高亲和力」的映射，理论上证明这种配对监督被因果（causal）变化主导而把伪相关（spurious）漂移压在很小的预算内，从而泛化到完全没见过的抗体种子，并把突变集中在 paratope 界面的边缘（rim），效果超过结构条件反折叠（AntiFold）和序列 inpainting（IgCraft）基线。
 
-**[DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials](distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten.md)**
-
-:   提出 DistMLIP 分布式推理平台，基于零冗余图级并行化策略（graph-level parallelization），解决现有机器学习原子间势（MLIP）缺乏多 GPU 支持的问题，在 8 GPU 上实现接近百万原子的模拟，比空间分区方法快达 8 倍且能模拟 3.4 倍更大的系统。
-
 **[Doloris: Dual Conditional Diffusion Implicit Bridges with Sparsity Masking Strategy for Unpaired Single-Cell Perturbation Estimation](doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate.md)**
 
 :   Doloris 用两个共享高斯隐空间的条件扩散模型分别建模"未扰动细胞"和"扰动后细胞"的分布，靠隐式桥（DDIB）绕过单细胞测序"同一细胞测不到扰动前后两态"的非配对难题，再配一个稀疏掩码模型专门预测哪些基因被沉默，让扩散模型把力气花在真正表达的基因上，从而在遗传/分子扰动数据集上达到 SOTA 并保住单细胞响应的多样性。
-
-**[DriftLite: Lightweight Drift Control for Inference-Time Scaling of Diffusion Models](driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode.md)**
-
-:   DriftLite 提出在 Fokker-Planck 方程中利用漂移-势函数的自由度，通过轻量级线性系统求解最优控制漂移来主动稳定粒子权重，以最小代价解决 Sequential Monte Carlo 中的权重退化问题，在高斯混合、分子系统和蛋白质-配体共折叠任务上大幅超越 Guidance-SMC 基线。
 
 **[Drugging the Undruggable: Benchmarking and Modeling Fragment-Based Screening](drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening.md)**
 
@@ -295,18 +379,6 @@ item_total: 155
 
 :   把分子动力学里的"well-tempered metadynamics"沿集体变量（CV）施加在线排斥偏置的思想，嫁接到 state-of-the-art 的扩散采样器 ASBS 上，得到 WT-ASBS：训练中沿低维 CV 持续累积偏置逼出稀有构象、推理时按偏置重加权恢复玻尔兹曼分布，首次用扩散采样器以远低于 metadynamics 的墙钟时间采样了带键断裂/形成的反应能面。
 
-**[Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions](enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int.md)**
-
-:   提出 DeMol 双图增强多尺度交互框架，通过并行的原子中心图和键中心图通道以及 Double-Helix Blocks 显式建模原子-原子、原子-键、键-键三类交互，在 PCQM4Mv2、OC20、QM9 等基准上取得 SOTA。
-
-**[Exploring Synthesizable Chemical Space with Iterative Pathway Refinements](exploring_synthesizable_chemical_space_with_iterative_pathway_refinements.md)**
-
-:   ReaSyn 把"给分子找可合成类似物"建模成一个搜索/推理问题：用单个自回归 Transformer 同时支持自底向上与自顶向下生成合成树，并叠加一个整体级的离散流编辑器（Edit Bridge），通过"自底向上解码→自顶向下解码→整体编辑"的迭代循环，大幅提升可合成化学空间的覆盖率与重构率。
-
-**[Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction](extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda.md)**
-
-:   挑战基因表达预测中"越长越好"的长序列建模范式，发现当前 SSM 模型本质上只利用近端信息；进而识别出背景染色质信号（DNase-seq/Hi-C）作为混杂变量引入虚假关联，提出 Prism 框架通过后门调整去混杂，仅用 2k 短序列即超越 200k 长序列的 SOTA。
-
 **[FACET: A Fragment-Aware Conformer Ensemble Transformer](facet_a_fragment-aware_conformer_ensemble_transformer.md)**
 
 :   FACET 用一个可微图 Transformer 去**学习逼近昂贵的 Fused Gromov-Wasserstein (FGW) 距离**，把"几何感知的多构象聚合"从在线求解优化问题变成一次前向推理，再叠加片段级结构先验，在保持 SOTA 精度的同时把训练提速 5–6 倍，可扩展到 7.5 万分子规模。
@@ -319,10 +391,6 @@ item_total: 155
 
 :   RaftPPI 把传统 residue-residue 蛋白互作评分近似成可分解的单蛋白 embedding 内积，用 Gaussian kernel、SORF 随机傅里叶特征和低秩注意力保留残基级建模能力，同时把全人类蛋白组候选互作检索从 GPU 月级降到单机数分钟。
 
-**[Fine-Tuning Diffusion Models via Intermediate Distribution Shaping](fine-tuning_diffusion_models_via_intermediate_distribution_shaping.md)**
-
-:   统一拒绝采样微调方法为GRAFT框架并证明其隐式执行KL正则化奖励最大化，进而提出P-GRAFT在中间去噪步骤做分布整形（偏差-方差权衡更优），以及Inverse Noise Correction无需奖励即可改进流模型质量，在T2I上VQAScore提升8.81%。
-
 **[FlexRibbon: Joint Sequence and Structure Pretraining for Protein Modeling](flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling.md)**
 
 :   FlexRibbon 用「掩码语言建模 + 扩散去噪」把氨基酸序列和三维结构在预训练阶段**双向**绑在一起，不依赖 MSA，在抗体/纳米抗体 CDR、多肽界面、蛋白-配体对接、功能注释等 12 个任务上刷新 SOTA，尤其在高突变、低同源场景下显著超越 AlphaFold 这类 MSA 方法。
@@ -334,10 +402,6 @@ item_total: 155
 **[FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching](fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev.md)**
 
 :   FragFM 把分子生成搬到"化学片段"这一更高层次：用离散流匹配在片段级图上采样，再用粗到细自编码器无损还原到原子级；配合"随机片段袋"策略绕开固定片段词表的限制，在更少去噪步数下生成更大、更真实、更可控的分子。
-
-**[Fusing Pixels and Genes: Spatially-Aware Learning in Computational Pathology](fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology.md)**
-
-:   本文提出 Stamp 框架，利用空间转录组学基因表达数据作为监督信号，通过空间感知基因编码器预训练和层次化多尺度对比对齐，实现病理图像与空间转录组数据的联合表示学习，在 6 个数据集 4 个下游任务上取得 SOTA。
 
 **[GAGA: Gaussianity-Aware Gaussian Approximation for Efficient 3D Molecular Generation](gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat.md)**
 
@@ -363,14 +427,6 @@ item_total: 155
 
 :   本文提出可重叠的分子分词算法 OverlapBPE 与配套的层次分子交互网络 h-MINT，用"片段可共享原子"的多对多映射保留芳香性/手性/电荷等化学语境，在结合亲和力预测、虚拟筛选与高通量筛选上全面超越现有最优。
 
-**[HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data](heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data.md)**
-
-:   HEIST 把组织建模成「空间细胞图 + 每个细胞内部的基因共表达网络」双层层次图，通过跨层级有向注意力让基因表征受空间微环境调制、细胞表征受内部转录态影响，从而摆脱固定基因词表、零样本迁移到蛋白质组学，并在临床预测、细胞注释、基因填补等任务上刷新 SOTA。
-
-**[HeurekaBench: A Benchmarking Framework for AI Co-scientist](heurekabench_a_benchmarking_framework_for_ai_co-scientist.md)**
-
-:   提出 HeurekaBench，一个基于真实科学工作流构建评测基准的框架，通过多LLM流水线从论文中提取可验证的科学洞见并生成开放式研究问题，用于评估AI co-scientist在数据驱动科学发现中的端到端能力。
-
 **[Hierarchical Multi-Scale Molecular Conformer Generation](hierarchical_multi-scale_molecular_conformer_generation.md)**
 
 :   MSGEN 把分子构象生成拆成"粗骨架→细原子"的多阶段层次过程，用前一阶段生成的关键子结构位置作为几何引导，并配上一套尊重化学连接性的"分子上采样"来弥合尺度差，从而以即插即用的方式让 GeoDiff / ET-Flow / EBD 等多种生成模型产出更稳定、更化学合理的构象。
@@ -382,10 +438,6 @@ item_total: 155
 **[Interpolation-Based Conditioning of Flow Matching Models for Bioisosteric Ligand Design](interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand.md)**
 
 :   在预训练的 E(3)-等变 flow matching 分子生成模型上，提出两种**完全无需重训、只在推理时介入**的条件化策略——Interpolate–Integrate（软全局相似）和 Replacement Guidance（硬局部锚定），实现以参考配体/片段集为条件的生物等排体 3D 分子设计。
-
-**[Intrinsic Lorentz Neural Network](intrinsic_lorentz_neural_network.md)**
-
-:   提出完全内禀（fully intrinsic）的双曲神经网络 ILNN，所有运算均在 Lorentz 模型内完成，消除了现有方法中混合欧几里得操作的几何不一致性，在图像分类、基因组学和图分类上取得 SOTA。
 
 **[Iterative Distillation for Reward-Guided Fine-Tuning of Diffusion Models in Biomolecular Design](iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom.md)**
 
@@ -414,10 +466,6 @@ item_total: 155
 **[Learning Flexible Forward Trajectories for Masked Molecular Diffusion](learning_flexible_forward_trajectories_for_masked_molecular_diffusion.md)**
 
 :   本文发现把掩码扩散模型（MDM）直接搬到分子图生成上会因为不同分子在前向加噪中坍缩到同一中间态（state-clashing）而严重退化，于是提出 MELD——用一个可学习的噪声调度网络给每个原子/化学键分配各自的掩码速率，让前向轨迹相互错开，从而在 QM9/ZINC250K 上做到 100% 化学有效性且分布对齐 SOTA。
-
-**[Learning Molecular Chirality via Chiral Determinant Kernels](learning_molecular_chirality_via_chiral_determinant_kernels.md)**
-
-:   提出手性行列式核(ChiDeK)来编码 SE(3) 不变的手性矩阵，首次在 GNN 框架中统一处理中心手性和轴向手性，结合交叉注意力传播立体化学信息，在新构建的轴向手性基准上准确率提升 >7%。
 
 **[Learning Residue Level Protein Dynamics with Multiscale Gaussians](learning_residue_level_protein_dynamics_with_multiscale_gaussians.md)**
 
@@ -535,10 +583,6 @@ item_total: 155
 
 :   ProTDyn 把蛋白质构象离散成结构 token，用一个 14 亿参数的自回归 Transformer 在同一框架里同时学会"热力学"（采样平衡态构象系综）和"动力学"（生成多时间尺度轨迹），并通过 inpainting 把粗粒度轨迹补成细粒度，从而用一个模型替代昂贵的分子动力学（MD）模拟，且在训练集外的蛋白上仍能泛化。
 
-**[Protein Structure Tokenization via Geometric Byte Pair Encoding](protein_structure_tokenization_via_geometric_byte_pair_encoding.md)**
-
-:   提出 GeoBPE——首个将 BPE（字节对编码）从离散文本扩展到连续蛋白质骨架几何的 tokenizer，通过交替执行"局部合并（k-medoids聚类+量化）"和"全局校正（可微逆运动学）"构建层次化结构 motif 词汇表，以 >10× 压缩比和 >10× 数据效率超越 VQ-VAE 类 PST，在 12 个下游任务 24 个测试集上排名第一。
-
 **[ProteinAE: Protein Diffusion Autoencoders for Structure Encoding](proteinae_protein_diffusion_autoencoders_for_structure_encoding.md)**
 
 :   ProteinAE 用一个非等变的 Diffusion Transformer，把蛋白质骨架坐标直接在 E(3) 空间压成连续紧凑的隐表示，只靠单一流匹配损失端到端训练，重建精度（Cα RMSD）大幅超越现有离散 tokenizer，并在此隐空间上搭建出可与结构域扩散模型抗衡、却快近 10 倍的蛋白质生成模型。
@@ -567,10 +611,6 @@ item_total: 155
 
 :   这篇论文把原本只用来预测能量和受力的机器学习力场（MLFF）的中间层嵌入，重新当作蛋白质局部环境的通用表示来用——只要从冻结的预训练 MLFF 里抽出以某个残基为中心、5Å 邻域内原子的特征，就能零样本地组织出二级结构、氨基酸身份、质子化状态等生化信息，并在 pKa、NMR 化学位移等下游任务上做到 SOTA，还顺带能算似然来给预测打不确定度。
 
-**[Reverse Distillation: Consistently Scaling Protein Language Model Representations](reverse_distillation_consistently_scaling_protein_language_model_representations.md)**
-
-:   针对蛋白质语言模型（PLM）"模型越大性能不一定越好"的反常缩放现象，提出反向蒸馏框架：以小模型表示为基底、用SVD提取大模型正交残差信息，构造Matryoshka嵌套嵌入，使得更大的反向蒸馏模型一致优于更小的，ESM-2 15B经反向蒸馏后首次成为全家族最强。
-
 **[Riemannian High-Order Pooling for Brain Foundation Models](riemannian_high-order_pooling_for_brain_foundation_models.md)**
 
 :   针对 EEG 基础模型普遍只用单个 CLS token、丢掉时空二阶统计的问题，本文提出即插即用的黎曼高阶池化头 RHOP：把每个 token 编码成尺度不变的商高斯并嵌入 SPD 流形，再用黎曼高斯（Fréchet 均值 + 切空间协方差）跨 token 聚合，最后稀疏逆协方差化后与 CLS token 拼接分类，在 4 个 EEG 基准、3 种训练范式下都以千级参数量稳定提点。
@@ -595,14 +635,6 @@ item_total: 155
 
 :   SC-Arena 把"评测 LLM 能不能当一个虚拟细胞"重构成一个自然语言竞技场：用面向对象的"知识细胞类"抽象统一评测目标（属性 + 方法），设计 5 个开放式自然语言任务，并用挂接本体/标记基因数据库/文献的知识增强 LLM 裁判替代脆弱的字符串匹配指标，最终发现当前模型在描述类任务流畅、却在机制/因果类任务（扰动预测、细胞类型标注）系统性翻车。
 
-**[Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics](scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics.md)**
-
-:   提出 STAR-MD，一个 SE(3) 等变的因果扩散 Transformer，通过联合时空注意力和上下文噪声扰动实现微秒级蛋白质动力学轨迹生成，在 ATLAS 基准上所有指标达到 SOTA，且能稳定外推到训练中未见的微秒时间尺度。
-
-**[scDFM: Distributional Flow Matching for Robust Single-Cell Perturbation Prediction](scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre.md)**
-
-:   提出 scDFM，基于条件流匹配（CFM）的生成式框架，通过 MMD 正则化保证分布级保真度，并设计 PAD-Transformer 骨干处理噪声稀疏的单细胞数据，在组合扰动预测上比最强基线 CellFlow 的 MSE 降低 19.6%。
-
 **[SigmaDock: Untwisting Molecular Docking with Fragment-Based SE(3) Diffusion](sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion.md)**
 
 :   把配体拆成"刚体片段"、让生成任务从预测扭转角变成为每个片段预测一个 SE(3) 刚体变换，再用 SE(3) 黎曼扩散把片段重新拼回结合口袋——SigmaDock 在 PoseBusters 上 Top-1（RMSD < 2 Å 且 PB-valid）成功率达 79.9%，是首个在公平 train-test split 下超越经典物理对接方法的深度学习对接模型。
@@ -615,10 +647,6 @@ item_total: 155
 
 :   SpectraLLM 把 IR / Raman / UV-Vis / NMR / MS 等异构光谱统一翻译成自然语言提示，喂给一个 LoRA 微调的 Qwen3，让它端到端地自回归生成分子的 SMILES 结构；在四个公开基准上全面超越各单模态专用 baseline，并且越多光谱联合输入、预测越准。
 
-**[Structural Prognostic Event Modeling for Multimodal Cancer Survival Analysis](structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis.md)**
-
-:   SlotSPE 将病理 WSI 与转录组通路特征压缩成患者自适应的少量 prognostic event slots，再用选择性激活、跨模态重建和迭代 slot 交互完成生存风险预测，在 10 个 TCGA 癌种上取得平均 C-index 0.721，并在基因组缺失时仍保持 0.704 的整体表现。
-
 **[SubDyve: Subgraph-Driven Dynamic Propagation for Virtual Screening Enhancement](subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co.md)**
 
 :   SubDyve 用「类别判别性子图」代替通用分子指纹来建相似度网络，再用局部假发现率（LFDR）引导的迭代种子精炼把少量已知活性分子安全地扩展成更多种子，在只有几十个活性标签的低标签虚拟筛选场景下，于 DUD-E 和千万级 ZINC 库上把早期富集指标（BEDROC / EF1%）大幅拉高。
@@ -626,10 +654,6 @@ item_total: 155
 **[SYNC: Measuring and Advancing Synthesizability in Structure-Based Drug Design](sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design.md)**
 
 :   这篇论文先用 8 个经典合成性指标在 11 个 SBDD 模型上做基准测试、揭示这些指标互相打架不可靠，进而提出一个轻量的 SE(3) 不变可合成性分类器 SYNC，并把它当作即插即用模块塞进扩散过程（引导扩散 + DPO），在几乎不损失结合亲和力的前提下让生成分子的可合成性大幅提升。
-
-**[SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling](syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_.md)**
-
-:   SynCoGen 提出了一种结合掩码图扩散和流匹配的多模态生成框架，能够同时采样分子构建块反应图和3D原子坐标，在保证合成可行性的同时实现高质量的3D分子生成。
 
 **[Take Note: Your Molecular Dataset Is Probably Aligned](take_note_your_molecular_dataset_is_probably_aligned.md)**
 
@@ -650,10 +674,6 @@ item_total: 155
 **[The Human Brain as a Dynamic Mixture of Expert Models in Video Understanding](the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding.md)**
 
 :   作者首次在大规模 EEG（脑电）动态记录上对 110 个视频/图像深度模型做"模型-脑表征对齐"基准，提出跨时间表征相似性分析（CT-RSA）把模型逐帧特征与脑响应逐毫秒匹配，发现大脑在看 3 秒短视频时的神经偏好随时间不断切换（从静态低级→静态高级物体→中级时序动作），不同脑区（后部 vs 额部）和不同时刻偏爱不同类型的模型，因此最佳"对齐模型"不存在于任何单一网络，而更像一个能动态切换的"专家混合体"。
-
-**[Thompson Sampling via Fine-Tuning of LLMs](thompson_sampling_via_fine-tuning_of_llms.md)**
-
-:   提出 ToSFiT，通过微调大语言模型直接参数化最大概率（Probability of Maximality），将 Thompson Sampling 扩展到大规模非结构化离散空间，避免了获取函数最大化的难题。
 
 **[Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?](tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations.md)**
 
@@ -679,30 +699,10 @@ item_total: 155
 
 :   TRIBE 把文本、音频、视频三个预训练基础模型的中间层表征喂给一个时序 Transformer，端到端地预测被试看视频时全脑 1000 个 parcel 的 fMRI 响应，凭借「非线性 + 跨被试 + 多模态」三位一体的设计在 Algonauts 2025 脑编码竞赛中以明显优势从 267 支队伍中夺冠。
 
-**[Ultra-Fast Language Generation via Discrete Diffusion Divergence Instruct](ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct.md)**
-
-:   提出 DiDi-Instruct，一种基于积分 KL 散度 (IKL) 最小化的蒸馏框架，将预训练的扩散大语言模型 (dLLM) 蒸馏为少步学生模型，通过对抗性密度比估计 + 分组奖励归一化 + 分数分解 + 奖励引导祖先采样器 (RGAS) 四大关键设计，在 OpenWebText 上仅用 16 步即超越 1024 步教师模型的 PPL，实现最高 64× 推理加速，同时训练成本仅需 1 GPU 小时。
-
 **[Uncovering Semantic Selectivity of Latent Groups in Higher Visual Cortex with Mutual Information-Guided Diffusion](uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu.md)**
 
 :   本文提出 MIG-Vis：先用「群组解耦 VAE」把猕猴 IT 皮层的神经放电编成多个低维 latent 组，再用「互信息引导的确定性 DDIM 编辑」把每组 latent 的微扰可视化成图像变化，从而**直接看见**高级视觉皮层里哪一簇神经元负责姿态、哪一簇负责类别、哪一簇负责类内细节。
 
-**[Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge](unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge.md)**
-
-:   PVB（Pretrained Variational Bridge）通过编码器-解码器架构结合增强桥匹配，统一了单结构预训练和配对轨迹微调的训练目标，实现了跨领域生物分子轨迹生成，并通过RL微调加速蛋白质-配体holo态探索。
-
-**[VCWorld: A Biological World Model for Virtual Cell Simulation](vcworld_a_biological_world_model_for_virtual_cell_simulation.md)**
-
-:   提出 VCWorld，一个细胞级白盒模拟器，整合结构化生物知识图谱与大语言模型的迭代推理能力，以数据高效的方式模拟药物扰动引发的信号级联，生成可解释的逐步预测和显式机制假说，在药物扰动基准上达到 SOTA。
-
 **[VenusX: Unlocking Fine-Grained Functional Understanding of Proteins](venusx_unlocking_fine-grained_functional_understanding_of_proteins.md)**
 
 :   VenusX 是首个面向**蛋白质内部细粒度功能理解**的大规模基准，把活性位点、结合位点、保守位点、motif、domain、表位这六类残基级注释整理成「残基级二分类 / 片段级多分类 / 成对功能相似度打分」三大任务（共 56 个数据集、87.8 万样本），并用混合家族 / 跨家族两种划分系统评测了一批主流蛋白质模型，揭示出「全局蛋白级表现强 ≠ 细粒度功能理解强」。
-
-**[Verifier-Constrained Flow Expansion for Discovery Beyond the Data](verifier-constrained_flow_expansion_for_discovery_beyond_the_data.md)**
-
-:   提出Flow Expander (FE)，通过验证器约束的熵最大化在概率空间中扩展预训练流模型的覆盖范围，使其生成超越训练数据分布但保持有效性的设计样本，在分子构象设计中增加多样性同时保持化学有效性。
-
-**[WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport](wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport.md)**
-
-:   WFR-FM 把 flow matching 扩展到「质量不守恒」的动态不平衡最优传输：在 Wasserstein–Fisher–Rao（WFR）几何下，同时回归一个位移速度场和一个标量生长率函数，用解析的 Dirac-to-Dirac 测地线构造条件路径，从而**无需 ODE 仿真**就能恢复带细胞增殖/凋亡的单细胞动力学，在轨迹推断的精度、稳定性和效率上全面超过现有 ODE/FM 基线。

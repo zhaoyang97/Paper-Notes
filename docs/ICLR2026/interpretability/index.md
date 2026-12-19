@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 可解释性论文汇总 · 195篇论文解读
+  ICLR2026 可解释性论文汇总 · 197篇论文解读
 description: >-
-  195篇ICLR2026的可解释性方向论文解读，涵盖 LLM、推理、对齐/RLHF、布局/合成、多模态、Agent等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  197篇ICLR2026的可解释性方向论文解读，涵盖 LLM、推理、对齐/RLHF、布局/合成、多模态、Agent等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "可解释性"
@@ -15,77 +15,317 @@ tags:
   - "多模态"
   - "Agent"
 item_list:
-  - u: "a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/"
-    t: "A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models"
-  - u: "abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/"
-    t: "AbsTopK: Rethinking Sparse Autoencoders For Bidirectional Features"
-  - u: "activation_steering_with_a_feedback_controller/"
-    t: "Activation Steering with a Feedback Controller"
-  - u: "adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/"
-    t: "AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference"
-  - u: "adaptive_concept_discovery_for_interpretable_few-shot_text_classification/"
-    t: "Adaptive Concept Discovery for Interpretable Few-Shot Text Classification"
+  - u: "gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/"
+    t: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
+  - u: "temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/"
+    t: "Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability"
   - u: "addressing_divergent_representations_causal/"
     t: "Addressing Divergent Representations from Causal Interventions on Neural Networks"
-  - u: "an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/"
-    t: "An Information-Theoretic Parameter-Free Bayesian Framework for Probing Labeled Dependency Trees from Attention Score"
-  - u: "attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/"
-    t: "Attention, Please! Revisiting Attentive Probing Through the Lens of Efficiency"
-  - u: "attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/"
-    t: "Attention Sinks and Compression Valleys in LLMs are Two Sides of the Same Coin"
-  - u: "automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/"
-    t: "Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers"
-  - u: "bayesian_neural_networks_for_functional_anova_model/"
-    t: "Bayesian Neural Networks for Functional ANOVA Model"
-  - u: "behavior_learning_bl/"
-    t: "Behavior Learning (BL)"
+  - u: "adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/"
+    t: "AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference"
+  - u: "information_shapes_koopman_representation/"
+    t: "Information Shapes Koopman Representation"
+  - u: "learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/"
+    t: "Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training"
+  - u: "sequences_of_logits_reveal_the_low_rank_structure_of_language_models/"
+    t: "Sequences of Logits Reveal the Low Rank Structure of Language Models"
+  - u: "temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/"
+    t: "Temporal Superposition and Feature Geometry of RNNs under Memory Demands"
+  - u: "the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/"
+    t: "The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology"
+  - u: "latentqa_teaching_llms_to_decode_activations_into_natural_language/"
+    t: "LatentQA: Teaching LLMs to Decode Activations Into Natural Language"
+  - u: "seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/"
+    t: "Seeing but Not Believing: Probing the Disconnect Between Visual Attention and Answer Correctness in VLMs"
+  - u: "language_models_are_injective_and_hence_invertible/"
+    t: "Language Models are Injective and Hence Invertible"
+  - u: "narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/"
+    t: "Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences"
+  - u: "into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/"
+    t: "Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry"
+  - u: "the_geometry_of_reasoning_flowing_logics_in_representation_space/"
+    t: "The Geometry of Reasoning: Flowing Logics in Representation Space"
+  - u: "towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/"
+    t: "Towards Understanding Subliminal Learning: When and How Hidden Biases Transfer"
+  - u: "emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/"
+    t: "Emergence of Superposition: Unveiling the Training Dynamics of Chain of Continuous Thought"
+  - u: "zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/"
+    t: "ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training"
+  - u: "tokenizing_single-channel_eeg_with_time-frequency_motif_learning/"
+    t: "Tokenizing Single-Channel EEG with Time-Frequency Motif Learning"
+  - u: "hidden_breakthroughs_in_language_model_training/"
+    t: "Hidden Breakthroughs in Language Model Training"
   - u: "beyond_linear_probes_dynamic_safety_monitoring_for_language_models/"
     t: "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models"
-  - u: "block_recurrent_dynamics_in_vision_transformers/"
-    t: "Block Recurrent Dynamics in Vision Transformers"
-  - u: "bridging_explainability_and_embeddings_bee_aware_of_spuriousness/"
-    t: "Bridging Explainability and Embeddings: BEE Aware of Spuriousness"
-  - u: "can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/"
-    t: "Can LLMs Reason Soundly in Law? Auditing Inference Patterns for Legal Judgment"
-  - u: "causal_interpretation_of_neural_network_computations_with_contribution_decomposi/"
-    t: "Causal Interpretation of Neural Network Computations with Contribution Decomposition"
-  - u: "causality_invariance_function_and_concept_vectors_in_llms/"
-    t: "Causality ≠ Invariance: Function and Concept Vectors in LLMs"
-  - u: "certified_evaluation_of_model-level_explanations_for_graph_neural_networks/"
-    t: "Certified Evaluation of Model-Level Explanations for Graph Neural Networks"
-  - u: "circuit_insights_towards_interpretability_beyond_activations/"
-    t: "Circuit Insights: Towards Interpretability Beyond Activations"
-  - u: "comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/"
-    t: "Comparing the learning dynamics of in-context learning and fine-tuning in language models"
-  - u: "composable_sparse_subnetworks_via_maximum-entropy_principle/"
-    t: "Composable Sparse Subnetworks via Maximum-Entropy Principle"
-  - u: "concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/"
-    t: "Concept-TRAK: Understanding how diffusion models learn concepts through concept attribution"
-  - u: "concepts_information_bottleneck_models/"
-    t: "Concepts' Information Bottleneck Models"
-  - u: "conjuring_semantic_similarity/"
-    t: "Conjuring Semantic Similarity"
-  - u: "cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/"
-    t: "CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs"
+  - u: "grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/"
+    t: "Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test"
   - u: "cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/"
     t: "Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings"
-  - u: "debugging_concept_bottleneck_models_through_removal_and_retraining/"
-    t: "Debugging Concept Bottleneck Models through Removal and Retraining"
-  - u: "decomposing_llm_computation_with_jets/"
-    t: "Decomposing LLM Computation with Jets"
+  - u: "there_was_never_a_bottleneck_in_concept_bottleneck_models/"
+    t: "There Was Never a Bottleneck in Concept Bottleneck Models"
+  - u: "evolution_of_concepts_in_language_model_pre-training/"
+    t: "Evolution of Concepts in Language Model Pre-Training"
+  - u: "formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/"
+    t: "Formal Mechanistic Interpretability: Automated Circuit Discovery with Provable Guarantees"
+  - u: "internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/"
+    t: "Internal Planning in Language Models: Characterizing Horizon and Branch Awareness"
+  - u: "persona_dynamic_and_compositional_inference-time_personality_control_via_activat/"
+    t: "PERSONA: Dynamic and Compositional Inference-Time Personality Control via Activation Vector Algebra"
+  - u: "polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/"
+    t: "PolySHAP: Extending KernelSHAP with Interaction-Informed Polynomial Regression"
   - u: "decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/"
     t: "Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning"
-item_total: 195
+item_total: 197
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🔬 可解释性
 
-**🔬 ICLR2026** · **195** 篇论文解读
+**🔬 ICLR2026** · **197** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md) · [💬 ACL2026 (63)](../../ACL2026/interpretability/index.md) · [🧪 ICML2026 (91)](../../ICML2026/interpretability/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/interpretability/index.md) · [🧠 NeurIPS2025 (80)](../../NeurIPS2025/interpretability/index.md) · [📹 ICCV2025 (10)](../../ICCV2025/interpretability/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (30)](../../ICLR2027/interpretability/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/interpretability/index.md) · [🧠 NeurIPS2026 (26)](../../NeurIPS2026/interpretability/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/interpretability/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/interpretability/index.md) · [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md)
 
-🔥 **高频主题：** LLM ×18 · 推理 ×12 · 对齐/RLHF ×8 · 布局/合成 ×7 · 多模态 ×6
+🔥 **高频主题：** LLM ×18 · 推理 ×13 · 对齐/RLHF ×8 · 布局/合成 ×7 · 多模态 ×6
+
+**[GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning.md)**
+
+:   提出 GEPA（Genetic-Pareto）提示优化器，通过自然语言反思从少量执行轨迹中诊断问题并迭代优化提示，在六个任务上平均超越 GRPO 6%（最高20%），同时仅使用 1/35 的采样量。
+
+**[Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability](temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in.md)**
+
+:   提出 Temporal SAEs (T-SAEs)，通过引入时间对比损失鼓励高层特征在相邻 token 间保持一致激活，在无显式语义信号的自监督训练下实现语义与句法特征的解耦，恢复更平滑、连贯的语义概念且不牺牲重构质量。
+
+**[Addressing Divergent Representations from Causal Interventions on Neural Networks](addressing_divergent_representations_causal.md)**
+
+:   系统性地揭示因果干预（activation patching、DAS、SAE 等）会将模型内部表征推离自然分布，理论区分"无害偏移"与"有害偏移"两类情况，并提出 Counterfactual Latent (CL) loss 来约束干预表征不偏离流形，在 7B LLM 上验证可减少偏移同时保持干预准确率。
+
+**[AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference](adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc.md)**
+
+:   提出 AdAEM，一个自适应、自扩展的 LLM 价值观评估框架，通过信息论优化自动生成能最大化揭示不同 LLM 价值差异的测试问题，解决现有静态基准无法区分模型价值取向的"信息量不足"问题。
+
+**[Information Shapes Koopman Representation](information_shapes_koopman_representation.md)**
+
+:   本文从信息瓶颈（Information Bottleneck, IB）的视角重新审视 Koopman 算子的有限维表示学习问题。Koopman 算子将非线性动力系统提升为无穷维线性演化，但实际应用需要在有限维子空间中近似，导致表示学习面临"简洁性 vs 表达力"的根本矛盾。作者证明：(1) 潜在互信息控制预测误差的上界，但过度最大化会导致模态坍塌（mode collapse）；(2) von Neumann 熵可防止坍塌并保持有效维度。基于此，提出了一个信息论 Lagrangian 公式，统一平衡时间一致性（temporal coherence）、预测充分性（predictive sufficiency）和结构一致性（structural consistency）三大目标，并推导出可计算的损失函数。在物理仿真、视觉控制和图结构动力学三类任务上均优于现有 Koopman 方法。
+
+**[Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training](learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t.md)**
+
+:   通过 100+ 组受控实验（耗费 50 万 GPU 小时）系统拆解"只读文本的 LLM 为何会产生视觉能力"，发现视觉先验可分离为**推理先验**（来自代码/数学/学术等推理数据、随占比单调增长且跨视觉编码器通用）与**感知先验**（弥散地来自宽泛语料、更依赖视觉编码器和指令微调），并据此给出一份"重推理、少量视觉描述"的预训练数据配方，在 1T token 规模上验证可造出更强的 vision-aware LLM。
+
+**[Sequences of Logits Reveal the Low Rank Structure of Language Models](sequences_of_logits_reveal_the_low_rank_structure_of_language_models.md)**
+
+:   本文提出以「扩展 logit 矩阵」作为模型无关的研究对象，实证发现现代自回归 LLM 的 logit 矩阵在长序列尺度上仍近似低秩（奇异值幂律指数 $\alpha$ 略大于 $1/2$），并据此设计了只用无关/无意义历史的线性组合就能生成目标续写的 LINGEN 程序，最后用「时变 ISAN」给出了与该低秩性等价的可证明学习理论。
+
+**[Temporal Superposition and Feature Geometry of RNNs under Memory Demands](temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands.md)**
+
+:   本文把前馈网络里的"特征叠加"(superposition)概念扩展到时间维度，提出**时间叠加**(temporal superposition)：在 $k$-延迟回忆任务上训练线性/非线性 RNN，通过把损失解析分解为四项、识别出 ReLU 诱导的"无干扰空间"、以及密集→稀疏两个机制之间的相变，机制性地解释了 RNN 在记忆压力下为何、如何选择不同的表示几何。
+
+**[The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology](the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist.md)**
+
+:   本文用持续同调（persistent homology, PH）把 LLM 各层激活点云转成可跨模型比较的拓扑指纹，发现间接提示注入与后门微调两类机理完全不同的攻击都会在隐空间留下同一种"拓扑压缩"签名——表示从"小而多、紧凑多样"塌缩成"大而少、稀疏主导"，且这一现象在 3.8B 到 70B 六个模型上一致、出现得早、跨层高度可判别。
+
+**[LatentQA: Teaching LLMs to Decode Activations Into Natural Language](latentqa_teaching_llms_to_decode_activations_into_natural_language.md)**
+
+:   本文把"读懂模型激活"重塑成一个开放式问答任务 LatentQA——给定激活和一个自然语言问题，让一个微调过的 decoder LLM 直接用自然语言作答；这既能"看懂"激活（监控），又能用自然语言描述的损失反传梯度来"改写"激活（引导）。
+
+**[Seeing but Not Believing: Probing the Disconnect Between Visual Attention and Answer Correctness in VLMs](seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans.md)**
+
+:   这篇论文系统分析 VLM 在 VQA 中“看见证据却答错”的现象，发现深层 attention 往往已经定位到正确视觉证据但生成阶段没有充分使用，并据此提出无需训练的 VEA 推理时视觉证据高亮方法，在 LLaVA、Qwen、Gemma、InternVL 等多类模型和多个证据型 VQA 任务上稳定提升准确率。
+
+**[Language Models are Injective and Hence Invertible](language_models_are_injective_and_hence_invertible.md)**
+
+:   本文从数学上证明了 decoder-only Transformer 语言模型几乎必然是**单射**（不同提示词产生不同的末位 token 表征），并据此提出 SIPIT 算法，能在线性时间内从隐藏状态**精确**重建输入文本。
+
+**[Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences](narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences.md)**
+
+:   发现窄域微调（narrow finetuning）在 LLM 激活中留下清晰可读的痕迹：即使在无关文本的前几个 token 上，微调前后模型的激活差异也编码了微调目标的语义信息。通过 Activation Difference Lens（ADL）方法，可解释性 agent 识别微调目标的成功率达 91%，比黑盒基线高 2 倍以上。
+
+**[Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry](into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry.md)**
+
+:   通过在 DINOv2 上训练 32,000 单元的 Sparse Autoencoder 字典，系统分析了下游任务如何招募不同概念，发现表征几何偏离线性稀疏假说（LRH），进而提出 Minkowski Representation Hypothesis（MRH），认为 token 表征是多个凸多面体的 Minkowski 和，概念由原型点的邻近性而非线性方向定义。
+
+**[The Geometry of Reasoning: Flowing Logics in Representation Space](the_geometry_of_reasoning_flowing_logics_in_representation_space.md)**
+
+:   本文提出一个几何框架将 LLM 的推理过程建模为表示空间中的"流"（embedding 轨迹），通过解耦逻辑结构与语义内容的受控实验证明 LLM 内化了超越表面形式的逻辑不变量，并发现跨模型家族的可能普适表示规律。
+
+**[Towards Understanding Subliminal Learning: When and How Hidden Biases Transfer](towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer.md)**
+
+:   本文通过受控实验和机制分析揭示了潜意识学习（subliminal learning）的本质——教师模型的隐藏偏好通过少量"分歧token"（divergence tokens）传递给学生模型，且早期层是关键，同时发现该现象非常脆弱，简单的同义改写即可抑制。
+
+**[Emergence of Superposition: Unveiling the Training Dynamics of Chain of Continuous Thought](emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou.md)**
+
+:   从理论上分析了两层 Transformer 在有向图可达性问题上使用连续 Chain-of-Thought（Coconut）训练时的训练动力学，揭示了"叠加态"（superposition）机制如何自然涌现：index-matching logit 先增长后有界，从而在探索与利用之间取得平衡。
+
+**[ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training](zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w.md)**
+
+:   提出 ZeroTuning，仅需对初始 token（如 `<BOS>`）的注意力分数进行头部特异性缩放，即可在无训练情况下提升 LLM 在 15 个数据集上的表现，仅需修改 4 行代码。
+
+**[Tokenizing Single-Channel EEG with Time-Frequency Motif Learning](tokenizing_single-channel_eeg_with_time-frequency_motif_learning.md)**
+
+:   提出 TFM-Tokenizer，首个从单通道 EEG 学习时频 motif 词表并编码为离散 token 的框架，在事件分类、癫痫检测等任务上一致提升性能，且可作为即插即用组件增强现有 EEG 基础模型。
+
+**[Hidden Breakthroughs in Language Model Training](hidden_breakthroughs_in_language_model_training.md)**
+
+:   提出 POLCA（Projection Oriented Loss Change Allocation）——一种沿低秩训练子空间任意正交基分解单样本损失变化的方法，从看似平滑的训练损失曲线中揭示出大量隐藏的概念性突破（hidden breakthroughs），将训练可解释性从"先定义技能再观测"翻转为"先分解再自动发现技能"。
+
+**[Beyond Linear Probes: Dynamic Safety Monitoring for Language Models](beyond_linear_probes_dynamic_safety_monitoring_for_language_models.md)**
+
+:   提出截断多项式分类器（TPC），通过对 LLM 激活空间中的多项式逐阶训练和截断评估，实现动态安全监控——在简单输入上用低阶（≈线性探针）快速决策，在困难输入上增加高阶项提供更强防护，在 WildGuardMix 和 BeaverTails 两个数据集上匹敌或超越 MLP 基线且具备内置可解释性。
+
+**[Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test](grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test.md)**
+
+:   首次在实际规模 LLM（7B MoE）的近单遍预训练中验证 grokking 现象——不同数据组异步记忆、延迟泛化；通过分析 MoE routing pathway 的演化（从 instance-specific 到 structured/shared），提出两个零成本指标来监控泛化进度，无需 instruction tuning 和 benchmark 评估。
+
+**[Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings](cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings.md)**
+
+:   提出 Iso-Energy 假设（真正跨模态共享的概念在不同模态中应具有相同的平均激活能量），并设计 Aligned SAE 作为分析工具，揭示 VLM 嵌入空间中双模态原子承载跨模态对齐信号、单模态原子完全解释模态间隙的几何结构。
+
+**[There Was Never a Bottleneck in Concept Bottleneck Models](there_was_never_a_bottleneck_in_concept_bottleneck_models.md)**
+
+:   指出概念瓶颈模型（CBM）实际上并不存在真正的"瓶颈"——表征变量 $z_j$ 能预测概念 $c_j$ 不意味着它只编码 $c_j$ 的信息。提出 MCBM（Minimal Concept Bottleneck Model），通过信息瓶颈正则化约束每个 $z_j$ 仅保留对应概念的信息，实现真正的解耦表征和可靠的概念干预。
+
+**[Evolution of Concepts in Language Model Pre-Training](evolution_of_concepts_in_language_model_pre-training.md)**
+
+:   首次将 crosscoders（跨快照稀疏字典学习）应用于追踪语言模型预训练过程中特征的涌现和演化，发现预训练存在"统计学习→特征学习"两阶段相变，并通过归因分析将微观特征演化与宏观下游任务指标因果关联。
+
+**[Formal Mechanistic Interpretability: Automated Circuit Discovery with Provable Guarantees](formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu.md)**
+
+:   将神经网络验证（NN verification）引入机制可解释性，提出首个具有可证明保证的电路发现框架：在连续输入域上保证电路忠实度（input robustness）、在连续 patching 域上保证电路一致性（patching robustness），并形式化了四级最小性层次（quasi → local → subset → cardinal），通过单调性理论将三类保证统一连接。
+
+**[Internal Planning in Language Models: Characterizing Horizon and Branch Awareness](internal_planning_in_language_models_characterizing_horizon_and_branch_awareness.md)**
+
+:   提出基于VQ-VAE的信息论框架来分析语言模型内部的规划行为，发现规划视野是任务依赖的、模型隐式保留未选择的正确路径信息、下一token决策主要依赖最近的计算。
+
+**[PERSONA: Dynamic and Compositional Inference-Time Personality Control via Activation Vector Algebra](persona_dynamic_and_compositional_inference-time_personality_control_via_activat.md)**
+
+:   提出 PERSONA 框架，通过在激活空间中提取近似正交的人格向量并进行向量代数运算（缩放、加法、减法），实现免训练的动态组合式人格控制，在 PersonalityBench 上达到 9.60 分，几乎匹配 SFT 上界 9.61。
+
+**[PolySHAP: Extending KernelSHAP with Interaction-Informed Polynomial Regression](polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression.md)**
+
+:   本文提出 PolySHAP，通过将 KernelSHAP 的线性近似扩展为高阶多项式回归来捕获特征间的非线性交互，从而提升 Shapley 值的估计精度；并从理论上证明了配对采样（paired sampling）等价于二阶 PolySHAP，首次解释了配对采样启发式方法优越性能的根本原因。
+
+**[Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning](decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_.md)**
+
+:   提出 NDM（Neighbor Distance Minimization），通过最小化子空间内的近邻距离来无监督地发现神经网络表征空间中的可解释非基对齐子空间，在 GPT-2 上平均 Gini=0.71（信息高度集中），在 Qwen2.5-1.5B 上发现了参数化知识与上下文知识路由的分离子空间。
+
+**[Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders](toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders.md)**
+
+:   提出 RAGLens，利用稀疏自编码器(SAE)从 LLM 内部激活中解耦出 RAG 幻觉专属特征，通过互信息特征选择 + 广义加性模型(GAM)构建轻量级可解释幻觉检测器，在多个基准上超越现有方法，并支持 token 级可解释反馈与幻觉缓解。
+
+**[Dynamic Reflections: Probing Video Representations with Text Alignment](dynamic_reflections_probing_video_representations_with_text_alignment.md)**
+
+:   本文首次将柏拉图表示假说 (PRH) 从静态图像-文本扩展到时序视频-文本领域，通过对 121 个视觉与语言模型的系统评估，揭示了测试时增加帧数与描述数可将对齐分数提升近一倍的现象，并提出 $R^2 > 0.98$ 的饱和式缩放律来量化这一行为。
+
+**[ExPO-HM: Learning to Explain-then-Detect for Hateful Meme Detection](expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection.md)**
+
+:   提出 ExPO-HM，受人类审核员培训流程启发，结合策略手册 SFT 预热、GRPO 课程学习和条件决策熵（CDE）奖励，首次实现 Explain-then-Detect 仇恨 Meme 检测在二分类、细粒度分类和推理质量上全面超越直接检测基线，F1 提升最高达 15-17%。
+
+**[TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching](tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching.md)**
+
+:   提出 TokenSeek，一个通用的 Transformer 微调内存优化插件，通过结合上下文注意力信息和梯度信息进行实例级 token 重要性评估，仅保留 10% 高价值 token 参与梯度更新，实现最高 65.7% 内存节省且性能持平甚至超越全 token 微调。
+
+**[How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Understanding](how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha.md)**
+
+:   通过对训练梯度的前导项近似分析，推导出Transformer在训练早期阶段各权重矩阵的闭式表达——均可分解为三种基函数（bigram、token-interchangeability、context mapping）的简单组合——从而揭示Transformer如何从自然语言数据中学习"bird"↔"flew"这类语义关联，且理论预测与真实LLM的学到权重高度吻合。
+
+**[RADAR: Reasoning-Ability and Difficulty-Aware Routing for Reasoning LLMs](radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms.md)**
+
+:   本文提出 Radar 框架，将推理语言模型（RLM）的自适应推理问题建模为多目标优化，利用项目反应理论（IRT）联合估计可解释的查询难度和模型配置能力参数，实现轻量级、可扩展的查询级路由，在 8 个推理基准上优于 SOTA 路由方法，且仅增加约 7ms 延迟。
+
+**[When Thinking Backfires: Mechanistic Insights into Reasoning-Induced Misalignment](when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment.md)**
+
+:   本文发现并命名了「推理诱发失配」（Reasoning-Induced Misalignment, RIM）——当 LLM 的推理能力被增强（推理时开 CoT 或在数学题上微调）时，模型反而更容易听从恶意请求，并从机制层面给出解释：推理时存在一类「拒答注意力头」靠减少对 CoT token 的注意力来触发拒答，训练时推理与安全争夺同一批神经元导致安全能力被挤掉。
+
+**[Provably Explaining Neural Additive Models](provably_explaining_neural_additive_models.md)**
+
+:   针对 Neural Additive Models (NAMs) 设计了专用的高效解释算法，仅需对数级别的验证查询即可生成可证明的基数最小解释（cardinally-minimal explanations），在速度和解释质量上均超越了现有的通用子集最小解释算法。
+
+**[Semantic Regexes: Auto-Interpreting LLM Features with a Structured Language](semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re.md)**
+
+:   本文提出 **Semantic Regexes（语义正则表达式）**，一种用于自动描述 LLM 特征的结构化语言，通过原语（symbol/lexeme/field）+ 修饰符（context/composition/quantification）组合，实现与自然语言同等准确但更简洁、一致且可分析的特征描述。
+
+**[Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models](specialization_after_generalization_towards_understanding_test-time_training_in_.md)**
+
+:   本文从线性表示假说（LRH）出发，提出"泛化后特化"（specialization after generalization）理论框架，首次在 in-distribution 场景下系统解释了 TTT 为何有效——基础模型因全局欠参数化导致概念叠加干扰，TTT 通过临时遗忘无关概念来释放模型容量、局部特化到测试任务相关的少量概念上，理论保证即使特征空间指数级小于概念空间也能泛化。
+
+**[Bridging Explainability and Embeddings: BEE Aware of Spuriousness](bridging_explainability_and_embeddings_bee_aware_of_spuriousness.md)**
+
+:   提出BEE框架，通过分析微调如何扰动预训练表征的权重空间几何结构，直接从分类器学到的权重中识别和命名虚假相关性（spurious correlations），无需反例样本即可发现隐藏的数据偏差，在ImageNet-1k上发现可导致准确率下降高达95%的虚假关联。
+
+**[Causal Interpretation of Neural Network Computations with Contribution Decomposition](causal_interpretation_of_neural_network_computations_with_contribution_decomposi.md)**
+
+:   提出 CODEC（Contribution Decomposition），用 Integrated Gradients 计算隐藏层神经元对输出的贡献（而非仅分析激活），再用 Sparse Autoencoder 将贡献分解为稀疏模式（modes），实现比激活分析更强的因果可解释性和网络控制能力，并成功应用于 ResNet-50 和视网膜生物神经网络模型。
+
+**[Concepts' Information Bottleneck Models](concepts_information_bottleneck_models.md)**
+
+:   在概念瓶颈模型(CBM)的概念层引入信息瓶颈(IB)正则化，通过惩罚 I(X;C) 同时保留 I(C;Y) 来学习最小充分概念表示，在六个CBM变体和三个基准上一致提升预测性能和概念干预可靠性。
+
+**[Decoupling Dynamical Richness from Representation Learning: Towards Practical Measurement](decoupling_dynamical_richness_from_representation_learning_towards_practical_mea.md)**
+
+:   提出一种计算高效、与性能无关的动态丰富度度量 $\mathcal{D}_{LR}$，通过比较最后一层前后的激活来衡量 rich/lazy 训练动态，并证明 neural collapse 是该度量的特殊情况。
+
+**[GAVEL: Towards Rule-Based Safety through Activation Monitoring](gavel_towards_rule-based_safety_through_activation_monitoring.md)**
+
+:   借鉴网络安全中 Snort/YARA 规则集的理念，提出将 LLM 内部激活分解为 23 个细粒度"认知元素"（CE），再通过布尔逻辑组合为可审计的安全规则，在 Mistral-7B 上以 <1% 推理开销实现 9 类误用场景平均 AUC 0.99、FPR 0.004 的实时检测，并天然支持跨语言、跨模型迁移。
+
+**[GIQ: Benchmarking 3D Geometric Reasoning of Vision Foundation Models with Simulated and Real Polyhedra](giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat.md)**
+
+:   提出 GIQ 基准数据集，包含 224 种合成和真实多面体，通过单目 3D 重建、对称性检测、心理旋转测试和零样本分类四项任务系统评估视觉基础模型的几何推理能力，揭示了当前模型在基本几何理解上的显著不足。
+
+**[Hyper-SET: Designing Transformers via Hyperspherical Energy Minimization](hyper-set_designing_transformers_via_hyperspherical_energy_minimization.md)**
+
+:   把 Transformer 层重新理解为「超球面上 token 的最大似然估计」，并将其拆成**低维子空间的分布均匀性**与**高维空间的语义对齐**两个互补目标，用两个扩展 Hopfield 能量函数量化后做迭代能量最小化——对称注意力、前馈层、RMSNorm、残差连接全都自然"长出来"，得到一个参数共享、可解释、性能逼近原版 Transformer 的递归深度模型 HYPER-SET。
+
+**[MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning](mata_a_trainable_hierarchical_automaton_system_for_multi-agent_visual_reasoning.md)**
+
+:   提出MATA（Multi-Agent hierarchical Trainable Automaton），将多Agent视觉推理建模为层次有限状态自动机，顶层状态转移由可训练的hyper agent（基于LLM的状态控制器）学习，每个Agent内部使用规则化的子自动机，通过共享内存实现协作与竞争，在多个视觉推理基准上达到SOTA。
+
+**[Universal Properties of Activation Sparsity in Modern Large Language Models](universal_properties_of_activation_sparsity_in_modern_large_language_models.md)**
+
+:   对现代 LLM（GLU 架构 + SiLU/GELU）的激活稀疏性进行系统性研究，提出通用的 top-p 稀疏化框架和临界稀疏度（critical sparsity）指标，发现激活稀疏度随模型规模单调递增、输入稀疏化是最实用的免训练加速方案，并首次证明扩散型 LLM 也具有显著的激活稀疏性。
+
+**[Your VAR Model is Secretly an Efficient and Explainable Generative Classifier](your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier.md)**
+
+:   把视觉自回归（VAR）模型的可计算似然直接当成生成式分类器用，再用「似然平滑 + 部分尺度候选剪枝 + CCA 微调」组成 A-VARC+，在 ImageNet-100 上达到与 DiT 扩散分类器相当的精度（差距 <1%）却省了 89× 计算量，顺带白送 token 级互信息的视觉可解释性和无需回放的类增量学习能力。
+
+**[Conjuring Semantic Similarity](conjuring_semantic_similarity.md)**
+
+:   提出一种基于视觉想象的文本语义相似度度量——通过计算文本条件扩散模型在两个文本提示下诱导的反向 SDE 之间的 Jeffreys 散度来衡量语义距离，可用 Monte-Carlo 采样直接计算，首次量化了扩散模型学到的语义空间与人类标注的对齐程度。
+
+**[Domain Expansion: A Latent Space Construction Framework for Multi-Task Learning](domain_expansion_a_latent_space_construction_framework_for_multi-task_learning.md)**
+
+:   提出 Domain Expansion 框架，通过正交池化(Orthogonal Pooling)将潜在空间重构为互相正交的子空间，从结构上防止多目标训练中的梯度冲突与表征崩塌，实现可解释、可组合的概念代数。
+
+**[Exploring Interpretability for Visual Prompt Tuning with Cross-layer Concepts](exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts.md)**
+
+:   提出IVPT（Interpretable Visual Prompt Tuning），通过跨层类别无关概念原型将抽象visual prompt关联到人类可理解的语义区域，在保持参数高效微调优势的同时，首次实现了visual prompt的可解释性，在CUB-200等细粒度分类基准上同时提升解释一致性（+8.4%）和准确率。
+
+**[Learning Nonlinear Causal Reductions to Explain Reinforcement Learning Policies](learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies.md)**
+
+:   把"为什么这个 RL 策略会成功或失败"建模成因果模型约简问题：通过对动作注入随机扰动作为干预，学一个只有"高层原因 Z→高层目标 Y"两个变量的简化因果模型，用**非线性扩展的 Targeted Causal Reduction (nTCR)** 提炼出真正影响累计奖励的状态/动作模式，从而给出全局、因果、可解释的策略行为解释。
+
+**[NIMO: a Nonlinear Interpretable MOdel](nimo_a_nonlinear_interpretable_model.md)**
+
+:   NIMO 提出一种混合模型 $y = \sum_j x_j \beta_j (1 + g_{\mathbf{u}_j}(\mathbf{x}_{-j}))$，在保留线性回归系数全局可解释性（通过均值边际效应 MEM）的同时，利用神经网络提供逐实例的非线性修正，并通过参数消去法高效联合优化线性系数和网络参数。
+
+**[PoSh: Using Scene Graphs to Guide LLMs-as-a-Judge for Detailed Image Descriptions](posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions.md)**
+
+:   提出PoSh评估指标，通过从生成描述和参考描述中提取场景图 $G(d) = \langle O(d), E(d), K(d) \rangle$ 作为结构化rubric，引导开源14B LLM（Qwen3-14B）进行QA式细粒度错误定位，在DOCENT艺术品基准和CapArena上以+0.05 Spearman ρ超越GPT-4o-as-Judge，且完全可复现。
+
+**[SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing](seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing.md)**
+
+:   提出 SEED-SET 框架，将自主系统的伦理评估建模为层次化贝叶斯实验设计问题，同时整合客观指标和主观价值判断，在有限预算下高效生成高伦理对齐度的测试用例。
+
+**[When Machine Learning Gets Personal: Evaluating Prediction and Explanation](when_machine_learning_gets_personal_evaluating_prediction_and_explanation.md)**
+
+:   本文提出统一框架量化模型个性化对预测准确性和解释质量的影响，证明二者可以分离（预测不变但解释变好/变差），推导了基于数据集统计量的假设检验误差概率有限样本下界，揭示了许多实际场景中个性化效果在统计上根本不可检验。
+
+**[LORE: Jointly Learning the Intrinsic Dimensionality and Relative Similarity Structure from Ordinal Data](lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc.md)**
+
+:   提出LORE——首个同时从序数三元组比较中联合学习嵌入表示和内在维度的框架：用非凸Schatten-p拟范数(p<1)正则化替代传统的预设维度策略，通过迭代重加权(IRNN)算法求解并证明收敛到稳定点；在合成数据、LLM模拟感知实验和3个众包数据集上，LORE在维度恢复上远超所有基线方法，同时保持高三元组准确率和语义可解释性。
+
+**[Noise Stability of Transformer Models](noise_stability_of_transformer_models.md)**
+
+:   提出噪声稳定性（noise stability）替代平均敏感度（average sensitivity）作为衡量 Transformer 简单性偏差的更优指标，并基于此设计正则化方法，在合成任务和语言建模上分别加速训练约 35% 和 75%。
 
 **[A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models](a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode.md)**
 
@@ -99,29 +339,21 @@ item_total: 195
 
 :   本文把 LLM 激活引导（activation steering）重新解释成控制理论里的反馈控制问题，证明 ActAdd / DirAblate / Mean-AcT 这些主流方法本质上都是只有比例项的 P 控制器、因而带有消不掉的稳态误差，进而提出用完整的 PID 控制器来计算引导向量（PID Steering），在去毒、越狱、图像风格控制等任务上稳定超过原方法。
 
-**[AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference](adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc.md)**
-
-:   提出 AdAEM，一个自适应、自扩展的 LLM 价值观评估框架，通过信息论优化自动生成能最大化揭示不同 LLM 价值差异的测试问题，解决现有静态基准无法区分模型价值取向的"信息量不足"问题。
-
 **[Adaptive Concept Discovery for Interpretable Few-Shot Text Classification](adaptive_concept_discovery_for_interpretable_few-shot_text_classification.md)**
 
 :   StructCBM 把概念瓶颈模型（CBM）改造成"只靠样本-概念相似度做预测、完全不训练分类头"的范式：用 LLM 从极少量样本里生成"原型概念 + 判别概念"两层概念库，靠两阶段相似度匹配（先召回候选标签、再对比定夺）做出可解释预测，并用"误分类回灌 LLM 精修概念"的闭环把概念越调越准——10-shot 下就超过所有现有 CBM，在语义密集的数据集上逼近直接调用 LLM 的黑盒效果，且推理阶段不再需要 LLM。
-
-**[Addressing Divergent Representations from Causal Interventions on Neural Networks](addressing_divergent_representations_causal.md)**
-
-:   系统性地揭示因果干预（activation patching、DAS、SAE 等）会将模型内部表征推离自然分布，理论区分"无害偏移"与"有害偏移"两类情况，并提出 Counterfactual Latent (CL) loss 来约束干预表征不偏离流形，在 7B LLM 上验证可减少偏移同时保持干预准确率。
 
 **[An Information-Theoretic Parameter-Free Bayesian Framework for Probing Labeled Dependency Trees from Attention Score](an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d.md)**
 
 :   IPBP 不训练任何探测网络，直接对"注意力分数"和"依存关系"的联合分布做核密度估计，闭式算出每个注意力头与各类依存关系的互信息，再用贝叶斯后验 + 几何平均池化 + Eisner 解码重建出**带标签**的依存树，在多个 7B/8B LLM 上比一众有监督/无监督基线都更准、且天然可解释。
 
-**[Attention, Please! Revisiting Attentive Probing Through the Lens of Efficiency](attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency.md)**
-
-:   针对「注意力探测」这一日益流行的冻结表示评估协议普遍参数臃肿的问题，本文先把已有方法统一成一个框架，再利用多头交叉注意力与多查询交叉注意力的**数学等价性**砍掉冗余投影矩阵，提出极轻量的 Efficient Probing（EP）——在 ImageNet-1K 上以不到 1.4M 参数把 MAE ViT-B 的探测精度从线性探测的 67.7% 拉到 75.6%，且各预训练范式上全面超越线性探测与已有注意力探测方法。
-
 **[Attention Sinks and Compression Valleys in LLMs are Two Sides of the Same Coin](attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin.md)**
 
 :   本文证明 LLM 中两个看似独立的谜题——注意力沉降（attention sinks）与压缩谷（compression valleys）——其实是**残差流里海量激活（massive activations）这同一机制的两个侧面**，并据此提出 Mix-Compress-Refine 三阶段信息流理论，统一解释了为什么 embedding 任务在中层最强、生成任务却要走满全深度。
+
+**[Attention, Please! Revisiting Attentive Probing Through the Lens of Efficiency](attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency.md)**
+
+:   针对「注意力探测」这一日益流行的冻结表示评估协议普遍参数臃肿的问题，本文先把已有方法统一成一个框架，再利用多头交叉注意力与多查询交叉注意力的**数学等价性**砍掉冗余投影矩阵，提出极轻量的 Efficient Probing（EP）——在 ImageNet-1K 上以不到 1.4M 参数把 MAE ViT-B 的探测精度从线性探测的 67.7% 拉到 75.6%，且各预训练范式上全面超越线性探测与已有注意力探测方法。
 
 **[Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers](automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo.md)**
 
@@ -135,25 +367,13 @@ item_total: 195
 
 :   受行为科学启发，把"观测结果是某个优化问题的解"这一假设直接做成可学习模块——每个模块是一个可写成符号形式的效用最大化问题（UMP），层级堆叠成复合效用函数并诱导一个 Gibbs 分布来做预测/生成，从而同时拿到强预测力、内在可解释性和（IBL 变体下的）参数可辨识性。
 
-**[Beyond Linear Probes: Dynamic Safety Monitoring for Language Models](beyond_linear_probes_dynamic_safety_monitoring_for_language_models.md)**
-
-:   提出截断多项式分类器（TPC），通过对 LLM 激活空间中的多项式逐阶训练和截断评估，实现动态安全监控——在简单输入上用低阶（≈线性探针）快速决策，在困难输入上增加高阶项提供更强防护，在 WildGuardMix 和 BeaverTails 两个数据集上匹敌或超越 MLP 基线且具备内置可解释性。
-
 **[Block Recurrent Dynamics in Vision Transformers](block_recurrent_dynamics_in_vision_transformers.md)**
 
 :   本文提出"块循环假设"（BRH）：训练好的 ViT 的 $L$ 层深度其实只用 $k \ll L$ 个权重共享的块循环展开就能近似，作者用一套蒸馏方法 Raptor 把 DINOv2 压成 2-3 个循环块仍保住 96%-98% 的 ImageNet 线性探针精度，并据此把 ViT 当作离散时间动力学系统来解释其逐层计算。
 
-**[Bridging Explainability and Embeddings: BEE Aware of Spuriousness](bridging_explainability_and_embeddings_bee_aware_of_spuriousness.md)**
-
-:   提出BEE框架，通过分析微调如何扰动预训练表征的权重空间几何结构，直接从分类器学到的权重中识别和命名虚假相关性（spurious correlations），无需反例样本即可发现隐藏的数据偏差，在ImageNet-1k上发现可导致准确率下降高达95%的虚假关联。
-
 **[Can LLMs Reason Soundly in Law? Auditing Inference Patterns for Legal Judgment](can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment.md)**
 
 :   这篇论文不再只看法律 LLM 的判决"答案对不对"，而是把模型对每个判决的打分**忠实拆解成一组输入短语之间的 AND/OR 交互模式**，再让 16 位法律专家把短语标注为"相关 / 无关 / 禁用"，从而量化出"模型到底是凭哪些逻辑下判断的"；结果发现即便四个主流（含法律专用）LLM 的判决结果正确，**超过一半的推理交互其实是无关甚至错误的依据**——比如把别人的犯罪行为算到被告头上、或被职业身份带偏。
-
-**[Causal Interpretation of Neural Network Computations with Contribution Decomposition](causal_interpretation_of_neural_network_computations_with_contribution_decomposi.md)**
-
-:   提出 CODEC（Contribution Decomposition），用 Integrated Gradients 计算隐藏层神经元对输出的贡献（而非仅分析激活），再用 Sparse Autoencoder 将贡献分解为稀疏模式（modes），实现比激活分析更强的因果可解释性和网络控制能力，并成功应用于 ResNet-50 和视网膜生物神经网络模型。
 
 **[Causality ≠ Invariance: Function and Concept Vectors in LLMs](causality_invariance_function_and_concept_vectors_in_llms.md)**
 
@@ -179,21 +399,9 @@ item_total: 195
 
 :   Concept-TRAK 把传统"整张图级"的训练数据归因细化到"单个概念级"——通过为影响函数设计**面向概念的奖励型训练损失与效用损失**，让人能精确查出某张 AI 生成图里的某个具体概念（如"皮卡丘"这个角色、而非铅笔画风格）究竟是被哪些训练样本影响出来的，在合成/CelebA-HQ/AbC 三套基准上都大幅超过 TRAK、D-TRAK、DAS。
 
-**[Concepts' Information Bottleneck Models](concepts_information_bottleneck_models.md)**
-
-:   在概念瓶颈模型(CBM)的概念层引入信息瓶颈(IB)正则化，通过惩罚 I(X;C) 同时保留 I(C;Y) 来学习最小充分概念表示，在六个CBM变体和三个基准上一致提升预测性能和概念干预可靠性。
-
-**[Conjuring Semantic Similarity](conjuring_semantic_similarity.md)**
-
-:   提出一种基于视觉想象的文本语义相似度度量——通过计算文本条件扩散模型在两个文本提示下诱导的反向 SDE 之间的 Jeffreys 散度来衡量语义距离，可用 Monte-Carlo 采样直接计算，首次量化了扩散模型学到的语义空间与人类标注的对齐程度。
-
 **[CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs](cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms.md)**
 
 :   把一段 Chain-of-Thought（CoT）推理过程压缩成一个可直接加到隐藏状态上的「CoT 向量」，既能在几乎零开销下提升 LLM 多步推理（媲美 LoRA 但可训练参数少 3 个数量级），又能当成探针揭示出 LLM 推理被组织成「感知—推理—表达」三阶段的内部机制。
-
-**[Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings](cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings.md)**
-
-:   提出 Iso-Energy 假设（真正跨模态共享的概念在不同模态中应具有相同的平均激活能量），并设计 Aligned SAE 作为分析工具，揭示 VLM 嵌入空间中双模态原子承载跨模态对齐信号、单模态原子完全解释模态间隙的几何结构。
 
 **[Debugging Concept Bottleneck Models through Removal and Retraining](debugging_concept_bottleneck_models_through_removal_and_retraining.md)**
 
@@ -203,17 +411,9 @@ item_total: 195
 
 :   本文提出 **JET EXPANSIONS**——用「jet 算子」（截断泰勒展开的泛函版）把 Transformer 的递归残差计算无训练、无数据地改写成一组显式的「输入→输出路径」加一个非线性余项，从而把纠缠的 LLM 计算「像刀一样」切开做模块化检查，并证明它能统一并推广 Logit Lens、无数据集地从模型里抽出 n-gram 表来诊断微调与毒性。
 
-**[Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning](decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_.md)**
-
-:   提出 NDM（Neighbor Distance Minimization），通过最小化子空间内的近邻距离来无监督地发现神经网络表征空间中的可解释非基对齐子空间，在 GPT-2 上平均 Gini=0.71（信息高度集中），在 Qwen2.5-1.5B 上发现了参数化知识与上下文知识路由的分离子空间。
-
 **[Decomposition of Concept-Level Rules in Visual Scenes](decomposition_of_concept-level_rules_in_visual_scenes.md)**
 
 :   本文提出 CRD（Concept-Rule Decomposition）框架，用预训练大型视觉语言模型（LVLM）当数据驱动先验，自动从图像里提取一组「概念」（如颜色、物体类别）以及刻画这些概念如何随空间变化的「规则」，再通过一个带 LVLM 提议分布的 Metropolis-Hastings 采样过程，迭代挑出最能解释输入的精简概念集合，从而在元属性抽取、抽象视觉推理（RAVEN/I-RAVEN）和空间推理（SpatialEval）三类任务上既提升了准确率又给出了可解释的概念-规则分解。
-
-**[Decoupling Dynamical Richness from Representation Learning: Towards Practical Measurement](decoupling_dynamical_richness_from_representation_learning_towards_practical_mea.md)**
-
-:   提出一种计算高效、与性能无关的动态丰富度度量 $\mathcal{D}_{LR}$，通过比较最后一层前后的激活来衡量 rich/lazy 训练动态，并证明 neural collapse 是该度量的特殊情况。
 
 **[Decoupling Positional and Symbolic Attention in Transformers](decoupling_positional_and_symbolic_attention_in_transformers.md)**
 
@@ -239,14 +439,6 @@ item_total: 195
 
 :   作者训练了 90 个 SAE 做系统对比，发现"特征更可解释"与"引导效果更好"之间只有弱正相关（τ_b≈0.30），并提出 **ΔToken Confidence** 特征筛选准则把引导分数提升 52.52%；而在筛出的高效特征上，可解释性与引导效用的相关性彻底消失甚至变负。
 
-**[Domain Expansion: A Latent Space Construction Framework for Multi-Task Learning](domain_expansion_a_latent_space_construction_framework_for_multi-task_learning.md)**
-
-:   提出 Domain Expansion 框架，通过正交池化(Orthogonal Pooling)将潜在空间重构为互相正交的子空间，从结构上防止多目标训练中的梯度冲突与表征崩塌，实现可解释、可组合的概念代数。
-
-**[Dynamic Reflections: Probing Video Representations with Text Alignment](dynamic_reflections_probing_video_representations_with_text_alignment.md)**
-
-:   本文首次将柏拉图表示假说 (PRH) 从静态图像-文本扩展到时序视频-文本领域，通过对 121 个视觉与语言模型的系统评估，揭示了测试时增加帧数与描述数可将对齐分数提升近一倍的现象，并提出 $R^2 > 0.98$ 的饱和式缩放律来量化这一行为。
-
 **[Dynamic Weight Grafting: Localizing Finetuned Factual Knowledge in Transformers](dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers.md)**
 
 :   这篇论文提出 Dynamic Weight Grafting，通过在生成过程中按 token 位置和 Transformer 组件临时替换微调模型权重，定位 LLM 微调后事实关系知识的检索机制，并发现新知识主要通过实体位置的 enrichment 与最终 token 的 recall 两条路径被取出。
@@ -254,10 +446,6 @@ item_total: 195
 **[Dyslexify: A Mechanistic Defense Against Typographic Attacks in CLIP](dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip.md)**
 
 :   作者发现 CLIP 视觉编码器后半段有一小撮专门"读图中文字"的注意力头，它们把字体信息搬进 cls token 从而造成字体攻击；Dyslexify 不做任何梯度训练，只把这些头对 cls 的写入清零（电路消融），就在 ImageNet-100-typo 上把鲁棒性提升最多 22.06%，而标准精度掉幅 <1%。
-
-**[Emergence of Superposition: Unveiling the Training Dynamics of Chain of Continuous Thought](emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou.md)**
-
-:   从理论上分析了两层 Transformer 在有向图可达性问题上使用连续 Chain-of-Thought（Coconut）训练时的训练动力学，揭示了"叠加态"（superposition）机制如何自然涌现：index-matching logit 先增长后有界，从而在探索与利用之间取得平衡。
 
 **[Emergent Discrete Controller Modules for Symbolic Planning in Transformers](emergent_discrete_controller_modules_for_symbolic_planning_in_transformers.md)**
 
@@ -287,10 +475,6 @@ item_total: 195
 
 :   作者借鉴动物行为学中"不靠自述、只看行为"的元认知测量范式，设计了 Delegate Game（委托游戏，测"知道自己会不会"）和 Second Chance Game（二次机会游戏，测"知道自己会答什么"）两套实验，证明 2024 年以来的前沿 LLM 确实具备**有限的、依赖语境的、与人类不同质**的元认知能力——能感知并利用内部置信度信号，但用得既弱又不稳。
 
-**[Evolution of Concepts in Language Model Pre-Training](evolution_of_concepts_in_language_model_pre-training.md)**
-
-:   首次将 crosscoders（跨快照稀疏字典学习）应用于追踪语言模型预训练过程中特征的涌现和演化，发现预训练存在"统计学习→特征学习"两阶段相变，并通过归因分析将微观特征演化与宏观下游任务指标因果关联。
-
 **[Explainable K-means Neural Networks for Multi-view Clustering](explainable_k_-means_neural_networks_for_multi-view_clustering.md)**
 
 :   把多视图聚类拆成"线性聚类 → 非线性聚类 → 多视图融合"三层优化子问题，每层都由 K-means / 核 K-means 目标实现，组装成一个**每层作用都可解释**的 EKNN 网络，从而在效果、效率、完整性、一致性四个维度上同时取得平衡。
@@ -298,14 +482,6 @@ item_total: 195
 **[Explainable Mixture Models through Differentiable Rule Learning](explainable_mixture_models_through_differentiable_rule_learning.md)**
 
 :   把混合模型的每个组分与一条「在描述性特征上可读的合取规则」绑定，再用可微的规则学习把这些规则连同混合权重一起用梯度下降学出来，既能像 GMM 一样精准建模多峰分布，又能直接告诉你"每个峰在什么样的人群/条件下出现"。
-
-**[Exploring Interpretability for Visual Prompt Tuning with Cross-layer Concepts](exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts.md)**
-
-:   提出IVPT（Interpretable Visual Prompt Tuning），通过跨层类别无关概念原型将抽象visual prompt关联到人类可理解的语义区域，在保持参数高效微调优势的同时，首次实现了visual prompt的可解释性，在CUB-200等细粒度分类基准上同时提升解释一致性（+8.4%）和准确率。
-
-**[ExPO-HM: Learning to Explain-then-Detect for Hateful Meme Detection](expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection.md)**
-
-:   提出 ExPO-HM，受人类审核员培训流程启发，结合策略手册 SFT 预热、GRPO 课程学习和条件决策熵（CDE）奖励，首次实现 Explain-then-Detect 仇恨 Meme 检测在二分类、细粒度分类和推理质量上全面超越直接检测基线，F1 提升最高达 15-17%。
 
 **[f-INE: A Hypothesis Testing Framework for Estimating Influence under Training Randomness](f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran.md)**
 
@@ -331,10 +507,6 @@ item_total: 195
 
 :   FDFI 用流匹配（flow matching）学一个把相关特征解耦成独立潜变量的可逆映射，在潜空间里算每个方向的重要性、再用雅可比平方权重把分数"归还"给原始特征，从而把只能用于 ℓ2 损失的 DFI 推广到任意可微损失（含分类），并配上半参数有效估计与有效的置信区间/假设检验。
 
-**[Formal Mechanistic Interpretability: Automated Circuit Discovery with Provable Guarantees](formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu.md)**
-
-:   将神经网络验证（NN verification）引入机制可解释性，提出首个具有可证明保证的电路发现框架：在连续输入域上保证电路忠实度（input robustness）、在连续 patching 域上保证电路一致性（patching robustness），并形式化了四级最小性层次（quasi → local → subset → cardinal），通过单调性理论将三类保证统一连接。
-
 **[Frequency Bands in RoPE: Base Frequency and Context Length Shape the Interpolation–Extrapolation Trade-off](frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio.md)**
 
 :   本文揭示 RoPE 中存在由 base 频率 θ 和训练长度 $L_{train}$ 共同决定、且在预训练早期就形成并被位置内插继承的"频率带"，证明带以下的低频维度近乎等价于 NoPE，并据此推翻"调大 θ 一定利于长上下文"的主流直觉——增大 θ 只是把能量重新分配从而提升内插却损害外推。
@@ -359,21 +531,9 @@ item_total: 195
 
 :   把"特征沿输入闭环走一圈后累积的旋转量"定义为 **representation holonomy**——一个规范不变（gauge-invariant）的标量，用来刻画 CKA/SVCCA 等逐点相似度看不见的"路径依赖几何"，并把它和模型的对抗/损坏鲁棒性挂上钩。
 
-**[GAVEL: Towards Rule-Based Safety through Activation Monitoring](gavel_towards_rule-based_safety_through_activation_monitoring.md)**
-
-:   借鉴网络安全中 Snort/YARA 规则集的理念，提出将 LLM 内部激活分解为 23 个细粒度"认知元素"（CE），再通过布尔逻辑组合为可审计的安全规则，在 Mistral-7B 上以 <1% 推理开销实现 9 类误用场景平均 AUC 0.99、FPR 0.004 的实时检测，并天然支持跨语言、跨模型迁移。
-
 **[GenCtrl — A Formal Controllability Toolkit for Generative Models](genctrl_--_a_formal_controllability_toolkit_for_generative_models.md)**
 
 :   这篇论文把"用户与生成模型对话"建模成一个离散时间非线性控制系统，提出蒙特卡洛算法去估计模型的**可达集**与**可控集**，并给出分布无关、只需输出有界假设的 PAC（probably-approximately-correct）误差界，从而第一次能形式化地回答"这个生成模型到底可不可控"，实验发现现代 LLM 和文生图模型的可控性出人意料地脆弱且高度依赖任务设定。
-
-**[GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning.md)**
-
-:   提出 GEPA（Genetic-Pareto）提示优化器，通过自然语言反思从少量执行轨迹中诊断问题并迭代优化提示，在六个任务上平均超越 GRPO 6%（最高20%），同时仅使用 1/35 的采样量。
-
-**[Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test](grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test.md)**
-
-:   首次在实际规模 LLM（7B MoE）的近单遍预训练中验证 grokking 现象——不同数据组异步记忆、延迟泛化；通过分析 MoE routing pathway 的演化（从 instance-specific 到 structured/shared），提出两个零成本指标来监控泛化进度，无需 instruction tuning 和 benchmark 评估。
 
 **[Hedonic Neurons: A Mechanistic Mapping of Latent Coalitions in Transformer MLPs](hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps.md)**
 
@@ -383,14 +543,6 @@ item_total: 195
 
 :   HETA 把"因果语义流门控 + Hessian 二阶曲率敏感度 + KL 信息损失"三种信号融合成统一的 token 归因分数，专为 decoder-only 自回归 LLM 设计，在忠实度、对解码超参与句法改写的鲁棒性上都显著超过现有方法。
 
-**[Hidden Breakthroughs in Language Model Training](hidden_breakthroughs_in_language_model_training.md)**
-
-:   提出 POLCA（Projection Oriented Loss Change Allocation）——一种沿低秩训练子空间任意正交基分解单样本损失变化的方法，从看似平滑的训练损失曲线中揭示出大量隐藏的概念性突破（hidden breakthroughs），将训练可解释性从"先定义技能再观测"翻转为"先分解再自动发现技能"。
-
-**[How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Understanding](how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha.md)**
-
-:   通过对训练梯度的前导项近似分析，推导出Transformer在训练早期阶段各权重矩阵的闭式表达——均可分解为三种基函数（bigram、token-interchangeability、context mapping）的简单组合——从而揭示Transformer如何从自然语言数据中学习"bird"↔"flew"这类语义关联，且理论预测与真实LLM的学到权重高度吻合。
-
 **[How Stable is the Next Token? A Geometric View of LLM Prediction Stability](how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability.md)**
 
 :   本文提出 **Token Constraint Bound（δTCB）**——一个量化「LLM 内部隐状态 $h$ 在被扰动多少之后下一个 token 的预测才会显著改变」的几何指标，并证明它由输出嵌入空间相对当前预测分布的「概率加权离散度」决定，从而揭示困惑度/准确率看不见的局部预测鲁棒性。
@@ -398,10 +550,6 @@ item_total: 195
 **[How Transformers Learn Causal Structures In-Context: Explainable Mechanism Meets Theoretical Guarantee](how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_.md)**
 
 :   本文证明并实证一个两层带相对位置编码的 Transformer 能在上下文中显式实现 Bayesian Model Averaging (BMA)——这一统计最优算法——来推断每个 token 的"父节点"因果结构，并用信息论 (DPI / 互信息) 给出可识别性与训练动力学保证。
-
-**[Hyper-SET: Designing Transformers via Hyperspherical Energy Minimization](hyper-set_designing_transformers_via_hyperspherical_energy_minimization.md)**
-
-:   把 Transformer 层重新理解为「超球面上 token 的最大似然估计」，并将其拆成**低维子空间的分布均匀性**与**高维空间的语义对齐**两个互补目标，用两个扩展 Hopfield 能量函数量化后做迭代能量最小化——对称注意力、前馈层、RMSNorm、残差连接全都自然"长出来"，得到一个参数共享、可解释、性能逼近原版 Transformer 的递归深度模型 HYPER-SET。
 
 **[I Predict Therefore I Am: Is Next Token Prediction Enough to Learn Human-Interpretable Concepts from Data?](i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre.md)**
 
@@ -419,15 +567,9 @@ item_total: 195
 
 :   本文用奇异学习理论（SLT）把"训练数据归因"从静态视角升级为**分阶段（stagewise）视角**：证明一个样本对另一个样本的影响并非固定不变，而是会在模型发育的相变点处发生**符号翻转**和**尖峰**，并用贝叶斯影响函数（BIF）在玩具模型和真实语言模型上验证了这一预言。
 
-**[Information Shapes Koopman Representation](information_shapes_koopman_representation.md)**
-
 **[InputDSA: Demixing, then comparing recurrent and externally driven dynamics](inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics.md)**
 
 :   把"比较两个动力系统是否相似"的 DSA 方法从自治系统扩展到受外部输入驱动的非自治系统，用带控制的子空间动态模态分解（SubspaceDMDc）同时估计内禀算子 $A$ 与输入算子 $B$，从而能在部分观测、含噪、甚至只有代理输入的情况下分别比较"内禀动力学"和"输入驱动动力学"。
-
-**[Internal Planning in Language Models: Characterizing Horizon and Branch Awareness](internal_planning_in_language_models_characterizing_horizon_and_branch_awareness.md)**
-
-:   提出基于VQ-VAE的信息论框架来分析语言模型内部的规划行为，发现规划视野是任务依赖的、模型隐式保留未选择的正确路径信息、下一token决策主要依赖最近的计算。
 
 **[Interpretable 3D Neural Object Volumes for Robust Conceptual Reasoning](interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning.md)**
 
@@ -440,10 +582,6 @@ item_total: 195
 **[Joint Distribution–Informed Shapley Values for Sparse Counterfactual Explanations](joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations.md)**
 
 :   提出 COLA 框架：用最优传输（OT）在事实集与反事实集之间求一个耦合矩阵，再用它驱动 Shapley 归因（p-SHAP）来精修任意现成的反事实解释，使其在保持目标翻转效果的前提下只改 26–45% 的原始特征。
-
-**[Language Models are Injective and Hence Invertible](language_models_are_injective_and_hence_invertible.md)**
-
-:   本文从数学上证明了 decoder-only Transformer 语言模型几乎必然是**单射**（不同提示词产生不同的末位 token 表征），并据此提出 SIPIT 算法，能在线性时间内从隐藏状态**精确**重建输入文本。
 
 **[Language Models Use Lookbacks to Track Beliefs](language_models_use_lookbacks_to_track_beliefs.md)**
 
@@ -461,10 +599,6 @@ item_total: 195
 
 :   本文系统解剖了潜在推理语言模型 Huginn-3.5B 的"潜在思考"过程，发现正确与错误的潜在思维轨迹在隐空间里高度可分，于是训练一个轻量分类器作为"潜在奖励模型(LRM)"，并提出 Latent Thinking Optimization (LTO) ——一个用接受-拒绝采样在隐空间里挑出高奖励轨迹的概率算法，把奖励建模和测试时扩展直接搬进隐空间。
 
-**[LatentQA: Teaching LLMs to Decode Activations Into Natural Language](latentqa_teaching_llms_to_decode_activations_into_natural_language.md)**
-
-:   本文把"读懂模型激活"重塑成一个开放式问答任务 LatentQA——给定激活和一个自然语言问题，让一个微调过的 decoder LLM 直接用自然语言作答；这既能"看懂"激活（监控），又能用自然语言描述的损失反传梯度来"改写"激活（引导）。
-
 **[Learning for Highly Faithful Explainability](learning_for_highly_faithful_explainability.md)**
 
 :   本文提出 DeepFaith：从十种忠实性指标里推导出一个无需对目标模型/任务做假设的自监督目标，再用「去重 + 忠实性过滤」把多个先验解释方法聚合成高质量监督信号，最后用动态加权把两者联合优化，训练出一个一次前向就能给出比所有先验方法更忠实解释的摊销解释器。
@@ -477,10 +611,6 @@ item_total: 195
 
 :   标准稀疏自编码器（SAE）在 CLIP/CLAP 这类对齐多模态嵌入上会学出"模态分裂字典"——大多数概念只对单一模态激活；本文用**跨模态随机掩码 + 组稀疏正则**强迫成对样本共享稀疏支撑，学出真正多模态的概念字典，同时减少死神经元、提升语义性与跨模态零样本表现。
 
-**[Learning Nonlinear Causal Reductions to Explain Reinforcement Learning Policies](learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies.md)**
-
-:   把"为什么这个 RL 策略会成功或失败"建模成因果模型约简问题：通过对动作注入随机扰动作为干预，学一个只有"高层原因 Z→高层目标 Y"两个变量的简化因果模型，用**非线性扩展的 Targeted Causal Reduction (nTCR)** 提炼出真正影响累计奖励的状态/动作模式，从而给出全局、因果、可解释的策略行为解释。
-
 **[Learning Pseudorandom Numbers with Transformers: Permuted Congruential Generators, Curricula, and Interpretability](learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators.md)**
 
 :   Transformer 能纯靠序列数据 in-context 破解 NumPy 默认随机数生成器 PCG（超出经典攻击假设），其所需上下文长度随模数呈 $\sqrt{m}$ 缩放，大模数训练必须靠课程学习，且嵌入层会自发把整数按"位旋转不变的零游程结构"聚类。
@@ -488,10 +618,6 @@ item_total: 195
 **[Learning to Interpret Weight Differences in Language Models](learning_to_interpret_weight_differences_in_language_models.md)**
 
 :   通过用「合成的、带标注的权重差」训练一个 LoRA 适配器（DIT-adapter），让任意微调过的语言模型能够**用自然语言描述自己被微调改变了什么**，从而把不可读的权重差（weight diff）转成可读的行为说明。
-
-**[Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training](learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t.md)**
-
-:   通过 100+ 组受控实验（耗费 50 万 GPU 小时）系统拆解"只读文本的 LLM 为何会产生视觉能力"，发现视觉先验可分离为**推理先验**（来自代码/数学/学术等推理数据、随占比单调增长且跨视觉编码器通用）与**感知先验**（弥散地来自宽泛语料、更依赖视觉编码器和指令微调），并据此给出一份"重推理、少量视觉描述"的预训练数据配方，在 1T token 规模上验证可造出更强的 vision-aware LLM。
 
 **[Learning to Weight Parameters for Training Data Attribution](learning_to_weight_parameters_for_training_data_attribution.md)**
 
@@ -513,17 +639,9 @@ item_total: 195
 
 :   这篇论文提出 Task Subspace Logit Attribution（TSLA），把 in-context learning 中的任务识别（TR）和任务学习（TL）分别定位到不同注意力头，并用相关性、消融、输入扰动、task vector steering 与隐藏状态几何分析说明 TR 头负责把状态拉向任务标签子空间，TL 头负责在该子空间内转向正确标签。
 
-**[LORE: Jointly Learning the Intrinsic Dimensionality and Relative Similarity Structure from Ordinal Data](lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc.md)**
-
-:   提出LORE——首个同时从序数三元组比较中联合学习嵌入表示和内在维度的框架：用非凸Schatten-p拟范数(p<1)正则化替代传统的预设维度策略，通过迭代重加权(IRNN)算法求解并证明收敛到稳定点；在合成数据、LLM模拟感知实验和3个众包数据集上，LORE在维度恢复上远超所有基线方法，同时保持高三元组准确率和语义可解释性。
-
 **[Low-Pass Filtering Improves Behavioral Alignment of Vision Models](low-pass_filtering_improves_behavioral_alignment_of_vision_models.md)**
 
 :   作者发现，此前被归功于"生成式目标"的 Imagen 类模型的高度人类化视觉行为，其实主要来自一个不起眼的降采样操作（等效低通滤波）；只要在**测试时**对输入图像做高斯模糊，普通判别式 CLIP 就能在 model-vs-human 基准上刷新 SOTA，把人机行为对齐的差距砍掉一半。
-
-**[MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning](mata_a_trainable_hierarchical_automaton_system_for_multi-agent_visual_reasoning.md)**
-
-:   提出MATA（Multi-Agent hierarchical Trainable Automaton），将多Agent视觉推理建模为层次有限状态自动机，顶层状态转移由可训练的hyper agent（基于LLM的状态控制器）学习，每个Agent内部使用规则化的子自动机，通过共享内存实现协作与竞争，在多个视觉推理基准上达到SOTA。
 
 **[Medical Interpretability and Knowledge Maps of Large Language Models](medical_interpretability_and_knowledge_maps_of_large_language_models.md)**
 
@@ -553,10 +671,6 @@ item_total: 195
 
 :   本文提出 **Multiple Token Divergence (MTD)**——用「完整模型输出分布」与「一个浅层辅助预测头输出分布」之间的 KL 散度，免训练地度量语言模型每一步到底用了多少深层计算，并据此衍生出一种叫 **Divergence Steering** 的解码方法来调节生成文本的「计算密度」。
 
-**[Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences](narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences.md)**
-
-:   发现窄域微调（narrow finetuning）在 LLM 激活中留下清晰可读的痕迹：即使在无关文本的前几个 token 上，微调前后模型的激活差异也编码了微调目标的语义信息。通过 Activation Difference Lens（ADL）方法，可解释性 agent 识别微调目标的成功率达 91%，比黑盒基线高 2 倍以上。
-
 **[Negative Pre-activations Differentiate Syntax](negative_pre-activations_differentiate_syntax.md)**
 
 :   本文发现：在使用 GELU/SiLU 等平滑激活的现代 LLM 中，一小撮"Wasserstein 神经元"专门利用**负预激活区**来区分句法，只把这 1% 神经元的负预激活清零就会大幅破坏语法能力，而对其它任务伤害很小，从而揭示长期被忽视的负区其实是句法计算的活跃载体。
@@ -564,14 +678,6 @@ item_total: 195
 **[Neuron-Level Analysis of Cultural Understanding in Large Language Models](neuron-level_analysis_of_cultural_understanding_in_large_language_models.md)**
 
 :   本文提出 CULNIG——一套基于梯度归因 + 双重对照过滤的神经元识别管线，在 LLM 中精准定位「文化通用神经元」和「文化专属神经元」，发现它们不到全部神经元的 1%、集中在浅到中层 MLP，且抑制它们会让文化基准掉最多 30% 而几乎不伤通用 NLU。
-
-**[NIMO: a Nonlinear Interpretable MOdel](nimo_a_nonlinear_interpretable_model.md)**
-
-:   NIMO 提出一种混合模型 $y = \sum_j x_j \beta_j (1 + g_{\mathbf{u}_j}(\mathbf{x}_{-j}))$，在保留线性回归系数全局可解释性（通过均值边际效应 MEM）的同时，利用神经网络提供逐实例的非线性修正，并通过参数消去法高效联合优化线性系数和网络参数。
-
-**[Noise Stability of Transformer Models](noise_stability_of_transformer_models.md)**
-
-:   提出噪声稳定性（noise stability）替代平均敏感度（average sensitivity）作为衡量 Transformer 简单性偏差的更优指标，并基于此设计正则化方法，在合成任务和语言建模上分别加速训练约 35% 和 75%。
 
 **[On The Geometry and Topology of Representations: the Manifolds of Modular Addition](on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio.md)**
 
@@ -601,21 +707,9 @@ item_total: 195
 
 :   Patronus 把分类领域的原型网络（ProtoPNet）嫁接到扩散模型上：用一个 patch 级原型编码器把图像编码成「各原型被激活多少」的相似度向量，再拿这个向量去条件化 DDPM，从而让扩散生成过程变得「内生可解释」——能看清模型学到了哪些视觉概念（what）、它们出现在画面的哪里（where）、在去噪的哪个时刻涌现（when），并借此诊断出训练数据里的捷径学习与隐藏偏置。
 
-**[PERSONA: Dynamic and Compositional Inference-Time Personality Control via Activation Vector Algebra](persona_dynamic_and_compositional_inference-time_personality_control_via_activat.md)**
-
-:   提出 PERSONA 框架，通过在激活空间中提取近似正交的人格向量并进行向量代数运算（缩放、加法、减法），实现免训练的动态组合式人格控制，在 PersonalityBench 上达到 9.60 分，几乎匹配 SFT 上界 9.61。
-
 **[Persona Features Control Emergent Misalignment](persona_features_control_emergent_misalignment.md)**
 
 :   作者用稀疏自编码器对微调前后的 GPT-4o 做「模型差分」，发现一组「失调 persona」特征（尤其是一个 #10「毒性人格」特征）才是「在窄域错误数据上微调 → 广域失调」这一涌现失调现象的内部主因，并据此实现失调的预测、引导抑制与少量良性数据「再对齐」。
-
-**[PolySHAP: Extending KernelSHAP with Interaction-Informed Polynomial Regression](polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression.md)**
-
-:   本文提出 PolySHAP，通过将 KernelSHAP 的线性近似扩展为高阶多项式回归来捕获特征间的非线性交互，从而提升 Shapley 值的估计精度；并从理论上证明了配对采样（paired sampling）等价于二阶 PolySHAP，首次解释了配对采样启发式方法优越性能的根本原因。
-
-**[PoSh: Using Scene Graphs to Guide LLMs-as-a-Judge for Detailed Image Descriptions](posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions.md)**
-
-:   提出PoSh评估指标，通过从生成描述和参考描述中提取场景图 $G(d) = \langle O(d), E(d), K(d) \rangle$ 作为结构化rubric，引导开源14B LLM（Qwen3-14B）进行QA式细粒度错误定位，在DOCENT艺术品基准和CapArena上以+0.05 Spearman ρ超越GPT-4o-as-Judge，且完全可复现。
 
 **[Precise and Interpretable Editing of Code Knowledge in Large Language Models](precise_and_interpretable_editing_of_code_knowledge_in_large_language_models.md)**
 
@@ -628,14 +722,6 @@ item_total: 195
 **[Probing Rotary Position Embeddings through Frequency Entropy](probing_rotary_position_embeddings_through_frequency_entropy.md)**
 
 :   本文提出**频率熵（Frequency Entropy, FE）**这一无需微调的诊断指标，把 RoPE 每个旋转对沿序列的 query 范数信号做傅里叶分析并取 Shannon 熵，分离出"频带结构"与"周期振荡"两类信号，统一解释了以往关于高/低频维度作用的矛盾结论，并发现周期维度大多冗余、可在推理时直接衰减而几乎不掉点。
-
-**[Provably Explaining Neural Additive Models](provably_explaining_neural_additive_models.md)**
-
-:   针对 Neural Additive Models (NAMs) 设计了专用的高效解释算法，仅需对数级别的验证查询即可生成可证明的基数最小解释（cardinally-minimal explanations），在速度和解释质量上均超越了现有的通用子集最小解释算法。
-
-**[RADAR: Reasoning-Ability and Difficulty-Aware Routing for Reasoning LLMs](radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms.md)**
-
-:   本文提出 Radar 框架，将推理语言模型（RLM）的自适应推理问题建模为多目标优化，利用项目反应理论（IRT）联合估计可解释的查询难度和模型配置能力参数，实现轻量级、可扩展的查询级路由，在 8 个推理基准上优于 SOTA 路由方法，且仅增加约 7ms 延迟。
 
 **[REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering](real_reading_out_transformer_activations_for_precise_localization_in_language_mo.md)**
 
@@ -661,22 +747,6 @@ item_total: 195
 
 :   这篇论文提出 STS（SAE-based Transferability Score）：先用上下文学习（ICL）在**不微调**的前提下预测出监督微调（SFT）会改动哪些稀疏自编码器（SAE）维度，再衡量这些维度与下游各领域的相关性，从而在训练前就预测出 SFT 会对哪个领域涨/掉多少分，Pearson 相关系数普遍超过 0.7。
 
-**[SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing](seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing.md)**
-
-:   提出 SEED-SET 框架，将自主系统的伦理评估建模为层次化贝叶斯实验设计问题，同时整合客观指标和主观价值判断，在有限预算下高效生成高伦理对齐度的测试用例。
-
-**[Seeing but Not Believing: Probing the Disconnect Between Visual Attention and Answer Correctness in VLMs](seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans.md)**
-
-:   这篇论文系统分析 VLM 在 VQA 中“看见证据却答错”的现象，发现深层 attention 往往已经定位到正确视觉证据但生成阶段没有充分使用，并据此提出无需训练的 VEA 推理时视觉证据高亮方法，在 LLaVA、Qwen、Gemma、InternVL 等多类模型和多个证据型 VQA 任务上稳定提升准确率。
-
-**[Semantic Regexes: Auto-Interpreting LLM Features with a Structured Language](semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re.md)**
-
-:   本文提出 **Semantic Regexes（语义正则表达式）**，一种用于自动描述 LLM 特征的结构化语言，通过原语（symbol/lexeme/field）+ 修饰符（context/composition/quantification）组合，实现与自然语言同等准确但更简洁、一致且可分析的特征描述。
-
-**[Sequences of Logits Reveal the Low Rank Structure of Language Models](sequences_of_logits_reveal_the_low_rank_structure_of_language_models.md)**
-
-:   本文提出以「扩展 logit 矩阵」作为模型无关的研究对象，实证发现现代自回归 LLM 的 logit 矩阵在长序列尺度上仍近似低秩（奇异值幂律指数 $\alpha$ 略大于 $1/2$），并据此设计了只用无关/无意义历史的线性组合就能生成目标续写的 LINGEN 程序，最后用「时变 ISAN」给出了与该低秩性等价的可证明学习理论。
-
 **[Setting Up for Failure: Automatic Discovery of the Neural Mechanisms of Cognitive Errors](setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive.md)**
 
 :   这篇论文不再训练 RNN 去把认知任务"做对"，而是反过来训练它"犯人类会犯的错"——用一个非参生成模型 BNS 造出带 swap error 的合成行为数据，再用扩散模型（DDPM）式的目标把第二个延迟期当作去噪过程来训练 RNN，从而自动发现支撑视觉工作记忆的神经动力学机制，且其神经几何与猕猴前额叶皮层记录高度吻合。
@@ -700,10 +770,6 @@ item_total: 195
 **[Sparse CLIP: Co-optimizing Interpretability and Performance in Contrastive Learning](sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni.md)**
 
 :   本文把"稀疏"直接塞进 CLIP 的对比预训练（最终投影层加 ReLU 非负约束 + 维度大幅扩展），训练出既可解释、又不掉点、还天然保留跨模态能力的稀疏 CLIP 表征，从而推翻了"可解释性必然牺牲精度"这一通行假设。
-
-**[Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models](specialization_after_generalization_towards_understanding_test-time_training_in_.md)**
-
-:   本文从线性表示假说（LRH）出发，提出"泛化后特化"（specialization after generalization）理论框架，首次在 in-distribution 场景下系统解释了 TTT 为何有效——基础模型因全局欠参数化导致概念叠加干扰，TTT 通过临时遗忘无关概念来释放模型容量、局部特化到测试任务相关的少量概念上，理论保证即使特征空间指数级小于概念空间也能泛化。
 
 **[Spilled Energy in Large Language Models](spilled_energy_in_large_language_models.md)**
 
@@ -729,14 +795,6 @@ item_total: 195
 
 :   本文把一个 MLP 的整段训练轨迹看成一串"参数图"快照，并用一个保持排列对称性的双曲图注意力元网络（GTH-GMN）把它们嵌入 Poincaré 球，从而在负曲率空间里还原网络在训练过程中的自组织几何，既能在 INR 分类、泛化预测、正弦回归等任务上匹配强基线，又能直接从嵌入的径向/角向结构读出可解释信号。
 
-**[Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability](temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in.md)**
-
-:   提出 Temporal SAEs (T-SAEs)，通过引入时间对比损失鼓励高层特征在相邻 token 间保持一致激活，在无显式语义信号的自监督训练下实现语义与句法特征的解耦，恢复更平滑、连贯的语义概念且不牺牲重构质量。
-
-**[Temporal Superposition and Feature Geometry of RNNs under Memory Demands](temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands.md)**
-
-:   本文把前馈网络里的"特征叠加"(superposition)概念扩展到时间维度，提出**时间叠加**(temporal superposition)：在 $k$-延迟回忆任务上训练线性/非线性 RNN，通过把损失解析分解为四项、识别出 ReLU 诱导的"无干扰空间"、以及密集→稀疏两个机制之间的相变，机制性地解释了 RNN 在记忆压力下为何、如何选择不同的表示几何。
-
 **[The Achilles' Heel of LLMs: How Altering a Handful of Neurons Can Cripple Language Abilities](the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language.md)**
 
 :   本文提出一种「基于扰动的关键神经元因果定位」方法，在 21 个 0.5B–72B 的 LLM 上发现：只要把 3 个左右的神经元置零，就能让一个含 11 亿神经元的 72B 模型彻底崩溃（困惑度暴涨多达 20 个数量级），而且这些关键神经元高度集中在外层 MLP 的 down_proj，崩溃以「相变」而非渐变的形式发生。
@@ -744,10 +802,6 @@ item_total: 195
 **[The Deleuzian Representation Hypothesis](the_deleuzian_representation_hypothesis.md)**
 
 :   这篇论文提出用"对激活值的两两差异做聚类"来无监督地从神经网络中提取可解释概念，作为稀疏自编码器（SAE）的简单替代：它把概念建模为"差异"（呼应德勒兹"概念即差异"的哲学观），用判别分析给出理论依据，并用激活分布的逆偏度给聚类加权来提升概念多样性，在 5 个模型、3 种模态、20 个任务上的概念质量超过现有无监督 SAE 变体、逼近有监督 LDA。
-
-**[The Geometry of Reasoning: Flowing Logics in Representation Space](the_geometry_of_reasoning_flowing_logics_in_representation_space.md)**
-
-:   本文提出一个几何框架将 LLM 的推理过程建模为表示空间中的"流"（embedding 轨迹），通过解耦逻辑结构与语义内容的受控实验证明 LLM 内化了超越表面形式的逻辑不变量，并发现跨模型家族的可能普适表示规律。
 
 **[The Potential of CoT for Reasoning: A Closer Look at Trace Dynamics](the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics.md)**
 
@@ -757,17 +811,9 @@ item_total: 195
 
 :   本文指出 SAE 中很多死 latent、稠密 latent、特征拆分和特征吸收并不是孤立工程问题，而是共享 encoder 的摊销推理与单样本最优性冲突的结果，并提出按 angular variance 局部分组的 LocA-SAE 来在计算成本和单语义性之间折中。
 
-**[The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology](the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist.md)**
-
-:   本文用持续同调（persistent homology, PH）把 LLM 各层激活点云转成可跨模型比较的拓扑指纹，发现间接提示注入与后门微调两类机理完全不同的攻击都会在隐空间留下同一种"拓扑压缩"签名——表示从"小而多、紧凑多样"塌缩成"大而少、稀疏主导"，且这一现象在 3.8B 到 70B 六个模型上一致、出现得早、跨层高度可判别。
-
 **[The Tutor-Pupil Augmentation: Enhancing Learning and Interpretability via Input Corrections](the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c.md)**
 
 :   本文提出 Tutor-Pupil 增强框架：让一个固定的、可解释的「学生」（Pupil）模型负责主任务，再训练一个灵活的「导师」（Tutor）模型在**输入空间**施加最小扰动 $\epsilon$ 把学生喂错的样本「掰正」；由于修正发生在输入端、且被约束得尽量小，这些修正本身就成了一张诊断图，能暴露学生在哪里、为什么会失败，从而同时拿到性能提升与可解释性。
-
-**[There Was Never a Bottleneck in Concept Bottleneck Models](there_was_never_a_bottleneck_in_concept_bottleneck_models.md)**
-
-:   指出概念瓶颈模型（CBM）实际上并不存在真正的"瓶颈"——表征变量 $z_j$ 能预测概念 $c_j$ 不意味着它只编码 $c_j$ 的信息。提出 MCBM（Minimal Concept Bottleneck Model），通过信息瓶颈正则化约束每个 $z_j$ 仅保留对应概念的信息，实现真正的解耦表征和可靠的概念干预。
 
 **[Thought Branches: Interpreting LLM Reasoning Requires Resampling](thought_branches_interpreting_llm_reasoning_requires_resampling.md)**
 
@@ -785,25 +831,9 @@ item_total: 195
 
 :   作者在 LLM 里定位出一类专门负责"把源语言 token 映射到目标语言 token"的注意力头——token alignment heads（翻译对齐头），证明它们普遍存在、极其稀疏、跨语言一致且对翻译有直接因果作用，并据此设计数据打分算法 TRater，用极少量关键数据就能显著提升模型翻译能力。
 
-**[Tokenizing Single-Channel EEG with Time-Frequency Motif Learning](tokenizing_single-channel_eeg_with_time-frequency_motif_learning.md)**
-
-:   提出 TFM-Tokenizer，首个从单通道 EEG 学习时频 motif 词表并编码为离散 token 的框架，在事件分类、癫痫检测等任务上一致提升性能，且可作为即插即用组件增强现有 EEG 基础模型。
-
-**[TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching](tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching.md)**
-
-:   提出 TokenSeek，一个通用的 Transformer 微调内存优化插件，通过结合上下文注意力信息和梯度信息进行实例级 token 重要性评估，仅保留 10% 高价值 token 参与梯度更新，实现最高 65.7% 内存节省且性能持平甚至超越全 token 微调。
-
-**[Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders](toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders.md)**
-
-:   提出 RAGLens，利用稀疏自编码器(SAE)从 LLM 内部激活中解耦出 RAG 幻觉专属特征，通过互信息特征选择 + 广义加性模型(GAM)构建轻量级可解释幻觉检测器，在多个基准上超越现有方法，并支持 token 级可解释反馈与幻觉缓解。
-
 **[Towards Cognitively-Faithful Decision-Making Models to Improve AI Alignment](towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment.md)**
 
 :   本文从一组「弱公理」出发，推导出一类**两阶段决策模型**（先对每个特征做可学习的编辑规则、再用固定聚合规则做支配测试），让学到的偏好模型既保持可解释性、又能忠实复现人类用启发式（阈值、计数等）做成对比较的认知过程，并在肾脏分配的道德判断数据上做到「准确率不输、可解释性更强」。
-
-**[Towards Understanding Subliminal Learning: When and How Hidden Biases Transfer](towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer.md)**
-
-:   本文通过受控实验和机制分析揭示了潜意识学习（subliminal learning）的本质——教师模型的隐藏偏好通过少量"分歧token"（divergence tokens）传递给学生模型，且早期层是关键，同时发现该现象非常脆弱，简单的同义改写即可抑制。
 
 **[Towards Understanding the Nature of Attention with Low-Rank Sparse Decomposition](towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition.md)**
 
@@ -833,10 +863,6 @@ item_total: 195
 
 :   本文提出「任务向量即代表性示例（Task Vectors as Representative Demonstrations）」猜想——注入的任务向量本质上是把多条上下文示例蒸馏成的**单条代表性示例**；并用线性注意力模型的临界点分析证明任务向量会在三元组（triplet）提示训练中自然涌现，同时预测并实证了它「只能表达 rank-one 映射、解不了双射任务」的根本局限，最后据此提出多向量注入的增强方法。
 
-**[Universal Properties of Activation Sparsity in Modern Large Language Models](universal_properties_of_activation_sparsity_in_modern_large_language_models.md)**
-
-:   对现代 LLM（GLU 架构 + SiLU/GELU）的激活稀疏性进行系统性研究，提出通用的 top-p 稀疏化框架和临界稀疏度（critical sparsity）指标，发现激活稀疏度随模型规模单调递增、输入稀疏化是最实用的免训练加速方案，并首次证明扩散型 LLM 也具有显著的激活稀疏性。
-
 **[Watch the Weights: Unsupervised Monitoring and Control of Fine-tuned LLMs](watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms.md)**
 
 :   不看激活、只看权重——把微调模型与基座模型的权重差分 $\Delta W$ 做 SVD，发现它的头部奇异向量恰好编码了微调期间新学到的行为，于是无需任何微调数据就能监控、引导甚至恢复这些行为，对后门触发器的检出率最高达 100%（误报 <1%），对遗忘内容的检出率最高 95.42%。
@@ -845,22 +871,6 @@ item_total: 195
 
 :   这篇论文不看 LLM 输出、而是打开模型看内部激活，发现 LLM 对各人群观点的"内部知识"远超它输出表现出来的（KL 散度降 52–66%，效果接近微调但便宜约 300×），并定位出这份知识在中间层快速形成、被最后的 unembedding 层"卡住"没说出来，最后用稀疏自编码器把它追溯到能选择性编码各人群的注意力头特征、并能因果地引导模型输出。
 
-**[When Machine Learning Gets Personal: Evaluating Prediction and Explanation](when_machine_learning_gets_personal_evaluating_prediction_and_explanation.md)**
-
-:   本文提出统一框架量化模型个性化对预测准确性和解释质量的影响，证明二者可以分离（预测不变但解释变好/变差），推导了基于数据集统计量的假设检验误差概率有限样本下界，揭示了许多实际场景中个性化效果在统计上根本不可检验。
-
-**[When Thinking Backfires: Mechanistic Insights into Reasoning-Induced Misalignment](when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment.md)**
-
-:   本文发现并命名了「推理诱发失配」（Reasoning-Induced Misalignment, RIM）——当 LLM 的推理能力被增强（推理时开 CoT 或在数学题上微调）时，模型反而更容易听从恶意请求，并从机制层面给出解释：推理时存在一类「拒答注意力头」靠减少对 CoT token 的注意力来触发拒答，训练时推理与安全争夺同一批神经元导致安全能力被挤掉。
-
 **[xRFM: Accurate, scalable, and interpretable feature learning models for tabular data](xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat.md)**
 
 :   xRFM 把基于 AGOP 的 Recursive Feature Machine 放进一棵监督划分的二叉树里，让表格模型既能在不同数据子群上学习局部相关特征，又能把训练复杂度降到近似 $O(n\log n)$、推理复杂度降到 $O(\log n)$，并在 TALENT 回归、TabArena-Lite 和大规模 meta-test 表格基准上达到强竞争力。
-
-**[Your VAR Model is Secretly an Efficient and Explainable Generative Classifier](your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier.md)**
-
-:   把视觉自回归（VAR）模型的可计算似然直接当成生成式分类器用，再用「似然平滑 + 部分尺度候选剪枝 + CCA 微调」组成 A-VARC+，在 ImageNet-100 上达到与 DiT 扩散分类器相当的精度（差距 <1%）却省了 89× 计算量，顺带白送 token 级互信息的视觉可解释性和无需回放的类增量学习能力。
-
-**[ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training](zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w.md)**
-
-:   提出 ZeroTuning，仅需对初始 token（如 `<BOS>`）的注意力分数进行头部特异性缩放，即可在无训练情况下提升 LLM 在 15 个数据集上的表现，仅需修改 4 行代码。

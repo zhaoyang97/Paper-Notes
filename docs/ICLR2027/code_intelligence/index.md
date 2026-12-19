@@ -42,7 +42,7 @@ item_total: 10
 
 **🔬 ICLR2027** · **10** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (4)](../../AAAI2027/code_intelligence/index.md) · [🧠 NeurIPS2026 (52)](../../NeurIPS2026/code_intelligence/index.md) · [💬 EMNLP2026 (25)](../../EMNLP2026/code_intelligence/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/code_intelligence/index.md) · [🔬 ICLR2026 (58)](../../ICLR2026/code_intelligence/index.md) · [💬 ACL2026 (49)](../../ACL2026/code_intelligence/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (4)](../../AAAI2027/code_intelligence/index.md) · [🧠 NeurIPS2026 (20)](../../NeurIPS2026/code_intelligence/index.md) · [💬 EMNLP2026 (5)](../../EMNLP2026/code_intelligence/index.md) · [🔬 ICLR2026 (59)](../../ICLR2026/code_intelligence/index.md) · [💬 ACL2026 (49)](../../ACL2026/code_intelligence/index.md) · [🧪 ICML2026 (22)](../../ICML2026/code_intelligence/index.md)
 
 🔥 **高频主题：** LLM ×2
 

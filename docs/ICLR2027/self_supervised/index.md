@@ -33,7 +33,7 @@ item_total: 7
 
 **🔬 ICLR2027** · **7** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🧠 NeurIPS2026 (65)](../../NeurIPS2026/self_supervised/index.md) · [💬 EMNLP2026 (3)](../../EMNLP2026/self_supervised/index.md) · [🎞️ ECCV2026 (26)](../../ECCV2026/self_supervised/index.md) · [📷 CVPR2026 (97)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (82)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md)
+📌 **同领域跨会议浏览：** [🧠 NeurIPS2026 (9)](../../NeurIPS2026/self_supervised/index.md) · [🎞️ ECCV2026 (3)](../../ECCV2026/self_supervised/index.md) · [📷 CVPR2026 (97)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (82)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md)
 
 🔥 **高频主题：** 自监督学习 ×2
 

@@ -1,16 +1,13 @@
 <!-- 由 src/gen_todo.py 自动生成 -->
 # AAAI2026 论文笔记 TODO
 
-总计: 1360 篇 | 已完成: 1360 | 待更新: 0
+总计: 1284 篇 | 已完成: 1284 | 待更新: 0
 
 ---
 
 - [x] [10 Open Challenges Steering the Future of Vision-Language-Action Models](robotics/10_open_challenges_steering_the_future_of_vision-language-ac.md) | arXiv: 2511.05936v1
-- [x] [3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition](3d_vision/3d-anc_adaptive_neural_collapse_for_robust_3d_point_cloud_re.md) | arXiv: 2511.07040
 - [x] [3d-free meets 3d priors novel view synthesis from a single image with pretrained](3d_vision/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained.md) | arXiv: 2408.06157
 - [x] [3d4d an interactive editable 4d world model via 3d video generation](video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation.md) | arXiv: 2511.08536
-- [x] [3DTeethSAM: Taming SAM2 for 3D Teeth Segmentation](3d_vision/3dteethsam_taming_sam2_for_3d_teeth_segmentation.md) | arXiv: 2512.11557
-- [x] [4DSTR: Advancing Generative 4D Gaussians with Spatial-Temporal Rectification for High-Quality and Consistent 4D Generation](3d_vision/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora.md) | arXiv: 2511.07241
 - [x] [A Closer Look at Knowledge Distillation in Spiking Neural Network Training](model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne.md) | arXiv: 2511.06902
 - [x] [A Coherence-Based Measure of AGI](interpretability/a_coherence-based_measure_of_agi.md) | arXiv: 2510.20784
 - [x] [A Computable Game-Theoretic Framework for Multi-Agent Theory of Mind](robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind.md) | arXiv: 2511.22536
@@ -20,7 +17,6 @@
 - [x] [A Disease-Aware Dual-Stage Framework for Chest X-ray Report Generation](medical_imaging/a_disease-aware_dual-stage_framework_for_chest_x-ray_report_.md) | arXiv: 2511.12259
 - [x] [A Distributed Asynchronous Generalized Momentum Algorithm Without Delay Bounds](optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi.md) | arXiv: 2508.08218
 - [x] [A Fast Heuristic Search Approach for Energy-Optimal Profile Routing for Electric Vehicles](others/a_fast_heuristic_search_approach_for_energy-optimal_profile_.md) | arXiv: 2512.01331
-- [x] [A Graph-Theoretical Perspective on Law Design for Multiagent Systems](multi_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems.md) | arXiv: 2511.06361
 - [x] [A Learning Framework For Cooperative Collision Avoidance of UAV Swarms Leveraging Domain Knowledge](reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin.md) | arXiv: 2507.10913
 - [x] [a mind cannot be smeared across time](audio_speech/a_mind_cannot_be_smeared_across_time.md) | arXiv: 2601.11620
 - [x] [A Multi-Agent Conversational Bandit Approach to Online Evaluation and Selection of User-Aligned LLM Responses](reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_.md) | arXiv: 2501.01849
@@ -36,7 +32,6 @@
 - [x] [A2Flow: Automating Agentic Workflow Generation via Self-Adaptive Abstraction Operators](llm_agent/a2flow_automating_agentic_workflow_generation_via_self-adaptive_abstraction_oper.md) | arXiv: 2511.20693
 - [x] [Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward](robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le.md) | arXiv: 2508.11143
 - [x] [AdaFuse: Accelerating Dynamic Adapter Inference via Token-Level Pre-Gating and Fused Kernel Optimization](model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev.md) | arXiv: 2603.11873v1
-- [x] [Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models](3d_vision/adapt-as-you-walk_through_the_clouds_training-free_online_te.md) | arXiv: 2511.15311v2
 - [x] [Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval](interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes.md) | arXiv: 2512.00953v1
 - [x] [Adaptive Fidelity Estimation for Quantum Programs with Graph-Guided Noise Awareness](physics/adaptive_fidelity_estimation_for_quantum_programs_with_graph.md) | arXiv: 2601.14713v1
 - [x] [adaptive initial residual connections for gnns with theoretical guarantees](graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees.md) | arXiv: 2511.06598
@@ -59,36 +54,26 @@
 - [x] [Aligning the True Semantics: Constrained Decoupling and Distribution Sampling for Cross-Modal Alignment](multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr.md) | arXiv: 2603.05566v1
 - [x] [AlignTree: Efficient Defense Against LLM Jailbreak Attacks](llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks.md) | arXiv: 2511.12217v1
 - [x] [Align³GR: Unified Multi-Level Alignment for LLM-based Generative Recommendation](recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat.md) | arXiv: 2511.11255v2
-- [x] [Alternative Fairness and Accuracy Optimization in Criminal Justice](ai_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j.md) | arXiv: 2511.04505v4
 - [x] [AMaPO: Adaptive Margin-attached Preference Optimization for Language Model Alignment](llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l.md) | arXiv: 2511.09385v2
 - [x] [Ambiguity-aware Truncated Flow Matching for Ambiguous Medical Image Segmentation](medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica.md) | arXiv: 2511.06857v2
 - [x] [An Epistemic Perspective on Agent Awareness](others/an_epistemic_perspective_on_agent_awareness.md) | arXiv: 2511.05977v1
-- [x] [An Improved Privacy and Utility Analysis of Differentially Private SGD with Bounded Domain and Smooth Losses](ai_safety/an_improved_privacy_and_utility_analysis_of_differentially_p.md) | arXiv: 2502.17772v4
-- [x] [An Information Theoretic Evaluation Metric for Strong Unlearning](ai_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning.md) | arXiv: 2405.17878v3
 - [x] [An Invariant Latent Space Perspective on Language Model Inversion](llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve.md) | arXiv: 2511.19569v1
 - [x] [An LLM-Based Simulation Framework for Embodied Conversational Agents in Psychological Counseling](llm_safety/an_llm-based_simulation_framework_for_embodied_conversationa.md) | arXiv: 2410.22041v3
 - [x] [an overall real-time mechanism for classification and quality evaluation of rice](object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice.md) | arXiv: 2502.13764
-- [x] [AnchorDS: Anchoring Dynamic Sources for Semantically Consistent Text-to-3D Generation](3d_vision/anchords_anchoring_dynamic_sources_for_semantically_consiste.md) | arXiv: 2511.11692v1
-- [x] [AnchorHOI: Zero-shot Generation of 4D Human-Object Interaction via Anchor-based Prior Distillation](3d_vision/anchorhoi_zero-shot_generation_of_4d_human-object_interactio.md) | arXiv: 2512.14095v1
-- [x] [Angular Gradient Sign Method: Uncovering Vulnerabilities in Hyperbolic Networks](ai_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h.md) | arXiv: 2511.12985v2
 - [x] [Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation](image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor.md) | arXiv: 2601.09212v1
 - [x] [Answering the Unanswerable Is to Err Knowingly: Analyzing and Mitigating Abstention Failures in Large Reasoning Models](llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and.md) | arXiv: 2508.18760v3
 - [x] [Anti-adversarial Learning: Desensitizing Prompts for Large Language Models](llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la.md) | arXiv: 2505.01273v2
 - [x] [anyECG-chat: A Generalist ECG-MLLM for Flexible ECG Input and Multi-Task Understanding](multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and.md) | arXiv: 2506.00942v2
 - [x] [Approximation Algorithm for Constrained k-Center Clustering: A Local Search Approach](others/approximation_algorithm_for_constrained_k-center_clustering_.md) | arXiv: 2601.11883
 - [x] [APVR: Hour-Level Long Video Understanding with Adaptive Pivot Visual Information Retrieval](video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot.md) | arXiv: 2506.04953v3
-- [x] [Arbitrary-Scale 3D Gaussian Super-Resolution](3d_vision/arbitrary-scale_3d_gaussian_super-resolution.md) | arXiv: 2508.16467v2
 - [x] [ARCHE: A Novel Task to Evaluate LLMs on Latent Reasoning Chain Extraction](llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai.md) | arXiv: 2511.12485
 - [x] [Are Graph Transformers Necessary? Efficient Long-Range Message Passing with Fractal Nodes in MPNNs](graph_learning/are_graph_transformers_necessary_efficient_long-range_messag.md) | arXiv: 2511.13010
 - [x] [are we done yet a vision-based judge for autonomous task completion of computer ](multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_.md) | arXiv: 2511.20067
 - [x] [Area-Optimal Control Strategies for Heterogeneous Multi-Agent Pursuit](others/area-optimal_control_strategies_for_heterogeneous_multi-agen.md) | arXiv: 2511.15036v2
 - [x] [assessing llms for serendipity discovery in knowledge graphs a case for drug rep](graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep.md) | arXiv: 2511.12472
-- [x] [assist-3d adapted scene synthesis for class-agnostic 3d instance segmentation](3d_vision/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation.md) | arXiv: 2512.09364
 - [x] [asymmetric cross-modal knowledge distillation bridging modalities with weak sema](remote_sensing/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema.md) | arXiv: 2511.08901
 - [x] [attention retention for continual learning with vision transformers](llm_safety/attention_retention_for_continual_learning_with_vision_transformers.md) | arXiv: 2602.05454
-- [x] [authority backdoor a certifiable backdoor mechanism for authoring dnns](ai_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns.md) | arXiv: 2512.10600
 - [x] [auto-pre an automatic and cost-efficient peer-review framework for language gene](dialogue/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene.md) | arXiv: 2410.12265
-- [x] [automaldesc large-scale script analysis for cyber threat research](nlp_generation/automaldesc_large-scale_script_analysis_for_cyber_threat_research.md) | arXiv: 2511.13333
 - [x] [automated reproducibility has a problem statement problem](others/automated_reproducibility_has_a_problem_statement_problem.md) | arXiv: 2601.04226
 - [x] [automating complex document workflows via stepwise and rollback-enabled operatio](llm_agent/automating_complex_document_workflows_via_stepwise_and_rollback-enabled_operatio.md) | arXiv: 2512.04445
 - [x] [autonomous concept drift threshold determination](others/autonomous_concept_drift_threshold_determination.md) | arXiv: 2511.09953
@@ -153,13 +138,11 @@
 - [x] [bridging vision and language for robust context-aware surgical point tracking th](medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th.md) | arXiv: 2511.12026
 - [x] [bugsweeper function-level detection of smart contract vulnerabilities using grap](graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap.md) | arXiv: 2512.09385
 - [x] [c3rl rethinking the combination of channel-independence and channel-mixing from ](time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_.md) | arXiv: 2507.17454
-- [x] [c3tg conflict-aware composite and collaborative controlled text generation](nlp_generation/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation.md) | arXiv: 2511.09292
 - [x] [cad-vae leveraging correlation-aware latents for comprehensive fair disentanglem](image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem.md) | arXiv: 2503.07938
 - [x] [CAE: Hierarchical Semantic Alignment for Image Clustering](others/hierarchical_semantic_alignment_for_image_clustering.md) | arXiv: 2512.00904
 - [x] [CAMERA: Multi-Matrix Joint Compression for MoE Models via Micro-Expert Redundancy Analysis](model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic.md) | arXiv: 2508.02322
 - [x] [can editing llms inject harm](llm_safety/can_editing_llms_inject_harm.md) | arXiv: 2407.20224
 - [x] [can llms truly embody human personality analyzing ai and human behavior alignmen](interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen.md) | arXiv: 2602.07414
-- [x] [can protective watermarking safeguard the copyright of 3d gaussian splatting](3d_vision/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting.md) | arXiv: 2511.22262
 - [x] [can you tell the difference contrastive explanations for abox entailments](model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments.md) | arXiv: 2511.11281
 - [x] [cash flow underwriting with bank transaction data advancing msme financial inclu](others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu.md) | arXiv: 2510.16066
 - [x] [casl curvature-augmented self-supervised learning for 3d anomaly detection](object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection.md) | arXiv: 2511.12909
@@ -187,7 +170,6 @@
 - [x] [clicare grounding large language models in clinical guidelines for decision supp](medical_imaging/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp.md) | arXiv: 2507.22533
 - [x] [clinician-in-the-loop smart home system to detect urinary tract infection flare-](others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-.md) | arXiv: 2511.18334
 - [x] [clip-fti fine-grained face template inversion via clip-driven attribute conditio](human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio.md) | arXiv: 2512.15433
-- [x] [clippan adapting clip as a supervisor for unsupervised pansharpening](3d_vision/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening.md) | arXiv: 2511.10896
 - [x] [CMMCoT: Enhancing Complex Multi-Image Comprehension via Multi-Modal Chain-of-Thought and Memory Augmentation](llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi.md) | arXiv: 2503.05255
 - [x] [Co-EPG: A Framework for Co-Evolution of Planning and Grounding in Autonomous GUI Agents](llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin.md) | arXiv: 2511.10705
 - [x] [co-layout llm-driven co-optimization for interior layout](optimization/co-layout_llm-driven_co-optimization_for_interior_layout.md) | arXiv: 2511.12474
@@ -236,8 +218,6 @@
 - [x] [ctpd cross tokenizer preference distillation](model_compression/ctpd_cross_tokenizer_preference_distillation.md) | arXiv: 2601.11865
 - [x] [ctrlfuse mask-prompt guided controllable infrared and visible image fusion](segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion.md) | arXiv: 2601.08619
 - [x] [D-GARA: A Dynamic Benchmarking Framework for GUI Agent Robustness in Real-World Anomalies](llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust.md) | arXiv: 2511.16590
-- [x] [dance density-agnostic and class-aware network for point cloud completion](3d_vision/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion.md) | arXiv: 2511.07978
-- [x] [dapointmamba domain adaptive point mamba for point cloud completion](3d_vision/dapointmamba_domain_adaptive_point_mamba_for_point_cloud_completion.md) | arXiv: 2511.20278
 - [x] [data complexity of querying description logic knowledge bases under cost-based s](others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s.md) | arXiv: 2511.07095
 - [x] [data heterogeneity and forgotten labels in split federated learning](optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning.md) | arXiv: 2511.09736
 - [x] [data verification is the future of quantum computing copilots](physics/data_verification_is_the_future_of_quantum_computing_copilots.md) | arXiv: 2602.04072
@@ -245,7 +225,6 @@
 - [x] [dcmatch unsupervised multi-shape matching with dual-level consistency](others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency.md) | arXiv: 2509.01204
 - [x] [deadline-aware energy-efficient control of domestic immersion hot water heater](others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater.md) | arXiv: 2601.18123
 - [x] [debiased dual-invariant defense for adversarially robust person re-identificatio](autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio.md) | arXiv: 2511.09933
-- [x] [debiasing diffusion priors via 3d attention for consistent gaussian splatting](3d_vision/debiasing_diffusion_priors_via_3d_attention_for_consistent_gaussian_splatting.md) | arXiv: 2512.07345
 - [x] [Debiasing Machine Learning Predictions for Causal Inference Without Additional Ground Truth Data](remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g.md) | arXiv: 2508.01341
 - [x] [decoding with structured awareness integrating directional frequency-spatial and](medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and.md) | arXiv: 2512.05494
 - [x] [decomposition and preprocessing of ternary constraint networks](others/decomposition_and_preprocessing_of_ternary_constraint_networks.md) | arXiv: 2511.11872
@@ -258,9 +237,7 @@
 - [x] [deepboots dual-stream residual boosting for drift-resilient time-series forecast](time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast.md) | arXiv: 2511.06893
 - [x] [deepgb-tb a risk-balanced cross-attention gradient-boosted convolutional network](medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network.md) | arXiv: 2508.02741
 - [x] [deepprooflog efficient proving in deep stochastic logic programs](reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs.md) | arXiv: 2511.08581
-- [x] [deepraht learning predictive raht for point cloud attribute compression](3d_vision/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression.md) | arXiv: 2601.12255
 - [x] [deeprwcap neural-guided random-walk capacitance solver for ic design](others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design.md) | arXiv: 2511.06831
-- [x] [deeptracer tracing stolen model via deep coupled watermarks](ai_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks.md) | arXiv: 2511.08985
 - [x] [deformtrace a deformable state space model with relay tokens for temporal forger](audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger.md) | arXiv: 2603.04882
 - [x] [deig detail-enhanced instance generation with fine-grained semantic control](multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control.md) | arXiv: 2602.18282
 - [x] [democratizing llm efficiency from hyperscale optimizations to universal deployab](llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab.md) | arXiv: 2511.20662
@@ -296,7 +273,6 @@
 - [x] [distilling future temporal knowledge with masked feature reconstruction for 3d o](3d_vision/distilling_future_temporal_knowledge_with_masked_feature_reconstruction_for_3d_o.md) | arXiv: 2512.08247
 - [x] [distributional priors guided diffusion for generating 3d molecules in low data r](medical_imaging/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r.md) | arXiv: 2404.00962
 - [x] [distributionally robust online markov game with linear function approximation](robotics/distributionally_robust_online_markov_game_with_linear_function_approximation.md) | arXiv: 2511.07831
-- [x] [diversifying counterattacks orthogonal exploration for robust clip inference](ai_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference.md) | arXiv: 2511.09064
 - [x] [divide conquer and unite hierarchical style-recalibrated prototype alignment for](medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for.md) | arXiv: 2511.10945
 - [x] [do it for her first-order temporal logic reward specification in reinforcement l](reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l.md) | arXiv: 2602.06227
 - [x] [do large language models think like the brain sentence-level evidences from laye](medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye.md) | arXiv: 2505.22563
@@ -306,7 +282,6 @@
 - [x] [do we need perfect data leveraging noise for domain generalized segmentation](segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation.md) | arXiv: 2511.22948
 - [x] [Does Self-Evaluation Enable Wireheading in Language Models?](reinforcement_learning/does_self-evaluation_enable_wireheading_in_language_models.md) | arXiv: 2511.23092
 - [x] [dogfit domain-guided fine-tuning for efficient transfer learning of diffusion mo](image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo.md) | arXiv: 2508.05685
-- [x] [domain generalized stereo matching with uncertainty-guided data augmentation](3d_vision/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation.md) | arXiv: 2508.01303
 - [x] [dont start over a cost-effective framework for migrating personalized prompts be](model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be.md) | arXiv: 2601.12034
 - [x] [dos distilling observable softmaps of zipfian prototypes for self-supervised poi](model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi.md) | arXiv: 2512.11465
 - [x] [DOS: Directional Object Separation in Text Embeddings for Multi-Object Image Generation](image_generation/dos_directional_object_separation_in_text_embeddings_for_mul.md) | arXiv: 2510.14376
@@ -323,11 +298,9 @@
 - [x] [dualfete revisiting teacher-student interactions from a feedback perspective for](medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for.md) | arXiv: 2511.09319
 - [x] [dualspeechlm towards unified speech understanding and generation via dual speech](audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech.md) | arXiv: 2508.08961
 - [x] [dw-dgat dynamically weighted dual graph attention network for neurodegenerative](medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_.md) | arXiv: 2601.10001
-- [x] [dynamic gaussian scene reconstruction from unsynchronized videos](3d_vision/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos.md) | arXiv: 2511.11175
 - [x] [DynaQuant: Dynamic Mixed-Precision Quantization for Learned Image Compression](model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i.md) | arXiv: 2511.07903
 - [x] [eagle episodic appearance- and geometry-aware memory for unified 2d-3d visual qu](segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu.md) | arXiv: 2511.08007
 - [x] [ease practical and efficient safety alignment for small language models](llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models.md) | arXiv: 2511.06512
-- [x] [easy to learn yet hard to forget towards robust unlearning under bias](ai_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias.md) | arXiv: 2602.21773
 - [x] [echogen cycle-consistent learning for unified layout-image generation and unders](image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders.md) | arXiv: 2603.18001
 - [x] [echoless label-based pre-computation for memory-efficient heterogeneous graph le](graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le.md) | arXiv: 2511.11081
 - [x] [ecpv2 fast efficient and scalable global optimization of lipschitz functions](optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions.md) | arXiv: 2511.16575
@@ -338,16 +311,13 @@
 - [x] [efficient thought space exploration through strategic intervention](llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention.md) | arXiv: 2511.10038
 - [x] [efficientflow efficient equivariant flow policy learning for embodied ai](image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai.md) | arXiv: 2512.02020
 - [x] [efficientfsl enhancing few-shot classification via query-only tuning in vision t](model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t.md) | arXiv: 2601.08499
-- [x] [efx and po allocation exists for two types of goods](ai_safety/efx_and_po_allocation_exists_for_two_types_of_goods.md) | arXiv: 2601.03438
 - [x] [egoems a high-fidelity multimodal egocentric dataset for cognitive assistance in](medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in.md) | arXiv: 2511.09894
-- [x] [emergent persuasion will llms persuade without being prompted](dialogue/emergent_persuasion_will_llms_persuade_without_being_prompted.md) | arXiv: 2512.22201
 - [x] [emovid a multimodal emotion video dataset for emotion-centric video understandin](video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin.md) | arXiv: 2511.11002
 - [x] [empowering dino representations for underwater instance segmentation via aligner](segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner.md) | arXiv: 2511.08334
 - [x] [empowering semantic-sensitive underwater image enhancement with vlm](multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm.md) | arXiv: 2603.12773
 - [x] [end-to-end contrastive language-speech pretraining model for long-form spoken qu](audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu.md) | arXiv: 2511.09282
 - [x] [enhancing binary encoded crime linkage analysis using siamese network](interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network.md) | arXiv: 2511.07651
 - [x] [enhancing control policy smoothness by aligning actions with predictions from pr](others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr.md) | arXiv: 2601.18479
-- [x] [enhancing dpsgd via per-sample momentum and low-pass filtering](ai_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering.md) | arXiv: 2511.08841
 - [x] [enhancing generalization of depth estimation foundation model via weakly-supervi](3d_vision/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi.md) | arXiv: 2511.14238
 - [x] [enhancing logical expressiveness in graph neural networks via path-neighbor aggr](graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr.md) | arXiv: 2511.07994
 - [x] [enhancing multimodal misinformation detection by replaying the whole story from ](image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_.md) | arXiv: 2511.06284
@@ -383,10 +353,7 @@
 - [x] [factguard event-centric and commonsense-guided fake news detection](social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection.md) | arXiv: 2511.10281
 - [x] [factorut controlling untrusted ai by monitoring their plans](audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans.md) | arXiv: 2512.14745
 - [x] [failures to surface harmful contents in video large language models](model_compression/failures_to_surface_harmful_contents_in_video_large_language_models.md) | arXiv: 2508.10974
-- [x] [fair model-based clustering](ai_safety/fair_model-based_clustering.md) | arXiv: 2602.21509
-- [x] [fairgse fairness-aware graph neural network without high false positive rates](ai_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates.md) | arXiv: 2511.12132
 - [x] [fane towards fine-grained cross-modal contrast with false-negative reduction and](medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and.md) | arXiv: 2511.12215
-- [x] [fantasystyle controllable stylized distillation for 3d gaussian splatting](3d_vision/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting.md) | arXiv: 2508.08136
 - [x] [FastDriveVLA: Efficient End-to-End Driving via Plug-and-Play Reconstruction-based Token Pruning](autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_.md) | arXiv: 2507.23318
 - [x] [faster certified symmetry breaking using orders with auxiliary variables](others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables.md) | arXiv: 2511.16637
 - [x] [fdp a frequency-decomposition preprocessing pipeline for unsupervised anomaly de](medical_imaging/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de.md) | arXiv: 2511.12899
@@ -399,7 +366,6 @@
 - [x] [fia-edit frequency-interactive attention for efficient and high-fidelity inversi](medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi.md) | arXiv: 2511.12151
 - [x] [finding diverse solutions parameterized by cliquewidth](others/finding_diverse_solutions_parameterized_by_cliquewidth.md) | arXiv: 2405.20931
 - [x] [finding time series anomalies using granular-ball vector data description](time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description.md) | arXiv: 2511.12147
-- [x] [fine-grained dino tuning with dual supervision for face forgery detection](ai_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection.md) | arXiv: 2511.12107
 - [x] [fine-grained representation for lane topology reasoning](autonomous_driving/fine-grained_representation_for_lane_topology_reasoning.md) | arXiv: 2511.12590
 - [x] [fine-tuned llms know they dont know a parameter-efficient approach to recovering](medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering.md) | arXiv: 2511.12991
 - [x] [finetec fine-grained action recognition under temporal corruption via skeleton d](video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d.md) | arXiv: 2512.25067
@@ -441,7 +407,6 @@
 - [x] [gaico a deployed and extensible framework for evaluating diverse and multimodal ](time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_.md) | arXiv: 2508.16753
 - [x] [gaming the answer matcher examining the impact of text manipulation on automated](robotics/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated.md) | arXiv: 2601.08849
 - [x] [gatera token-aware modulation for parameter-efficient fine-tuning](interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning.md) | arXiv: 2511.17582
-- [x] [gaussian blending rethinking alpha blending in 3d gaussian splatting](3d_vision/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting.md) | arXiv: 2511.15102
 - [x] [gaussianimage boosted image representation and compression with 2d gaussian spla](3d_vision/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla.md) | arXiv: 2512.19108
 - [x] [gazeinterpreter parsing eye gaze to generate eye-body-coordinated narrations](human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations.md) | arXiv: 2511.16245
 - [x] [gcl-ot graph contrastive learning with optimal transport for heterophilic text-a](graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a.md) | arXiv: 2511.16778
@@ -450,8 +415,6 @@
 - [x] [generalising traffic forecasting to regions without traffic observations](autonomous_driving/generalising_traffic_forecasting_to_regions_without_traffic_observations.md) | arXiv: 2508.08947
 - [x] [generalizable slum detection from satellite imagery with mixture-of-experts](segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts.md) | arXiv: 2511.10300
 - [x] [generalization bounds for semi-supervised matrix completion with distributional ](recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_.md) | arXiv: 2511.13049
-- [x] [generalized geometry encoding volume for real-time stereo matching](3d_vision/generalized_geometry_encoding_volume_for_real-time_stereo_matching.md) | arXiv: 2512.06793
-- [x] [generalizing fair clustering to multiple groups algorithms and applications](ai_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications.md) | arXiv: 2511.11539
 - [x] [generating attribute-aware human motions from textual prompt](human_understanding/generating_attribute-aware_human_motions_from_textual_prompt.md) | arXiv: 2506.21912
 - [x] [genvidbench a 6-million benchmark for ai-generated video detection](video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection.md) | arXiv: 2501.11340
 - [x] [geometry meets light leveraging geometric priors for universal photometric stere](3d_vision/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere.md) | arXiv: 2511.13015
@@ -466,16 +429,13 @@
 - [x] [good-for-mdp state reduction for stochastic ltl planning](reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning.md) | arXiv: 2511.09073
 - [x] [gp-molformer-sim test time molecular optimization through contextual similarity ](medical_imaging/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_.md) | arXiv: 2506.05628
 - [x] [graph of verification structured verification of llm reasoning with directed acy](llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy.md) | arXiv: 2506.12509
-- [x] [graph smoothing for enhanced local geometry learning in point cloud analysis](3d_vision/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis.md) | arXiv: 2601.11102
 - [x] [graph-theoretic consistency for robust and topology-aware semi-supervised histop](medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop.md) | arXiv: 2509.22689
 - [x] [graphtextack a realistic black-box node injection attack on llm-enhanced gnns](llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns.md) | arXiv: 2511.12423
-- [x] [griffin aerial-ground cooperative detection and tracking dataset and benchmark](3d_vision/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark.md) | arXiv: 2503.06983
 - [x] [grim task-oriented grasping with conditioning on generative examples](robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples.md) | arXiv: 2506.15607
 - [x] [ground what you see hallucination-resistant mllms via caption feedback diversity](hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity.md) | arXiv: 2601.06224
 - [x] [grover graph-guided representation of omics and vision with expert regulation fo](medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo.md) | arXiv: 2511.11730
 - [x] [gsap-ere fine-grained scholarly entity and relation extraction focused on machin](graph_learning/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin.md) | arXiv: 2511.09411
 - [x] [gt-snt a linear-time transformer for large-scale graphs via spiking node tokeniz](graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz.md) | arXiv: 2504.11840
-- [x] [gt2-gs geometry-aware texture transfer for gaussian splatting](3d_vision/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting.md) | arXiv: 2505.15208
 - [x] [Guess or Recall? Training CNNs to Classify and Localize Memorization in LLMs](llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms.md) | arXiv: 2508.02573
 - [x] [guided perturbation sensitivity gps detecting adversarial text via embedding sta](others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta.md) | arXiv: 2508.11667
 - [x] [guidegen a text-guided framework for paired full-torso anatomy and ct volume gen](medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen.md) | arXiv: 2403.07247
@@ -529,7 +489,6 @@
 - [x] [idealtsf can non-ideal data contribute to enhancing the performance of time seri](time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri.md) | arXiv: 2512.05442
 - [x] [identifying and analyzing performance-critical tokens in large language models](llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models.md) | arXiv: 2401.11323
 - [x] [ie-srgs an internal-external knowledge fusion framework for high-fidelity 3d gau](3d_vision/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau.md) | arXiv: 2511.22233
-- [x] [iMAD: Intelligent Multi-Agent Debate for Efficient and Accurate LLM Inference](multi_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura.md) | arXiv: 2511.11306
 - [x] [imagebinddc compressing multi-modal data with imagebind-based condensation](multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation.md) | arXiv: 2511.08263
 - [x] [importance-aware data selection for efficient llm instruction tuning](llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning.md) | arXiv: 2511.07074
 - [x] [improved differentially private algorithms for rank aggregation](others/improved_differentially_private_algorithms_for_rank_aggregation.md) | arXiv: 2511.11319
@@ -577,12 +536,10 @@
 - [x] [lamp learning universal adversarial perturbations for multi-image tasks via pre-](llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-.md) | arXiv: 2601.21220
 - [x] [lampq towards accurate layer-wise mixed precision quantization for vision transf](object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf.md) | arXiv: 2511.10004
 - [x] [language model distillation a temporal difference imitation learning perspective](reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective.md) | arXiv: 2505.20335
-- [x] [Language Models and Logic Programs for Trustworthy Tax Reasoning](nlp_understanding/language_models_and_logic_programs_for_trustworthy_tax_reasoning.md) | arXiv: 2508.21051
 - [x] [large language models meet extreme multi-label classification scaling and multi-](image_restoration/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-.md) | arXiv: 2511.13189
 - [x] [Laytrol: Preserving Pretrained Knowledge in Layout Control for Multimodal Diffusion Transformers](image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo.md) | arXiv: 2511.07934
 - [x] [leanrag knowledge-graph-based generation with semantic aggregation and hierarchi](others/leanrag_knowledge-graph-based_generation_with_semantic_aggregation_and_hierarchi.md) | arXiv: 2508.10391
 - [x] [learning compact latent space for representing neural signed distance functions ](others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_.md) | arXiv: 2511.14539
-- [x] [learning conjugate direction fields for planar quadrilateral mesh generation](3d_vision/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation.md) | arXiv: 2511.11865
 - [x] [learning from the undesirable robust adaptation of language models without forge](llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge.md) | arXiv: 2511.13052
 - [x] [learning network dismantling without handcrafted inputs](others/learning_network_dismantling_without_handcrafted_inputs.md) | arXiv: 2508.00706
 - [x] [learning procedural-aware video representations through state-grounded hierarchy](llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy.md) | arXiv: 2511.20073
@@ -641,7 +598,6 @@
 - [x] [MambaSeg: Harnessing Mamba for Accurate and Efficient Image-Event Semantic Segmentation](autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e.md) | arXiv: 2512.24243
 - [x] [manilong-shot interaction-aware one-shot imitation learning for long-horizon man](reinforcement_learning/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man.md) | arXiv: 2512.16302
 - [x] [mapi-gnn multi-activation plane interaction graph neural network for multimodal ](medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_.md) | arXiv: 2512.20026
-- [x] [MAPS: Multi-Agent Personality Shaping for Collaborative Reasoning](multi_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso.md) | arXiv: 2503.16905
 - [x] [margin-aware preference optimization for aligning diffusion models without refer](llm_alignment/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer.md) | arXiv: 2406.06424
 - [x] [mars a meta-adaptive reinforcement learning framework for risk-aware multi-agent](reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent.md) | arXiv: 2508.01173
 - [x] [MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization](reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f.md) | arXiv: 2503.16874
@@ -649,7 +605,6 @@
 - [x] [mask2iv interaction-centric video generation via mask trajectories](video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories.md) | arXiv: 2510.03135
 - [x] [mass concept erasure in diffusion models with concept hierarchy](image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy.md) | arXiv: 2601.03305
 - [x] [mathsmith towards extremely hard mathematical reasoning by forging synthetic pro](reinforcement_learning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro.md) | arXiv: 2508.05592
-- [x] [matrix-free two-to-infinity and one-to-two norms estimation](ai_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation.md) | arXiv: 2508.04444
 - [x] [mcmoe completing missing modalities with mixture of experts for incomplete multi](multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi.md) | arXiv: 2511.17397
 - [x] [mctsr-zero self-reflective psychological counseling dialogues generation via pri](medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri.md) | arXiv: 2505.23229
 - [x] [mdaif robust one-stop multi-degradation-aware image fusion with language-driven ](earth_science/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_.md) | arXiv: 2511.12525
@@ -659,7 +614,6 @@
 - [x] [medeyes learning dynamic visual focus for medical progressive diagnosis](medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis.md) | arXiv: 2511.22018
 - [x] [melodia training-free music editing guided by attention probing in diffusion mod](image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod.md) | arXiv: 2511.08252
 - [x] [mergedna context-aware genome modeling with dynamic tokenization through token m](medical_imaging/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m.md) | arXiv: 2511.14806
-- [x] [MeSHA: Efficient Path Planning with Motion Primitives](3d_vision/mesha_efficient_path_planning_with_motion_primitives.md) | arXiv: 2412.10320
 - [x] [meshsplat generalizable sparse-view surface reconstruction via gaussian splattin](3d_vision/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin.md) | arXiv: 2508.17811
 - [x] [meta dynamic graph for traffic flow prediction](autonomous_driving/meta_dynamic_graph_for_traffic_flow_prediction.md) | arXiv: 2601.10328
 - [x] [metagdpo alleviating catastrophic forgetting with metacognitive knowledge throug](llm_alignment/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug.md) | arXiv: 2511.12113
@@ -669,7 +623,6 @@
 - [x] [midb multilingual instruction data booster for enhancing cultural equality in mu](multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu.md) | arXiv: 2505.17671
 - [x] [mindcross fast new subject adaptation with limited data for cross-subject video](medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_.md) | arXiv: 2511.14196
 - [x] [mindvote when ai meets the wild west of social media opinion](llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion.md) | arXiv: 2505.14422
-- [x] [minimizing inequity in facility location games](ai_safety/minimizing_inequity_in_facility_location_games.md) | arXiv: 2602.01048
 - [x] [minimum-cost network flow with dual predictions](autonomous_driving/minimum-cost_network_flow_with_dual_predictions.md) | arXiv: 2601.20203
 - [x] [mirage scaling test-time inference with parallel graph-retrieval-augmented reaso](medical_imaging/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso.md) | arXiv: 2508.18260
 - [x] [mirnet integrating constrained graph-based reasoning with pre-training for diagn](medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn.md) | arXiv: 2511.10013
@@ -678,13 +631,11 @@
 - [x] [MMhops-R1: Multimodal Multi-hop Reasoning](reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning.md) | arXiv: 2512.13573
 - [x] [mmpred radar-based human motion prediction in the dark](human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark.md) | arXiv: 2512.00345
 - [x] [moba a material-oriented backdoor attack against lidar-based 3d object detection](autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection.md) | arXiv: 2511.09999
-- [x] [mobgs motion deblurring dynamic 3d gaussian splatting for blurry monocular video](3d_vision/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video.md) | arXiv: 2504.15122
 - [x] [modality-aware bias mitigation and invariance learning for unsupervised visible-](human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-.md) | arXiv: 2512.07760
 - [x] [model change for description logic concepts](others/model_change_for_description_logic_concepts.md) | arXiv: 2603.05562
 - [x] [model counting for dependency quantified boolean formulas](others/model_counting_for_dependency_quantified_boolean_formulas.md) | arXiv: 2511.07337
 - [x] [modelling the effects of hearing loss on neural coding in the auditory midbrain](interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_.md) | arXiv: 2506.03088
 - [x] [moetta test-time adaptation under mixed distribution shifts with moe-layernorm](llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm.md) | arXiv: 2511.13760
-- [x] [monoclue object-aware clustering enhances monocular 3d object detection](3d_vision/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection.md) | arXiv: 2511.07862
 - [x] [moral change or noise on problems of aligning ai with temporally unstable human ](recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_.md) | arXiv: 2511.10032
 - [x] [moralreason generalizable moral decision alignment for llm agents using reasonin](llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin.md) | arXiv: 2511.12271
 - [x] [mose hierarchical self-distillation enhances early layer embeddings](code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings.md) | arXiv: 2503.03008
@@ -716,7 +667,6 @@
 - [x] [notam-evolve a knowledge-guided self-evolving optimization framework with llms f](graph_learning/notam-evolve_a_knowledge-guided_self-evolving_optimization_framework_with_llms_f.md) | arXiv: 2511.07982
 - [x] [note2chat improving llms for multi-turn clinical history taking using medical no](medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no.md) | arXiv: 2601.21551
 - [x] [ntsformer a self-teaching graph transformer for multimodal isolated cold-start n](graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n.md) | arXiv: 2507.04870
-- [x] [nurbgen high-fidelity text-to-cad generation through llm-driven nurbs modeling](3d_vision/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling.md) | arXiv: 2511.06194
 - [x] [nutriscreener retrieval-augmented multi-pose graph attention network for malnour](medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour.md) | arXiv: 2511.16566
 - [x] [o3slm open weight open data and open vocabulary sketch-language model](multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model.md) | arXiv: 2511.14368
 - [x] [object-centric world models for causality-aware reinforcement learning](reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning.md) | arXiv: 2511.14262
@@ -732,9 +682,7 @@
 - [x] [on the variability of concept activation vectors](others/on_the_variability_of_concept_activation_vectors.md) | arXiv: 2509.24058
 - [x] [one-step generative policies with q-learning a reformulation of meanflow](reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow.md) | arXiv: 2511.13035
 - [x] [online linear regression with paid stochastic features](others/online_linear_regression_with_paid_stochastic_features.md) | arXiv: 2511.08073
-- [x] [open-world 3d scene graph generation for retrieval-augmented reasoning](3d_vision/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning.md) | arXiv: 2511.05894
 - [x] [open-world object counting in videos](medical_imaging/open-world_object_counting_in_videos.md) | arXiv: 2506.15368
-- [x] [openscan a benchmark for generalized open-vocabulary 3d scene understanding](3d_vision/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding.md) | arXiv: 2408.11030
 - [x] [opera a reinforcement learning--enhanced orchestrated planner-executor architect](information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect.md) | arXiv: 2508.16438
 - [x] [opt3dgs optimizing 3d gaussian splatting with adaptive exploration and curvature](3d_vision/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature.md) | arXiv: 2511.13571
 - [x] [optimal look-back horizon for time series forecasting in federated learning](time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning.md) | arXiv: 2511.12791
@@ -790,8 +738,6 @@
 - [x] [plug-and-play parameter-efficient tuning of embeddings for federated recommendat](ai_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat.md) | arXiv: 2512.13734
 - [x] [plugtrack multi-perceptive motion analysis for adaptive fusion in multi-object t](video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t.md) | arXiv: 2511.13105
 - [x] [pocketllm ultimate compression of large language models via meta networks](model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks.md) | arXiv: 2511.17637
-- [x] [point cloud quantization through multimodal prompting for 3d understanding](3d_vision/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding.md) | arXiv: 2511.12079
-- [x] [point-sra self-representation alignment for 3d representation learning](3d_vision/point-sra_self-representation_alignment_for_3d_representation_learning.md) | arXiv: 2601.01746
 - [x] [position on llm-assisted peer review addressing reviewer gap through mentoring a](llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a.md) | arXiv: 2601.09182
 - [x] [post training quantization for efficient dataset condensation](model_compression/post_training_quantization_for_efficient_dataset_condensation.md) | arXiv: 2603.13346
 - [x] [posterior label smoothing for node classification](graph_learning/posterior_label_smoothing_for_node_classification.md) | arXiv: 2406.00410
@@ -800,7 +746,6 @@
 - [x] [predicting video slot attention queries from random slot-feature pairs](video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs.md) | arXiv: 2508.01345
 - [x] [preference is more than comparisons rethinking dueling bandits with augmented hu](recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu.md) | arXiv: 2511.09047
 - [x] [prefixgpt prefix adder optimization by a generative pre-trained transformer](llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer.md) | arXiv: 2511.19472
-- [x] [presstrack-hmr pressure-based top-down multi-person global human mesh recovery](3d_vision/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery.md) | arXiv: 2511.09147
 - [x] [prime planning and retrieval-integrated memory for enhanced reasoning](information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning.md) | arXiv: 2509.22315
 - [x] [principles2plan llm-guided system for operationalising ethical principles into p](llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p.md) | arXiv: 2512.08536
 - [x] [priorrg prior-guided contrastive pre-training and coarse-to-fine decoding for ch](medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch.md) | arXiv: 2508.05353
@@ -813,7 +758,6 @@
 - [x] [ProBench: Benchmarking GUI Agents with Accurate Process Information](llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor.md) | arXiv: 2511.09157
 - [x] [probfm probabilistic time series foundation model with uncertainty decomposition](time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition.md) | arXiv: 2601.10591
 - [x] [Probing Preference Representations: A Multi-Dimensional Evaluation and Analysis Method for Reward Models](interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m.md) | arXiv: 2511.12464
-- [x] [problog4fairness a neurosymbolic approach to modeling and mitigating bias](ai_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias.md) | arXiv: 2511.09768
 - [x] [procache constraint-aware feature caching with selective computation for diffusi](image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi.md) | arXiv: 2512.17298
 - [x] [profuser progressive fusion of large language models](llm_nlp/profuser_progressive_fusion_of_large_language_models.md) | arXiv: 2408.04998
 - [x] [promoting sustainable web agents benchmarking and estimating energy consumption ](llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_.md) | arXiv: 2511.04481
@@ -844,7 +788,6 @@
 - [x] [ragfort dual-path defense against proprietary knowledge base extraction in retri](information_retrieval/ragfort_dual-path_defense_against_proprietary_knowledge_base_extraction_in_retri.md) | arXiv: 2511.10128
 - [x] [rast a retrieval augmented spatio-temporal framework for traffic prediction](autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction.md) | arXiv: 2508.16623
 - [x] [rcae recursive reconstruction framework for unsupervised industrial anomaly dete](others/rcae_recursive_reconstruction_framework_for_unsupervised_industrial_anomaly_dete.md) | arXiv: 2512.11284
-- [x] [real-time 3d object detection with inference-aligned learning](3d_vision/real-time_3d_object_detection_with_inference-aligned_learning.md) | arXiv: 2511.16140
 - [x] [realism control one-step diffusion for real-world image super-resolution](image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution.md) | arXiv: 2509.10122
 - [x] [realistic curriculum reinforcement learning for autonomous and sustainable marin](reinforcement_learning/realistic_curriculum_reinforcement_learning_for_autonomous_and_sustainable_marin.md) | arXiv: 2601.10911
 - [x] [realistic face reconstruction from facial embeddings via diffusion models](image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models.md) | arXiv: 2602.13168
@@ -875,7 +818,6 @@
 - [x] [relation-r1 progressively cognitive chain-of-thought guided reinforcement learni](llm_reasoning/relation-r1_progressively_cognitive_chain-of-thought_guided_reinforcement_learni.md) | arXiv: 2504.14642
 - [x] [Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG](graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag.md) | arXiv: 2601.07192
 - [x] [remember me bridging the long-range gap in lvlms with three-step inference-only](multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_.md) | arXiv: 2511.09868
-- [x] [RENEW: Risk- and Energy-Aware Navigation in Dynamic Waterways](earth_science/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways.md) | arXiv: 2601.16424
 - [x] [renormalization group guided tensor network structure search](model_compression/renormalization_group_guided_tensor_network_structure_search.md) | arXiv: 2512.24663
 - [x] [resource efficient sleep staging via multi-level masking and prompt learning](llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning.md) | arXiv: 2511.06785
 - [x] [rethinking bias in generative data augmentation for medical ai a frequency recal](medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal.md) | arXiv: 2511.12301
@@ -903,12 +845,10 @@
 - [x] [robust long-term test-time adaptation for 3d human pose estimation through motio](human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio.md) | arXiv: 2511.18851
 - [x] [Robust Out-of-Order Retrieval for Grid-Based Storage at Maximum Capacity](robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity.md) | arXiv: 2601.19144
 - [x] [robust tabular foundation models](self_supervised/robust_tabular_foundation_models.md) | arXiv: 2512.03307
-- [x] [robust watermarking on gradient boosting decision trees](ai_safety/robust_watermarking_on_gradient_boosting_decision_trees.md) | arXiv: 2511.09822
 - [x] [rpm-mcts knowledge-retrieval as process reward model with monte carlo tree searc](llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc.md) | arXiv: 2511.19895
 - [x] [rrra resampling and reranking through a retriever adapter](information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter.md) | arXiv: 2508.11670
 - [x] [rs2-sam2 customized sam2 for referring remote sensing image segmentation](segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation.md) | arXiv: 2503.07266
 - [x] [rsvg-zeroov exploring a training-free framework for zero-shot open-vocabulary vi](segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi.md) | arXiv: 2509.18711
-- [x] [rtgaze real-time 3d-aware gaze redirection from a single image](3d_vision/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image.md) | arXiv: 2511.11289
 - [x] [S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning](graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent.md) | arXiv: 2511.06727
 - [x] [s2drug bridging protein sequence and 3d structure in contrastive representation ](medical_imaging/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_.md) | arXiv: 2511.07006
 - [x] [s5 scalable semi-supervised semantic segmentation in remote sensing](segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing.md) | arXiv: 2508.12409
@@ -934,7 +874,6 @@
 - [x] [SCoPe: Intrinsic Semantic Space Control for Mitigating Copyright Infringement in LLMs](interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_.md) | arXiv: 2511.07001
 - [x] [SD-PSFNet: Sequential and Dynamic Point Spread Function Network for Image Deraining](image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo.md) | arXiv: 2511.17993
 - [x] [sdeval safety dynamic evaluation for multimodal large language models](multimodal_vlm/sdeval_safety_dynamic_evaluation_for_multimodal_large_language_models.md) | arXiv: 2508.06142
-- [x] [secmoe communication-efficient secure moe inference via select-then-compute](ai_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute.md) | arXiv: 2601.06790
 - [x] [see symbolize act grounding vlms with spatial representations for better gamepla](multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla.md) | arXiv: 2603.11601
 - [x] [seeing justice clearly handwritten legal document translation with ocr and visio](multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio.md) | arXiv: 2512.18004
 - [x] [Seeing the Unseen: Zooming in the Dark with Event Cameras](video_generation/seeing_the_unseen_zooming_in_the_dark_with_event_cameras.md) | arXiv: 2601.02206
@@ -980,9 +919,7 @@
 - [x] [SPARC: 用单一策略驾驶100辆未见车辆的OOD泛化](autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u.md) | arXiv: 2511.09737
 - [x] [spare single-pass annotation with reference-guided evaluation for automatic proc](llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc.md) | arXiv: 2506.15498
 - [x] [sparse additive model pruning for order-based causal structure learning](causal_inference/sparse_additive_model_pruning_for_order-based_causal_structure_learning.md) | arXiv: 2602.15306
-- [x] [sparse4dgs 4d gaussian splatting for sparse-frame dynamic scene reconstruction](3d_vision/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction.md) | arXiv: 2511.07122
 - [x] [sparsecoop cooperative perception with kinematic-grounded queries](autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries.md) | arXiv: 2512.06838
-- [x] [sparsesurf sparse-view 3d gaussian splatting for surface reconstruction](3d_vision/sparsesurf_sparse-view_3d_gaussian_splatting_for_surface_reconstruction.md) | arXiv: 2511.14633
 - [x] [spatialactor exploring disentangled spatial representations for robust robotic m](robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m.md) | arXiv: 2511.09555
 - [x] [spatio-temporal context learning with temporal difference convolution for moving](remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving.md) | arXiv: 2511.09352
 - [x] [spatiotemporal difference network for video depth super-resolution](image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution.md) | arXiv: 2508.01259
@@ -996,7 +933,6 @@
 - [x] [spikingformer a key foundation model for spiking neural networks](self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks.md) | arXiv: 2304.11954
 - [x] [splat-sap feed-forward gaussian splatting for human-centered scene with scale-aw](3d_vision/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw.md) | arXiv: 2511.22704
 - [x] [splats in splats robust and effective 3d steganography towards gaussian splattin](3d_vision/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin.md) | arXiv: 2412.03121
-- [x] [splatssc decoupled depth-guided gaussian splatting for semantic scene completion](3d_vision/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion.md) | arXiv: 2508.02261
 - [x] [split-layer enhancing implicit neural representation by maximizing the dimension](3d_vision/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension.md) | arXiv: 2511.10142
 - [x] [sproutbench a benchmark for safe and ethical large language models for youth](llm_safety/sproutbench_a_benchmark_for_safe_and_ethical_large_language_models_for_youth.md) | arXiv: 2508.11009
 - [x] [ssr semantic and spatial rectification for clip-based weakly supervised segmenta](segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta.md) | arXiv: 2512.01701
@@ -1036,7 +972,6 @@
 - [x] [tadarag task adaptive retrieval-augmented generation via on-the-fly knowledge gr](reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr.md) | arXiv: 2511.12520
 - [x] [taligndiff automatic tooth alignment assisted by diffusion-based transformation ](medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_.md) | arXiv: 2508.04565
 - [x] [talk snap complain validation-aware multimodal expert framework for fine-grained](image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained.md) | arXiv: 2511.14693
-- [x] [talksketch multimodal generative ai for real-time sketch ideation with speech](dialogue/talksketch_multimodal_generative_ai_for_real-time_sketch_ideation_with_speech.md) | arXiv: 2511.05817
 - [x] [TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments](code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen.md) | arXiv: 2508.11425
 - [x] [target refocusing via attention redistribution for open-vocabulary semantic segm](segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm.md) | arXiv: 2511.16170
 - [x] [targeted data protection for diffusion model by matching training trajectory](image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory.md) | arXiv: 2512.10433
@@ -1055,7 +990,6 @@
 - [x] [text-routed sparse mixture-of-experts model with explanation and temporal alignm](audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm.md) | arXiv: 2512.22741
 - [x] [text-to-scene with large reasoning models](llm_reasoning/text-to-scene_with_large_reasoning_models.md) | arXiv: 2509.26091
 - [x] [textshield-r1 reinforced reasoning for tampered text detection](reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection.md) | arXiv: 2602.19828
-- [x] [tg-field geometry-aware radiative gaussian fields for tomographic reconstruction](3d_vision/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction.md) | arXiv: 2602.11705
 - [x] [tgdd trajectory guided dataset distillation with balanced distribution](model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution.md) | arXiv: 2512.02469
 - [x] [the confidence trap gender bias and predictive certainty in llms](llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms.md) | arXiv: 2601.07806
 - [x] [the curious case of analogies investigating analogical reasoning in large langua](llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua.md) | arXiv: 2511.20344
@@ -1106,13 +1040,11 @@
 - [x] [trade-offs in large reasoning models an empirical analysis of deliberative and a](llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a.md) | arXiv: 2503.17979
 - [x] [training-free policy violation detection via activation-space whitening in llms](medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms.md) | arXiv: 2512.03994
 - [x] [transferable backdoor attacks for code models via sharpness-aware adversarial pe](ai_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe.md) | arXiv: 2602.11213
-- [x] [transferable hypergraph attack via injecting nodes into pivotal hyperedges](ai_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges.md) | arXiv: 2511.10698
 - [x] [transmamba a sequence-level hybrid transformer-mamba language model](llm_nlp/transmamba_a_sequence-level_hybrid_transformer-mamba_language_model.md) | arXiv: 2503.24067
 - [x] [transparent networks for multivariate time series](time_series/transparent_networks_for_multivariate_time_series.md) | arXiv: 2410.10535
 - [x] [travellama a multimodal travel assistant with large-scale dataset and structured](recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured.md) | arXiv: 2504.16505
 - [x] [tri-bench stress-testing vlm reliability on spatial reasoning under camera tilt ](multimodal_vlm/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_.md) | arXiv: 2512.08860
 - [x] [trinitydna a bio-inspired foundational model for efficient long-sequence dna mod](medical_imaging/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod.md) | arXiv: 2507.19229
-- [x] [truth justice and secrecy cake cutting under privacy constraints](ai_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints.md) | arXiv: 2511.09882
 - [x] [truthfulrag resolving factual-level conflicts in retrieval-augmented generation ](image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_.md) | arXiv: 2511.10375
 - [x] [tsbow traffic surveillance benchmark for occluded vehicles under various weather](autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather.md) | arXiv: 2602.05414
 - [x] [tsgdiff rethinking synthetic time series generation from a pure graph perspectiv](image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv.md) | arXiv: 2511.12174
@@ -1126,7 +1058,6 @@
 - [x] [understanding dynamic scenes in ego centric 4d point clouds](autonomous_driving/understanding_dynamic_scenes_in_ego_centric_4d_point_clouds.md) | arXiv: 2508.07251
 - [x] [understanding syllogistic reasoning in llms from formal and natural language per](llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per.md) | arXiv: 2512.12620
 - [x] [uniabg unified adversarial view bridging and graph correspondence for unsupervis](remote_sensing/uniabg_unified_adversarial_view_bridging_and_graph_correspondence_for_unsupervis.md) | arXiv: 2511.12054
-- [x] [unic-lift unified 3d instance segmentation via contrastive learning](3d_vision/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning.md) | arXiv: 2512.24763
 - [x] [unifit towards universal virtual try-on with mllm-guided semantic alignment](multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment.md) | arXiv: 2511.15831
 - [x] [unihr hierarchical representation learning for unified knowledge graph link pred](graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred.md) | arXiv: 2411.07019
 - [x] [universal safety controllers with learned prophecies](interpretability/universal_safety_controllers_with_learned_prophecies.md) | arXiv: 2511.11390
@@ -1147,7 +1078,6 @@
 - [x] [vascular anatomy-aware self-supervised pre-training for x-ray angiogram analysis](medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis.md) | arXiv: 2602.11536
 - [x] [verb mirage unveiling and assessing verb concept hallucinations in multimodal la](multimodal_vlm/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la.md) | arXiv: 2412.04939
 - [x] [verification-guided context optimization for tool calling via hierarchical llms-](others/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-.md) | arXiv: 2512.13860
-- [x] [vggt-dp generalizable robot control via vision foundation models](3d_vision/vggt-dp_generalizable_robot_control_via_vision_foundation_models.md) | arXiv: 2509.18778
 - [x] [VILTA: A VLM-in-the-Loop Adversary for Enhancing Driving Policy Robustness](multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli.md) | arXiv: 2601.12672
 - [x] [VipAct: Visual-Perception Enhancement via Specialized VLM Agent Collaboration and Tool-use](multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age.md) | arXiv: 2410.16400
 - [x] [vir-bench evaluating geospatial and temporal understanding of mllms via travel v](multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v.md) | arXiv: 2509.19002
@@ -1163,7 +1093,6 @@
 - [x] [voices faces and feelings multi-modal emotion-cognition captioning for mental he](medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he.md) | arXiv: 2603.01816
 - [x] [VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models](multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m.md) | arXiv: 2511.11438
 - [x] [vpho joint visual-physical cue learning and aggregation for hand-object pose est](human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est.md) | arXiv: 2511.12030
-- [x] [vpn visual prompt navigation](3d_vision/vpn_visual_prompt_navigation.md) | arXiv: 2508.01766
 - [x] [vspo validating semantic pitfalls in ontology via llm-based cq generation](llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation.md) | arXiv: 2511.07991
 - [x] [vtinker guided flow upsampling and texture mapping for high-resolution video fra](video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra.md) | arXiv: 2511.16124
 - [x] [w2s-aligntree weak-to-strong inference-time alignment for large language models](llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_.md) | arXiv: 2511.11518
@@ -1192,11 +1121,8 @@
 - [x] [yes florence i will do better next time agentic feedback reasoning for humorous](multimodal_vlm/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_.md) | arXiv: 2601.07232
 - [x] [yolo-iod towards real time incremental object detection](object_detection/yolo-iod_towards_real_time_incremental_object_detection.md) | arXiv: 2512.22973
 - [x] [your ai-generated image detector can secretly achieve sota accuracy if calibrate](model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate.md) | arXiv: 2602.01973
-- [x] [yours or mine overwriting attacks against neural audio watermarking](ai_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking.md) | arXiv: 2509.05835
 - [x] [zero-reference joint low-light enhancement and deblurring via visual autoregress](multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress.md) | arXiv: 2511.18591
 - [x] [cheating stereo matching in full-scale physical adversarial attack against binoc](3d_vision/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc.md) | arXiv: 2511.14386
-- [x] [monoclue object-aware clustering enhances monocular 3d object detection](3d_vision/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection.md) | arXiv: 2511.07862
-- [x] [an information theoretic evaluation metric for strong unlearning](ai_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning.md) | arXiv: 2405.17878
 - [x] [comptrack information bottleneckguided lowrank dynamic token compres](autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres.md) | arXiv: 2511.15580
 - [x] [priordrive enhancing online hd mapping with unified vector p](autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p.md) | arXiv: 2409.05352
 - [x] [reflexdiffusion reflection-enhanced trajectory planning for ](autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_.md) | arXiv: 2601.09377
@@ -1208,7 +1134,6 @@
 - [x] [span benchmarking and improving cross-calendar temporal reasoning of large langu](code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu.md) | arXiv: 2511.09993
 - [x] [tapas are free training-free adaptation of programmatic agen](code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen.md) | arXiv: 2508.11425
 - [x] [towards better code understanding in decoder-only large language models via hie](code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie.md) | arXiv: 2406.12326
-- [x] [emergent persuasion will llms persuade without being prompted](dialogue/emergent_persuasion_will_llms_persuade_without_being_prompted.md) | arXiv: 2512.22201
 - [x] [teaching large language models to maintain contextual faithfulness via synthetic](dialogue/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic.md) | arXiv: 2505.16483
 - [x] [as eastern powers i will veto an investigation of nation-level bias of large lan](information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan.md) | arXiv: 2511.10695
 - [x] [beyond perplexity let the reader select retrieval summaries via spectrum project](information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project.md) | arXiv: 2508.05909
@@ -1335,7 +1260,6 @@
 - [x] [vidia2std a parallel corpus and methods for low-resource vietnamese dialect-to-s](multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s.md) | arXiv: 2603.10211
 - [x] [x-mutest a multilingual benchmark for explainable hate speech detection and a no](multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no.md) | arXiv: 2601.03194
 - [x] [patientvlm meets docvlm pre-consultation dialogue between vision language models](multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models.md) | arXiv: 2601.10945
-- [x] [c3tg conflict-aware composite and collaborative controlled text generation](nlp_generation/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation.md) | arXiv: 2511.09292
 - [x] [convex clustering redefined robust learning with higher order norms and beyond](optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond.md) | arXiv: 2511.14784
 - [x] [a fast heuristic search approach for energy-optimal profile ](others/a_fast_heuristic_search_approach_for_energy-optimal_profile_.md) | arXiv: 2512.01331
 - [x] [a graph-theoretical perspective on law design for multiagent](others/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems.md) | arXiv: 2511.06361

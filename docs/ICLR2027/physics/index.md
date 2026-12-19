@@ -1,17 +1,15 @@
 ---
 title: >-
-  ICLR2027 物理/科学计算论文汇总 · 18篇论文解读
+  ICLR2027 物理/科学计算论文汇总 · 23篇论文解读
 description: >-
-  18篇ICLR2027的物理/科学计算方向论文解读，涵盖时序预测、扩散模型、生物分子、3D 高斯渲染、布局/合成等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  23篇ICLR2027的物理/科学计算方向论文解读，涵盖时序预测、生物分子、布局/合成等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICLR2027"
   - "物理/科学计算"
   - "论文解读"
   - "论文笔记"
   - "时序预测"
-  - "扩散模型"
   - "生物分子"
-  - "3D 高斯渲染"
   - "布局/合成"
 item_list:
   - u: "backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/"
@@ -34,33 +32,43 @@ item_list:
     t: "Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space"
   - u: "lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/"
     t: "LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs"
+  - u: "not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/"
+    t: "Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression"
   - u: "opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/"
     t: "OPINE: Orthogonal Projection in Invertible Nonlinear Embeddings for Turbulent Flows"
   - u: "oxigen_oxidation-state-aware_crystal_generation/"
     t: "OxiGen: Oxidation-State-Aware Crystal Generation"
+  - u: "rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/"
+    t: "RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling"
   - u: "scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/"
     t: "Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction"
   - u: "scaling_density_functional_theory_with_gaussian_splatting/"
     t: "Scaling Density Functional Theory with Gaussian Splatting"
+  - u: "scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/"
+    t: "SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception"
+  - u: "spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/"
+    t: "SPBench: A Multi-Task Evaluation Benchmark for Exploration Seismic Processing"
   - u: "splice_sparse_physics_library_identification_and_compositional_expansion/"
     t: "SPLICE: Sparse Physics Library Identification and Compositional Expansion"
+  - u: "symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/"
+    t: "Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting"
   - u: "test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/"
     t: "Test-Time Forecasting: Recurrent Depth Enables In-Context Dynamics Prediction"
   - u: "vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/"
     t: "VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective"
   - u: "walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/"
     t: "Walking the Score Manifold: Continuous-time Generative Dynamics on Learned Data Manifolds"
-item_total: 18
+item_total: 23
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # ⚛️ 物理/科学计算
 
-**🔬 ICLR2027** · **18** 篇论文解读
+**🔬 ICLR2027** · **23** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (4)](../../AAAI2027/physics/index.md) · [🧠 NeurIPS2026 (88)](../../NeurIPS2026/physics/index.md) · [🎞️ ECCV2026 (9)](../../ECCV2026/physics/index.md) · [📷 CVPR2026 (10)](../../CVPR2026/physics/index.md) · [🔬 ICLR2026 (76)](../../ICLR2026/physics/index.md) · [🧪 ICML2026 (36)](../../ICML2026/physics/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (4)](../../AAAI2027/physics/index.md) · [🧠 NeurIPS2026 (12)](../../NeurIPS2026/physics/index.md) · [📷 CVPR2026 (16)](../../CVPR2026/physics/index.md) · [🔬 ICLR2026 (85)](../../ICLR2026/physics/index.md) · [🧪 ICML2026 (38)](../../ICML2026/physics/index.md) · [🤖 AAAI2026 (19)](../../AAAI2026/physics/index.md)
 
-🔥 **高频主题：** 时序预测 ×2
+🔥 **高频主题：** 时序预测 ×3 · 生物分子 ×2 · 布局/合成 ×2
 
 **[Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems](backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem.md)**
 
@@ -102,6 +110,10 @@ item_total: 18
 
 :   LunaTP 针对等变机器学习原子间势（MLIP）的核心瓶颈 Clebsch-Gordan 张量积（CGTP）卷积，提出融合节点中心片上归约、受控路径组并行与多级编译期复用的 GPU 算子并扩展至三阶导数，在不改变数学表达的前提下在 H100 上实现最高 250.0× 算子加速（对比 e3nn）与最高 28.7× 端到端训练吞吐提升。
 
+**[Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression](not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression.md)**
+
+:   本文提出面向符号回归的项级结构独立性度量 **Sobolev Novelty**，通过联合函数值与一阶解析导数的留一重构残差量化每个加性项贡献的新行为，并推导出免调参理论阈值 $\tau_{\mathrm{id}}=1/\sqrt{10}$，作为轻量插件接入遗传规划、蒙特卡洛树搜索、LLM 引导搜索与生成式预训练后，在 SRBench 基准及周期山湍流封闭建模中均取得显著提升。
+
 **[OPINE: Orthogonal Projection in Invertible Nonlinear Embeddings for Turbulent Flows](opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo.md)**
 
 :   针对湍流等输运主导非线性物理场中本征正交分解（POD）需要过多模态、而标准非线性自编码器缺乏正交有序嵌套表示的痛点，本文提出 OPINE 框架，将可逆非线性坐标变换与显式 POD 投影解耦，并设计带 Procrustes 对齐的阻尼正交迭代进行无特征分解反传的联合训练，在合成流形、1D 混沌动力学及 2D/3D 湍流上于所有大于 1 的保留维度全面超越 POD，且在 1D 动力学大维度上比自编码器精度高出两个数量级以上。
@@ -109,6 +121,10 @@ item_total: 18
 **[OxiGen: Oxidation-State-Aware Crystal Generation](oxigen_oxidation-state-aware_crystal_generation.md)**
 
 :   OxiGen 提出一种显式建模原子氧化态的晶体扩散模型，通过将电荷中性约束编码为分层有限状态自动机并执行精确动态规划采样，在保证全局电荷中性的同时大幅提升氧化态分布保真度与稳定新颖晶体（S.U.N.）生成率。
+
+**[RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling](rainatlas_a_multi-continental_dataset_for_precipitation_downscaling.md)**
+
+:   RainAtlas 发布了首个统一到 2 km 等面积网格、覆盖北美、欧洲与东亚三大洲且超 120 万样本的 ML 就绪小时级降水降尺度数据集与基准，并系统评测了主流确定性与生成式降尺度模型在域内和跨区域地理泛化下的表现。
 
 **[Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction](scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict.md)**
 
@@ -118,9 +134,21 @@ item_total: 18
 
 :   本文提出 GS-DFT，用一组位置、形状与混合系数均可微优化的浮动各向异性 3D 高斯基元（splats）替代传统固定原子中心基组，并结合自适应密度拟合与正则化正交化，在无需训练数据的变分能量优化下实现 2.3 倍更陡峭的精度缩放律与 $\mathcal{O}(M^2)$ 峰值显存，在单台四卡 H100 节点上即可求解高达 2,742 个原子（10,406 个电子）的蛋白质级体系。
 
+**[SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception](scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception.md)**
+
+:   本文提出跨模态对比学习框架 SCENT，在训练阶段将直接电子电离质谱（EI-MS）表征与冻结的预训练分子结构表征对齐，从而在推理时仅依赖秒级采集的原始质谱即可在 GS-LF 气味预测上达到 89.99% Micro-AUC，显著超越纯质谱基线并逼近结构模型表现。
+
+**[SPBench: A Multi-Task Evaluation Benchmark for Exploration Seismic Processing](spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing.md)**
+
+:   本文提出面向勘探地震处理的多任务评测基准 SPBench，在 6 类代表性任务、10 个数据集和 43 个标准化设定下复现了 24 种监督学习方法并引入信号分量分解诊断 SCoRE 与无参考脊线曲率指标 $\mathrm{RC}_{\mathrm{norm}}$，系统揭示了合成与实测排序差异及退化敏感性规律。
+
 **[SPLICE: Sparse Physics Library Identification and Compositional Expansion](splice_sparse_physics_library_identification_and_compositional_expansion.md)**
 
 :   本文提出无标签物理算子库发现与扩展框架 SPLICE，通过交替求解凸非负最小二乘权重分配与多步滚动潜码优化，从多种物理机制同时作用的无标签混合轨迹中适配并重播生长神经算子，再用独立参考求解器对学到的算子做事后物理身份识别，在 1D 混合 PDE（5/5 机制恢复、95.0% 活跃机制选择准确率）和 2D 耦合 Navier-Stokes（NRMSE 0.139，优于纯机制监督库 0.159）上实现了接近甚至超越监督算子库的零样本组合仿真。
+
+**[Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting](symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona.md)**
+
+:   针对现有次季节到季节（S2S）气候预报模型未能显式区分并组织纬向与经向各向异性交互的问题，本文提出无注意力机制的 AnisoCast 架构，将纬圈整体嵌入与受 Strang 算子分裂启发的权重共享对称算子组合（$\mathcal{Z} \circ \mathcal{M} \circ \mathcal{Z}$）相结合，在 ERA5 全球 S2S 基准上全面刷新预测精度并实现 2 倍至 5 倍以上的推理加速。
 
 **[Test-Time Forecasting: Recurrent Depth Enables In-Context Dynamics Prediction](test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction.md)**
 

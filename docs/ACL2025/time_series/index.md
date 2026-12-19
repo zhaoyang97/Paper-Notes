@@ -15,10 +15,10 @@ tags:
   - "少样本学习"
   - "问答"
 item_list:
-  - u: "anre_analogical_replay_for_temporal_knowledge_graph_forecasting/"
-    t: "ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting"
   - u: "context_aware_sentiment_forecasting_agents/"
     t: "Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents"
+  - u: "anre_analogical_replay_for_temporal_knowledge_graph_forecasting/"
+    t: "ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting"
   - u: "ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/"
     t: "CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis"
   - u: "g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/"
@@ -41,13 +41,13 @@ item_total: 7
 
 🔥 **高频主题：** 时序预测 ×6 · LLM ×2
 
-**[ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting](anre_analogical_replay_for_temporal_knowledge_graph_forecasting.md)**
-
-:   本文提出ANRE（Analogical Replay）方法，通过检索历史知识图谱快照中与当前查询结构类似的"类比事件"，将其作为推理线索辅助时序知识图谱的未来事件预测，在多个基准数据集上取得了显著的性能提升。
-
 **[Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents](context_aware_sentiment_forecasting_agents.md)**
 
 :   提出一个基于 LLM 的多视角角色扮演框架（MPR），通过主观 Agent 模拟用户发帖、客观 Agent（微调的"心理学家"LLM）审查行为一致性，以迭代纠正的方式预测社交媒体用户对实时事件的未来情感反应，在宏观和微观层面均大幅超越传统方法。
+
+**[ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting](anre_analogical_replay_for_temporal_knowledge_graph_forecasting.md)**
+
+:   本文提出ANRE（Analogical Replay）方法，通过检索历史知识图谱快照中与当前查询结构类似的"类比事件"，将其作为推理线索辅助时序知识图谱的未来事件预测，在多个基准数据集上取得了显著的性能提升。
 
 **[CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h.md)**
 

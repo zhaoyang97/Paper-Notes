@@ -14,10 +14,10 @@ tags:
 item_list:
   - u: "look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/"
     t: "Look Twice Before You Answer: Memory-Space Visual Retracing for Hallucination Mitigation in Multimodal Large Language Models"
-  - u: "rejecting_hallucinated_state_targets_during_planning/"
-    t: "Rejecting Hallucinated State Targets during Planning"
   - u: "steer_llm_latents_for_hallucination_detection/"
     t: "Steer LLM Latents for Hallucination Detection"
+  - u: "rejecting_hallucinated_state_targets_during_planning/"
+    t: "Rejecting Hallucinated State Targets during Planning"
 item_total: 3
 ---
 
@@ -34,10 +34,10 @@ item_total: 3
 
 :   提出 MemVR 解码范式，将视觉 token 作为补充证据通过 FFN 的 key-value memory 机制重新注入到中间触发层，以"再看一次"的方式缓解 MLLM 幻觉问题，不引入额外推理开销。
 
-**[Rejecting Hallucinated State Targets during Planning](rejecting_hallucinated_state_targets_during_planning.md)**
-
-:   本文系统识别了目标导向决策规划中生成器产生不可行目标（幻觉目标）导致的"妄想行为"类型，并设计了一种可行性评估器（feasibility evaluator）作为附加模块来识别和拒绝这些不可行目标，结合离策略学习规则、分布式架构和后见重标记数据增强，在不修改原始智能体的前提下显著减少妄想行为并提升OOD泛化性能。
-
 **[Steer LLM Latents for Hallucination Detection](steer_llm_latents_for_hallucination_detection.md)**
 
 :   提出 Truthfulness Separator Vector (TSV)，一种轻量级 steering vector，在推理时重塑 LLM 表示空间以增强真实与幻觉输出的分离，仅需 32 个标注样本即可接近全监督性能。
+
+**[Rejecting Hallucinated State Targets during Planning](rejecting_hallucinated_state_targets_during_planning.md)**
+
+:   本文系统识别了目标导向决策规划中生成器产生不可行目标（幻觉目标）导致的"妄想行为"类型，并设计了一种可行性评估器（feasibility evaluator）作为附加模块来识别和拒绝这些不可行目标，结合离策略学习规则、分布式架构和后见重标记数据增强，在不修改原始智能体的前提下显著减少妄想行为并提升OOD泛化性能。

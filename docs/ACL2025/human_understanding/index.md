@@ -11,10 +11,10 @@ tags:
   - "人脸/视线"
   - "推理"
 item_list:
-  - u: "beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/"
-    t: "Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis"
   - u: "transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/"
     t: "TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments"
+  - u: "beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/"
+    t: "Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis"
 item_total: 2
 ---
 
@@ -27,10 +27,10 @@ item_total: 2
 
 🔥 **高频主题：** 人脸/视线 ×2
 
-**[Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis](beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm.md)**
-
-:   本文揭示了常识推理基准中表面简单但实际隐含复杂推理属性的问题，提出了一种基于隐藏推理属性的细粒度诊断框架，能够更精确地分析和评估模型的常识推理能力。
-
 **[TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments](transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in.md)**
 
 :   提出首个系统评估 GUI Agent **迁移性**（跨版本/跨平台/跨应用）的 benchmark TransBench，涵盖 81 个中文 App、1459 张截图、22K+ 标注指令，实验表明在旧版本上微调可有效迁移到新版本和其他平台，而跨平台迁移中 Android 数据的泛化性最强。
+
+**[Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis](beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm.md)**
+
+:   本文揭示了常识推理基准中表面简单但实际隐含复杂推理属性的问题，提出了一种基于隐藏推理属性的细粒度诊断框架，能够更精确地分析和评估模型的常识推理能力。

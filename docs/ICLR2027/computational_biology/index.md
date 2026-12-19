@@ -56,7 +56,7 @@ item_total: 18
 
 **🔬 ICLR2027** · **18** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (5)](../../AAAI2027/computational_biology/index.md) · [🧠 NeurIPS2026 (85)](../../NeurIPS2026/computational_biology/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/computational_biology/index.md) · [🎞️ ECCV2026 (8)](../../ECCV2026/computational_biology/index.md) · [📷 CVPR2026 (21)](../../CVPR2026/computational_biology/index.md) · [🔬 ICLR2026 (155)](../../ICLR2026/computational_biology/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (5)](../../AAAI2027/computational_biology/index.md) · [🧠 NeurIPS2026 (8)](../../NeurIPS2026/computational_biology/index.md) · [📷 CVPR2026 (21)](../../CVPR2026/computational_biology/index.md) · [🔬 ICLR2026 (155)](../../ICLR2026/computational_biology/index.md) · [💬 ACL2026 (5)](../../ACL2026/computational_biology/index.md) · [🧪 ICML2026 (51)](../../ICML2026/computational_biology/index.md)
 
 🔥 **高频主题：** 生物分子 ×5 · 少样本学习 ×2 · 扩散模型 ×2
 

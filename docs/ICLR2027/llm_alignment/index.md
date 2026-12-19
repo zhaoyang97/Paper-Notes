@@ -1,11 +1,11 @@
 ---
 title: >-
-  ICLR2027 对齐/RLHF论文汇总 · 12篇论文解读
+  ICLR2027 对齐与后训练论文汇总 · 12篇论文解读
 description: >-
-  12篇ICLR2027的对齐 / RLHF 方向论文解读，涵盖对齐/RLHF、LLM、强化学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  12篇ICLR2027的对齐与后训练方向论文解读，涵盖对齐/RLHF、LLM、强化学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICLR2027"
-  - "对齐 / RLHF"
+  - "对齐与后训练"
   - "论文解读"
   - "论文笔记"
   - "对齐/RLHF"
@@ -40,11 +40,11 @@ item_total: 12
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
-# ⚖️ 对齐 / RLHF
+# ⚖️ 对齐与后训练
 
 **🔬 ICLR2027** · **12** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🧠 NeurIPS2026 (62)](../../NeurIPS2026/llm_alignment/index.md) · [💬 EMNLP2026 (23)](../../EMNLP2026/llm_alignment/index.md) · [🎞️ ECCV2026 (6)](../../ECCV2026/llm_alignment/index.md) · [📷 CVPR2026 (12)](../../CVPR2026/llm_alignment/index.md) · [🔬 ICLR2026 (102)](../../ICLR2026/llm_alignment/index.md) · [💬 ACL2026 (38)](../../ACL2026/llm_alignment/index.md)
+📌 **同领域跨会议浏览：** [🧠 NeurIPS2026 (16)](../../NeurIPS2026/llm_alignment/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/llm_alignment/index.md) · [📷 CVPR2026 (12)](../../CVPR2026/llm_alignment/index.md) · [🔬 ICLR2026 (102)](../../ICLR2026/llm_alignment/index.md) · [💬 ACL2026 (38)](../../ACL2026/llm_alignment/index.md) · [🧪 ICML2026 (37)](../../ICML2026/llm_alignment/index.md)
 
 🔥 **高频主题：** 对齐/RLHF ×3 · LLM ×2 · 强化学习 ×2
 

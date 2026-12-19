@@ -15,66 +15,66 @@ tags:
   - "图像恢复"
   - "模型压缩"
 item_list:
-  - u: "a_biologically_plausible_dense_associative_memory_with_exponential_capacity/"
-    t: "A Biologically Plausible Dense Associative Memory with Exponential Capacity"
-  - u: "a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/"
-    t: "A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond"
-  - u: "a_faster_parameter-free_regret_matching_algorithm/"
-    t: "A Faster Parameter-Free Regret Matching Algorithm"
-  - u: "a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/"
-    t: "A Generalized Geometric Theoretical Framework of Centroid Discriminant Analysis for Linear Classification of Multi-dimensional Data"
-  - u: "a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/"
-    t: "A Minimum Variance Path Principle for Accurate and Stable Score-Based Density Ratio Estimation"
-  - u: "a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/"
-    t: "A Near-Optimal Best-of-Both-Worlds Algorithm for Federated Bandits"
-  - u: "a_new_approach_to_controlling_linear_dynamical_systems/"
-    t: "A New Approach to Controlling Linear Dynamical Systems"
-  - u: "a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/"
-    t: "A New Initialization to Control Gradients in Sinusoidal Neural Networks"
-  - u: "a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/"
-    t: "A Sharp KL Convergence Analysis for Diffusion Models under Minimal Assumptions"
-  - u: "a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/"
-    t: "A Statistical Learning Perspective on Semi-dual Adversarial Neural Optimal Transport Solvers"
-  - u: "a_statistical_theory_of_overfitting_for_imbalanced_classification/"
-    t: "A Statistical Theory of Overfitting for Imbalanced Classification"
-  - u: "a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/"
-    t: "A Theoretical Analysis of Mamba's Training Dynamics: Filtering Relevant Features for Generalization in State Space Models"
-  - u: "a_unification_of_discrete_gaussian_and_simplicial_diffusion/"
-    t: "A Unification of Discrete, Gaussian, and Simplicial Diffusion"
-  - u: "achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/"
-    t: "Achieving Approximate Symmetry Is Exponentially Easier than Exact Symmetry"
-  - u: "adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/"
-    t: "Adaptive Conformal Prediction via Mixture-of-Experts Gating Similarity"
-  - u: "adaptive_hopfield_network_rethinking_similarities_in_associative_memory/"
-    t: "Adaptive Hopfield Network: Rethinking Similarities in Associative Memory"
-  - u: "ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/"
-    t: "Ads that Stick: Near-Optimal Ad Optimization through Psychological Behavior Models"
-  - u: "adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/"
-    t: "Adversarially Pretrained Transformers May Be Universally Robust In-Context Learners"
-  - u: "algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/"
-    t: "Algorithmic Guarantees for Distilling Supervised and Offline RL Datasets"
-  - u: "almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/"
-    t: "Almost Bayesian: Dynamics of SGD Through Singular Learning Theory"
-  - u: "alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/"
-    t: "Alternating Diffusion for Proximal Sampling with Zeroth Order Queries"
+  - u: "transformers_are_inherently_succinct/"
+    t: "Transformers Are Inherently Succinct"
+  - u: "characterizing_the_discrete_geometry_of_relu_networks/"
+    t: "Characterizing the Discrete Geometry of ReLU Networks"
+  - u: "fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/"
+    t: "Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data"
+  - u: "from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/"
+    t: "From Markov to Laplace: How Mamba In-Context Learns Markov Chains"
+  - u: "high-dimensional_analysis_of_synthetic_data_selection/"
+    t: "High-dimensional Analysis of Synthetic Data Selection"
+  - u: "intrinsic_entropy_of_context_length_scaling_in_llms/"
+    t: "Intrinsic Entropy of Context Length Scaling in LLMs"
+  - u: "navigating_the_latent_space_dynamics_of_neural_models/"
+    t: "Navigating the Latent Space Dynamics of Neural Models"
+  - u: "non-asymptotic_analysis_of_sticky_track-and-stop/"
+    t: "Non-Asymptotic Analysis of (Sticky) Track-and-Stop"
+  - u: "on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/"
+    t: "On the Wasserstein Geodesic Principal Component Analysis of probability measures"
+  - u: "online_learning_and_equilibrium_computation_with_ranking_feedback/"
+    t: "Online Learning and Equilibrium Computation with Ranking Feedback"
+  - u: "overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/"
+    t: "Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks"
+  - u: "quantitative_bounds_for_length_generalization_in_transformers/"
+    t: "Quantitative Bounds for Length Generalization in Transformers"
+  - u: "quotient-space_diffusion_models/"
+    t: "Quotient-Space Diffusion Models"
+  - u: "scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/"
+    t: "Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime"
+  - u: "softmax_transformers_are_turing-complete/"
+    t: "Softmax Transformers are Turing-Complete"
+  - u: "the_coverage_principle_how_pre-training_enables_post-training/"
+    t: "The Coverage Principle: How Pre-Training Enables Post-Training"
+  - u: "to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/"
+    t: "To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models"
+  - u: "why_less_is_more_sometimes_a_theory_of_data_curation/"
+    t: "Why Less is More (Sometimes): A Theory of Data Curation"
+  - u: "the_expressive_limits_of_diagonal_ssms_for_state-tracking/"
+    t: "The Expressive Limits of Diagonal SSMs for State-Tracking"
+  - u: "in-context_algorithm_emulation_in_fixed-weight_transformers/"
+    t: "In-Context Algorithm Emulation in Fixed-Weight Transformers"
+  - u: "why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/"
+    t: "Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts"
+  - u: "deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/"
+    t: "Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding"
+  - u: "learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/"
+    t: "Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample"
+  - u: "nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/"
+    t: "Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams"
   - u: "an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/"
     t: "An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem"
-  - u: "an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/"
-    t: "SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation"
-  - u: "an_evolutionary_perspective_on_modes_of_learning_in_transformers/"
-    t: "An evolutionary perspective on modes of learning in Transformers"
-  - u: "an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/"
-    t: "An Improved Model-free Decision-estimation Coefficient with Applications in Adversarial MDPs"
-  - u: "an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/"
-    t: "An Optimal Diffusion Approach to Quadratic Rate-Distortion Problems: New Solution and Approximation Methods"
-  - u: "atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/"
-    t: "ATLAS: Alibaba Dataset and Benchmark for Learning-Augmented Scheduling"
-  - u: "automata_learning_and_identification_of_the_support_of_language_models/"
-    t: "Automata Learning and Identification of the Support of Language Models"
-  - u: "bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/"
-    t: "Bandit Learning in Matching Markets Robust to Adversarial Corruptions"
-  - u: "bandits_with_single-peaked_preferences_and_limited_resources/"
-    t: "Bandits with Single-Peaked Preferences and Limited Resources"
+  - u: "lipschitz_bandits_with_stochastic_delayed_feedback/"
+    t: "Lipschitz Bandits with Stochastic Delayed Feedback"
+  - u: "scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/"
+    t: "Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees"
+  - u: "the_price_of_robustness_stable_classifiers_need_overparameterization/"
+    t: "The Price of Robustness: Stable Classifiers Need Overparameterization"
+  - u: "when_bias_meets_trainability_connecting_theories_of_initialization/"
+    t: "When Bias Meets Trainability: Connecting Theories of Initialization"
+  - u: "noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/"
+    t: "\"Noisier\" Noise Contrastive Estimation is (Almost) Maximum Likelihood"
 item_total: 294
 ---
 
@@ -86,6 +86,130 @@ item_total: 294
 📌 **同领域跨会议浏览：** [🧪 ICML2026 (45)](../../ICML2026/learning_theory/index.md) · [🤖 AAAI2026 (3)](../../AAAI2026/learning_theory/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/learning_theory/index.md) · [🧪 ICML2025 (16)](../../ICML2025/learning_theory/index.md)
 
 🔥 **高频主题：** 对抗鲁棒 ×16 · 扩散模型 ×15 · 持续学习 ×5 · 对齐/RLHF ×4 · 图像恢复 ×3
+
+**[Transformers Are Inherently Succinct](transformers_are_inherently_succinct.md)**
+
+:   这篇论文换了一把尺子看 Transformer 的能力：不问"它能识别哪些语言"，而问"它描述一个语言要多省"——结果证明固定精度 Transformer（UHAT）极其"简洁"，描述某些语言可以比 LTL 和 RNN 指数级地省、比有限自动机双指数级地省，代价是它的空性/等价性验证问题是 EXPSPACE-完全（最坏情况下不可能高效求解）。
+
+**[Characterizing the Discrete Geometry of ReLU Networks](characterizing_the_discrete_geometry_of_relu_networks.md)**
+
+:   本文把全连接 ReLU 网络在输入空间切出的多面体复形抽象成一张"连通图"（区域当节点、相邻区域连边），并证明这张图的**平均度恒被 $2d$（两倍输入维度）上界约束、与网络宽度深度无关**，同时给出图直径不依赖输入维度的上界 $O(m^\ell)$，再用合成数据与 MNIST/CIFAR10 等实验验证这些理论界并揭示"训练数据更爱落在连通度高的区域"。
+
+**[Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data](fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la.md)**
+
+:   本文给出第一个对**各向异性（power-law 协方差）非线性回归**（phase retrieval）的严格学习动力学刻画：证明训练轨迹分成"快速逃离平庸—缓慢收敛—谱尾学习"三个阶段，并由谱衰减指数 $a$ 显式推出 MSE 的 scaling law。
+
+**[From Markov to Laplace: How Mamba In-Context Learns Markov Chains](from_markov_to_laplace_how_mamba_in-context_learns_markov_chains.md)**
+
+:   本文用「随机 Markov 链上的上下文学习」当显微镜，证明并实证：哪怕只有单层、单头的 Mamba（Selective SSM），也能在上下文里学到 Bayes 与 minimax 双重最优的 add-$\beta$（Laplacian 平滑）计数估计器——而其中真正起决定性作用的不是门控或非线性，而是**卷积**；作者进一步给出可精确复现该估计器的构造性证明，以及任何递归架构都逃不掉的 $\Omega(2^k)$ 隐状态维度下界。
+
+**[High-dimensional Analysis of Synthetic Data Selection](high-dimensional_analysis_of_synthetic_data_selection.md)**
+
+:   用高维岭回归（ridgeless regression）理论刻画"训练数据 + 合成数据"联合训练的测试误差，证明**只有协方差偏移会影响泛化、均值偏移惊人地不影响**，并由此导出一个极其简单的合成数据选择准则——协方差匹配（covariance matching），在真实图像/文本分类上打平甚至超过近年所有 CLIP-based 筛选方法。
+
+**[Intrinsic Entropy of Context Length Scaling in LLMs](intrinsic_entropy_of_context_length_scaling_in_llms.md)**
+
+:   本文把语言建模的总损失拆成"随上下文变长而下降的贝叶斯风险"与"随上下文变长而上升的近似损失"两项，并引入 **Intrinsic Entropy（内在熵）** 把贝叶斯风险与上下文长度严格联系起来，从而解释了"更长上下文不一定更好"这一反直觉现象，并推导出存在一个由训练数据量决定的**最优上下文长度**。
+
+**[Navigating the Latent Space Dynamics of Neural Models](navigating_the_latent_space_dynamics_of_neural_models.md)**
+
+:   这篇论文把自动编码器看成作用在潜在流形上的动力系统：反复执行 $f(z)=E(D(z))$ 会诱导一个潜在向量场，其吸引子和轨迹可以解释模型的记忆-泛化状态、无数据探测预训练权重中的先验信息，并用于分布外检测。
+
+**[Non-Asymptotic Analysis of (Sticky) Track-and-Stop](non-asymptotic_analysis_of_sticky_track-and-stop.md)**
+
+:   本文为纯探索领域两大经典算法 Track-and-Stop（TAS）与 Sticky Track-and-Stop（S-TAS）首次给出了**非渐近（有限置信度）样本复杂度上界**，填补了它们"只在 $\delta\to0$ 时被证明最优、却不知有限 $\delta$ 下表现如何"的理论空白。
+
+**[On the Wasserstein Geodesic Principal Component Analysis of probability measures](on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures.md)**
+
+:   本文把概率测度集合上的主成分分析从切空间近似推进到真正的 Wasserstein 测地线优化：对高斯测度用 Bures-Wasserstein 几何提升到可逆矩阵空间，对一般绝对连续测度用 Otto 参数化和神经网络学习主测地线，并展示它比 Tangent PCA 更能刻画弯曲空间中的分布变化模式。
+
+**[Online Learning and Equilibrium Computation with Ranking Feedback](online_learning_and_equilibrium_computation_with_ranking_feedback.md)**
+
+:   本文把经典的"数值效用反馈"在线学习推广到只能看到**动作排名**的场景，先证明在对抗环境下纯排名反馈何时根本不可能做到 sublinear regret，再构造一套"从排名估计效用 + 黑盒喂进任意无悔算法"的模算法，在效用变化受限的假设下拿到 sublinear regret，并进一步保证多玩家重复博弈收敛到近似粗相关均衡（CCE），最后用一个在线 LLM 路由实验验证。
+
+**[Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks](overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim.md)**
+
+:   把经典相位恢复推广成"宽度任意的两层平方激活师生网络"，用场论方法解析算出**初始化时损失 Hessian 的谱**，发现谱里出现离群本征值（携带教师信号信息）的 BBP 转变阈值会随过参数化而降低——学生越宽，越少的数据就能让信号在随机初始点的曲率里浮现，极限情况下甚至触到信息论上的弱恢复下界 $p^*/2$。
+
+**[Quantitative Bounds for Length Generalization in Transformers](quantitative_bounds_for_length_generalization_in_transformers.md)**
+
+:   本文给出 transformer "长度泛化"（在短序列上训练、在任意长序列上仍保持性能）所需**最小训练序列长度的首个定量上界**，核心论证是：只要 transformer 在长序列上的内部行为能被某个长度受限的短序列"模拟"出来，长度泛化就会发生，而这个"短序列上界 $N$"随参数范数、位置周期 $\Delta$、局部性 $\tau$、词表大小 $|\Sigma|$ 和逆误差 $\varepsilon^{-1}$ 多项式（或指数）增长。
+
+**[Quotient-Space Diffusion Models](quotient-space_diffusion_models.md)**
+
+:   本文提出"商空间扩散模型"——把传统等变扩散过程投影到去掉对称冗余的商空间、再水平提升回原空间，使模型在等价类内部的输出可以任意（降低学习难度），同时用一个曲率补偿项保证采样仍恢复正确的对称目标分布；在分子构象和蛋白骨架生成上一致超过等变扩散与基于对齐的简化方法。
+
+**[Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime](scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi.md)**
+
+:   这篇论文把两层神经网络（对角网络、二次网络）在带权重衰减训练下的经验风险最小化问题，**精确映射**到 LASSO 和低秩矩阵压缩感知，从而首次在"真正发生特征学习"的设定下解析地刻画出超额风险的完整相图（8 个相、含良性/有害过拟合与插值峰），并进一步把每个标度律相位与训练后权重谱（bulk / spike / 重尾）一一对应，从第一性原理解释了"重尾权重谱 ↔ 更好泛化"这一经验观察。
+
+**[Softmax Transformers are Turing-Complete](softmax_transformers_are_turing-complete.md)**
+
+:   本文首次证明带思维链（CoT）的 **softmax** 注意力 Transformer 是图灵完备的，且这种构造还自带长度泛化保证——关键技巧不是去硬模拟图灵机的读写头，而是用 softmax 自带的"计数"能力（经由 C-RASP）去模拟 Minsky 计数机，并辅以一个与任务无关的相对位置编码（RPE）把任意输入编码成数字。
+
+**[The Coverage Principle: How Pre-Training Enables Post-Training](the_coverage_principle_how_pre-training_enables_post-training.md)**
+
+:   这篇论文从理论上回答了"预训练到底给后训练（RL / 测试时扩展）留下了什么"——答案不是交叉熵，而是一个叫 **coverage profile（覆盖度剖面）** 的量；作者证明 next-token prediction 会**隐式地**优化覆盖度，而且覆盖度比交叉熵泛化得更快、不受序列长度拖累，从而解释了"为什么交叉熵更低的模型反而 Best-of-N 更差"这一反常现象。
+
+**[To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models](to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod.md)**
+
+:   本文先从理论上证明：固定内存的状态空间模型（SSM）无论生成多长的思维链都无法解决"真正的长文生成任务"，但只要让它**交互式地调用外部记忆工具**，就能把任意可计算的长文任务做到**无限长度泛化**——在 5 位数加法上训练、却能正确做 1000 位数加法。
+
+**[Why Less is More (Sometimes): A Theory of Data Curation](why_less_is_more_sometimes_a_theory_of_data_curation.md)**
+
+:   本文用高维二分类 + 随机矩阵理论，给"保留难样本 / 保留易样本 / 全量训练"这几种数据筛选策略推出了**精确的测试误差缩放曲线**，并证明"less is more"（小而精的数据更好）只在「数据充足 + 生成器足够强」这一个象限里成立，从理论上统一解释了 LIMO / s1 等方法为何有效、又为何在最难题上反而"more is more"。
+
+**[The Expressive Limits of Diagonal SSMs for State-Tracking](the_expressive_limits_of_diagonal_ssms_for_state-tracking.md)**
+
+:   建立了输入依赖复数对角（DCD）SSM 在群状态追踪任务上的完整表达能力刻画：单层不能追踪任何非阿贝尔群，$k$ 层能追踪群 $G$ 当且仅当 $G$ 存在长度为 $k$ 的子正规链且因子均为阿贝尔群——精确定义了深度对表达能力的严格提升，同时实验揭示表达能力与可学习性之间的显著 gap。
+
+**[In-Context Algorithm Emulation in Fixed-Weight Transformers](in-context_algorithm_emulation_in_fixed-weight_transformers.md)**
+
+:   作者用构造性证明说明：**一个权重冻结的极简 softmax Transformer，仅靠改 prompt 就能模拟一大类算法**——单头单层注意力可逼近 $f(w^\top x-y)x$ 形式的算法（梯度下降、线性/岭回归等），而一个固定的两层注意力模块更进一步，能通过 prompt 把目标算法的权重编码进 token，从而"换 prompt 即换算法"，无需任何参数更新。
+
+**[Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts](why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts.md)**
+
+:   本文把"学习何时把样本甩给专家"的 Learning-to-Defer（L2D）框架从"只能问一个专家"推广到"同时问 k 个最划算的实体"，给出一个**与 k 无关、训练一次即可任意切换 k** 的代理损失，并首次证明它在单阶段/两阶段两种范式下都满足 Bayes / H-一致性；进一步提出按样本难度自适应选专家数的 Top-k(x)，在精度–成本权衡上稳压只问一个专家的旧方法。
+
+**[Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding](deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding.md)**
+
+:   提出 FlexQP——基于 $\ell_1$ 弹性松弛的"永远可行"凸二次规划（QP）求解器，结合深度展开（deep unfolding）学习 LSTM 反馈策略加速收敛得到 Deep FlexQP；在 SQP 框架中作为子模块，解非线性轨迹优化比 OSQP 快 4-16 倍，预测安全滤波器的安全违规减少 70%+、任务完成率提升 43%。
+
+**[Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample](learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on.md)**
+
+:   这篇论文研究在已知有界度图和 k-SAT 硬约束截断集合下，如何仅凭一个样本估计 Ising 模型的逆温度参数，并证明基于最大伪似然的投影梯度算法能以近线性时间达到 $O(\Delta^3 / \sqrt{n})$ 的一致性误差。
+
+**[Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams](nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_.md)**
+
+:   本文给出插入流（insertion-only stream）下图与超图谱稀疏化的近最优空间算法：把图谱稀疏器的空间从前人的 $O(\frac{n}{\varepsilon^2}\log^2 n)$ 比特降到 $O(\frac{n}{\varepsilon^2}\log n\cdot\text{poly}(\log\log n))$，并首次给出在 $m$（超边数）上仅差 poly-iterated-log 因子的流式超图稀疏器，同时顺带解决了在线、滑动窗口与对抗鲁棒三种设定。
+
+**[An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem](an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p.md)**
+
+:   提出增量单元枚举算法（ICE），首个具有严格证明的独立算法，可以在 $O(N^{D+1})$ 时间内精确求解0-1损失线性分类问题的全局最优解，并扩展到多项式超曲面分类。
+
+**[Lipschitz Bandits with Stochastic Delayed Feedback](lipschitz_bandits_with_stochastic_delayed_feedback.md)**
+
+:   首次系统研究连续臂空间 Lipschitz bandit 在随机延迟反馈下的学习问题，针对有界延迟提出 Delayed Zooming 算法（通过 lazy update 机制保持 $\Delta(x) \leq 6r_t(x)$ 的子最优 gap 界），针对无界延迟提出 DLPP 分阶段剪枝策略（遗憾与延迟分位数 $Q(p)$ 挂钩），并建立实例相关下界证明 DLPP 近最优。
+
+**[Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees](scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w.md)**
+
+:   提出 Random Wavelet Features (RWF)，通过从小波族中随机采样构建可扩展的非平稳核近似，保留随机特征的线性时间复杂度，同时具有正定性、无偏性和一致收敛保证。
+
+**[The Price of Robustness: Stable Classifiers Need Overparameterization](the_price_of_robustness_stable_classifiers_need_overparameterization.md)**
+
+:   建立了不连续分类器的稳定性-泛化界，证明了分类任务中的"鲁棒性代价定律"：任何参数量 $p \approx n$ 的插值分类器必然不稳定，实现高稳定性需要 $p \approx nd$ 量级的过参数化。
+
+**[When Bias Meets Trainability: Connecting Theories of Initialization](when_bias_meets_trainability_connecting_theories_of_initialization.md)**
+
+:   本文证明了刻画随机初始化宽网络的两套独立理论——分析梯度稳定性/可训练性的**平均场理论(Mean-Field, MF)**和分析初始预测偏好的**初始猜测偏见理论(Initial Guessing Bias, IGB)**——其核心量之间存在严格的数学等价，并由此推出一个反直觉结论：使网络最易训练的"混沌边缘"初始化恰恰是**最偏见（而非中立）**的状态，这种偏见会在训练初期被快速吸收。
+
+**["Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood](noisier_noise_contrastive_estimation_is_almost_maximum_likelihood.md)**
+
+:   通过给噪声分布人为放大一个倍数 $M$，让 NCE 目标的梯度逐渐收敛到最大似然（MLE）梯度，从而在"目标分布与噪声分布差异巨大"这一经典难题（density-chasm）下也能快速、稳定地估计密度比——而代价几乎为零。
+
+**[$\mathbf{Li_2}$：刻画特征涌现与延迟泛化动力学的理论框架](mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati.md)**
+
+:   本文提出 $\mathbf{Li_2}$ 框架，从两层非线性网络的梯度动力学第一性原理出发，把 grokking（延迟泛化）拆成"懒惰学习→独立特征学习→交互特征学习"三阶段，证明独立阶段恰好是一个能量函数 $E$ 的梯度上升、其局部极大值就是涌现的特征，并由此推出记忆/泛化边界的可证 scaling law。
 
 **[A Biologically Plausible Dense Associative Memory with Exponential Capacity](a_biologically_plausible_dense_associative_memory_with_exponential_capacity.md)**
 
@@ -170,14 +294,6 @@ item_total: 294
 **[Alternating Diffusion for Proximal Sampling with Zeroth Order Queries](alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries.md)**
 
 :   把近端采样（proximal sampling）里那一步靠拒绝采样实现的"逆向去噪"换成直接模拟 SDE——用当前粒子构成的高斯混合当替身分布、只靠 $f$ 的函数值（零阶）做蒙特卡洛分数估计，于是得到一个无需梯度、无需拒绝采样、无需训练模型、运行时间固定的采样器，理论上继承了近端采样在等周条件下的指数收敛，实验上比基于 RGO 的近端采样快近一个量级。
-
-**[An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem](an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p.md)**
-
-:   提出增量单元枚举算法（ICE），首个具有严格证明的独立算法，可以在 $O(N^{D+1})$ 时间内精确求解0-1损失线性分类问题的全局最优解，并扩展到多项式超曲面分类。
-
-**[SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation](an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc.md)**
-
-:   本文提出 SEINT —— 一个对平移+旋转（特殊欧氏群 SE(p)）严格不变、且被证明是真正度量（满足三角不等式）的分布距离：它先用免训练的「极传输差异（PTD）」把高维分布编码成一维标量特征，再用「距离卷积（DcPTD）」补回内在几何信息，最后在一维上算 Wasserstein 距离，把复杂度从 GW 的 $O(n^3)\sim O(n^4)$ 压到 $O(n\log n)\sim O(n^2)$，并在点云分类（100% 准确率）和 3D 分子生成（SOTA 稳定性）上验证有效。
 
 **[An evolutionary perspective on modes of learning in Transformers](an_evolutionary_perspective_on_modes_of_learning_in_transformers.md)**
 
@@ -267,10 +383,6 @@ item_total: 294
 
 :   本文把 LLM 常被诟病的"模式匹配"严格形式化为**功能等价（functional equivalence）**——只有当两段输入片段在相同上下文里被反复观测到产生相同输出时，模型才能在它们之间安全替换——并据此定义出一条可判定、可证伪的**覆盖边界（coverage）**，进而证明了组合任务的数据缩放律、揭示了"路径歧义"这一结构性失败模式，给模式匹配能做到什么、做不到什么画出了一条精确的界线。
 
-**[Characterizing the Discrete Geometry of ReLU Networks](characterizing_the_discrete_geometry_of_relu_networks.md)**
-
-:   本文把全连接 ReLU 网络在输入空间切出的多面体复形抽象成一张"连通图"（区域当节点、相邻区域连边），并证明这张图的**平均度恒被 $2d$（两倍输入维度）上界约束、与网络宽度深度无关**，同时给出图直径不依赖输入维度的上界 $O(m^\ell)$，再用合成数据与 MNIST/CIFAR10 等实验验证这些理论界并揭示"训练数据更爱落在连通度高的区域"。
-
 **[CLEAR: Calibrated Learning for Epistemic and Aleatoric Risk](clear_calibrated_learning_for_epistemic_and_aleatoric_risk.md)**
 
 :   CLEAR 提出一个双参数校准框架，把回归预测区间里的偶然不确定性和认知不确定性按数据自适应比例合并，在保持名义覆盖率的同时显著缩窄区间并改善条件覆盖。
@@ -347,17 +459,13 @@ item_total: 294
 
 :   本文提出第一个"数据到能量"（data-to-energy）的薛定谔桥求解算法：当目标分布只给出未归一化密度（能量函数）、拿不到任何样本时，把经典的迭代比例拟合（IPF）推广到无数据情形——用扩散采样器里的 off-policy 强化学习损失（log-variance loss）替换掉原本需要样本的最大似然步，从而在两个分布之间学出最优随机动力学，并落地为一种"无需配对数据的图像到图像翻译"方法。
 
-**[Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms](decision-theoretic_approaches_for_improved_learning-augmented_algorithms.md)**
-
-:   这篇论文把决策论里的"距离度量"和"风险度量"引入带预测的在线算法分析中，用一个相对"理想算法"的可量化指标，从一整族原本无法互相比较的 Pareto 最优/平滑算法里挑出"全局最好"的那一个，并在滑雪租赁、单峰搜索、契约调度三个经典问题上给出了可计算的最优阈值。
-
 **[Decision Aggregation under Quantal Response](decision_aggregation_under_quantal_response.md)**
 
 :   本文在量化响应（quantal response）刻画的有限理性下研究如何聚合 $n$ 个专家的二元决策，证明当群体理性低于一个依赖群体规模的阈值 $g(n)$ 时，朴素的多数投票就是极小极大意义下最鲁棒的聚合器，而且有限理性的群体竟能反超完全理性的群体——因为决策中的随机性会把确定性行为里丢失的弱信号编码进来；并用 LLM 的温度参数作为天然的"理性旋钮"在实证上验证了这一点。
 
-**[Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding](deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding.md)**
+**[Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms](decision-theoretic_approaches_for_improved_learning-augmented_algorithms.md)**
 
-:   提出 FlexQP——基于 $\ell_1$ 弹性松弛的"永远可行"凸二次规划（QP）求解器，结合深度展开（deep unfolding）学习 LSTM 反馈策略加速收敛得到 Deep FlexQP；在 SQP 框架中作为子模块，解非线性轨迹优化比 OSQP 快 4-16 倍，预测安全滤波器的安全违规减少 70%+、任务完成率提升 43%。
+:   这篇论文把决策论里的"距离度量"和"风险度量"引入带预测的在线算法分析中，用一个相对"理想算法"的可量化指标，从一整族原本无法互相比较的 Pareto 最优/平滑算法里挑出"全局最好"的那一个，并在滑雪租赁、单峰搜索、契约调度三个经典问题上给出了可计算的最优阈值。
 
 **[Deep Learning with Learnable Product-Structured Activations](deep_learning_with_learnable_product-structured_activations.md)**
 
@@ -447,10 +555,6 @@ item_total: 294
 
 :   本文用训练收敛时的一阶最优性条件推出 **FACT（Features at Convergence Theorem）**——一个权重衰减网络在收敛点必然满足的自洽公式 $W^\top W = -\frac{1}{n\lambda}\sum_i (\nabla_h \ell_i) h(x_i)^\top$，它替代了纯经验猜测的 Neural Feature Ansatz（NFA），不仅与收敛特征吻合更好，还能解释 NFA 为何通常成立、以及在哪些退化场景下会失效。
 
-**[Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data](fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la.md)**
-
-:   本文给出第一个对**各向异性（power-law 协方差）非线性回归**（phase retrieval）的严格学习动力学刻画：证明训练轨迹分成"快速逃离平庸—缓慢收敛—谱尾学习"三个阶段，并由谱衰减指数 $a$ 显式推出 MSE 的 scaling law。
-
 **[Feature Compression is the Root Cause of Adversarial Fragility in Neural Networks](feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network.md)**
 
 :   本文用随机矩阵理论给出对抗脆弱性的"特征压缩"解释：神经网络只用全部特征的一个压缩子集做分类，导致其最坏情况鲁棒性可能只有最优分类器的 $1/\sqrt{d}$，并在 ImageNet 上验证了该理论预测。
@@ -462,10 +566,6 @@ item_total: 294
 **[FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models](flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la.md)**
 
 :   本文用信息瓶颈视角解释「为什么双向语言模型比单向模型更懂上下文」——双向层在输入和标签两侧都保留更多互信息，并提出轻量级后验框架 FlowNIB 把两条互信息估计放到同一条优化轨迹上，使逐层、跨模型的互信息可比，从而实证验证这一理论判断。
-
-**[From Markov to Laplace: How Mamba In-Context Learns Markov Chains](from_markov_to_laplace_how_mamba_in-context_learns_markov_chains.md)**
-
-:   本文用「随机 Markov 链上的上下文学习」当显微镜，证明并实证：哪怕只有单层、单头的 Mamba（Selective SSM），也能在上下文里学到 Bayes 与 minimax 双重最优的 add-$\beta$（Laplacian 平滑）计数估计器——而其中真正起决定性作用的不是门控或非线性，而是**卷积**；作者进一步给出可精确复现该估计器的构造性证明，以及任何递归架构都逃不掉的 $\Omega(2^k)$ 隐状态维度下界。
 
 **[From Neural Networks to Logical Theories: The Correspondence between Fibring Modal Logics and Fibring Neural Networks](from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda.md)**
 
@@ -486,10 +586,6 @@ item_total: 294
 **[High-Dimensional Analysis of Single-Layer Attention for Sparse-Token Classification](high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat.md)**
 
 :   作者在一个"稀疏-弱-稀有"信号分类模型上给出单层注意力的精确高维理论：表示层面注意力只需 $\theta=\Theta(\log L)$ 信号强度即可完美分类（线性分类器需 $\sqrt{L}$），可学习层面证明**两步梯度**就足以让 query 权重 $q$ 对齐隐藏信号，并给出训练后测试误差与容量的精确渐近表达式。
-
-**[High-dimensional Analysis of Synthetic Data Selection](high-dimensional_analysis_of_synthetic_data_selection.md)**
-
-:   用高维岭回归（ridgeless regression）理论刻画"训练数据 + 合成数据"联合训练的测试误差，证明**只有协方差偏移会影响泛化、均值偏移惊人地不影响**，并由此导出一个极其简单的合成数据选择准则——协方差匹配（covariance matching），在真实图像/文本分类上打平甚至超过近年所有 CLIP-based 筛选方法。
 
 **[How hard is learning to cut? Trade-offs and sample complexity](how_hard_is_learning_to_cut_trade-offs_and_sample_complexity.md)**
 
@@ -519,10 +615,6 @@ item_total: 294
 
 :   本文证明：把球面上的 Langevin 动力学和**迭代时间平均**结合起来，仅用 $n \gtrsim d^{\lceil k^\star/2 \rceil}$ 个样本就能恢复单指标模型 / 张量 PCA 的隐藏方向 $\theta^\star$——噪声注入加平均自发模拟了"地形平滑"的效果，无需显式平滑。
 
-**[In-Context Algorithm Emulation in Fixed-Weight Transformers](in-context_algorithm_emulation_in_fixed-weight_transformers.md)**
-
-:   作者用构造性证明说明：**一个权重冻结的极简 softmax Transformer，仅靠改 prompt 就能模拟一大类算法**——单头单层注意力可逼近 $f(w^\top x-y)x$ 形式的算法（梯度下降、线性/岭回归等），而一个固定的两层注意力模块更进一步，能通过 prompt 把目标算法的权重编码进 token，从而"换 prompt 即换算法"，无需任何参数更新。
-
 **[Infinite Horizon Markov Economies](infinite_horizon_markov_economies.md)**
 
 :   本文提出 **Markov 伪博弈 (MPG)** 这一统一框架，把"动态不确定性"（Markov 博弈）和"行动依赖的可行性"（伪博弈）合二为一，证明了均衡存在性并给出多项式时间一阶求解算法，进而首次在一般化的无限期不完全市场经济中证明了递归 Radner 均衡的存在性，并用生成对抗策略网络 (GAPNet) 实际算出了均衡。
@@ -539,10 +631,6 @@ item_total: 294
 
 :   本文证明：在交互式（老虎机）环境下学习单指标模型时，最朴素的归一化 SGD 配上合适的学习率与探索强度调度，就能在"烧入期(burn-in)"和"学习期(learning)"两个阶段同时取得近乎最优的样本复杂度与后悔界，无需任何为特定 link 函数定制的零阶探索算法。
 
-**[Intrinsic Entropy of Context Length Scaling in LLMs](intrinsic_entropy_of_context_length_scaling_in_llms.md)**
-
-:   本文把语言建模的总损失拆成"随上下文变长而下降的贝叶斯风险"与"随上下文变长而上升的近似损失"两项，并引入 **Intrinsic Entropy（内在熵）** 把贝叶斯风险与上下文长度严格联系起来，从而解释了"更长上下文不一定更好"这一反直觉现象，并推导出存在一个由训练数据量决定的**最优上下文长度**。
-
 **[Know When to Abstain: Optimal Selective Classification with Likelihood Ratios](know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios.md)**
 
 :   本文用统计学经典的 Neyman–Pearson 引理把"模型该不该弃权"重新表述成一个似然比检验，证明 MSP/RLog 等现有打分器其实都是这条似然比的近似，并据此设计出两个对"正确/错误预测"分别建模的距离打分器 ∆-MDS 与 ∆-KNN，在协变量偏移下显著降低选择性风险。
@@ -558,10 +646,6 @@ item_total: 294
 **[Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression](larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali.md)**
 
 :   本文在线性回归 + 多轮 SGD 的可解析设定下，定义并刻画了"有效复用率" $E(K,N)$——把同一份 $N$ 样本数据训练 $K$ 轮，等价于一次过训练多大的数据集——并证明 $E(K,N)$ 不只依赖轮数 $K$，还随数据集规模 $N$ 增大而增大（强凸下饱和点 $\Theta(\log N)$，Zipf 下为 $N$ 的幂），即"**数据集越大，越能多次重复**"，从而修正了 Muennighoff et al. (2023) 中 $E(K,N)\approx K$（与 $N$ 无关）的隐含假设。
-
-**[Learning-Augmented Moment Estimation on Time-Decay Models](learning-augmented_moment_estimation_on_time-decay_models.md)**
-
-:   本文把"机器学习预测的 heavy-hitter 预言机"引入**时间衰减流模型**（含多项式衰减、指数衰减、滑动窗口），通过一个只需预测"流后缀"重元素的 **suffix-compatible 预言机** 加上**平滑性归约**，把已有的 learning-augmented 流式 $F_p$ 矩估计算法几乎无损地搬到了时间衰减场景，得到了空间近最优、可实现、并有形式化保证的算法。
 
 **[Learning a Game by Paying the Agents](learning_a_game_by_paying_the_agents.md)**
 
@@ -583,10 +667,6 @@ item_total: 294
 
 :   本文用一个可解析的"潜在实例难度（LID）"线性微调模型，证明 pass@k 失败率的幂律指数 $\beta_{\text{eff}}(N)$ 是**训练相关**的——它随训练样本量 $N$ 增大而上升，最终饱和到由难度分布尾部决定的内禀上限 $\beta$，从而把训练侧标度律和推理侧标度律在一个闭式框架里统一起来。
 
-**[Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample](learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on.md)**
-
-:   这篇论文研究在已知有界度图和 k-SAT 硬约束截断集合下，如何仅凭一个样本估计 Ising 模型的逆温度参数，并证明基于最大伪似然的投影梯度算法能以近线性时间达到 $O(\Delta^3 / \sqrt{n})$ 的一致性误差。
-
 **[Learning to Adapt: In-Context Learning Beyond Stationarity](learning_to_adapt_in-context_learning_beyond_stationarity.md)**
 
 :   本文给出了**非平稳（时变）回归**下 in-context learning 的首个理论刻画：证明门控线性注意力（GLA）通过一个可学习的遗忘因子 $\lambda$ 实现"可学习的近因偏置"，在回归权重随一阶自回归过程漂移时，训练/测试误差都严格低于标准线性注意力，且最优 $\lambda<1$。
@@ -599,13 +679,9 @@ item_total: 294
 
 :   本文给出了第一个系统刻画"量化如何影响学习性能"的理论框架——在高维线性回归 + 有限步 SGD 设定下，对数据/标签/参数/激活/梯度五类量化目标推导出精确的超额风险上界，并证明加性量化（对应 INT）会污染数据谱、乘性量化（对应 FP）则保留谱结构，从而在高维下更优。
 
-**[Lipschitz Bandits with Stochastic Delayed Feedback](lipschitz_bandits_with_stochastic_delayed_feedback.md)**
+**[Learning-Augmented Moment Estimation on Time-Decay Models](learning-augmented_moment_estimation_on_time-decay_models.md)**
 
-:   首次系统研究连续臂空间 Lipschitz bandit 在随机延迟反馈下的学习问题，针对有界延迟提出 Delayed Zooming 算法（通过 lazy update 机制保持 $\Delta(x) \leq 6r_t(x)$ 的子最优 gap 界），针对无界延迟提出 DLPP 分阶段剪枝策略（遗憾与延迟分位数 $Q(p)$ 挂钩），并建立实例相关下界证明 DLPP 近最优。
-
-**[$\mathbf{Li_2}$：刻画特征涌现与延迟泛化动力学的理论框架](mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati.md)**
-
-:   本文提出 $\mathbf{Li_2}$ 框架，从两层非线性网络的梯度动力学第一性原理出发，把 grokking（延迟泛化）拆成"懒惰学习→独立特征学习→交互特征学习"三阶段，证明独立阶段恰好是一个能量函数 $E$ 的梯度上升、其局部极大值就是涌现的特征，并由此推出记忆/泛化边界的可证 scaling law。
+:   本文把"机器学习预测的 heavy-hitter 预言机"引入**时间衰减流模型**（含多项式衰减、指数衰减、滑动窗口），通过一个只需预测"流后缀"重元素的 **suffix-compatible 预言机** 加上**平滑性归约**，把已有的 learning-augmented 流式 $F_p$ 矩估计算法几乎无损地搬到了时间衰减场景，得到了空间近最优、可实现、并有形式化保证的算法。
 
 **[Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms](mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms.md)**
 
@@ -623,10 +699,6 @@ item_total: 294
 
 :   仅靠一个会出错的"四元组比较 oracle"（回答"A 到 B 近，还是 C 到 D 近"），无需任何真实距离，就能用 $O(nk\,\mathrm{polylog}\,n)$ 次查询为 $k$-median/$k$-means 构造常数近似的 Coreset+，并在低维（bounded doubling dimension）下进一步把近似比改进到 $1+\varepsilon$。
 
-**[Minimax-Optimal Aggregation for Density Ratio Estimation](minimax-optimal_aggregation_for_density_ratio_estimation.md)**
-
-:   针对密度比估计（DRE）对超参数极度敏感的痛点，本文提出一种把多个不同超参训练出来的模型**线性聚合**的算法，通过最小化 Bregman 散度的上界得到解析的聚合权重，理论上**无需预知密度比光滑度**即可达到 minimax-optimal 收敛率，在 DRE 基准与大规模域适应任务上超过交叉验证与模型平均。
-
 **[Minimax Rates for Learning Pairwise Interactions in Attention-Style Models](minimax_rates_for_learning_pairwise_interactions_in_attention-style_models.md)**
 
 :   本文把单层注意力建模为交互粒子系统的逆问题，证明从聚合输出中学习两两交互函数 $g^\star(x,y)=\phi^\star(x^\top A^\star y)$ 的 minimax 率为 $M^{-\frac{2\beta}{2\beta+1}}$，且在低秩条件下该率与嵌入维度 $d$、token 数 $N$、矩阵秩 $r$ 全部无关——从统计意义上解释了注意力机制为何能规避维度灾难。
@@ -634,6 +706,10 @@ item_total: 294
 **[Minimax Sample Complexity of Graph Neural Networks: Lower Bounds and Structural Effects](minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e.md)**
 
 :   本文为 ReLU 消息传递 GNN 建立了两条极小极大（minimax）下界：任意图上误差不快于经典的 $\sqrt{\log d / n}$，而在"强同质 + 弱谱扩张"的谱-同质性条件下，转导式节点预测的误差只能慢到 $d/\log n$——揭示出真实图任务的样本复杂度主要由图拓扑（而非神经架构）决定。
+
+**[Minimax-Optimal Aggregation for Density Ratio Estimation](minimax-optimal_aggregation_for_density_ratio_estimation.md)**
+
+:   针对密度比估计（DRE）对超参数极度敏感的痛点，本文提出一种把多个不同超参训练出来的模型**线性聚合**的算法，通过最小化 Bregman 散度的上界得到解析的聚合权重，理论上**无需预知密度比光滑度**即可达到 minimax-optimal 收敛率，在 DRE 基准与大规模域适应任务上超过交叉验证与模型平均。
 
 **[Mitigating the Curse of Detail: Scaling Arguments for Feature Learning and Sample Complexity](mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample.md)**
 
@@ -651,21 +727,13 @@ item_total: 294
 
 :   MultiPPI 把"用多个不同成本/质量的预测器在固定预算下高效估计某个均值"形式化为一个凸优化问题（单约束下是二阶锥规划 SOCP），自动决定查询哪些模型子集、各查多少次、如何加权，理论上在协方差已知时是 minimax 最优，实验上在三类 LLM 评测任务中始终比现有 PPI 基线误差更低。
 
-**[Navigating the Latent Space Dynamics of Neural Models](navigating_the_latent_space_dynamics_of_neural_models.md)**
-
-:   这篇论文把自动编码器看成作用在潜在流形上的动力系统：反复执行 $f(z)=E(D(z))$ 会诱导一个潜在向量场，其吸引子和轨迹可以解释模型的记忆-泛化状态、无数据探测预训练权重中的先验信息，并用于分布外检测。
-
-**[Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs](near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps.md)**
-
-:   本文给出了**约束平均奖励 MDP（CAMDP）在生成模型下学习 ε-最优策略的首个近 minimax-最优样本复杂度上下界**：松弛可行设定下 $\tilde O\big(SA(B+H)/\varepsilon^2\big)$，严格可行设定下 $\tilde O\big(SA(B+H)/(\varepsilon^2\zeta^2)\big)$，并配以匹配的下界，刻画了长期约束如何影响学习难度。
-
 **[Near Optimal Robust Federated Learning Against Data Poisoning Attack](near_optimal_robust_federated_learning_against_data_poisoning_attack.md)**
 
 :   针对联邦学习中"每个 worker 数据少、worker 数量多"的数据投毒场景，本文先给出攻击损失的极小极大下界，再设计一个"训判别器给 worker 打可信度权重"的两阶段机制，使上界在 $m\to\infty$ 时**渐近匹配下界**，且攻击损失只依赖任务 VC 维 $d$ 而非梯度维度。
 
-**[Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams](nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_.md)**
+**[Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs](near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps.md)**
 
-:   本文给出插入流（insertion-only stream）下图与超图谱稀疏化的近最优空间算法：把图谱稀疏器的空间从前人的 $O(\frac{n}{\varepsilon^2}\log^2 n)$ 比特降到 $O(\frac{n}{\varepsilon^2}\log n\cdot\text{poly}(\log\log n))$，并首次给出在 $m$（超边数）上仅差 poly-iterated-log 因子的流式超图稀疏器，同时顺带解决了在线、滑动窗口与对抗鲁棒三种设定。
+:   本文给出了**约束平均奖励 MDP（CAMDP）在生成模型下学习 ε-最优策略的首个近 minimax-最优样本复杂度上下界**：松弛可行设定下 $\tilde O\big(SA(B+H)/\varepsilon^2\big)$，严格可行设定下 $\tilde O\big(SA(B+H)/(\varepsilon^2\zeta^2)\big)$，并配以匹配的下界，刻画了长期约束如何影响学习难度。
 
 **[Neural Collapse in Multi-Task Learning](neural_collapse_in_multi-task_learning.md)**
 
@@ -682,14 +750,6 @@ item_total: 294
 **[Noise Tolerance of Distributionally Robust Learning](noise_tolerance_of_distributionally_robust_learning.md)**
 
 :   本文揭示主流的 Wasserstein 分布鲁棒学习 (WDRL) 在回归函数非凸、非 Lipschitz 时对全局加性噪声并无鲁棒增益，进而提出与模型结构无关的 Wasserstein Batch Matching (WBM)：在 batch 内对预测分布与响应分布做最优传输匹配，理论上把损失对噪声的线性敏感项压成立方衰减，实验在 PDE 算子学习与电网时序预测上以约 10 倍更低的计算成本超过 MSE 与各类 DRO。
-
-**["Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood](noisier_noise_contrastive_estimation_is_almost_maximum_likelihood.md)**
-
-:   通过给噪声分布人为放大一个倍数 $M$，让 NCE 目标的梯度逐渐收敛到最大似然（MLE）梯度，从而在"目标分布与噪声分布差异巨大"这一经典难题（density-chasm）下也能快速、稳定地估计密度比——而代价几乎为零。
-
-**[Non-Asymptotic Analysis of (Sticky) Track-and-Stop](non-asymptotic_analysis_of_sticky_track-and-stop.md)**
-
-:   本文为纯探索领域两大经典算法 Track-and-Stop（TAS）与 Sticky Track-and-Stop（S-TAS）首次给出了**非渐近（有限置信度）样本复杂度上界**，填补了它们"只在 $\delta\to0$ 时被证明最优、却不知有限 $\delta$ 下表现如何"的理论空白。
 
 **[Nonparametric Contextual Online Bilateral Trade](nonparametric_contextual_online_bilateral_trade.md)**
 
@@ -739,10 +799,6 @@ item_total: 294
 
 :   本文在任意维度的张量数据假设下，给出 NTK 与 CNTK 两个**与数据分布无关**的谱差异定理（NTK 特征值均值更大、谱更集中），据此定义衡量数据"是否适合卷积"的指标"卷积适配度"，并由此推断点云比图像更依赖卷积结构，最终用 CNTK-NTK 混合核（PointNTK）在小样本点云识别上显著超过 NTK 基线。
 
-**[On the Wasserstein Geodesic Principal Component Analysis of probability measures](on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures.md)**
-
-:   本文把概率测度集合上的主成分分析从切空间近似推进到真正的 Wasserstein 测地线优化：对高斯测度用 Bures-Wasserstein 几何提升到可逆矩阵空间，对一般绝对连续测度用 Otto 参数化和神经网络学习主测地线，并展示它比 Tangent PCA 更能刻画弯曲空间中的分布变化模式。
-
 **[On Universality of Deep Equivariant Networks](on_universality_of_deep_equivariant_networks.md)**
 
 :   这篇论文为深度不变 / 等变网络建立了"在分离约束下的万能逼近"定理，指出深度和读出层（readout）是达成万能性的决定性机制，并为等变情形引入了比标准分离更细的"逐分量分离"（entry-wise separability）判据，统一并推广了此前局限于浅层或特定架构的结论。
@@ -751,21 +807,17 @@ item_total: 294
 
 :   本文把"只在真实标签落进预测集时才能看到标签"的在线 conformal prediction 问题，重构成一个对抗多臂老虎机问题（每个阈值候选当作一只臂），通过设计专属损失函数把 regret 与 miscoverage 率显式挂钩，并改造 EXP3.P 得到 OCP-Unlock+ 算法，在不依赖 i.i.d. 假设的对抗数据流下首次给出长程覆盖保证。
 
-**[Online Decision-Focused Learning](online_decision-focused_learning.md)**
-
-:   本文首次把决策聚焦学习（decision-focused learning, DFL）从 i.i.d. 批量设定推广到目标函数随时间变化的在线设定，通过"正则化内层问题换可微性 + 近似 oracle 与扰动换可处理非凸"两招，提出 DF-FTPL 和 DF-OGD 两个算法，分别给出可证明的静态与动态 regret 上界。
-
 **[Online Decision Making with Generative Action Sets](online_decision_making_with_generative_action_sets.md)**
 
 :   本文研究一类动作集合可以"花钱生成、永久复用"的在线决策问题，提出用 LCB 选已有动作、UCB 决定是否生成新动作的"双重乐观"算法，并证明它达到 $O(T^{\frac{d}{d+2}}d^{\frac{d}{d+2}} + d\sqrt{T\log T})$ 的最优遗憾，是首个针对动作空间动态扩张场景的次线性遗憾界。
 
+**[Online Decision-Focused Learning](online_decision-focused_learning.md)**
+
+:   本文首次把决策聚焦学习（decision-focused learning, DFL）从 i.i.d. 批量设定推广到目标函数随时间变化的在线设定，通过"正则化内层问题换可微性 + 近似 oracle 与扰动换可处理非凸"两招，提出 DF-FTPL 和 DF-OGD 两个算法，分别给出可证明的静态与动态 regret 上界。
+
 **[Online Inventory Optimization in Non-Stationary Environment](online_inventory_optimization_in_non-stationary_environment.md)**
 
 :   本文为非平稳需求下的在线库存优化（OIO）提出了一个"两阶段投影 + 倍增技巧"的算法，把携带库存约束转化为与售罄周期成比例的切换代价，从而把 OIO 归约到平滑在线凸优化（SOCO），首次给出近最优的动态遗憾界 $\tilde{O}(\sqrt{L_{\max}T(1+P_T)})$，并配上匹配下界 $\Omega(\sqrt{L_{\max}T})$。
-
-**[Online Learning and Equilibrium Computation with Ranking Feedback](online_learning_and_equilibrium_computation_with_ranking_feedback.md)**
-
-:   本文把经典的"数值效用反馈"在线学习推广到只能看到**动作排名**的场景，先证明在对抗环境下纯排名反馈何时根本不可能做到 sublinear regret，再构造一套"从排名估计效用 + 黑盒喂进任意无悔算法"的模算法，在效用变化受限的假设下拿到 sublinear regret，并进一步保证多玩家重复博弈收敛到近似粗相关均衡（CCE），最后用一个在线 LLM 路由实验验证。
 
 **[Online Rounding and Learning Augmented Algorithms for Facility Location](online_rounding_and_learning_augmented_algorithms_for_facility_location.md)**
 
@@ -778,10 +830,6 @@ item_total: 294
 **[Oracle-Efficient Hybrid Online Learning with Constrained Adversaries](oracle-efficient_hybrid_learning_with_constrained_adversaries.md)**
 
 :   本文研究"特征 i.i.d.、标签对抗"的混合在线学习问题，通过给对抗者加上"标签函数必须取自固定函数类 $R$"的结构性约束，设计出一个只需调用线性优化 oracle 就能运行、且 regret 随复合类 $\ell\circ(H\times R)$ 的 Rademacher 复杂度缩放的算法，首次在该设定下同时逼近统计最优与计算高效。
-
-**[Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks](overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim.md)**
-
-:   把经典相位恢复推广成"宽度任意的两层平方激活师生网络"，用场论方法解析算出**初始化时损失 Hessian 的谱**，发现谱里出现离群本征值（携带教师信号信息）的 BBP 转变阈值会随过参数化而降低——学生越宽，越少的数据就能让信号在随机初始点的曲率里浮现，极限情况下甚至触到信息论上的弱恢复下界 $p^*/2$。
 
 **[PAC-Bayes Bounds for Cumulative Loss in Continual Learning](pac-bayes_bounds_for_cumulative_loss_in_continual_learning.md)**
 
@@ -847,10 +895,6 @@ item_total: 294
 
 :   本文从信息几何与能量模型出发，把数据嵌入到一个对偶平坦的统计流形上，用「前向投影编码 + 后向投影解码」模仿自编码器，提出一种**免训练、可控、跨模态**的数据增强方法 PNL，在多个下游分类任务上取得与生成式/经典增强相当甚至更优的精度，同时显著降低方差。
 
-**[Quantitative Bounds for Length Generalization in Transformers](quantitative_bounds_for_length_generalization_in_transformers.md)**
-
-:   本文给出 transformer "长度泛化"（在短序列上训练、在任意长序列上仍保持性能）所需**最小训练序列长度的首个定量上界**，核心论证是：只要 transformer 在长序列上的内部行为能被某个长度受限的短序列"模拟"出来，长度泛化就会发生，而这个"短序列上界 $N$"随参数范数、位置周期 $\Delta$、局部性 $\tau$、词表大小 $|\Sigma|$ 和逆误差 $\varepsilon^{-1}$ 多项式（或指数）增长。
-
 **[Quantum Machine Learning Advantages Beyond Hardness of Evaluation](quantum_machine_learning_advantages_beyond_hardness_of_evaluation.md)**
 
 :   本文首次证明：对于由量子函数（BQP-complete）标注的数据，即便不要求模型去"评估"新样本、只要求"识别"出标注函数本身，经典算法也做不到——除非 $\mathsf{BQP}$ 落在多项式层级的低层（一个被普遍认为不成立的塌缩），从而把量子机器学习的优势从"评估难"推进到"学习过程本身难"。
@@ -863,14 +907,6 @@ item_total: 294
 
 :   这篇论文提出"上下文排队赌博机"框架——在线学习未知服务率的同时给带异质上下文特征的任务做调度，并通过"策略切换队列 + 耦合"把队列长度遗憾分解开来，证明随机上下文下算法 CQB-ε 达到 $\tilde{O}(T^{-1/4})$ 的衰减遗憾、对抗上下文下 CQB-Opt 达到 $O(\log^2 T)$ 的多项式对数遗憾。
 
-**[Quotient-Space Diffusion Models](quotient-space_diffusion_models.md)**
-
-:   本文提出"商空间扩散模型"——把传统等变扩散过程投影到去掉对称冗余的商空间、再水平提升回原空间，使模型在等价类内部的输出可以任意（降低学习难度），同时用一个曲率补偿项保证采样仍恢复正确的对称目标分布；在分子构象和蛋白骨架生成上一致超过等变扩散与基于对齐的简化方法。
-
-**[Random-Projection Ensemble Dimension Reduction](random-projection_ensemble_dimension_reduction.md)**
-
-:   本文提出 RPEDR——一种基于随机投影集成的高维回归降维框架：把大量低维随机投影分成若干互不相交的组，每组按经验回归误差留下最好的一个投影，再用 SVD 聚合这些被选中的投影并由奇异值指导维度选择，理论上估计误差随组数 $L$ 以不慢于 $L^{-1/2}$ 的速率下降，实验上在 18 个仿真设置里 15 个夺冠。
-
 **[Random Label Prediction Heads for Studying Memorization in Deep Neural Networks](random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks.md)**
 
 :   给网络在原任务头旁边并联一个"随机标签预测头"（RLP-head），用它预测每个样本被随机分配的标签，再把这个头的随机标签准确率当作 Rademacher 复杂度的经验代理来度量记忆化，并据此设计一个抑制记忆化的正则项——结果发现"减少记忆化"在采样充分的数据集上提升泛化、在欠采样数据集上反而损害泛化，直接挑战了"过拟合等于记忆化"的传统假设。
@@ -878,6 +914,10 @@ item_total: 294
 **[Random Spiking Neural Networks are Stable and Spectrally Simple](random_spiking_neural_networks_are_stable_and_spectrally_simple.md)**
 
 :   本文把离散时间 LIF 脉冲神经网络（SNN）分类器看成布尔函数的组合，用布尔函数分析证明了随机初始化的宽 SNN「平均意义下是稳定的」——输入扰动到 $O(\sqrt{n})$ 个坐标时输出大概率不变，并由此提出「谱简单性」概念，证明随机 SNN 偏向傅里叶谱集中在低频的简单函数，实验进一步表明训练会让稳定性更强。
+
+**[Random-Projection Ensemble Dimension Reduction](random-projection_ensemble_dimension_reduction.md)**
+
+:   本文提出 RPEDR——一种基于随机投影集成的高维回归降维框架：把大量低维随机投影分成若干互不相交的组，每组按经验回归误差留下最好的一个投影，再用 SVD 聚合这些被选中的投影并由奇异值指导维度选择，理论上估计误差随组数 $L$ 以不慢于 $L^{-1/2}$ 的速率下降，实验上在 18 个仿真设置里 15 个夺冠。
 
 **[Reducing Symmetry Increase in Equivariant Neural Networks](reducing_symmetry_increase_in_equivariant_neural_networks.md)**
 
@@ -947,17 +987,13 @@ item_total: 294
 
 :   本文在再生核希尔伯特空间（RKHS）这一统一函数空间里，把策略评估（核化 TD critic）与策略改进（KL 正则的近端/自然梯度更新）解耦分析，给出依赖 RKHS 熵的非渐近、实例自适应的收敛界，并推导出保证 $O(k^{-1/2})$ 收敛所需的每轮采样规则，在 CartPole、Acrobot、HalfCheetah 上验证了理论预测的步长调度。
 
-**[Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees](scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w.md)**
-
-:   提出 Random Wavelet Features (RWF)，通过从小波族中随机采样构建可扩展的非平稳核近似，保留随机特征的线性时间复杂度，同时具有正定性、无偏性和一致收敛保证。
-
-**[Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime](scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi.md)**
-
-:   这篇论文把两层神经网络（对角网络、二次网络）在带权重衰减训练下的经验风险最小化问题，**精确映射**到 LASSO 和低秩矩阵压缩感知，从而首次在"真正发生特征学习"的设定下解析地刻画出超额风险的完整相图（8 个相、含良性/有害过拟合与插值峰），并进一步把每个标度律相位与训练后权重谱（bulk / spike / 重尾）一一对应，从第一性原理解释了"重尾权重谱 ↔ 更好泛化"这一经验观察。
-
 **[Score-Based Density Estimation from Pairwise Comparisons](score-based_density_estimation_from_pairwise_comparisons.md)**
 
 :   本文证明了"目标信念密度的分数"与"可观测的胜者边缘密度的分数"之间存在一个**逐点共线**的精确关系——二者被一个位置相关的「回火场」$\tau(x)$ 连接，从而把"只能拿到成对比较 $x \succ x'$"这种几乎无法直接学密度的难题，转化为"用分数模型学胜者密度 + 估一个回火场再反回火"的可解流程，仅用数百到数千次成对比较就能学到复杂的多峰信念密度。
+
+**[SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation](an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc.md)**
+
+:   本文提出 SEINT —— 一个对平移+旋转（特殊欧氏群 SE(p)）严格不变、且被证明是真正度量（满足三角不等式）的分布距离：它先用免训练的「极传输差异（PTD）」把高维分布编码成一维标量特征，再用「距离卷积（DcPTD）」补回内在几何信息，最后在一维上算 Wasserstein 距离，把复杂度从 GW 的 $O(n^3)\sim O(n^4)$ 压到 $O(n\log n)\sim O(n^2)$，并在点云分类（100% 准确率）和 3D 分子生成（SOTA 稳定性）上验证有效。
 
 **[Semi-Parametric Contextual Pricing with General Smoothness](semi-parametric_contextual_pricing_with_general_smoothness.md)**
 
@@ -986,10 +1022,6 @@ item_total: 294
 **[Softmax is not Enough (for Adaptive Conformal Classification)](softmax_is_not_enough_for_adaptive_conformal_classification.md)**
 
 :   本文指出自适应保形分类若只依赖 softmax 概率会继承深度分类器的过度自信问题，并提出用 logit 空间的 Helmholtz free energy 对非一致性分数做样本级重加权，在保持保形预测覆盖保证的同时，让预测集合对简单、困难和 OOD 输入更有区分度。
-
-**[Softmax Transformers are Turing-Complete](softmax_transformers_are_turing-complete.md)**
-
-:   本文首次证明带思维链（CoT）的 **softmax** 注意力 Transformer 是图灵完备的，且这种构造还自带长度泛化保证——关键技巧不是去硬模拟图灵机的读写头，而是用 softmax 自带的"计数"能力（经由 C-RASP）去模拟 Minsky 计数机，并辅以一个与任务无关的相对位置编码（RPE）把任意输入编码成数字。
 
 **[Some Neural Networks Inherently Preserve Subspace Clustering Structure](some_neural_networks_inherently_preserve_subspace_clustering_structure.md)**
 
@@ -1051,17 +1083,9 @@ item_total: 294
 
 :   针对「少数几个样本就能颠覆模型结论」这一现象，本文为线性最小二乘推导出子集影响力的精确闭式公式，并用极值理论刻画「最大影响力」的渐近分布（定长子集为重尾 Fréchet、增长子集为轻尾 Gumbel），从而把过去靠经验拍脑袋的「这点影响力是不是太离谱」变成一个有 p 值的严格假设检验。
 
-**[The Coverage Principle: How Pre-Training Enables Post-Training](the_coverage_principle_how_pre-training_enables_post-training.md)**
-
-:   这篇论文从理论上回答了"预训练到底给后训练（RL / 测试时扩展）留下了什么"——答案不是交叉熵，而是一个叫 **coverage profile（覆盖度剖面）** 的量；作者证明 next-token prediction 会**隐式地**优化覆盖度，而且覆盖度比交叉熵泛化得更快、不受序列长度拖累，从而解释了"为什么交叉熵更低的模型反而 Best-of-N 更差"这一反常现象。
-
 **[The Effect of Attention Head Count on Transformer Approximation](the_effect_of_attention_head_count_on_transformer_approximation.md)**
 
 :   这篇论文从近似理论角度证明了 Transformer 的注意力头数不是单纯的工程超参：当头数 $h$ 达到任务内在维度 $D$ 时可以高效近似广义检索函数，而当 $h<D$ 时参数量必须随序列长度 $T$ 呈指数式恶化，并用合成检索、MS MARCO 与 CIFAR-10 实验观察到相近的相变现象。
-
-**[The Expressive Limits of Diagonal SSMs for State-Tracking](the_expressive_limits_of_diagonal_ssms_for_state-tracking.md)**
-
-:   建立了输入依赖复数对角（DCD）SSM 在群状态追踪任务上的完整表达能力刻画：单层不能追踪任何非阿贝尔群，$k$ 层能追踪群 $G$ 当且仅当 $G$ 存在长度为 $k$ 的子正规链且因子均为阿贝尔群——精确定义了深度对表达能力的严格提升，同时实验揭示表达能力与可学习性之间的显著 gap。
 
 **[The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?](the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you.md)**
 
@@ -1070,10 +1094,6 @@ item_total: 294
 **[The Logical Expressiveness of Topological Neural Networks](the_logical_expressiveness_of_topological_neural_networks.md)**
 
 :   本文为拓扑神经网络（TNN）建立了第一套「算法–逻辑–博弈」三方刻画：提出组合复形上的高阶 WL 检验 $k$-CCWL、带成对计数量词的拓扑计数逻辑 $\text{TC}_k$、以及拓扑 $(k{+}2)$-鹅卵石博弈，并严格证明三者等价——$k\text{-CCWL} \equiv \text{TC}_{k+2} \equiv$ 拓扑 $(k{+}2)$-鹅卵石博弈，从而精确界定了 TNN 能表示哪些二元分类器。
-
-**[The Price of Robustness: Stable Classifiers Need Overparameterization](the_price_of_robustness_stable_classifiers_need_overparameterization.md)**
-
-:   建立了不连续分类器的稳定性-泛化界，证明了分类任务中的"鲁棒性代价定律"：任何参数量 $p \approx n$ 的插值分类器必然不稳定，实现高稳定性需要 $p \approx nd$ 量级的过参数化。
 
 **[The Serial Scaling Hypothesis](the_serial_scaling_hypothesis.md)**
 
@@ -1102,10 +1122,6 @@ item_total: 294
 **[To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking](to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking.md)**
 
 :   本文提出用一个"双样本分类器检验"指标 $m(p_X)$ 来量化数据集的**分布对称性破缺**（即 $x$ 和它的变换 $gx$ 出现概率不相等的程度），并配上一个任务相关性指标 $t(p_{X,Y})$ 和一套岭回归理论，系统回答了"到底什么时候该用数据增强/等变方法、什么时候反而有害"，发现 QM9、ModelNet40 等常用点云基准其实高度"摆正过"，增强的收益强烈依赖数据集。
-
-**[To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models](to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod.md)**
-
-:   本文先从理论上证明：固定内存的状态空间模型（SSM）无论生成多长的思维链都无法解决"真正的长文生成任务"，但只要让它**交互式地调用外部记忆工具**，就能把任意可计算的长文任务做到**无限长度泛化**——在 5 位数加法上训练、却能正确做 1000 位数加法。
 
 **[Tokenisation over Bounded Alphabets is Hard](tokenisation_over_bounded_alphabets_is_hard.md)**
 
@@ -1151,10 +1167,6 @@ item_total: 294
 
 :   在 mean-field/µP 参数化下用梯度流训练无限宽 MLP，作者用动力学平均场理论 (DMFT) 推出一套迁移学习理论，把"预训练到底有没有用"量化为源/目标任务对齐度 $\alpha_s$、两任务数据量 $\nu_1,\nu_2$ 与特征学习强度 $\gamma_1,\gamma_2$ 的闭式函数，并给出何时正迁移、何时负迁移的相图。
 
-**[Transformers Are Inherently Succinct](transformers_are_inherently_succinct.md)**
-
-:   这篇论文换了一把尺子看 Transformer 的能力：不问"它能识别哪些语言"，而问"它描述一个语言要多省"——结果证明固定精度 Transformer（UHAT）极其"简洁"，描述某些语言可以比 LTL 和 RNN 指数级地省、比有限自动机双指数级地省，代价是它的空性/等价性验证问题是 EXPSPACE-完全（最坏情况下不可能高效求解）。
-
 **[Transformers as Measure-Theoretic Associative Memory: A Statistical Perspective and Minimax Optimality](transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a.md)**
 
 :   本文把 Transformer 的"联想记忆"重新建模在概率测度层面——上下文是一族 token 分布的混合，注意力是作用在测度上的积分算子——并证明一个浅层（深度 2）"测度论 Transformer + MLP"经过经验风险最小化（ERM）能学到"召回相关分量分布、再从中预测标量"这一映射，泛化误差以亚多项式速率 $\exp(-\Theta((\log n)^{\alpha/(\alpha+1)}))$ 收敛，且给出指数项完全匹配的极小极大下界，说明这个收敛阶是最优的。
@@ -1183,17 +1195,17 @@ item_total: 294
 
 :   这篇论文把 Tversky 的“共同特征 + 区分特征”心理学相似性理论改写成可用梯度下降训练的神经网络层，用 Tversky Projection 替代线性投影后，在 GPT-2 语言建模和 ResNet-50 图像分类中同时展示了更强的表达能力、一定的参数效率和更好的可解释性。
 
-**[Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies](two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse.md)**
+**[Two (narrow) heads are better than (an arbitrarily wide) one](two_narrow_heads_are_better_than_an_arbitrarily_wide_one.md)**
 
-:   本文用特征学习（feature learning）的工具，对一个两层卷积自编码器在「只见过正常数据」时为什么能检出未见过的异常，给出了第一份可证明的理论解释：训练中卷积核会被正常特征的「锥集」吸收并对齐到这些特征方向，从而对替换进异常补丁的信号几乎没有响应，导致异常的重建误差显著高于正常数据。
+:   本文用 Endpoint Selection Problem 证明：在一层 attention-only Transformer 中，任意宽、任意精度的单头注意力都无法解决带环有向图上的端点选择，而两个窄头已经能在所有有向图上零误差求解，从而给出一个清晰的多头注意力表达能力分离结果。
 
 **[Two Failure Modes of Deep Transformers and How to Avoid Them: A Unified Theory of Signal Propagation at Initialisation](two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of.md)**
 
 :   本文借助统计物理里的随机能量模型（REM），给出深层 Transformer 在初始化时信号传播的渐近精确理论，把"秩坍缩"与"熵坍缩"两种失效统一为由 query/key 初始化方差 $\beta$ 控制的同一个相变，并据此导出一套算法来画"可训练性图"，直接告诉实践者残差强度和初始权重该怎么取才能让深层模型训得动。
 
-**[Two (narrow) heads are better than (an arbitrarily wide) one](two_narrow_heads_are_better_than_an_arbitrarily_wide_one.md)**
+**[Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies](two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse.md)**
 
-:   本文用 Endpoint Selection Problem 证明：在一层 attention-only Transformer 中，任意宽、任意精度的单头注意力都无法解决带环有向图上的端点选择，而两个窄头已经能在所有有向图上零误差求解，从而给出一个清晰的多头注意力表达能力分离结果。
+:   本文用特征学习（feature learning）的工具，对一个两层卷积自编码器在「只见过正常数据」时为什么能检出未见过的异常，给出了第一份可证明的理论解释：训练中卷积核会被正常特征的「锥集」吸收并对齐到这些特征方向，从而对替换进异常补丁的信号几乎没有响应，导致异常的重建误差显著高于正常数据。
 
 **[Understanding and Relaxing the Limitations of Transformers for Linear Algebra](understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra.md)**
 
@@ -1206,10 +1218,6 @@ item_total: 294
 **[Understanding the Dynamics of Forgetting and Generalization in Continual Learning via the Neural Tangent Kernel](understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin.md)**
 
 :   本文在 NTK 范式下首次刻画了持续学习"训练过程中"（而非收敛后）遗忘与泛化误差的动态上下界，证明**降低损失关于预测的 Lipschitz 常数**和**把跨任务核压到零**这两件事同时缓解遗忘、改善泛化，并据此设计出 OGD+ 与 OPGD 两个算法，在 Permuted/Rotated MNIST 与 Split CIFAR-100 上验证了理论。
-
-**[理解快速超参迁移的机制](understanding_the_mechanisms_of_fast_hyperparameter_transfer.md)**
-
-:   本文为「µP 下超参（尤其学习率）能从小模型快速迁移到大模型」这一经验现象建立了一套概念框架：先用收敛速率把「弱迁移 / 快迁移 / 有用迁移」严格区分开，再提出一种沿 EMA 轨迹做线性化的 top-k 损失分解，把最终损失拆成「决定最优超参、随宽度快速稳定的 top-k 分量」和「随宽度持续降低损失、却几乎不影响超参选择的残差分量」，并在合成例子与 LLM 预训练中验证了这一机制。
 
 **[UniCon: Unified Framework for Efficient Contrastive Alignment via Kernels](unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels.md)**
 
@@ -1239,26 +1247,18 @@ item_total: 294
 
 :   本文提出“弱导数相关”是梯度学习系统出现参数空间线性化的根本判据：只要初始化处一阶导数与高阶导数的相关随宽度衰减，训练动力学就会靠近 NTK 线性模型，并且这种偏离可在 SGD 训练过程中得到宽度相关的上界。
 
-**[When Bias Meets Trainability: Connecting Theories of Initialization](when_bias_meets_trainability_connecting_theories_of_initialization.md)**
-
-:   本文证明了刻画随机初始化宽网络的两套独立理论——分析梯度稳定性/可训练性的**平均场理论(Mean-Field, MF)**和分析初始预测偏好的**初始猜测偏见理论(Initial Guessing Bias, IGB)**——其核心量之间存在严格的数学等价，并由此推出一个反直觉结论：使网络最易训练的"混沌边缘"初始化恰恰是**最偏见（而非中立）**的状态，这种偏见会在训练初期被快速吸收。
-
 **[When Shift Happens - Confounding is to Blame](when_shift_happens_-_confounding_is_to_blame.md)**
 
 :   这篇论文从因果与信息论的视角给出理论解释：在「隐藏混杂偏移」下，单纯学习不变表征不够，反而需要学习**环境特定**的关系，这正是为什么朴素的 ERM/XGBoost 常能打平甚至超过专门的 OOD 泛化方法、以及为什么把非因果但有信息量的协变量也加进来能提升泛化——并用 8 个真实表格数据集与合成数据加以验证。
 
-**[Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts](why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts.md)**
+**[Why We Need New Benchmarks for Local Intrinsic Dimension Estimation](why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation.md)**
 
-:   本文把"学习何时把样本甩给专家"的 Learning-to-Defer（L2D）框架从"只能问一个专家"推广到"同时问 k 个最划算的实体"，给出一个**与 k 无关、训练一次即可任意切换 k** 的代理损失，并首次证明它在单阶段/两阶段两种范式下都满足 Bayes / H-一致性；进一步提出按样本难度自适应选专家数的 Top-k(x)，在精度–成本权衡上稳压只问一个专家的旧方法。
+:   这篇论文指出：现在所有神经网络 LID 估计器都在"过于简单的合成数据 + 真实但 LID 未知的数据"两类老 benchmark 上自评，掩盖了真实性能；作者提出一套有原则的 benchmark 构造工具箱（把同一个流形映射到多种域表示、设计针对流形关键性质的更难变体、用已知 LID 变化量的可控变换做压力测试），并系统证明：在简单流形上的高精度"根本不迁移"，几乎所有 SOTA 方法在针对性压力测试下都暴露出清晰的失败模式。
 
 **[为什么高秩神经网络也能泛化？：基于 RKHS 的代数框架](why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss.md)**
 
 :   本文用 Koopman 算子、群表示和再生核希尔伯特空间（RKHS）把深层网络写成"算子乘积"的代数形式，推导出一个新的 Rademacher 复杂度界——其分母里出现权重矩阵的行列式 $\det(W_l^*W_l)^{1/4}$，从而在理论上解释了"高秩、大奇异值的权重矩阵反而泛化得好"这一经验现象，并且首次把这套 Koopman 理论扩展到 tanh、sigmoid、Leaky ReLU 等非光滑激活和有界数据空间上。
 
-**[Why Less is More (Sometimes): A Theory of Data Curation](why_less_is_more_sometimes_a_theory_of_data_curation.md)**
+**[理解快速超参迁移的机制](understanding_the_mechanisms_of_fast_hyperparameter_transfer.md)**
 
-:   本文用高维二分类 + 随机矩阵理论，给"保留难样本 / 保留易样本 / 全量训练"这几种数据筛选策略推出了**精确的测试误差缩放曲线**，并证明"less is more"（小而精的数据更好）只在「数据充足 + 生成器足够强」这一个象限里成立，从理论上统一解释了 LIMO / s1 等方法为何有效、又为何在最难题上反而"more is more"。
-
-**[Why We Need New Benchmarks for Local Intrinsic Dimension Estimation](why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation.md)**
-
-:   这篇论文指出：现在所有神经网络 LID 估计器都在"过于简单的合成数据 + 真实但 LID 未知的数据"两类老 benchmark 上自评，掩盖了真实性能；作者提出一套有原则的 benchmark 构造工具箱（把同一个流形映射到多种域表示、设计针对流形关键性质的更难变体、用已知 LID 变化量的可控变换做压力测试），并系统证明：在简单流形上的高精度"根本不迁移"，几乎所有 SOTA 方法在针对性压力测试下都暴露出清晰的失败模式。
+:   本文为「µP 下超参（尤其学习率）能从小模型快速迁移到大模型」这一经验现象建立了一套概念框架：先用收敛速率把「弱迁移 / 快迁移 / 有用迁移」严格区分开，再提出一种沿 EMA 轨迹做线性化的 top-k 损失分解，把最终损失拆成「决定最优超参、随宽度快速稳定的 top-k 分量」和「随宽度持续降低损失、却几乎不影响超参选择的残差分量」，并在合成例子与 LLM 预训练中验证了这一机制。

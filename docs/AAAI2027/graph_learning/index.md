@@ -1,8 +1,8 @@
 ---
 title: >-
-  AAAI2027 图学习论文汇总 · 6篇论文解读
+  AAAI2027 图学习论文汇总 · 7篇论文解读
 description: >-
-  6篇AAAI2027的图学习方向论文解读，涵盖对齐/RLHF、对抗鲁棒、持续学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  7篇AAAI2027的图学习方向论文解读，涵盖对齐/RLHF、对抗鲁棒、持续学习、异常检测、少样本学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "AAAI2027"
   - "图学习"
@@ -11,6 +11,8 @@ tags:
   - "对齐/RLHF"
   - "对抗鲁棒"
   - "持续学习"
+  - "异常检测"
+  - "少样本学习"
 item_list:
   - u: "circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/"
     t: "CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt"
@@ -24,15 +26,17 @@ item_list:
     t: "Information Principle Guided Structure Refinement for Robust Signed Graph Learning"
   - u: "maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/"
     t: "MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning"
-item_total: 6
+  - u: "rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/"
+    t: "RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs"
+item_total: 7
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🕸️ 图学习
 
-**🤖 AAAI2027** · **6** 篇论文解读
+**🤖 AAAI2027** · **7** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [🔬 ICLR2026 (118)](../../ICLR2026/graph_learning/index.md) · [💬 ACL2026 (24)](../../ACL2026/graph_learning/index.md) · [🧪 ICML2026 (35)](../../ICML2026/graph_learning/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/graph_learning/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/graph_learning/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (8)](../../ICLR2027/graph_learning/index.md) · [🧠 NeurIPS2026 (4)](../../NeurIPS2026/graph_learning/index.md) · [💬 EMNLP2026 (2)](../../EMNLP2026/graph_learning/index.md) · [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [🔬 ICLR2026 (119)](../../ICLR2026/graph_learning/index.md) · [💬 ACL2026 (24)](../../ACL2026/graph_learning/index.md)
 
 **[CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt](circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l.md)**
 
@@ -57,3 +61,7 @@ item_total: 6
 **[MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu.md)**
 
 :   MAEM 用冻结的会话专家和掩码重建路由做类增量节点分类，达到专家数上限时借助拓扑感知的伪嵌入合并专家；有合并的版本在四个数据集中的三个取得第二高的最终 Micro。
+
+**[RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs](rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a.md)**
+
+:   RAIL-GAD 将多关系图中的跨关系冲突和节点与邻域的不一致转化为两路异常分数，无需在目标图上更新模型参数，在四图留一域评测中取得最高的平均 AUROC 和 AUPRC。

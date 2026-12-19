@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 LLM评测论文汇总 · 131篇论文解读
+  ICLR2026 LLM评测论文汇总 · 132篇论文解读
 description: >-
-  131篇ICLR2026的 LLM 评测方向论文解读，涵盖 LLM、推理、Agent、问答、扩散模型、多模态等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  132篇ICLR2026的 LLM 评测方向论文解读，涵盖 LLM、推理、Agent、问答、对话系统、扩散模型等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "LLM 评测"
@@ -12,88 +12,204 @@ tags:
   - "推理"
   - "Agent"
   - "问答"
+  - "对话系统"
   - "扩散模型"
-  - "多模态"
 item_list:
-  - u: "acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/"
-    t: "ACADREASON: Exploring the Limits of Reasoning Models with Academic Research Problems"
-  - u: "adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/"
-    t: "AdaBlock-dLLM: Semantic-Aware Diffusion LLM Inference via Adaptive Block Size"
-  - u: "addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/"
-    t: "Addressing Pitfalls in the Evaluation of Uncertainty Estimation Methods for Natural Language Generation"
-  - u: "agentic_reinforced_policy_optimization/"
-    t: "Agentic Reinforced Policy Optimization"
-  - u: "airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/"
-    t: "AirQA: A Comprehensive QA Dataset for AI Research with Instance-Level Evaluation"
-  - u: "alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/"
-    t: "AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining"
-  - u: "an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/"
-    t: "An Open-Ended Benchmark and Formal Framework for Adjuvant Research with MLLM"
-  - u: "anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/"
-    t: "AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning"
-  - u: "are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/"
-    t: "Are LLMs Really Not Knowledgeable? Mining the Submerged Knowledge in LLMs' Memory"
-  - u: "aside_architectural_separation_of_instructions_and_data_in_language_models/"
-    t: "ASIDE: Architectural Separation of Instructions and Data in Language Models"
+  - u: "llms_get_lost_in_multi-turn_conversation/"
+    t: "LLMs Get Lost In Multi-Turn Conversation"
   - u: "astabench_benchmarking_ai_agents/"
     t: "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite"
-  - u: "autocode_llms_as_problem_setters_for_competitive_programming/"
-    t: "AutoCode: LLMs as Problem Setters for Competitive Programming"
-  - u: "autocodebench_large_language_models_are_automatic_code_benchmark_generators/"
-    t: "AutoCodeBench: Large Language Models are Automatic Code Benchmark Generators"
-  - u: "autolibra_agent_metric_induction_from_open-ended_human_feedback/"
-    t: "AutoLibra: Agent Metric Induction from Open-Ended Human Feedback"
-  - u: "autometrics_approximate_human_judgments_with_automatically_generated_evaluators/"
-    t: "AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators"
-  - u: "benchmarking_overton_pluralism_in_llms/"
-    t: "Benchmarking Overton Pluralism in LLMs"
-  - u: "beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/"
-    t: "Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs"
-  - u: "biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/"
-    t: "BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation"
+  - u: "how_reliable_is_language_model_micro-benchmarking/"
+    t: "How Reliable is Language Model Micro-Benchmarking?"
   - u: "bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/"
     t: "BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions"
-  - u: "can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/"
-    t: "Can LLMs Refuse Questions They Do Not Know? Measuring Knowledge-Aware Refusal in Factual Tasks"
-  - u: "can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/"
-    t: "Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective"
+  - u: "cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/"
+    t: "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale"
+  - u: "frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/"
+    t: "FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization"
+  - u: "train-before-test_harmonizes_language_model_rankings/"
+    t: "Train-before-Test Harmonizes Language Model Rankings"
+  - u: "preference_leakage_a_contamination_problem_in_llm-as-a-judge/"
+    t: "Preference Leakage: A Contamination Problem in LLM-as-a-judge"
+  - u: "adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/"
+    t: "AdaBlock-dLLM: Semantic-Aware Diffusion LLM Inference via Adaptive Block Size"
+  - u: "aside_architectural_separation_of_instructions_and_data_in_language_models/"
+    t: "ASIDE: Architectural Separation of Instructions and Data in Language Models"
+  - u: "biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/"
+    t: "BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation"
+  - u: "vcache_verified_semantic_prompt_caching/"
+    t: "vCache: Verified Semantic Prompt Caching"
+  - u: "benchmarking_overton_pluralism_in_llms/"
+    t: "Benchmarking Overton Pluralism in LLMs"
+  - u: "log_probability_tracking_of_llm_apis/"
+    t: "Log Probability Tracking of LLM APIs"
   - u: "can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/"
     t: "Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation and Beyond"
-  - u: "catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/"
-    t: "CatalystBench: A Comprehensive Multi-Task Benchmark for Advancing Language Models in Catalysis Science"
-  - u: "characterizing_deep_research_a_benchmark_and_formal_definition/"
-    t: "Characterizing Deep Research: A Benchmark and Formal Definition"
-  - u: "chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/"
-    t: "ChemEval: A Multi-level and Fine-grained Chemical Capability Evaluation for Large Language Models"
-  - u: "choices_speak_louder_than_questions/"
-    t: "Choices Speak Louder than Questions"
-  - u: "clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/"
-    t: "CLASH: Evaluating Language Models on Judging High-Stakes Dilemmas from Multiple Perspectives"
-  - u: "cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/"
-    t: "CMPhysBench: A Benchmark for Evaluating Large Language Models in Condensed Matter Physics"
-  - u: "cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/"
-    t: "CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers"
-  - u: "cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/"
-    t: "CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density"
-item_total: 131
+  - u: "in-context_learning_of_temporal_point_processes_with_foundation_inference_models/"
+    t: "In-Context Learning of Temporal Point Processes with Foundation Inference Models"
+  - u: "doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/"
+    t: "Doubly-Robust LLM-as-a-Judge: Externally Valid Estimation with Imperfect Personas"
+  - u: "truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/"
+    t: "Truthfulness Despite Weak Supervision: Evaluating and Training LLMs Using Peer Prediction"
+  - u: "same_content_different_representations_a_controlled_study_for_t/"
+    t: "Same Content, Different Representations: A Controlled Study for Table QA"
+  - u: "when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/"
+    t: "When LLMs Get Significantly Worse: A Statistical Approach to Detect Model Degradations"
+  - u: "can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/"
+    t: "Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective"
+  - u: "dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/"
+    t: "DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science"
+  - u: "in-context_learning_for_pure_exploration/"
+    t: "In-Context Learning for Pure Exploration"
+  - u: "guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/"
+    t: "GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time"
+  - u: "talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/"
+    t: "Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis"
+  - u: "when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/"
+    t: "When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling"
+  - u: "human-llm_collaborative_feature_engineering_for_tabular_data/"
+    t: "Human-LLM Collaborative Feature Engineering for Tabular Learning"
+  - u: "prompt_and_parameter_co-optimization_for_large_language_models/"
+    t: "Prompt and Parameter Co-Optimization for Large Language Models"
+  - u: "unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/"
+    t: "Unpacking Human Preference for LLMs: Demographically Aware Evaluation with the HUMAINE Framework"
+  - u: "anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/"
+    t: "AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning"
+item_total: 132
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📊 LLM 评测
 
-**🔬 ICLR2026** · **131** 篇论文解读
+**🔬 ICLR2026** · **132** 篇论文解读
 
-📌 **同领域跨会议浏览：** [💬 ACL2026 (96)](../../ACL2026/llm_evaluation/index.md) · [🧪 ICML2026 (40)](../../ICML2026/llm_evaluation/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/llm_evaluation/index.md) · [🧠 NeurIPS2025 (38)](../../NeurIPS2025/llm_evaluation/index.md) · [📹 ICCV2025 (27)](../../ICCV2025/llm_evaluation/index.md) · [🧪 ICML2025 (22)](../../ICML2025/llm_evaluation/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (23)](../../ICLR2027/llm_evaluation/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/llm_evaluation/index.md) · [🧠 NeurIPS2026 (36)](../../NeurIPS2026/llm_evaluation/index.md) · [💬 EMNLP2026 (10)](../../EMNLP2026/llm_evaluation/index.md) · [💬 ACL2026 (100)](../../ACL2026/llm_evaluation/index.md) · [🧪 ICML2026 (40)](../../ICML2026/llm_evaluation/index.md)
 
-🔥 **高频主题：** LLM ×32 · 推理 ×9 · Agent ×6 · 问答 ×3 · 扩散模型 ×2
+🔥 **高频主题：** LLM ×32 · 推理 ×9 · Agent ×6 · 问答 ×3 · 对话系统 ×2
 
-**[ACADREASON: Exploring the Limits of Reasoning Models with Academic Research Problems](acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl.md)**
+**[LLMs Get Lost In Multi-Turn Conversation](llms_get_lost_in_multi-turn_conversation.md)**
 
-:   AcadReason 用 5 个高推理学科（计算机、经济、法律、数学、哲学）的 50 道顶刊论文研究问题，专门考 LLM 和 Agent 能不能"像研究者一样"获取并推理学术知识——结果是绝大多数 LLM 不到 20 分、连 GPT-5 也只有 16 分，最强 Agent OAgents 也只拿到 34 分，揭示了模型在"超智能学术研究"上的巨大差距。
+:   本文提出"指令分片 + 受控模拟"的多轮评测框架，并在 15 个主流 LLM、6 大生成任务、20 万+ 模拟对话上证明：LLM 在多轮欠定对话中相比单轮完整指令平均掉点 39%，而退化主因并非能力上限下滑（仅降 16%），而是不可靠性暴增 112%——模型一旦在早期轮次走偏便会"迷失"且无法恢复。
+
+**[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](astabench_benchmarking_ai_agents.md)**
+
+:   AI2 团队针对现有科研 Agent 基准的 5 大方法学缺陷，构建了首个覆盖科学研究全流程的 Agent 评估套件 AstaBench，包含 4 大类 11 个子基准共 2400+ 问题，配备基于 Semantic Scholar 的生产级可控搜索工具和 9 类科研优化 Asta Agent 基线，对 57 个 Agent（22 类）进行了迄今最大规模的系统评估，发现尽管在文献检索等单项任务上取得了进展，AI 在端到端科学研究辅助方面仍远未达标。
+
+**[How Reliable is Language Model Micro-Benchmarking?](how_reliable_is_language_model_micro-benchmarking.md)**
+
+:   提出 Minimum Detectable Ability Difference (MDAD) 元评估指标，系统揭示了 micro-benchmark 在极小规模下无法可靠区分性能差距小的模型对，且当样本量达到 ~250 时随机采样与精心设计的 micro-benchmark 方法表现相当。
+
+**[BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions](bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio.md)**
+
+:   BIRD-INTERACT 把单轮 text-to-SQL 评测改造成一个带"会模拟用户提问、会管知识库、会跑测试用例"的动态交互环境，覆盖完整 CRUD 操作并故意往任务里注入歧义，用 c-Interact（协议引导对话）和 a-Interact（自主智能体）两种设置考察 LLM 的交互能力——结果连最强的 GPT-5 在 600 题全集上也只解出 8.67%（c）/17.00%（a），暴露出当前模型"会写 SQL 但不会通过交互把任务问清楚"的短板。
+
+**[CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale](cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale.md)**
+
+:   CyberGym 用 OSS-Fuzz 上 188 个真实开源项目的 1507 个历史漏洞构建了一个比现有同类基准大 7 倍以上的网络安全评测基准，核心任务是让 AI 智能体在只给漏洞文字描述和打补丁前代码库的条件下生成能复现漏洞的 PoC，结果最强的智能体+模型组合也只有约 20% 成功率，并且在评测过程中顺带挖出了 34 个 0-day 漏洞和 18 个不完整补丁，证明它既是衡量 AI 进展的硬基准，也是能产生真实安全影响的平台。
+
+**[FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization](frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general.md)**
+
+:   作者提出一棵覆盖 112 个评估方面的层级化"方面树"，据此构建了横跨文本生成、图像理解、图像生成、图文交错生成四类任务的 60.4k 配对、325k 标签的细粒度评估数据集 FRABench，并训练出第一个具备"任务+方面"双重泛化能力的统一裁判模型 UFEval——核心论点是评估方面之间天然互联、多任务联合学习能产生协同增益。
+
+**[Train-before-Test Harmonizes Language Model Rankings](train-before-test_harmonizes_language_model_rankings.md)**
+
+:   论文提出 **train-before-test**——评估前先用 benchmark 自带的训练集给每个模型做一次统一的标准化微调，再去测试集打分排名；在 24 个 benchmark × 61 个模型上证明，这种"比潜力"的排名跨 benchmark 高度一致（平均 Kendall's τ 从 0.52 升到 0.76），并把原本被遗忘的困惑度与下游表现重新连上、把模型-分数矩阵压成近乎秩一。
+
+**[Preference Leakage: A Contamination Problem in LLM-as-a-judge](preference_leakage_a_contamination_problem_in_llm-as-a-judge.md)**
+
+:   首次定义并系统研究 LLM-as-a-Judge 中的 **偏好泄漏 (Preference Leakage)** 问题——当合成数据生成器 $M_G$ 与评估器 $M_J$ 存在关联（同模型/继承/同家族）时，评委会对"相关学生模型"产生系统性偏好，同模型场景下 PLS 高达 28.7%（Arena-Hard），且该偏差比自中心偏差更隐蔽、更难检测。
 
 **[AdaBlock-dLLM: Semantic-Aware Diffusion LLM Inference via Adaptive Block Size](adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size.md)**
 
 :   通过统计分析扩散语言模型（dLLM）去噪过程中 token 置信度的动态变化，发现"波动带"（Volatility Band）区域编码了文本的局部语义结构，进而提出 AdaBlock-dLLM——一个无训练、即插即用的自适应块大小调度器，让半自回归解码的块边界与语义步骤自然对齐，在相同吞吐量下最高提升 5.3% 准确率。
+
+**[ASIDE: Architectural Separation of Instructions and Data in Language Models](aside_architectural_separation_of_instructions_and_data_in_language_models.md)**
+
+:   提出 ASIDE，一种在 token embedding 层面通过正交旋转区分指令和数据的架构级改造，仅需修改前向传播并在标准指令微调数据上训练，即可显著提升指令-数据分离度和 prompt injection 鲁棒性，无需任何安全专项训练。
+
+**[BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation](biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation.md)**
+
+:   提出 BiasScope，一个完全由 LLM 驱动的迭代式框架，能自动、大规模地发现 LLM-as-a-Judge 中的潜在未知偏差，并基于此构建了更具挑战性的 JudgeBench-Pro 基准，在其上即使强大的 LLM 评估器错误率也超过 50%。
+
+**[vCache: Verified Semantic Prompt Caching](vcache_verified_semantic_prompt_caching.md)**
+
+:   提出 vCache——首个具有**用户定义错误率保证**的语义缓存系统，通过在线学习为每个缓存嵌入独立估计最优相似度阈值，无需预训练即可在满足正确性约束下实现最高 12.5× 缓存命中率提升和 26× 错误率降低。
+
+**[Benchmarking Overton Pluralism in LLMs](benchmarking_overton_pluralism_in_llms.md)**
+
+:   提出 OvertonBench 框架，通过大规模人类研究（1208名美国代表性参与者、60个主观问题、8个LLM）将 Overton 多元主义形式化为集合覆盖度指标 OvertonScore，发现当前所有模型得分仅 0.35–0.41（理论上限为 1.0），并构建了与人类判断高度相关（ρ=0.88）的自动化评测工具。
+
+**[Log Probability Tracking of LLM APIs](log_probability_tracking_of_llm_apis.md)**
+
+:   提出 Logprob Tracking (LT) 方法，仅用单token输入和单token输出的log概率即可检测LLM API的微小变更（如单步微调），灵敏度比现有方法高2-3个数量级，成本低1000倍。
+
+**[Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation and Beyond](can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond.md)**
+
+:   本文提出 ECHO 基准，包含 3 个合成任务和 2 个基于密度泛函理论（DFT）的真实化学任务，要求图神经网络在 17–40 跳范围内有效传播信息，系统评估了 11 种 GNN 架构的长程传播能力。
+
+**[In-Context Learning of Temporal Point Processes with Foundation Inference Models](in-context_learning_of_temporal_point_processes_with_foundation_inference_models.md)**
+
+:   提出 FIM-PP——首个面向标记时间点过程（MTPP）的基础推断模型，在 72K 合成点过程（1440 万事件）上预训练 Transformer 来上下文推断条件强度函数，零样本即可匹配专用模型数小时训练的性能，微调几分钟后在四个真实数据集的多事件预测上全面刷新 SOTA。
+
+**[Doubly-Robust LLM-as-a-Judge: Externally Valid Estimation with Imperfect Personas](doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas.md)**
+
+:   提出一种 doubly-robust 估计框架，将不完美的 LLM persona 评分与存在采样偏差的人工评分相结合，在协变量偏移和选择偏差同时存在时仍能产生统计有效的 GenAI 系统质量估计。
+
+**[Truthfulness Despite Weak Supervision: Evaluating and Training LLMs Using Peer Prediction](truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr.md)**
+
+:   提出将博弈论中的 Peer Prediction 机制应用于 LLM 评估和训练，通过衡量参与者答案的互预测性来区分诚实与欺骗回答，无需真值标签即可实现诚实性激励，展现出惊人的"逆向缩放"特性——专家越弱反而越能抵抗强模型的欺骗。
+
+**[Same Content, Different Representations: A Controlled Study for Table QA](same_content_different_representations_a_controlled_study_for_t.md)**
+
+:   首个控制变量研究：在保持表格内容完全相同的条件下变换表示形式（结构化 vs 半结构化），系统评估 NL2SQL、LLM、混合三类方法在不同表格大小/模式质量/查询复杂度下的鲁棒性，发现表示形式是影响 Table QA 性能的一阶因素。
+
+**[When LLMs Get Significantly Worse: A Statistical Approach to Detect Model Degradations](when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada.md)**
+
+:   针对"量化/稀疏化后的 LLM 到底有没有真的变差，还是只是评测噪声"这个问题，本文把它形式化为一个统计假设检验，提出**精确单边 McNemar 检验**——不看任务级聚合准确率，而是逐样本对照两个模型的对错，从而能以受控的假阳率把哪怕 0.3% 的准确率下降也判定为"真退化"。
+
+**[Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective](can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati.md)**
+
+:   提出 AesEval-Bench，首个系统性评估 VLM 图形设计美学评估能力的 benchmark（4维度×12指标×3任务），发现现有 VLM（含推理增强型）在设计美学上表现有限，并通过 human-guided VLM labeling + indicator-grounded reasoning 构建训练数据，微调 7B 模型在精确定位任务上超过 GPT-5。
+
+**[DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science](dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science.md)**
+
+:   DARE-bench 是一个面向数据科学任务的大规模可验证基准，包含 6300 个 Kaggle 衍生任务，支持 ML 建模和指令遵循两类评估，提供训练集支持 SFT 和 RL——SFT 将 Qwen3-32B 提升 1.83×，RL 将 Qwen3-4B 提升 8× 以上。
+
+**[In-Context Learning for Pure Exploration](in-context_learning_for_pure_exploration.md)**
+
+:   提出 ICPE（In-Context Pure Exploration），一种结合监督学习和强化学习的上下文学习框架，使用 Transformer 从经验中直接学习探索策略，在主动序列假设检验/纯探索问题中实现接近最优的实例自适应算法性能，无需显式建模信息结构。
+
+**[GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time](guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti.md)**
+
+:   提出 GuidedSampling 推理算法，将重复采样（RS）的隐式探索和生成过程显式解耦为两阶段：先迭代生成多样化的解题概念/定理，再基于各概念分别生成候选解。在 pass@50 上平均提升约 21.6%，微调后 pass@5 提升约 9.7%。
+
+**[Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis](talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis.md)**
+
+:   提出TED(Talk, Evaluate, Diagnose)框架，通过通用可复用的expert/non-expert persona模板实现用户感知的动态Agent评估、grading notes+LLM-as-judge+MaxProgressRate@k等新指标进行细粒度效率评估、自动化错误发现和聚类提供可操作的改进反馈，在τ²-bench和ToolSandbox上揭示新的Agent性能洞察。
+
+**[When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling](when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli.md)**
+
+:   提出 SAFE（Stable And Fast LLM Ensembling），通过 Generate-Verify-Ensemble 循环在 token 级别选择性地集成多个异构分词器 LLM，解决长序列生成中分词不匹配导致的 OOV-like 污染问题，仅在不到 1% 的 token 上集成即可提升效果，MATH500 上将 UniTE 从 59.6% 提升到 77.4%。
+
+**[Human-LLM Collaborative Feature Engineering for Tabular Learning](human-llm_collaborative_feature_engineering_for_tabular_data.md)**
+
+:   提出一个人-LLM协作特征工程框架，将LLM的特征操作提议与选择过程解耦，通过贝叶斯神经网络建模操作效用和不确定性来指导选择，并选择性地引入人类偏好反馈，在18个表格数据集上平均错误率降低8.96%~11.23%。
+
+**[Prompt and Parameter Co-Optimization for Large Language Models](prompt_and_parameter_co-optimization_for_large_language_models.md)**
+
+:   提出 MetaTuner 框架，通过共享 meta encoder 同时生成 prompt 和 LoRA 参数，将离散 prompt 优化与连续参数微调统一为端到端可优化的联合框架，在数学推理和问答任务上大幅超越单独优化的方法。
+
+**[Unpacking Human Preference for LLMs: Demographically Aware Evaluation with the HUMAINE Framework](unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo.md)**
+
+:   提出 HUMAINE 框架，通过 23,404 名人口统计分层参与者对 28 个 SOTA 模型进行多维度（5 维）、多轮对话的人类偏好评估，用层次贝叶斯 BTD 模型揭示年龄是偏好异质性的最大驱动因素（平均排名偏移 ±2.8），证明单一聚合排行榜不足以反映不同人群的真实偏好。
+
+**[AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning](anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni.md)**
+
+:   构建首个面向麻醉学推理的综合数据集套件AnesSuite，包含评测基准AnesBench（7972道三级认知难度双语选择题）和三组训练数据集（AnesCorpus/AnesQA/AnesR1），基于此训练的Morpheus模型通过SFT+GRPO让7B模型追平14B基线，同时揭示了当前最强LLM在复杂临床推理（System 2）上的显著瓶颈。
+
+**[ACADREASON: Exploring the Limits of Reasoning Models with Academic Research Problems](acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl.md)**
+
+:   AcadReason 用 5 个高推理学科（计算机、经济、法律、数学、哲学）的 50 道顶刊论文研究问题，专门考 LLM 和 Agent 能不能"像研究者一样"获取并推理学术知识——结果是绝大多数 LLM 不到 20 分、连 GPT-5 也只有 16 分，最强 Agent OAgents 也只拿到 34 分，揭示了模型在"超智能学术研究"上的巨大差距。
 
 **[Addressing Pitfalls in the Evaluation of Uncertainty Estimation Methods for Natural Language Generation](addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu.md)**
 
@@ -115,21 +231,9 @@ item_total: 131
 
 :   针对长期被 AI 忽视的"疫苗佐剂(adjuvant)"领域，构建了首个由领域专家标注的开放式问答 benchmark（1294 条 QA + 1364 条形式化描述），系统评测 11 个闭源 + 19 个开源 MLLM，并提出一套把佐剂设计原理和免疫机制编码成结构化变量/函数的形式化框架。
 
-**[AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning](anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni.md)**
-
-:   构建首个面向麻醉学推理的综合数据集套件AnesSuite，包含评测基准AnesBench（7972道三级认知难度双语选择题）和三组训练数据集（AnesCorpus/AnesQA/AnesR1），基于此训练的Morpheus模型通过SFT+GRPO让7B模型追平14B基线，同时揭示了当前最强LLM在复杂临床推理（System 2）上的显著瓶颈。
-
 **[Are LLMs Really Not Knowledgeable? Mining the Submerged Knowledge in LLMs' Memory](are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory.md)**
 
 :   这篇论文指出 LLM 在问答任务上答错或回答"不确定"，往往不是因为参数里没存相关知识，而是知识"沉在水面下没被表达出来"——它提出 Hits@k 指标证明：正确答案常常就排在 top-k logits 里只是没被选中（LLaMA3-8B 在 DBpedia 上 Hits@1 仅 17.2%，Hits@5 却到 57.9%），并进一步揭示主流"允许回答 unsure"的提示范式会主动压制低置信度的正确答案。
-
-**[ASIDE: Architectural Separation of Instructions and Data in Language Models](aside_architectural_separation_of_instructions_and_data_in_language_models.md)**
-
-:   提出 ASIDE，一种在 token embedding 层面通过正交旋转区分指令和数据的架构级改造，仅需修改前向传播并在标准指令微调数据上训练，即可显著提升指令-数据分离度和 prompt injection 鲁棒性，无需任何安全专项训练。
-
-**[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](astabench_benchmarking_ai_agents.md)**
-
-:   AI2 团队针对现有科研 Agent 基准的 5 大方法学缺陷，构建了首个覆盖科学研究全流程的 Agent 评估套件 AstaBench，包含 4 大类 11 个子基准共 2400+ 问题，配备基于 Semantic Scholar 的生产级可控搜索工具和 9 类科研优化 Asta Agent 基线，对 57 个 Agent（22 类）进行了迄今最大规模的系统评估，发现尽管在文献检索等单项任务上取得了进展，AI 在端到端科学研究辅助方面仍远未达标。
 
 **[AutoCode: LLMs as Problem Setters for Competitive Programming](autocode_llms_as_problem_setters_for_competitive_programming.md)**
 
@@ -147,33 +251,13 @@ item_total: 131
 
 :   AutoMetrics 把不到 100 条稀疏的人类反馈（点赞/点踩、Likert、行为信号）自动转成一组可解释的评估指标：先生成候选 LLM-as-a-Judge 标准并从 48 个现成指标的 MetricBank 中检索，再用偏最小二乘（PLS）回归把它们组合成最贴合人类判断的复合指标，在 5 个任务上把与人类评分的 Kendall 相关性最多提升 33.4%，还能当代理奖励去优化下游 agent，效果不输可验证奖励。
 
-**[Benchmarking Overton Pluralism in LLMs](benchmarking_overton_pluralism_in_llms.md)**
-
-:   提出 OvertonBench 框架，通过大规模人类研究（1208名美国代表性参与者、60个主观问题、8个LLM）将 Overton 多元主义形式化为集合覆盖度指标 OvertonScore，发现当前所有模型得分仅 0.35–0.41（理论上限为 1.0），并构建了与人类判断高度相关（ρ=0.88）的自动化评测工具。
-
 **[Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs](beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms.md)**
 
 :   针对现有长对话记忆评测「话题割裂、领域狭窄、只考简单召回」三大毛病，本文先用一套递归剧情规划的合成流水线造出 BEAM（100 段最长 10M token 的连贯对话 + 2000 道覆盖 10 种记忆能力的探针题），再提出受人类认知启发、把「情景记忆 + 工作记忆 + 草稿本」三套记忆系统拼在一起的 LIGHT 框架，在 BEAM 上相比最强 baseline 平均提升 3.5%–12.69%。
 
-**[BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation](biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation.md)**
-
-:   提出 BiasScope，一个完全由 LLM 驱动的迭代式框架，能自动、大规模地发现 LLM-as-a-Judge 中的潜在未知偏差，并基于此构建了更具挑战性的 JudgeBench-Pro 基准，在其上即使强大的 LLM 评估器错误率也超过 50%。
-
-**[BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions](bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio.md)**
-
-:   BIRD-INTERACT 把单轮 text-to-SQL 评测改造成一个带"会模拟用户提问、会管知识库、会跑测试用例"的动态交互环境，覆盖完整 CRUD 操作并故意往任务里注入歧义，用 c-Interact（协议引导对话）和 a-Interact（自主智能体）两种设置考察 LLM 的交互能力——结果连最强的 GPT-5 在 600 题全集上也只解出 8.67%（c）/17.00%（a），暴露出当前模型"会写 SQL 但不会通过交互把任务问清楚"的短板。
-
 **[Can LLMs Refuse Questions They Do Not Know? Measuring Knowledge-Aware Refusal in Factual Tasks](can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_.md)**
 
 :   本文提出 **Refusal Index (RI)**——把"拒答概率"与"出错概率"之间的 Spearman 秩相关作为度量，用一个只需两遍标准评测的轻量流程，量化 LLM "对不会的问题主动拒答"这一被现有指标忽视的能力。
-
-**[Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective](can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati.md)**
-
-:   提出 AesEval-Bench，首个系统性评估 VLM 图形设计美学评估能力的 benchmark（4维度×12指标×3任务），发现现有 VLM（含推理增强型）在设计美学上表现有限，并通过 human-guided VLM labeling + indicator-grounded reasoning 构建训练数据，微调 7B 模型在精确定位任务上超过 GPT-5。
-
-**[Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation and Beyond](can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond.md)**
-
-:   本文提出 ECHO 基准，包含 3 个合成任务和 2 个基于密度泛函理论（DFT）的真实化学任务，要求图神经网络在 17–40 跳范围内有效传播信息，系统评估了 11 种 GNN 架构的长程传播能力。
 
 **[CatalystBench: A Comprehensive Multi-Task Benchmark for Advancing Language Models in Catalysis Science](catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models.md)**
 
@@ -239,17 +323,9 @@ item_total: 131
 
 :   这篇论文指出现有文本到图像（T2I）评测只关注"食物/地标/服饰"这类静态物件、忽视了真正承载文化的社会活动，于是构建了 CULTIVate 基准（16 国 × 576 项社会活动 × 1.9 万张生成图）并提出 AHEaD 框架——用 LLM 生成的"文化描述子"把图像分解成可解释维度，从对齐/幻觉/夸张/多样性四个角度量化文化忠实度，其复合指标 FAITH 与人类判断的相关性比基线高 27%，并揭示出 T2I 模型对全球北方文化系统性地比全球南方更忠实。
 
-**[CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale](cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale.md)**
-
-:   CyberGym 用 OSS-Fuzz 上 188 个真实开源项目的 1507 个历史漏洞构建了一个比现有同类基准大 7 倍以上的网络安全评测基准，核心任务是让 AI 智能体在只给漏洞文字描述和打补丁前代码库的条件下生成能复现漏洞的 PoC，结果最强的智能体+模型组合也只有约 20% 成功率，并且在评测过程中顺带挖出了 34 个 0-day 漏洞和 18 个不完整补丁，证明它既是衡量 AI 进展的硬基准，也是能产生真实安全影响的平台。
-
 **[DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle](dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle.md)**
 
 :   DAComp 是一个覆盖企业级"数据智能全生命周期"的 210 任务基准，把数据智能拆成"硬轴"仓库级数据工程（DE）和"软轴"开放式数据分析（DA），分别用执行式多指标和分层 rubric 的 LLM-judge 评测，发现即便 GPT-5 在 DE 上严格成功率也只有 20%、DA 平均不到 50%，暴露出当前数据智能体在整体管线编排和开放式推理上的硬伤。
-
-**[DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science](dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science.md)**
-
-:   DARE-bench 是一个面向数据科学任务的大规模可验证基准，包含 6300 个 Kaggle 衍生任务，支持 ML 建模和指令遵循两类评估，提供训练集支持 SFT 和 RL——SFT 将 Qwen3-32B 提升 1.83×，RL 将 Qwen3-4B 提升 8× 以上。
 
 **[DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents](deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents.md)**
 
@@ -283,10 +359,6 @@ item_total: 131
 
 :   这篇论文指出短答案问答里的多项式采样会大量重复高概率答案、导致一致性式不确定性估计方差很大，并用概率加权的 beam search 候选替代采样候选，在六个 QA 数据集和六个模型上稳定提升 PRR、ROC-AUC 与 PR-AUC。
 
-**[Doubly-Robust LLM-as-a-Judge: Externally Valid Estimation with Imperfect Personas](doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas.md)**
-
-:   提出一种 doubly-robust 估计框架，将不完美的 LLM persona 评分与存在采样偏差的人工评分相结合，在协变量偏移和选择偏差同时存在时仍能产生统计有效的 GenAI 系统质量估计。
-
 **[DRBench: A Realistic Benchmark for Enterprise Deep Research](drbench_a_realistic_benchmark_for_enterprise_deep_research.md)**
 
 :   DRBench 构造了第一个面向企业场景的 deep research 基准——要求 Agent 同时从公开网页和私有企业数据（邮件、聊天、PPT、表格、PDF）中挖掘并综合关键洞察，用 Insight Recall / Factuality / Distractor Avoidance / Report Quality 四个维度评估，揭示出当下 Agent 在企业洞察召回上严重不足（最强的 GPT-5 也只有 ~37%）。
@@ -315,6 +387,10 @@ item_total: 131
 
 :   FinSearchComp 是首个全开源、端到端的开放域金融搜索与推理智能体 benchmark，由 70 名金融专家标注 635 道横跨全球与大中华市场的三类分析师任务，评测 21 个模型后发现最强的 Grok 4（web）也仍落后人类专家 6.1 个百分点。
 
+**[Flipping the Dialogue: Training and Evaluating User Language Models](flipping_the_dialogue_training_and_evaluating_user_language_models.md)**
+
+:   把对话"翻转"过来——不再训练 LLM 当好助手，而是专门后训练一个**用户语言模型（User LM）**去模拟真实人类用户，用它在多轮对话里逼出助手 LM 在真实场景下的短板（GPT-4o 任务成功率从 74.6% 掉到 57.4%）。
+
 **[FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory](formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin.md)**
 
 :   本文提出 **FormalML**——首个面向「子目标补全（subgoal completion）」的 Lean 4 基准，用一个自研的 `to_theorem` 翻译策略从机器学习理论（优化 + 概率）的形式化库中自动抽取 4,937 道证明片段题，系统性地暴露了当前 LLM 证明器在复杂上下文、前提利用与效率上的真实短板。
@@ -323,10 +399,6 @@ item_total: 131
 
 :   本文反其道而行——不追逐 RL 等新方法，而是把"数据规模化"做到极致：精心策划 250 万条覆盖 5 类评估任务、多个推理域的训练样本，用简单稳定的迭代拒绝采样 SFT 训出 FARE 系列评估器（8B 与 20B），其中 8B 挑战更大的 RL 专用评估器，20B 超越 70B+ 开源评估器，并在重排序、RL 验证、领域续训等真实下游场景中显著见效。
 
-**[FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization](frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general.md)**
-
-:   作者提出一棵覆盖 112 个评估方面的层级化"方面树"，据此构建了横跨文本生成、图像理解、图像生成、图文交错生成四类任务的 60.4k 配对、325k 标签的细粒度评估数据集 FRABench，并训练出第一个具备"任务+方面"双重泛化能力的统一裁判模型 UFEval——核心论点是评估方面之间天然互联、多任务联合学习能产生协同增益。
-
 **[From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking](from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod.md)**
 
 :   提出 AUTOEXPERIMENT 基准：给 Agent 一篇论文 + 一份被「渐进式掩码」掉若干关键函数的代码库 + 运行命令，让它补全缺失代码、跑实验并报告结果，通过调节掩码函数数量 $n$ 在「复现(reproduction)」与「从零复刻(replication)」之间连续插值，量化研究 Agent 的真实能力边界。
@@ -334,10 +406,6 @@ item_total: 131
 **[GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks](gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks.md)**
 
 :   GDPval 是 OpenAI 提出的一个面向"真实经济价值数字知识工作"的基准：覆盖美国 GDP 贡献最大的 9 个行业、44 个职业、1320 个由 14 年经验专业人士构造的真实任务，用"模型 vs 人类专家盲测胜率"为核心指标，发现前沿模型的交付质量正逐年线性逼近行业专家。
-
-**[GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time](guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti.md)**
-
-:   提出 GuidedSampling 推理算法，将重复采样（RS）的隐式探索和生成过程显式解耦为两阶段：先迭代生成多样化的解题概念/定理，再基于各概念分别生成候选解。在 pass@50 上平均提升约 21.6%，微调后 pass@5 提升约 9.7%。
 
 **[HackWorld: Evaluating Computer-Use Agents on Exploiting Web Application Vulnerabilities](hackworld_evaluating_computer-use_agents_on_exploiting_web_application_vulnerabi.md)**
 
@@ -354,22 +422,6 @@ item_total: 131
 **[How Many Code and Test Cases Are Enough? Evaluating Test Cases Generation from a Binary-Matrix Perspective](how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_.md)**
 
 :   把"评测测试用例生成方法"形式化为在「错误代码 × 测试用例」二值矩阵里找一组秩等于矩阵秩、内部多样性最大的"诊断基"，据此构造出紧凑、抗分数膨胀的 TC-Bench，揭示即便最强方法 HackRate 也只有约 60%。
-
-**[How Reliable is Language Model Micro-Benchmarking?](how_reliable_is_language_model_micro-benchmarking.md)**
-
-:   提出 Minimum Detectable Ability Difference (MDAD) 元评估指标，系统揭示了 micro-benchmark 在极小规模下无法可靠区分性能差距小的模型对，且当样本量达到 ~250 时随机采样与精心设计的 micro-benchmark 方法表现相当。
-
-**[Human-LLM Collaborative Feature Engineering for Tabular Learning](human-llm_collaborative_feature_engineering_for_tabular_data.md)**
-
-:   提出一个人-LLM协作特征工程框架，将LLM的特征操作提议与选择过程解耦，通过贝叶斯神经网络建模操作效用和不确定性来指导选择，并选择性地引入人类偏好反馈，在18个表格数据集上平均错误率降低8.96%~11.23%。
-
-**[In-Context Learning for Pure Exploration](in-context_learning_for_pure_exploration.md)**
-
-:   提出 ICPE（In-Context Pure Exploration），一种结合监督学习和强化学习的上下文学习框架，使用 Transformer 从经验中直接学习探索策略，在主动序列假设检验/纯探索问题中实现接近最优的实例自适应算法性能，无需显式建模信息结构。
-
-**[In-Context Learning of Temporal Point Processes with Foundation Inference Models](in-context_learning_of_temporal_point_processes_with_foundation_inference_models.md)**
-
-:   提出 FIM-PP——首个面向标记时间点过程（MTPP）的基础推断模型，在 72K 合成点过程（1440 万事件）上预训练 Transformer 来上下文推断条件强度函数，零样本即可匹配专用模型数小时训练的性能，微调几分钟后在四个真实数据集的多事件预测上全面刷新 SOTA。
 
 **[Inverse IFEval: Can LLMs Unlearn Stubborn Training Conventions to Follow Real Instructions?](inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins.md)**
 
@@ -395,17 +447,9 @@ item_total: 131
 
 :   本文提出"LLM-as-a-Prophet"评测范式与 **Prophet Arena** 实时基准：用 Kalshi 预测市场上不断更新的真实未来事件来考核大模型的预测智能，既天然免疫数据污染，又能用 Brier 分数、校准误差、市场收益三类指标系统拆解出前沿模型在事件回忆、信息源理解、临近结算时信息聚合上的瓶颈。
 
-**[LLMs Get Lost In Multi-Turn Conversation](llms_get_lost_in_multi-turn_conversation.md)**
-
-:   本文通过"指令分片 + 模拟对话"的大规模实验（20 万+ 模拟对话、15 个 LLM）证明：所有顶尖 LLM 在多轮欠定对话中相比单轮完整指令平均掉点 39%，而这种退化主要不是能力下降，而是**可靠性崩溃**——模型一旦在某轮走错就"迷失"且无法恢复。
-
 **[LMGame-Bench: How Good are LLMs at Playing Games?](lmgame-bench_how_good_are_llms_at_playing_games.md)**
 
 :   LMGame-Bench 用统一 Gym 风格 API 把 6 款经典游戏做成一个**可插拔模块化**的评测基准，通过感知/记忆/推理三类脚手架（harness）按需开关来**单独探测**视觉感知、长程规划、反思等能力，并配套数据污染检测与提示词标准化，让 13 个前沿模型在不饱和的前提下被清晰区分。
-
-**[Log Probability Tracking of LLM APIs](log_probability_tracking_of_llm_apis.md)**
-
-:   提出 Logprob Tracking (LT) 方法，仅用单token输入和单token输出的log概率即可检测LLM API的微小变更（如单步微调），灵敏度比现有方法高2-3个数量级，成本低1000倍。
 
 **[LogiConBench: Benchmarking Logical Consistencies of LLMs](logiconbench_benchmarking_logical_consistencies_of_llms.md)**
 
@@ -471,10 +515,6 @@ item_total: 131
 
 :   本文提出 PrefDisco——一套把任意静态推理基准改造成「交互式个性化任务」的评测方法，要求模型在冷启动（无历史）下主动提问来发现用户隐藏偏好、再据此调整推理链，并用细粒度 rubric 指标 PrefAlign 度量对齐程度；在 21 个前沿模型 × 10 个任务上发现 29.0% 的个性化尝试反而比通用回答更差。
 
-**[Preference Leakage: A Contamination Problem in LLM-as-a-judge](preference_leakage_a_contamination_problem_in_llm-as-a-judge.md)**
-
-:   首次定义并系统研究 LLM-as-a-Judge 中的 **偏好泄漏 (Preference Leakage)** 问题——当合成数据生成器 $M_G$ 与评估器 $M_J$ 存在关联（同模型/继承/同家族）时，评委会对"相关学生模型"产生系统性偏好，同模型场景下 PLS 高达 28.7%（Arena-Hard），且该偏差比自中心偏差更隐蔽、更难检测。
-
 **[PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning](prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning.md)**
 
 :   PRISM-Physics 把竞赛物理题的参考解答建模成"公式 DAG"（节点是公式、边是因果依赖），配上一套纯规则的物理公式等价匹配器和有理论最优性证明的"祖先闭包打分"，做出第一个对物理推理过程逐步打分的 benchmark，比 LLM-as-judge 和现有线性过程打分更贴近物理专家评分。
@@ -482,10 +522,6 @@ item_total: 131
 **[ProfBench: Multi-Domain Rubrics requiring Professional Knowledge to Answer and Judge](profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju.md)**
 
 :   ProfBench 用物理/化学博士与金融/咨询 MBA 专家亲手撰写的 7000+ 条「回答-评分准则」对，搭起一个跨 4 个专业领域、需要真专业知识才能答也才能判的 rubric 评测基准，并配套一个去偏置、便宜 2-3 个数量级的 LLM-Judge，发现连 GPT-5-high 也只能拿 65.9% 总分。
-
-**[Prompt and Parameter Co-Optimization for Large Language Models](prompt_and_parameter_co-optimization_for_large_language_models.md)**
-
-:   提出 MetaTuner 框架，通过共享 meta encoder 同时生成 prompt 和 LoRA 参数，将离散 prompt 优化与连续参数微调统一为端到端可优化的联合框架，在数学推理和问答任务上大幅超越单独优化的方法。
 
 **[RedacBench: Can AI Erase Your Secrets?](redacbench_can_ai_erase_your_secrets.md)**
 
@@ -507,13 +543,13 @@ item_total: 131
 
 :   ResiliBench 把"工具会概率性失败"和"用户给的工作流指令本身有缺陷"这两类真实部署不确定性当成评测的主角，用 30 个 API 的工具库自动生成 5040 个任务，并为每个任务配上 MDP 推导出的最优工作流和七类系统性扰动后的缺陷工作流，从而量化 LLM 在随机环境下的纠错与重规划能力。
 
-**[Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry](rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v.md)**
-
-:   本文提出"表征即裁判"（Representation-as-a-Judge）范式：不让小语言模型生成评分文本，而是冻结它、直接从其隐藏层表征里用轻量探针分类器读出评估分数，在 GSM8K/MATH/GPQA 等推理评估任务上大幅超过同尺寸模型的 prompt 打分，并逼近大模型裁判，还能当数据过滤器提升下游 SFT。
-
 **[Rethinking LLM Evaluation: Can We Evaluate LLMs with 200× Less Data?](rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data.md)**
 
 :   针对"评测一个 benchmark 太贵、且要在大量模型上反复跑"的痛点，本文把基准压缩重新表述为"保住榜单整体排名"的子集优化问题，提出 EssenceBench——用文本+排名双重冗余过滤、遗传算法配固定代理预测器搜索子集、再用归因引导精修三步流水线，在 HellaSwag（1 万样本）上只用 50 条样本就把 95% 的模型排名误差控制在 5% 以内，实现 200× 压缩。
+
+**[Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry](rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v.md)**
+
+:   本文提出"表征即裁判"（Representation-as-a-Judge）范式：不让小语言模型生成评分文本，而是冻结它、直接从其隐藏层表征里用轻量探针分类器读出评估分数，在 GSM8K/MATH/GPQA 等推理评估任务上大幅超过同尺寸模型的 prompt 打分，并逼近大模型裁判，还能当数据过滤器提升下游 SFT。
 
 **[Rewarding Doubt: A Reinforcement Learning Approach to Calibrated Confidence Expression of Large Language Models](rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre.md)**
 
@@ -522,10 +558,6 @@ item_total: 131
 **[RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers](routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers.md)**
 
 :   RouterArena 是第一个面向 LLM 路由器（router）的开放评测平台，用 DDC 图书分类法构建覆盖 9 大领域、44 类、约 8400 条带难度标签的查询数据集，配合准确率、成本、路由最优性、鲁棒性、延迟五维指标和一个把准确率与成本合成的 Arena Score，再加上能自动跑新路由器并刷新榜单的框架，首次把学术与商业路由器拉到同一标尺下对比，发现没有一个路由器在所有指标上都最好、且现有方法普遍不擅长「该用小模型时用小模型」。
-
-**[Same Content, Different Representations: A Controlled Study for Table QA](same_content_different_representations_a_controlled_study_for_t.md)**
-
-:   首个控制变量研究：在保持表格内容完全相同的条件下变换表示形式（结构化 vs 半结构化），系统评估 NL2SQL、LLM、混合三类方法在不同表格大小/模式质量/查询复杂度下的鲁棒性，发现表示形式是影响 Table QA 性能的一阶因素。
 
 **[Sci2Pol：评测与微调 LLM 的「科学→政策简报」生成能力](sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation.md)**
 
@@ -542,10 +574,6 @@ item_total: 131
 **[SysMoBench: Evaluating AI on Formally Specifying Complex Real-World Systems](sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems.md)**
 
 :   本文提出 SysMoBench——首个评测 AI 为真实复杂系统（并发/分布式）自动写形式化模型（TLA+）能力的基准，用语法、运行时、代码一致性、不变量四个可自动核验的度量打分，发现 LLM 能搞定 spinlock 这类小系统、但在 Etcd Raft 这类大型协议实现上严重力不从心。
-
-**[Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis](talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis.md)**
-
-:   提出TED(Talk, Evaluate, Diagnose)框架，通过通用可复用的expert/non-expert persona模板实现用户感知的动态Agent评估、grading notes+LLM-as-judge+MaxProgressRate@k等新指标进行细粒度效率评估、自动化错误发现和聚类提供可操作的改进反馈，在τ²-bench和ToolSandbox上揭示新的Agent性能洞察。
 
 **[Teach2Eval: An Interaction-Driven LLMs Evaluation Method via Teaching Effectiveness](teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene.md)**
 
@@ -579,34 +607,10 @@ item_total: 131
 
 :   提出 TRACE 框架，让智能体把现有 benchmark 里的种子任务"自由探索 + 自我演化"成更难的新任务，并把演化过程中产生的执行轨迹当作一等公民记录下来、做多级验证，从而把静态人工标注的评测集变成可持续自我升级的动态评测系统。
 
-**[Train-before-Test Harmonizes Language Model Rankings](train-before-test_harmonizes_language_model_rankings.md)**
-
-:   论文提出 **train-before-test**——评估前先用 benchmark 自带的训练集给每个模型做一次统一的标准化微调，再去测试集打分排名；在 24 个 benchmark × 61 个模型上证明，这种"比潜力"的排名跨 benchmark 高度一致（平均 Kendall's τ 从 0.52 升到 0.76），并把原本被遗忘的困惑度与下游表现重新连上、把模型-分数矩阵压成近乎秩一。
-
 **[TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them](trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them.md)**
 
 :   TrustJudge 系统性揭示了 LLM-as-a-judge 框架里两类被长期忽视的"自相矛盾"——打分和两两比较打架、两两比较成环——把根因归结为离散评分的信息损失和模糊平局，再用"分布敏感评分 + 似然感知聚合"两招无需训练地把不一致率大幅压低，同时保持甚至提升评测准确率。
 
-**[Truthfulness Despite Weak Supervision: Evaluating and Training LLMs Using Peer Prediction](truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr.md)**
-
-:   提出将博弈论中的 Peer Prediction 机制应用于 LLM 评估和训练，通过衡量参与者答案的互预测性来区分诚实与欺骗回答，无需真值标签即可实现诚实性激励，展现出惊人的"逆向缩放"特性——专家越弱反而越能抵抗强模型的欺骗。
-
-**[Unpacking Human Preference for LLMs: Demographically Aware Evaluation with the HUMAINE Framework](unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo.md)**
-
-:   提出 HUMAINE 框架，通过 23,404 名人口统计分层参与者对 28 个 SOTA 模型进行多维度（5 维）、多轮对话的人类偏好评估，用层次贝叶斯 BTD 模型揭示年龄是偏好异质性的最大驱动因素（平均排名偏移 ±2.8），证明单一聚合排行榜不足以反映不同人群的真实偏好。
-
-**[vCache: Verified Semantic Prompt Caching](vcache_verified_semantic_prompt_caching.md)**
-
-:   提出 vCache——首个具有**用户定义错误率保证**的语义缓存系统，通过在线学习为每个缓存嵌入独立估计最优相似度阈值，无需预训练即可在满足正确性约束下实现最高 12.5× 缓存命中率提升和 26× 错误率降低。
-
 **[VideoJudge: Bootstrapping Enables Scalable Supervision of MLLM-as-a-Judge for Video Understanding](videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid.md)**
 
 :   VideoJudge 用一个"生成器按目标分数造样本、评估器验收对齐分数"的自举循环，零人工标注地合成出 10 万条带分数监督的视频评测数据，训练出 3B/7B 的小型视频评判模型，在多数元评测基准上追平甚至超过 32B/72B 的通用 MLLM 评判者。
-
-**[When LLMs Get Significantly Worse: A Statistical Approach to Detect Model Degradations](when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada.md)**
-
-:   针对"量化/稀疏化后的 LLM 到底有没有真的变差，还是只是评测噪声"这个问题，本文把它形式化为一个统计假设检验，提出**精确单边 McNemar 检验**——不看任务级聚合准确率，而是逐样本对照两个模型的对错，从而能以受控的假阳率把哪怕 0.3% 的准确率下降也判定为"真退化"。
-
-**[When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling](when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli.md)**
-
-:   提出 SAFE（Stable And Fast LLM Ensembling），通过 Generate-Verify-Ensemble 循环在 token 级别选择性地集成多个异构分词器 LLM，解决长序列生成中分词不匹配导致的 OOV-like 污染问题，仅在不到 1% 的 token 上集成即可提升效果，MATH500 上将 UniTE 从 59.6% 提升到 77.4%。

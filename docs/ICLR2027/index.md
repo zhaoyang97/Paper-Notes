@@ -2,7 +2,7 @@
 title: >-
   ICLR2027 论文汇总 · 665篇论文解读，每篇5分钟读懂核心思想
 description: >-
-  665篇ICLR2027论文解读，涵盖优化/理论(61篇)、强化学习(47篇)、LLM Agent(45篇)、安全(38篇)、机器人/具身智能(35篇)、图像生成(34篇)、学习理论(33篇)、可解释性(30篇)等 46个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  665篇ICLR2027论文解读，涵盖优化/理论(61篇)、强化学习(47篇)、LLM Agent(45篇)、安全(38篇)、机器人/具身智能(35篇)、图像生成(34篇)、学习理论(33篇)、可解释性(30篇)等 43个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2027"
   - "ICLR2027论文汇总"
@@ -85,7 +85,7 @@ item_total: 665
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🔬 ICLR2027 论文汇总
 
-665篇ICLR2027论文解读，涵盖 [优化/理论(61篇)](optimization/index.md){ .conf-featured-link }、[强化学习(47篇)](reinforcement_learning/index.md){ .conf-featured-link }、[LLM Agent(45篇)](llm_agent/index.md){ .conf-featured-link }、[安全(38篇)](llm_safety/index.md){ .conf-featured-link }、[机器人/具身智能(35篇)](robotics/index.md){ .conf-featured-link }、[图像生成(34篇)](image_generation/index.md){ .conf-featured-link }、[学习理论(33篇)](learning_theory/index.md){ .conf-featured-link }、[可解释性(30篇)](interpretability/index.md){ .conf-featured-link }、[LLM 效率(28篇)](llm_efficiency/index.md){ .conf-featured-link }、[LLM 评测(23篇)](llm_evaluation/index.md){ .conf-featured-link }、[模型压缩(23篇)](model_compression/index.md){ .conf-featured-link }、[预训练(20篇)](llm_pretraining/index.md){ .conf-featured-link }、[LLM Reasoning(20篇)](llm_reasoning/index.md){ .conf-featured-link }等 46个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+665篇ICLR2027论文解读，涵盖 [优化/理论(61篇)](optimization/index.md){ .conf-featured-link }、[强化学习(47篇)](reinforcement_learning/index.md){ .conf-featured-link }、[LLM Agent(45篇)](llm_agent/index.md){ .conf-featured-link }、[安全(38篇)](llm_safety/index.md){ .conf-featured-link }、[机器人/具身智能(35篇)](robotics/index.md){ .conf-featured-link }、[图像生成(34篇)](image_generation/index.md){ .conf-featured-link }、[学习理论(33篇)](learning_theory/index.md){ .conf-featured-link }、[可解释性(30篇)](interpretability/index.md){ .conf-featured-link }、[LLM 效率(28篇)](llm_efficiency/index.md){ .conf-featured-link }、[LLM 评测(23篇)](llm_evaluation/index.md){ .conf-featured-link }、[模型压缩(23篇)](model_compression/index.md){ .conf-featured-link }、[物理/科学计算(23篇)](physics/index.md){ .conf-featured-link }、[预训练(20篇)](llm_pretraining/index.md){ .conf-featured-link }等 43个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -125,7 +125,7 @@ item_total: 665
 
 ---
 
-## ⚖️ 对齐 / RLHF (12) { #llm_alignment }
+## ⚖️ 对齐与后训练 (12) { #llm_alignment }
 
 - [Calibrating LLM Explanations to Human Decisions with Reinforcement Learning](llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning.md)
 - [Can You Trust Your Preference Models? Stackelberg Games for Alignment](llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment.md)
@@ -138,24 +138,24 @@ item_total: 665
 - [One Token Away from Collapse: The Fragility of Instruction-Tuned Helpfulness](llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness.md)
 - [Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning](llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun.md)
 
-[查看全部12篇「对齐 / RLHF」论文 →](llm_alignment/index.md)
+[查看全部12篇「对齐与后训练」论文 →](llm_alignment/index.md)
 
 ---
 
-## 🔒 安全 (38) { #llm_safety }
+## 📚 预训练 (20) { #llm_pretraining }
 
-- [Agent Harness Distillation: Inference-Time Harness Extraction and Exploitation in Autonomous Multi-Agent Systems](llm_safety/agent_harness_distillation_inference-time_harness_extraction_and_exploitation_in.md)
-- [Auditing Agent Harness Safety](llm_safety/auditing_agent_harness_safety.md)
-- [Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
-- [Can AI Agents Covertly Sabotage the Training of Their Successors?](llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
-- [Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs](llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md)
-- [CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs](llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms.md)
-- [CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak](llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak.md)
-- [DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection](llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_.md)
-- [Deception by Omission: Language Models Knowingly Hide Their Mistakes](llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes.md)
-- [DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md)
+- [Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training](llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t.md)
+- [Convergent Emergence of In-Context Learning Across Modalities](llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities.md)
+- [Copy-Paste Language Models](llm_pretraining/copy-paste_language_models.md)
+- [CORTEX: Learning to Share and Specialize in Dense Language Models](llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models.md)
+- [Delta-Matching: Closing the Final Gap of Native 8-bit Training for LLMs](llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms.md)
+- [Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
+- [Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width](llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi.md)
+- [Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md)
+- [LinMix: Data Mixing as Linear Domain Attribution](llm_pretraining/linmix_data_mixing_as_linear_domain_attribution.md)
+- [Matryoshka Language Model Suites](llm_pretraining/matryoshka_language_model_suites.md)
 
-[查看全部38篇「安全」论文 →](llm_safety/index.md)
+[查看全部20篇「预训练」论文 →](llm_pretraining/index.md)
 
 ---
 
@@ -193,48 +193,6 @@ item_total: 665
 
 ---
 
-## 📚 预训练 (20) { #llm_pretraining }
-
-- [Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training](llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t.md)
-- [Convergent Emergence of In-Context Learning Across Modalities](llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities.md)
-- [Copy-Paste Language Models](llm_pretraining/copy-paste_language_models.md)
-- [CORTEX: Learning to Share and Specialize in Dense Language Models](llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models.md)
-- [Delta-Matching: Closing the Final Gap of Native 8-bit Training for LLMs](llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms.md)
-- [Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
-- [Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width](llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi.md)
-- [Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md)
-- [LinMix: Data Mixing as Linear Domain Attribution](llm_pretraining/linmix_data_mixing_as_linear_domain_attribution.md)
-- [Matryoshka Language Model Suites](llm_pretraining/matryoshka_language_model_suites.md)
-
-[查看全部20篇「预训练」论文 →](llm_pretraining/index.md)
-
----
-
-## 💬 LLM 其他 (1) { #llm_nlp }
-
-- [Stochastic Estimation of Transduced Language Models](llm_nlp/stochastic_estimation_of_transduced_language_models.md)
-
----
-
-## ✍️ 文本生成 (8) { #nlp_generation }
-
-- [Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models](nlp_generation/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode.md)
-- [Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting](nlp_generation/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin.md)
-- [Gacha Decoding: Eliciting Diverse Generations Through Instruction Following](nlp_generation/gacha_decoding_eliciting_diverse_generations_through_instruction_following.md)
-- [Learned Relay Representations for Forward-Thinking Discrete Diffusion Models](nlp_generation/learned_relay_representations_for_forward-thinking_discrete_diffusion_models.md)
-- [On Trajectory-Aware Training for Masked Diffusion Language Models](nlp_generation/on_trajectory-aware_training_for_masked_diffusion_language_models.md)
-- [One-Step Text Generation by Seq-Drifting](nlp_generation/one-step_text_generation_by_seq-drifting.md)
-- [Online Class Posteriors for Interpretable and Controllable Discrete Diffusion](nlp_generation/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion.md)
-- [Self-Conditioned Flow Map Language Models via Fixed-Point Flows](nlp_generation/self-conditioned_flow_map_language_models_via_fixed-point_flows.md)
-
----
-
-## 🌐 多语言/翻译 (1) { #multilingual_mt }
-
-- [Multilinguality in Hybrid Attention LLMs](multilingual_mt/multilinguality_in_hybrid_attention_llms.md)
-
----
-
 ## 🔍 信息检索/RAG (2) { #information_retrieval }
 
 - [Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries](information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries.md)
@@ -254,6 +212,26 @@ item_total: 665
 - [SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions](code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi.md)
 - [TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases](code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases.md)
 - [Understanding Scattered Forest Search: A Version-Space Perspective on Multi-Turn Program Correction](code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_.md)
+
+---
+
+## 🌐 多语言/翻译 (1) { #multilingual_mt }
+
+- [Multilinguality in Hybrid Attention LLMs](multilingual_mt/multilinguality_in_hybrid_attention_llms.md)
+
+---
+
+## 💬 LLM 其他 (9) { #llm_nlp }
+
+- [Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models](llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode.md)
+- [Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting](llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin.md)
+- [Gacha Decoding: Eliciting Diverse Generations Through Instruction Following](llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following.md)
+- [Learned Relay Representations for Forward-Thinking Discrete Diffusion Models](llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models.md)
+- [On Trajectory-Aware Training for Masked Diffusion Language Models](llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models.md)
+- [One-Step Text Generation by Seq-Drifting](llm_nlp/one-step_text_generation_by_seq-drifting.md)
+- [Online Class Posteriors for Interpretable and Controllable Discrete Diffusion](llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion.md)
+- [Self-Conditioned Flow Map Language Models via Fixed-Point Flows](llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows.md)
+- [Stochastic Estimation of Transduced Language Models](llm_nlp/stochastic_estimation_of_transduced_language_models.md)
 
 ---
 
@@ -342,13 +320,29 @@ item_total: 665
 
 ---
 
-## 🔎 AIGC 检测 (5) { #aigc_detection }
+## 🤖 机器人/具身智能 (35) { #robotics }
 
-- [IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection](aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection.md)
-- [MELD: Multi-Task Equilibrated Learning Detector for AI-Generated Text](aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text.md)
-- [Relative Patch Response Learning for Generalizable AI-Generated Image Detection](aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection.md)
-- [Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech](aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech.md)
-- [Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos.md)
+- [ArticulateArena: A Metric for Articulated Kinematics](robotics/articulatearena_a_metric_for_articulated_kinematics.md)
+- [BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL](robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl.md)
+- [Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds](robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev.md)
+- [Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md)
+- [Brain-Conditioned Action Policies for Neural Motor Decoding](robotics/brain-conditioned_action_policies_for_neural_motor_decoding.md)
+- [Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence](robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence.md)
+- [CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces](robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i.md)
+- [Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
+- [Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration](robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration.md)
+- [DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md)
+
+[查看全部35篇「机器人/具身智能」论文 →](robotics/index.md)
+
+---
+
+## 🚗 自动驾驶 (4) { #autonomous_driving }
+
+- [Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving](autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving.md)
+- [GeoWAM: Visual Geometry World Action Models for Autonomous Driving](autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving.md)
+- [Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving](autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence.md)
+- [MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens](autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens.md)
 
 ---
 
@@ -418,14 +412,6 @@ item_total: 665
 
 ---
 
-## 🛰️ 遥感 (3) { #remote_sensing }
-
-- [ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest](remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest.md)
-- [Towards Active Cross-View Object Geo-Localization](remote_sensing/towards_active_cross-view_object_geo-localization.md)
-- [UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs](remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation.md)
-
----
-
 ## 🧑 人体理解 (2) { #human_understanding }
 
 - [IMU4D: 4D Human-Object Understanding from Wearable IMUs](human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus.md)
@@ -448,32 +434,6 @@ item_total: 665
 
 ---
 
-## 🚗 自动驾驶 (4) { #autonomous_driving }
-
-- [Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving](autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving.md)
-- [GeoWAM: Visual Geometry World Action Models for Autonomous Driving](autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving.md)
-- [Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving](autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence.md)
-- [MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens](autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens.md)
-
----
-
-## 🤖 机器人/具身智能 (35) { #robotics }
-
-- [ArticulateArena: A Metric for Articulated Kinematics](robotics/articulatearena_a_metric_for_articulated_kinematics.md)
-- [BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL](robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl.md)
-- [Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds](robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev.md)
-- [Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md)
-- [Brain-Conditioned Action Policies for Neural Motor Decoding](robotics/brain-conditioned_action_policies_for_neural_motor_decoding.md)
-- [Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence](robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence.md)
-- [CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces](robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i.md)
-- [Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
-- [Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration](robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration.md)
-- [DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md)
-
-[查看全部35篇「机器人/具身智能」论文 →](robotics/index.md)
-
----
-
 ## 🎮 强化学习 (47) { #reinforcement_learning }
 
 - [A Finite-Sample Analysis of Quantile Temporal-Difference Learning](reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning.md)
@@ -491,21 +451,20 @@ item_total: 665
 
 ---
 
-## 🎁 推荐系统 (1) { #recommender }
+## 📦 模型压缩 (23) { #model_compression }
 
-- [UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents](recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age.md)
+- [Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models](model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres.md)
+- [Disaggregated Quantization: Specializing LLM Prefill and Decode](model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode.md)
+- [Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores](model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el.md)
+- [Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?](model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod.md)
+- [Does the VGGT Family Need All Its Layers?](model_compression/does_the_vggt_family_need_all_its_layers.md)
+- [From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation](model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio.md)
+- [Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks](model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco.md)
+- [JARQ: Joint Alternating Refinement for Quantization](model_compression/jarq_joint_alternating_refinement_for_quantization.md)
+- [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization.md)
+- [LinQuant: Functional Invariances for Low-Precision Linear Recurrences](model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences.md)
 
----
-
-## 🔄 自监督/表示学习 (7) { #self_supervised }
-
-- [From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows](self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows.md)
-- [Global Average Precision for Representation Learning](self_supervised/global_average_precision_for_representation_learning.md)
-- [Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection](self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection.md)
-- [Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data](self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long.md)
-- [SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations](self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati.md)
-- [Scalable Patch-Level Self-Supervised Learning](self_supervised/scalable_patch-level_self-supervised_learning.md)
-- [World Modeling Through Spectral Alignment](self_supervised/world_modeling_through_spectral_alignment.md)
+[查看全部23篇「模型压缩」论文 →](model_compression/index.md)
 
 ---
 
@@ -543,6 +502,18 @@ item_total: 665
 
 ---
 
+## 🔄 自监督/表示学习 (7) { #self_supervised }
+
+- [From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows](self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows.md)
+- [Global Average Precision for Representation Learning](self_supervised/global_average_precision_for_representation_learning.md)
+- [Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection](self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection.md)
+- [Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data](self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long.md)
+- [SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations](self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati.md)
+- [Scalable Patch-Level Self-Supervised Learning](self_supervised/scalable_patch-level_self-supervised_learning.md)
+- [World Modeling Through Spectral Alignment](self_supervised/world_modeling_through_spectral_alignment.md)
+
+---
+
 ## 🔗 因果推理 (6) { #causal_inference }
 
 - [CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists](causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien.md)
@@ -551,40 +522,6 @@ item_total: 665
 - [Discrete Score Matching Enables Causal Discovery from Count Data](causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data.md)
 - [From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification](causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i.md)
 - [Hessian Rank Constraint for Learning Structure of Nonlinear Latent Variable Models](causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode.md)
-
----
-
-## 🔬 可解释性 (30) { #interpretability }
-
-- [A Theory of Platonic Representations in Language Models](interpretability/a_theory_of_platonic_representations_in_language_models.md)
-- [Beliefs in feedback: Factored representations of interacting agents in transformers](interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme.md)
-- [Bilinear autoencoders find interpretable manifolds](interpretability/bilinear_autoencoders_find_interpretable_manifolds.md)
-- [CANS: Capability-Preserving Neuron Steering for Large Language Models](interpretability/cans_capability-preserving_neuron_steering_for_large_language_models.md)
-- [Causal and Interpretable Structures in LLM Compositional Tasks](interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks.md)
-- [Cognitive Expert Language Models Better Align with the Corresponding Brain Systems](interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste.md)
-- [D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders](interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md)
-- [dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_.md)
-- [Disentangling Latent Embeddings with Sparse Linear Concept Cones (SLiCC)](interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc.md)
-- [Efficiency and robustness partition the solution space for memory in recurrent networks](interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n.md)
-
-[查看全部30篇「可解释性」论文 →](interpretability/index.md)
-
----
-
-## 📦 模型压缩 (23) { #model_compression }
-
-- [Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models](model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres.md)
-- [Disaggregated Quantization: Specializing LLM Prefill and Decode](model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode.md)
-- [Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores](model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el.md)
-- [Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?](model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod.md)
-- [Does the VGGT Family Need All Its Layers?](model_compression/does_the_vggt_family_need_all_its_layers.md)
-- [From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation](model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio.md)
-- [Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks](model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco.md)
-- [JARQ: Joint Alternating Refinement for Quantization](model_compression/jarq_joint_alternating_refinement_for_quantization.md)
-- [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization.md)
-- [LinQuant: Functional Invariances for Low-Precision Linear Recurrences](model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences.md)
-
-[查看全部23篇「模型压缩」论文 →](model_compression/index.md)
 
 ---
 
@@ -618,6 +555,50 @@ item_total: 665
 
 ---
 
+## 🔒 安全 (38) { #llm_safety }
+
+- [Agent Harness Distillation: Inference-Time Harness Extraction and Exploitation in Autonomous Multi-Agent Systems](llm_safety/agent_harness_distillation_inference-time_harness_extraction_and_exploitation_in.md)
+- [Auditing Agent Harness Safety](llm_safety/auditing_agent_harness_safety.md)
+- [Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
+- [Can AI Agents Covertly Sabotage the Training of Their Successors?](llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
+- [Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs](llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md)
+- [CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs](llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms.md)
+- [CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak](llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak.md)
+- [DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection](llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_.md)
+- [Deception by Omission: Language Models Knowingly Hide Their Mistakes](llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes.md)
+- [DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md)
+
+[查看全部38篇「安全」论文 →](llm_safety/index.md)
+
+---
+
+## 🔬 可解释性 (30) { #interpretability }
+
+- [A Theory of Platonic Representations in Language Models](interpretability/a_theory_of_platonic_representations_in_language_models.md)
+- [Beliefs in feedback: Factored representations of interacting agents in transformers](interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme.md)
+- [Bilinear autoencoders find interpretable manifolds](interpretability/bilinear_autoencoders_find_interpretable_manifolds.md)
+- [CANS: Capability-Preserving Neuron Steering for Large Language Models](interpretability/cans_capability-preserving_neuron_steering_for_large_language_models.md)
+- [Causal and Interpretable Structures in LLM Compositional Tasks](interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks.md)
+- [Cognitive Expert Language Models Better Align with the Corresponding Brain Systems](interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste.md)
+- [D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders](interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md)
+- [dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_.md)
+- [Disentangling Latent Embeddings with Sparse Linear Concept Cones (SLiCC)](interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc.md)
+- [Efficiency and robustness partition the solution space for memory in recurrent networks](interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n.md)
+
+[查看全部30篇「可解释性」论文 →](interpretability/index.md)
+
+---
+
+## 🔎 AIGC 检测 (5) { #aigc_detection }
+
+- [IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection](aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection.md)
+- [MELD: Multi-Task Equilibrated Learning Detector for AI-Generated Text](aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text.md)
+- [Relative Patch Response Learning for Generalizable AI-Generated Image Detection](aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection.md)
+- [Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech](aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech.md)
+- [Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos.md)
+
+---
+
 ## 🏥 医学图像 (4) { #medical_imaging }
 
 - [A Common Measure of Communication for Speech Brain-Computer Interfaces](medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces.md)
@@ -644,7 +625,7 @@ item_total: 665
 
 ---
 
-## ⚛️ 物理/科学计算 (18) { #physics }
+## ⚛️ 物理/科学计算 (23) { #physics }
 
 - [Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems](physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem.md)
 - [Continuous-Time Trajectory Generation from Discrete Observations with Stochasticity](physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic.md)
@@ -657,22 +638,21 @@ item_total: 665
 - [Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space](physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi.md)
 - [LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs](physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips.md)
 
-[查看全部18篇「物理/科学计算」论文 →](physics/index.md)
+[查看全部23篇「物理/科学计算」论文 →](physics/index.md)
 
 ---
 
-## 🧮 科学计算 (2) { #scientific_computing }
+## 🛰️ 遥感 (3) { #remote_sensing }
 
-- [Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression](scientific_computing/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression.md)
-- [SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception](scientific_computing/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception.md)
+- [ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest](remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest.md)
+- [Towards Active Cross-View Object Geo-Localization](remote_sensing/towards_active_cross-view_object_geo-localization.md)
+- [UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs](remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation.md)
 
 ---
 
-## 🌍 地球科学 (3) { #earth_science }
+## 🎁 推荐系统 (1) { #recommender }
 
-- [RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling](earth_science/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling.md)
-- [SPBench: A Multi-Task Evaluation Benchmark for Exploration Seismic Processing](earth_science/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing.md)
-- [Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting](earth_science/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona.md)
+- [UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents](recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age.md)
 
 ---
 

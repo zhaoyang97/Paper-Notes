@@ -26,7 +26,7 @@ item_total: 4
 
 **🔬 ICLR2027** · **4** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (3)](../../AAAI2027/autonomous_driving/index.md) · [🧠 NeurIPS2026 (60)](../../NeurIPS2026/autonomous_driving/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/autonomous_driving/index.md) · [🎞️ ECCV2026 (162)](../../ECCV2026/autonomous_driving/index.md) · [📷 CVPR2026 (176)](../../CVPR2026/autonomous_driving/index.md) · [🔬 ICLR2026 (54)](../../ICLR2026/autonomous_driving/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (3)](../../AAAI2027/autonomous_driving/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/autonomous_driving/index.md) · [🎞️ ECCV2026 (33)](../../ECCV2026/autonomous_driving/index.md) · [📷 CVPR2026 (176)](../../CVPR2026/autonomous_driving/index.md) · [🔬 ICLR2026 (53)](../../ICLR2026/autonomous_driving/index.md) · [🧪 ICML2026 (8)](../../ICML2026/autonomous_driving/index.md)
 
 🔥 **高频主题：** 自动驾驶 ×3
 

@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 图学习论文汇总 · 118篇论文解读
+  ICLR2026 图学习论文汇总 · 119篇论文解读
 description: >-
-  118篇ICLR2026的图学习方向论文解读，涵盖图神经网络、LLM、扩散模型、推理、对齐/RLHF、异常检测等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  119篇ICLR2026的图学习方向论文解读，涵盖图神经网络、LLM、扩散模型、推理、对齐/RLHF、异常检测等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "图学习"
@@ -15,85 +15,189 @@ tags:
   - "对齐/RLHF"
   - "异常检测"
 item_list:
-  - u: "a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/"
-    t: "A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks"
   - u: "actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/"
     t: "Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference"
+  - u: "compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/"
+    t: "Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering"
+  - u: "exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/"
+    t: "Exchangeability of GNN Representations with Applications to Graph Retrieval"
+  - u: "learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/"
+    t: "Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment"
+  - u: "multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/"
+    t: "Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models"
+  - u: "one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/"
+    t: "One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype"
+  - u: "relational_graph_transformer/"
+    t: "Relational Graph Transformer"
+  - u: "ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/"
+    t: "RAS: Retrieval-And-Structuring for Knowledge-Intensive LLM Generation"
+  - u: "cooperative_sheaf_neural_networks/"
+    t: "Cooperative Sheaf Neural Networks"
+  - u: "hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/"
+    t: "HYPER: A Foundation Model for Inductive Link Prediction with Knowledge Hypergraphs"
+  - u: "are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/"
+    t: "Are We Measuring Oversmoothing in Graph Neural Networks Correctly?"
+  - u: "improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/"
+    t: "Improving Long-Range Interactions in Graph Neural Simulators via Hamiltonian Dynamics"
+  - u: "pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/"
+    t: "Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding"
+  - u: "structurally_human_semantically_biased_detecting_llm-generated_references_with_e/"
+    t: "Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs"
+  - u: "entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/"
+    t: "Entropy-Guided Dynamic Tokens for Graph-LLM Alignment in Molecular Understanding"
+  - u: "graph_tokenization_for_bridging_graphs_and_transformers/"
+    t: "Graph Tokenization for Bridging Graphs and Transformers"
+  - u: "learning_concept_bottleneck_models_from_mechanistic_explanations/"
+    t: "Learning Concept Bottleneck Models from Mechanistic Explanations"
+  - u: "graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/"
+    t: "GRAPHITE: Graph Homophily Booster — Reimagining the Role of Discrete Features in Heterophilic Graph Learning"
+  - u: "logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks/"
+    t: "LogicXGNN: Grounded Logical Rules for Explaining Graph Neural Networks"
+  - u: "relatron_automating_relational_machine_learning_over_relational_databases/"
+    t: "Relatron: Automating Relational Machine Learning over Relational Databases"
+  - u: "beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/"
+    t: "Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs"
+  - u: "graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/"
+    t: "GraphUniverse: Synthetic Graph Generation for Evaluating Inductive Generalization"
+  - u: "inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/"
+    t: "Inductive Reasoning for Temporal Knowledge Graphs with Emerging Entities"
+  - u: "on_the_expressive_power_of_gnns_for_boolean_satisfiability/"
+    t: "On the Expressive Power of GNNs for Boolean Satisfiability"
+  - u: "towards_improved_sentence_representations_using_token_graphs/"
+    t: "Towards Improved Sentence Representations using Token Graphs"
+  - u: "ell_1_latent_distance_based_continuous-time_graph_representation/"
+    t: "$\\ell_1$ Latent Distance Based Continuous-Time Graph Representation"
+  - u: "sog_k_one_llm_token_for_explicit_graph_structural_understanding/"
+    t: "<SOG$_k$>: One LLM Token for Explicit Graph Structural Understanding"
+  - u: "a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/"
+    t: "A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks"
   - u: "adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/"
     t: "Adaptive Mixture of Disentangled Experts for Dynamic Graph Out-of-Distribution Generalization"
   - u: "adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/"
     t: "AdaSpec: Adaptive Spectrum for Enhanced Node Distinguishability"
-  - u: "ads-gnn_-_a_conformally_equivariant_graph_neural_network/"
-    t: "AdS-GNN - a Conformally Equivariant Graph Neural Network"
-  - u: "are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/"
-    t: "Are We Measuring Oversmoothing in Graph Neural Networks Correctly?"
-  - u: "atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/"
-    t: "AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM"
-  - u: "atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/"
-    t: "Atomic HINs: Entity-Attribute Duality for Heterogeneous Graph Modeling"
-  - u: "beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/"
-    t: "Beyond Entity Correlations: Disentangling Event Causal Puzzles in Temporal Knowledge Graphs"
-  - u: "beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/"
-    t: "Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs"
-  - u: "bridging_input_feature_spaces_towards_graph_foundation_models/"
-    t: "Bridging Input Feature Spaces Towards Graph Foundation Models"
-  - u: "bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/"
-    t: "Bridging ML and Algorithms: Comparison of Hyperbolic Embeddings"
-  - u: "bures-wasserstein_flow_matching_for_graph_generation/"
-    t: "Bures-Wasserstein Flow Matching for Graph Generation"
-  - u: "canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/"
-    t: "Canonical Tree Cover Neural Networks for Expressive and Invariant Graph Learning"
-  - u: "checkmate_watermarking_graph_diffusion_models_in_polynomial_time/"
-    t: "CheckMate! Watermarking Graph Diffusion Models in Polynomial Time"
-  - u: "clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/"
-    t: "CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering"
-  - u: "compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/"
-    t: "Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering"
-  - u: "confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/"
-    t: "Confident Block Diagonal Structure-Aware Invariable Graph Completion for Incomplete Multi-view Clustering"
-  - u: "constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/"
-    t: "Constant Degree Matrix-Driven Incomplete Multi-View Clustering via Connectivity-Structure and Embedding Tensor Learning"
-  - u: "contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/"
-    t: "Contraction and Hourglass Persistence for Learning on Graphs, Simplices, and Cells"
-  - u: "controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/"
-    t: "Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs"
-  - u: "cooperative_sheaf_neural_networks/"
-    t: "Cooperative Sheaf Neural Networks"
-  - u: "cords_-_continuous_representations_of_discrete_structures/"
-    t: "CORDS - Continuous Representations of Discrete Structures"
-  - u: "damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/"
-    t: "DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS"
-  - u: "dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/"
-    t: "DHG-Bench: A Comprehensive Benchmark for Deep Hypergraph Learning"
-  - u: "differentiable_lifting_for_topological_neural_networks/"
-    t: "Differentiable Lifting for Topological Neural Networks"
-  - u: "directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/"
-    t: "Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding"
-  - u: "discrete_bayesian_sample_inference_for_graph_generation/"
-    t: "Discrete Bayesian Sample Inference for Graph Generation"
-  - u: "diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/"
-    t: "Diverse and Sparse Mixture-of-Experts for Causal Subgraph–Based Out-of-Distribution Graph Learning"
-  - u: "dr-ggad_dual_residual_centering_for_mitigating_anomaly_nondiscriminativity_in_ge/"
-    t: "DR-GGAD: Dual Residual Centering for Mitigating Anomaly Non‑Discriminativity in Generalist Graph Anomaly Detection"
-item_total: 118
+item_total: 119
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🕸️ 图学习
 
-**🔬 ICLR2026** · **118** 篇论文解读
+**🔬 ICLR2026** · **119** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [💬 ACL2026 (24)](../../ACL2026/graph_learning/index.md) · [🧪 ICML2026 (35)](../../ICML2026/graph_learning/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/graph_learning/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/graph_learning/index.md) · [📹 ICCV2025 (1)](../../ICCV2025/graph_learning/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (8)](../../ICLR2027/graph_learning/index.md) · [🤖 AAAI2027 (7)](../../AAAI2027/graph_learning/index.md) · [🧠 NeurIPS2026 (4)](../../NeurIPS2026/graph_learning/index.md) · [💬 EMNLP2026 (2)](../../EMNLP2026/graph_learning/index.md) · [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [💬 ACL2026 (24)](../../ACL2026/graph_learning/index.md)
 
 🔥 **高频主题：** 图神经网络 ×14 · LLM ×7 · 扩散模型 ×6 · 推理 ×5 · 对齐/RLHF ×4
-
-**[A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks](a_graph_meta-network_for_learning_on_kolmogorovarnold_networks.md)**
-
-:   本文证明 Kolmogorov–Arnold 网络（KAN）和 MLP 共享同样的神经元置换对称性，据此把一个训练好的 KAN 编码成「KAN-graph」（节点是神经元、边携带那条边上一维函数的参数），并设计首个直接在 KAN 上做学习的权重空间架构 WS-KAN（一个双向消息传递 GNN），在预测精度、分类 INR、预测剪枝掩码等任务上大幅超过对称性无关的基线。
 
 **[Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference](actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc.md)**
 
 :   这是一篇大规模、可控的实证研究，系统对比 LLM 处理文本图的三种"交互模式"——直接 prompting、ReAct 式工具调用、以及让 LLM 写代码查图的 Graph-as-Code——发现**让 LLM 自己写代码操作图**（而不是把图塞进 prompt）在节点分类上整体最强，尤其在长文本、高度数的稠密图上优势巨大，并且它能在结构、特征、标签三种信号间自适应地切换依赖。
+
+**[Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering](compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering.md)**
+
+:   CoCo 用图卷积滤波从局部（邻接图）和全局（图扩散矩阵）两个视图提取互补的节点表示，再用一个共享的低秩子空间把两视图压成紧致嵌入以去冗余去噪（紧致性），最后用跨视图的相似度分布一致性损失打通两边语义（一致性），在五个图聚类基准上全面超过现有 SOTA。
+
+**[Exchangeability of GNN Representations with Applications to Graph Retrieval](exchangeability_of_gnn_representations_with_applications_to_graph_retrieval.md)**
+
+:   本文发现并证明了一个全新的概率对称性——经标准训练的 GNN 节点嵌入在维度轴上是**可交换随机变量**，并利用这一性质把高维传输相似度近似成一维排序后的欧氏相似度，从而首次为非对称图相似度设计出统一的 LSH 检索框架 GraphHash。
+
+**[Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment](learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment.md)**
+
+:   针对多模态知识图谱实体对齐中普遍存在的"双层噪声对应"（实体-属性层 + 跨图层），本文提出 RULE 框架：用"不确定性 + 共识"两条准则估计每个对应关系的可靠度，据此在属性融合和跨图对齐时抑制噪声，并在测试时用 MLLM 推理挖掘隐含的属性关联，在五个基准上平均 H@1 比第二名高出 5 个点以上。
+
+**[Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models](multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models.md)**
+
+:   本文用微分几何的"流形粘接"视角重构多域图预训练：把任意图数据集融合进一个统一、光滑的黎曼流形上，从而第一次给"知识如何跨域整合与迁移"提供了严格的理论刻画，并据此提出可量化迁移难度、带几何缩放律的 GRAPHGLUE 框架。
+
+**[One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype](one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_.md)**
+
+:   UniImb 用一套"动态平衡原型 + 负载均衡正则"的统一框架，同时解决图分类里的**类别不平衡**（少数类样本太少）和**拓扑不平衡**（小图被大图淹没）两类问题，在 19 个数据集、对比 23 个基线上取得全面领先。
+
+**[Relational Graph Transformer](relational_graph_transformer.md)**
+
+:   提出 RelGT，首个专为关系型数据库设计的图 Transformer，通过多元素 Token 化（特征/类型/跳距/时间/局部结构 5 元组）和局部-全局混合注意力机制，在 RelBench 基准的 21 个任务上一致超越 GNN 基线，最高提升 18%。
+
+**[RAS: Retrieval-And-Structuring for Knowledge-Intensive LLM Generation](ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation.md)**
+
+:   提出 RAS 框架，在推理时为每个问题动态构建查询特定的知识图谱，通过迭代检索规划、文本到三元组转换和图增强回答三个阶段实现结构化推理，在 7 个知识密集型基准上对开源和闭源 LLM 分别取得最高 7.0% 和 8.7% 的提升。
+
+**[Cooperative Sheaf Neural Networks](cooperative_sheaf_neural_networks.md)**
+
+:   提出在有向图上定义 cellular sheaf 的 in/out-degree Laplacian，构建 Cooperative Sheaf Neural Network (CSNN)，使节点能独立选择信息传播/接收策略，从而同时缓解过度挤压(oversquashing)和处理异配(heterophilic)任务。
+
+**[HYPER: A Foundation Model for Inductive Link Prediction with Knowledge Hypergraphs](hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph.md)**
+
+:   HYPER 是首个面向知识超图的链接预测基础模型，通过把"关系之间的位置交互"编码成可迁移的基础关系，让模型零样本泛化到含全新实体、全新关系、且元数（arity）任意的超图。
+
+**[Are We Measuring Oversmoothing in Graph Neural Networks Correctly?](are_we_measuring_oversmoothing_in_graph_neural_networks_correctly.md)**
+
+:   指出广泛使用的Dirichlet energy指标无法在实际场景中正确捕获GNN过平滑现象，提出以特征表征的数值秩/有效秩（effective rank）作为替代度量。在深度2–24、各深度独立训练的设定下，Erank与准确率的平均相关性达0.91（且方向一致为正），而Dirichlet energy平均仅−0.72、相关方向在数据集间反复横跳（在大规模OGB-Arxiv等场景下尤其失效）；并从理论上证明对线性及非负权重的非线性GNN族其特征矩阵数值秩收敛到1（秩坍塌），从而把过平滑重新定义为秩坍塌而非特征向量对齐。
+
+**[Improving Long-Range Interactions in Graph Neural Simulators via Hamiltonian Dynamics](improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn.md)**
+
+:   提出 Information-preserving Graph Neural Simulators (IGNS)，利用 port-Hamiltonian 动力学结构在图上保持信息不耗散，结合 warmup 初始化、几何编码和多步训练目标，在 6 个物理仿真基准上全面超越现有图神经仿真器。
+
+**[Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding](pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding.md)**
+
+:   提出 HMAGAT，用有向超图注意力网络替代 GNN 的成对消息传递来建模多智能体路径规划中的群体交互，仅用 1M 参数和 1% 训练数据即超越 85M 参数的 SOTA 模型。
+
+**[Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs](structurally_human_semantically_biased_detecting_llm-generated_references_with_e.md)**
+
+:   通过构建 10000 篇论文的配对引用图（人类 vs GPT-4o 生成 vs 随机基线），发现 LLM 生成的参考文献在图拓扑结构上与人类几乎不可区分（RF 仅 60% 准确率），但语义嵌入可有效检测（RF 83%，GNN 93%），说明 LLM 精确模仿了引用拓扑但留下了可检测的语义指纹。
+
+**[Entropy-Guided Dynamic Tokens for Graph-LLM Alignment in Molecular Understanding](entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding.md)**
+
+:   提出 EDT-Former（Entropy-guided Dynamic Token Transformer），通过熵引导的动态token生成机制，在冻结图编码器和LLM之间建立高效对齐，无需微调LLM主干网络即在分子问答、分子指令和属性预测等多个基准上达到SOTA。
+
+**[Graph Tokenization for Bridging Graphs and Transformers](graph_tokenization_for_bridging_graphs_and_transformers.md)**
+
+:   提出 GraphTokenizer 框架，将图通过可逆的频率引导序列化转换为符号序列，再用 BPE 学习图子结构词汇表，使标准 Transformer（如 BERT/GTE）无需任何架构修改即可直接处理图数据，在 14 个 benchmark 上达到 SOTA。
+
+**[Learning Concept Bottleneck Models from Mechanistic Explanations](learning_concept_bottleneck_models_from_mechanistic_explanations.md)**
+
+:   提出 Mechanistic CBM (M-CBM)，利用 Sparse Autoencoder 从黑盒模型自身学到的特征中提取概念，再由多模态 LLM 命名和标注，构建可解释的 Concept Bottleneck Model，在控制信息泄露的条件下显著优于现有 CBM 方法。
+
+**[GRAPHITE: Graph Homophily Booster — Reimagining the Role of Discrete Features in Heterophilic Graph Learning](graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili.md)**
+
+:   提出 GRAPHITE，一种通过引入"特征节点"作为 hub 间接连接共享特征的节点来**直接提升图同质性**的非学习图变换方法，首次从"改变图结构"而非"改变 GNN 架构"的角度解决异质图问题，在 Actor 等困难基准上显著超越 27 种 SOTA 方法。
+
+**[LogicXGNN: Grounded Logical Rules for Explaining Graph Neural Networks](logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks.md)**
+
+:   LogicXGNN 提出了一种从已训练的图神经网络中提取可解释一阶逻辑规则的 post-hoc 框架：通过图结构哈希和隐藏层嵌入模式识别谓词、用决策树确定判别式 DNF 规则结构、并将抽象谓词接地到输入空间，最终生成可替代原始 GNN 的规则化分类器，同时可作为可控的图生成模型。
+
+**[Relatron: Automating Relational Machine Learning over Relational Databases](relatron_automating_relational_machine_learning_over_relational_databases.md)**
+
+:   系统比较关系深度学习（RDL/GNN）和深度特征合成（DFS）在关系数据库预测任务上的性能，发现两者各有优势且高度任务依赖，提出 Relatron——基于任务嵌入的元选择器，通过 RDB 任务同质性和亲和力嵌入实现自动架构选择，在联合架构-超参搜索中提升达 18.5%。
+
+**[Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs](beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs.md)**
+
+:   首次提出针对多重图（multigraph）的神经组合优化路由方法 GMS，包含直接在多重图上边级自回归构造的 GMS-EB 和先学习剪枝再节点级路由的双头 GMS-DH 两个变体，在非对称多目标 TSP 和 CVRP 上实现了接近精确求解器 LKH 的性能且速度快数十倍。
+
+**[GraphUniverse: Synthetic Graph Generation for Evaluating Inductive Generalization](graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization.md)**
+
+:   提出 GraphUniverse 框架，通过分层生成具有持久语义社区的图族（graph families），首次实现对图学习模型归纳泛化能力的系统性评估，揭示了 transductive 性能无法可靠预测 inductive 泛化能力这一关键发现。
+
+**[Inductive Reasoning for Temporal Knowledge Graphs with Emerging Entities](inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities.md)**
+
+:   针对时序知识图谱里「没有任何历史交互」的新增实体，TransFIR 用一个 BERT 文本嵌入 + 可学习 VQ 码本把实体归入语义簇，再把语义相似的已知实体的交互链模式迁移过去，从而避免表征坍缩，在四个基准上 MRR 平均提升 28.6%。
+
+**[On the Expressive Power of GNNs for Boolean Satisfiability](on_the_expressive_power_of_gnns_for_boolean_satisfiability.md)**
+
+:   从 Weisfeiler-Leman (WL) 测试角度严格证明了完整的 WL 层级无法区分可满足与不可满足的 3-SAT 实例，揭示了 GNN 用于 SAT 求解的理论表达力极限，同时识别出平面 SAT 和随机 SAT 等 GNN 可成功区分的正面实例族。
+
+**[Towards Improved Sentence Representations using Token Graphs](towards_improved_sentence_representations_using_token_graphs.md)**
+
+:   提出 Glot，一种轻量结构感知池化模块，将冻结 LLM 的 token 级隐状态构建为潜在相似性图，通过 GNN 细化后聚合为句子表征，在 GLUE/MTEB 上与微调方法竞争力相当但仅需 20× 更少参数和 100× 更快训练。
+
+**[$\ell_1$ Latent Distance Based Continuous-Time Graph Representation](ell_1_latent_distance_based_continuous-time_graph_representation.md)**
+
+:   用 ℓ1 距离替换现有连续时间图表示中违反三角不等式的平方 ℓ2 距离，推导出闭合形式的分段指数积分，并通过次梯度方法解决不可微难题，在 11 个数据集的三类评估任务上全面超越 GRASSP 等 8 个基线。
+
+**[<SOG$_k$>: One LLM Token for Explicit Graph Structural Understanding](sog_k_one_llm_token_for_explicit_graph_structural_understanding.md)**
+
+:   本文把整张图或目标节点的拓扑压缩成一个与 LLM 原生词表共存的离散结构 token `<SOG$_k$>`，再用结构问答把它和文本 token 对齐，从而在分子图分类和节点分类上用极少 token 显著提升 LLM 的图结构理解能力。
+
+**[A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks](a_graph_meta-network_for_learning_on_kolmogorovarnold_networks.md)**
+
+:   本文证明 Kolmogorov–Arnold 网络（KAN）和 MLP 共享同样的神经元置换对称性，据此把一个训练好的 KAN 编码成「KAN-graph」（节点是神经元、边携带那条边上一维函数的参数），并设计首个直接在 KAN 上做学习的权重空间架构 WS-KAN（一个双向消息传递 GNN），在预测精度、分类 INR、预测剪枝掩码等任务上大幅超过对称性无关的基线。
 
 **[Adaptive Mixture of Disentangled Experts for Dynamic Graph Out-of-Distribution Generalization](adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g.md)**
 
@@ -107,10 +211,6 @@ item_total: 118
 
 :   这篇论文把点云从平直欧氏空间"抬升"到高一维的反德西特（AdS）空间，借助物理里 AdS 等距变换 ⇔ 边界共形变换的对应关系，构造出第一个对**完整共形群**（含平移、旋转、缩放，乃至非仿射的特殊共形变换）等变的图神经网络 AdS-GNN，并在超像素 MNIST、形状分割和 Ising 模型关联函数等任务上展现出更强的尺度泛化能力，还能从训练好的网络里直接读出共形维数这种物理上有意义的普适量。
 
-**[Are We Measuring Oversmoothing in Graph Neural Networks Correctly?](are_we_measuring_oversmoothing_in_graph_neural_networks_correctly.md)**
-
-:   指出广泛使用的Dirichlet energy指标无法在实际场景中正确捕获GNN过平滑现象，提出以特征表征的数值秩/有效秩（effective rank）作为替代度量。在深度2–24、各深度独立训练的设定下，Erank与准确率的平均相关性达0.91（且方向一致为正），而Dirichlet energy平均仅−0.72、相关方向在数据集间反复横跳（在大规模OGB-Arxiv等场景下尤其失效）；并从理论上证明对线性及非负权重的非线性GNN族其特征矩阵数值秩收敛到1（秩坍塌），从而把过平滑重新定义为秩坍塌而非特征向量对齐。
-
 **[AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM](atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram.md)**
 
 :   AtlasKV 把知识图谱里的每条三元组直接转成 Q-K-V 数据并以注意力的方式注入 LLM，再用层次化键值剪枝把复杂度从线性压到次线性，从而在 20GB 显存内为 LLM 接入十亿级（1B triples）知识图谱，无需外部检索器、无需长上下文、也无需为新知识重训。
@@ -122,10 +222,6 @@ item_total: 118
 **[Beyond Entity Correlations: Disentangling Event Causal Puzzles in Temporal Knowledge Graphs](beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle.md)**
 
 :   本文提出 HEDRA，第一个在时序知识图谱（TKG）**事件级别**做异质因果解耦的表示学习框架，通过反事实检测、工具变量引导、演化正交三个模块逐级剥离非因果、伪因果，并分离动态/静态因果，在五个真实数据集上取得 SOTA。
-
-**[Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs](beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs.md)**
-
-:   首次提出针对多重图（multigraph）的神经组合优化路由方法 GMS，包含直接在多重图上边级自回归构造的 GMS-EB 和先学习剪枝再节点级路由的双头 GMS-DH 两个变体，在非对称多目标 TSP 和 CVRP 上实现了接近精确求解器 LKH 的性能且速度快数十倍。
 
 **[Bridging Input Feature Spaces Towards Graph Foundation Models](bridging_input_feature_spaces_towards_graph_foundation_models.md)**
 
@@ -151,10 +247,6 @@ item_total: 118
 
 :   CLAUSE 把知识图谱多跳问答中"该检索什么上下文"本身当成一个带预算的序列决策问题，用三个协作的神经符号智能体（建子图 / 走路径 / 选证据）在「边数 / 步数 / token」三类资源约束下联合优化，配合提出的 LC-MAPPO 约束式多智能体 PPO 训练，单个 checkpoint 就能按每条 query 的预算或价格调节"精度–时延–成本"权衡，无需重训。
 
-**[Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering](compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering.md)**
-
-:   CoCo 用图卷积滤波从局部（邻接图）和全局（图扩散矩阵）两个视图提取互补的节点表示，再用一个共享的低秩子空间把两视图压成紧致嵌入以去冗余去噪（紧致性），最后用跨视图的相似度分布一致性损失打通两边语义（一致性），在五个图聚类基准上全面超过现有 SOTA。
-
 **[Confident Block Diagonal Structure-Aware Invariable Graph Completion for Incomplete Multi-view Clustering](confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl.md)**
 
 :   针对部分视图缺失的不完整多视图聚类（IMVC），本文用一个"置信块对角正则"约束所有视图恢复出**严格一致的局部块对角结构**，再用跨视图的"不变图补全"项把缺失实例的真实结构推断回来，最后联合学一个共识谱聚类表示，在 BBCSport、COIL-20、Caltech-7、BUAA 等基准上全面超过现有 IMVC 方法。
@@ -170,10 +262,6 @@ item_total: 118
 **[Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs](controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_.md)**
 
 :   本文提出 CtrlHGen，把知识图谱上的溯因推理（从观测实体反推合理逻辑假设）升级成"可控"任务——让用户能指定假设的语义方向和结构复杂度；通过子逻辑分解的数据增强缓解"长假设样本稀缺"、用 Dice/Overlap 平滑的语义奖励加上条件遵循奖励缓解"奖励过敏"，在三个 KG 数据集上既更服从控制信号、语义相似度也优于 baseline。
-
-**[Cooperative Sheaf Neural Networks](cooperative_sheaf_neural_networks.md)**
-
-:   提出在有向图上定义 cellular sheaf 的 in/out-degree Laplacian，构建 Cooperative Sheaf Neural Network (CSNN)，使节点能独立选择信息传播/接收策略，从而同时缓解过度挤压(oversquashing)和处理异配(heterophilic)任务。
 
 **[CORDS - Continuous Representations of Discrete Structures](cords_-_continuous_representations_of_discrete_structures.md)**
 
@@ -219,14 +307,6 @@ item_total: 118
 
 :   本文提出"相交块图"(IBG)——一种把有向稀疏大图用 $K\ll N$ 个相交二部块叠加表示的低秩分解，并证明了一个"致密化"版本的弱正则引理，使所需块数 $K$ 只依赖近似精度而与图规模/稀疏度无关，从而让基于 IBG 的神经网络以 $O(N)$（而非 $O(E)$）的时空复杂度在节点分类、时空预测和知识图谱补全上达到 SOTA。
 
-**[$\ell_1$ Latent Distance Based Continuous-Time Graph Representation](ell_1_latent_distance_based_continuous-time_graph_representation.md)**
-
-:   用 ℓ1 距离替换现有连续时间图表示中违反三角不等式的平方 ℓ2 距离，推导出闭合形式的分段指数积分，并通过次梯度方法解决不可微难题，在 11 个数据集的三类评估任务上全面超越 GRASSP 等 8 个基线。
-
-**[Entropy-Guided Dynamic Tokens for Graph-LLM Alignment in Molecular Understanding](entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding.md)**
-
-:   提出 EDT-Former（Entropy-guided Dynamic Token Transformer），通过熵引导的动态token生成机制，在冻结图编码器和LLM之间建立高效对齐，无需微调LLM主干网络即在分子问答、分子指令和属性预测等多个基准上达到SOTA。
-
 **[Escaping the Homophily Trap: A Threshold-free Graph Outlier Detection Framework via Clustering-guided Edge Reweighting](escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v.md)**
 
 :   针对图卷积在异常检测中因"邻居聚合"把正常节点表征污染成异常的"同质性陷阱"，本文提出 CER-GOD：用一个可学习掩码自适应削弱异质邻居之间的边权，再用一个二聚类检测器在无监督下生成伪标签来反过来指导掩码、并直接给出无需阈值的异常分数，配上一个多样性损失防止聚类塌缩，在 8 个基准上刷出新 SOTA（Email 数据集 AUC 96.98%，比次优高 12% 以上）。
@@ -234,10 +314,6 @@ item_total: 118
 **[EvA: Evolutionary Attacks on Graphs](eva_evolutionary_attacks_on_graphs.md)**
 
 :   用精心设计的遗传算法直接在离散的边翻转空间里搜索对抗扰动，绕开梯度松弛与可微代理损失，在节点分类攻击上比 SOTA 的 PRBCD 平均再掉约 11% 准确率，并首次实现对保形预测和鲁棒性证书的图结构攻击。
-
-**[Exchangeability of GNN Representations with Applications to Graph Retrieval](exchangeability_of_gnn_representations_with_applications_to_graph_retrieval.md)**
-
-:   本文发现并证明了一个全新的概率对称性——经标准训练的 GNN 节点嵌入在维度轴上是**可交换随机变量**，并利用这一性质把高维传输相似度近似成一维排序后的欧氏相似度，从而首次为非对称图相似度设计出统一的 LSH 检索框架 GraphHash。
 
 **[Federated Graph-Level Clustering Network with Dual Knowledge Separation](federated_graph-level_clustering_network_with_dual_knowledge_separation.md)**
 
@@ -291,29 +367,25 @@ item_total: 118
 
 :   针对文本属性图，本文不再把 LLM 均匀地用在所有节点上，而是用一个轻量路由器只在 GNN 容易翻车的"异配（heterophilous）/低度数"节点上"瞄一眼"LLM，再用反事实优势信号训练这个不可微的路由决策，在显著减少 LLM 调用的同时把异配节点准确率最多拉高 +13%。
 
-**[Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models](global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la.md)**
-
-:   DyGRASP 用 LLM 的**隐式推理**抓"近期语义依赖"、用**显式推理**抓"全局语义演化"，再与时序 GNN 融合，在动态文本属性图（DyTAG）上把目的节点检索 Hit@10 最高提升 34%，并将 LLM 推理复杂度从 $O(|E|\cdot d)$ 降到 $O(|E|)$。
-
 **[Global and Local Topology-Aware Graph Generation via Dual Conditioning Diffusion](global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion.md)**
 
 :   DualDiff 把图同时拆成节点级（局部）和聚类级（全局）两条扩散支路，并用一套「双向条件」机制让全局与局部信息在去噪过程中交替互为条件，从而在统一隐空间里联合建模 $p(Z_l, Z_g)$，显著提升了通用图与分子图的生成质量。
+
+**[Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models](global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la.md)**
+
+:   DyGRASP 用 LLM 的**隐式推理**抓"近期语义依赖"、用**显式推理**抓"全局语义演化"，再与时序 GNN 融合，在动态文本属性图（DyTAG）上把目的节点检索 Hit@10 最高提升 34%，并将 LLM 推理复杂度从 $O(|E|\cdot d)$ 降到 $O(|E|)$。
 
 **[gLSTM: Mitigating Over-Squashing by Increasing Storage Capacity](glstm_mitigating_over-squashing_by_increasing_storage_capacity.md)**
 
 :   本文把 GNN 的 over-squashing 拆成"灵敏度受限"和"存储容量饱和"两个独立失效模式，提出能单独度量容量瓶颈的 NAR 合成任务，并把 xLSTM 的关联记忆/门控机制搬进消息传递，构造出显式扩大节点存储容量的 gLSTM 架构。
 
-**[GNN-as-Judge: Unleashing the Power of LLMs for Graph Learning with GNN Feedback](gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback.md)**
-
-:   让带结构归纳偏置的 GNN 充当"裁判"，利用 LLM 与 GNN 预测的一致/不一致信号筛选可靠伪标签，再用"指令微调 + 偏好微调"的弱监督算法把伪标签知识蒸馏进 LLM，从而在标注极度稀缺的文本属性图上大幅提升节点分类性能。
-
 **[GNN Explanations that do not Explain and How to find Them](gnn_explanations_that_do_not_explain_and_how_to_find_them.md)**
 
 :   本文揭示了自解释图神经网络（SE-GNN）的一个致命失败模式——模型可以在保持最优精度的同时输出与其真实推理过程毫无关系的"退化解释"，并证明现有大多数忠实度指标识别不出这种解释；为此作者构造了一个可控基准，并提出新指标 EST 能可靠地把这类退化解释判为不忠实。
 
-**[GRAPHITE: Graph Homophily Booster — Reimagining the Role of Discrete Features in Heterophilic Graph Learning](graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili.md)**
+**[GNN-as-Judge: Unleashing the Power of LLMs for Graph Learning with GNN Feedback](gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback.md)**
 
-:   提出 GRAPHITE，一种通过引入"特征节点"作为 hub 间接连接共享特征的节点来**直接提升图同质性**的非学习图变换方法，首次从"改变图结构"而非"改变 GNN 架构"的角度解决异质图问题，在 Actor 等困难基准上显著超越 27 种 SOTA 方法。
+:   让带结构归纳偏置的 GNN 充当"裁判"，利用 LLM 与 GNN 预测的一致/不一致信号筛选可靠伪标签，再用"指令微调 + 偏好微调"的弱监督算法把伪标签知识蒸馏进 LLM，从而在标注极度稀缺的文本属性图上大幅提升节点分类性能。
 
 **[Graph Random Features for Scalable Gaussian Processes](graph_random_features_for_scalable_gaussian_processes.md)**
 
@@ -327,37 +399,21 @@ item_total: 118
 
 :   把 Mamba2 的多头递归重新解释成线图上的图滤波器组，用基于谱残差的 delta 调制把它分成"共享低通滤波器 + 专家高通滤波器"的层次结构 HADES，只用 58.9% 的参数就达到甚至超过 Mamba2 的性能。
 
-**[Graph Tokenization for Bridging Graphs and Transformers](graph_tokenization_for_bridging_graphs_and_transformers.md)**
-
-:   提出 GraphTokenizer 框架，将图通过可逆的频率引导序列化转换为符号序列，再用 BPE 学习图子结构词汇表，使标准 Transformer（如 BERT/GTE）无需任何架构修改即可直接处理图数据，在 14 个 benchmark 上达到 SOTA。
-
 **[Graphon Cross-Validation: Assessing Models on Network Data](graphon_cross-validation_assessing_models_on_network_data.md)**
 
 :   针对网络数据"边不独立"导致传统交叉验证失效的难题，本文提出 **CV-imputation**：把验证集的边当作缺失值用固定概率的 Bernoulli 随机填补来构造训练图，再用仿射变换还原概率矩阵，从而在保持图拓扑不被破坏的前提下，为 graphon 估计方法做超参数调优和模型选择，且理论上验证分数与真实估计误差渐近平行。
-
-**[GraphUniverse: Synthetic Graph Generation for Evaluating Inductive Generalization](graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization.md)**
-
-:   提出 GraphUniverse 框架，通过分层生成具有持久语义社区的图族（graph families），首次实现对图学习模型归纳泛化能力的系统性评估，揭示了 transductive 性能无法可靠预测 inductive 泛化能力这一关键发现。
 
 **[HarmonyGNNs: Harmonizing Heterophily and Homophily in GNNs via Self-Supervised Node Encoding](harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no.md)**
 
 :   HarmonyGNNs 用「师生预测式自监督（JEPA 风格）+ 节点难度驱动的动态掩码」做目标和谐，再用「线性/MLP 投影 + 加权 GCN + 特征级自注意力 + 层次融合」做表示和谐，让同一个无标签框架同时在同配图和异配图上都拿到 SOTA。
 
+**[Healthcare Insurance Fraud Detection via Continual Fiedler Vector Graph Model](healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model.md)**
+
+:   ConFVG 用图拉普拉斯的第二小特征向量（Fiedler 向量）指导图自编码器的掩码策略来在标签稀缺时学结构感知表征，再用子图注意力融合 + Mean Teacher 在无标签的在线流里持续适应不断变化的欺诈模式，实现医保欺诈的实时检测。
+
 **[HGNet: Scalable Foundation Model for Automated Knowledge Graph Generation from Scientific Literature](hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc.md)**
 
 :   提出一个约 3 亿参数的两阶段框架：Z-NERD 用「正交语义分解 + 多尺度 TCQK 注意力」做域无关的多词实体识别，HGNet 用「父/子/同辈三通道消息传递 + 可微层级损失 + 连续抽象场损失」把关系抽取约束成一张逻辑自洽、几何有序的有向无环知识图谱，在 SciERC/SciER/SPHERE 上刷新 SOTA。
-
-**[HYPER: A Foundation Model for Inductive Link Prediction with Knowledge Hypergraphs](hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph.md)**
-
-:   HYPER 是首个面向知识超图的链接预测基础模型，通过把"关系之间的位置交互"编码成可迁移的基础关系，让模型零样本泛化到含全新实体、全新关系、且元数（arity）任意的超图。
-
-**[Improving Long-Range Interactions in Graph Neural Simulators via Hamiltonian Dynamics](improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn.md)**
-
-:   提出 Information-preserving Graph Neural Simulators (IGNS)，利用 port-Hamiltonian 动力学结构在图上保持信息不耗散，结合 warmup 初始化、几何编码和多步训练目标，在 6 个物理仿真基准上全面超越现有图神经仿真器。
-
-**[Inductive Reasoning for Temporal Knowledge Graphs with Emerging Entities](inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities.md)**
-
-:   针对时序知识图谱里「没有任何历史交互」的新增实体，TransFIR 用一个 BERT 文本嵌入 + 可学习 VQ 码本把实体归入语义簇，再把语义相似的已知实体的交互链模式迁移过去，从而避免表征坍缩，在四个基准上 MRR 平均提升 28.6%。
 
 **[Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting](is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for.md)**
 
@@ -375,10 +431,6 @@ item_total: 118
 
 :   LEAP 把"局部欧拉示性变换"（ℓ-ECT）做成一个端到端可训练的局部结构位置编码：对每个节点的 m-hop 邻域算一张可微 ECT 矩阵，再用可学习投影压成低维向量插进 GNN，从而同时编码几何与拓扑信息，且复杂度与一步消息传递同阶。
 
-**[Learning Concept Bottleneck Models from Mechanistic Explanations](learning_concept_bottleneck_models_from_mechanistic_explanations.md)**
-
-:   提出 Mechanistic CBM (M-CBM)，利用 Sparse Autoencoder 从黑盒模型自身学到的特征中提取概念，再由多模态 LLM 命名和标注，构建可解释的 Concept Bottleneck Model，在控制信息泄露的条件下显著优于现有 CBM 方法。
-
 **[Learning from Historical Activations in Graph Neural Networks](learning_from_historical_activations_in_graph_neural_networks.md)**
 
 :   提出 HISTOGRAPH——一个两阶段注意力 readout 层，把 GNN 各层（而非仅最后一层）的"历史激活"当成一条轨迹序列来池化，先做层间注意力再做节点间注意力，在深层 GNN 上显著缓解过平滑并提升图分类性能。
@@ -386,14 +438,6 @@ item_total: 118
 **[Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors](learning_posterior_predictive_distributions_for_node_classification_from_synthet.md)**
 
 :   把表格领域的 Prior-Fitted Network（PFN）范式搬到图上，只在数千张由可控先验生成的合成图上预训练一个模型 NodePFN，就能对任意真实图做免训练、单次前向的通用节点分类，在 23 个 benchmark 上拿到 71.27% 平均准确率。
-
-**[Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment](learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment.md)**
-
-:   针对多模态知识图谱实体对齐中普遍存在的"双层噪声对应"（实体-属性层 + 跨图层），本文提出 RULE 框架：用"不确定性 + 共识"两条准则估计每个对应关系的可靠度，据此在属性融合和跨图对齐时抑制噪声，并在测试时用 MLLM 推理挖掘隐含的属性关联，在五个基准上平均 H@1 比第二名高出 5 个点以上。
-
-**[LogicXGNN: Grounded Logical Rules for Explaining Graph Neural Networks](logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks.md)**
-
-:   LogicXGNN 提出了一种从已训练的图神经网络中提取可解释一阶逻辑规则的 post-hoc 框架：通过图结构哈希和隐藏层嵌入模式识别谓词、用决策树确定判别式 DNF 规则结构、并将抽象谓词接地到输入空间，最终生成可替代原始 GNN 的规则化分类器，同时可作为可控的图生成模型。
 
 **[Low-Rank Few-Shot Node Classification by Node-Level Graph Diffusion](low-rank_few-shot_node_classification_by_node-level_graph_diffusion.md)**
 
@@ -407,10 +451,6 @@ item_total: 118
 
 :   MobileKGQA 把高维 LLM embedding 压成二进制哈希码喂给 GNN 推理模块，再配一套逐步推理的标注自动生成方法，让知识图谱问答系统第一次能在手机/边缘设备上**直接训练并适应不断累积的用户数据**，在 Jetson Orin Nano 上以 30.4% 的能耗换来 20.3% 的性能提升。
 
-**[Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models](multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models.md)**
-
-:   本文用微分几何的"流形粘接"视角重构多域图预训练：把任意图数据集融合进一个统一、光滑的黎曼流形上，从而第一次给"知识如何跨域整合与迁移"提供了严格的理论刻画，并据此提出可量化迁移难度、带几何缩放律的 GRAPHGLUE 框架。
-
 **[Multi-Scale Diffusion-Guided Graph Learning with Power-Smoothing Random Walk Contrast for Multi-View Clustering](multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con.md)**
 
 :   提出 MANGO 框架，用「熵引导的多尺度图扩散」动态融合不同步长的相似度矩阵以兼顾局部与全局结构，再用「随机游走 + β 幂平滑」纠正对比学习中的假负样本，并通过共享结构嵌入的视图一致性模块缓和一致性与特异性的矛盾，在 12 个数据集上刷新多视图聚类 SOTA。
@@ -423,10 +463,6 @@ item_total: 118
 
 :   本文发现把一个基础 MPNN 对输入节点特征的高阶导数当作额外结构特征喂给下游 GNN，能严格提升表达力，由此提出 HOD-GNN，理论上对齐 WL 层级、与子图 GNN 和随机游走结构编码深度等价，并配套一个利用图稀疏性的可微分消息传递式导数计算算法，在七八个图基准上稳定进前二档且能扩展到子图 GNN 跑不动的大图。
 
-**[On the Expressive Power of GNNs for Boolean Satisfiability](on_the_expressive_power_of_gnns_for_boolean_satisfiability.md)**
-
-:   从 Weisfeiler-Leman (WL) 测试角度严格证明了完整的 WL 层级无法区分可满足与不可满足的 3-SAT 实例，揭示了 GNN 用于 SAT 求解的理论表达力极限，同时识别出平面 SAT 和随机 SAT 等 GNN 可成功区分的正面实例族。
-
 **[On the Trade-off Between Expressivity and Privacy in Graph Representation Learning](on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni.md)**
 
 :   本文首次在理论上刻画「图表示的表达力」与「边级差分隐私」之间的根本张力，提出用**带噪同态密度向量**作为图嵌入：它在期望意义下保持完整的判别能力，同时按每个密度的平滑敏感度注入校准噪声以满足形式化的差分隐私保证，并证明越强表达力的模式类需要越多噪声这一显式权衡。
@@ -435,37 +471,17 @@ item_total: 118
 
 :   本文为二阶锥规划（SOCP）设计了一种把非线性锥约束拆解成四类节点的图表示与配套的三子层消息传递 GNN，证明了它对 SOCP 可行性与最优解的通用逼近能力，并首次给出 WL 类 L2O-GNN 基于 Rademacher 复杂度的样本复杂度界；实验中以远少于全连接网络的参数（500 维问题上 0.35Mb vs 110Mb，约 300× 压缩）取得更高预测精度。
 
-**[One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype](one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_.md)**
-
-:   UniImb 用一套"动态平衡原型 + 负载均衡正则"的统一框架，同时解决图分类里的**类别不平衡**（少数类样本太少）和**拓扑不平衡**（小图被大图淹没）两类问题，在 19 个数据集、对比 23 个基线上取得全面领先。
-
 **[Out-of-Distribution Graph Models Merging](out-of-distribution_graph_models_merging.md)**
 
 :   本文提出 OGMM，研究"分布外图模型融合"这一新问题：在拿不到任何源/目标域数据、且各 GNN 架构可能异构的前提下，先让每个预训练 GNN 反演生成一小批带标签的合成图，再用带掩码专家的稀疏 MoE 把这些模型微调融合成一个能在未见分布上泛化的统一模型。
-
-**[Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding](pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding.md)**
-
-:   提出 HMAGAT，用有向超图注意力网络替代 GNN 的成对消息传递来建模多智能体路径规划中的群体交互，仅用 1M 参数和 1% 训练数据即超越 85M 参数的 SOTA 模型。
 
 **[PRISM: Partial-label Relational Inference with Spatial and Spectral Cues](prism_partial-label_relational_inference_with_spatial_and_spectral_cues.md)**
 
 :   PRISM 针对「每张图只给了一个含真值的候选标签集」的偏标记图学习问题，用原型引导的子结构对齐抽空间线索、用多频带谱注意力抽频谱线索，把两类线索拼成一张混合关系图做候选约束下的迭代标签传播，从而在多种噪声水平下都显著超过现有弱监督图分类方法。
 
-**[RAS: Retrieval-And-Structuring for Knowledge-Intensive LLM Generation](ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation.md)**
-
-:   提出 RAS 框架，在推理时为每个问题动态构建查询特定的知识图谱，通过迭代检索规划、文本到三元组转换和图增强回答三个阶段实现结构化推理，在 7 个知识密集型基准上对开源和闭源 LLM 分别取得最高 7.0% 和 8.7% 的提升。
-
 **[ReLaSH: Reconstructing Joint Latent Spaces for Efficient Generation of Synthetic Hypergraphs with Hyperlink Attributes](relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_.md)**
 
 :   ReLaSH 把"带属性的超图"生成拆成两步——先用一个**可解释的似然嵌入模型**把超边和它们的属性压进一个低维联合潜空间，再用一个**分布无关的得分扩散生成器**在这个低维空间里重建数据分布，从而既绕开高维离散结构的维度灾难、又在医疗病历/论文合著/菜谱三类真实数据上全面超过 VAE/GAN/扩散等通用基线。
-
-**[Relational Graph Transformer](relational_graph_transformer.md)**
-
-:   提出 RelGT，首个专为关系型数据库设计的图 Transformer，通过多元素 Token 化（特征/类型/跳距/时间/局部结构 5 元组）和局部-全局混合注意力机制，在 RelBench 基准的 21 个任务上一致超越 GNN 基线，最高提升 18%。
-
-**[Relatron: Automating Relational Machine Learning over Relational Databases](relatron_automating_relational_machine_learning_over_relational_databases.md)**
-
-:   系统比较关系深度学习（RDL/GNN）和深度特征合成（DFS）在关系数据库预测任务上的性能，发现两者各有优势且高度任务依赖，提出 Relatron——基于任务嵌入的元选择器，通过 RDB 任务同质性和亲和力嵌入实现自动架构选择，在联合架构-超参搜索中提升达 18.5%。
 
 **[Rethinking the Gold Standard: Why Discrete Curvature Fails to Fully Capture Over-squashing in GNNs?](rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-.md)**
 
@@ -499,14 +515,6 @@ item_total: 118
 
 :   Si-GT 把芯片互连建模成耦合 RC 电路图，用一个为串扰效应定制的图 Transformer（mesh 结构编码 + 虚拟 NET token + 内/外网注意力偏置）直接预测串扰延迟和毛刺，精度超过现有 GNN / 图 Transformer，且推理只要 4ms，比 SPICE 仿真快两个数量级。
 
-**[<SOG$_k$>: One LLM Token for Explicit Graph Structural Understanding](sog_k_one_llm_token_for_explicit_graph_structural_understanding.md)**
-
-:   本文把整张图或目标节点的拓扑压缩成一个与 LLM 原生词表共存的离散结构 token `<SOG$_k$>`，再用结构问答把它和文本 token 对齐，从而在分子图分类和节点分类上用极少 token 显著提升 LLM 的图结构理解能力。
-
-**[Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs](structurally_human_semantically_biased_detecting_llm-generated_references_with_e.md)**
-
-:   通过构建 10000 篇论文的配对引用图（人类 vs GPT-4o 生成 vs 随机基线），发现 LLM 生成的参考文献在图拓扑结构上与人类几乎不可区分（RF 仅 60% 准确率），但语义嵌入可有效检测（RF 83%，GNN 93%），说明 LLM 精确模仿了引用拓扑但留下了可检测的语义指纹。
-
 **[Structure-Aware Graph Hypernetworks for Neural Program Synthesis](structure-aware_graph_hypernetworks_for_neural_program_synthesis.md)**
 
 :   把"程序合成"重铸为在固定网络架构的权重空间里做连续优化，并提出一个结构感知的图超网络 Meta-GNN——它把目标网络画成"权重=边、偏置=点"的神经图、在置换等价组内绑定编码/消息/解码参数，从而折叠掉神经元置换带来的冗余监督，使得从用户意图一次前向直接生成整套权重、并显著提升对未见意图的 OOD 泛化。
@@ -538,10 +546,6 @@ item_total: 118
 **[Towards a Foundation Model for Crowdsourced Label Aggregation](towards_a_foundation_model_for_crowdsourced_label_aggregation.md)**
 
 :   CrowdFM 把"从众包噪声标签里推真值"这件事从"每个数据集单独估参数"升级成"一个预训练好的二部图神经网络零样本通吃"：用领域随机化的合成众包数据预训练一个显式建模 worker / task / option 的注意力 GNN，在 22 个真实数据集上无需任何重训就能匹配甚至超过逐数据集定制的方法，且推理只要 0.53 秒/数据集。
-
-**[Towards Improved Sentence Representations using Token Graphs](towards_improved_sentence_representations_using_token_graphs.md)**
-
-:   提出 Glot，一种轻量结构感知池化模块，将冻结 LLM 的 token 级隐状态构建为潜在相似性图，通过 GNN 细化后聚合为句子表征，在 GLUE/MTEB 上与微调方法竞争力相当但仅需 20× 更少参数和 100× 更快训练。
 
 **[Towards Quantifying Long-Range Interactions in Graph Machine Learning: A Large Graph Dataset and a Measurement](towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr.md)**
 

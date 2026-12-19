@@ -1,21 +1,21 @@
 ---
 title: >-
-  CVPR2025 对齐/RLHF论文汇总 · 5篇论文解读
+  CVPR2025 对齐与后训练论文汇总 · 5篇论文解读
 description: >-
-  5篇CVPR2025的对齐 / RLHF 方向论文解读，涵盖对齐/RLHF、LLM、多模态等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  5篇CVPR2025的对齐与后训练方向论文解读，涵盖对齐/RLHF、LLM、多模态等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "CVPR2025"
-  - "对齐 / RLHF"
+  - "对齐与后训练"
   - "论文解读"
   - "论文笔记"
   - "对齐/RLHF"
   - "LLM"
   - "多模态"
 item_list:
-  - u: "bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/"
-    t: "Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group"
   - u: "cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/"
     t: "CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation"
+  - u: "bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/"
+    t: "Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group"
   - u: "continual_sft_matches_multimodal_rlhf_with_negative_supervision/"
     t: "Continual SFT Matches Multimodal RLHF with Negative Supervision"
   - u: "do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/"
@@ -26,7 +26,7 @@ item_total: 5
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
-# ⚖️ 对齐 / RLHF
+# ⚖️ 对齐与后训练
 
 **📷 CVPR2025** · **5** 篇论文解读
 
@@ -34,13 +34,13 @@ item_total: 5
 
 🔥 **高频主题：** 对齐/RLHF ×2
 
-**[Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group](bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz.md)**
-
-:   提出一种求解可转向等变 CNN 核约束方程的替代方法，通过在不动点处求解更简单的不变性条件再"转向"到任意点，绕过了计算 Clebsch-Gordan 系数的需要，为 SO(2)、O(2)、SO(3)、O(3) 及 Lorentz 群给出了显式的核基底公式。
-
 **[CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation](cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_.md)**
 
 :   本文提出 CAD-Llama 框架，通过层次化标注管线将 3D CAD 模型转化为富含语义描述的 Python 风格代码（SPCC），再用自适应预训练和指令微调将 LLaMA3-8B 转化为参数化 CAD 模型生成器，在 text-to-CAD 任务上精度超出先前方法约 14%，并支持补全、添加、删除等多种 CAD 编辑任务。
+
+**[Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group](bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz.md)**
+
+:   提出一种求解可转向等变 CNN 核约束方程的替代方法，通过在不动点处求解更简单的不变性条件再"转向"到任意点，绕过了计算 Clebsch-Gordan 系数的需要，为 SO(2)、O(2)、SO(3)、O(3) 及 Lorentz 群给出了显式的核基底公式。
 
 **[Continual SFT Matches Multimodal RLHF with Negative Supervision](continual_sft_matches_multimodal_rlhf_with_negative_supervision.md)**
 

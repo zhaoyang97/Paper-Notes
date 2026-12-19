@@ -14,14 +14,14 @@ tags:
   - "域适应"
   - "推理"
 item_list:
-  - u: "a_machine-learned_comorbidity_index/"
-    t: "A Machine-Learned Comorbidity Index"
   - u: "clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/"
     t: "ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education"
   - u: "exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/"
     t: "Exploring Accurate and Transparent Domain Adaptation in Predictive Healthcare via Concept-Grounded Orthogonal Inference"
   - u: "medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/"
     t: "MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings"
+  - u: "a_machine-learned_comorbidity_index/"
+    t: "A Machine-Learned Comorbidity Index"
 item_total: 4
 ---
 
@@ -34,10 +34,6 @@ item_total: 4
 
 🔥 **高频主题：** 医学影像 ×2
 
-**[A Machine-Learned Comorbidity Index](a_machine-learned_comorbidity_index.md)**
-
-:   传统共病评分（Charlson、Elixhauser）是为死亡率手工调权的线性规则，换个临床结局就失准；本文用神经网络把一次住院的 ICD 诊断码压成一个标量分数，并通过**最大化该分数与多个临床结局之间的归一化 HSIC（核依赖）**来训练，使这一个分数能在死亡、再入院、住院时长、ICU 转入等多结局上给出一致的严重度排序，在 MIMIC-III/IV 上的依赖性指标显著超过传统指数与多种机器学习基线。
-
 **[ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education](clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc.md)**
 
 :   提出 ClinTutor-R1，首个面向临床苏格拉底式教学的一对多对齐视觉语言 Agent，通过多智能体模拟器 ClinEdu 构建 48k 对话数据集 ClinTeach，利用显式心智理论推理和三轴 rubric 强化学习，在学员扩展至 10 人时仍保持教学质量稳定，超越基线模型 20% 并达到 GPT-4o 水平。
@@ -49,3 +45,7 @@ item_total: 4
 **[MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings](medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_.md)**
 
 :   作者提出一个把自由文本病例转成符合 HL7 FHIR R4 标准的"分阶段 LLM + 术语接地 + 修复循环"流水线，并据此从 MedCaseReasoning 构造出 1408 条结构化合成病例数据集 MedCase-Structured（成功率 82.5%），实验显示 GPT-5.4 / Gemini-3.1-Pro / Claude-Opus-4.6 在结构化 FHIR 输入上的诊断准确率比纯文本输入一致下降 4–23 个点。
+
+**[A Machine-Learned Comorbidity Index](a_machine-learned_comorbidity_index.md)**
+
+:   传统共病评分（Charlson、Elixhauser）是为死亡率手工调权的线性规则，换个临床结局就失准；本文用神经网络把一次住院的 ICD 诊断码压成一个标量分数，并通过**最大化该分数与多个临床结局之间的归一化 HSIC（核依赖）**来训练，使这一个分数能在死亡、再入院、住院时长、ICU 转入等多结局上给出一致的严重度排序，在 MIMIC-III/IV 上的依赖性指标显著超过传统指数与多种机器学习基线。

@@ -1,26 +1,30 @@
 ---
 title: >-
-  AAAI2027 时间序列论文汇总 · 11篇论文解读
+  AAAI2027 时间序列论文汇总 · 14篇论文解读
 description: >-
-  11篇AAAI2027的时间序列方向论文解读，涵盖时序预测、自监督学习、多模态、情感分析、域适应、持续学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  14篇AAAI2027的时间序列方向论文解读，涵盖时序预测、异常检测、自监督学习、扩散模型、多模态、情感分析等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "AAAI2027"
   - "时间序列"
   - "论文解读"
   - "论文笔记"
   - "时序预测"
+  - "异常检测"
   - "自监督学习"
+  - "扩散模型"
   - "多模态"
   - "情感分析"
-  - "域适应"
-  - "持续学习"
 item_list:
   - u: "beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/"
     t: "Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection"
+  - u: "core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/"
+    t: "CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection"
   - u: "coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/"
     t: "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting"
   - u: "domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/"
     t: "Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA"
+  - u: "drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/"
+    t: "DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection"
   - u: "g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/"
     t: "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance"
   - u: "hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/"
@@ -37,21 +41,27 @@ item_list:
     t: "The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization"
   - u: "trace_continual_learning_for_pretrained_ecg_foundation_models/"
     t: "TRACE: Continual Learning for Pretrained ECG Foundation Models"
-item_total: 11
+  - u: "trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/"
+    t: "TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series"
+item_total: 14
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📈 时间序列
 
-**🤖 AAAI2027** · **11** 篇论文解读
+**🤖 AAAI2027** · **14** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (7)](../../CVPR2026/time_series/index.md) · [🔬 ICLR2026 (121)](../../ICLR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (45)](../../ICML2026/time_series/index.md) · [🤖 AAAI2026 (31)](../../AAAI2026/time_series/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/time_series/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (13)](../../ICLR2027/time_series/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/time_series/index.md) · [📷 CVPR2026 (11)](../../CVPR2026/time_series/index.md) · [🔬 ICLR2026 (123)](../../ICLR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (46)](../../ICML2026/time_series/index.md)
 
-🔥 **高频主题：** 时序预测 ×6
+🔥 **高频主题：** 时序预测 ×9 · 异常检测 ×3
 
 **[Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection](beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll.md)**
 
 :   本文从真实表格分类学习曲线中训练概率外推器，用学习器身份和最近的训练表现改善短前缀预测，并将预测分布用于更快、更少浪费的分轮数据采集。
+
+**[CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection](core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_.md)**
+
+:   CoRE 先用历史工况及其演化趋势选出可用于比较的正常参照，再融合响应偏离与上下文不兼容两个分数，在五个多变量时间序列基准的 15 项主结果中取得 14 项第一。
 
 **[Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting](coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile.md)**
 
@@ -60,6 +70,10 @@ item_total: 11
 **[Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA](domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe.md)**
 
 :   本文把同一条天文光变曲线的观测序列、周期图与折叠形态联合编码，在不重建观测值的情况下学习全局表示；按论文未舍入的结果，完整模型在 StarEmbed 分类的 16 项指标中有 15 项超过人工特征。
+
+**[DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection](drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom.md)**
+
+:   DREP 不用重建误差给多变量时间序列打分，而是判断每个时间点在确定性扩散路径上的响应及其变化是否符合正常参考，在五个基准上取得 94.95% 的平均点调整 F1。
 
 **[G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance](g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun.md)**
 
@@ -92,3 +106,7 @@ item_total: 11
 **[TRACE: Continual Learning for Pretrained ECG Foundation Models](trace_continual_learning_for_pretrained_ecg_foundation_models.md)**
 
 :   TRACE 用冻结的多视图心电表征、按标签累积的解析读出和决策阈值修正处理无回放的多标签持续学习，在两种骨干与三个数据集的全部六种组合中取得最高的最终 Macro-AUC。
+
+**[TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series](trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult.md)**
+
+:   TRACE 把多变量时序窗口画成联合状态的折线束，用冻结视觉编码器与正常参考比对来检测异常，再用冻结视觉语言模型给告警窗口中的变量排序，在 TSB-AD-M 上取得 0.436 VUS-PR。

@@ -15,66 +15,66 @@ tags:
   - "布局/合成"
   - "Agent"
 item_list:
-  - u: "adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/"
-    t: "AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning"
-  - u: "agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/"
-    t: "Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks"
-  - u: "agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/"
-    t: "Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models"
-  - u: "ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/"
-    t: "ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping"
-  - u: "autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/"
-    t: "AutoGPS: Automated Geometry Problem Solving via Multimodal Formalization and Deductive Reasoning"
-  - u: "beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/"
-    t: "Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks"
-  - u: "childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/"
-    t: "Children's Intelligence Tests Pose Challenges for MLLMs? KidGym: A 2D Grid-Based Reasoning Benchmark for MLLMs"
-  - u: "circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/"
-    t: "CircuitSense: A Hierarchical MLLM Benchmark Bridging Visual Comprehension and Symbolic Reasoning in Engineering Design Process"
-  - u: "compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/"
-    t: "CompoDistill: Attention Distillation for Compositional Reasoning in Multimodal LLMs"
-  - u: "compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/"
-    t: "Compose and Fuse: Revisiting the Foundational Bottlenecks in Multimodal Reasoning"
-  - u: "composition-grounded_data_synthesis_for_visual_reasoning/"
-    t: "Composition-Grounded Data Synthesis for Visual Reasoning"
-  - u: "coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/"
-    t: "CoPRS: Learning Positional Prior from Chain-of-Thought for Reasoning Segmentation"
-  - u: "deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/"
-    t: "DeepEyes: Incentivizing \"Thinking with Images\" via Reinforcement Learning"
-  - u: "diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/"
-    t: "DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage"
-  - u: "efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/"
-    t: "Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing"
-  - u: "empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/"
-    t: "Empowering Small VLMs to Think with Dynamic Memorization and Exploration"
-  - u: "evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/"
-    t: "Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory"
-  - u: "expvid_a_benchmark_for_experiment_video_understanding_reasoning/"
-    t: "ExpVid: A Benchmark for Experiment Video Understanding & Reasoning"
-  - u: "flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/"
-    t: "FlowGen: Synthesizing Diverse Flowcharts to Enhance and Benchmark MLLM Reasoning"
-  - u: "fostering_video_reasoning_via_next-event_prediction/"
-    t: "Fostering Video Reasoning via Next-Event Prediction"
-  - u: "framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/"
-    t: "FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting"
-  - u: "frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/"
-    t: "FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models"
-  - u: "game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/"
-    t: "Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning"
+  - u: "through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/"
+    t: "Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs"
   - u: "generative_universal_verifier_as_multimodal_meta-reasoner/"
     t: "Generative Universal Verifier as Multimodal Meta-Reasoner"
-  - u: "gir-bench_versatile_benchmark_for_generating_images_with_reasoning/"
-    t: "GIR-Bench: Versatile Benchmark for Generating Images with Reasoning"
+  - u: "vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/"
+    t: "Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy"
+  - u: "omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/"
+    t: "OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models"
+  - u: "vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/"
+    t: "VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use"
+  - u: "sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/"
+    t: "SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward"
+  - u: "seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/"
+    t: "Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes"
+  - u: "game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/"
+    t: "Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning"
+  - u: "mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/"
+    t: "MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos"
+  - u: "vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and/"
+    t: "VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL"
+  - u: "frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/"
+    t: "FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models"
+  - u: "reasoning-driven_multimodal_llm_for_domain_generalization/"
+    t: "Reasoning-Driven Multimodal LLM for Domain Generalization"
+  - u: "ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/"
+    t: "Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks"
+  - u: "spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/"
+    t: "SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?"
+  - u: "lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/"
+    t: "Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification"
+  - u: "empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/"
+    t: "Empowering Small VLMs to Think with Dynamic Memorization and Exploration"
+  - u: "lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/"
+    t: "LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models"
+  - u: "mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/"
+    t: "MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning"
+  - u: "spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/"
+    t: "SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs"
+  - u: "evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/"
+    t: "Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory"
+  - u: "small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/"
+    t: "Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation"
+  - u: "spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/"
+    t: "Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models"
+  - u: "thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/"
+    t: "ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding"
+  - u: "vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/"
+    t: "VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?"
+  - u: "diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/"
+    t: "DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage"
+  - u: "spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/"
+    t: "Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation"
   - u: "gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/"
     t: "GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models"
-  - u: "internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/"
-    t: "InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models"
-  - u: "iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/"
-    t: "IV-Bench: A Benchmark for Image-Grounded Video Perception and Reasoning in Multimodal LLMs"
-  - u: "jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/"
-    t: "JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation"
-  - u: "judo_a_juxtaposed_domain-oriented_multimodal_reasoner_for_industrial_anomaly_qa/"
-    t: "JUDO: A Juxtaposed Domain-Oriented Multimodal Reasoner for Industrial Anomaly QA"
+  - u: "not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/"
+    t: "Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning"
+  - u: "what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/"
+    t: "What \"Not\" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging"
+  - u: "adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/"
+    t: "AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning"
 item_total: 112
 ---
 
@@ -86,6 +86,122 @@ item_total: 112
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (150)](../../CVPR2026/vlm_reasoning/index.md) · [💬 ACL2026 (32)](../../ACL2026/vlm_reasoning/index.md) · [🧪 ICML2026 (31)](../../ICML2026/vlm_reasoning/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/vlm_reasoning/index.md) · [🧠 NeurIPS2025 (30)](../../NeurIPS2025/vlm_reasoning/index.md) · [📹 ICCV2025 (15)](../../ICCV2025/vlm_reasoning/index.md)
 
 🔥 **高频主题：** 推理 ×91 · 多模态 ×52 · 强化学习 ×7 · LLM ×6 · 布局/合成 ×5
+
+**[Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs](through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms.md)**
+
+:   提出 VC-STaR（Visual Contrastive Self-Taught Reasoner），基于"VLM 在对比两张相似图像时看得更准"的观察，设计了一套对比式自改进框架：通过构造对比 VQA 对让模型在对比中生成更忠实的视觉分析，再由 LLM 将对比分析融入推理路径，产出高质量视觉推理数据集 VisCoR-55K，微调后在 MMVP 上提升 5.7%、Hallusion 上提升 3.2%。
+
+**[Generative Universal Verifier as Multimodal Meta-Reasoner](generative_universal_verifier_as_multimodal_meta-reasoner.md)**
+
+:   这篇论文把“检查视觉结果是否真的满足任务要求”提升为多模态推理系统的基础能力：作者构建 ViVerBench 评测现有 VLM 的视觉验证短板，训练 OmniVerifier-7B 作为生成式通用验证器，并用 OmniVerifier-TTS 在测试时把验证反馈转成多轮图像编辑，从而提升复杂文生图与推理式生成质量。
+
+**[Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy](vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn.md)**
+
+:   Vid-LLM 只用单目视频作为输入，通过一个让"重建"和"推理"互相增强的 Cross-Task Adapter，把视频里直接重建出的几何先验注入到大语言模型中，在 3D 问答、稠密描述、视觉定位三类任务上达到了接近"吃 3D 点云"模型的水平，却不再需要任何外部点云、深度或位姿输入。
+
+**[OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models](omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag.md)**
+
+:   基于认知心理学构建OmniSpatial——首个全面空间推理基准，系统覆盖动态推理、复杂空间逻辑、空间交互和透视转换4大维度50个子类别共8.4K人工标注QA对，让o3最强推理模型仅达56.33%而人类达92.63%→揭示复杂空间推理仍是VLM的核心瓶颈。
+
+**[VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use](vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda.md)**
+
+:   提出 VTool-R1，首个通过强化学习微调训练 VLM 生成交错文本和视觉中间推理步骤的框架，使模型学会"用图像思考"。
+
+**[SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward](sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward.md)**
+
+:   提出SophiaVL-R1——在规则基RL训练MLLM推理时引入整体级思维过程奖励：训练Thinking Reward Model从逻辑一致性/冗余度等五维度评估推理质量→提出Trust-GRPO基于正确/错误答案组的思维奖励对比计算可信度权重$\gamma$缓解reward hacking→退火策略$e^{-\text{steps}/T}$渐减思维奖励使后期更依赖准确的规则奖励→7B模型在MathVista(71.3%)和MMMU(61.3%)等多个基准全面超越LLaVA-OneVision-72B。
+
+**[Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes](seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_.md)**
+
+:   提出 MV-RoboBench，首个整合多视角空间推理与机器人操作执行评测的 benchmark，包含 1.7K 人工标注 QA，揭示当前最强 VLM（GPT-5 仅 56.4%）与人类（91.0%）之间存在巨大差距。
+
+**[Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning](game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso.md)**
+
+:   把电子游戏的代码反向"蒸馏"成带步骤解析的可验证 VQA 数据（GameQA，30 个游戏 / 158 个任务 / 14 万题），只用游戏数据做 GRPO 强化学习，就能让多个 VLM 在 7 个完全 out-of-domain 的通用视觉推理基准上一致涨点。
+
+**[MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos](mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos.md)**
+
+:   MMR-V 是一个面向"视频深度推理"的评测基准，强调跨长程多帧的证据挖掘与"言外之意"的隐式推理，揭示出当前最强的 Gemini-2.5-pro 也只有 64.3% 准确率，且 CoT 与 test-time scaling 几乎无效。
+
+**[VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and.md)**
+
+:   VidGuard-R1 是首个采用 GRPO（Group Relative Policy Optimization）强化学习微调 MLLM 的视频真伪检测器，通过构建 14 万无快捷方式的真/假视频对数据集，并设计时序伪影奖励和扩散步数质量奖励两种专用奖励机制，在自建数据集上达到 86.17% 准确率，在 GenVidBench 和 GenVideo 基准上实现 95%+ 的 SOTA 零样本检测性能，同时生成可解释的思维链推理。
+
+**[FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models](frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models.md)**
+
+:   提出 FRIEDA 基准，系统评估大型视觉语言模型在多步骤、跨地图的制图推理能力，发现最强模型 Gemini-2.5-Pro 准确率仅 38.20%，远低于人类 84.87%。
+
+**[Reasoning-Driven Multimodal LLM for Domain Generalization](reasoning-driven_multimodal_llm_for_domain_generalization.md)**
+
+:   提出 RD-MLDG——首个将 MLLM 推理链引入域泛化的框架。构建 DomainBed-Reasoning 数据集，系统分析推理监督的两大挑战（优化困难 + 推理模式不匹配），通过 MTCT（多任务交叉训练）与 SARR（自对齐推理正则化）协同解决，在 4 个标准 DG 基准上以 86.89% 的平均准确率大幅超越 GPT-4o（83.46%）和所有 CLIP/ViT 方法。
+
+**[Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks](ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks.md)**
+
+:   提出 Ref-Adv 基准数据集，通过 **硬干扰物配对 + LLM 辅助最小充分表达式生成 + 三人一致性人工验证** 的流水线，构建了一个消除"定位捷径"的现代 REC 基准，在该基准上 13 个当代 MLLM（包括 GPT-4o、Gemini 2.5、Qwen2.5-VL-72B 等）的准确率从 RefCOCO(+/g) 上的 90%+ 大幅下降至 50-68%，系统暴露了模型在复杂视觉推理和真实定位能力上的严重不足。
+
+**[SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?](spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild.md)**
+
+:   提出SpatiaLab，一个包含1400个视觉QA对的真实场景空间推理基准，涵盖6大类30子类空间任务，支持多选和开放式双格式评估，揭示当前最强VLM（InternVL3.5-72B MCQ 54.93%）与人类（87.57%）之间存在巨大空间推理鸿沟，且开放式设置下差距更大。
+
+**[Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification](lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve.md)**
+
+:   本文发现多模态大语言模型（MLLM）作为 agent 行为验证器时存在严重的"同意偏差"（agreement bias）——系统性地过度认可 agent 行为，并提出 Self-Grounded Verification（SGV）方法，通过两步生成（先提取行为先验、再条件化验证）缓解该偏差，在 web 导航、桌面操作和机器人操控任务中将失败检测率提升最高 25pp、准确率提升 14pp。
+
+**[Empowering Small VLMs to Think with Dynamic Memorization and Exploration](empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration.md)**
+
+:   提出 DyME（Dynamic Memorize-Explore），通过逐步动态切换 SFT 记忆模式与 GRPO 探索模式，首次赋予小规模视觉语言模型（<1B 参数）在特定任务上的思维推理能力。
+
+**[LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models](lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models.md)**
+
+:   Lens 用同一批 3.4K 张当代社交媒体图像配 60K+ 人工问题，构建「感知—理解—推理」三层八任务的统一分布基准，专门量化低层感知对高层推理的协同效应，并提出无需外部工具的自驱动多专家协作框架 SMEC 来提升复杂推理表现。
+
+**[MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning](mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning.md)**
+
+:   提出 MMR-Life 基准（2646 道 5 选 1 多图选择题，基于 19108 张真实图像，覆盖 7 种推理类型和 21 个任务），首次系统评估 MLLM 在真实生活场景中的多图推理能力，发现最强模型 GPT-5 仅 58.69% 准确率，距人类水平差 14%，并揭示了推理增强方法在大模型上失效、RL 泛化弱于 BoN 等关键发现。
+
+**[SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs](spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms.md)**
+
+:   提出 SpinBench，一个以认知科学为基础的诊断性基准测试，通过 7 类渐进式空间推理任务（从物体识别到视角转换）系统评估 37 个 VLMs 的空间理解能力，揭示了模型存在的自我中心偏差、旋转理解薄弱等系统性缺陷。
+
+**[Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory](evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim.md)**
+
+:   把经典项目反应理论（IRT）扩展成"模态分解"版本（M2IRT / M3IRT），将 VLM 的能力和题目的难度都拆成「图像-only / 文本-only / 跨模态整合」三部分，从而识别真正需要跨模态推理的题目、剔除只用单模态就能蒙对的 shortcut 题，并用 1%~10% 的小子集就能还原原基准的模型排名。
+
+**[Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation](small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation.md)**
+
+:   借鉴 Speculative Decoding 的 draft-then-verify 范式提出 Speculative Verdict (SV)，用多个轻量 VLM 生成多样推理路径作为 draft，大模型作为 verdict 综合验证并纠错，在信息密集型 VQA 上无需训练即超过 GPT-4o 达 11.9%，且能修复 47-53% 的少数正确案例。
+
+**[Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models](spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang.md)**
+
+:   提出基于认知科学 2×2 分类法（内在/外在 × 静态/动态）的统一空间推理基准 Spatial-DISE，包含 559 个评估 VQA 对和 12K+ 训练数据，在 32 个 SOTA VLM 上的评测揭示了模型在动态空间推理（尤其是心理旋转和折叠）上与人类的巨大差距。
+
+**[ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding](thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin.md)**
+
+:   提出 ThinkOmni 无训练框架，利用纯文本大推理模型(LRM)在解码时引导全模态 LLM(OLLM)，通过 Stepwise Contrastive Scaling 自适应平衡感知与推理信号，MathVista 达 70.2%、MMAU 达 75.5%，匹配或超越 RFT 方法。
+
+**[VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?](vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning.md)**
+
+:   提出 VLM-SubtleBench，一个评估视觉语言模型在细微差异比较推理能力的基准，覆盖 10 种差异类型和 6 个图像领域（自然、游戏、工业、航空、医学、合成），揭示了 VLM 与人类在空间/时间/视角推理上超过 30% 的性能差距。
+
+**[DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage](diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv.md)**
+
+:   提出 DIVA-GRPO，通过动态评估问题难度、自适应生成不同难度的语义一致变体、并结合难度加权的局部-全局 advantage 估计，解决 GRPO 训练中的 reward sparsity 和 advantage vanishing 问题，在 7B 规模模型上实现 SOTA 多模态推理性能。
+
+**[Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation](spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di.md)**
+
+:   提出 Spatial CAPTCHA，一种基于 3D 空间推理的新型人类验证框架，利用人类与多模态大语言模型在几何推理、视角变换、遮挡处理和心理旋转等任务上的根本性能力差异来区分人与机器，最优 MLLM 仅达 31.0% Pass@1 准确率，远低于人类表现。
+
+**[GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models](gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod.md)**
+
+:   提出 GTR-Bench，一个面向大规模摄像头网络中移动目标地理时空推理的新基准，评估发现最强模型 Gemini-2.5-Pro（34.9%）远落后于人类水平（78.61%），揭示了当前 VLM 在时空上下文利用失衡、时序预测能力弱、地图-视频对齐能力不足三大缺陷。
+
+**[Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning](not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning.md)**
+
+:   ScholScan 提出一种「扫描式（scan-oriented）」学术论文推理新范式——不再给模型预设检索目标，而是让它像审稿人一样通读整篇论文、主动发现内部不一致的科学错误；基于 715 篇真实论文、9 类错误、1800 道题构建多模态基准，评测 15 个模型 / 24 种输入配置后发现：当前最强 MLLM 在所有错误类别上得分都低于 60，RAG 几乎没有帮助，暴露了现有「检索式」范式的系统性短板。
+
+**[What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging](what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin.md)**
+
+:   针对视觉-语言模型在描述式目标检测里"看不懂否定"（把"戴帽子的人"和"没戴帽子的人"当成同一目标）的肯定偏置问题，本文用一条 CoT+VQA 流水线造出否定密集的 COVAND 数据集，再配上一个在 tokenization 层面把"not + 属性"合并成单一语义单元并放大否定信号的 NegToMe 模块 + 深层交叉注意力 LoRA，仅改 <0.1% 参数就在 OVDEval 的 NMS-AP 上提升最高 +10.8 mAP。
 
 **[AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning](adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning.md)**
 
@@ -139,21 +255,9 @@ item_total: 112
 
 :   DeepEyes 让视觉语言模型把"放大看图"变成推理链里的一个内生动作，不靠冷启动 SFT、也不调外部工具，仅用端到端强化学习就让模型学会在思考时主动裁剪、放大关键区域，在 V\* 高分辨率基准上把 7B 模型从 71.2% 提到 90.1%。
 
-**[DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage](diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv.md)**
-
-:   提出 DIVA-GRPO，通过动态评估问题难度、自适应生成不同难度的语义一致变体、并结合难度加权的局部-全局 advantage 估计，解决 GRPO 训练中的 reward sparsity 和 advantage vanishing 问题，在 7B 规模模型上实现 SOTA 多模态推理性能。
-
 **[Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing](efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing.md)**
 
 :   这篇论文提出 DARE，用“跨层+跨hop 的可微分动态路由”对视觉和文本 token 做非对称保留，在多模态空间推理任务上平均减少 40.37% FLOPs 和 46.07% KV-cache，同时多数任务精度不降反升。
-
-**[Empowering Small VLMs to Think with Dynamic Memorization and Exploration](empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration.md)**
-
-:   提出 DyME（Dynamic Memorize-Explore），通过逐步动态切换 SFT 记忆模式与 GRPO 探索模式，首次赋予小规模视觉语言模型（<1B 参数）在特定任务上的思维推理能力。
-
-**[Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory](evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim.md)**
-
-:   把经典项目反应理论（IRT）扩展成"模态分解"版本（M2IRT / M3IRT），将 VLM 的能力和题目的难度都拆成「图像-only / 文本-only / 跨模态整合」三部分，从而识别真正需要跨模态推理的题目、剔除只用单模态就能蒙对的 shortcut 题，并用 1%~10% 的小子集就能还原原基准的模型排名。
 
 **[ExpVid: A Benchmark for Experiment Video Understanding & Reasoning](expvid_a_benchmark_for_experiment_video_understanding_reasoning.md)**
 
@@ -171,25 +275,9 @@ item_total: 112
 
 :   FrameThinker 让视觉语言模型像侦探一样"边想边看长视频"——先稀疏扫一遍，再根据推理需求多轮"放大"到关键片段选帧，用 SFT 学动作语法 + RL 学决策策略，在 LongVideo-Reason 上用平均 20.6 帧（对手 512 帧）达到 76.1% 的新 SOTA。
 
-**[FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models](frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models.md)**
-
-:   提出 FRIEDA 基准，系统评估大型视觉语言模型在多步骤、跨地图的制图推理能力，发现最强模型 Gemini-2.5-Pro 准确率仅 38.20%，远低于人类 84.87%。
-
-**[Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning](game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso.md)**
-
-:   把电子游戏的代码反向"蒸馏"成带步骤解析的可验证 VQA 数据（GameQA，30 个游戏 / 158 个任务 / 14 万题），只用游戏数据做 GRPO 强化学习，就能让多个 VLM 在 7 个完全 out-of-domain 的通用视觉推理基准上一致涨点。
-
-**[Generative Universal Verifier as Multimodal Meta-Reasoner](generative_universal_verifier_as_multimodal_meta-reasoner.md)**
-
-:   这篇论文把“检查视觉结果是否真的满足任务要求”提升为多模态推理系统的基础能力：作者构建 ViVerBench 评测现有 VLM 的视觉验证短板，训练 OmniVerifier-7B 作为生成式通用验证器，并用 OmniVerifier-TTS 在测试时把验证反馈转成多轮图像编辑，从而提升复杂文生图与推理式生成质量。
-
 **[GIR-Bench: Versatile Benchmark for Generating Images with Reasoning](gir-bench_versatile_benchmark_for_generating_images_with_reasoning.md)**
 
 :   GIR-Bench 用三个互补子集（理解-生成一致性、推理式文生图、推理式编辑）和一套**任务专属、可程序化验证的评测管线**，系统量化统一多模态模型「会推理却画不出来」的理解-生成鸿沟，绕开了 MLLM-as-a-Judge 的偏置。
-
-**[GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models](gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod.md)**
-
-:   提出 GTR-Bench，一个面向大规模摄像头网络中移动目标地理时空推理的新基准，评估发现最强模型 Gemini-2.5-Pro（34.9%）远落后于人类水平（78.61%），揭示了当前 VLM 在时空上下文利用失衡、时序预测能力弱、地图-视频对齐能力不足三大缺陷。
 
 **[InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models](internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m.md)**
 
@@ -210,14 +298,6 @@ item_total: 112
 **[Latent Visual Reasoning](latent_visual_reasoning.md)**
 
 :   LVR 让多模态大模型不再只在文本空间里"想"，而是用 LLM 的最后隐状态直接在视觉嵌入空间里自回归地重建出与问题相关的视觉语义（"先看后说"），并配合改造版 GRPO 强化学习，在感知密集型 VQA 任务上显著超越"Think about/with Images"两类范式。
-
-**[LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models](lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models.md)**
-
-:   Lens 用同一批 3.4K 张当代社交媒体图像配 60K+ 人工问题，构建「感知—理解—推理」三层八任务的统一分布基准，专门量化低层感知对高层推理的协同效应，并提出无需外部工具的自驱动多专家协作框架 SMEC 来提升复杂推理表现。
-
-**[Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification](lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve.md)**
-
-:   本文发现多模态大语言模型（MLLM）作为 agent 行为验证器时存在严重的"同意偏差"（agreement bias）——系统性地过度认可 agent 行为，并提出 Self-Grounded Verification（SGV）方法，通过两步生成（先提取行为先验、再条件化验证）缓解该偏差，在 web 导航、桌面操作和机器人操控任务中将失败检测率提升最高 25pp、准确率提升 14pp。
 
 **[LLMs as Rules Oracles: Exploring Real-World Multimodal Reasoning in Tabletop Strategy Game Environments](llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra.md)**
 
@@ -263,14 +343,6 @@ item_total: 112
 
 :   本文提出 MM-HELIX「评测—数据—训练」一条龙平台：用程序化生成搭出 42 个需要迭代试错与回溯的多模态难题 Benchmark，配套 SERG 流水线合成 10 万条高质量反思 CoT，并设计 AHPO 单阶段算法把离线专家监督与在线 RL 探索动态融合，让 Qwen2.5-VL-7B 在 MM-HELIX 上提升 +18.6%、在通用数学/逻辑任务上还泛化出 +5.7%。
 
-**[MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning](mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning.md)**
-
-:   提出 MMR-Life 基准（2646 道 5 选 1 多图选择题，基于 19108 张真实图像，覆盖 7 种推理类型和 21 个任务），首次系统评估 MLLM 在真实生活场景中的多图推理能力，发现最强模型 GPT-5 仅 58.69% 准确率，距人类水平差 14%，并揭示了推理增强方法在大模型上失效、RL 泛化弱于 BoN 等关键发现。
-
-**[MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos](mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos.md)**
-
-:   MMR-V 是一个面向"视频深度推理"的评测基准，强调跨长程多帧的证据挖掘与"言外之意"的隐式推理，揭示出当前最强的 Gemini-2.5-pro 也只有 64.3% 准确率，且 CoT 与 test-time scaling 几乎无效。
-
 **[MMReD: A Cross-Modal Benchmark for Dense Context Reasoning](mmred_a_cross-modal_benchmark_for_dense_context_reasoning.md)**
 
 :   MMReD 构造了一个「房间-角色」随机演化的视觉序列环境，把长上下文推理从"大海捞针式检索"升级为"必须均匀关注整段上下文"的稠密推理，揭示了从 GPT-4o 到推理专精模型在内的近 30 个 LLM/LVLM 都会随序列变长而系统性崩溃、SFT/GRPO 微调也救不回来。
@@ -287,17 +359,9 @@ item_total: 112
 
 :   提出 VALOR：一个**完全无需真值标注**的视觉推理训练框架，用 LLM 验证器经 RL 提升程序化推理、用 VLM 验证器经硬负样本挖掘提升视觉接地，让一个小的 Qwen3-8B + 视觉专家工具在空间推理上超越开源与闭源大模型。
 
-**[Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning](not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning.md)**
-
-:   ScholScan 提出一种「扫描式（scan-oriented）」学术论文推理新范式——不再给模型预设检索目标，而是让它像审稿人一样通读整篇论文、主动发现内部不一致的科学错误；基于 715 篇真实论文、9 类错误、1800 道题构建多模态基准，评测 15 个模型 / 24 种输入配置后发现：当前最强 MLLM 在所有错误类别上得分都低于 60，RAG 几乎没有帮助，暴露了现有「检索式」范式的系统性短板。
-
 **[OCR-Reasoning Benchmark: Unveiling the True Capabilities of MLLMs in Complex Text-Rich Image Reasoning](ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text.md)**
 
 :   作者构建了 OCR-Reasoning——首个系统评测多模态大模型「富文本图像推理」能力的基准，包含 1069 条人工标注样本、覆盖 6 大推理能力 / 18 个实际任务，且同时标注最终答案与逐步推理过程；结果显示即便最强的 MLLM 准确率也不超过 50%，暴露出该方向远未被解决。
-
-**[OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models](omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag.md)**
-
-:   基于认知心理学构建OmniSpatial——首个全面空间推理基准，系统覆盖动态推理、复杂空间逻辑、空间交互和透视转换4大维度50个子类别共8.4K人工标注QA对，让o3最强推理模型仅达56.33%而人类达92.63%→揭示复杂空间推理仍是VLM的核心瓶颈。
 
 **[Perception-Aware Policy Optimization for Multimodal Reasoning](perception-aware_policy_optimization_for_multimodal_reasoning.md)**
 
@@ -327,21 +391,13 @@ item_total: 112
 
 :   本文提出 R3-Bench 评测基准与 R3-FDT 大规模训练集，通过「心理-物理因果链」结构系统评估 LVLM 的视频社会推理能力，揭示了当前顶尖模型与人类水平之间的巨大差距，并证明在 R3-FDT 上微调可显著提升多个基准的社会推理性能。
 
-**[Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning](reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning.md)**
-
-:   RAPID 把多模态大模型（MLLM）的角色重新定位成"感知器"——只负责把图像翻译成文字（查询相关字幕 + 试探性解答），再交给任意一个外部纯文本 LLM 去推理；并用一个名为 VPO 的强化学习算法，用"外部 LLM 最终答对没"来反向优化这些文字，从而让一次训练好的 MLLM 可以即插即用地搭配越来越强的 LLM 持续涨点，无需重做昂贵的视觉-语言对齐。
-
-**[Reasoning-Driven Multimodal LLM for Domain Generalization](reasoning-driven_multimodal_llm_for_domain_generalization.md)**
-
-:   提出 RD-MLDG——首个将 MLLM 推理链引入域泛化的框架。构建 DomainBed-Reasoning 数据集，系统分析推理监督的两大挑战（优化困难 + 推理模式不匹配），通过 MTCT（多任务交叉训练）与 SARR（自对齐推理正则化）协同解决，在 4 个标准 DG 基准上以 86.89% 的平均准确率大幅超越 GPT-4o（83.46%）和所有 CLIP/ViT 方法。
-
 **[Reasoning in Space via Grounding in the World](reasoning_in_space_via_grounding_in_the_world.md)**
 
 :   本文提出 GS-Reasoner，用一个"双路池化"机制把几何特征对齐到图像 patch 级的语义与位置特征上，构造统一的语义-几何混合 3D 表征，让 3D 大模型第一次能在**不依赖任何外部检测器/解码器**的情况下自回归地做 3D 视觉定位，并以定位结果作为思维链中间步骤来增强空间推理，在 VSI-Bench 等基准上取得 SOTA。
 
-**[Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks](ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks.md)**
+**[Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning](reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning.md)**
 
-:   提出 Ref-Adv 基准数据集，通过 **硬干扰物配对 + LLM 辅助最小充分表达式生成 + 三人一致性人工验证** 的流水线，构建了一个消除"定位捷径"的现代 REC 基准，在该基准上 13 个当代 MLLM（包括 GPT-4o、Gemini 2.5、Qwen2.5-VL-72B 等）的准确率从 RefCOCO(+/g) 上的 90%+ 大幅下降至 50-68%，系统暴露了模型在复杂视觉推理和真实定位能力上的严重不足。
+:   RAPID 把多模态大模型（MLLM）的角色重新定位成"感知器"——只负责把图像翻译成文字（查询相关字幕 + 试探性解答），再交给任意一个外部纯文本 LLM 去推理；并用一个名为 VPO 的强化学习算法，用"外部 LLM 最终答对没"来反向优化这些文字，从而让一次训练好的 MLLM 可以即插即用地搭配越来越强的 LLM 持续涨点，无需重做昂贵的视觉-语言对齐。
 
 **[ReVisual-R1: Advancing Multimodal Reasoning from Optimized Cold Start to Staged Reinforcement Learning](revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r.md)**
 
@@ -367,49 +423,21 @@ item_total: 112
 
 :   SCoT 构建了一个 110 万规模的 3D 场景 Chain-of-Thought 数据集，把任务分成感知、分析、规划三个层级，并用场景证据标记 `<SI>` 约束推理链，让 3D-LLM 在复杂空间分析和规划上更可解释、更忠实，但也提醒简单感知任务不应滥用 CoT。
 
-**[Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes](seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_.md)**
-
-:   提出 MV-RoboBench，首个整合多视角空间推理与机器人操作执行评测的 benchmark，包含 1.7K 人工标注 QA，揭示当前最强 VLM（GPT-5 仅 56.4%）与人类（91.0%）之间存在巨大差距。
-
 **[SketchThinker-R1: Towards Efficient Sketch-Style Reasoning in Large Multimodal Models](sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo.md)**
 
 :   SketchThinker-R1 用“先把长推理压成草图式推理、再训练 SketchJudge 奖励模型、最后用 GRPO 强化学习”的三阶段流程，让多模态大模型在视觉问答和视觉逻辑/数学/物理推理中少写大量中间推理 token，同时保持甚至提升最终答案准确率。
-
-**[Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation](small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation.md)**
-
-:   借鉴 Speculative Decoding 的 draft-then-verify 范式提出 Speculative Verdict (SV)，用多个轻量 VLM 生成多样推理路径作为 draft，大模型作为 verdict 综合验证并纠错，在信息密集型 VQA 上无需训练即超过 GPT-4o 达 11.9%，且能修复 47-53% 的少数正确案例。
-
-**[SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward](sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward.md)**
-
-:   提出SophiaVL-R1——在规则基RL训练MLLM推理时引入整体级思维过程奖励：训练Thinking Reward Model从逻辑一致性/冗余度等五维度评估推理质量→提出Trust-GRPO基于正确/错误答案组的思维奖励对比计算可信度权重$\gamma$缓解reward hacking→退火策略$e^{-\text{steps}/T}$渐减思维奖励使后期更依赖准确的规则奖励→7B模型在MathVista(71.3%)和MMMU(61.3%)等多个基准全面超越LLaVA-OneVision-72B。
 
 **[SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning](space-eval_a_benchmark_for_real-world_multi-modal_reasoning.md)**
 
 :   SpaCE-Eval 构建了一个由人类全新绘制图示组成的真实物理空间多模态推理 VQA 基准，用空间推理、常识知识和环境交互三类任务系统检验 MLLM，结果显示当前最强模型在总体准确率和空间推理上都仍远低于人类。
 
-**[Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models](spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang.md)**
-
-:   提出基于认知科学 2×2 分类法（内在/外在 × 静态/动态）的统一空间推理基准 Spatial-DISE，包含 559 个评估 VQA 对和 12K+ 训练数据，在 32 个 SOTA VLM 上的评测揭示了模型在动态空间推理（尤其是心理旋转和折叠）上与人类的巨大差距。
-
-**[Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation](spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di.md)**
-
-:   提出 Spatial CAPTCHA，一种基于 3D 空间推理的新型人类验证框架，利用人类与多模态大语言模型在几何推理、视角变换、遮挡处理和心理旋转等任务上的根本性能力差异来区分人与机器，最优 MLLM 仅达 31.0% Pass@1 准确率，远低于人类表现。
-
 **[Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes](spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes.md)**
 
 :   针对自动驾驶/机器人这类「多摄像头同时看前后左右」的自我中心多视角场景，本文建了第一个户外 3D 空间推理基准 Ego3D-Bench（8.6K QA），并提出一个**训练无关、即插即用**的框架 Ego3D-VLM：把被问到的物体在 3D 全局坐标里定位、生成一张紧凑的「文字版认知地图」喂给任意 VLM，让多选 QA 平均涨 12%、绝对距离 RMSE 平均降 56%。
 
-**[SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?](spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild.md)**
-
-:   提出SpatiaLab，一个包含1400个视觉QA对的真实场景空间推理基准，涵盖6大类30子类空间任务，支持多选和开放式双格式评估，揭示当前最强VLM（InternVL3.5-72B MCQ 54.93%）与人类（87.57%）之间存在巨大空间推理鸿沟，且开放式设置下差距更大。
-
 **[SpatialLadder：用渐进式训练为视觉-语言模型构建空间推理能力](spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode.md)**
 
 :   本文提出 SpatialLadder，先用 ScanNet 重建构造覆盖定位/单图/多视角/视频的 26k 空间数据集，再用"感知定位 → 空间理解 → 强化推理"三阶段渐进式训练，把一个 3B 的 Qwen2.5-VL 训成空间推理 SOTA，整体比 base 提升 23.4%，超过 GPT-4o 20.8%。
-
-**[SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs](spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms.md)**
-
-:   提出 SpinBench，一个以认知科学为基础的诊断性基准测试，通过 7 类渐进式空间推理任务（从物体识别到视角转换）系统评估 37 个 VLMs 的空间理解能力，揭示了模型存在的自我中心偏差、旋转理解薄弱等系统性缺陷。
 
 **[SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports](sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports.md)**
 
@@ -430,14 +458,6 @@ item_total: 112
 **[ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning](thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason.md)**
 
 :   ThinkMorph 提出"文本与图像应当是互补而非同构的思维模态"这一原则，在一个统一多模态模型（Bagel-7B）上用约 24K 条精心构造的交错推理轨迹微调，让模型学会"先文字假设→再具体操作图像→再文字验证"的交错推理，视觉密集任务上平均比基座提升 34.7%，并涌现出训练中未见的视觉操作、自主切换推理模式、测试时扩展更优等高阶多模态智能。
-
-**[ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding](thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin.md)**
-
-:   提出 ThinkOmni 无训练框架，利用纯文本大推理模型(LRM)在解码时引导全模态 LLM(OLLM)，通过 Stepwise Contrastive Scaling 自适应平衡感知与推理信号，MathVista 达 70.2%、MMAU 达 75.5%，匹配或超越 RFT 方法。
-
-**[Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs](through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms.md)**
-
-:   提出 VC-STaR（Visual Contrastive Self-Taught Reasoner），基于"VLM 在对比两张相似图像时看得更准"的观察，设计了一套对比式自改进框架：通过构造对比 VQA 对让模型在对比中生成更忠实的视觉分析，再由 LLM 将对比分析融入推理路径，产出高质量视觉推理数据集 VisCoR-55K，微调后在 MMVP 上提升 5.7%、Hallusion 上提升 3.2%。
 
 **[Thyme: Think Beyond Images](thyme_think_beyond_images.md)**
 
@@ -467,10 +487,6 @@ item_total: 112
 
 :   VGR 让多模态大模型在思考过程中像人一样"回放视觉记忆"——推理时自主框出关键区域并把该区域的高分辨率视觉 token 取回来续接思考，配合一套带 grounding 信号的 VGR-SFT 数据，在仅用 LLaVA-NeXT 30% 视觉 token 的前提下，于 ChartQA、AI2D、MMStar 等细粒度图像理解任务上大幅超过基线。
 
-**[Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy](vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn.md)**
-
-:   Vid-LLM 只用单目视频作为输入，通过一个让"重建"和"推理"互相增强的 Cross-Task Adapter，把视频里直接重建出的几何先验注入到大语言模型中，在 3D 问答、稠密描述、视觉定位三类任务上达到了接近"吃 3D 点云"模型的水平，却不再需要任何外部点云、深度或位姿输入。
-
 **[VideoAnchor: Reinforcing Subspace-Structured Visual Cues for Coherent Visual-Spatial Reasoning](videoanchor_reinforcing_subspace-structured_visual_cues_for_coherent_visual-spat.md)**
 
 :   VideoAnchor 是一个无需训练的测试时插件，它用稀疏子空间聚类从视频或多视角图像 token 中找出跨帧稳定的“视觉锚点”，再把这些锚点转成 Q/K/V 注意力缩放因子，从而缓解 VLM 过度依赖文本先验的问题，并在 VSI-Bench、All-Angles-Bench、SPAR-Bench 和 Video-MME 的空间相关任务上稳定提升多种 MLLM。
@@ -486,10 +502,6 @@ item_total: 112
 **[VideoZoomer: Reinforcement-Learned Temporal Focusing for Long Video Reasoning](videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning.md)**
 
 :   VideoZoomer 把长视频推理重构成一个"先扫一眼、再放大"的多轮工具调用任务，让 7B 的 MLLM 在推理过程中自主决定**何时、在哪个时间段**调用 `<video_zoom>` 工具抓取高帧率片段，再配合"冷启动 SFT + GRPO 强化学习"两阶段训练，用更小的帧预算在多个长视频理解/推理基准上超过开源模型、部分任务甚至追平闭源系统。
-
-**[VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and.md)**
-
-:   VidGuard-R1 是首个采用 GRPO（Group Relative Policy Optimization）强化学习微调 MLLM 的视频真伪检测器，通过构建 14 万无快捷方式的真/假视频对数据集，并设计时序伪影奖励和扩散步数质量奖励两种专用奖励机制，在自建数据集上达到 86.17% 准确率，在 GenVidBench 和 GenVideo 基准上实现 95%+ 的 SOTA 零样本检测性能，同时生成可解释的思维链推理。
 
 **[Vision-SR1: Self-Rewarding Vision-Language Model via Reasoning Decomposition and Multi-Reward Policy Optimization](vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_.md)**
 
@@ -511,21 +523,9 @@ item_total: 112
 
 :   本文用一个真实谜题基准（VisuRiddles）和一个带结构化感知描述的合成器，系统证明了多模态大模型（MLLM）在抽象视觉推理（AVR）上栽跟头的根因不是推理能力弱，而是**细粒度感知缺失**；据此提出"先 SFT 补感知、再 GRPO 强推理"的两阶段训练范式 PAVR，让一个 7B 模型在 AVR 上反超 GPT-5、Gemini-2.5-Pro 等商用大模型。
 
-**[VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?](vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning.md)**
-
-:   提出 VLM-SubtleBench，一个评估视觉语言模型在细微差异比较推理能力的基准，覆盖 10 种差异类型和 6 个图像领域（自然、游戏、工业、航空、医学、合成），揭示了 VLM 与人类在空间/时间/视角推理上超过 30% 的性能差距。
-
-**[VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use](vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda.md)**
-
-:   提出 VTool-R1，首个通过强化学习微调训练 VLM 生成交错文本和视觉中间推理步骤的框架，使模型学会"用图像思考"。
-
 **[We-Math 2.0: A Versatile MathBook System for Incentivizing Visual Mathematical Reasoning](we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea.md)**
 
 :   We-Math 2.0 把一套五层、491 个知识点、1819 条原理的「数学知识体系」，和一套以模型为中心的三维难度数据空间（MathBook-Standard/Pro），以及两阶段强化学习（冷启动 SFT + 渐进对齐 RL）串成一个完整系统，只用约 9.8K 训练样本就让 Qwen2.5-VL-7B 在四个主流视觉数学基准上平均提升 6.1 分。
-
-**[What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging](what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin.md)**
-
-:   针对视觉-语言模型在描述式目标检测里"看不懂否定"（把"戴帽子的人"和"没戴帽子的人"当成同一目标）的肯定偏置问题，本文用一条 CoT+VQA 流水线造出否定密集的 COVAND 数据集，再配上一个在 tokenization 层面把"not + 属性"合并成单一语义单元并放大否定信号的 NegToMe 模块 + 深层交叉注意力 LoRA，仅改 <0.1% 参数就在 OVDEval 的 NMS-AP 上提升最高 +10.8 mAP。
 
 **[Wiki-R1: Incentivizing Multimodal Reasoning for Knowledge-based VQA via Data and Sampling Curriculum](wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_.md)**
 

@@ -13,14 +13,14 @@ tags:
   - "文生图"
   - "扩散模型"
 item_list:
+  - u: "multimodal_large_language_models_for_multi-subject_in-context_image_generation/"
+    t: "Multimodal Large Language Models for Multi-Subject In-Context Image Generation"
   - u: "anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/"
     t: "ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis"
   - u: "from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/"
     t: "From AR to Diffusion: Efficiently Adapting Large Language Models with Strictly Causal and Elastic Horizons"
   - u: "mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/"
     t: "MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control"
-  - u: "multimodal_large_language_models_for_multi-subject_in-context_image_generation/"
-    t: "Multimodal Large Language Models for Multi-Subject In-Context Image Generation"
   - u: "think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/"
     t: "Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding"
 item_total: 5
@@ -35,6 +35,10 @@ item_total: 5
 
 🔥 **高频主题：** LLM ×3 · 多模态 ×2
 
+**[Multimodal Large Language Models for Multi-Subject In-Context Image Generation](multimodal_large_language_models_for_multi-subject_in-context_image_generation.md)**
+
+:   这篇论文提出 MUSIC，把多模态大语言模型的视觉推理能力引入多主体 in-context 图像生成，通过自动合成训练数据、视觉 CoT 和语义驱动空间布局规划，显著缓解多个参考主体同时生成时的主体遗漏、身份混淆和语义漂移问题。
+
 **[ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis](anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis.md)**
 
 :   这篇论文提出 ANCHOR 数据集，用 70K+ 来自 5 家新闻媒体的抽象 caption 暴露 T2I 模型在多主体、上下文推理和细粒度 grounding 上的失败，并提出 SAFE 用 LLM 抽取关键主体、在 embedding 层强化主体表示来提升图文一致性。
@@ -46,10 +50,6 @@ item_total: 5
 **[MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control](mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat.md)**
 
 :   MENTOR 用统一自回归 decoder 和两阶段多模态训练，把参考图像与文本指令对齐到同一生成前缀中，在仅 3M 训练数据和 8 张 A100 约 1.5 天训练预算下，取得了较好的概念保持与 prompt following 平衡。
-
-**[Multimodal Large Language Models for Multi-Subject In-Context Image Generation](multimodal_large_language_models_for_multi-subject_in-context_image_generation.md)**
-
-:   这篇论文提出 MUSIC，把多模态大语言模型的视觉推理能力引入多主体 in-context 图像生成，通过自动合成训练数据、视觉 CoT 和语义驱动空间布局规划，显著缓解多个参考主体同时生成时的主体遗漏、身份混淆和语义漂移问题。
 
 **[Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding](think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_.md)**
 

@@ -60,7 +60,7 @@ item_total: 19
 
 **🔬 ICLR2027** · **19** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (5)](../../AAAI2027/video_generation/index.md) · [🧠 NeurIPS2026 (90)](../../NeurIPS2026/video_generation/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/video_generation/index.md) · [🎞️ ECCV2026 (179)](../../ECCV2026/video_generation/index.md) · [📷 CVPR2026 (188)](../../CVPR2026/video_generation/index.md) · [🔬 ICLR2026 (99)](../../ICLR2026/video_generation/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (5)](../../AAAI2027/video_generation/index.md) · [🧠 NeurIPS2026 (32)](../../NeurIPS2026/video_generation/index.md) · [🎞️ ECCV2026 (26)](../../ECCV2026/video_generation/index.md) · [📷 CVPR2026 (188)](../../CVPR2026/video_generation/index.md) · [🔬 ICLR2026 (99)](../../ICLR2026/video_generation/index.md) · [💬 ACL2026 (4)](../../ACL2026/video_generation/index.md)
 
 🔥 **高频主题：** 视频生成 ×7 · 扩散模型 ×2
 

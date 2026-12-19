@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 LLM效率论文汇总 · 169篇论文解读
 description: >-
-  169篇ICLR2026的 LLM 效率方向论文解读，涵盖 LLM、扩散模型、推理、对齐/RLHF、压缩/编码、联邦学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  169篇ICLR2026的 LLM 效率方向论文解读，涵盖 LLM、扩散模型、推理、对齐/RLHF、压缩/编码、持续学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "LLM 效率"
@@ -13,8 +13,58 @@ tags:
   - "推理"
   - "对齐/RLHF"
   - "压缩/编码"
-  - "联邦学习"
+  - "持续学习"
 item_list:
+  - u: "swingarena_competitive_programming_arena_for_long-context_github_issue_solving/"
+    t: "SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving"
+  - u: "efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/"
+    t: "Efficient Resource-Constrained Training of Transformers via Subspace Optimization"
+  - u: "global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/"
+    t: "Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization"
+  - u: "in-place_test-time_training/"
+    t: "In-Place Test-Time Training"
+  - u: "memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/"
+    t: "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent"
+  - u: "mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/"
+    t: "Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource"
+  - u: "overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/"
+    t: "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding"
+  - u: "pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/"
+    t: "ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models"
+  - u: "thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/"
+    t: "ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models"
+  - u: "wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/"
+    t: "Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs"
+  - u: "log-linear_attention/"
+    t: "Log-Linear Attention"
+  - u: "iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/"
+    t: "IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling"
+  - u: "semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/"
+    t: "Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling"
+  - u: "when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra/"
+    t: "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework"
+  - u: "fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/"
+    t: "Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws"
+  - u: "lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/"
+    t: "LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding"
+  - u: "not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/"
+    t: "Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs"
+  - u: "understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/"
+    t: "Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models"
+  - u: "deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/"
+    t: "Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models"
+  - u: "group_representational_position_encoding/"
+    t: "Group Representational Position Encoding (GRAPE)"
+  - u: "randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/"
+    t: "Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective"
+  - u: "xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/"
+    t: "xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity"
+  - u: "expert_divergence_learning_for_moe-based_language_models/"
+    t: "Expert Divergence Learning for MoE-based Language Models"
+  - u: "one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/"
+    t: "One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning"
+  - u: "dnd_boosting_large_language_models_with_dynamic_nested_depth/"
+    t: "DND: Boosting Large Language Models with Dynamic Nested Depth"
   - u: "a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/"
     t: "A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling"
   - u: "accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/"
@@ -25,56 +75,6 @@ item_list:
     t: "Autoencoding-Free Context Compression for LLMs via Contextual Semantic Anchors"
   - u: "autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/"
     t: "AutoSP: Unlocking Long-Context LLM Training Via Compiler-Based Sequence Parallelism"
-  - u: "ba-lora_bias-alleviating_low-rank_adaptation_to_mitigate_catastrophic_inheritanc/"
-    t: "BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models"
-  - u: "beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/"
-    t: "Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models"
-  - u: "beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/"
-    t: "Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes"
-  - u: "beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/"
-    t: "Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context LLMs"
-  - u: "bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/"
-    t: "BoRA: Towards More Expressive Low-Rank Adaptation with Block Diversity"
-  - u: "cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/"
-    t: "Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs"
-  - u: "cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/"
-    t: "Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling"
-  - u: "cartridges_lightweight_and_general-purpose_long_context_representations_via_self/"
-    t: "Cartridges: Lightweight and General-Purpose Long Context Representations via Self-Study"
-  - u: "cascadia_an_efficient_cascade_serving_system_for_large_language_models/"
-    t: "Cascadia: An Efficient Cascade Serving System for Large Language Models"
-  - u: "command-v_training-free_representation_finetuning_transfer/"
-    t: "Command-V: Training-Free Representation Finetuning Transfer"
-  - u: "composer_a_search_framework_for_hybrid_neural_architecture_design/"
-    t: "Composer: A Search Framework for Hybrid Neural Architecture Design"
-  - u: "concur_a_framework_for_continual_constrained_and_unconstrained_routing/"
-    t: "CONCUR: A Framework for Continual Constrained and Unconstrained Routing"
-  - u: "cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/"
-    t: "CPQS-Tuning: A Model Self-Perception-Based Data Filtering Algorithm for Efficient Instruction Fine-Tuning"
-  - u: "cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/"
-    t: "CR-Net: Scaling Parameter-Efficient Training with Cross-Layer Low-Rank Structure"
-  - u: "dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/"
-    t: "DASH: Deterministic Attention Scheduling for High-throughput Reproducible LLM Training"
-  - u: "deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/"
-    t: "Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models"
-  - u: "defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/"
-    t: "DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference"
-  - u: "demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/"
-    t: "Demystifying and Enhancing the Efficiency of Large Language Model Based Search Agents"
-  - u: "developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/"
-    t: "Developmental Federated Tuning: A Cognitive-Inspired Paradigm for Efficient LLM Adaptation"
-  - u: "diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/"
-    t: "DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference"
-  - u: "difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/"
-    t: "Difficulty–Diversity Collaborative Filtering for Data-Efficient LLM Fine-Tuning"
-  - u: "diffusion_language_model_knows_the_answer_before_it_decodes/"
-    t: "Diffusion Language Models Know the Answer Before Decoding"
-  - u: "diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/"
-    t: "Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion Forcing"
-  - u: "dirmoe_dirichlet-routed_mixture_of_experts/"
-    t: "DirMoE: Dirichlet-Routed Mixture of Experts"
-  - u: "disrouter_distributed_self-routing_for_llm_selections/"
-    t: "DiSRouter: Distributed Self-Routing for LLM Selections"
 item_total: 169
 ---
 
@@ -86,6 +86,106 @@ item_total: 169
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (8)](../../CVPR2026/llm_efficiency/index.md) · [💬 ACL2026 (23)](../../ACL2026/llm_efficiency/index.md) · [🧪 ICML2026 (48)](../../ICML2026/llm_efficiency/index.md) · [🤖 AAAI2026 (9)](../../AAAI2026/llm_efficiency/index.md) · [🧠 NeurIPS2025 (34)](../../NeurIPS2025/llm_efficiency/index.md) · [📹 ICCV2025 (1)](../../ICCV2025/llm_efficiency/index.md)
 
 🔥 **高频主题：** LLM ×45 · 扩散模型 ×20 · 推理 ×7 · 对齐/RLHF ×5 · 压缩/编码 ×3
+
+**[SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving](swingarena_competitive_programming_arena_for_long-context_github_issue_solving.md)**
+
+:   提出SwingArena对抗性评测框架，让两个LLM在真实GitHub issue上交替扮演补丁提交者和测试审查者，通过仓库原生CI流水线（编译/lint/回归测试）端到端验证，在C++/Python/Rust/Go四语言400个实例上揭示了模型在"激进补丁生成"与"防御性质量保证"间的行为分化。
+
+**[Efficient Resource-Constrained Training of Transformers via Subspace Optimization](efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio.md)**
+
+:   提出 WASI（Weight-Activation Subspace Iteration），基于"微调过程中参数子空间稳定"的假设，同时压缩 Transformer 的权重（SVD + Gram-Schmidt 子空间迭代）和激活（Tucker 分解），实现训练和推理都在低秩表示中完成，达到 62× 训练内存压缩和 Raspberry Pi 5 上 1.4× 加速，且精度损失可忽略。
+
+**[Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization](global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati.md)**
+
+:   本文首次给出在多草稿投机采样中**精确求解最优传输（OT）验证准则**的高效算法：把指数规模的最优传输线性规划（OTLP）一步步化简为一个至多 $V$ 个变量的凸最小化问题，在 i.i.d. 草稿设定下实现 90% 接受率且每 token 开销低于 100 ms。
+
+**[In-Place Test-Time Training](in-place_test-time_training.md)**
+
+:   本文把 Transformer 里 MLP 块的下投影矩阵 $W_{down}$ 当作可在推理时更新的「快权重」，配上一个对齐 Next-Token Prediction 的训练目标和分块更新机制，让现成的预训练 LLM 不改架构、不从头训就「即插即用」获得测试时训练（TTT）能力，在 128k 乃至 256k 长上下文上稳定超过原模型与 GLA / DeltaNet / LaCT 等竞品。
+
+**[MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent.md)**
+
+:   MemAgent 把"无界长文档"切成定长 chunk 流式处理，用一段固定长度、可被覆写的 token 记忆替代不断膨胀的上下文，再用扩展版的 Multi-Conv DAPO 端到端训练记忆读写策略，使 8K 窗口模型几乎无损外推到 3.5M token 的 QA 任务，且推理复杂度严格线性。
+
+**[Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource](mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource.md)**
+
+:   在**总参数量 N、训练算力 C、数据量 D 三者严格相等**的前提下，作者通过优化 MoE 骨干并把激活率控制在约 20% 的最优区间，首次证明 MoE 能稳定超越同等资源的 dense 模型，并用数据复用策略消解 MoE 额外的数据需求。
+
+**[Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding](overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding.md)**
+
+:   本文提出 Hierarchical Speculative Decoding（HSD），用"分层分支重采样 + 封顶"的新验证策略，在不改变目标模型分布（provably lossless）的前提下显著提高每步接受的草稿 token 数，平均解码速度提升 6.7%，接进 EAGLE-3 后再涨 12% 以上。
+
+**[ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models](pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models.md)**
+
+:   把整条非线性 RNN 的逐步递推改写成一个 $L$ 元非线性方程组，用牛顿迭代 + 块双对角并行归约一次性求解，从而第一次让经典非线性 RNN（GRU/LSTM）也能像 Transformer/Mamba 一样沿序列长度并行训练——最高比朴素顺序应用快 665×，并据此训出 7B 规模、困惑度可与同尺寸 Transformer/Mamba2 比肩的 RNN 语言模型。
+
+**[ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models](thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models.md)**
+
+:   ThinKV 观察到推理模型长 CoT 里的注意力稀疏度能把 token 分成"推理/执行/过渡"三类思维，于是按思维重要性给 token 分配量化精度、并在推理轨迹变化时渐进淘汰低价值思维段，再配一个扩展 PagedAttention 的 kernel 原地复用被淘汰的内存槽，最终用不到 5% 的 KV cache 实现近乎无损精度，吞吐量最高比 SOTA 高 5.8 倍。
+
+**[Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs](wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms.md)**
+
+:   针对扩散大语言模型（DLLM）"并行解码必掉点"的质量-速度困境，本文提出训练无关的 WINO 解码算法：用一个低阈值"激进起草（Wide-In）"+ 一个高阈值"严格验证、把可疑 token 重新打回 mask（Narrow-Out）"的并行 draft-and-verify 机制，让早期错误可被后续更丰富的上下文撤销重写，在 LLaDA / MMaDA 上做到 6×～10× 加速的同时精度还涨。
+
+**[Log-Linear Attention](log-linear_attention.md)**
+
+:   把线性注意力里那个"固定大小的隐藏状态"换成一组**随序列长度对数增长**的多尺度隐藏状态，从而在保持矩阵乘友好的并行训练（O(T log T) 计算、O(log T) 解码显存）的同时，把线性注意力撑向 softmax 注意力的表达力。
+
+**[IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling](iterresearch_rethinking_long-horizon_agents_with_interaction_scaling.md)**
+
+:   提出 IterResearch，一种基于MDP的迭代深度研究范式，通过周期性工作区重构替代单上下文线性累积，使Agent在40K上下文长度下扩展到2048次交互（性能从3.5%提升至42.5%），在6个benchmark上平均超出开源Agent 14.5个百分点。
+
+**[Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling](semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu.md)**
+
+:   提出语义并行(Semantic Parallelism)范式，通过预测token-expert路由路径并协同调度模型放置与数据分发，大幅削减MoE推理中专家并行的all-to-all通信开销，在Attention-DP场景下吞吐提升最高2.78×，Attention-TP场景下延迟降低最高24.9%。
+
+**[When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework](when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra.md)**
+
+:   提出理论框架将长上下文任务失败分解为三类噪声（任务噪声/模型噪声/聚合器噪声），证明当模型噪声超线性增长时弱模型+分块处理可超越强模型单次处理，并给出快速估计最优 chunk size 的方法（3-5 个样本即可）。
+
+**[Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws](fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin.md)**
+
+:   通过 Functional Scaling Law 框架理论推导出 batch size scheduling 的最优策略——对困难任务，最优策略是训练大部分时间用小 batch，仅在最后阶段切换到大 batch（late switching）；并揭示了 fast catch-up 效应——切换后 loss 迅速追上全程大 batch 的轨迹，在 1.1B 参数 1T token 的 LLM 预训练中验证了该原则。
+
+**[LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding](lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco.md)**
+
+:   提出 LycheeDecode，通过将注意力头细粒度分为少量 retrieval heads（负责全注意力选关键 token）和大量 sparse heads（复用选出的 token 做稀疏计算），并用 HardKuma 分布端到端学习头类型，在 128K 上下文下实现 2.7× 加速且性能不降。
+
+**[Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs](not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll.md)**
+
+:   针对"多个领域专家草稿模型如何为每条 query 动态选最优"的问题，本文指出投机解码里**探索是多余的**——一条被 target 验证过的轨迹就能反事实地评估所有草稿模型，于是把原本的 multi-armed bandit 问题变成全信息在线学习问题，提出 HedgeSpec，在 N 个草稿模型上做到无悔（no-regret），相比 EAGLE3 最高提速 83.7%、相比 bandit 基线最高提升 49% MAT。
+
+**[Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models](understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti.md)**
+
+:   系统解剖基于 chunk 的稀疏注意力架构，识别出三个关键设计原则（非线性 Chunk Encoder + CLS token、Bypassing Residual Path、训练时强制选择稀疏性），将 4K 上下文训练的模型成功外推到 3200 万 token。
+
+**[Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models](deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode.md)**
+
+:   提出嵌套子空间网络（NSN），通过低秩分解使线性层形成严格嵌套的子空间层次，配合不确定性感知多秩训练，使单个模型在测试时可即时调节计算量与性能的权衡（50% FLOPs 减少仅损失 5% 精度），且可后验应用于预训练 LLM。
+
+**[Group Representational Position Encoding (GRAPE)](group_representational_position_encoding.md)**
+
+:   提出 GRAPE 框架，基于群作用（group actions）统一了 Transformer 中乘法型（RoPE）和加法型（ALiBi/FoX）两大位置编码家族，证明 RoPE 和 ALiBi 是其精确特例，并提出路径积分加法变体 GRAPE-AP 在下游任务上超越现有方法。
+
+**[Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective](randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective.md)**
+
+:   提出首个KV缓存感知负载均衡统一数学模型，设计随机化叶节点淘汰算法RLT(O(log n)竞争比)和基于学习的贪心路由LBGR，在多LLM服务场景下将延迟降低最高11.96×、TTFT降低14.06×。
+
+**[xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity](xlstm_scaling_laws_competitive_performance_with_linear_time-complexity.md)**
+
+:   系统对比 xLSTM 与 Transformer 的 scaling law，证明 xLSTM 在训练损失-算力 Pareto 前沿、过训练 regime 和推理速度上全面优于同规模 Transformer，且优势随上下文长度增大而增长。
+
+**[Expert Divergence Learning for MoE-based Language Models](expert_divergence_learning_for_moe-based_language_models.md)**
+
+:   解决 MoE 训练中的专家同质化问题，通过最大化不同数据域之间路由分布的 Jensen-Shannon 散度，鼓励不同域激活不同专家子集，在 15B-A1.5B 模型上提升专家特化程度和语言建模性能。
+
+**[One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea.md)**
+
+:   提出 SMoPE 框架，将单个共享 prompt 组织为稀疏 MoE 结构中的多个 prompt expert，通过 prompt-attention score aggregation 实现动态稀疏激活，在保持高参数效率的同时显著缓解知识干扰，在多个持续学习 benchmark 上达到 SOTA。
+
+**[DND: Boosting Large Language Models with Dynamic Nested Depth](dnd_boosting_large_language_models_with_dynamic_nested_depth.md)**
+
+:   DND在Transformer层末端通过路由器选出关键token，将其回送同一层进行额外处理（嵌套深度），配合路由控制损失和阈值控制方案实现精确稳定的token选择，以极少的参数增加（<0.1M）在Qwen3-1.7B和Qwen3-30B-A3B上分别获得1.88%和0.87%的平均性能提升。
 
 **[A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling](a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo.md)**
 
@@ -167,10 +267,6 @@ item_total: 169
 
 :   DASH 把确定性 attention 反向传播抽象成一个 DAG 调度问题，目标是最小化关键路径长度，再用「逆序 Q 块遍历」和「位移调度」两套互补策略消除流水线气泡，在 H800 上把确定性 attention 反向算子的吞吐相对 FlashAttention-3 确定性模式提升最高 1.28×，让可复现的 LLM 训练几乎不再为确定性付代价。
 
-**[Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models](deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode.md)**
-
-:   提出嵌套子空间网络（NSN），通过低秩分解使线性层形成严格嵌套的子空间层次，配合不确定性感知多秩训练，使单个模型在测试时可即时调节计算量与性能的权衡（50% FLOPs 减少仅损失 5% 精度），且可后验应用于预训练 LLM。
-
 **[DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference](defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference.md)**
 
 :   针对 KV cache 驱逐普遍依赖的"重要性稳定假设"其实很脆弱、而主流的均值聚合在极端时刻会跟着崩这一问题，本文提出线性时间的"防御性聚合"（用历史观测的最大值估计最坏风险 + 自适应先验校正），据此构建 DefensiveKV 与跨层版 Layer-DefensiveKV，在 18 个数据集、20% cache 预算下把生成质量损失相比最强 baseline 缩小 2.3× 与 4.3×。
@@ -211,10 +307,6 @@ item_total: 169
 
 :   把预训练的 softmax 注意力 Transformer 蒸馏成"少数 softmax 层 + 大量线性注意力层"的混合模型时，用"逐层临时换回 softmax、短暂蒸馏后看 KL 损失下降多少"来给每层打重要性分数，再贪心挑出最关键的 K 层保留为 softmax，从而在几乎不掉长上下文检索能力的前提下大幅提升推理效率。
 
-**[DND: Boosting Large Language Models with Dynamic Nested Depth](dnd_boosting_large_language_models_with_dynamic_nested_depth.md)**
-
-:   DND在Transformer层末端通过路由器选出关键token，将其回送同一层进行额外处理（嵌套深度），配合路由控制损失和阈值控制方案实现精确稳定的token选择，以极少的参数增加（<0.1M）在Qwen3-1.7B和Qwen3-30B-A3B上分别获得1.88%和0.87%的平均性能提升。
-
 **[DPad: Efficient Diffusion Language Models with Suffix Dropout](dpad_efficient_diffusion_language_models_with_suffix_dropout.md)**
 
 :   DPad 发现扩散语言模型（dLLM）在每一步都要为所有未来 suffix token 计算注意力、却只保留极少数，造成巨大冗余；它用"滑动窗口 + 距离衰减 dropout"在注意力计算**之前**就丢掉远处 suffix token，免训练、即插即用，在 LLaDA-1.5/GSM8K（1024 token，1-shot）上叠加并行解码与前缀缓存后达到最高 61.39× 加速且精度不降反升。
@@ -227,21 +319,17 @@ item_total: 169
 
 :   DualMap 用两个独立哈希函数把每个请求映射到两个候选实例、再按系统状态择优，借「两选一（power of two choices）」原理把过去互相打架的「缓存亲和」与「负载均衡」**在一套调度里同时拿到**，在相同 TTFT SLO 下把有效请求容量最多提升 2.25×。
 
-**[Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM](dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr.md)**
-
-:   Dynamic-dLLM 是一个免训练的扩散 LLM 推理加速框架，针对 token 在不同层、不同解码步上的"动态性"差异，用动态缓存更新（DCU）按层自适应分配缓存更新预算、用自适应并行解码（APD）按 token 动态校准解码阈值，在 LLaDA/Dream 等模型上平均提速 3× 以上、最高 4.48×，几乎不掉精度。
-
 **[Dynamic Speculative Agent Planning](dynamic_speculative_agent_planning.md)**
 
 :   针对 LLM 智能体"边规划边推测执行"时固定推测步长 $k$ 要么省不了时间、要么烧掉大量冗余 token 的问题，本文提出 DSP：用一个轻量 DistilBERT 回归器在线（无需任何部署前准备）预测每一步该推测多远，并把预测建模成强化学习里的状态值函数用 TD 学习更新，在保持"无损加速"的同时把总成本降 30%、无效成本降最高 60%，还暴露一个旋钮让用户自由滑动延迟与成本的取舍。
 
+**[Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM](dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr.md)**
+
+:   Dynamic-dLLM 是一个免训练的扩散 LLM 推理加速框架，针对 token 在不同层、不同解码步上的"动态性"差异，用动态缓存更新（DCU）按层自适应分配缓存更新预算、用自适应并行解码（APD）按 token 动态校准解码阈值，在 LLaDA/Dream 等模型上平均提速 3× 以上、最高 4.48×，几乎不掉精度。
+
 **[DynamicInfer: Runtime-Aware Sparse Offloading for LLMs Inference on a Consumer-Grade GPU](dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr.md)**
 
 :   DynamicInfer 面向显存不足的消费级 GPU，把 LLM FFN 神经元按运行时激活模式在 CPU/GPU 之间动态调度，并用跨层预测、分层神经元缓存和负载感知阈值让更多真正会被用到的神经元落到 GPU 上，最终在保持精度基本不变的前提下比 llama.cpp 和 PowerInfer 明显加速。
-
-**[Efficient Resource-Constrained Training of Transformers via Subspace Optimization](efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio.md)**
-
-:   提出 WASI（Weight-Activation Subspace Iteration），基于"微调过程中参数子空间稳定"的假设，同时压缩 Transformer 的权重（SVD + Gram-Schmidt 子空间迭代）和激活（Tucker 分解），实现训练和推理都在低秩表示中完成，达到 62× 训练内存压缩和 Raspberry Pi 5 上 1.4× 加速，且精度损失可忽略。
 
 **[EntropyLong: Effective Long-Context Training via Predictive Uncertainty](entropylong_effective_long-context_training_via_predictive_uncertainty.md)**
 
@@ -250,10 +338,6 @@ item_total: 169
 **[Equilibrium Language Models](equilibrium_language_models.md)**
 
 :   把 Transformer 中一段连续的中间层替换成一个轻量"定点（fixed-point）模块"，用求解均衡态来等价表达深层堆叠，从而在剪掉 28% 参数的同时保留 99% 的精度，专为边缘端低内存部署设计。
-
-**[Expert Divergence Learning for MoE-based Language Models](expert_divergence_learning_for_moe-based_language_models.md)**
-
-:   解决 MoE 训练中的专家同质化问题，通过最大化不同数据域之间路由分布的 Jensen-Shannon 散度，鼓励不同域激活不同专家子集，在 15B-A1.5B 模型上提升专家特化程度和语言建模性能。
 
 **[Expert Merging in Sparse Mixture of Experts with Nash Bargaining](expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining.md)**
 
@@ -267,17 +351,13 @@ item_total: 169
 
 :   RoPE 在预训练时是加速收敛的关键归纳偏置，却也是阻碍长度外推的根源；本文提出 **DroPE**——预训练完成后直接删掉所有位置编码、再用极少 token 短暂"重校准"，即可让 LLM 零样本泛化到远超训练长度的序列，无需任何长上下文微调。
 
-**[Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p.md)**
-
-:   Fast-dLLM 无需重新训练，给双向扩散语言模型补上一套块级近似 KV Cache，并用「置信度阈值」替代固定 top-K 的并行解码策略，在 LLaDA / Dream 上实现最高 27.6× 的端到端吞吐提升，且精度几乎不掉。
-
 **[Fast-dLLM v2: Efficient Block-Diffusion LLM](fast-dllm_v2_efficient_block-diffusion_llm.md)**
 
 :   Fast-dLLM v2 用约 1B token 的轻量微调把预训练的自回归 Qwen2.5 模型改造成块扩散语言模型，配合层次化缓存与置信度并行解码，在不掉点的前提下相比 AR 解码取得最高 2.5× 的加速。
 
-**[Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws](fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin.md)**
+**[Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p.md)**
 
-:   通过 Functional Scaling Law 框架理论推导出 batch size scheduling 的最优策略——对困难任务，最优策略是训练大部分时间用小 batch，仅在最后阶段切换到大 batch（late switching）；并揭示了 fast catch-up 效应——切换后 loss 迅速追上全程大 batch 的轨迹，在 1.1B 参数 1T token 的 LLM 预训练中验证了该原则。
+:   Fast-dLLM 无需重新训练，给双向扩散语言模型补上一套块级近似 KV Cache，并用「置信度阈值」替代固定 top-K 的并行解码策略，在 LLaDA / Dream 上实现最高 27.6× 的端到端吞吐提升，且精度几乎不掉。
 
 **[FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion](flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin.md)**
 
@@ -315,14 +395,6 @@ item_total: 169
 
 :   针对卷积/谱序列模型（STU、Hyena 等）自回归解码慢的问题，本文提出 **FutureFill** 原语——用 FFT 提前算好"已生成 token 对未来 token 的贡献"，把从头生成 $L$ 个 token 的时间从 $O(L^2)$ 降到拟线性 $O(L\log^2 L)$，带提示生成时缓存从 $O(L+K)$ 降到只与生成长度有关的 $O(K)$，且全程**精确无近似**。
 
-**[Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization](global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati.md)**
-
-:   本文首次给出在多草稿投机采样中**精确求解最优传输（OT）验证准则**的高效算法：把指数规模的最优传输线性规划（OTLP）一步步化简为一个至多 $V$ 个变量的凸最小化问题，在 i.i.d. 草稿设定下实现 90% 接受率且每 token 开销低于 100 ms。
-
-**[Group Representational Position Encoding (GRAPE)](group_representational_position_encoding.md)**
-
-:   提出 GRAPE 框架，基于群作用（group actions）统一了 Transformer 中乘法型（RoPE）和加法型（ALiBi/FoX）两大位置编码家族，证明 RoPE 和 ALiBi 是其精确特例，并提出路径积分加法变体 GRAPE-AP 在下游任务上超越现有方法。
-
 **[Guided Speculative Inference for Efficient Test-Time Alignment of LLMs](guided_speculative_inference_for_efficient_test-time_alignment_of_llms.md)**
 
 :   GSI 用一个小草稿模型先采样推理步、再用「奖励 + 对数似然比」修正后的 tilted reward 做 soft best-of-n，并在分数过低时回退到大模型重采，在数学推理基准上既逼近甚至超过大模型 best-of-n 的精度，又把端到端延迟最多降低 28%，且是首个对最优 tilted 策略有分布保证的投机式测试时扩展方法。
@@ -343,10 +415,6 @@ item_total: 169
 
 :   IceCache 把"按语义相似度聚类 token"和 PagedAttention 的分页机制结合起来——用一棵可增量更新的多级 DCI 树把语义相近的 token 塞进同一个物理内存页，使得 query-aware 检索时相关 token 高度共页、命中率大幅提升，从而在仅用 25% KV-cache 预算时仍保住接近满 cache 的精度和更低的延迟。
 
-**[In-Place Test-Time Training](in-place_test-time_training.md)**
-
-:   本文把 Transformer 里 MLP 块的下投影矩阵 $W_{down}$ 当作可在推理时更新的「快权重」，配上一个对齐 Next-Token Prediction 的训练目标和分块更新机制，让现成的预训练 LLM 不改架构、不从头训就「即插即用」获得测试时训练（TTT）能力，在 128k 乃至 256k 长上下文上稳定超过原模型与 GLA / DeltaNet / LaCT 等竞品。
-
 **[Inference-Cost-Aware Dynamic Tree Construction for Efficient Inference in Large Language Models](inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_.md)**
 
 :   CAST 在 EAGLE-2/3 的动态草稿树上引入"推理成本"这一被忽视的系统变量（GPU 型号、batch size），把树的宽度、深度和验证 token 数建模成"接受收益 vs 推理代价"的效用最大化问题，从而在单样本场景小幅、在 batch 场景大幅超越现有 SOTA，最高可达 5.2× 加速。
@@ -358,10 +426,6 @@ item_total: 169
 **[Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-Tuning](influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning.md)**
 
 :   IPROX 不再用现成小模型当代理来做梯度影响力数据选择，而是从目标 LLM 直接"蒸出"一个保留影响力信息的低秩代理——先用影响力加权的 SVD 压缩、再用梯度对齐微调，使得一个更小的代理在选数据时甚至胜过更大的现成代理。
-
-**[IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling](iterresearch_rethinking_long-horizon_agents_with_interaction_scaling.md)**
-
-:   提出 IterResearch，一种基于MDP的迭代深度研究范式，通过周期性工作区重构替代单上下文线性累积，使Agent在40K上下文长度下扩展到2048次交互（性能从3.5%提升至42.5%），在6个benchmark上平均超出开源Agent 14.5个百分点。
 
 **[KnowProxy: Adapting Large Language Models by Knowledge-guided Proxy](knowproxy_adapting_large_language_models_by_knowledge-guided_proxy.md)**
 
@@ -387,10 +451,6 @@ item_total: 169
 
 :   把注意力看成"测试时回归求解器"，作者用统计学里的**局部线性回归**升级 Softmax 注意力，得到既能像线性注意力那样随上下文增长不断逼近、又比 Softmax 更强的 Local Linear Attention（LLA），并配套设计了硬件高效的 FlashLLA 分块算法把朴素实现的二次内存压回线性。
 
-**[Log-Linear Attention](log-linear_attention.md)**
-
-:   把线性注意力里那个"固定大小的隐藏状态"换成一组**随序列长度对数增长**的多尺度隐藏状态，从而在保持矩阵乘友好的并行训练（O(T log T) 计算、O(log T) 解码显存）的同时，把线性注意力撑向 softmax 注意力的表达力。
-
 **[Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism](long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p.md)**
 
 :   本文提出 **LongCA-bench**——一个把 7 个稠密算子、5 个稀疏算子、5 种上下文并行机制统一到同一数据接口下的长上下文注意力基准，用最多 96 张 H100、768K 序列长度系统评测了「掩码模式 × 序列长度 × 分布式规模」三维空间下各方法的速度/显存权衡。
@@ -410,14 +470,6 @@ item_total: 169
 **[LouisKV: Efficient KV Cache Retrieval for Long Input-Output Sequences](louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences.md)**
 
 :   LouisKV 发现关键 KV 在解码时具有强时序局部性、且在输入/输出序列上分布模式截然不同，据此把"每 token 检索 + 页粒度管理"换成"语义边界触发检索 + 输入聚类/输出分段的解耦细粒度管理"，在各类长序列任务上相对 SOTA 检索方法最高提速 4.7× 且近乎无损精度。
-
-**[LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding](lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco.md)**
-
-:   提出 LycheeDecode，通过将注意力头细粒度分为少量 retrieval heads（负责全注意力选关键 token）和大量 sparse heads（复用选出的 token 做稀疏计算），并用 HardKuma 分布端到端学习头类型，在 128K 上下文下实现 2.7× 加速且性能不降。
-
-**[MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent.md)**
-
-:   MemAgent 把"无界长文档"切成定长 chunk 流式处理，用一段固定长度、可被覆写的 token 记忆替代不断膨胀的上下文，再用扩展版的 Multi-Conv DAPO 端到端训练记忆读写策略，使 8K 窗口模型几乎无损外推到 3.5M token 的 QA 任务，且推理复杂度严格线性。
 
 **[Merge before Forget: A Single LoRA Continual Learning via Continual Merging](merge_before_forget_a_single_lora_continual_learning_via_continual_merging.md)**
 
@@ -447,10 +499,6 @@ item_total: 169
 
 :   提出 MEERKAT——只更新 0.1% 预训练敏感参数的稀疏零阶联邦微调方法，用「极致稀疏 + 高频同步」压制 Non-IID 漂移；并基于可追溯的虚拟路径发现 GradIP 现象，进一步用 MEERKAT-VP 识别极端 Non-IID 客户端并早停，提升全局模型质量。
 
-**[Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource](mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource.md)**
-
-:   在**总参数量 N、训练算力 C、数据量 D 三者严格相等**的前提下，作者通过优化 MoE 骨干并把激活率控制在约 20% 的最优区间，首次证明 MoE 能稳定超越同等资源的 dense 模型，并用数据复用策略消解 MoE 额外的数据需求。
-
 **[MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context](mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c.md)**
 
 :   MoL 用基于跨文档信息冗余的难度评估给每个问题打"难度分"，再配一个"答错就奖励变长、答对就奖励变短"的双目标奖励做 GRPO 训练，让模型自然涌现出"智能简洁"——简单题短答、难题长答，在多个带上下文 QA 任务上同时提升准确率并大幅压缩 token。
@@ -467,10 +515,6 @@ item_total: 169
 
 :   把离散扩散语言模型（dLLM）"每步只敢解锁少量 token"的保守采样改造成"每步把所有已能正确预测的 token 一次性解锁"，并用一个轻量神经网络（神经指示器）替代固定置信度阈值来做这个判断，在 LLaDA / Dream 上相比全步采样最高获得 14.3×（叠加 KV 缓存 25.0×）加速且几乎不掉点。
 
-**[Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs](not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll.md)**
-
-:   针对"多个领域专家草稿模型如何为每条 query 动态选最优"的问题，本文指出投机解码里**探索是多余的**——一条被 target 验证过的轨迹就能反事实地评估所有草稿模型，于是把原本的 multi-armed bandit 问题变成全信息在线学习问题，提出 HedgeSpec，在 N 个草稿模型上做到无悔（no-regret），相比 EAGLE3 最高提速 83.7%、相比 bandit 基线最高提升 49% MAT。
-
 **[Not All Bits Are Equal: Scale-Dependent Memory Optimization Strategies for Reasoning Models](not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason.md)**
 
 :   通过 1700+ 组实验系统证明：非推理模型上"4-bit 量化是显存最优"的结论在推理模型上失效——显存最优策略由模型的**有效尺寸**（参数量×位宽）决定，存在"8-bit 4B"这一临界点，小模型应把显存花在更大权重上、大模型应花在更长生成/更多采样上。
@@ -483,10 +527,6 @@ item_total: 169
 
 :   CoA-LoRA 训练一个"配置感知模型"，把任意逐层量化配置直接映射成轻量的低秩调整量，让单个 LoRA 适配器无需逐配置重新微调就能适配各种比特宽度组合；再配合一个基于帕累托的高斯过程配置搜索来挑选高质量的训练配置集，最终在四个 GLUE 任务上相对 SOTA 取得 1.74%–8.89% 的准确率提升，而总微调时间几乎不随配置数增长。
 
-**[One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea.md)**
-
-:   提出 SMoPE 框架，将单个共享 prompt 组织为稀疏 MoE 结构中的多个 prompt expert，通过 prompt-attention score aggregation 实现动态稀疏激活，在保持高参数效率的同时显著缓解知识干扰，在多个持续学习 benchmark 上达到 SOTA。
-
 **[OPPO: Accelerating PPO-based RLHF via Pipeline Overlap](oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap.md)**
 
 :   OPPO 是一个轻量、模型无关的 PPO-RLHF 训练加速框架：它在「单步内」把 actor 生成与 reward 打分用分块流式重叠起来，在「跨步间」用超额提交（overcommit）几个 prompt 把长尾响应推迟到后续 step 完成，从而在不改变 PPO 更新、不损失收敛质量的前提下把训练加速 1.8×–2.8×、GPU 利用率提升 1.4×–2.1×。
@@ -495,17 +535,9 @@ item_total: 169
 
 :   OOMB 把百万级上下文 LLM 训练改造成按 chunk 串行推进、激活即时丢弃并反向重算的系统，再用分页 KV cache、异步 CPU offload 和页级稀疏注意力管理真正随长度增长的状态，使 Qwen2.5-7B 能在单张 H200 上训练 4M token 上下文。
 
-**[Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding](overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding.md)**
-
-:   本文提出 Hierarchical Speculative Decoding（HSD），用"分层分支重采样 + 封顶"的新验证策略，在不改变目标模型分布（provably lossless）的前提下显著提高每步接受的草稿 token 数，平均解码速度提升 6.7%，接进 EAGLE-3 后再涨 12% 以上。
-
 **[Parallel Sampling from Masked Diffusion Models via Conditional Independence Testing](parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test.md)**
 
 :   PUNT 是一个训练无关、模型无关的掩码扩散模型（MDM）采样器：它在每一步用「上下文独立性」检验+分治剪枝，只花 $O(\log |M|)$ 次前向就挑出一批互不干扰、且高置信度的 token 同时解码，在长文本对齐基准上以更少的前向次数取得更高质量（IFEval 上比基线高出多达 16%）。
-
-**[ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models](pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models.md)**
-
-:   把整条非线性 RNN 的逐步递推改写成一个 $L$ 元非线性方程组，用牛顿迭代 + 块双对角并行归约一次性求解，从而第一次让经典非线性 RNN（GRU/LSTM）也能像 Transformer/Mamba 一样沿序列长度并行训练——最高比朴素顺序应用快 665×，并据此训出 7B 规模、困惑度可与同尺寸 Transformer/Mamba2 比肩的 RNN 语言模型。
 
 **[PARD: Accelerating LLM Inference with Low-Cost Parallel Draft Model Adaptation](pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation.md)**
 
@@ -542,10 +574,6 @@ item_total: 169
 **[RACE Attention: A Strictly Linear-Time Attention Layer for Training on Outrageously Large Contexts](race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous.md)**
 
 :   本文用一个"锐化角度核 + 可微 LSH 草图（RACE）"替换 Softmax 注意力，把注意力做成在序列长度和嵌入维度上都**严格线性**的算子，从而在单层注意力上把单次前反向能处理的上下文从 FlashAttention 的约 400 万 token 推到 GPU 上 1200 万、CPU 上 7500 万 token，且在 64K 以内的真实任务上精度与强基线持平甚至更好。
-
-**[Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective](randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective.md)**
-
-:   提出首个KV缓存感知负载均衡统一数学模型，设计随机化叶节点淘汰算法RLT(O(log n)竞争比)和基于学习的贪心路由LBGR，在多LLM服务场景下将延迟降低最高11.96×、TTFT降低14.06×。
 
 **[Reasoning Language Model Inference Serving Unveiled: An Empirical Study](reasoning_language_model_inference_serving_unveiled_an_empirical_study.md)**
 
@@ -619,10 +647,6 @@ item_total: 169
 
 :   Self-Speculative Masked Diffusions 把 masked diffusion 的非因果并行草稿分布和任意顺序因果目标分布合进同一个 Transformer，用自 speculative sampling 在一次主要前向中验证多个 masked token，从而在文本建模和蛋白序列生成上以接近相同质量减少约 $2\times$ 网络前向次数。
 
-**[Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling](semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu.md)**
-
-:   提出语义并行(Semantic Parallelism)范式，通过预测token-expert路由路径并协同调度模型放置与数据分发，大幅削减MoE推理中专家并行的all-to-all通信开销，在Attention-DP场景下吞吐提升最高2.78×，Attention-TP场景下延迟降低最高24.9%。
-
 **[Sequential Parallel Duality in Prefix Scannable Models](sequential_parallel_duality_in_prefix_scannable_models.md)**
 
 :   这篇论文用并行前缀扫描统一刻画了“训练可并行、推理可流式”的高效序列模型，并把这一类模型推广到允许非结合聚合算子的 Prefix-Scannable Models，使 Transformer 风格的 softmax 聚合也能在固定 chunk 下获得近似线性训练和 $O(\log n)$ 记忆的流式推理。
@@ -675,10 +699,6 @@ item_total: 169
 
 :   STEM 把 SwiGLU FFN 里的 up-projection 矩阵换成一张「按 token id 查表」的 layer-local embedding 表，用静态稀疏替代 MoE 的动态路由，从而在去掉约三分之一 FFN 参数、降低每 token FLOPs 的同时，训练更稳、知识容量更大，在 350M / 1B 规模上把下游平均分提升约 3–4%。
 
-**[SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving](swingarena_competitive_programming_arena_for_long-context_github_issue_solving.md)**
-
-:   提出SwingArena对抗性评测框架，让两个LLM在真实GitHub issue上交替扮演补丁提交者和测试审查者，通过仓库原生CI流水线（编译/lint/回归测试）端到端验证，在C++/Python/Rust/Go四语言400个实例上揭示了模型在"激进补丁生成"与"防御性质量保证"间的行为分化。
-
 **[Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs](tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo.md)**
 
 :   Tactic 不再给稀疏注意力定一个固定 token 预算，而是定一个"累积注意力分数"目标 $P$，按注意力分数从高到低取 token 直到累积分数达到 $P$ 为止；为了能在解码时高效逼近这个选择，它用 K-means 聚类做近似排序、用分布拟合估计每个 token 的分数，最终在保持接近全注意力精度的同时实现最高 7.29× 的解码注意力加速、1.58× 端到端加速。
@@ -694,10 +714,6 @@ item_total: 169
 **[The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context](the_pensieve_paradigm_stateful_language_models_mastering_their_own_context.md)**
 
 :   本文提出 StateLM——一类被赋予"自己动手编辑上下文"能力的基础模型：它通过一套记忆工具（删除上下文、建索引、做笔记）在多轮推理中读一段、记要点、删原文，把上下文长度维持成"锯齿状"而非单调累积，从而在长文档 QA、对话记忆、深度检索三类任务上只用 1/4 的活跃上下文就大幅超过标准 LLM。
-
-**[ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models](thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models.md)**
-
-:   ThinKV 观察到推理模型长 CoT 里的注意力稀疏度能把 token 分成"推理/执行/过渡"三类思维，于是按思维重要性给 token 分配量化精度、并在推理轨迹变化时渐进淘汰低价值思维段，再配一个扩展 PagedAttention 的 kernel 原地复用被淘汰的内存槽，最终用不到 5% 的 KV cache 实现近乎无损精度，吞吐量最高比 SOTA 高 5.8 倍。
 
 **[Three Forward, One Backward: Memory-Efficient Full-Rank Fine-Tuning of Large Models via Extra Forward Passes](three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model.md)**
 
@@ -731,10 +747,6 @@ item_total: 169
 
 :   UltraMemV2 重新设计了 memory-layer 稀疏架构，把记忆层放进每个 Transformer block，并用更高效的检索、value 处理、初始化和计算配比，让 memory network 在相同激活计算下接近 8-expert MoE，同时在长上下文记忆与 in-context learning 上更强、推理访存更低。
 
-**[Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models](understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti.md)**
-
-:   系统解剖基于 chunk 的稀疏注意力架构，识别出三个关键设计原则（非线性 Chunk Encoder + CLS token、Bypassing Residual Path、训练时强制选择稀疏性），将 4K 上下文训练的模型成功外推到 3200 万 token。
-
 **[Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel](understanding_the_mixture-of-experts_with_nadaraya-watson_kernel.md)**
 
 :   本文用经典的 Nadaraya-Watson 核回归重新解释 MoE 路由（路由权重 = 核函数、专家输出 = 被加权的"标签"），并据此把 MoE 看成一个"大 FFN"，进而提出零额外开销的 FFN 风格路由函数 KERN（ReLU 激活 + $\ell_2$ 归一化），在多种规模、序列长度和稀疏度下都稳定优于 Softmax / Sigmoid 路由。
@@ -750,15 +762,3 @@ item_total: 169
 **[vAttention: Verified Sparse Attention via Sampling](vattention_verified_sparse_attention_via_sampling.md)**
 
 :   vAttention 把"确定性 top-k 选关键 token"和"对长尾随机采样"统一进同一套注意力计算，并用中心极限定理自适应决定采样预算，让稀疏注意力第一次能对每个 head 给出用户指定的 $(\epsilon, \delta)$ 近似误差保证，在 RULER-HARD 上 10% 稀疏度下比 HashAttention 高出约 4.5 个百分点。
-
-**[When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework](when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra.md)**
-
-:   提出理论框架将长上下文任务失败分解为三类噪声（任务噪声/模型噪声/聚合器噪声），证明当模型噪声超线性增长时弱模型+分块处理可超越强模型单次处理，并给出快速估计最优 chunk size 的方法（3-5 个样本即可）。
-
-**[Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs](wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms.md)**
-
-:   针对扩散大语言模型（DLLM）"并行解码必掉点"的质量-速度困境，本文提出训练无关的 WINO 解码算法：用一个低阈值"激进起草（Wide-In）"+ 一个高阈值"严格验证、把可疑 token 重新打回 mask（Narrow-Out）"的并行 draft-and-verify 机制，让早期错误可被后续更丰富的上下文撤销重写，在 LLaDA / MMaDA 上做到 6×～10× 加速的同时精度还涨。
-
-**[xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity](xlstm_scaling_laws_competitive_performance_with_linear_time-complexity.md)**
-
-:   系统对比 xLSTM 与 Transformer 的 scaling law，证明 xLSTM 在训练损失-算力 Pareto 前沿、过训练 regime 和推理速度上全面优于同规模 Transformer，且优势随上下文长度增大而增长。

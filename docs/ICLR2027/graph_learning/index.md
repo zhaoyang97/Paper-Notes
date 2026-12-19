@@ -33,7 +33,7 @@ item_total: 8
 
 **🔬 ICLR2027** · **8** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (6)](../../AAAI2027/graph_learning/index.md) · [🧠 NeurIPS2026 (66)](../../NeurIPS2026/graph_learning/index.md) · [💬 EMNLP2026 (19)](../../EMNLP2026/graph_learning/index.md) · [🎞️ ECCV2026 (1)](../../ECCV2026/graph_learning/index.md) · [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [🔬 ICLR2026 (118)](../../ICLR2026/graph_learning/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (7)](../../AAAI2027/graph_learning/index.md) · [🧠 NeurIPS2026 (4)](../../NeurIPS2026/graph_learning/index.md) · [💬 EMNLP2026 (2)](../../EMNLP2026/graph_learning/index.md) · [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [🔬 ICLR2026 (119)](../../ICLR2026/graph_learning/index.md) · [💬 ACL2026 (24)](../../ACL2026/graph_learning/index.md)
 
 **[Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture](constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture.md)**
 

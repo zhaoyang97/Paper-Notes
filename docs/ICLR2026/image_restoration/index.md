@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 图像恢复论文汇总 · 61篇论文解读
+  ICLR2026 图像恢复论文汇总 · 65篇论文解读
 description: >-
-  61篇ICLR2026的图像恢复方向论文解读，涵盖扩散模型、图像恢复、超分辨率、压缩/编码、对抗鲁棒、语音等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  65篇ICLR2026的图像恢复方向论文解读，涵盖扩散模型、图像恢复、超分辨率、压缩/编码、对抗鲁棒、布局/合成等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "图像恢复"
@@ -12,20 +12,50 @@ tags:
   - "超分辨率"
   - "压缩/编码"
   - "对抗鲁棒"
-  - "语音"
+  - "布局/合成"
 item_list:
-  - u: "a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/"
-    t: "A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms"
-  - u: "adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/"
-    t: "Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling"
-  - u: "analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/"
-    t: "Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization"
+  - u: "flower_a_flow-matching_solver_for_inverse_problems/"
+    t: "Flower: A Flow-Matching Solver for Inverse Problems"
+  - u: "interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/"
+    t: "InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions"
+  - u: "soflow_solution_flow_models_for_one-step_generative_modeling/"
+    t: "SoFlow: Solution Flow Models for One-Step Generative Modeling"
+  - u: "diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/"
+    t: "DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation"
+  - u: "efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/"
+    t: "Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization"
+  - u: "trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/"
+    t: "Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Resolution"
+  - u: "learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/"
+    t: "Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration"
+  - u: "horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/"
+    t: "Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models"
+  - u: "sharpness-aware_machine_unlearning/"
+    t: "Sharpness-Aware Machine Unlearning"
+  - u: "mechanism_of_task-oriented_information_removal_in_in-context_learning/"
+    t: "Mechanism of Task-oriented Information Removal in In-context Learning"
+  - u: "protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/"
+    t: "ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting"
+  - u: "breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/"
+    t: "Breaking Scale Anchoring: Frequency Representation Learning for Accurate High-Resolution Inference from Low-Resolution Training"
+  - u: "energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/"
+    t: "Energy-oriented Diffusion Bridge for Image Restoration with Foundational Diffusion Models"
+  - u: "station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/"
+    t: "Station2Radar: Query-Conditioned Gaussian Splatting for Precipitation Field"
   - u: "are_deep_speech_denoising_models_robust_to_adversarial_noise/"
     t: "Are Deep Speech Denoising Models Robust to Adversarial Noise?"
   - u: "beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/"
     t: "Beyond Scattered Acceptance: Fast and Coherent Inference for DLMs via Longest Stable Prefixes"
-  - u: "breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/"
-    t: "Breaking Scale Anchoring: Frequency Representation Learning for Accurate High-Resolution Inference from Low-Resolution Training"
+  - u: "generalizing_linear_autoencoder_recommenders_with_decoupled_expec/"
+    t: "Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss"
+  - u: "a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/"
+    t: "A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms"
+  - u: "adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/"
+    t: "Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling"
+  - u: "advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/"
+    t: "Advancing Spatiotemporal Representations in Spiking Neural Networks via Parametric Invertible Transformation"
+  - u: "analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/"
+    t: "Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization"
   - u: "cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/"
     t: "CL-DPS: A Contrastive Learning Approach to Blind Nonlinear Inverse Problem Solving via Diffusion Posterior Sampling"
   - u: "content-aware_mamba_for_learned_image_compression/"
@@ -38,65 +68,79 @@ item_list:
     t: "DeLiVR: Differential Spatiotemporal Lie Bias for Efficient Video Deraining"
   - u: "denoising_neural_reranker_for_recommender_systems/"
     t: "Denoising Neural Reranker for Recommender Systems"
-  - u: "diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/"
-    t: "DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation"
   - u: "disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/"
     t: "DISK: Differentiable Sparse Kernel Complex for Efficient Spatially-Variant Convolution"
   - u: "divergence-free_neural_networks_with_application_to_image_denoising/"
     t: "Divergence-Free Neural Networks with Application to Image Denoising"
-  - u: "efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/"
-    t: "Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization"
-  - u: "energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/"
-    t: "Energy-oriented Diffusion Bridge for Image Restoration with Foundational Diffusion Models"
-  - u: "exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/"
-    t: "Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content"
-  - u: "fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/"
-    t: "FAST-DIPS: Adjoint-Free Analytic Steps and Hard-Constrained Likelihood Correction for Diffusion-Prior Inverse Problems"
-  - u: "fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/"
-    t: "FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring"
-  - u: "flower_a_flow-matching_solver_for_inverse_problems/"
-    t: "Flower: A Flow-Matching Solver for Inverse Problems"
-  - u: "freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/"
-    t: "FreeAdapt: Unleashing Diffusion Priors for Ultra-High-Definition Image Restoration"
-  - u: "generalizing_linear_autoencoder_recommenders_with_decoupled_expec/"
-    t: "Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss"
-  - u: "horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/"
-    t: "Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models"
-  - u: "improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/"
-    t: "Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution"
-  - u: "interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/"
-    t: "InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions"
-  - u: "kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/"
-    t: "KernelFusion: Zero-Shot Blind Super-Resolution via Patch Diffusion"
-  - u: "learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/"
-    t: "Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration"
-  - u: "learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/"
-    t: "Learning Heterogeneous Degradation Representation for Real-World Super-Resolution"
-  - u: "learnir_learnable_posterior_sampling_for_real-world_image_restoration/"
-    t: "LearnIR: Learnable Posterior Sampling for Real-World Image Restoration"
-item_total: 61
+  - u: "efficient_message-passing_transformer_for_error_correcting_codes/"
+    t: "Efficient Message-Passing Transformer for Error Correcting Codes"
+item_total: 65
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🖼️ 图像恢复
 
-**🔬 ICLR2026** · **61** 篇论文解读
+**🔬 ICLR2026** · **65** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (135)](../../CVPR2026/image_restoration/index.md) · [🧪 ICML2026 (21)](../../ICML2026/image_restoration/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/image_restoration/index.md) · [🧠 NeurIPS2025 (26)](../../NeurIPS2025/image_restoration/index.md) · [📹 ICCV2025 (31)](../../ICCV2025/image_restoration/index.md) · [🧪 ICML2025 (5)](../../ICML2025/image_restoration/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (11)](../../ICLR2027/image_restoration/index.md) · [🤖 AAAI2027 (5)](../../AAAI2027/image_restoration/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/image_restoration/index.md) · [🎞️ ECCV2026 (12)](../../ECCV2026/image_restoration/index.md) · [📷 CVPR2026 (140)](../../CVPR2026/image_restoration/index.md) · [🧪 ICML2026 (22)](../../ICML2026/image_restoration/index.md)
 
-🔥 **高频主题：** 扩散模型 ×20 · 图像恢复 ×17 · 超分辨率 ×14 · 压缩/编码 ×4 · 对抗鲁棒 ×3
+🔥 **高频主题：** 扩散模型 ×21 · 图像恢复 ×18 · 超分辨率 ×14 · 压缩/编码 ×4 · 对抗鲁棒 ×3
 
-**[A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms](a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms.md)**
+**[Flower: A Flow-Matching Solver for Inverse Problems](flower_a_flow-matching_solver_for_inverse_problems.md)**
 
-:   这篇论文为扩散后验采样（DPS）算法造了一把"标准尺"：用可以精确 Gibbs 采样的 Lévy 过程信号作为测试分布，拿到分布级别的"金标准"后验样本，再用 MMSE 最优性差距和后验覆盖率两项指标，把主流 DPS 算法（C-DPS / DiffPIR / DPnP）放在去噪、去卷积、缺失填补、部分傅里叶重建四类反问题上系统评测，结论是这些算法普遍**没有校准**。
+:   Flower 把预训练 flow-matching 生成模型改造成一个线性逆问题求解器：每个时间步先预测干净终点，再用观测算子做数据一致性近端投影，最后沿 flow 轨迹推进，从而在去噪、去模糊、超分和 inpainting 等图像复原任务上取得强于现有 flow-based solver 的结果。
 
-**[Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling](adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling.md)**
+**[InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions](interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions.md)**
 
-:   把优化器里的 Adam 自适应矩估计直接搬到扩散采样的引导梯度上——对跨采样步的似然分数估计维护一阶/二阶矩的指数滑动平均，几乎零额外成本就把 DPS、CG 这类即插即用引导方法的噪声梯度稳住，在图像恢复（超分/去模糊/补全）和类别条件生成上反超一众更复杂、更慢的方法。
+:   提出 InterActHuman，通过自动推断时空布局的掩码预测器和迭代掩码引导策略，实现多人/人物交互场景下的音频驱动视频生成，支持每个角色独立的语音驱动口型同步和身体动作。
 
-**[Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization](analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l.md)**
+**[SoFlow: Solution Flow Models for One-Step Generative Modeling](soflow_solution_flow_models_for_one-step_generative_modeling.md)**
 
-:   作者追踪图像恢复（IR）Transformer 的训练过程，发现标准 LayerNorm 会让特征幅值发散到百万量级、通道熵急剧坍缩，根因是 LN 的"逐 token 归一化"和"输入无关缩放"与 IR 任务相冲突；据此提出 i-LN——把归一化改成跨整个空间-通道维度做、并在每个 Attention/FFN 后按输入自适应地把缩放因子加回去，作为 LN 的即插即用替换件，在 SR/去噪/去雨/去 JPEG 伪影上稳定训练并普遍涨点。
+:   提出 Solution Flow Models (SoFlow)，直接学习速度 ODE 的解函数 $f(x_t, t, s)$（将 $t$ 时刻的 $x_t$ 映射到 $s$ 时刻的解），通过 Flow Matching 损失 + 无需 JVP 的解一致性损失从头训练，在 ImageNet 256 上 1-NFE FID 优于 MeanFlow（XL/2: 2.96 vs 3.43）。
+
+**[DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation](diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation.md)**
+
+:   提出 DiffusionBlocks，将残差网络的逐层更新解释为连续时间扩散过程的离散化步骤，从而将网络切分为可完全独立训练的 block，在保持端到端训练性能的同时按 block 数 B 倍减少训练显存。
+
+**[Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization](efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec.md)**
+
+:   MIRAGE 通过“按通道拆分注意力特征给 CNN/Attention/MLP 三分支各司其职 + 在 SPD 协方差空间做浅层-深层对比对齐”，在 all-in-one 图像恢复里同时拿到更高精度和更低计算开销。
+
+**[Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Resolution](trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol.md)**
+
+:   提出 Ada-RefSR，一个基于"Trust but Verify"原则的单步参考引导扩散超分辨率框架，通过自适应隐式相关性门控（AICG）机制在利用可靠参考信息的同时抑制错误融合，仅增加 0.13% 计算开销。
+
+**[Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration](learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im.md)**
+
+:   提出首个多域全能图像复原方法DATPRL-IR，通过双提示池（任务提示池+域提示池）学习域感知的任务提示表征，利用MLLM蒸馏域先验并通过自适应门控融合指导复原，在自然/医学/遥感三域9任务上显著超越SOTA。
+
+**[Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models](horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models.md)**
+
+:   提出 Horizon Imagination (HI)：让扩散世界模型在单次前向里**并行去噪**多帧未来观测，配合**稳定动作采样**抑制带噪帧上动作的无谓翻转、**Horizon 时间表**把去噪节奏与总预算解耦，从而在每帧不足一步去噪（sub-frame 预算）、算力减半下仍保持 on-policy 想象的控制性能。
+
+**[Sharpness-Aware Machine Unlearning](sharpness-aware_machine_unlearning.md)**
+
+:   本文从信号-噪声分解的视角系统分析了 SAM 在机器遗忘场景下的理论特性，发现 SAM 在遗忘集上会"放弃"去噪能力但在保留集上仍维持优势，进而提出 Sharp MinMax 算法——将模型拆成两部分分别做锐度最小化（保留）和锐度最大化（遗忘），达到SOTA遗忘效果。
+
+**[Mechanism of Task-oriented Information Removal in In-context Learning](mechanism_of_task-oriented_information_removal_in_in-context_learning.md)**
+
+:   从"信息移除"的新视角解释 In-context Learning（ICL）的内部机制：发现 LM 在零样本时将查询编码为包含所有可能任务信息的"非选择性表征"（导致随机输出），而 few-shot ICL 的核心作用是模拟一种"任务导向的信息移除"过程——通过识别出的"Denoising Heads"（去噪注意力头）从纠缠的表征中选择性移除冗余任务信息，引导模型聚焦目标任务。消融实验证实阻断去噪头后 ICL 准确率显著下降。
+
+**[ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting](protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting.md)**
+
+:   提出 ProtoTS，通过层级原型学习实现可解释时间序列预测：少量粗粒度原型提供全局模式概览，逐级细分捕捉局部变化，结合多通道嵌入与瓶颈融合处理异质外生变量。在 LOF 数据集上 MSE 降低 48.3%，MAE 降低 20.9%，且支持专家编辑原型以进一步提升性能。
+
+**[Breaking Scale Anchoring: Frequency Representation Learning for Accurate High-Resolution Inference from Low-Resolution Training](breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res.md)**
+
+:   定义了"Scale Anchoring"新问题（低分辨率训练导致高分辨率推理误差锚定），并提出架构无关的频率表征学习（FRL），通过 Nyquist 归一化频率编码使误差随分辨率提升而下降，在 8 种主流架构上验证有效。
+
+**[Energy-oriented Diffusion Bridge for Image Restoration with Foundational Diffusion Models](energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi.md)**
+
+:   提出 E-Bridge 框架，通过构造低能量流形测地线轨迹和闭合式一步一致性求解器，在单步推理下实现多任务图像复原的最优效果。
+
+**[Station2Radar: Query-Conditioned Gaussian Splatting for Precipitation Field](station2radar_query_conditioned_gaussian_splatting_for_precipitation_field.md)**
+
+:   提出 Query-Conditioned Gaussian Splatting (QCGS)，首次将 2D 高斯溅射引入降水场生成任务，融合卫星图像与自动气象站稀疏观测，实现无雷达条件下分辨率灵活的降水场重建，RMSE 较传统网格化产品提升超 50%。
 
 **[Are Deep Speech Denoising Models Robust to Adversarial Noise?](are_deep_speech_denoising_models_robust_to_adversarial_noise.md)**
 
@@ -106,9 +150,25 @@ item_total: 61
 
 :   LSP 调度器通过在每个去噪步骤中原子性地提交最长连续稳定前缀（而非分散接受离散 token），将 DLM 推理加速 3.4 倍，同时保持或略微提升输出质量。
 
-**[Breaking Scale Anchoring: Frequency Representation Learning for Accurate High-Resolution Inference from Low-Resolution Training](breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res.md)**
+**[Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss](generalizing_linear_autoencoder_recommenders_with_decoupled_expec.md)**
 
-:   定义了"Scale Anchoring"新问题（低分辨率训练导致高分辨率推理误差锚定），并提出架构无关的频率表征学习（FRL），通过 Nyquist 归一化频率编码使误差随分辨率提升而下降，在 8 种主流架构上验证有效。
+:   将 EDLAE 推荐模型的目标函数推广为解耦期望二次损失（DEQL），在超参数 $b>0$ 的更广范围内推导出闭式解，并通过 Miller 矩阵逆定理将计算复杂度从 $O(n^4)$ 降至 $O(n^3)$，在多个基准数据集上超越 EDLAE 和深度学习模型。
+
+**[A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms](a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms.md)**
+
+:   这篇论文为扩散后验采样（DPS）算法造了一把"标准尺"：用可以精确 Gibbs 采样的 Lévy 过程信号作为测试分布，拿到分布级别的"金标准"后验样本，再用 MMSE 最优性差距和后验覆盖率两项指标，把主流 DPS 算法（C-DPS / DiffPIR / DPnP）放在去噪、去卷积、缺失填补、部分傅里叶重建四类反问题上系统评测，结论是这些算法普遍**没有校准**。
+
+**[Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling](adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling.md)**
+
+:   把优化器里的 Adam 自适应矩估计直接搬到扩散采样的引导梯度上——对跨采样步的似然分数估计维护一阶/二阶矩的指数滑动平均，几乎零额外成本就把 DPS、CG 这类即插即用引导方法的噪声梯度稳住，在图像恢复（超分/去模糊/补全）和类别条件生成上反超一众更复杂、更慢的方法。
+
+**[Advancing Spatiotemporal Representations in Spiking Neural Networks via Parametric Invertible Transformation](advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr.md)**
+
+:   针对脉冲神经网络（SNN）二值脉冲表示能力受限、替代梯度失配两大顽疾，本文提出参数化可逆变换 PIT——在神经元发放（firing）前后以共轭方式各做一次可逆线性变换，发放前把膜电位分布"重排"成易量化的形态、发放后把整数脉冲"增广"成跨时空的实值输出，同时配一个把输入推离量化决策边界的修正替代梯度，并用线性代数刻画了 SNN 时空表示容量；在 CIFAR、ImageNet、DVS 等数据集上多种架构均刷新 SOTA（如 SEW ResNet34 涨 5.62%）。
+
+**[Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization](analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l.md)**
+
+:   作者追踪图像恢复（IR）Transformer 的训练过程，发现标准 LayerNorm 会让特征幅值发散到百万量级、通道熵急剧坍缩，根因是 LN 的"逐 token 归一化"和"输入无关缩放"与 IR 任务相冲突；据此提出 i-LN——把归一化改成跨整个空间-通道维度做、并在每个 Attention/FFN 后按输入自适应地把缩放因子加回去，作为 LN 的即插即用替换件，在 SR/去噪/去雨/去 JPEG 伪影上稳定训练并普遍涨点。
 
 **[CL-DPS: A Contrastive Learning Approach to Blind Nonlinear Inverse Problem Solving via Diffusion Posterior Sampling](cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin.md)**
 
@@ -134,10 +194,6 @@ item_total: 61
 
 :   本文指出工业级两阶段推荐里"检索→重排"中被忽略的检索分数其实是有用但带噪的信号，于是把重排重新形式化成对检索分数的去噪任务，并配上一个对抗噪声生成器，用去噪 + 对抗 + 分布正则三个目标联合训练，在三个公开数据集和一个工业系统上稳定超过现有重排 SOTA。
 
-**[DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation](diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation.md)**
-
-:   提出 DiffusionBlocks，将残差网络的逐层更新解释为连续时间扩散过程的离散化步骤，从而将网络切分为可完全独立训练的 block，在保持端到端训练性能的同时按 block 数 B 倍减少训练显存。
-
 **[DISK: Differentiable Sparse Kernel Complex for Efficient Spatially-Variant Convolution](disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol.md)**
 
 :   把一个大而复杂的稠密卷积核重新表示成「一串稀疏核的级联」，用端到端可微优化（而非启发式搜索）学出每层稀疏采样点的偏移与权重，再配上形状感知初始化和滤波器空间插值，在移动设备上以接近 ground-truth 的画质实现最高约 20× 的空间变滤波加速。
@@ -146,13 +202,9 @@ item_total: 61
 
 :   本文提出一种"设计上散度恒为零"的神经网络参数化方法 CENSURE：先用一个 representer 定理把散度自由向量场写成「反对称矩阵 × 保守场梯度」的结构化组合，再做稀疏近似让它在图像这种高维问题上可算，从而在噪声水平 $\sigma$ 未知且逐样本变化的自监督去噪场景下，比 Noise2Self、UNSURE 等约束类方法更稳更准。
 
-**[Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization](efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec.md)**
+**[Efficient Message-Passing Transformer for Error Correcting Codes](efficient_message-passing_transformer_for_error_correcting_codes.md)**
 
-:   MIRAGE 通过“按通道拆分注意力特征给 CNN/Attention/MLP 三分支各司其职 + 在 SPD 协方差空间做浅层-深层对比对齐”，在 all-in-one 图像恢复里同时拿到更高精度和更低计算开销。
-
-**[Energy-oriented Diffusion Bridge for Image Restoration with Foundational Diffusion Models](energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi.md)**
-
-:   提出 E-Bridge 框架，通过构造低能量流形测地线轨迹和闭合式一步一致性求解器，在单步推理下实现多任务图像复原的最优效果。
+:   EfficientMPT 把 Transformer 纠错码解码器里 $O(n^2)$ 的标准注意力换成一套只靠"全局 query 向量 + 逐元素乘"的线性复杂度 EEC 注意力，在保持与 SOTA（CrossMPT）相当的纠错性能的同时，对长 LDPC 码把显存和 FLOPs 砍掉数十倍，并且参数量与码长无关、能当一个可微调的纠错"基础模型"。
 
 **[Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content](exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_.md)**
 
@@ -166,37 +218,17 @@ item_total: 61
 
 :   把运动去模糊重新表述成"以模糊程度为时间步"的类扩散过程，用一致性训练让所有时间步都对齐到同一张清晰图，从而实现**单步、高保真**的预训练扩散去模糊，并配上 Kernel ControlNet 注入模糊核先验和自适应时间步预测。
 
-**[Flower: A Flow-Matching Solver for Inverse Problems](flower_a_flow-matching_solver_for_inverse_problems.md)**
-
-:   Flower 把预训练 flow-matching 生成模型改造成一个线性逆问题求解器：每个时间步先预测干净终点，再用观测算子做数据一致性近端投影，最后沿 flow 轨迹推进，从而在去噪、去模糊、超分和 inpainting 等图像复原任务上取得强于现有 flow-based solver 的结果。
-
 **[FreeAdapt: Unleashing Diffusion Priors for Ultra-High-Definition Image Restoration](freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio.md)**
 
 :   提出免训练的"频率-特征协同引导"(FFSG)机制，在 patch 推理的每一步去噪中用低分辨率参考图的相位谱与全局注意力约束局部生成，再配一个可选的 VAE 解码器微调模块，从而即插即用地把预训练 LDM 适配到超高清(4K/8K)图像恢复，平均带来 2 dB 以上 PSNR 提升且不动 U-Net。
-
-**[Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss](generalizing_linear_autoencoder_recommenders_with_decoupled_expec.md)**
-
-:   将 EDLAE 推荐模型的目标函数推广为解耦期望二次损失（DEQL），在超参数 $b>0$ 的更广范围内推导出闭式解，并通过 Miller 矩阵逆定理将计算复杂度从 $O(n^4)$ 降至 $O(n^3)$，在多个基准数据集上超越 EDLAE 和深度学习模型。
-
-**[Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models](horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models.md)**
-
-:   提出 Horizon Imagination (HI)：让扩散世界模型在单次前向里**并行去噪**多帧未来观测，配合**稳定动作采样**抑制带噪帧上动作的无谓翻转、**Horizon 时间表**把去噪节奏与总预算解耦，从而在每帧不足一步去噪（sub-frame 预算）、算力减半下仍保持 on-policy 想象的控制性能。
 
 **[Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution](improved_adversarial_diffusion_compression_for_real-world_video_super-resolution.md)**
 
 :   把 11B 的 3D DiT 视频超分教师 DOVE 压成一个 0.57B 的「2D+1D」学生网络 AdcVSR，靠双头双判别器的对抗蒸馏把「细节丰富」和「时序一致」两个互相冲突的目标解耦优化，参数砍 95%、提速 8×，画质几乎不掉。
 
-**[InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions](interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions.md)**
-
-:   提出 InterActHuman，通过自动推断时空布局的掩码预测器和迭代掩码引导策略，实现多人/人物交互场景下的音频驱动视频生成，支持每个角色独立的语音驱动口型同步和身体动作。
-
 **[KernelFusion: Zero-Shot Blind Super-Resolution via Patch Diffusion](kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion.md)**
 
 :   KernelFusion 只在单张 LR 图像上训练一个 patch-based 扩散模型，利用「跨尺度 patch 相似性最大化的核才是正确核」这一原理，在反向扩散过程中同时恢复任意（含非高斯）下采样核与对应 HR 图像，把盲超分推进到完全无训练分布假设的零样本范式。
-
-**[Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration](learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im.md)**
-
-:   提出首个多域全能图像复原方法DATPRL-IR，通过双提示池（任务提示池+域提示池）学习域感知的任务提示表征，利用MLLM蒸馏域先验并通过自适应门控融合指导复原，在自然/医学/遥感三域9任务上显著超越SOTA。
 
 **[Learning Heterogeneous Degradation Representation for Real-World Super-Resolution](learning_heterogeneous_degradation_representation_for_real-world_super-resolutio.md)**
 
@@ -218,10 +250,6 @@ item_total: 61
 
 :   LucidFlux 用冻结的 12B Flux.1 大规模扩散 Transformer 做真实图像恢复，通过双分支条件器、时间步-层级自适应调制、SigLIP 无字幕语义对齐和大规模高质量数据筛选，在多项真实与合成退化基准上取得更强的感知质量和语义一致性。
 
-**[Mechanism of Task-oriented Information Removal in In-context Learning](mechanism_of_task-oriented_information_removal_in_in-context_learning.md)**
-
-:   从"信息移除"的新视角解释 In-context Learning（ICL）的内部机制：发现 LM 在零样本时将查询编码为包含所有可能任务信息的"非选择性表征"（导致随机输出），而 few-shot ICL 的核心作用是模拟一种"任务导向的信息移除"过程——通过识别出的"Denoising Heads"（去噪注意力头）从纠缠的表征中选择性移除冗余任务信息，引导模型聚焦目标任务。消融实验证实阻断去噪头后 ICL 准确率显著下降。
-
 **[Noise-Adaptive Diffusion Sampling for Inverse Problems Without Task-Specific Tuning](noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun.md)**
 
 :   这篇论文把扩散模型逆问题求解从“中间图像状态上加数据一致性梯度”改成“在 DDIM 初始噪声空间做 HMC 后验采样”，并通过边缘化未知测量噪声得到 NA-NHMC，在超分、修复、去模糊、相位恢复和 HDR 等图像逆问题上无需任务级调参就取得更稳健的重建质量。
@@ -241,10 +269,6 @@ item_total: 61
 **[PlantRSR：面向参考引导超分辨率的新植物数据集与方法](plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution.md)**
 
 :   本文构建了首个面向植物场景的参考引导超分（RefSR）数据集 PlantRSR（16,585 对人工对齐的 HR–Ref 训练补丁），并提出一套专门应对植物不规则纹理的方法——用选择性关键区域匹配（SKRM）只在富纹理区域做匹配以大幅省算力，再用纹理引导扩散模块（TGDM）以匹配到的参考纹理为条件逐步精修 LR 特征，在 PlantRSR 及多个公开基准上以 11.1M 参数取得了全面领先。
-
-**[ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting](protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting.md)**
-
-:   提出 ProtoTS，通过层级原型学习实现可解释时间序列预测：少量粗粒度原型提供全局模式概览，逐级细分捕捉局部变化，结合多通道嵌入与瓶颈融合处理异质外生变量。在 LOF 数据集上 MSE 降低 48.3%，MAE 降低 20.9%，且支持专家编辑原型以进一步提升性能。
 
 **[Reconstruct Anything Model: A Lightweight General Model for Computational Imaging](reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging.md)**
 
@@ -274,14 +298,6 @@ item_total: 61
 
 :   当只有海量含损测量、却几乎没有干净样本时，本文把"从损坏分布恢复真实分布"重写成一个**单边熵正则最优传输**问题，用桥模型（bridge model）做交替最小化求解，得到一套能处理任意黑盒损坏过程（掩码、灰度、模糊、加噪等）的算法 SFBD-OMNI，并证明：损坏过程可辨识时纯靠噪声样本就能恢复，不可辨识时只需 50 张干净图就能把分布拉回真实，FID 显著优于 AmbientGAN / EMDiffusion / SFBD 等基线。
 
-**[Sharpness-Aware Machine Unlearning](sharpness-aware_machine_unlearning.md)**
-
-:   本文从信号-噪声分解的视角系统分析了 SAM 在机器遗忘场景下的理论特性，发现 SAM 在遗忘集上会"放弃"去噪能力但在保留集上仍维持优势，进而提出 Sharp MinMax 算法——将模型拆成两部分分别做锐度最小化（保留）和锐度最大化（遗忘），达到SOTA遗忘效果。
-
-**[SoFlow: Solution Flow Models for One-Step Generative Modeling](soflow_solution_flow_models_for_one-step_generative_modeling.md)**
-
-:   提出 Solution Flow Models (SoFlow)，直接学习速度 ODE 的解函数 $f(x_t, t, s)$（将 $t$ 时刻的 $x_t$ 映射到 $s$ 时刻的解），通过 Flow Matching 损失 + 无需 JVP 的解一致性损失从头训练，在 ImageNet 256 上 1-NFE FID 优于 MeanFlow（XL/2: 2.96 vs 3.43）。
-
 **[SuperF: Neural Implicit Fields for Multi-Image Super-Resolution](superf_neural_implicit_fields_for_multi-image_super-resolution.md)**
 
 :   SuperF 把多帧低分辨率图像当成"重建目标"而不是网络输入，用一个跨帧共享的坐标 MLP（隐式神经表示）在高分辨率连续网格上拟合场景，并同时优化每帧的仿射对齐参数，从而在**完全不需要高分辨率训练数据**的测试时优化（TTO）框架下实现卫星与手持相机 burst 的多图超分，放大倍率最高到 ×8。
@@ -310,9 +326,9 @@ item_total: 61
 
 :   本文提出 TS-Mamba，把"视频轨迹建模"和"低复杂度 Mamba"结合起来做在线视频超分：先沿轨迹从历史帧里挑出与当前 token 最相似的若干 token，再用一组带"移位"的状态空间模型块在时空维上聚合它们，从而在保持长程时序建模能力的同时，相比现有在线 VSR 方法把计算量（MACs）降低 22.7% 以上，并在多数测试集上取得 SOTA。
 
-**[Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Resolution](trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol.md)**
+**[TS-DDAE: A Novel Temporal-Spectral Denoising Diffusion AutoEncoder for Wireless Signal Recognition Model Pre-training](ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s.md)**
 
-:   提出 Ada-RefSR，一个基于"Trust but Verify"原则的单步参考引导扩散超分辨率框架，通过自适应隐式相关性门控（AICG）机制在利用可靠参考信息的同时抑制错误融合，仅增加 0.13% 计算开销。
+:   针对无线信号识别（WSR）预训练，本文把扩散模型的"加噪-去噪"范式引入信号自监督，提出 TS-DDAE：在时域和频域同时给 IQ 信号注入高斯噪声，再用专门设计的双编码器 TS-Net（时域自注意力 + 频域通道注意力）联合还原，学到的表征在 4 个数据集、AMC/WTC 等多任务上平均超过最优基线 1.32%、超过 AMC SOTA 模型 IQFormer 约 8.75%。
 
 **[Turbo-DDCM: Fast and Flexible Zero-Shot Diffusion-Based Image Compression](turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression.md)**
 

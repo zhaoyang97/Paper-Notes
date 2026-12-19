@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 医学图像论文汇总 · 86篇论文解读
 description: >-
-  86篇ICLR2026的医学图像方向论文解读，涵盖医学影像、语义分割、多模态、扩散模型、人脸/视线、推理等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  86篇ICLR2026的医学图像方向论文解读，涵盖医学影像、语义分割、多模态、扩散模型、推理、人脸/视线等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICLR2026"
   - "医学图像"
@@ -12,23 +12,61 @@ tags:
   - "语义分割"
   - "多模态"
   - "扩散模型"
-  - "人脸/视线"
   - "推理"
+  - "人脸/视线"
 item_list:
+  - u: "a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/"
+    t: "A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration"
+  - u: "biox-bridge_model_bridging_for_unsupervised_cross-modal_knowledge_transfer_acros/"
+    t: "BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals"
+  - u: "seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/"
+    t: "Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI"
+  - u: "learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/"
+    t: "Learning Patient-Specific Disease Dynamics with Latent Flow Matching for Longitudinal Imaging Generation"
+  - u: "lavca_llm-assisted_visual_cortex_captioning/"
+    t: "LaVCa: LLM-assisted Visual Cortex Captioning"
+  - u: "boosting_medical_visual_understanding_from_multi-granular_language_learning/"
+    t: "Boosting Medical Visual Understanding From Multi-Granular Language Learning"
+  - u: "brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/"
+    t: "Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer"
+  - u: "compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/"
+    t: "COMPASS: Robust Feature Conformal Prediction for Medical Segmentation Metrics"
+  - u: "dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/"
+    t: "DM4CT: Benchmarking Diffusion Models for Computed Tomography Reconstruction"
+  - u: "improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/"
+    t: "Improving 2D Diffusion Models for 3D Medical Imaging with Inter-Slice Consistent Stochasticity"
+  - u: "adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/"
+    t: "Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation"
+  - u: "inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/"
+    t: "Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification"
+  - u: "care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/"
+    t: "CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework"
+  - u: "disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/"
+    t: "DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring"
+  - u: "glance_and_focus_reinforcement_for_pan-cancer_screening/"
+    t: "Glance and Focus Reinforcement for Pan-cancer Screening"
+  - u: "neuro-symbolic_decoding_of_neural_activity/"
+    t: "Neuro-Symbolic Decoding of Neural Activity"
+  - u: "characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/"
+    t: "Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space"
+  - u: "heegnet_hyperbolic_embeddings_for_eeg/"
+    t: "HEEGNet: Hyperbolic Embeddings for EEG"
+  - u: "towards_interpretable_visual_decoding_with_attention_to_brain_representations/"
+    t: "Towards Interpretable Visual Decoding with Attention to Brain Representations"
+  - u: "distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/"
+    t: "Distributional Consistency Loss: Beyond Pointwise Data Terms in Inverse Problems"
+  - u: "seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/"
+    t: "SEED: Towards More Accurate Semantic Evaluation for Visual Brain Decoding"
   - u: "a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/"
     t: "A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders"
   - u: "a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/"
     t: "A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding"
-  - u: "a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/"
-    t: "A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration"
   - u: "a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/"
     t: "A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images"
   - u: "abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/"
     t: "AbdCTBench: Learning Clinical Biomarker Representations from Abdominal Surface Geometry"
   - u: "accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/"
     t: "Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection"
-  - u: "adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/"
-    t: "Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation"
   - u: "anatomy-aware_representation_learning_for_medical_ultrasound/"
     t: "Anatomy-aware Representation Learning for Medical Ultrasound"
   - u: "are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/"
@@ -37,44 +75,6 @@ item_list:
     t: "ASMIL: Attention-Stabilized Multiple Instance Learning for Whole-Slide Imaging"
   - u: "autoregressive_visual_decoding_from_eeg_signals/"
     t: "Autoregressive Visual Decoding from EEG Signals"
-  - u: "biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/"
-    t: "BioTamperNet: Affinity-Guided State-Space Model Detecting Tampered Biomedical Images"
-  - u: "biox-bridge_model_bridging_for_unsupervised_cross-modal_knowledge_transfer_acros/"
-    t: "BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals"
-  - u: "boosting_medical_visual_understanding_from_multi-granular_language_learning/"
-    t: "Boosting Medical Visual Understanding From Multi-Granular Language Learning"
-  - u: "brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/"
-    t: "Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer"
-  - u: "bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/"
-    t: "Bridging Radiology and Pathology Foundation Models via Concept-Based Multimodal Co-Adaptation"
-  - u: "cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/"
-    t: "CardioComposer: Leveraging Differentiable Geometry for Compositional Control of Anatomical Diffusion Models"
-  - u: "care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/"
-    t: "CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework"
-  - u: "cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/"
-    t: "CerebraGloss: Instruction-Tuning a Large Vision-Language Model for Fine-Grained Clinical EEG Interpretation"
-  - u: "characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/"
-    t: "Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space"
-  - u: "codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/"
-    t: "CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model"
-  - u: "compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/"
-    t: "COMPASS: Robust Feature Conformal Prediction for Medical Segmentation Metrics"
-  - u: "consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/"
-    t: "CONSIGN: Conformal Segmentation Informed by Spatial Groupings via Decomposition"
-  - u: "contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/"
-    t: "Contextual Similarity Distillation: Ensemble Uncertainties with a Single Model"
-  - u: "cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/"
-    t: "CortiLife: A Unified Framework for Cortical Representation Learning across the Lifespan"
-  - u: "cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/"
-    t: "CRONOS: Continuous time reconstruction for 4D medical longitudinal series"
-  - u: "cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/"
-    t: "Cross-Timestep: 3D Diffusion Model with Trans-temporal Memory LSTM and Adaptive Priori Decoding Strategy for Medical Segmentation"
-  - u: "cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/"
-    t: "CUPID: A Plug-in Framework for Joint Aleatoric and Epistemic Uncertainty Estimation with a Single Model"
-  - u: "detecting_invariant_manifolds_in_relu-based_rnns/"
-    t: "Detecting Invariant Manifolds in ReLU-Based RNNs"
-  - u: "disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/"
-    t: "DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring"
 item_total: 86
 ---
 
@@ -85,7 +85,91 @@ item_total: 86
 
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (172)](../../CVPR2026/medical_imaging/index.md) · [🧪 ICML2026 (28)](../../ICML2026/medical_imaging/index.md) · [🤖 AAAI2026 (75)](../../AAAI2026/medical_imaging/index.md) · [🧠 NeurIPS2025 (77)](../../NeurIPS2025/medical_imaging/index.md) · [📹 ICCV2025 (31)](../../ICCV2025/medical_imaging/index.md) · [🧪 ICML2025 (21)](../../ICML2025/medical_imaging/index.md)
 
-🔥 **高频主题：** 医学影像 ×31 · 语义分割 ×14 · 多模态 ×9 · 扩散模型 ×8 · 人脸/视线 ×3
+🔥 **高频主题：** 医学影像 ×31 · 语义分割 ×14 · 多模态 ×9 · 扩散模型 ×8 · 推理 ×3
+
+**[A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration](a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration.md)**
+
+:   本文提出 FFDP——一套 IO 感知的非 GEMM 融合 CUDA 核加上支持卷积感知张量分片的分布式框架，把传统/深度图像配准流程加速 6–7×、峰值显存降低 20–59%，并首次在 8 张 A6000 上用约一分钟完成 100µm 离体人脑 MRI（超 110 亿变换参数、比临床数据大 570×）的原生分辨率多模态配准。
+
+**[BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals](biox-bridge_model_bridging_for_unsupervised_cross-modal_knowledge_transfer_acros.md)**
+
+:   不再训练一个完整的学生模型去蒸馏，而是冻结两个生物信号基础模型、只训练一个轻量"桥接网络"把新模态的中间表征投影到旧模态的表征空间，从而以 1%~12% 的可训练参数实现 ECG↔EEG↔PPG↔EMG 之间的无监督跨模态知识迁移。
+
+**[Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI](seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri.md)**
+
+:   PRISM 颠覆了「重建视觉图像就要用视觉表征」的惯例：作者先用对齐度量证明 fMRI 信号其实和语言模型的**文本空间**最像，于是把 fMRI 投到结构化文本空间作为中间桥梁，再用「自动搜索脑对齐关键词 + 物体中心扩散」把文本组合成图像，在 NSD/BOLD5000/GOD 三个数据集上把感知损失 LPIPS 最多压低约 6%。
+
+**[Learning Patient-Specific Disease Dynamics with Latent Flow Matching for Longitudinal Imaging Generation](learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu.md)**
+
+:   提出 Δ-LFM 框架：用 ArcRank 损失在潜在空间构建患者特异性时间对齐轨迹（角度一致 + 幅度单调递增），将流匹配时间范围从 [0,1] 扩展到 [0,T] 实际时间间隔实现任意时间点预测，在三个阿尔茨海默纵向 MRI 基准上全面超越 8 种基线方法，并提出进展专用指标 Δ-RMAE。
+
+**[LaVCa: LLM-assisted Visual Cortex Captioning](lavca_llm-assisted_visual_cortex_captioning.md)**
+
+:   提出 LaVCa 方法，利用 LLM 为人类视觉皮层的每个体素生成自然语言描述（caption），通过"编码模型→最优图像选取→MLLM生成描述→LLM关键词提炼+句子组合"四步流程，比已有方法 BrainSCUBA 更准确、更多样地揭示了体素级视觉选择性。
+
+**[Boosting Medical Visual Understanding From Multi-Granular Language Learning](boosting_medical_visual_understanding_from_multi-granular_language_learning.md)**
+
+:   提出 Multi-Granular Language Learning (MGLL)，一个即插即用的对比学习框架，通过 soft CLIP loss、point-wise loss 和 smooth KL 散度联合优化，实现医学图像与多标签多粒度文本描述的对齐，在眼底和 X 光数据集上全面超越 SOTA 方法，并可作为视觉编码器嵌入多模态大语言模型提升诊断准确率最高达 34.1%。
+
+**[Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer](brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer.md)**
+
+:   提出 Brain-IT 框架，通过脑启发式的 Brain Interaction Transformer (BIT) 将功能相似的脑体素聚类为跨被试共享的 Brain Token，并从中预测局部化的语义和结构图像特征，实现从 fMRI 到图像的高保真重建，仅用 1 小时数据即达到先前方法 40 小时的性能。
+
+**[COMPASS: Robust Feature Conformal Prediction for Medical Segmentation Metrics](compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics.md)**
+
+:   COMPASS 通过在分割网络的中间特征空间沿**对目标度量最敏感的低维子空间**进行线性扰动来构建 conformal prediction 区间，在四个医学分割任务上实现了比传统 CP 方法显著更窄的预测区间，同时保持有效覆盖率。
+
+**[DM4CT: Benchmarking Diffusion Models for Computed Tomography Reconstruction](dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction.md)**
+
+:   提出DM4CT——首个系统性的CT重建扩散模型基准，涵盖十种扩散方法和七种基线方法，在医疗、工业和同步辐射三类数据集上进行全面评估，揭示了扩散模型在CT重建中的优势与局限。
+
+**[Improving 2D Diffusion Models for 3D Medical Imaging with Inter-Slice Consistent Stochasticity](improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent.md)**
+
+:   提出 Inter-Slice Consistent Stochasticity (ISCS)，通过球面线性插值(Slerp)在扩散采样的 re-noising 步骤中生成层间相关噪声，从根源消除 2D 扩散先验做 3D 医学重建时的层间不连续伪影——零额外计算/超参数/训练开销，即插即用到任何 2D 扩散逆问题求解器，在稀疏视角 CT、限角 CT 和 MRI 超分辨率上均持续提升。
+
+**[Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation](adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation.md)**
+
+:   提出CDTSDE框架，在扩散模型的逆向SDE中嵌入可学习的空间自适应域混合场 $\Lambda_t$，使跨模态翻译路径沿低能量流形前进，在MRI模态转换、SAR→光学、工业缺陷语义映射任务上以更少去噪步数实现更高保真度。
+
+**[Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification](inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati.md)**
+
+:   提出DyMo——推理时动态模态选择框架，通过理论推导将多模态任务相关信息增益转化为可计算的MTIR奖励函数（基于分类损失降低代理 + 类原型距离 + 类内相似性校准），在推理时迭代选择性融合可靠的恢复模态，首次系统性解决"丢弃缺失模态损失信息 vs 补全可能引入噪声"的困境。
+
+**[CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework](care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev.md)**
+
+:   提出 CARE 框架——将医学 VQA 拆分为"实体提议→指称分割→证据引导问答"三阶段专家管道，用 RLVR 微调各 VLM，并引入 GPT-5 作为动态协调器进行工具规划与 CoT 审查，在 4 个医学 VQA 基准上以 10B 参数量（77.54% 平均准确率）超越 32B 端到端 SOTA（72.29%）。
+
+**[DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring](disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo.md)**
+
+:   将密集重叠细胞实例分割建模为图着色问题，提出"显式标记冲突节点 + 隐式邻接约束消歧"的分治框架 Disco，通过 BFS 分解细胞邻接图并引入五种协同损失函数，在高密度病理数据集 GBC-FS 2025 上 PQ 提升 7.08%，同时在四个异质数据集上均取得 SOTA。
+
+**[Glance and Focus Reinforcement for Pan-cancer Screening](glance_and_focus_reinforcement_for_pan-cancer_screening.md)**
+
+:   提出 GF-Screen 两阶段框架——轻量 Glance 模型用强化学习快速定位含病灶的 CT 子体积，Focus 模型只对选中区域做精细分割；通过将 GRPO 的"组内相对比较"思想从 NLP 迁移到视觉子体积组，首次在纯视觉任务中实现无价值网络的 RL 优化，在 FLARE25 泛癌挑战中以 +25.6% DSC 大幅领先冠军方案且推理快 5.7 倍。
+
+**[Neuro-Symbolic Decoding of Neural Activity](neuro-symbolic_decoding_of_neural_activity.md)**
+
+:   提出 NEURONA，一个神经符号框架用于 fMRI 解码和概念基础，通过将视觉场景分解为符号程序（概念的逻辑组合），在 fMRI 问答任务上显著优于端到端神经解码和线性模型。
+
+**[Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space](characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i.md)**
+
+:   提出将人类概念产生过程建模为 Transformer 嵌入空间中的累积轨迹，定义 5 个运动学指标（距离、速度、加速度、熵、质心距离），在 4 个数据集（3 种语言、神经退行性疾病/脏话流畅性/属性列举）上成功区分临床组和概念类别，且不同嵌入模型产生高度一致的结果。
+
+**[HEEGNet: Hyperbolic Embeddings for EEG](heegnet_hyperbolic_embeddings_for_eeg.md)**
+
+:   首次系统验证EEG数据具有双曲性（层次结构），提出HEEGNet混合双曲网络架构，结合欧几里得编码器提取时空频谱特征和双曲编码器捕捉层次关系，配合创新的粗到细域适应策略(DSMDBN)，在视觉诱发电位、情感识别和颅内EEG多个跨域任务上达到SOTA。
+
+**[Towards Interpretable Visual Decoding with Attention to Brain Representations](towards_interpretable_visual_decoding_with_attention_to_brain_representations.md)**
+
+:   提出 NeuroAdapter，将 fMRI 信号按脑区分割为独立 token 并通过交叉注意力直接条件化 Stable Diffusion，跳过传统的 CLIP/DINO 中间嵌入空间，在 NSD 等数据集上高层语义指标超越或持平现有方法，同时引入 IBBI 双向可解释性框架，首次动态揭示不同皮层区域在去噪轨迹中如何驱动图像生成。
+
+**[Distributional Consistency Loss: Beyond Pointwise Data Terms in Inverse Problems](distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems.md)**
+
+:   提出分布一致性（DC）损失，用分布级别的校准替代传统逐点数据保真项（如MSE/NLL），避免对噪声的过拟合，在DIP去噪和PET图像重建中显著提升性能且无需早停。
+
+**[SEED: Towards More Accurate Semantic Evaluation for Visual Brain Decoding](seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding.md)**
+
+:   提出 SEED（Semantic Evaluation for Visual Brain Decoding），一个结合 Object F1、Cap-Sim 和 EffNet 三个互补指标的组合评估度量，在与人类评估的对齐度上显著超越现有所有指标。
 
 **[A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders](a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas.md)**
 
@@ -94,10 +178,6 @@ item_total: 86
 **[A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding](a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco.md)**
 
 :   VCFLOW 把人脑视觉皮层的"腹侧—背侧双通路"机制搬进解码模型，将 fMRI 信号拆成早期视觉 / 腹侧 / 背侧三路并分别对齐 CLIP 不同层级特征，再用一个 redistribution 适配器分离"被试无关语义"与"被试身份"，从而首次实现**无需对新被试重训**的 fMRI-to-video 重建：相比逐人训练只掉约 7% 精度，却把单段视频生成从 12 小时训练压到 10 秒推理。
-
-**[A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration](a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration.md)**
-
-:   本文提出 FFDP——一套 IO 感知的非 GEMM 融合 CUDA 核加上支持卷积感知张量分片的分布式框架，把传统/深度图像配准流程加速 6–7×、峰值显存降低 20–59%，并首次在 8 张 A6000 上用约一分钟完成 100µm 离体人脑 MRI（超 110 亿变换参数、比临床数据大 570×）的原生分辨率多模态配准。
 
 **[A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images](a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se.md)**
 
@@ -110,10 +190,6 @@ item_total: 86
 **[Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection](accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar.md)**
 
 :   为了让"在大规模 fMRI 数据上比较数百种功能连接（FC）建模算子"这件昂贵的事变得可负担，本文把基准评测重新表述成"保留算子排名的子集选择"问题，提出自监督框架 SCLCS——用自适应 Transformer 学每个样本的连接结构、用结构扰动分数（SPS）挑出最稳定的"原型"样本、再用密度均衡采样补多样性，仅用 10% 数据就能保住全集上 130 个 FC 算子的真实排名，排名一致性（nDCG@k）比此前最好的核心集方法高出最多 23.2%。
-
-**[Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation](adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation.md)**
-
-:   提出CDTSDE框架，在扩散模型的逆向SDE中嵌入可学习的空间自适应域混合场 $\Lambda_t$，使跨模态翻译路径沿低能量流形前进，在MRI模态转换、SAR→光学、工业缺陷语义映射任务上以更少去噪步数实现更高保真度。
 
 **[Anatomy-aware Representation Learning for Medical Ultrasound](anatomy-aware_representation_learning_for_medical_ultrasound.md)**
 
@@ -135,18 +211,6 @@ item_total: 86
 
 :   BioTamperNet 用状态空间模型（SSM）近似出的"亲和引导注意力"搭起一个孪生网络，把生物医学论文里被篡改的重复区域（源区域和被复制的目标区域）一起定位出来，在 BioFors 真实撤稿论文数据集上把 MCC 从此前最好的 0.43 左右拉到 0.70，且只用 36.7M 参数、29.6 GFLOPs。
 
-**[BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals](biox-bridge_model_bridging_for_unsupervised_cross-modal_knowledge_transfer_acros.md)**
-
-:   不再训练一个完整的学生模型去蒸馏，而是冻结两个生物信号基础模型、只训练一个轻量"桥接网络"把新模态的中间表征投影到旧模态的表征空间，从而以 1%~12% 的可训练参数实现 ECG↔EEG↔PPG↔EMG 之间的无监督跨模态知识迁移。
-
-**[Boosting Medical Visual Understanding From Multi-Granular Language Learning](boosting_medical_visual_understanding_from_multi-granular_language_learning.md)**
-
-:   提出 Multi-Granular Language Learning (MGLL)，一个即插即用的对比学习框架，通过 soft CLIP loss、point-wise loss 和 smooth KL 散度联合优化，实现医学图像与多标签多粒度文本描述的对齐，在眼底和 X 光数据集上全面超越 SOTA 方法，并可作为视觉编码器嵌入多模态大语言模型提升诊断准确率最高达 34.1%。
-
-**[Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer](brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer.md)**
-
-:   提出 Brain-IT 框架，通过脑启发式的 Brain Interaction Transformer (BIT) 将功能相似的脑体素聚类为跨被试共享的 Brain Token，并从中预测局部化的语义和结构图像特征，实现从 fMRI 到图像的高保真重建，仅用 1 小时数据即达到先前方法 40 小时的性能。
-
 **[Bridging Radiology and Pathology Foundation Models via Concept-Based Multimodal Co-Adaptation](bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_.md)**
 
 :   提出 CTF（Concept Tuning and Fusing）框架，用一组临床概念作为放射学与病理学基础模型之间的"共享语义接口"，在融合之前先让两个域的概念表征互相条件化（cross-domain co-adaptation），仅训练 0.15% 的额外参数就在生存分析和癌症分级上超越各类潜空间融合 baseline，且预测可解释。
@@ -155,25 +219,13 @@ item_total: 86
 
 :   CardioComposer 把"大小/位置/形状"写成基于体素几何矩的可微损失，在无条件 3D 解剖扩散模型采样过程中做能量引导（梯度修正），无需重训就能对心脏等多类别解剖分割的各个子结构做解耦、可组合的几何控制。
 
-**[CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework](care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev.md)**
-
-:   提出 CARE 框架——将医学 VQA 拆分为"实体提议→指称分割→证据引导问答"三阶段专家管道，用 RLVR 微调各 VLM，并引入 GPT-5 作为动态协调器进行工具规划与 CoT 审查，在 4 个医学 VQA 基准上以 10B 参数量（77.54% 平均准确率）超越 32B 端到端 SOTA（72.29%）。
-
 **[CerebraGloss: Instruction-Tuning a Large Vision-Language Model for Fine-Grained Clinical EEG Interpretation](cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c.md)**
 
 :   本文把临床脑电图（EEG）波形当成一种"专门的视觉语言"，用一条全自动数据引擎（含定制的 YOLO 波形检测器）合成 9.4 万条 EEG 图文指令数据，对 Qwen2.5-VL-3B 做两阶段指令微调，得到首个能做"描述 + 多选题 + 多轮对话"的生成式 EEG 解读模型 CerebraGloss，并在自建的开放式基准 CerebraGloss-Bench 上超过 GPT-5、在 TUSZ 癫痫检测上刷新 SOTA。
 
-**[Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space](characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i.md)**
-
-:   提出将人类概念产生过程建模为 Transformer 嵌入空间中的累积轨迹，定义 5 个运动学指标（距离、速度、加速度、熵、质心距离），在 4 个数据集（3 种语言、神经退行性疾病/脏话流畅性/属性列举）上成功区分临床组和概念类别，且不同嵌入模型产生高度一致的结果。
-
 **[CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model](codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun.md)**
 
 :   CodeBrain 用「时频双码本解耦 tokenizer + 全局结构卷积 SSM 与滑动窗注意力并行的多尺度架构」打造 EEG 基础模型，在最大公开 EEG 语料上预训练后，于 8 类任务 10 个数据集上稳定超越现有 EEG 基础模型，并提供码本级的可解释性。
-
-**[COMPASS: Robust Feature Conformal Prediction for Medical Segmentation Metrics](compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics.md)**
-
-:   COMPASS 通过在分割网络的中间特征空间沿**对目标度量最敏感的低维子空间**进行线性扰动来构建 conformal prediction 区间，在四个医学分割任务上实现了比传统 CP 方法显著更窄的预测区间，同时保持有效覆盖率。
 
 **[CONSIGN: Conformal Segmentation Informed by Spatial Groupings via Decomposition](consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition.md)**
 
@@ -203,18 +255,6 @@ item_total: 86
 
 :   这篇论文给基于 ReLU 的分段线性 RNN（PLRNN）提出了一套半解析算法，能直接计算鞍点/鞍周期点的稳定与不稳定流形，从而画出状态空间中不同吸引盆的边界、找到同宿/异宿交点并据此证明 RNN 内部存在混沌——填补了"离散时间、雅可比带间断的 ReLU RNN 该如何分析其动力学拓扑"这一长期空白。
 
-**[DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring](disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo.md)**
-
-:   将密集重叠细胞实例分割建模为图着色问题，提出"显式标记冲突节点 + 隐式邻接约束消歧"的分治框架 Disco，通过 BFS 分解细胞邻接图并引入五种协同损失函数，在高密度病理数据集 GBC-FS 2025 上 PQ 提升 7.08%，同时在四个异质数据集上均取得 SOTA。
-
-**[Distributional Consistency Loss: Beyond Pointwise Data Terms in Inverse Problems](distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems.md)**
-
-:   提出分布一致性（DC）损失，用分布级别的校准替代传统逐点数据保真项（如MSE/NLL），避免对噪声的过拟合，在DIP去噪和PET图像重建中显著提升性能且无需早停。
-
-**[DM4CT: Benchmarking Diffusion Models for Computed Tomography Reconstruction](dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction.md)**
-
-:   提出DM4CT——首个系统性的CT重建扩散模型基准，涵盖十种扩散方法和七种基线方法，在医疗、工业和同步辐射三类数据集上进行全面评估，揭示了扩散模型在CT重建中的优势与局限。
-
 **[Dual-Kernel Adapter: Expanding Spatial Horizons for Data-Constrained Medical Image Analysis](dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag.md)**
 
 :   作者先系统地证明：在医学影像这种极端缺数据的场景下，标准 Adapter 不仅没用、甚至比纯线性探测还差，根因是训练数据一少，Adapter 的有效感受野（ERF）会急剧收缩；据此提出双核适配器 DKA——用一条大核（51×51）深度卷积撑开 ERF、一条小核（5×5）深度卷积保住局部细节并联融合，在分类与分割、自然预训练与医学预训练骨干上都刷出新 SOTA。
@@ -231,14 +271,6 @@ item_total: 86
 
 :   DSFM 把 fMRI 的 BOLD 时间序列先经小波变换（DWT）转成多尺度时-频图像、再经分块 DCT 压到低频稀疏域，然后在 DCT 频域里用"热扩散式"流匹配做类别条件生成，反变换回时域 BOLD 信号做数据增强，从而提升下游脑疾病的功能连接（FC）分类性能。
 
-**[Glance and Focus Reinforcement for Pan-cancer Screening](glance_and_focus_reinforcement_for_pan-cancer_screening.md)**
-
-:   提出 GF-Screen 两阶段框架——轻量 Glance 模型用强化学习快速定位含病灶的 CT 子体积，Focus 模型只对选中区域做精细分割；通过将 GRPO 的"组内相对比较"思想从 NLP 迁移到视觉子体积组，首次在纯视觉任务中实现无价值网络的 RL 优化，在 FLARE25 泛癌挑战中以 +25.6% DSC 大幅领先冠军方案且推理快 5.7 倍。
-
-**[HEEGNet: Hyperbolic Embeddings for EEG](heegnet_hyperbolic_embeddings_for_eeg.md)**
-
-:   首次系统验证EEG数据具有双曲性（层次结构），提出HEEGNet混合双曲网络架构，结合欧几里得编码器提取时空频谱特征和双曲编码器捕捉层次关系，配合创新的粗到细域适应策略(DSMDBN)，在视觉诱发电位、情感识别和颅内EEG多个跨域任务上达到SOTA。
-
 **[HFSTI-Net: Hierarchical Frequency-spatial-temporal Interactions for Video Polyp Segmentation](hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s.md)**
 
 :   HFSTI-Net 把"频率—空间"双路交互和"掩码引导的循环记忆传播"拼到一个网络里，分别治结肠镜视频里息肉分割的两大顽疾——单帧低对比导致的**形状坍塌**和长序列里目标忽隐忽现的**情景遗忘**，在 SUN-SEG / CVC-612 上既刷到 SOTA 又跑到 31 FPS 实时。
@@ -246,14 +278,6 @@ item_total: 86
 **[Histopathology-Genomics Multi-modal Structural Representation Learning for Data-Efficient Precision Oncology](histopathology-genomics_multi-modal_structural_representation_learning_for_data-.md)**
 
 :   MSRL 用图结构学习预训练一张「病理-基因组」跨病例关联图，并在微调阶段借助一个存了真实基因组特征的 buffer，让推理时只有病理切片(WSI)的病例也能"借"到诊断相关病例的真实基因信息，从而在基因组缺失场景下逼近完整多模态融合的精度。
-
-**[Improving 2D Diffusion Models for 3D Medical Imaging with Inter-Slice Consistent Stochasticity](improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent.md)**
-
-:   提出 Inter-Slice Consistent Stochasticity (ISCS)，通过球面线性插值(Slerp)在扩散采样的 re-noising 步骤中生成层间相关噪声，从根源消除 2D 扩散先验做 3D 医学重建时的层间不连续伪影——零额外计算/超参数/训练开销，即插即用到任何 2D 扩散逆问题求解器，在稀疏视角 CT、限角 CT 和 MRI 超分辨率上均持续提升。
-
-**[Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification](inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati.md)**
-
-:   提出DyMo——推理时动态模态选择框架，通过理论推导将多模态任务相关信息增益转化为可计算的MTIR奖励函数（基于分类损失降低代理 + 类原型距离 + 类内相似性校准），在推理时迭代选择性融合可靠的恢复模态，首次系统性解决"丢弃缺失模态损失信息 vs 补全可能引入噪声"的困境。
 
 **[Johnson-Lindenstrauss Lemma Guided Network for Efficient 3D Medical Segmentation](johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation.md)**
 
@@ -266,14 +290,6 @@ item_total: 86
 **[K-Prism: A Knowledge-Guided and Prompt Integrated Universal Medical Image Segmentation Model](k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment.md)**
 
 :   K-Prism 把语义先验、少样本参考样例和用户交互反馈统一编码成 1-D 稀疏提示与 2-D 稠密提示，再用 MoE 解码器动态路由，在 18 个医学图像数据集上同时刷新语义分割、in-context 分割和交互式分割的综合表现。
-
-**[LaVCa: LLM-assisted Visual Cortex Captioning](lavca_llm-assisted_visual_cortex_captioning.md)**
-
-:   提出 LaVCa 方法，利用 LLM 为人类视觉皮层的每个体素生成自然语言描述（caption），通过"编码模型→最优图像选取→MLLM生成描述→LLM关键词提炼+句子组合"四步流程，比已有方法 BrainSCUBA 更准确、更多样地揭示了体素级视觉选择性。
-
-**[Learning Patient-Specific Disease Dynamics with Latent Flow Matching for Longitudinal Imaging Generation](learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu.md)**
-
-:   提出 Δ-LFM 框架：用 ArcRank 损失在潜在空间构建患者特异性时间对齐轨迹（角度一致 + 幅度单调递增），将流匹配时间范围从 [0,1] 扩展到 [0,T] 实际时间间隔实现任意时间点预测，在三个阿尔茨海默纵向 MRI 基准上全面超越 8 种基线方法，并提出进展专用指标 Δ-RMAE。
 
 **[Learning Self-Critiquing Mechanisms for Region-Guided Chest X-Ray Report Generation](learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat.md)**
 
@@ -294,6 +310,10 @@ item_total: 86
 **[MedLesionVQA: A Multimodal Benchmark Emulating Clinical Visual Diagnosis for Body Surface Health](medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body.md)**
 
 :   字节跳动小荷团队联合协和长庚医院构建的 MedLesionVQA，是首个对齐医生"分步视觉诊断流程"的体表健康多模态基准——12K 张从未泄露的院内真实患者图像 + 19K 专家审核 QA，覆盖 94 类病变 / 110 个身体部位 / 96 种疾病，实测 20+ 主流 MLLM 最高仅 56.2%，远低于初级医生 61.4% 和资深专家 73.2%。
+
+**[MedVLSynther：用「生成器–验证器」LMM 从医学文献合成高质量视觉问答](synthesizing_high-quality_visual_question_answering_from_medical_documents_with_.md)**
+
+:   本文提出 MedVLSynther——一个「规则手册(rubric)驱动 + 上下文感知」的生成器–验证器框架，直接从开放的 PubMed 医学文献（图、图注、正文引用段）合成多选题式医学 VQA，经多阶段自动验证后产出 13,087 道高质量题目（MedSynVQA），用它配合可验证奖励的强化学习训练开源 LMM，在 6 个医学 VQA benchmark 上平均准确率达到 55.85（3B）/58.15（7B），超过多个强医学 LMM 基线。
 
 **[MindMix: A Multimodal Foundation Model for Auditory Perception Decoding via Deep Neural-Acoustic Alignment](mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_.md)**
 
@@ -322,10 +342,6 @@ item_total: 86
 **[Nef-Net v2: Adapting Electrocardio Panorama in the Wild](nef-net_v2_adapting_electrocardio_panorama_in_the_wild.md)**
 
 :   把"任意视角心电图合成"从理想实验室假设搬到真实临床：用几何视角 Transformer 做直接的视角到视角映射，配合三阶段（预训练→设备校准→即时校准）流程，解决长时程、跨设备、电极偏移三大落地难题，PSNR 比上一代 Nef-Net 高约 6 dB。
-
-**[Neuro-Symbolic Decoding of Neural Activity](neuro-symbolic_decoding_of_neural_activity.md)**
-
-:   提出 NEURONA，一个神经符号框架用于 fMRI 解码和概念基础，通过将视觉场景分解为符号程序（概念的逻辑组合），在 fMRI 问答任务上显著优于端到端神经解码和线性模型。
 
 **[ODEBRAIN: Continuous-Time EEG Graph for Modeling Dynamic Brain Networks](odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks.md)**
 
@@ -375,14 +391,6 @@ item_total: 86
 
 :   SE-Diff 把一个轻量级 ODE 心电仿真器和一套基于 EHR 病例经验的 LLM 检索增强同时塞进条件隐空间扩散模型，让"从临床文本生成 12 导联 10 秒心电图"既符合心脏电活动的物理机理、又贴合真实临床经验，在信号保真度、文本对齐和下游分类上全面超过此前的文本到 ECG 方法。
 
-**[SEED: Towards More Accurate Semantic Evaluation for Visual Brain Decoding](seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding.md)**
-
-:   提出 SEED（Semantic Evaluation for Visual Brain Decoding），一个结合 Object F1、Cap-Sim 和 EffNet 三个互补指标的组合评估度量，在与人类评估的对齐度上显著超越现有所有指标。
-
-**[Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI](seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri.md)**
-
-:   PRISM 颠覆了「重建视觉图像就要用视觉表征」的惯例：作者先用对齐度量证明 fMRI 信号其实和语言模型的**文本空间**最像，于是把 fMRI 投到结构化文本空间作为中间桥梁，再用「自动搜索脑对齐关键词 + 物体中心扩散」把文本组合成图像，在 NSD/BOLD5000/GOD 三个数据集上把感知损失 LPIPS 最多压低约 6%。
-
 **[Sequential Information Bottleneck Fusion: Towards Robust and Generalizable Multi-Modal Brain Tumor Segmentation](sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-.md)**
 
 :   针对多模态 MRI 脑肿瘤分割中常见的"模态缺失"问题，本文提出用**序列信息瓶颈融合**逐步把各模态信息压进一个共享潜表示，从信息论角度论证它比主流的并行融合更鲁棒、泛化上界更紧，并据此设计 SMSN 网络，在 BRATS18/20 上全面超越并行融合基线，还能不微调地从胶质瘤迁移到脑转移瘤。
@@ -402,14 +410,6 @@ item_total: 86
 **[Stochastic Optimal Control for Continuous-Time fMRI Representation Learning](stochastic_optimal_control_for_continuous-time_fmri_representation_learning.md)**
 
 :   BDO 把异构 fMRI 时间序列看成连续时间潜在随机动力系统，用随机最优控制把 MAE 重建和 JEPA 潜变量预测统一起来，从而在多数据集下学习对 TR 差异更稳健、计算更高效的脑动力学表征。
-
-**[MedVLSynther：用「生成器–验证器」LMM 从医学文献合成高质量视觉问答](synthesizing_high-quality_visual_question_answering_from_medical_documents_with_.md)**
-
-:   本文提出 MedVLSynther——一个「规则手册(rubric)驱动 + 上下文感知」的生成器–验证器框架，直接从开放的 PubMed 医学文献（图、图注、正文引用段）合成多选题式医学 VQA，经多阶段自动验证后产出 13,087 道高质量题目（MedSynVQA），用它配合可验证奖励的强化学习训练开源 LMM，在 6 个医学 VQA benchmark 上平均准确率达到 55.85（3B）/58.15（7B），超过多个强医学 LMM 基线。
-
-**[Towards Interpretable Visual Decoding with Attention to Brain Representations](towards_interpretable_visual_decoding_with_attention_to_brain_representations.md)**
-
-:   提出 NeuroAdapter，将 fMRI 信号按脑区分割为独立 token 并通过交叉注意力直接条件化 Stable Diffusion，跳过传统的 CLIP/DINO 中间嵌入空间，在 NSD 等数据集上高层语义指标超越或持平现有方法，同时引入 IBBI 双向可解释性框架，首次动态揭示不同皮层区域在去噪轨迹中如何驱动图像生成。
 
 **[Towards Text–Mask Consistency in Medical Image Segmentation](towards_text-mask_consistency_in_medical_image_segmentation.md)**
 

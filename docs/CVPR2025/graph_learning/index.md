@@ -2,7 +2,7 @@
 title: >-
   CVPR2025 图学习论文汇总 · 7篇论文解读
 description: >-
-  7篇CVPR2025的图学习方向论文解读，收录 Coeff-Tuning、DVHGNN、Hypergraph Vision Transformers等。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  7篇CVPR2025的图学习方向论文解读，收录 Coeff-Tuning、Universal Scene Graph Generati、DVHGNN等。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "CVPR2025"
   - "图学习"
@@ -11,6 +11,8 @@ tags:
 item_list:
   - u: "coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/"
     t: "Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models"
+  - u: "universal_scene_graph_generation/"
+    t: "Universal Scene Graph Generation"
   - u: "dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/"
     t: "DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition"
   - u: "hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/"
@@ -21,8 +23,6 @@ item_list:
     t: "NN-Former: Rethinking Graph Structure in Neural Architecture Representation"
   - u: "unbiased_video_scene_graph_generation_via_visual_and_semantic_dual_debiasing/"
     t: "Unbiased Video Scene Graph Generation via Visual and Semantic Dual Debiasing"
-  - u: "universal_scene_graph_generation/"
-    t: "Universal Scene Graph Generation"
 item_total: 7
 ---
 
@@ -36,6 +36,10 @@ item_total: 7
 **[Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models](coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model.md)**
 
 :   将多头注意力重新解释为图卷积滤波器子空间，通过学习一组极小的子空间组合系数（$H \times H$ 矩阵）来线性组合预训练的注意力图，突破 softmax 造成的凸包约束从而扩展特征空间，以几乎零参数量的代价即插即用地提升各种 PEFT 方法的性能。
+
+**[Universal Scene Graph Generation](universal_scene_graph_generation.md)**
+
+:   本文提出 Universal Scene Graph（USG）表示及其解析器 USG-Par，通过跨模态对象关联器和文本中心场景对比学习，从任意模态组合（图像、文本、视频、3D）输入中生成统一的场景图，同时刻画模态不变和模态特有的场景语义。
 
 **[DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition](dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition.md)**
 
@@ -56,7 +60,3 @@ item_total: 7
 **[Unbiased Video Scene Graph Generation via Visual and Semantic Dual Debiasing](unbiased_video_scene_graph_generation_via_visual_and_semantic_dual_debiasing.md)**
 
 :   提出 VISA 框架，从视觉（记忆引导序列建模 MGSM 降低特征方差）和语义（迭代关系生成器 IRG 引入层次上下文减少对偏置先验的依赖）双重角度对视频场景图生成进行去偏置，在 Action Genome 等数据集上大幅提升尾部类别性能。
-
-**[Universal Scene Graph Generation](universal_scene_graph_generation.md)**
-
-:   本文提出 Universal Scene Graph（USG）表示及其解析器 USG-Par，通过跨模态对象关联器和文本中心场景对比学习，从任意模态组合（图像、文本、视频、3D）输入中生成统一的场景图，同时刻画模态不变和模态特有的场景语义。

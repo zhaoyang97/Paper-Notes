@@ -14,10 +14,10 @@ tags:
   - "压缩/编码"
   - "对抗鲁棒"
 item_list:
-  - u: "clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/"
-    t: "CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large Vision-Language Models"
   - u: "gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/"
     t: "Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs"
+  - u: "clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/"
+    t: "CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large Vision-Language Models"
   - u: "less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/"
     t: "Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on VLMs Beyond Accuracy"
   - u: "on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/"
@@ -34,13 +34,13 @@ item_total: 4
 
 🔥 **高频主题：** 多模态 ×2 · 模型压缩 ×2
 
-**[CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large Vision-Language Models](clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar.md)**
-
-:   发现 CLIP 中指代区域的视觉 token 与 [EOS] 文本 token 呈反直觉的低相似度现象（similarity reversal），据此提出 LiteLVLM——一种免训练的文本引导视觉 token 剪枝方法，在裁剪 66.7% token 后仍保留 90.3% 原始像素定位性能，同时实现 22% 推理加速和 2.3× 显存节省。
-
 **[Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs](gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms.md)**
 
 :   本文用 Information Bottleneck 视角把量化感知训练 (QAT) 与知识蒸馏统一起来，提出 GRACE 框架（置信度门控解耦蒸馏 + 关系中心化核对齐 + 自适应 IB 控制器），让 INT4 量化的 LLaVA / Qwen-VL 不仅没掉点，反而在多个 benchmark 上超过 BF16 基线，同时实测 3× 吞吐 + 54% 显存节省。
+
+**[CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large Vision-Language Models](clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar.md)**
+
+:   发现 CLIP 中指代区域的视觉 token 与 [EOS] 文本 token 呈反直觉的低相似度现象（similarity reversal），据此提出 LiteLVLM——一种免训练的文本引导视觉 token 剪枝方法，在裁剪 66.7% token 后仍保留 90.3% 原始像素定位性能，同时实现 22% 推理加速和 2.3× 显存节省。
 
 **[Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on VLMs Beyond Accuracy](less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac.md)**
 

@@ -1,8 +1,8 @@
 ---
 title: >-
-  AAAI2027 优化/理论论文汇总 · 18篇论文解读
+  AAAI2027 优化/理论论文汇总 · 20篇论文解读
 description: >-
-  18篇AAAI2027的优化/理论方向论文解读，涵盖 Agent、对抗鲁棒、推理等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  20篇AAAI2027的优化/理论方向论文解读，涵盖 Agent、对抗鲁棒、联邦学习、推理等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "AAAI2027"
   - "优化/理论"
@@ -10,6 +10,7 @@ tags:
   - "论文笔记"
   - "Agent"
   - "对抗鲁棒"
+  - "联邦学习"
   - "推理"
 item_list:
   - u: "accelerating_discrete_langevin_samplers_via_continuous_intermediates/"
@@ -24,6 +25,10 @@ item_list:
     t: "Countable Conflict Hypergraphs Characterize Hidden-Seed Randomized Multiclass Robustness"
   - u: "decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/"
     t: "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations"
+  - u: "dual-space_discrepancy_sampling_for_explainable_federated_active_learning/"
+    t: "Dual-Space Discrepancy Sampling for Explainable Federated Active Learning"
+  - u: "from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/"
+    t: "From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning"
   - u: "limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/"
     t: "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization"
   - u: "local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/"
@@ -48,17 +53,17 @@ item_list:
     t: "When Does SGD Learn a Single Neuron beyond Gaussian Inputs?"
   - u: "when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/"
     t: "When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks"
-item_total: 18
+item_total: 20
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📐 优化/理论
 
-**🤖 AAAI2027** · **18** 篇论文解读
+**🤖 AAAI2027** · **20** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🎞️ ECCV2026 (2)](../../ECCV2026/optimization/index.md) · [📷 CVPR2026 (22)](../../CVPR2026/optimization/index.md) · [🔬 ICLR2026 (220)](../../ICLR2026/optimization/index.md) · [🧪 ICML2026 (88)](../../ICML2026/optimization/index.md) · [🤖 AAAI2026 (21)](../../AAAI2026/optimization/index.md) · [🧠 NeurIPS2025 (126)](../../NeurIPS2025/optimization/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (61)](../../ICLR2027/optimization/index.md) · [🧠 NeurIPS2026 (32)](../../NeurIPS2026/optimization/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/optimization/index.md) · [📷 CVPR2026 (37)](../../CVPR2026/optimization/index.md) · [🔬 ICLR2026 (223)](../../ICLR2026/optimization/index.md) · [🧪 ICML2026 (91)](../../ICML2026/optimization/index.md)
 
-🔥 **高频主题：** Agent ×3 · 对抗鲁棒 ×2 · 推理 ×2
+🔥 **高频主题：** Agent ×3 · 对抗鲁棒 ×2 · 联邦学习 ×2 · 推理 ×2
 
 **[Accelerating Discrete Langevin Samplers via Continuous Intermediates](accelerating_discrete_langevin_samplers_via_continuous_intermediates.md)**
 
@@ -83,6 +88,14 @@ item_total: 18
 **[Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations](decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons.md)**
 
 :   Compass 在去中心化选解时允许带罚分的中间冲突，再用找到的最好可行解改进各智能体的候选计划，在排程和寻路基准上以相近的系统成本降低偏好代价。
+
+**[Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](dual-space_discrepancy_sampling_for_explainable_federated_active_learning.md)**
+
+:   FedMADS 用客户端与全局模型的潜在表示差异和预测交叉熵选取待标注样本，在独立同分布（IID）设置下拿到 12 项规则指标比较中的 11 项最高检查点均值，并给出单轮选样的分数后悔界。
+
+**[From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning](from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede.md)**
+
+:   这篇联邦学习论文报告了分类效用改进和有限的隐私对照证据；二者不能相互替代，更不能从未交换原始数据推出端到端隐私保证。
 
 **[LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization](limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization.md)**
 

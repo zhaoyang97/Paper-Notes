@@ -31,6 +31,8 @@ item_total: 3
 
 **[COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection](coap_memory-efficient_training_with_correlation-aware_gradient_projection.md)**
 
+:   低秩梯度投影能节省优化器内存，但频繁用 SVD 重估投影空间本身很贵。COAP 利用相邻投影矩阵的相关性，平时做增量更新，仅间隔执行热启动 SVD。在笔记所列 LLaVA-7B 微调对比中，训练时间从 47.1 小时缩短到 7.6 小时，准确率从 82.4% 提升至 92.3%。
+
 **[MBQ: Modality-Balanced Quantization for Large Vision-Language Models](mbq_modality-balanced_quantization_for_large_vision-language_models.md)**
 
 :   发现大型VLM中视觉token和语言token对量化误差的敏感度差异超过10倍，提出MBQ方法在量化校准过程中引入基于梯度的模态平衡因子，在W3A16和W4A8设置下分别提升精度最高4.4%和11.6%，并实现1.4倍端到端加速。

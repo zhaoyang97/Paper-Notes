@@ -69,7 +69,7 @@ item_total: 23
 
 **🔬 ICLR2027** · **23** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (4)](../../AAAI2027/llm_evaluation/index.md) · [🧠 NeurIPS2026 (112)](../../NeurIPS2026/llm_evaluation/index.md) · [💬 EMNLP2026 (63)](../../EMNLP2026/llm_evaluation/index.md) · [🎞️ ECCV2026 (3)](../../ECCV2026/llm_evaluation/index.md) · [🔬 ICLR2026 (131)](../../ICLR2026/llm_evaluation/index.md) · [💬 ACL2026 (96)](../../ACL2026/llm_evaluation/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (4)](../../AAAI2027/llm_evaluation/index.md) · [🧠 NeurIPS2026 (36)](../../NeurIPS2026/llm_evaluation/index.md) · [💬 EMNLP2026 (10)](../../EMNLP2026/llm_evaluation/index.md) · [🔬 ICLR2026 (132)](../../ICLR2026/llm_evaluation/index.md) · [💬 ACL2026 (100)](../../ACL2026/llm_evaluation/index.md) · [🧪 ICML2026 (40)](../../ICML2026/llm_evaluation/index.md)
 
 🔥 **高频主题：** LLM ×7
 

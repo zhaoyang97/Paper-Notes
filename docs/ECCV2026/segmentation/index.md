@@ -14,6 +14,8 @@ tags:
   - "布局/合成"
   - "少样本学习"
 item_list:
+  - u: "steerable_visual_representations/"
+    t: "Steerable Visual Representations"
   - u: "affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/"
     t: "AFFMAE: Scalable Vision Pre-Training for High-Resolution Microscopy Segmentation on Desktop Hardware"
   - u: "delayed_bidirectional_alignment_via_disentangled_audio_semantics_for_audio-visua/"
@@ -38,8 +40,6 @@ item_list:
     t: "Segmenting, Fast and Slow: Real-Time Open-Vocabulary Video Instance Segmentation with Dual-Path Processing"
   - u: "skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/"
     t: "SkelEM: Training-Signal Decoupling of Skeleton and Diffusion for Self-supervised Axial Super-Resolution in Volume Microscopy"
-  - u: "steerable_visual_representations/"
-    t: "Steerable Visual Representations"
   - u: "toward_robust_in-context_segmentation_via_concept_guidance/"
     t: "Toward Robust In-Context Segmentation via Concept Guidance"
 item_total: 14
@@ -53,6 +53,10 @@ item_total: 14
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (122)](../../CVPR2026/segmentation/index.md) · [🔬 ICLR2026 (31)](../../ICLR2026/segmentation/index.md) · [🧪 ICML2026 (14)](../../ICML2026/segmentation/index.md) · [🤖 AAAI2026 (29)](../../AAAI2026/segmentation/index.md) · [🧠 NeurIPS2025 (45)](../../NeurIPS2025/segmentation/index.md) · [📹 ICCV2025 (73)](../../ICCV2025/segmentation/index.md)
 
 🔥 **高频主题：** 语义分割 ×7 · 对抗鲁棒 ×2
+
+**[Steerable Visual Representations](steerable_visual_representations.md)**
+
+:   SteerViT 把轻量门控交叉注意力层交错插进冻结的 ViT（如 DINOv2）内部，让文本在视觉编码「过程中」就介入，用一个 patch 级指代分割代理任务训练，仅加 21M 参数就能让视觉特征被自然语言「操控」聚焦到任意物体，同时几乎不损失原 ViT 的表征质量，在文本条件检索、个性化物体判别、工业异常分割等任务上零样本追平甚至超过专用方法。
 
 **[AFFMAE: Scalable Vision Pre-Training for High-Resolution Microscopy Segmentation on Desktop Hardware](affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_.md)**
 
@@ -101,10 +105,6 @@ item_total: 14
 **[SkelEM: Training-Signal Decoupling of Skeleton and Diffusion for Self-supervised Axial Super-Resolution in Volume Microscopy](skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_.md)**
 
 :   SkelEM 提出一种自监督轴向超分辨率框架，通过将拓扑骨架网络与扩散精炼器的训练信号完全解耦（无共享梯度），以冻结的确定性骨架锚定结构拓扑、再用截断扩散在不超过 5 步内恢复高频生物纹理，在保真度-感知质量-推理速度的三难困境中取得自监督方法中最优的平衡，并在膜分割下游任务上达到 SOTA。
-
-**[Steerable Visual Representations](steerable_visual_representations.md)**
-
-:   SteerViT 把轻量门控交叉注意力层交错插进冻结的 ViT（如 DINOv2）内部，让文本在视觉编码「过程中」就介入，用一个 patch 级指代分割代理任务训练，仅加 21M 参数就能让视觉特征被自然语言「操控」聚焦到任意物体，同时几乎不损失原 ViT 的表征质量，在文本条件检索、个性化物体判别、工业异常分割等任务上零样本追平甚至超过专用方法。
 
 **[Toward Robust In-Context Segmentation via Concept Guidance](toward_robust_in-context_segmentation_via_concept_guidance.md)**
 

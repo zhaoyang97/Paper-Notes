@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 视频理解论文汇总 · 48篇论文解读
 description: >-
-  48篇ICLR2026的视频理解方向论文解读，涵盖目标跟踪、LLM、压缩/编码、推理、问答、语音等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  48篇ICLR2026的视频理解方向论文解读，涵盖目标跟踪、LLM、压缩/编码、异常检测、推理、问答等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICLR2026"
   - "视频理解"
@@ -11,14 +11,34 @@ tags:
   - "目标跟踪"
   - "LLM"
   - "压缩/编码"
+  - "异常检测"
   - "推理"
   - "问答"
-  - "语音"
 item_list:
-  - u: "a_training-free_framework_for_long_video_understanding_via_video-query-options_s/"
-    t: "A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity"
+  - u: "flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/"
+    t: "FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging"
+  - u: "language-guided_open-world_video_anomaly_detection_under_weak_supervision/"
+    t: "Language-guided Open-world Video Anomaly Detection under Weak Supervision"
+  - u: "videonsa_native_sparse_attention_scales_video_understanding/"
+    t: "VideoNSA: Native Sparse Attention Scales Video Understanding"
+  - u: "what_happens_next_anticipating_future_motion_by_generating_point_trajectories/"
+    t: "What Happens Next? Anticipating Future Motion by Generating Point Trajectories"
+  - u: "map_the_flow_revealing_hidden_pathways_of_information_in_videollms/"
+    t: "Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs"
+  - u: "video-ktr_reinforcing_video_reasoning_via_key_token_attribution/"
+    t: "Video-KTR: Reinforcing Video Reasoning via Key Token Attribution"
+  - u: "floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/"
+    t: "FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding"
+  - u: "from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/"
+    t: "From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning"
+  - u: "lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/"
+    t: "Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding"
+  - u: "steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/"
+    t: "Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection"
   - u: "air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/"
     t: "A.I.R.: Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering"
+  - u: "a_training-free_framework_for_long_video_understanding_via_video-query-options_s/"
+    t: "A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity"
   - u: "arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/"
     t: "ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting"
   - u: "avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/"
@@ -39,14 +59,8 @@ item_list:
     t: "Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts"
   - u: "fartrack_fast_autoregressive_visual_tracking_with_high_performance/"
     t: "FARTrack: Fast Autoregressive Visual Tracking with High Performance"
-  - u: "flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/"
-    t: "FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging"
-  - u: "floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/"
-    t: "FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding"
   - u: "focus_efficient_keyframe_selection_for_long_video_understanding/"
     t: "FOCUS: Efficient Keyframe Selection for Long Video Understanding"
-  - u: "from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/"
-    t: "From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning"
   - u: "go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/"
     t: "Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments"
   - u: "hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/"
@@ -55,26 +69,12 @@ item_list:
     t: "IF-VidCap: Can Video Caption Models Follow Instructions?"
   - u: "invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/"
     t: "Invert4TVG: A Temporal Video Grounding Framework with Inversion Tasks Preserving Action Understanding Ability"
-  - u: "language-guided_open-world_video_anomaly_detection_under_weak_supervision/"
-    t: "Language-guided Open-world Video Anomaly Detection under Weak Supervision"
-  - u: "lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/"
-    t: "Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding"
   - u: "llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/"
     t: "LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding"
-  - u: "map_the_flow_revealing_hidden_pathways_of_information_in_videollms/"
-    t: "Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs"
   - u: "measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/"
     t: "Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs"
   - u: "memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/"
     t: "Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video"
-  - u: "omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/"
-    t: "OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text"
-  - u: "omnistvg_toward_spatio-temporal_omni-object_video_grounding/"
-    t: "OmniSTVG: Toward Spatio-Temporal Omni-Object Video Grounding"
-  - u: "point_prompting_counterfactual_tracking_with_video_diffusion_models/"
-    t: "Point Prompting: Counterfactual Tracking with Video Diffusion Models"
-  - u: "ppllava_varied_video_sequence_understanding_with_prompt_guidance/"
-    t: "PPLLaVA: Varied Video Sequence Understanding With Prompt Guidance"
 item_total: 48
 ---
 
@@ -85,15 +85,55 @@ item_total: 48
 
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (187)](../../CVPR2026/video_understanding/index.md) · [🧪 ICML2026 (17)](../../ICML2026/video_understanding/index.md) · [🤖 AAAI2026 (27)](../../AAAI2026/video_understanding/index.md) · [🧠 NeurIPS2025 (39)](../../NeurIPS2025/video_understanding/index.md) · [📹 ICCV2025 (56)](../../ICCV2025/video_understanding/index.md) · [🧪 ICML2025 (4)](../../ICML2025/video_understanding/index.md)
 
-🔥 **高频主题：** 目标跟踪 ×4 · LLM ×3 · 压缩/编码 ×3 · 推理 ×2 · 问答 ×2
+🔥 **高频主题：** 目标跟踪 ×4 · LLM ×3 · 压缩/编码 ×3 · 异常检测 ×2 · 推理 ×2
 
-**[A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity](a_training-free_framework_for_long_video_understanding_via_video-query-options_s.md)**
+**[FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging](flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat.md)**
 
-:   针对小时级长视频塞不进多模态大模型上下文的问题，本文提出一套**无需训练**的输入侧框架：用视频-文本检索模型给每个视频片段打相关性分，再据此**自适应加密采样**（AFS）、**动态分配分辨率**（DRA），并让 MLLM 自己生成候选答案融进检索 query（VQOS）来精修相关性估计，在 5 个长视频基准上把 LLaVA-Video 和 Qwen2.5-VL 平均提了 3~5 个点。
+:   提出 FlashVID，一个免训练的视频大语言模型推理加速框架，通过树状时空 token 合并（TSTM）联合建模空间和时间冗余，仅保留 10% 的视觉 token 就能保持 LLaVA-OneVision 99.1% 的性能，并能将 Qwen2.5-VL 的输入帧数提升 10 倍。
+
+**[Language-guided Open-world Video Anomaly Detection under Weak Supervision](language-guided_open-world_video_anomaly_detection_under_weak_supervision.md)**
+
+:   提出语言引导的开放世界视频异常检测范式LaGoVAD，通过将异常定义建模为随机变量并以自然语言形式输入，结合动态视频合成和对比学习正则化策略，在七个数据集上实现零样本SOTA性能。
+
+**[VideoNSA: Native Sparse Attention Scales Video Understanding](videonsa_native_sparse_attention_scales_video_understanding.md)**
+
+:   本文提出 VideoNSA，将 Native Sparse Attention（NSA）引入视频语言模型，通过压缩、选择和滑动窗口三分支动态门控的混合稀疏注意力机制，在仅使用 3.6% 注意力预算的条件下实现 128K token 的视频理解，在长视频理解、时序推理和空间理解任务上全面超越 token 压缩和无训练稀疏注意力基线。
+
+**[What Happens Next? Anticipating Future Motion by Generating Point Trajectories](what_happens_next_anticipating_future_motion_by_generating_point_trajectories.md)**
+
+:   本文把"从单张图像预测未来运动"这件天然有歧义的事，重铸成对一张**稠密网格点轨迹**的条件生成任务：用一个轨迹 VAE 把整张图的点轨迹压进潜空间，再用整流流匹配（rectified flow）在潜空间里采样多种可能未来，效果在多个仿真/真实场景上既比回归式轨迹预测器更准、又比"先生成 RGB 视频再追踪"的视频大模型更物理可信。
+
+**[Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs](map_the_flow_revealing_hidden_pathways_of_information_in_videollms.md)**
+
+:   首次用机制可解释性工具（Attention Knockout + Logit Lens）系统逆向工程VideoLLM的时序推理过程，揭示出"早中层跨帧交互→中层视频-语言整合→中后层答案生成"的三阶段信息流蓝图，并证明仅保留42%注意力边即可几乎无损保持VideoQA性能。
+
+**[Video-KTR: Reinforcing Video Reasoning via Key Token Attribution](video-ktr_reinforcing_video_reasoning_via_key_token_attribution.md)**
+
+:   提出 Video-KTR，一种模态感知的策略塑造框架，通过反事实分析识别视觉感知型、时序敏感型和高熵 Token 三类关键 Token，仅对这些 Token 执行选择性强化学习更新，在多个视频推理基准上达到 SOTA（Video-Holmes 42.7%，超越 GPT-4o）。
+
+**[FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding](floc_facility_location-based_efficient_visual_token_compression_for_long_video_u.md)**
+
+:   提出 FLoC，基于设施选址函数（facility location function）的视觉 token 压缩框架，通过子模优化在给定预算下快速选择兼具代表性和多样性的 token 子集，实现无训练、模型无关、查询无关的长视频理解 token 压缩。
+
+**[From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning](from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv.md)**
+
+:   发现 slot-based 目标中心学习中编码器（产生尖锐但有噪声的注意力图）与解码器（产生空间一致但模糊的重建掩码）之间的恶性循环，提出同步对比学习目标和 slot 正则化预热策略将其转化为良性循环，在 MOVi 和 YouTube-VIS 上大幅提升物体发现性能。
+
+**[Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding](lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding.md)**
+
+:   提出了"类别拆分"(Category Splitting)新任务，通过挖掘视频分类器权重中的潜在组合结构，在零样本条件下将粗粒度动作类别拆分为细粒度子类别，无需重训或额外数据。
+
+**[Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection](steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll.md)**
+
+:   提出 SteerVAD 框架，在完全冻结的多模态大语言模型 (MLLM) 内部，通过识别"潜在异常专家"注意力头并用层次化元控制器动态操控其表示流形，仅用 1% 训练数据即实现免调优视频异常检测的 SOTA。
 
 **[A.I.R.: Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering](air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu.md)**
 
 :   提出 A.I.R.，一种无需训练的自适应-迭代-推理驱动帧选择框架，通过两阶段策略（GMM 自适应初始采样 + 迭代式 VLM 精细分析）解决 VideoQA 中轻量模型（CLIP）相似度不准确和 VLM 分析成本爆炸的双重困境，在最坏情况下也仅需分析 72 帧（vs 基线 128 帧），同时显著提升多个长视频 benchmark 性能。
+
+**[A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity](a_training-free_framework_for_long_video_understanding_via_video-query-options_s.md)**
+
+:   针对小时级长视频塞不进多模态大模型上下文的问题，本文提出一套**无需训练**的输入侧框架：用视频-文本检索模型给每个视频片段打相关性分，再据此**自适应加密采样**（AFS）、**动态分配分辨率**（DRA），并让 MLLM 自己生成候选答案融进检索 query（VQOS）来精修相关性估计，在 5 个长视频基准上把 LLaVA-Video 和 Qwen2.5-VL 平均提了 3~5 个点。
 
 **[ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting](arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p.md)**
 
@@ -135,21 +175,9 @@ item_total: 48
 
 :   FARTrack 把 ARTrack 系列的自回归生成式跟踪框架做"瘦身"，用**任务特定自蒸馏**逐层压缩模型深度、用**帧间自回归稀疏化**裁掉模板里的背景冗余 token，在 GOT-10k 上 70.6% AO 的同时把速度拉到 GPU 343 FPS / CPU 121 FPS，兼顾了高性能与实时性。
 
-**[FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging](flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat.md)**
-
-:   提出 FlashVID，一个免训练的视频大语言模型推理加速框架，通过树状时空 token 合并（TSTM）联合建模空间和时间冗余，仅保留 10% 的视觉 token 就能保持 LLaVA-OneVision 99.1% 的性能，并能将 Qwen2.5-VL 的输入帧数提升 10 倍。
-
-**[FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding](floc_facility_location-based_efficient_visual_token_compression_for_long_video_u.md)**
-
-:   提出 FLoC，基于设施选址函数（facility location function）的视觉 token 压缩框架，通过子模优化在给定预算下快速选择兼具代表性和多样性的 token 子集，实现无训练、模型无关、查询无关的长视频理解 token 压缩。
-
 **[FOCUS: Efficient Keyframe Selection for Long Video Understanding](focus_efficient_keyframe_selection_for_long_video_understanding.md)**
 
 :   FOCUS 把"在严格 token 预算下挑出与问题最相关的视频帧"重新表述为多臂老虎机里的组合纯探索（CPE）问题——把短时片段当成臂、用经验均值加 Bernstein 置信半径自适应分配打分预算，从而在只看不到 2% 帧的情况下显著提升长视频问答精度。
-
-**[From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning](from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv.md)**
-
-:   发现 slot-based 目标中心学习中编码器（产生尖锐但有噪声的注意力图）与解码器（产生空间一致但模糊的重建掩码）之间的恶性循环，提出同步对比学习目标和 slot 正则化预热策略将其转化为良性循环，在 MOVi 和 YouTube-VIS 上大幅提升物体发现性能。
 
 **[Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments](go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme.md)**
 
@@ -167,21 +195,9 @@ item_total: 48
 
 :   针对时序视频定位（TVG）模型只优化 IoU 导致"动作理解能力退化"的问题，本文把 TVG 任务的输入输出反转，构造三个共享同一份标注的 Invert-TVG 辅助任务（补全动词 / 识别动作 / 描述视频），在 GRPO 强化学习里以低概率交替训练，从而在保住动作语义理解的同时把定位精度推到 SOTA。
 
-**[Language-guided Open-world Video Anomaly Detection under Weak Supervision](language-guided_open-world_video_anomaly_detection_under_weak_supervision.md)**
-
-:   提出语言引导的开放世界视频异常检测范式LaGoVAD，通过将异常定义建模为随机变量并以自然语言形式输入，结合动态视频合成和对比学习正则化策略，在七个数据集上实现零样本SOTA性能。
-
-**[Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding](lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding.md)**
-
-:   提出了"类别拆分"(Category Splitting)新任务，通过挖掘视频分类器权重中的潜在组合结构，在零样本条件下将粗粒度动作类别拆分为细粒度子类别，无需重训或额外数据。
-
 **[LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding](llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_.md)**
 
 :   本文用"专家动作识别模型挑困难干扰项"把 EPIC-KITCHENS-100 重构成一个真正考验细粒度动作辨别的 MLLM 基准（EPIC-KITCHENS-100-MQA），并提出 LLaVAction——通过动作 token 强化视觉信息利用 + 两阶段结构化输出，让通用视频 MLLM 在第一人称动作识别上反超 GPT-4o 21 个点并刷新多个动作识别 SOTA。
-
-**[Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs](map_the_flow_revealing_hidden_pathways_of_information_in_videollms.md)**
-
-:   首次用机制可解释性工具（Attention Knockout + Logit Lens）系统逆向工程VideoLLM的时序推理过程，揭示出"早中层跨帧交互→中层视频-语言整合→中后层答案生成"的三阶段信息流蓝图，并证明仅保留42%注意力边即可几乎无损保持VideoQA性能。
 
 **[Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs](measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati.md)**
 
@@ -227,10 +243,6 @@ item_total: 48
 
 :   本文用「贝叶斯惊奇」把视频里的意外时刻量化成一个可解释的分数——通过追踪 Video-LLM 对「接下来会发生什么」的信念分布在看到新帧前后的 KL 散度，定位惊奇片段，再用惊奇分加权采帧把固定帧预算更多分给这些关键时刻；进一步用 GRPO（SPIKE-RL）以视频字幕质量为奖励反向优化信念假设，在 5 个下游视频理解任务上一致提升。
 
-**[Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection](steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll.md)**
-
-:   提出 SteerVAD 框架，在完全冻结的多模态大语言模型 (MLLM) 内部，通过识别"潜在异常专家"注意力头并用层次化元控制器动态操控其表示流形，仅用 1% 训练数据即实现免调优视频异常检测的 SOTA。
-
 **[StPR：面向无样本回放视频类增量学习的时空保持与路由](stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre.md)**
 
 :   StPR 把视频特征显式拆成「帧间共享语义」和「时序动态」两路，用 FSSD 通道级蒸馏锁住重要的语义通道来抗遗忘、用基于时序分解的混合专家（TD-MoE）在推理时按时序动态给每个任务专家打权重，在完全不存旧样本的前提下做视频类增量学习，并在 UCF101 / HMDB51 / SSv2 / Kinetics400 上超过此前所有方法（含需要存样本的）。
@@ -251,9 +263,9 @@ item_total: 48
 
 :   VidBridge-R1 发现视频 QA 与视频 captioning 在 RL 训练中存在收敛式回答和发散式描述的目标冲突，并用 DarkEventInfer 与 MixVidQA 两个中间代理任务把二者桥接起来，从而在一个 Reason-Then-Respond 视频模型里同时提升问答、推理和描述能力。
 
-**[Video-KTR: Reinforcing Video Reasoning via Key Token Attribution](video-ktr_reinforcing_video_reasoning_via_key_token_attribution.md)**
+**[Video Scene Segmentation with Genre and Duration Signals](video_scene_segmentation_with_genre_and_duration_signals.md)**
 
-:   提出 Video-KTR，一种模态感知的策略塑造框架，通过反事实分析识别视觉感知型、时序敏感型和高熵 Token 三类关键 Token，仅对这些 Token 执行选择性强化学习更新，在多个视频推理基准上达到 SOTA（Video-Holmes 42.7%，超越 GPT-4o）。
+:   这篇论文把电影制作端的"题材类型约定"和"镜头时长规律"两类元数据引入视频场景分割：用 IMDb 的文字类型定义作为语义先验来增强镜头表示、用偏好短镜头的时长加权采样生成更多样的伪边界、再在推理时把长镜头切片，最终在 MovieNet-SSeg / BBC 上刷到 SOTA，并发布了带场景边界标注的 MovieChat-SSeg 基准。
 
 **[Video-LevelGauge: Investigating Contextual Positional Bias in Video Language Models](video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode.md)**
 
@@ -263,18 +275,6 @@ item_total: 48
 
 :   Video-STAR 把开放词表动作识别（OVAR）重新表述成一个「先选工具、再分解子动作」的序贯决策过程：在推理时让多模态大模型按需调用姿态估计、人体检测、在线检索等领域工具补充视觉证据，并把整体动作拆成可区分的子动作原语逐一打分匹配；再配合一个同时奖励准确率、工具效率与子动作相关性的分层奖励，用 GRPO 把模型从「依赖文本先验」训练成「视觉落地推理」，在 HMDB-51、UCF-101、K-400/600、SSv2 五个基准上大幅刷新 SOTA。
 
-**[Video Scene Segmentation with Genre and Duration Signals](video_scene_segmentation_with_genre_and_duration_signals.md)**
-
-:   这篇论文把电影制作端的"题材类型约定"和"镜头时长规律"两类元数据引入视频场景分割：用 IMDb 的文字类型定义作为语义先验来增强镜头表示、用偏好短镜头的时长加权采样生成更多样的伪边界、再在推理时把长镜头切片，最终在 MovieNet-SSeg / BBC 上刷到 SOTA，并发布了带场景边界标注的 MovieChat-SSeg 基准。
-
-**[VideoNSA: Native Sparse Attention Scales Video Understanding](videonsa_native_sparse_attention_scales_video_understanding.md)**
-
-:   本文提出 VideoNSA，将 Native Sparse Attention（NSA）引入视频语言模型，通过压缩、选择和滑动窗口三分支动态门控的混合稀疏注意力机制，在仅使用 3.6% 注意力预算的条件下实现 128K token 的视频理解，在长视频理解、时序推理和空间理解任务上全面超越 token 压缩和无训练稀疏注意力基线。
-
 **[VUDG: A Dataset for Video Understanding Domain Generalization](vudg_a_dataset_for_video_understanding_domain_generalization.md)**
 
 :   VUDG 构建了首个专门评测视频理解域泛化能力的数据集，用 11 个共享同一语义空间、只在视觉风格/视角/环境条件上变化的域，配合多专家级联自动标注流水线生成 36K 问答对，结果显示包括最强 LVLM 在内的几乎所有模型遇到域偏移都会明显掉点。
-
-**[What Happens Next? Anticipating Future Motion by Generating Point Trajectories](what_happens_next_anticipating_future_motion_by_generating_point_trajectories.md)**
-
-:   本文把"从单张图像预测未来运动"这件天然有歧义的事，重铸成对一张**稠密网格点轨迹**的条件生成任务：用一个轨迹 VAE 把整张图的点轨迹压进潜空间，再用整流流匹配（rectified flow）在潜空间里采样多种可能未来，效果在多个仿真/真实场景上既比回归式轨迹预测器更准、又比"先生成 RGB 视频再追踪"的视频大模型更物理可信。

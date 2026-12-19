@@ -2,7 +2,7 @@
 title: >-
   ICML2025 VLMReasoning论文汇总 · 5篇论文解读
 description: >-
-  5篇ICML2025的 VLM Reasoning 方向论文解读，涵盖推理、多模态、扩散模型、机器人、LLM等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  5篇ICML2025的 VLM Reasoning 方向论文解读，涵盖推理、多模态、LLM、扩散模型、机器人等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICML2025"
   - "VLM Reasoning"
@@ -10,18 +10,18 @@ tags:
   - "论文笔记"
   - "推理"
   - "多模态"
+  - "LLM"
   - "扩散模型"
   - "机器人"
-  - "LLM"
 item_list:
-  - u: "diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/"
-    t: "Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning"
   - u: "overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/"
     t: "Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner"
   - u: "re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/"
     t: "Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger"
   - u: "reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/"
     t: "Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems"
+  - u: "diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/"
+    t: "Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning"
   - u: "why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/"
     t: "Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas"
 item_total: 5
@@ -36,10 +36,6 @@ item_total: 5
 
 🔥 **高频主题：** 推理 ×5 · 多模态 ×3
 
-**[Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning](diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge.md)**
-
-:   提出 DiffusionVLA (DiVLA)，将自回归 VLM 的推理能力与扩散模型的动作生成能力统一到一个端到端框架中，通过推理注入模块（Reasoning Injection Module）将自生成的语言推理直接嵌入策略学习过程，实现了对未见物体的泛化分类、可解释的动作决策以及高速推理（2B 模型 82Hz）。
-
 **[Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner](overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab.md)**
 
 :   提出一种可扩展的贝叶斯心智理论（ToM）规划器，通过将多步推理分解为逐步贝叶斯更新，并利用弱到强控制机制将小模型的 ToM 专项能力迁移至大模型（最高 405B），在多模态 ToM 基准上超越 SOTA 4.6%。
@@ -51,6 +47,10 @@ item_total: 5
 **[Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems](reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar.md)**
 
 :   系统评估4个闭源+4个开源MLLM在经典合成Bongard Problems、Bongard HOI、Bongard-OpenWorld三个数据集上的抽象视觉推理能力，提出7种解题策略和新数据集Bongard-RWR（用真实图像表达合成BP概念），揭示MLLM在合成BP上的极差表现并非因域差异而是固有的抽象推理局限。
+
+**[Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning](diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge.md)**
+
+:   提出 DiffusionVLA (DiVLA)，将自回归 VLM 的推理能力与扩散模型的动作生成能力统一到一个端到端框架中，通过推理注入模块（Reasoning Injection Module）将自生成的语言推理直接嵌入策略学习过程，实现了对未见物体的泛化分类、可解释的动作决策以及高速推理（2B 模型 82Hz）。
 
 **[Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas](why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc.md)**
 

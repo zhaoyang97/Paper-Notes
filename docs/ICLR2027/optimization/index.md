@@ -83,7 +83,7 @@ item_total: 61
 
 **🔬 ICLR2027** · **61** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (18)](../../AAAI2027/optimization/index.md) · [🧠 NeurIPS2026 (341)](../../NeurIPS2026/optimization/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/optimization/index.md) · [🎞️ ECCV2026 (16)](../../ECCV2026/optimization/index.md) · [📷 CVPR2026 (23)](../../CVPR2026/optimization/index.md) · [🔬 ICLR2026 (223)](../../ICLR2026/optimization/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (20)](../../AAAI2027/optimization/index.md) · [🧠 NeurIPS2026 (32)](../../NeurIPS2026/optimization/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/optimization/index.md) · [📷 CVPR2026 (37)](../../CVPR2026/optimization/index.md) · [🔬 ICLR2026 (223)](../../ICLR2026/optimization/index.md) · [🧪 ICML2026 (91)](../../ICML2026/optimization/index.md)
 
 🔥 **高频主题：** LLM ×4 · 扩散模型 ×4
 

@@ -11,20 +11,24 @@ tags:
   - "对齐/RLHF"
   - "LLM"
 item_list:
+  - u: "elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/"
+    t: "ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces"
+  - u: "how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/"
+    t: "How to Set AdamW's Weight Decay as You Scale Model and Dataset Size"
+  - u: "new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/"
+    t: "New Interaction Paradigm for Complex EDA Software Leveraging GPT"
+  - u: "the_right_to_ai/"
+    t: "Position: The Right to AI"
   - u: "adaptive_elicitation_of_latent_information_using_natural_language/"
     t: "Adaptive Elicitation of Latent Information Using Natural Language"
   - u: "aligning_llms_by_predicting_preferences_from_user_writing_samples/"
     t: "Aligning LLMs by Predicting Preferences from User Writing Samples"
   - u: "deprecating_benchmarks_criteria_and_framework/"
     t: "Deprecating Benchmarks: Criteria and Framework"
-  - u: "elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/"
-    t: "ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces"
-  - u: "how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/"
-    t: "How to Set AdamW's Weight Decay as You Scale Model and Dataset Size"
   - u: "learning_cascade_ranking_as_one_network/"
     t: "LCRON: Learning Cascade Ranking as One Network"
-  - u: "new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/"
-    t: "New Interaction Paradigm for Complex EDA Software Leveraging GPT"
+  - u: "toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/"
+    t: "MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition"
   - u: "not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/"
     t: "Not All Explanations for Deep Learning Phenomena Are Equally Valuable"
   - u: "parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/"
@@ -41,10 +45,6 @@ item_list:
     t: "RLTHF: Targeted Human Feedback for LLM Alignment"
   - u: "simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/"
     t: "SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning"
-  - u: "the_right_to_ai/"
-    t: "Position: The Right to AI"
-  - u: "toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/"
-    t: "MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition"
 item_total: 17
 ---
 
@@ -56,6 +56,22 @@ item_total: 17
 📌 **同领域跨会议浏览：** [🔬 ICLR2026 (24)](../../ICLR2026/recommender/index.md) · [💬 ACL2026 (22)](../../ACL2026/recommender/index.md) · [🧪 ICML2026 (11)](../../ICML2026/recommender/index.md) · [🤖 AAAI2026 (27)](../../AAAI2026/recommender/index.md) · [🧠 NeurIPS2025 (24)](../../NeurIPS2025/recommender/index.md) · [💬 ACL2025 (7)](../../ACL2025/recommender/index.md)
 
 🔥 **高频主题：** 推荐系统 ×3 · 对齐/RLHF ×2 · LLM ×2
+
+**[ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces](elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s.md)**
+
+:   提出 ELMO 框架，通过纯 BFloat16/Float8 低精度训练结合梯度融合、分块策略等峰值显存优化，将 300 万标签的 XMC 模型训练显存从 39.7 GiB 降至 6.6 GiB，且不损失分类精度。
+
+**[How to Set AdamW's Weight Decay as You Scale Model and Dataset Size](how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size.md)**
+
+:   将 AdamW 的权重更新解释为指数移动平均（EMA），揭示了 EMA 时间尺度 $\tau = 1/(\eta\lambda)$ 是核心超参数，其以 epoch 为单位的最优值在模型和数据集规模变化时保持稳定，从而给出了 weight decay 随规模缩放的明确规则。
+
+**[New Interaction Paradigm for Complex EDA Software Leveraging GPT](new_interaction_paradigm_for_complex_eda_software_leveraging_gpt.md)**
+
+:   提出 SmartonAI 系统，将大语言模型（LLM）和检索增强生成（RAG）集成到 EDA 工具 KiCad 中，通过自然语言交互实现任务分解、文档检索和智能插件推荐与执行，大幅降低复杂工程软件的学习门槛。
+
+**[Position: The Right to AI](the_right_to_ai.md)**
+
+:   本文是一篇 position paper，提出"AI 权利"（Right to AI）的概念，主张受 AI 系统影响的个人和社区应当有权参与 AI 的开发和治理，并借鉴城市规划中"城市权利"理论，构建了一个四层公民参与模型。
 
 **[Adaptive Elicitation of Latent Information Using Natural Language](adaptive_elicitation_of_latent_information_using_natural_language.md)**
 
@@ -69,21 +85,13 @@ item_total: 17
 
 :   提出了一套判断 AI 基准何时应被废弃的 **7 项标准** 和一个包含评估-报告-通知三阶段的 **废弃框架**，并以 EU AI Office 为例给出了制度化落地方案。
 
-**[ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces](elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s.md)**
-
-:   提出 ELMO 框架，通过纯 BFloat16/Float8 低精度训练结合梯度融合、分块策略等峰值显存优化，将 300 万标签的 XMC 模型训练显存从 39.7 GiB 降至 6.6 GiB，且不损失分类精度。
-
-**[How to Set AdamW's Weight Decay as You Scale Model and Dataset Size](how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size.md)**
-
-:   将 AdamW 的权重更新解释为指数移动平均（EMA），揭示了 EMA 时间尺度 $\tau = 1/(\eta\lambda)$ 是核心超参数，其以 epoch 为单位的最优值在模型和数据集规模变化时保持稳定，从而给出了 weight decay 随规模缩放的明确规则。
-
 **[LCRON: Learning Cascade Ranking as One Network](learning_cascade_ranking_as_one_network.md)**
 
 :   提出LCRON，将多阶段级联排序系统作为统一网络进行端到端训练：通过可微排序技术构建的端到端代理损失$L_{e2e}$直接优化ground truth items通过整个级联的存活概率下界，辅以从下界紧致度推导出的各阶段辅助损失$L_{single}$驱动阶段间协同，在公开基准和工业广告系统的线上A/B测试中均取得显著提升（广告收入+4.10%，用户转化+1.60%）。
 
-**[New Interaction Paradigm for Complex EDA Software Leveraging GPT](new_interaction_paradigm_for_complex_eda_software_leveraging_gpt.md)**
+**[MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition](toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent.md)**
 
-:   提出 SmartonAI 系统，将大语言模型（LLM）和检索增强生成（RAG）集成到 EDA 工具 KiCad 中，通过自然语言交互实现任务分解、文档检索和智能插件推荐与执行，大幅降低复杂工程软件的学习门槛。
+:   提出 MATCHA 多 Agent 框架，将游戏对话推荐分解为六个专用 Agent（意图解析、工具增强候选生成、多 LLM 排序、反思重排、风险控制、可解释生成），在 Roblox 真实用户数据上 Hit@5 提升 20%、流行度偏差降 24%、对抗防御率 97.9%。
 
 **[Not All Explanations for Deep Learning Phenomena Are Equally Valuable](not_all_explanations_for_deep_learning_phenomena_are_equally_valuable.md)**
 
@@ -116,11 +124,3 @@ item_total: 17
 **[SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning](simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod.md)**
 
 :   SIMPLEMIX 发现 on-policy 数据擅长推理任务而 off-policy 数据擅长开放式任务，通过简单地混合两类数据源即可在 Alpaca Eval 2.0 上平均提升 6.03%，超越 HyPO 等复杂方法 3.05%。
-
-**[Position: The Right to AI](the_right_to_ai.md)**
-
-:   本文是一篇 position paper，提出"AI 权利"（Right to AI）的概念，主张受 AI 系统影响的个人和社区应当有权参与 AI 的开发和治理，并借鉴城市规划中"城市权利"理论，构建了一个四层公民参与模型。
-
-**[MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition](toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent.md)**
-
-:   提出 MATCHA 多 Agent 框架，将游戏对话推荐分解为六个专用 Agent（意图解析、工具增强候选生成、多 LLM 排序、反思重排、风险控制、可解释生成），在 Roblox 真实用户数据上 Hit@5 提升 20%、流行度偏差降 24%、对抗防御率 97.9%。

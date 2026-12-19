@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICML2025 强化学习论文汇总 · 70篇论文解读
+  ICML2025 强化学习论文汇总 · 71篇论文解读
 description: >-
-  70篇ICML2025的强化学习方向论文解读，涵盖强化学习、Agent、对抗鲁棒、推理、少样本学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  71篇ICML2025的强化学习方向论文解读，涵盖强化学习、Agent、对抗鲁棒、推理、少样本学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICML2025"
   - "强化学习"
@@ -13,6 +13,36 @@ tags:
   - "推理"
   - "少样本学习"
 item_list:
+  - u: "controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/"
+    t: "Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration"
+  - u: "network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/"
+    t: "Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning"
+  - u: "log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/"
+    t: "Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning"
+  - u: "continual_reinforcement_learning_by_planning_with_online_world_models/"
+    t: "Continual Reinforcement Learning by Planning with Online World Models"
+  - u: "robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/"
+    t: "Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs"
+  - u: "optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/"
+    t: "Optimizing Language Models for Inference Time Objectives using Reinforcement Learning"
+  - u: "preference_optimization_for_combinatorial_optimization_problems/"
+    t: "Preference Optimization for Combinatorial Optimization Problems"
+  - u: "wasserstein_policy_optimization/"
+    t: "Wasserstein Policy Optimization"
+  - u: "optimal_and_practical_batched_linear_bandit_algorithm/"
+    t: "Optimal and Practical Batched Linear Bandit Algorithm"
+  - u: "benchmarking_quantum_reinforcement_learning/"
+    t: "Benchmarking Quantum Reinforcement Learning"
+  - u: "enhancing_decision-making_of_large_language_models_via_actor-critic/"
+    t: "Enhancing Decision-Making of Large Language Models via Actor-Critic"
+  - u: "learning_progress_driven_multi-agent_curriculum/"
+    t: "Learning Progress Driven Multi-Agent Curriculum"
+  - u: "stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/"
+    t: "Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning"
+  - u: "test-time_adaptation_with_binary_feedback/"
+    t: "Test-Time Adaptation with Binary Feedback"
+  - u: "vineppo_refining_credit_assignment_in_rl_training_of_llms/"
+    t: "VinePPO: Refining Credit Assignment in RL Training of LLMs"
   - u: "a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/"
     t: "A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization"
   - u: "action-dependent_optimality-preserving_reward_shaping/"
@@ -25,18 +55,12 @@ item_list:
     t: "Automatic Reward Shaping from Confounded Offline Data"
   - u: "beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje/"
     t: "BEAVER: Building Environments with Assessable Variation for Evaluating Multi-Objective Reinforcement Learning"
-  - u: "benchmarking_quantum_reinforcement_learning/"
-    t: "Benchmarking Quantum Reinforcement Learning"
   - u: "beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/"
     t: "Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC"
   - u: "brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/"
     t: "BRITE: Bootstrapping Reinforced Thinking Process to Enhance Language Model Reasoning"
   - u: "conceptual_belief-informed_reinforcement_learning/"
     t: "Conceptual Belief-Informed Reinforcement Learning"
-  - u: "continual_reinforcement_learning_by_planning_with_online_world_models/"
-    t: "Continual Reinforcement Learning by Planning with Online World Models"
-  - u: "controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/"
-    t: "Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration"
   - u: "counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making/"
     t: "Counterfactual Effect Decomposition in Multi-Agent Sequential Decision Making"
   - u: "craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/"
@@ -45,45 +69,81 @@ item_list:
     t: "Decoding Rewards in Competitive Games: Inverse Game Theory with Entropy Regularization"
   - u: "demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/"
     t: "Demystifying the Paradox of Importance Sampling with an Estimated History-Dependent Behavior Policy in Off-Policy Evaluation"
-  - u: "divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/"
-    t: "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning"
   - u: "diving_into_self-evolving_training_for_multimodal_reasoning/"
     t: "Diving into Self-Evolving Training for Multimodal Reasoning"
   - u: "embedding_safety_into_rl_a_new_take_on_trust_region_methods/"
     t: "Embedding Safety into RL: A New Take on Trust Region Methods"
-  - u: "enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/"
-    t: "Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration"
-  - u: "enhancing_decision-making_of_large_language_models_via_actor-critic/"
-    t: "Enhancing Decision-Making of Large Language Models via Actor-Critic"
-  - u: "ergodic_generative_flows/"
-    t: "Ergodic Generative Flows"
-  - u: "exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/"
-    t: "Exploring Large Action Sets with Hyperspherical Embeddings using von Mises-Fisher Sampling"
-  - u: "extreme_value_policy_optimization_for_safe_reinforcement_learning/"
-    t: "Extreme Value Policy Optimization for Safe Reinforcement Learning"
-  - u: "fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/"
-    t: "Fast and Robust: Task Sampling with Posterior and Diversity Synergies for Adaptive Decision-Makers in Randomized Environments"
-  - u: "graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/"
-    t: "Graph-Supported Dynamic Algorithm Configuration for Multi-Objective Combinatorial Optimization"
-  - u: "heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/"
-    t: "Heterogeneous Data Game: Characterizing the Model Competition Across Multiple Data Sources"
-  - u: "hierarchical_reinforcement_learning_with_targeted_causal_interventions/"
-    t: "Hierarchical Reinforcement Learning with Targeted Causal Interventions"
-  - u: "kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/"
-    t: "KEA: Keeping Exploration Alive by Proactively Coordinating Exploration Strategies"
-  - u: "learning_mean_field_control_on_sparse_graphs/"
-    t: "Learning Mean Field Control on Sparse Graphs"
-item_total: 70
+item_total: 71
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🎮 强化学习
 
-**🧪 ICML2025** · **70** 篇论文解读
+**🧪 ICML2025** · **71** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md) · [🔬 ICLR2026 (400)](../../ICLR2026/reinforcement_learning/index.md) · [💬 ACL2026 (46)](../../ACL2026/reinforcement_learning/index.md) · [🧪 ICML2026 (110)](../../ICML2026/reinforcement_learning/index.md) · [🤖 AAAI2026 (58)](../../AAAI2026/reinforcement_learning/index.md) · [🧠 NeurIPS2025 (143)](../../NeurIPS2025/reinforcement_learning/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (47)](../../ICLR2027/reinforcement_learning/index.md) · [🤖 AAAI2027 (10)](../../AAAI2027/reinforcement_learning/index.md) · [🧠 NeurIPS2026 (35)](../../NeurIPS2026/reinforcement_learning/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/reinforcement_learning/index.md) · [🎞️ ECCV2026 (1)](../../ECCV2026/reinforcement_learning/index.md) · [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md)
 
 🔥 **高频主题：** 强化学习 ×22 · Agent ×7 · 对抗鲁棒 ×6 · 推理 ×4 · 少样本学习 ×2
+
+**[Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration](controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_.md)**
+
+:   提出 MICE（Memory-driven Intrinsic Cost Estimation）——通过闪光灯记忆机制存储历史高代价状态，构建内在代价信号来纠正代价值函数的低估偏差，在约束 RL 的训练过程中显著减少约束违反次数。
+
+**[Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning](network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning.md)**
+
+:   本文发现简单的一次性随机剪枝就能解锁深度 RL 的扩展潜力——稀疏网络比配备 SOTA 架构的稠密网络实现更高的参数效率、更强的可塑性保持和更少的梯度干扰。
+
+**[Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning](log-sum-exponential_estimator_for_off-policy_evaluation_and_learning.md)**
+
+:   提出基于 log-sum-exponential (LSE) 算子的新型非线性估计器，用于离线策略评估与学习，在重尾奖励和噪声倾向分数场景下显著降低方差并提供理论保证。
+
+**[Continual Reinforcement Learning by Planning with Online World Models](continual_reinforcement_learning_by_planning_with_online_world_models.md)**
+
+:   提出 FTL Online Agent (OA)，通过在线学习的 Follow-The-Leader 浅层世界模型 + 模型预测控制（MPC）规划来实现持续强化学习，该世界模型从构造上免疫灾难性遗忘，且具有理论遗憾界保证 $\mathcal{O}(\sqrt{K^2 D \log(T)})$，在专门设计的 Continual Bench 上全面超越基于深度世界模型的方法。
+
+**[Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs](robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs.md)**
+
+:   本文将 Transformer 输出的池化操作形式化为向量量化问题，证明 AvgPool 和 MaxPool 在信噪比 (SNR) 变化时存在性能崩溃风险，并提出基于交叉注意力的自适应池化方法 (AdaPool)，在理论上可在任意 SNR 下逼近信号最优量化器，在 RL、关系推理和视觉任务中均表现出优越的鲁棒性。
+
+**[Optimizing Language Models for Inference Time Objectives using Reinforcement Learning](optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea.md)**
+
+:   提出在 RL 训练阶段显式优化推理时 k-sample 目标（pass@k / majority voting），通过 leave-one-out 控制变量构造无偏低方差梯度估计，在 MATH 和 CodeContests 上显著提升推理时性能。
+
+**[Preference Optimization for Combinatorial Optimization Problems](preference_optimization_for_combinatorial_optimization_problems.md)**
+
+:   将RLHF中的偏好优化思想引入组合优化（COP），把定量奖励信号转化为定性偏好信号，结合熵正则化目标和局部搜索微调，在TSP/CVRP/FFSP等标准基准上实现了1.5x-2.5x的收敛加速和更优解质量。
+
+**[Wasserstein Policy Optimization](wasserstein_policy_optimization.md)**
+
+:   提出 Wasserstein Policy Optimization (WPO)，将最优传输理论中的 Wasserstein 梯度流投影到参数空间，得到一种兼具确定性策略梯度（DPG）利用动作值梯度和经典随机策略梯度（SPG）支持任意分布的闭式更新规则，无需重参数化技巧。
+
+**[Optimal and Practical Batched Linear Bandit Algorithm](optimal_and_practical_batched_linear_bandit_algorithm.md)**
+
+:   BLAE 通过将**臂消除策略**与**正则化 G-最优设计**深度融合，首次在批量线性 Bandit 问题中**同时**实现了 large-$K$ 和 small-$K$ 两种体制下的极小极大最优遗憾（仅差 $\log T$ 因子），同时保持 $\mathcal{O}(\log\log T)$ 的最低批次复杂度和卓越的实际性能。
+
+**[Benchmarking Quantum Reinforcement Learning](benchmarking_quantum_reinforcement_learning.md)**
+
+:   提出量子强化学习（QRL）的严格基准测试方法论——基于样本复杂度的统计估计器和统计显著性定义的"超越"概念，在新设计的 6G 波束管理环境上进行迄今最大规模（100 seeds）的 QRL vs 经典 RL 比较，发现先前关于 QRL 优越性的声称需要更审慎看待。
+
+**[Enhancing Decision-Making of Large Language Models via Actor-Critic](enhancing_decision-making_of_large_language_models_via_actor-critic.md)**
+
+:   提出 LAC（LLM-based Actor-Critic）框架，通过 token logits 的正/负结果概率比构建 Q 函数（Critic），并用 KL 约束闭式解实现无梯度策略优化（Actor），在 ALFWorld、BabyAI-Text、WebShop 三个基准上用 7B/8B 模型超越 GPT-4 + ReAct。
+
+**[Learning Progress Driven Multi-Agent Curriculum](learning_progress_driven_multi-agent_curriculum.md)**
+
+:   提出 SPMARL，以基于 TD 误差的学习进度（而非回报）驱动智能体数量的自适应课程分布，解决多智能体稀疏奖励任务中回报估计高方差与信用分配困难两大问题。
+
+**[Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning](stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin.md)**
+
+:   本文揭示 Dyna 风格模型强化学习算法（MBPO、ALM）在 OpenAI Gym 表现优异但在 DeepMind Control Suite (DMC) 中**严重失效**的现象，系统分析模型误差、过估计偏差和可塑性损失等原因，发现即使使用完美模型 MBPO 也无法一致超越 SAC，表明"没有免费午餐"。
+
+**[Test-Time Adaptation with Binary Feedback](test-time_adaptation_with_binary_feedback.md)**
+
+:   本文提出 BiTTA，一个利用二元反馈（正确/错误）的测试时自适应框架，通过强化学习驱动的双路径优化策略，在严重域偏移下以最小标注成本实现 13.3% 的准确率提升。
+
+**[VinePPO: Refining Credit Assignment in RL Training of LLMs](vineppo_refining_credit_assignment_in_rl_training_of_llms.md)**
+
+:   VinePPO 利用语言环境可从任意中间状态重置的特性，用蒙特卡洛 (MC) rollout 替换 PPO 中的 value network 进行无偏值估计，在数学推理任务上以更少的墙钟时间（最高 3 倍加速）超越 PPO/GRPO/RLOO 的峰值性能，并展现出更强的泛化斜率。
 
 **[A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization](a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep.md)**
 
@@ -109,10 +169,6 @@ item_total: 70
 
 :   提出 BEAVER 基准——首个面向建筑能源管理的多目标上下文强化学习评估框架，通过参数化热动力学和气候区域构建可控环境变化，系统评估现有 MORL 算法的跨环境泛化能力。
 
-**[Benchmarking Quantum Reinforcement Learning](benchmarking_quantum_reinforcement_learning.md)**
-
-:   提出量子强化学习（QRL）的严格基准测试方法论——基于样本复杂度的统计估计器和统计显著性定义的"超越"概念，在新设计的 6G 波束管理环境上进行迄今最大规模（100 seeds）的 QRL vs 经典 RL 比较，发现先前关于 QRL 优越性的声称需要更审慎看待。
-
 **[Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC](beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc.md)**
 
 :   提出 BTR（Beyond The Rainbow）——整合 6 项 RL 改进到 Rainbow DQN 中，在单台桌面 PC 上 12 小时内训练 Atari-60 达到 IQM 7.4（Rainbow 为 1.9），并首次成功训练智能体玩马里奥银河、马里奥赛车和真人快打等 3D 游戏。
@@ -124,14 +180,6 @@ item_total: 70
 **[Conceptual Belief-Informed Reinforcement Learning](conceptual_belief-informed_reinforcement_learning.md)**
 
 :   提出 HI-RL（Human Intelligence-RL）——将认知科学中的概念抽象和概率先验信念机制引入 RL，从经验中提取高层概念并构建概念关联的自适应先验来指导值函数/策略更新，作为算法无关插件一致提升 DQN/PPO/SAC/TD3 的样本效率。
-
-**[Continual Reinforcement Learning by Planning with Online World Models](continual_reinforcement_learning_by_planning_with_online_world_models.md)**
-
-:   提出 FTL Online Agent (OA)，通过在线学习的 Follow-The-Leader 浅层世界模型 + 模型预测控制（MPC）规划来实现持续强化学习，该世界模型从构造上免疫灾难性遗忘，且具有理论遗憾界保证 $\mathcal{O}(\sqrt{K^2 D \log(T)})$，在专门设计的 Continual Bench 上全面超越基于深度世界模型的方法。
-
-**[Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration](controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_.md)**
-
-:   提出 MICE（Memory-driven Intrinsic Cost Estimation）——通过闪光灯记忆机制存储历史高代价状态，构建内在代价信号来纠正代价值函数的低估偏差，在约束 RL 的训练过程中显著减少约束违反次数。
 
 **[Counterfactual Effect Decomposition in Multi-Agent Sequential Decision Making](counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making.md)**
 
@@ -149,10 +197,6 @@ item_total: 70
 
 :   本文从理论上揭示了"在 OPE 中使用估计的历史依赖行为策略比使用真实行为策略反而更好"这一悖论的根本原因——估计行为策略隐式地将 IS 估计器投影到更约束的空间，降低渐近方差但增加有限样本偏差。
 
-**[Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning](divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin.md)**
-
-:   GLIDER 引入参数高效的层次化结构——高层策略学习抽象的分步计划并指导低层控制器执行，通过离线层次化 RL 将复杂长时域决策分解为连贯的 CoT 推理子任务，在 ScienceWorld 和 ALFWorld 上取得一致的性能提升和更强的泛化能力。
-
 **[Diving into Self-Evolving Training for Multimodal Reasoning](diving_into_self-evolving_training_for_multimodal_reasoning.md)**
 
 :   通过强化学习视角重新审视多模态推理中的自演化训练（Self-Evolving Training），系统性地分析训练方法、奖励模型和提示变体三大关键因素，并提出基于 Reward-Pass@K 的自适应温度调节机制来缓解训练饱和问题，最终形成 M-STaR 框架，在多个基准上取得一致提升。
@@ -164,10 +208,6 @@ item_total: 70
 **[Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration](enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an.md)**
 
 :   提出 SMPE² 算法，通过变分推断学习有意义的状态信念表示并结合对抗式内在探索，在部分可观测的合作多智能体环境中显著提升协调能力，在 MPE、LBF、RWARE 三个基准上超越 SOTA。
-
-**[Enhancing Decision-Making of Large Language Models via Actor-Critic](enhancing_decision-making_of_large_language_models_via_actor-critic.md)**
-
-:   提出 LAC（LLM-based Actor-Critic）框架，通过 token logits 的正/负结果概率比构建 Q 函数（Critic），并用 KL 约束闭式解实现无梯度策略优化（Actor），在 ALFWorld、BabyAI-Text、WebShop 三个基准上用 7B/8B 模型超越 GPT-4 + ReAct。
 
 **[Ergodic Generative Flows](ergodic_generative_flows.md)**
 
@@ -205,10 +245,6 @@ item_total: 70
 
 :   提出 Local Weak Mean Field Control (LWMFC) 框架，利用局部弱收敛理论将平均场控制扩展到幂律系数 γ>2 的极稀疏图上，配合两系统近似与可扩展 RL 算法，在合成和真实网络上大幅超越基于 Lp graphon 和 graphex 的方法。
 
-**[Learning Progress Driven Multi-Agent Curriculum](learning_progress_driven_multi-agent_curriculum.md)**
-
-:   提出 SPMARL，以基于 TD 误差的学习进度（而非回报）驱动智能体数量的自适应课程分布，解决多智能体稀疏奖励任务中回报估计高方差与信用分配困难两大问题。
-
 **[Learning to Incentivize in Repeated Principal-Agent Problems with Adversarial Agent Arrivals](learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag.md)**
 
 :   首次研究 agent 以对抗顺序到达的重复 principal-agent 问题，在 greedy 和 smooth 两种响应模型下分别给出了紧的 regret 上下界，核心思路是将激励设计问题规约为对抗线性 bandit。
@@ -221,6 +257,10 @@ item_total: 70
 
 :   本文提出 Utility Learning (UL) 问题，通过从演示中推断智能体的效用函数来捕捉其风险态度，设计了两个可证明高效的算法并分析了样本复杂度和可辨识性。
 
+**[LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL](the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning.md)**
+
+:   提出 Learn to Stop（LEAST），一种轻量级自适应 episode 提前终止机制：维护最近 K 个 episode 的 Q 值和梯度幅值缓冲区，用步级中位数构造质量阈值 $\epsilon_i$ 和学习潜力权重 $\omega_i$，当当前 Q 值低于 $\omega_i \times \epsilon_i$ 时终止并重置；在 MuJoCo 四任务上为 TD3/SAC/REDQ 均带来显著提升（归一化分数从 0.65 提升到 0.70+），DMC 视觉 RL 的 Finger Turn Hard 任务收敛速度加快约 30%。
+
 **[Leveraging Skills from Unlabeled Prior Data for Efficient Online Exploration](leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration.md)**
 
 :   提出 SUPE 方法，将无标签离线轨迹数据"用两次"——既用于 VAE 技能预训练，又通过 UCB 伪标签转化为高层 off-policy 数据加速在线探索，在 42 个稀疏奖励任务上全面超越已有方法。
@@ -228,10 +268,6 @@ item_total: 70
 **[LineFlow: A Framework to Learn Active Control of Production Lines](lineflow_a_framework_to_learn_active_control_of_production_lines.md)**
 
 :   提出 LineFlow，一个可扩展的开源 Python 框架，用于模拟任意复杂度的生产线并训练 RL 智能体进行主动产线控制（自适应路由、工人重分配、调度等），同时给出了若干子问题的数学最优解作为基准。
-
-**[Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning](log-sum-exponential_estimator_for_off-policy_evaluation_and_learning.md)**
-
-:   提出基于 log-sum-exponential (LSE) 算子的新型非线性估计器，用于离线策略评估与学习，在重尾奖励和噪声倾向分数场景下显著降低方差并提供理论保证。
 
 **[Mastering Massive Multi-Task Reinforcement Learning via Mixture-of-Expert Decision Transformer](mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi.md)**
 
@@ -245,10 +281,6 @@ item_total: 70
 
 :   通过 NTK 矩阵建立可塑性丧失 (plasticity loss) 与 churn（批外数据输出漂移）之间的因果联系，提出 C-CHAIN 方法在持续 RL 训练中持续抑制 churn，从而缓解可塑性丧失，在 24 个持续 RL 环境上超越已有基线。
 
-**[Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning](network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning.md)**
-
-:   本文发现简单的一次性随机剪枝就能解锁深度 RL 的扩展潜力——稀疏网络比配备 SOTA 架构的稠密网络实现更高的参数效率、更强的可塑性保持和更少的梯度干扰。
-
 **[Non-stationary Online Learning for Curved Losses: Improved Dynamic Regret via Mixability](non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix.md)**
 
 :   利用 mixability（可混合性）概念替代传统 KKT 分析，提出基于指数权重+fixed-share更新的连续空间在线学习框架，将弯曲损失函数（squared/logistic loss）的动态遗憾中对维度 $d$ 的依赖从 $O(d^{10/3})$ 大幅改进至 $O(d)$。
@@ -256,18 +288,6 @@ item_total: 70
 **[On the Dynamic Regret of Following the Regularized Leader: Optimism with History Pruning](on_the_dynamic_regret_of_following_the_regularized_leader_optimism_with_history_.md)**
 
 :   本文提出 OptFPRL 算法，通过在 Follow the Regularized Leader (FTRL) 框架中引入**历史梯度裁剪 (History Pruning)** 机制，首次为 FTRL 在紧凑集上建立了数据依赖的动态遗憾保证，动态遗憾完全由预测误差调控，在预测完美时可达零遗憾。
-
-**[Online Pre-Training for Offline-to-Online Reinforcement Learning](online_pre-training_for_offline-to-online_reinforcement_learning.md)**
-
-:   提出 OPT 方法，在离线预训练和在线微调之间引入"在线预训练"阶段，通过新增一个独立值函数并用元适应目标训练，解决离线预训练智能体因值估计不准而导致在线微调性能下降的问题，在 D4RL 基准上平均提升约 30%。
-
-**[Optimal and Practical Batched Linear Bandit Algorithm](optimal_and_practical_batched_linear_bandit_algorithm.md)**
-
-:   BLAE 通过将**臂消除策略**与**正则化 G-最优设计**深度融合，首次在批量线性 Bandit 问题中**同时**实现了 large-$K$ 和 small-$K$ 两种体制下的极小极大最优遗憾（仅差 $\log T$ 因子），同时保持 $\mathcal{O}(\log\log T)$ 的最低批次复杂度和卓越的实际性能。
-
-**[Optimizing Language Models for Inference Time Objectives using Reinforcement Learning](optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea.md)**
-
-:   提出在 RL 训练阶段显式优化推理时 k-sample 目标（pass@k / majority voting），通过 leave-one-out 控制变量构造无偏低方差梯度估计，在 MATH 和 CodeContests 上显著提升推理时性能。
 
 **[Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer RL](pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_.md)**
 
@@ -281,10 +301,6 @@ item_total: 70
 
 :   这篇 position paper 指出持续强化学习研究中的关键方法论缺陷——lifetime tuning（在整个生命周期上调参）会掩盖算法的真实持续学习能力，并提出 k%-percent tuning 作为更合理的评估替代方案。
 
-**[Preference Optimization for Combinatorial Optimization Problems](preference_optimization_for_combinatorial_optimization_problems.md)**
-
-:   将RLHF中的偏好优化思想引入组合优化（COP），把定量奖励信号转化为定性偏好信号，结合熵正则化目标和局部搜索微调，在TSP/CVRP/FFSP等标准基准上实现了1.5x-2.5x的收敛加速和更优解质量。
-
 **[Principal-Agent Bandit Games with Self-Interested and Exploratory Learning Agents](principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent.md)**
 
 :   本文研究重复委托-代理赌臂博弈中，代理基于经验均值做决策（而非已知真实均值）且可能随机探索时，如何设计委托人的激励算法使后悔界达到 $\tilde{O}(\sqrt{T})$ 或 $\tilde{O}(T^{2/3})$，显著优于先前 $\tilde{O}(T^{11/12})$ 的结果。
@@ -296,10 +312,6 @@ item_total: 70
 **[Reward-free World Models for Online Imitation Learning](reward-free_world_models_for_online_imitation_learning.md)**
 
 :   提出 IQ-MPC，一种无需显式奖励建模的世界模型在线模仿学习方法，通过逆软Q学习在潜空间中联合学习动态模型与Q函数，利用 MPPI 规划实现对高维观测和复杂动力学任务的稳定专家级模仿。
-
-**[Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs](robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs.md)**
-
-:   本文将 Transformer 输出的池化操作形式化为向量量化问题，证明 AvgPool 和 MaxPool 在信噪比 (SNR) 变化时存在性能崩溃风险，并提出基于交叉注意力的自适应池化方法 (AdaPool)，在理论上可在任意 SNR 下逼近信号最优量化器，在 RL、关系推理和视觉任务中均表现出优越的鲁棒性。
 
 **[Robust Offline Reinforcement Learning with Linearly Structured f-Divergence Regularization](robust_offline_reinforcement_learning_with_linearly_structured_f-divergence_regu.md)**
 
@@ -321,10 +333,6 @@ item_total: 70
 
 :   本文首次为两人零和凸马尔可夫博弈（cMG）中的独立策略梯度方法提供了全局收敛到Nash均衡的理论保证，通过非凸正则化将问题化归为非凸-pPL min-max优化，并设计了嵌套/交替策略梯度算法。
 
-**[Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning](stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin.md)**
-
-:   本文揭示 Dyna 风格模型强化学习算法（MBPO、ALM）在 OpenAI Gym 表现优异但在 DeepMind Control Suite (DMC) 中**严重失效**的现象，系统分析模型误差、过估计偏差和可塑性损失等原因，发现即使使用完美模型 MBPO 也无法一致超越 SAC，表明"没有免费午餐"。
-
 **[Stochastic Encodings for Active Feature Acquisition](stochastic_encodings_for_active_feature_acquisition.md)**
 
 :   本文提出 SEFA (Stochastic Encodings for Feature Acquisition)，一种基于随机潜变量模型的主动特征获取方法，通过在正则化潜空间中跨多种未观测特征实现进行推理来替代 RL 和贪心 CMI 最大化，在合成和真实数据集（含癌症分类）上一致超越所有基线。
@@ -333,17 +341,9 @@ item_total: 70
 
 :   T1 通过合成 CoT 数据初始化 + RL 训练中的过采样和熵奖励策略来鼓励探索，使开源 LLM 展现出推理时缩放（inference scaling）行为，在 MATH500、AIME2024 等挑战性数学推理基准上超越了 QwQ-32B-Preview。
 
-**[Test-Time Adaptation with Binary Feedback](test-time_adaptation_with_binary_feedback.md)**
-
-:   本文提出 BiTTA，一个利用二元反馈（正确/错误）的测试时自适应框架，通过强化学习驱动的双路径优化策略，在严重域偏移下以最小标注成本实现 13.3% 的准确率提升。
-
 **[The Challenge of Teaching Reasoning to LLMs Without RL or Distillation](the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation.md)**
 
 :   仅用 20 个来自推理模型 QwQ-32B-Preview 的长 CoT 样例轻量微调 Qwen2.5-32B 就能超越 72B 的数学指令模型，但用非推理模型或人工生成的 CoT 无法达到同等效果，表明推理 CoT 中存在难以复制的"潜在质量"。
-
-**[LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL](the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning.md)**
-
-:   提出 Learn to Stop（LEAST），一种轻量级自适应 episode 提前终止机制：维护最近 K 个 episode 的 Q 值和梯度幅值缓冲区，用步级中位数构造质量阈值 $\epsilon_i$ 和学习潜力权重 $\omega_i$，当当前 Q 值低于 $\omega_i \times \epsilon_i$ 时终止并重置；在 MuJoCo 四任务上为 TD3/SAC/REDQ 均带来显著提升（归一化分数从 0.65 提升到 0.70+），DMC 视觉 RL 的 Finger Turn Hard 任务收敛速度加快约 30%。
 
 **[The Impact of On-Policy Parallelized Data Collection on Deep Reinforcement Learning Networks](the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn.md)**
 
@@ -353,14 +353,18 @@ item_total: 70
 
 :   在信息不对称（代理拥有隐私类型和动作作为混淆变量）且需要跨分布知识迁移的在线强化学习场景中，提出基于非参数工具变量（NPIV）方法的模型算法 OPME，证明以 $\tilde{O}(1/\epsilon^2)$ 样本复杂度学得 $\epsilon$-最优策略，并匹配对应下界。
 
-**[VinePPO: Refining Credit Assignment in RL Training of LLMs](vineppo_refining_credit_assignment_in_rl_training_of_llms.md)**
-
-:   VinePPO 利用语言环境可从任意中间状态重置的特性，用蒙特卡洛 (MC) rollout 替换 PPO 中的 value network 进行无偏值估计，在数学推理任务上以更少的墙钟时间（最高 3 倍加速）超越 PPO/GRPO/RLOO 的峰值性能，并展现出更强的泛化斜率。
-
-**[Wasserstein Policy Optimization](wasserstein_policy_optimization.md)**
-
-:   提出 Wasserstein Policy Optimization (WPO)，将最优传输理论中的 Wasserstein 梯度流投影到参数空间，得到一种兼具确定性策略梯度（DPG）利用动作值梯度和经典随机策略梯度（SPG）支持任意分布的闭式更新规则，无需重参数化技巧。
-
 **[Zero-Shot Generalization of Vision-Based RL Without Data Augmentation](zero-shot_generalization_of_vision-based_rl_without_data_augmentation.md)**
 
 :   提出 ALDA（Associative Latent DisentAnglement），通过解耦表示学习+联想记忆机制实现视觉RL在未见环境中的零样本泛化，无需数据增强即可媲美使用千万级外部数据的方法。
+
+**[Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning](divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin.md)**
+
+:   GLIDER 引入参数高效的层次化结构——高层策略学习抽象的分步计划并指导低层控制器执行，通过离线层次化 RL 将复杂长时域决策分解为连贯的 CoT 推理子任务，在 ScienceWorld 和 ALFWorld 上取得一致的性能提升和更强的泛化能力。
+
+**[Of Mice and Machines: A Comparison of Learning Between Real World Mice and RL Agents](of_mice_and_machines_a_comparison_of_learning_between_real_world_mice_and_rl_age.md)**
+
+:   系统比较真实小鼠与RL智能体在捕食者-猎物迷宫中的行为差异，发现RL缺乏自我保护本能，提出创伤启发安全缓冲（TISB）和方差惩罚TD学习（VP-TDMPC-2）两种机制，将智能体与小鼠的状态访问重叠率从20.9%提升至86.1%。
+
+**[Online Pre-Training for Offline-to-Online Reinforcement Learning](online_pre-training_for_offline-to-online_reinforcement_learning.md)**
+
+:   提出 OPT 方法，在离线预训练和在线微调之间引入"在线预训练"阶段，通过新增一个独立值函数并用元适应目标训练，解决离线预训练智能体因值估计不准而导致在线微调性能下降的问题，在 D4RL 基准上平均提升约 30%。

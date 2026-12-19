@@ -30,7 +30,7 @@ item_total: 5
 
 **🔬 ICLR2027** · **5** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (3)](../../AAAI2027/aigc_detection/index.md) · [🧠 NeurIPS2026 (16)](../../NeurIPS2026/aigc_detection/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/aigc_detection/index.md) · [🎞️ ECCV2026 (9)](../../ECCV2026/aigc_detection/index.md) · [📷 CVPR2026 (10)](../../CVPR2026/aigc_detection/index.md) · [🔬 ICLR2026 (30)](../../ICLR2026/aigc_detection/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (3)](../../AAAI2027/aigc_detection/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/aigc_detection/index.md) · [🎞️ ECCV2026 (3)](../../ECCV2026/aigc_detection/index.md) · [📷 CVPR2026 (10)](../../CVPR2026/aigc_detection/index.md) · [🔬 ICLR2026 (30)](../../ICLR2026/aigc_detection/index.md) · [💬 ACL2026 (17)](../../ACL2026/aigc_detection/index.md)
 
 **[IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection](ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection.md)**
 

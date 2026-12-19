@@ -11,14 +11,14 @@ tags:
   - "LLM"
   - "多模态"
 item_list:
+  - u: "or-bench_an_over-refusal_benchmark_for_large_language_models/"
+    t: "OR-Bench: An Over-Refusal Benchmark for Large Language Models"
   - u: "defame_dynamic_evidence-based_fact-checking_with_multimodal_experts/"
     t: "DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts"
   - u: "dynamical_phases_of_short-term_memory_mechanisms_in_rnns/"
     t: "Dynamical Phases of Short-Term Memory Mechanisms in RNNs"
   - u: "learning_survival_distributions_with_the_asymmetric_laplace_distribution/"
     t: "Learning Survival Distributions with the Asymmetric Laplace Distribution"
-  - u: "or-bench_an_over-refusal_benchmark_for_large_language_models/"
-    t: "OR-Bench: An Over-Refusal Benchmark for Large Language Models"
   - u: "raising_the_bar_investigating_the_values_of_large_language_models_via_generative/"
     t: "Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing"
   - u: "when_bad_data_leads_to_good_models/"
@@ -35,6 +35,10 @@ item_total: 6
 
 🔥 **高频主题：** LLM ×2
 
+**[OR-Bench: An Over-Refusal Benchmark for Large Language Models](or-bench_an_over-refusal_benchmark_for_large_language_models.md)**
+
+:   提出首个大规模 LLM 过度拒绝（over-refusal）基准 OR-Bench，包含 80K 安全但易被拒绝的 prompt，揭示安全性与过度拒绝之间存在 Spearman 相关系数高达 0.89 的强权衡关系。
+
 **[DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts](defame_dynamic_evidence-based_fact-checking_with_multimodal_experts.md)**
 
 :   提出 DEFAME，一个模块化零样本多模态 LLM 流水线，通过六阶段动态流程（规划→执行→摘要→推理→判决→解释）结合外部多模态工具检索证据，实现端到端的文本-图像联合事实核查，在 AVeriTeC、MOCHEG、VERITE 三个基准上均达到新 SOTA。
@@ -46,10 +50,6 @@ item_total: 6
 **[Learning Survival Distributions with the Asymmetric Laplace Distribution](learning_survival_distributions_with_the_asymmetric_laplace_distribution.md)**
 
 :   提出基于非对称拉普拉斯分布 (ALD) 的参数化生存分析方法，通过神经网络学习 ALD 的三个参数（位置、尺度、不对称性），实现连续、闭式的生存分布估计，在判别性和校准性上全面优于现有参数化与非参数化方法。
-
-**[OR-Bench: An Over-Refusal Benchmark for Large Language Models](or-bench_an_over-refusal_benchmark_for_large_language_models.md)**
-
-:   提出首个大规模 LLM 过度拒绝（over-refusal）基准 OR-Bench，包含 80K 安全但易被拒绝的 prompt，揭示安全性与过度拒绝之间存在 Spearman 相关系数高达 0.89 的强权衡关系。
 
 **[Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing](raising_the_bar_investigating_the_values_of_large_language_models_via_generative.md)**
 

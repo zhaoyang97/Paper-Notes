@@ -1,8 +1,8 @@
 ---
 title: >-
-  ECCV2026 模型压缩论文汇总 · 11篇论文解读
+  ECCV2026 模型压缩论文汇总 · 12篇论文解读
 description: >-
-  11篇ECCV2026的模型压缩方向论文解读，涵盖知识蒸馏、模型压缩、对抗鲁棒、对齐/RLHF等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  12篇ECCV2026的模型压缩方向论文解读，涵盖知识蒸馏、模型压缩、对抗鲁棒、对齐/RLHF、压缩/编码、扩散模型等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ECCV2026"
   - "模型压缩"
@@ -11,6 +11,8 @@ tags:
   - "知识蒸馏"
   - "对抗鲁棒"
   - "对齐/RLHF"
+  - "压缩/编码"
+  - "扩散模型"
 item_list:
   - u: "condensing_large-scale_datasets_directly_with_minimal_information_loss/"
     t: "Condensing Large-Scale Datasets Directly with Minimal Information Loss"
@@ -22,8 +24,6 @@ item_list:
     t: "MambaRaw: Selective State Space Modeling for Efficient 4K Raw Image Reconstruction"
   - u: "mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/"
     t: "MixTTA: Low-Rank Cross-Channel Mixing for Reliable Test-Time Adaptation"
-  - u: "mlvc_multi-platform_learned_video_codec_for_real-world_deployment/"
-    t: "MLVC: 面向真实部署的多平台学习式视频编解码器"
   - u: "on_the_vulnerability_of_parameter-level_defenses_to_model_merging/"
     t: "On the Vulnerability of Parameter-Level Defenses to Model Merging"
   - u: "raysup_ultra-light_universal_feature_upsampling_via_geometry-aware_ray_represent/"
@@ -34,15 +34,19 @@ item_list:
     t: "Structured Hyperedge Adaptation for Parameter-Efficient Fine-Tuning of Vision Transformers"
   - u: "textds_parameter-efficient_representation_alignment_for_scene_text_detection_und/"
     t: "TextDS: Parameter-Efficient Representation Alignment for Scene Text Detection under Distribution Shifts"
-item_total: 11
+  - u: "vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/"
+    t: "Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers"
+  - u: "mlvc_multi-platform_learned_video_codec_for_real-world_deployment/"
+    t: "MLVC: 面向真实部署的多平台学习式视频编解码器"
+item_total: 12
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📦 模型压缩
 
-**🎞️ ECCV2026** · **11** 篇论文解读
+**🎞️ ECCV2026** · **12** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (108)](../../CVPR2026/model_compression/index.md) · [🔬 ICLR2026 (239)](../../ICLR2026/model_compression/index.md) · [💬 ACL2026 (59)](../../ACL2026/model_compression/index.md) · [🧪 ICML2026 (116)](../../ICML2026/model_compression/index.md) · [🤖 AAAI2026 (60)](../../AAAI2026/model_compression/index.md) · [🧠 NeurIPS2025 (143)](../../NeurIPS2025/model_compression/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (23)](../../ICLR2027/model_compression/index.md) · [🤖 AAAI2027 (10)](../../AAAI2027/model_compression/index.md) · [🧠 NeurIPS2026 (44)](../../NeurIPS2026/model_compression/index.md) · [💬 EMNLP2026 (11)](../../EMNLP2026/model_compression/index.md) · [📷 CVPR2026 (112)](../../CVPR2026/model_compression/index.md) · [🔬 ICLR2026 (242)](../../ICLR2026/model_compression/index.md)
 
 **[Condensing Large-Scale Datasets Directly with Minimal Information Loss](condensing_large-scale_datasets_directly_with_minimal_information_loss.md)**
 
@@ -64,10 +68,6 @@ item_total: 11
 
 :   MixTTA 在归一化层的逐通道仿射变换基础上，插入一个低秩残差跨通道混合模块，使测试时自适应（TTA）能够纠正分布偏移引起的通道间相关结构变化，配合解耦投影和谱投影两个正则手段防止对角泄露与秩一坍缩，在标准与 wild TTA 场景下即插即用地提升 Tent / EATA / SAR / DeYO / ReCAP 五大基线的精度和稳定性。
 
-**[MLVC: 面向真实部署的多平台学习式视频编解码器](mlvc_multi-platform_learned_video_codec_for_real-world_deployment.md)**
-
-:   把熵编码所需的 scale 参数从「网络实时算出来」改成「通过 hyperprior 确定性地传出来」，让神经视频编解码器第一次能在 Apple / Intel / Qualcomm 等异构 NPU 上「A 端编码、B 端解码」而不崩溃，同时靠门控记忆、ReGLU、长期参考帧恢复等一系列改进把跨平台约束带来的码率损失补回来，在视频会议基准上相对硬件 HEVC 拿到 >70% 的 BD-rate(MOS) 提升、三平台平均 100 FPS。
-
 **[On the Vulnerability of Parameter-Level Defenses to Model Merging](on_the_vulnerability_of_parameter-level_defenses_to_model_merging.md)**
 
 :   本文揭穿了「用线性变换让模型不可合并」这类参数级防御的根本漏洞——被保护的任务向量比预训练锚点小 2~3 个数量级，于是提出 Anchor-Guided Attack（AGA）：把公开预训练模型当静态锚点，用最小二乘 + 匈牙利算法解析地还原出防御方藏起来的变换矩阵，几乎无损地恢复受保护模型；同时给出抗攻击的 Anchor-Repulsive Fine-tuning（ARF）防御作为补救。
@@ -87,3 +87,11 @@ item_total: 11
 **[TextDS: Parameter-Efficient Representation Alignment for Scene Text Detection under Distribution Shifts](textds_parameter-efficient_representation_alignment_for_scene_text_detection_und.md)**
 
 :   TextDS 采用 SAM2 和 DINOv3 双编码器架构，通过逐步低秩自适应（SWLoRA）和公共子空间融合（CSF）实现无需大规模场景文本预训练的鲁棒场景文本检测，仅用 4.9M 参数即在域偏移和雨/雾/曝光/低分辨率等成像退化条件下达到领先性能。
+
+**[Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers](vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers.md)**
+
+:   针对图生 3D 形状的 Diffusion Transformer（DiT），本文用一个基于 Earth Mover's Distance 的「层活力（vitality）」指标度量每层对几何合成的贡献，据此做结构化剪枝 + 分层混合精度量化 + 只微调最低活力层的定向蒸馏，在 Step1X-3D / Hunyuan3D 等 SOTA 模型上把 backbone 压缩最多 66% 而几乎不掉几何保真度。
+
+**[MLVC: 面向真实部署的多平台学习式视频编解码器](mlvc_multi-platform_learned_video_codec_for_real-world_deployment.md)**
+
+:   把熵编码所需的 scale 参数从「网络实时算出来」改成「通过 hyperprior 确定性地传出来」，让神经视频编解码器第一次能在 Apple / Intel / Qualcomm 等异构 NPU 上「A 端编码、B 端解码」而不崩溃，同时靠门控记忆、ReGLU、长期参考帧恢复等一系列改进把跨平台约束带来的码率损失补回来，在视频会议基准上相对硬件 HEVC 拿到 >70% 的 BD-rate(MOS) 提升、三平台平均 100 FPS。

@@ -13,10 +13,10 @@ tags:
   - "模型压缩"
   - "语音"
 item_list:
-  - u: "bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/"
-    t: "Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction"
   - u: "egoexo-con_exploring_view-invariant_video_temporal_understanding/"
     t: "EgoExo-Con: Exploring View-Invariant Video Temporal Understanding"
+  - u: "bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/"
+    t: "Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction"
   - u: "hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/"
     t: "HieDG: A Hierarchical Discrete Geometry-Guided Framework for Multi-Animal Tracking"
   - u: "mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/"
@@ -25,8 +25,6 @@ item_list:
     t: "MAVFusion: Efficient Infrared and Visible Video Fusion via Motion-Aware Sparse Interaction"
   - u: "onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/"
     t: "OnPoint: Offline-to-Online Multi-Level Distillation for Point-Supervised Online Temporal Action Localization"
-  - u: "pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/"
-    t: "PA-VAD: 基于扩散模型的纯伪异常视频异常检测"
   - u: "sfdatrack_generalized_source-free_domain_adaptive_tracking_under_adverse_weather/"
     t: "SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions"
   - u: "sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/"
@@ -37,6 +35,8 @@ item_list:
     t: "Triangular Consistency as a Universal Constraint for Learning Optical Flow"
   - u: "visual_dubbing_pipeline_with_diffusion_models_for_video_dubbing/"
     t: "HoliDubber: Holistic Video Dubbing for Complex Acoustic Scenes via Text-Guided Audio Synthesis"
+  - u: "pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/"
+    t: "PA-VAD: 基于扩散模型的纯伪异常视频异常检测"
 item_total: 12
 ---
 
@@ -49,13 +49,13 @@ item_total: 12
 
 🔥 **高频主题：** 目标跟踪 ×2
 
-**[Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction](bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract.md)**
-
-:   本文提出 TASKER，一种将关键帧提取形式化为图搜索问题的通用算法——MLLM 同时评估任务相关性（缺什么信息）和场景动态（哪里变化大）来指导搜索方向，配合双路置信度投票决定何时终止，在 EgoSchema 和 NExT-QA 上分别以仅约 15% 的帧数超越此前最佳基线 2.0% 和 1.8%，并配套发布 VG-GUI-Bench 基准以评估模型从视频教程中学习操作步骤并迁移到 GUI agent 任务的能力。
-
 **[EgoExo-Con: Exploring View-Invariant Video Temporal Understanding](egoexo-con_exploring_view-invariant_video_temporal_understanding.md)**
 
 :   本文提出 EgoExo-Con 基准（1,148 对同步 ego-exo 视频 + 2,269 条人工精炼的时序查询），首次系统评估 Video-LLM 在不同视角下时序理解的一致性，发现现有模型跨视角一致性仅勉强达到单视角性能的一半；并提出 View-GRPO 强化学习框架，通过语义对齐与结构一致性双重推理奖励，显著提升跨视角时序理解的鲁棒性和一致性。
+
+**[Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction](bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract.md)**
+
+:   本文提出 TASKER，一种将关键帧提取形式化为图搜索问题的通用算法——MLLM 同时评估任务相关性（缺什么信息）和场景动态（哪里变化大）来指导搜索方向，配合双路置信度投票决定何时终止，在 EgoSchema 和 NExT-QA 上分别以仅约 15% 的帧数超越此前最佳基线 2.0% 和 1.8%，并配套发布 VG-GUI-Bench 基准以评估模型从视频教程中学习操作步骤并迁移到 GUI agent 任务的能力。
 
 **[HieDG: A Hierarchical Discrete Geometry-Guided Framework for Multi-Animal Tracking](hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin.md)**
 
@@ -72,10 +72,6 @@ item_total: 12
 **[OnPoint: Offline-to-Online Multi-Level Distillation for Point-Supervised Online Temporal Action Localization](onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t.md)**
 
 :   OnPoint 提出离线到在线的多级蒸馏框架，用仅需单帧点标注的离线教师模型生成伪段标签、帧级类激活序列（CAS）和窗口级动作预期信号，通过实例级、帧级、窗口级三层蒸馏注入严格在线的学生模型，辅以动作性校准注意力解码和锚点级原始点监督来稳定训练，在五个数据集上一致超越强基线（THUMOS 上平均 mAP 提升 4.8%，最高 +7.0%），首次打通了点监督在线时序动作定位（POTAL）这一新任务。
-
-**[PA-VAD: 基于扩散模型的纯伪异常视频异常检测](pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me.md)**
-
-:   PA-VAD 提出一个无需任何真实异常视频的框架，通过 CLIP 引导的初始帧选择和 VLM 提示词精炼驱动视频扩散模型合成类感知的伪异常片段，并设计领域对齐正则化模块（DARM）抑制伪异常在特征空间中的幅度偏差，在 ShanghaiTech (98.2% AUC)、UCF-Crime (82.5%) 和 XD-Violence (95.1%) 上超越 UVAD SOTA，甚至超过部分使用真实异常视频的 WVAD 方法。
 
 **[SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions](sfdatrack_generalized_source-free_domain_adaptive_tracking_under_adverse_weather.md)**
 
@@ -96,3 +92,7 @@ item_total: 12
 **[HoliDubber: Holistic Video Dubbing for Complex Acoustic Scenes via Text-Guided Audio Synthesis](visual_dubbing_pipeline_with_diffusion_models_for_video_dubbing.md)**
 
 :   HoliDubber 提出首个通过单条文本提示词统一生成语音与背景环境音效的视频配音框架，采用 patch 级前瞻式视听跨注意力融合与自回归扩散 Transformer 架构，在保证高唇形同步性的同时实现复杂声场的端到端合成。
+
+**[PA-VAD: 基于扩散模型的纯伪异常视频异常检测](pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me.md)**
+
+:   PA-VAD 提出一个无需任何真实异常视频的框架，通过 CLIP 引导的初始帧选择和 VLM 提示词精炼驱动视频扩散模型合成类感知的伪异常片段，并设计领域对齐正则化模块（DARM）抑制伪异常在特征空间中的幅度偏差，在 ShanghaiTech (98.2% AUC)、UCF-Crime (82.5%) 和 XD-Violence (95.1%) 上超越 UVAD SOTA，甚至超过部分使用真实异常视频的 WVAD 方法。

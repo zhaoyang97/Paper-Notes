@@ -45,7 +45,7 @@ item_total: 13
 
 **🔬 ICLR2027** · **13** 篇论文解读
 
-📌 **同领域跨会议浏览：** [🤖 AAAI2027 (11)](../../AAAI2027/time_series/index.md) · [🧠 NeurIPS2026 (104)](../../NeurIPS2026/time_series/index.md) · [💬 EMNLP2026 (3)](../../EMNLP2026/time_series/index.md) · [🎞️ ECCV2026 (7)](../../ECCV2026/time_series/index.md) · [📷 CVPR2026 (7)](../../CVPR2026/time_series/index.md) · [🔬 ICLR2026 (121)](../../ICLR2026/time_series/index.md)
+📌 **同领域跨会议浏览：** [🤖 AAAI2027 (14)](../../AAAI2027/time_series/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/time_series/index.md) · [📷 CVPR2026 (11)](../../CVPR2026/time_series/index.md) · [🔬 ICLR2026 (123)](../../ICLR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (46)](../../ICML2026/time_series/index.md)
 
 🔥 **高频主题：** 时序预测 ×9
 

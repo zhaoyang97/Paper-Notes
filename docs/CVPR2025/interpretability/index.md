@@ -1,20 +1,36 @@
 ---
 title: >-
-  CVPR2025 可解释性论文汇总 · 21篇论文解读
+  CVPR2025 可解释性论文汇总 · 22篇论文解读
 description: >-
-  21篇CVPR2025的可解释性方向论文解读，涵盖少样本学习、域适应、持续学习、布局/合成、水印/隐写、自监督学习等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  22篇CVPR2025的可解释性方向论文解读，涵盖域适应、少样本学习、3D 高斯渲染、持续学习、布局/合成、水印/隐写等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "CVPR2025"
   - "可解释性"
   - "论文解读"
   - "论文笔记"
-  - "少样本学习"
   - "域适应"
+  - "少样本学习"
+  - "3D 高斯渲染"
   - "持续学习"
   - "布局/合成"
   - "水印/隐写"
-  - "自监督学习"
 item_list:
+  - u: "scaling_vision_pre-training_to_4k_resolution/"
+    t: "Scaling Vision Pre-Training to 4K Resolution"
+  - u: "tide_domain_generalization/"
+    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
+  - u: "tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/"
+    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
+  - u: "feat2gs_probing_visual_foundation_models_with_gaussian_splatting/"
+    t: "Feat2GS: Probing Visual Foundation Models with Gaussian Splatting"
+  - u: "towards_human-understandable_multi-dimensional_concept_discovery/"
+    t: "Towards Human-Understandable Multi-Dimensional Concept Discovery"
+  - u: "open_ad-hoc_categorization_with_contextualized_feature_learning/"
+    t: "Open Ad-Hoc Categorization with Contextualized Feature Learning"
+  - u: "prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/"
+    t: "Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis"
+  - u: "language_guided_concept_bottleneck_models_for_interpretable_continual_learning/"
+    t: "Language Guided Concept Bottleneck Models for Interpretable Continual Learning"
   - u: "albm_attribute_concept_space/"
     t: "Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability"
   - u: "attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/"
@@ -29,45 +45,63 @@ item_list:
     t: "KVQ: Boosting Video Quality Assessment via Saliency-Guided Local Perception"
   - u: "l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/"
     t: "L-SWAG: Layer-Sample Wise Activation with Gradients Information for Zero-Shot NAS on Vision Transformers"
-  - u: "language_guided_concept_bottleneck_models_for_interpretable_continual_learning/"
-    t: "Language Guided Concept Bottleneck Models for Interpretable Continual Learning"
+  - u: "lswag_zero_shot_nas/"
+    t: "L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers"
   - u: "learning_on_model_weights_using_tree_experts/"
     t: "Learning on Model Weights using Tree Experts"
   - u: "learning_visual_composition_through_improved_semantic_guidance/"
     t: "Learning Visual Composition through Improved Semantic Guidance"
-  - u: "lswag_zero_shot_nas/"
-    t: "L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers"
   - u: "on_the_possible_detectability_of_image-in-image_steganography/"
     t: "On the Possible Detectability of Image-in-Image Steganography"
-  - u: "open_ad-hoc_categorization_with_contextualized_feature_learning/"
-    t: "Open Ad-Hoc Categorization with Contextualized Feature Learning"
   - u: "probing_the_mid-level_vision_capabilities_of_self-supervised_learning/"
     t: "Probing the Mid-Level Vision Capabilities of Self-Supervised Learning"
-  - u: "prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/"
-    t: "Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis"
   - u: "sample-_and_parameter-efficient_auto-regressive_image_models/"
     t: "Sample- and Parameter-Efficient Auto-Regressive Image Models"
-  - u: "scaling_vision_pre-training_to_4k_resolution/"
-    t: "Scaling Vision Pre-Training to 4K Resolution"
-  - u: "tide_domain_generalization/"
-    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
-  - u: "tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/"
-    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
-  - u: "towards_human-understandable_multi-dimensional_concept_discovery/"
-    t: "Towards Human-Understandable Multi-Dimensional Concept Discovery"
   - u: "why_does_it_look_there_structured_explanations_for_image_classification/"
     t: "Why Does It Look There? Structured Explanations for Image Classification"
-item_total: 21
+item_total: 22
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🔬 可解释性
 
-**📷 CVPR2025** · **21** 篇论文解读
+**📷 CVPR2025** · **22** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md) · [🔬 ICLR2026 (195)](../../ICLR2026/interpretability/index.md) · [💬 ACL2026 (63)](../../ACL2026/interpretability/index.md) · [🧪 ICML2026 (91)](../../ICML2026/interpretability/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/interpretability/index.md) · [🧠 NeurIPS2025 (80)](../../NeurIPS2025/interpretability/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (30)](../../ICLR2027/interpretability/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/interpretability/index.md) · [🧠 NeurIPS2026 (26)](../../NeurIPS2026/interpretability/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/interpretability/index.md) · [🎞️ ECCV2026 (2)](../../ECCV2026/interpretability/index.md) · [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md)
 
-🔥 **高频主题：** 少样本学习 ×2 · 域适应 ×2
+🔥 **高频主题：** 域适应 ×2 · 少样本学习 ×2
+
+**[Scaling Vision Pre-Training to 4K Resolution](scaling_vision_pre-training_to_4k_resolution.md)**
+
+:   本文提出PS3（Pre-training with Scale-Selective Scaling），通过局部区域与局部caption的对比学习代替全图对比，以近常数的计算开销将CLIP式视觉预训练扩展到4K分辨率，并结合top-down/bottom-up patch选择机制构建VILA-HD多模态大模型，在高分辨率感知任务上大幅超越GPT-4o和Qwen2.5-VL。
+
+**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_domain_generalization.md)**
+
+:   本文提出TIDE方法，通过利用扩散模型和LLM自动生成概念级显著图标注，训练可局部解释的域泛化模型，并在测试时利用概念签名进行预测矫正，在四个标准DG基准上平均超越SOTA 12%。
+
+**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_training_locally_interpretable_domain_generalization_models_enables_test-ti.md)**
+
+:   本文提出TIDE，一种针对单源域泛化的新型训练方案，利用扩散模型和LLM自动生成类别级概念标注（如"鸟类=尖嘴+翅膀+爪子"），通过概念显著性对齐损失训练模型关注域不变的局部概念而非全局背景特征，使模型在测试时能通过概念显著图自动矫正域偏移导致的错误预测。
+
+**[Feat2GS: Probing Visual Foundation Models with Gaussian Splatting](feat2gs_probing_visual_foundation_models_with_gaussian_splatting.md)**
+
+:   本文提出 Feat2GS，一个统一框架，通过将视觉基础模型（VFM）的 2D 特征经轻量级 MLP 读出为 3D 高斯属性，在新视角合成任务上分别探测 VFM 的几何感知和纹理感知能力，无需 3D 真值数据即可在大规模多样数据集上全面评测 10+ 种 VFM 的 3D 意识。
+
+**[Towards Human-Understandable Multi-Dimensional Concept Discovery](towards_human-understandable_multi-dimensional_concept_discovery.md)**
+
+:   提出 HU-MCD 框架，用 SAM 替代传统分割方法发现人类可理解的视觉概念，配合 CNN 专用的输入遮罩方案减少噪声干扰，在 MCD 的完备性框架下实现可理解性和忠实性兼顾的概念级模型解释。
+
+**[Open Ad-Hoc Categorization with Contextualized Feature Learning](open_ad-hoc_categorization_with_contextualized_feature_learning.md)**
+
+:   本文提出了 OAK（Open Ad-hoc Categorization with Contextualized Feature Learning），通过在冻结 CLIP 的输入层引入少量可学习的上下文 token，联合 CLIP 的图文对齐目标和 GCD 的视觉聚类目标，在仅有少数标注样本的条件下实现了自适应的 ad-hoc 类别发现和上下文切换，Stanford Mood 数据集新类别准确率达 87.4%，超过 CLIP 和 GCD 50% 以上。
+
+**[Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis](prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis.md)**
+
+:   提出 Prompt-CAM，通过为预训练 ViT 注入类别特定的可学习 prompt token，利用最后一层的多头注意力图来识别和定位区分细粒度类别的关键特征（traits），实现了近乎"免费"的可解释细粒度分析。
+
+**[Language Guided Concept Bottleneck Models for Interpretable Continual Learning](language_guided_concept_bottleneck_models_for_interpretable_continual_learning.md)**
+
+:   本文将语言引导的概念瓶颈模型（CBM）引入持续学习，用 ChatGPT 生成人类可理解的概念、CLIP 编码概念嵌入构建概念瓶颈层，在缓解灾难性遗忘的同时提供透明的决策解释，在 ImageNet-subset 上超越 SOTA 3.06%。
 
 **[Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability](albm_attribute_concept_space.md)**
 
@@ -97,9 +131,9 @@ item_total: 21
 
 :   本文提出L-SWAG（Layer-Sample Wise Activation with Gradients），一种新型通用零代价代理，通过结合层级和样本级的激活值与梯度信息来评估网络架构质量，首次将零代价NAS系统性地扩展到Vision Transformer搜索空间，并在Autoformer搜索空间的6个任务上建立了新的benchmark。
 
-**[Language Guided Concept Bottleneck Models for Interpretable Continual Learning](language_guided_concept_bottleneck_models_for_interpretable_continual_learning.md)**
+**[L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers](lswag_zero_shot_nas.md)**
 
-:   本文将语言引导的概念瓶颈模型（CBM）引入持续学习，用 ChatGPT 生成人类可理解的概念、CLIP 编码概念嵌入构建概念瓶颈层，在缓解灾难性遗忘的同时提供透明的决策解释，在 ImageNet-subset 上超越 SOTA 3.06%。
+:   本文提出L-SWAG指标，通过分层梯度方差和激活模式基数的乘积来表征CNN和ViT网络的可训练性和表达性，并设计LIBRA-NAS算法组合互补代理指标，在ViT搜索空间和14个任务上实现了SOTA级别的零样本NAS性能。
 
 **[Learning on Model Weights using Tree Experts](learning_on_model_weights_using_tree_experts.md)**
 
@@ -109,45 +143,17 @@ item_total: 21
 
 :   本文提出通过改善训练数据的语义监督信号（使用基础模型重新生成高质量描述+使用预训练文本编码器替代从头训练）来大幅提升标准 CLIP 模型的视觉组合理解能力，在 ARO 基准上从CLIP的59%/63%提升到92%/94%，在DOCCI图像检索上从58.4%提升到94.5% recall@1，且无需任何架构改动。
 
-**[L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers](lswag_zero_shot_nas.md)**
-
-:   本文提出L-SWAG指标，通过分层梯度方差和激活模式基数的乘积来表征CNN和ViT网络的可训练性和表达性，并设计LIBRA-NAS算法组合互补代理指标，在ViT搜索空间和14个任务上实现了SOTA级别的零样本NAS性能。
-
 **[On the Possible Detectability of Image-in-Image Steganography](on_the_possible_detectability_of_image-in-image_steganography.md)**
 
 :   本文从理论和实验两个层面揭示了当下流行的基于深度学习的 image-in-image 隐写方案存在严重的可检测性漏洞——其嵌入过程本质是一个混合过程，可被独立成分分析（ICA）轻松识别，仅用小波域独立成分的前四阶矩构成的 8 维特征就能达到 84.6% 的检测准确率，而经典的 SRM+SVM 方法更是达到 99% 以上。
-
-**[Open Ad-Hoc Categorization with Contextualized Feature Learning](open_ad-hoc_categorization_with_contextualized_feature_learning.md)**
-
-:   本文提出了 OAK（Open Ad-hoc Categorization with Contextualized Feature Learning），通过在冻结 CLIP 的输入层引入少量可学习的上下文 token，联合 CLIP 的图文对齐目标和 GCD 的视觉聚类目标，在仅有少数标注样本的条件下实现了自适应的 ad-hoc 类别发现和上下文切换，Stanford Mood 数据集新类别准确率达 87.4%，超过 CLIP 和 GCD 50% 以上。
 
 **[Probing the Mid-Level Vision Capabilities of Self-Supervised Learning](probing_the_mid-level_vision_capabilities_of_self-supervised_learning.md)**
 
 :   本文从儿童视觉发育的视角出发，系统评估了 22 种自监督学习（SSL）模型在中层视觉任务（深度估计、表面法线、物体分割、几何对应等）上的能力，发现尽管 SSL 模型在高层语义任务上与监督模型存在较大差距，但在 3D 空间感知等中层视觉能力上差距显著更小。
 
-**[Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis](prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis.md)**
-
-:   提出 Prompt-CAM，通过为预训练 ViT 注入类别特定的可学习 prompt token，利用最后一层的多头注意力图来识别和定位区分细粒度类别的关键特征（traits），实现了近乎"免费"的可解释细粒度分析。
-
 **[Sample- and Parameter-Efficient Auto-Regressive Image Models](sample-_and_parameter-efficient_auto-regressive_image_models.md)**
 
 :   本文提出 XTRA，通过在 ViT 中引入 Block Causal Mask（以 k×k token 块为因果单元），使自回归图像模型在仅用 1/152 训练样本的情况下超越了先前最佳自回归模型在 15 个图像识别基准上的平均准确率，同时以 1/7~1/16 的参数量达到更优的探测性能。
-
-**[Scaling Vision Pre-Training to 4K Resolution](scaling_vision_pre-training_to_4k_resolution.md)**
-
-:   本文提出PS3（Pre-training with Scale-Selective Scaling），通过局部区域与局部caption的对比学习代替全图对比，以近常数的计算开销将CLIP式视觉预训练扩展到4K分辨率，并结合top-down/bottom-up patch选择机制构建VILA-HD多模态大模型，在高分辨率感知任务上大幅超越GPT-4o和Qwen2.5-VL。
-
-**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_domain_generalization.md)**
-
-:   本文提出TIDE方法，通过利用扩散模型和LLM自动生成概念级显著图标注，训练可局部解释的域泛化模型，并在测试时利用概念签名进行预测矫正，在四个标准DG基准上平均超越SOTA 12%。
-
-**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_training_locally_interpretable_domain_generalization_models_enables_test-ti.md)**
-
-:   本文提出TIDE，一种针对单源域泛化的新型训练方案，利用扩散模型和LLM自动生成类别级概念标注（如"鸟类=尖嘴+翅膀+爪子"），通过概念显著性对齐损失训练模型关注域不变的局部概念而非全局背景特征，使模型在测试时能通过概念显著图自动矫正域偏移导致的错误预测。
-
-**[Towards Human-Understandable Multi-Dimensional Concept Discovery](towards_human-understandable_multi-dimensional_concept_discovery.md)**
-
-:   提出 HU-MCD 框架，用 SAM 替代传统分割方法发现人类可理解的视觉概念，配合 CNN 专用的输入遮罩方案减少噪声干扰，在 MCD 的完备性框架下实现可理解性和忠实性兼顾的概念级模型解释。
 
 **[Why Does It Look There? Structured Explanations for Image Classification](why_does_it_look_there_structured_explanations_for_image_classification.md)**
 

@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 视频生成论文汇总 · 97篇论文解读
+  ICLR2026 视频生成论文汇总 · 99篇论文解读
 description: >-
-  97篇ICLR2026的视频生成方向论文解读，涵盖视频生成、扩散模型、动态场景、对齐/RLHF、机器人、个性化生成等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  99篇ICLR2026的视频生成方向论文解读，涵盖视频生成、扩散模型、动态场景、机器人、对齐/RLHF、压缩/编码等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "视频生成"
@@ -10,10 +10,60 @@ tags:
   - "论文笔记"
   - "扩散模型"
   - "动态场景"
-  - "对齐/RLHF"
   - "机器人"
-  - "个性化生成"
+  - "对齐/RLHF"
+  - "压缩/编码"
 item_list:
+  - u: "motionstream_real-time_video_generation_with_interactive_motion_controls/"
+    t: "MotionStream: Real-Time Video Generation with Interactive Motion Controls"
+  - u: "phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/"
+    t: "$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models"
+  - u: "editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/"
+    t: "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning"
+  - u: "sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/"
+    t: "SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer"
+  - u: "longlive_real-time_interactive_long_video_generation/"
+    t: "LongLive: Real-time Interactive Long Video Generation"
+  - u: "self-forcing_towards_minute-scale_high-quality_video_generation/"
+    t: "Self-Forcing++: Towards Minute-Scale High-Quality Video Generation"
+  - u: "mixture_of_contexts_for_long_video_generation/"
+    t: "Mixture of Contexts for Long Video Generation"
+  - u: "javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/"
+    t: "JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization"
+  - u: "newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/"
+    t: "NewtonGen: Physics-consistent and Controllable Text-to-Video Generation via Neural Newtonian Dynamics"
+  - u: "learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory/"
+    t: "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control"
+  - u: "geometry-aware_4d_video_generation_for_robot_manipulation/"
+    t: "Geometry-aware 4D Video Generation for Robot Manipulation"
+  - u: "bindweave_subject-consistent_video_generation_via_cross-modal_integration/"
+    t: "BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration"
+  - u: "lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/"
+    t: "Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective"
+  - u: "javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/"
+    t: "JavisDiT++: Unified Modeling and Optimization for Joint Audio-Video Generation"
+  - u: "drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/"
+    t: "DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving"
+  - u: "dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/"
+    t: "Dual-IPO: Dual-Iterative Preference Optimization for Text-to-Video Generation"
+  - u: "streaming_autoregressive_video_generation_via_diagonal_distillation/"
+    t: "Streaming Autoregressive Video Generation via Diagonal Distillation"
+  - u: "frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/"
+    t: "Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models"
+  - u: "target-aware_video_diffusion_models/"
+    t: "Target-Aware Video Diffusion Models"
+  - u: "precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/"
+    t: "PreciseCache: Precise Feature Caching for Efficient and High-fidelity Video Generation"
+  - u: "quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/"
+    t: "QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification"
+  - u: "ttom_test-time_optimization_and_memorization_for_compositional_video_generation/"
+    t: "TTOM: Test-Time Optimization and Memorization for Compositional Video Generation"
+  - u: "arbitrary_generative_video_interpolation/"
+    t: "Arbitrary Generative Video Interpolation"
+  - u: "mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/"
+    t: "MoSA: Motion-Coherent Human Video Generation via Structure-Appearance Decoupling"
+  - u: "sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/"
+    t: "SIGMark: Scalable In-Generation Watermark with Blind Extraction for Video Diffusion"
   - u: "3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/"
     t: "3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation"
   - u: "adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/"
@@ -22,69 +72,119 @@ item_list:
     t: "Anchor Frame Bridging for Coherent First-Last Frame Video Generation"
   - u: "any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/"
     t: "Any-to-Bokeh: Arbitrary-Subject Video Refocusing with Video Diffusion Model"
-  - u: "arbitrary_generative_video_interpolation/"
-    t: "Arbitrary Generative Video Interpolation"
   - u: "astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/"
     t: "Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers"
-  - u: "auhead_realistic_emotional_talking_head_generation_via_action_units_control/"
-    t: "AUHead: Realistic Emotional Talking Head Generation via Action Units Control"
-  - u: "beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/"
-    t: "Beyond Skeletons: Learning Animation Directly from Driving Videos with Same2X Training Strategy"
-  - u: "bindweave_subject-consistent_video_generation_via_cross-modal_integration/"
-    t: "BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration"
-  - u: "blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/"
-    t: "BLADE: Block-Sparse Attention Meets Step Distillation for Efficient Video Generation"
-  - u: "bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/"
-    t: "BWCache: Accelerating Video Diffusion Transformers through Block-Wise Caching"
-  - u: "captain_cinema_towards_short_movie_generation/"
-    t: "Captain Cinema: Towards Short Movie Generation"
-  - u: "consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/"
-    t: "ConsisDrive: Identity-Preserving Driving World Models for Video Generation by Instance Mask"
-  - u: "consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/"
-    t: "Consistent Noisy Latent Rewards for Trajectory Preference Optimization in Diffusion Models"
-  - u: "controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/"
-    t: "Controllable First-Frame-Guided Video Editing via Mask-Aware LoRA Fine-Tuning"
-  - u: "controllable_video_generation_with_provable_disentanglement/"
-    t: "Controllable Video Generation with Provable Disentanglement"
-  - u: "dancetogether_generating_interactive_multi-person_video_without_identity_driftin/"
-    t: "DanceTogether: Generating Interactive Multi-Person Video without Identity Drifting"
-  - u: "dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/"
-    t: "DreamSwapV: Mask-guided Subject Swapping for Any Customized Video Editing"
-  - u: "drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/"
-    t: "DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving"
-  - u: "dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/"
-    t: "DSA: Efficient Inference For Video Generation Models via Distributed Sparse Attention"
-  - u: "dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/"
-    t: "Dual-IPO: Dual-Iterative Preference Optimization for Text-to-Video Generation"
-  - u: "echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/"
-    t: "EchoMotion: Unified Human Video and Motion Generation via Dual-Modality Diffusion Transformer"
-  - u: "editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/"
-    t: "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning"
-  - u: "effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/"
-    t: "EffiVMT: Video Motion Transfer via Efficient Spatial-Temporal Decoupled Finetuning"
-  - u: "egotwin_dreaming_body_and_view_in_first_person/"
-    t: "EgoTwin: Dreaming Body and View in First Person"
-  - u: "fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/"
-    t: "FastCar: Cache Attentive Replay for Fast Auto-Regressive Video Generation on the Edge"
-  - u: "fastvmt_eliminating_redundancy_in_video_motion_transfer/"
-    t: "FastVMT: Eliminating Redundancy in Video Motion Transfer"
-  - u: "filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/"
-    t: "FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation"
-  - u: "flow_caching_for_autoregressive_video_generation/"
-    t: "Flow Caching for Autoregressive Video Generation"
-  - u: "frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/"
-    t: "Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models"
-item_total: 97
+item_total: 99
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🎬 视频生成
 
-**🔬 ICLR2026** · **97** 篇论文解读
+**🔬 ICLR2026** · **99** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (182)](../../CVPR2026/video_generation/index.md) · [💬 ACL2026 (4)](../../ACL2026/video_generation/index.md) · [🧪 ICML2026 (32)](../../ICML2026/video_generation/index.md) · [🤖 AAAI2026 (11)](../../AAAI2026/video_generation/index.md) · [🧠 NeurIPS2025 (23)](../../NeurIPS2025/video_generation/index.md) · [📹 ICCV2025 (49)](../../ICCV2025/video_generation/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (19)](../../ICLR2027/video_generation/index.md) · [🤖 AAAI2027 (5)](../../AAAI2027/video_generation/index.md) · [🧠 NeurIPS2026 (32)](../../NeurIPS2026/video_generation/index.md) · [🎞️ ECCV2026 (26)](../../ECCV2026/video_generation/index.md) · [📷 CVPR2026 (188)](../../CVPR2026/video_generation/index.md) · [💬 ACL2026 (4)](../../ACL2026/video_generation/index.md)
 
-🔥 **高频主题：** 视频生成 ×41 · 扩散模型 ×29 · 动态场景 ×4 · 对齐/RLHF ×4 · 机器人 ×4
+🔥 **高频主题：** 视频生成 ×41 · 扩散模型 ×29 · 动态场景 ×5 · 机器人 ×4 · 对齐/RLHF ×4
+
+**[MotionStream: Real-Time Video Generation with Interactive Motion Controls](motionstream_real-time_video_generation_with_interactive_motion_controls.md)**
+
+:   提出MotionStream——首个运动控制的实时流式视频生成系统：先训练轻量track head的双向运动控制teacher，再通过Self Forcing + DMD蒸馏为因果student，引入注意力沉降（attention sink）+滚动KV缓存（rolling KV cache）实现训练-推理分布完全匹配，单H100 GPU上480P达17FPS/29FPS（+Tiny VAE），支持无限长度恒速生成。
+
+**[$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models](phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo.md)**
+
+:   PhyWorldBench 构建了一个覆盖 50 类物理子现象、1,050 个提示词和 12 个主流文本到视频模型的大规模 benchmark，用人工评测与 context-aware MLLM 评估器系统揭示了当前视频生成模型在真实物理、复杂交互和反物理指令遵循上的明显短板。
+
+**[EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning](editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni.md)**
+
+:   EditVerse 把文本、图像、视频统一成一条交错的 token 序列，用全自注意力做上下文学习，在单一 2B 模型里同时支持图像与视频的生成和编辑，并通过自建 232K 视频编辑数据管线把图像域的编辑知识迁移到数据稀缺的视频域，在自建 EditVerseBench 上超过开源方法、编辑保真度甚至超过商业模型 Runway Aleph。
+
+**[SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer](sana-video_efficient_video_generation_with_block_linear_diffusion_transformer.md)**
+
+:   SANA-Video 用线性注意力替换视频 DiT 里的全注意力把复杂度从 $O(N^2)$ 降到 $O(N)$，又借线性注意力的累加性质设计了「常量显存」的块状自回归 KV cache，让一个 2B 小模型能在 64 张 H100 上花 12 天（仅 MovieGen 1% 成本）训出能生成 720×1280、分钟级长视频的模型，且在 VBench 上与 Wan2.1-14B 持平、推理快 16×。
+
+**[LongLive: Real-time Interactive Long Video Generation](longlive_real-time_interactive_long_video_generation.md)**
+
+:   LongLive 用帧级因果自回归框架，配合 KV-recache、流式长训练（train-long-test-long）和短窗口注意力 + 帧级 attention sink 三件套，把 1.3B 短片模型在 32 GPU-天内微调成能在单张 H100 上以 20.7 FPS 实时生成、支持随时切换 prompt、最长 240 秒的交互式长视频生成器。
+
+**[Self-Forcing++: Towards Minute-Scale High-Quality Video Generation](self-forcing_towards_minute-scale_high-quality_video_generation.md)**
+
+:   Self-Forcing++把短视频双向扩散 teacher 用作“短窗口纠错器”，在 student 自己生成的长视频轨迹上随机抽取退化片段做扩展 DMD 训练，并配合 rolling KV cache 与光流奖励，让 1.3B 自回归视频模型从 5 秒扩展到 100 秒乃至 4 分钟级生成，同时显著缓解过曝、变暗、停滞和误差累积。
+
+**[Mixture of Contexts for Long Video Generation](mixture_of_contexts_for_long_video_generation.md)**
+
+:   把长视频生成重新表述为"内部信息检索"问题，提出一个无参数但可训练的稀疏注意力路由模块 MoC——让每个 query 动态选取少量相关 chunk 加上强制 anchor（文本 + 本地窗口），并用因果掩码避免回路，从而在剪掉 85% token 对、注意力 FLOPs 降 7× 的同时，把分钟级视频的身份/动作/场景一致性维持住甚至做得更好。
+
+**[JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization](javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor.md)**
+
+:   提出 JavisDiT，基于 DiT 架构的音视频联合生成模型，通过层级化时空同步先验估计器（HiST-Sypo）实现细粒度的音视频时空对齐；同时构建了新基准 JavisBench（10K 复杂场景样本）和新评估指标 JavisScore。
+
+**[NewtonGen: Physics-consistent and Controllable Text-to-Video Generation via Neural Newtonian Dynamics](newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura.md)**
+
+:   NewtonGen 把一个可学习的「神经牛顿动力学（NND）」模块塞进文本生成视频的管线里——先用 Neural ODE 从极少量物理干净数据学会各类牛顿运动的潜在动力学，再把预测出的未来物理状态转成结构化光流去引导视频生成器，从而做到物理一致且参数可控的视频生成。
+
+**[Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control](learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory.md)**
+
+:   提出RoboMaster框架，通过协作轨迹（collaborative trajectory）将机器人-物体交互过程分解为前交互、交互中、后交互三阶段，结合外观和形状感知的物体嵌入，实现高质量的机器人操作视频生成。
+
+**[Geometry-aware 4D Video Generation for Robot Manipulation](geometry-aware_4d_video_generation_for_robot_manipulation.md)**
+
+:   本文提出几何感知的4D视频生成框架，通过跨视角点图对齐监督训练视频扩散模型，联合预测RGB和点图实现时空一致的多视角RGB-D视频，无需相机位姿输入即可在新视角下生成一致视频并用现成6DoF位姿追踪器恢复机器人末端轨迹。
+
+**[BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration](bindweave_subject-consistent_video_generation_via_cross-modal_integration.md)**
+
+:   BindWeave 用多模态大语言模型（MLLM）替代传统的浅层融合机制来解析多主体复杂文本指令，生成主体感知的隐状态作为 DiT 的条件信号，结合 CLIP 语义特征和 VAE 细粒度外观特征，实现高保真、主体一致的视频生成。
+
+**[Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective](lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie.md)**
+
+:   提出 Lumos-1，一个基于 LLM 架构的统一视频生成模型：通过 MM-RoPE（分布式多模态 RoPE）解决视觉时空编码问题，通过 AR-DF（自回归离散扩散强迫）解决帧间损失不均衡问题，仅用 48 GPU 训练即可在 GenEval、VBench-I2V 和 VBench-T2V 上达到竞争力水平。
+
+**[JavisDiT++: Unified Modeling and Optimization for Joint Audio-Video Generation](javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation.md)**
+
+:   提出 JavisDiT++，一个面向联合音视频生成（JAVG）的简洁统一框架，通过模态特定 MoE 提升生成质量、时间对齐 RoPE 实现帧级同步、音视频 DPO 对齐人类偏好，基于 Wan2.1-1.3B 仅用约 1M 公开数据即达到 SOTA。
+
+**[DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving](drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono.md)**
+
+:   DrivingGen 提出首个面向自动驾驶视频世界模型的综合性基准，包含跨天气/地域/时间/复杂场景的多样化评估数据集和四维度评估指标体系（分布、质量、时序一致性、轨迹对齐），对 14 个 SOTA 模型的评测揭示了通用模型与驾驶专用模型之间的核心权衡。
+
+**[Dual-IPO: Dual-Iterative Preference Optimization for Text-to-Video Generation](dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation.md)**
+
+:   提出 Dual-IPO 框架，通过在奖励模型和视频生成模型之间进行多轮双向迭代优化，无需大量人工标注即可持续提升文本到视频生成的质量和人类偏好对齐，甚至让 2B 模型超越 5B 模型。
+
+**[Streaming Autoregressive Video Generation via Diagonal Distillation](streaming_autoregressive_video_generation_via_diagonal_distillation.md)**
+
+:   提出Diagonal Distillation（DiagDistill），通过对角线去噪策略（前段多步、后段少步）和流分布匹配损失，实现流式自回归视频生成的277.3倍加速，达到31 FPS实时生成。
+
+**[Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models](frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion.md)**
+
+:   提出 Frame Guidance，一种无需训练的帧级引导方法，通过 latent slicing（降低 60× 显存）和 Video Latent Optimization（VLO）两个核心组件，在不修改模型的情况下实现关键帧引导、风格化和循环视频等多种可控视频生成任务。
+
+**[Target-Aware Video Diffusion Models](target-aware_video_diffusion_models.md)**
+
+:   提出 target-aware 视频扩散模型，仅需一张输入图像和目标物体的分割 mask，即可生成演员与指定目标交互的视频；核心创新是引入 [TGT] 特殊 token 并设计选择性交叉注意力损失，使模型关注目标的空间位置，在目标对齐和视频质量上全面超越基线。
+
+**[PreciseCache: Precise Feature Caching for Efficient and High-fidelity Video Generation](precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener.md)**
+
+:   提出 PreciseCache——精确检测并跳过视频生成中真正冗余计算的即插即用加速框架，由 LFCache（步级，基于低频差异 LFD 度量）和 BlockCache（块级，基于输入输出差异度量）组成，在 Wan2.1-14B 等主流模型上实现平均 2.6× 加速且无明显质量损失。
+
+**[QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification](quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q.md)**
+
+:   本文提出 QuantSparse 框架，首次将模型量化（quantization）与注意力稀疏化（attention sparsification）协同整合用于视频扩散 Transformer 压缩，通过多尺度显著注意力蒸馏（MSAD）和二阶稀疏注意力重参数化（SSAR）解决两者朴素结合导致的"放大注意力偏移"问题，在 HunyuanVideo-13B 上以 W4A8 + 15% 注意力密度实现 3.68× 存储压缩和 1.88× 推理加速，同时几乎无损保持生成质量。
+
+**[TTOM: Test-Time Optimization and Memorization for Compositional Video Generation](ttom_test-time_optimization_and_memorization_for_compositional_video_generation.md)**
+
+:   提出 TTOM 框架，在推理时通过优化新增参数将视频生成模型的注意力与 LLM 生成的时空布局对齐，并用参数记忆机制保存历史优化上下文支持复用，在 T2V-CompBench 上相对提升 34%（CogVideoX）和 14%（Wan2.1）。
+
+**[Arbitrary Generative Video Interpolation](arbitrary_generative_video_interpolation.md)**
+
+:   ArbInterp 提出了一种支持任意时间戳、任意长度的生成式视频帧插值框架，通过时间戳感知旋转位置编码（TaRoPE）实现精准时间控制，并通过外观-运动解耦的条件注入策略实现长序列的无缝拼接。
+
+**[MoSA: Motion-Coherent Human Video Generation via Structure-Appearance Decoupling](mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling.md)**
+
+:   提出 MoSA 框架，将人体视频生成拆分为"结构生成"（3D Transformer 先生成物理合理的运动骨骼）和"外观生成"（DiT 在骨骼引导下合成视频），并设计人体感知动态控制（HADC）模块将稀疏骨骼信号扩展到整个运动区域，配合密集跟踪损失和接触约束，在 FVD、CLIPSIM 等指标上全面超越 HunyuanVideo、Wan 2.1 等 SOTA。
+
+**[SIGMark: Scalable In-Generation Watermark with Blind Extraction for Video Diffusion](sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi.md)**
+
+:   SIGMark提出首个针对现代视频扩散模型的盲提取生成内水印框架，通过全局帧级伪随机编码(GF-PRC)实现常数级提取开销的盲水印，并设计分段分组排序(SGO)模块增强因果3D VAE下的时序鲁棒性，在HunyuanVideo和Wan-2.2上以512×16位容量达到90%+比特精度。
 
 **[3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation](3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation.md)**
 
@@ -102,10 +202,6 @@ item_total: 97
 
 :   Any-to-Bokeh 把"视频重对焦/散景渲染"建模成一个由焦平面自适应 MPI 几何先验引导的**单步**视频扩散过程，让用户对任意输入视频自由指定焦平面和虚化强度，并通过三阶段渐进训练 + 加权重叠推理解决时序闪烁问题，在合成与真实数据上全面超越此前的图像/MPI 散景方法。
 
-**[Arbitrary Generative Video Interpolation](arbitrary_generative_video_interpolation.md)**
-
-:   ArbInterp 提出了一种支持任意时间戳、任意长度的生成式视频帧插值框架，通过时间戳感知旋转位置编码（TaRoPE）实现精准时间控制，并通过外观-运动解耦的条件注入策略实现长序列的无缝拼接。
-
 **[Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers](astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers.md)**
 
 :   Astraea 面向视频扩散 Transformer 的推理瓶颈，提出一种 token 级选择、GPU 友好的稀疏注意力和演化式 token 预算搜索框架，在尽量保持生成质量的同时把单卡推理最高加速到约 2.4 倍、多卡场景最高扩展到 13.2 倍。
@@ -117,10 +213,6 @@ item_total: 97
 **[Beyond Skeletons: Learning Animation Directly from Driving Videos with Same2X Training Strategy](beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra.md)**
 
 :   本文提出 DirectAnimator，抛弃骨架/姿态估计这一中间表示，直接用驱动视频的原始像素把参考人物"动起来"：先把原始视频抽成 Pose/Face/Location 三元"驱动线索（Driving Cue）"，再用 CueFusion DiT Block 把线索注入去噪过程，并配一套 Same2X 训练策略把跨身份（cross-ID）阶段的特征对齐到同身份（same-ID）模型，最终在 TikTok / Unseen 两套测试集上达到 SOTA，且收敛快 6.7×、算力更省。
-
-**[BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration](bindweave_subject-consistent_video_generation_via_cross-modal_integration.md)**
-
-:   BindWeave 用多模态大语言模型（MLLM）替代传统的浅层融合机制来解析多主体复杂文本指令，生成主体感知的隐状态作为 DiT 的条件信号，结合 CLIP 语义特征和 VAE 细粒度外观特征，实现高保真、主体一致的视频生成。
 
 **[BLADE: Block-Sparse Attention Meets Step Distillation for Efficient Video Generation](blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat.md)**
 
@@ -158,25 +250,17 @@ item_total: 97
 
 :   DreamSwapV 把"视频主体替换"重新定义成一个**掩码引导的视频修复（inpainting）**任务：给定源视频、一张标定要换对象的掩码、以及目标主体的参考图，模型就能端到端地把视频里任意主体换成任意新主体，靠一个条件融合模块和一套自适应掩码策略实现细粒度控制与自然的主体—环境交互，在自建的 DreamSwapV-Benchmark 上全面超过 VACE、HunyuanCustom 乃至商业模型 Kling 1.6。
 
-**[DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving](drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono.md)**
-
-:   DrivingGen 提出首个面向自动驾驶视频世界模型的综合性基准，包含跨天气/地域/时间/复杂场景的多样化评估数据集和四维度评估指标体系（分布、质量、时序一致性、轨迹对齐），对 14 个 SOTA 模型的评测揭示了通用模型与驾驶专用模型之间的核心权衡。
-
 **[DSA: Efficient Inference For Video Generation Models via Distributed Sparse Attention](dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten.md)**
 
 :   DSA 把"稀疏注意力"和"序列并行"两条原本各走各路的加速线拧在一起：针对视频扩散模型里的空间稀疏和时间稀疏两种注意力模式，分别配上 partial-ring 和 Ulysses 两种并行策略，再用动态调度把通信藏进计算里，在 8 卡 H100 上生成 720p / 5 秒视频比单卡密集注意力快 10.79×、比现有分布式方法（USP）再快 1.43×，且画质几乎无损。
 
-**[Dual-IPO: Dual-Iterative Preference Optimization for Text-to-Video Generation](dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation.md)**
+**[EasyCreator: Empowering 4D Creation through Video Inpainting](easycreator_empowering_4d_creation_through_video_inpainting.md)**
 
-:   提出 Dual-IPO 框架，通过在奖励模型和视频生成模型之间进行多轮双向迭代优化，无需大量人工标注即可持续提升文本到视频生成的质量和人类偏好对齐，甚至让 2B 模型超越 5B 模型。
+:   EasyCreator 把"从单目视频生成可换相机轨迹、可编辑内容的 4D 视频"这件事，重新表述成一个**视频修复（inpainting）任务**——用动态点云渲染出"换视角后看不到的空洞掩码"，再用一个强视频修复基座（Wan2.1）把空洞补全；配合复合掩码、自迭代调优和时序打包推理，在几乎不额外大规模训练的情况下，超过了一众相机重定向 SOTA。
 
 **[EchoMotion: Unified Human Video and Motion Generation via Dual-Modality Diffusion Transformer](echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion.md)**
 
 :   EchoMotion 不再把人体视频生成当作纯像素回归问题，而是用双分支 DiT 显式联合建模「视频外观 + SMPL 参数化运动」的联合分布 $p(x, m \mid y)$，配合时序同步的 MVS-RoPE 和两阶段训练，把复杂人体动作视频的解剖合理性和运动连贯性显著提上去，并顺带获得视频↔运动双向跨模态生成能力。
-
-**[EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning](editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni.md)**
-
-:   EditVerse 把文本、图像、视频统一成一条交错的 token 序列，用全自注意力做上下文学习，在单一 2B 模型里同时支持图像与视频的生成和编辑，并通过自建 232K 视频编辑数据管线把图像域的编辑知识迁移到数据稀缺的视频域，在自建 EditVerseBench 上超过开源方法、编辑保真度甚至超过商业模型 Runway Aleph。
 
 **[EffiVMT: Video Motion Transfer via Efficient Spatial-Temporal Decoupled Finetuning](effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin.md)**
 
@@ -185,6 +269,10 @@ item_total: 97
 **[EgoTwin: Dreaming Body and View in First Person](egotwin_dreaming_body_and_view_in_first_person.md)**
 
 :   EgoTwin 把“第一人称视频生成”和“人体动作生成”放在同一个扩散 Transformer 里联合建模，通过头部中心动作表征与带因果约束的跨模态注意力，让生成的视频视角轨迹和人体运动在时间上同步、在几何上对齐。
+
+**[FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction](fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict.md)**
+
+:   FantasyWorld 在冻结的视频基础模型（Wan2.1）旁挂一条可训练的几何分支，让一次前向传播同时吐出相机条件下的视频帧和一个隐式 3D 场（深度/点图/相机位姿），并通过双向交叉注意力让几何约束视频、视频先验补全几何，在 WorldScore 的多视角一致性与风格一致性上超过近期几何一致基线。
 
 **[FastCar: Cache Attentive Replay for Fast Auto-Regressive Video Generation on the Edge](fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_.md)**
 
@@ -202,10 +290,6 @@ item_total: 97
 
 :   FlowCache 指出自回归视频生成中不同 chunk 在同一时间步处于异质去噪状态，因此放弃"全帧统一缓存"，改为给每个 chunk 配独立的逐块自适应缓存策略，并配套一个联合重要性—冗余的 KV cache 压缩，在 MAGI-1 和 SkyReels-V2 上分别取得 2.38× / 6.7× 提速且画质几乎无损。
 
-**[Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models](frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion.md)**
-
-:   提出 Frame Guidance，一种无需训练的帧级引导方法，通过 latent slicing（降低 60× 显存）和 Video Latent Optimization（VLO）两个核心组件，在不修改模型的情况下实现关键帧引导、风格化和循环视频等多种可控视频生成任务。
-
 **[FreeViS: Training-free Video Stylization with Inconsistent References](freevis_training-free_video_stylization_with_inconsistent_references.md)**
 
 :   FreeViS 把多张「彼此不一致」的风格化参考帧塞进预训练 I2V 扩散模型，用隔离注意力 + 高频补偿 + 光流引导三件套，在完全无需训练的条件下解决了单参考帧方法的风格传播误差，做出风格细节丰富又时序连贯的视频风格化。
@@ -213,10 +297,6 @@ item_total: 97
 **[Generative View Stitching](generative_view_stitching.md)**
 
 :   GVS 把"机器人规划里的扩散拼接"搬到视频生成上：用一个免训练的并行采样算法，让任意 Diffusion Forcing 视频模型沿预定义相机轨迹生成长视频，同时让当前帧能"看到未来"，从而避免撞墙、保持一致并闭合回环。
-
-**[Geometry-aware 4D Video Generation for Robot Manipulation](geometry-aware_4d_video_generation_for_robot_manipulation.md)**
-
-:   本文提出几何感知的4D视频生成框架，通过跨视角点图对齐监督训练视频扩散模型，联合预测RGB和点图实现时空一致的多视角RGB-D视频，无需相机位姿输入即可在新视角下生成一致视频并用现成6DoF位姿追踪器恢复机器人末端轨迹。
 
 **[Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling](geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w.md)**
 
@@ -230,18 +310,6 @@ item_total: 97
 
 :   IVEBench 构建了一个专门面向 instruction-guided video editing 的现代评测套件，用 600 个高质量源视频、8 大类 35 小类编辑指令和视频质量 / 指令遵循 / 视频保真度三维指标，系统暴露了现有视频编辑模型在复杂指令遵循和高保真编辑上的短板。
 
-**[JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization](javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor.md)**
-
-:   提出 JavisDiT，基于 DiT 架构的音视频联合生成模型，通过层级化时空同步先验估计器（HiST-Sypo）实现细粒度的音视频时空对齐；同时构建了新基准 JavisBench（10K 复杂场景样本）和新评估指标 JavisScore。
-
-**[JavisDiT++: Unified Modeling and Optimization for Joint Audio-Video Generation](javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation.md)**
-
-:   提出 JavisDiT++，一个面向联合音视频生成（JAVG）的简洁统一框架，通过模态特定 MoE 提升生成质量、时间对齐 RoPE 实现帧级同步、音视频 DPO 对齐人类偏好，基于 Wan2.1-1.3B 仅用约 1M 公开数据即达到 SOTA。
-
-**[Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control](learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory.md)**
-
-:   提出RoboMaster框架，通过协作轨迹（collaborative trajectory）将机器人-物体交互过程分解为前交互、交互中、后交互三阶段，结合外观和形状感知的物体嵌入，实现高质量的机器人操作视频生成。
-
 **[Light-X: Generative 4D Video Rendering with Camera and Illumination Control](light-x_generative_4d_video_rendering_with_camera_and_illumination_control.md)**
 
 :   Light-X 把"相机视角"和"场景光照"两条原本割裂的可控视频生成路线第一次统一进同一个扩散模型里——通过把几何/运动与光照分别投影成两组点云作为细粒度条件来实现解耦，并用一条"退化+逆映射"的数据合成管线（Light-Syn）凭空造出真实世界几乎拿不到的"多视角×多光照"配对训练数据。
@@ -253,14 +321,6 @@ item_total: 97
 **[LikePhys: Evaluating Intuitive Physics Understanding in Video Diffusion Models via Likelihood Preference](likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi.md)**
 
 :   LikePhys 把扩散模型的去噪损失当作 ELBO 似然代理，在「物理合法 vs 不合法」的成对合成视频上比较谁的似然更高，从而免训练地量化视频扩散模型的直觉物理理解能力，并给出与人类偏好高度一致的 PPE 评测指标。
-
-**[LongLive: Real-time Interactive Long Video Generation](longlive_real-time_interactive_long_video_generation.md)**
-
-:   LongLive 用帧级因果自回归框架，配合 KV-recache、流式长训练（train-long-test-long）和短窗口注意力 + 帧级 attention sink 三件套，把 1.3B 短片模型在 32 GPU-天内微调成能在单张 H100 上以 20.7 FPS 实时生成、支持随时切换 prompt、最长 240 秒的交互式长视频生成器。
-
-**[Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective](lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie.md)**
-
-:   提出 Lumos-1，一个基于 LLM 架构的统一视频生成模型：通过 MM-RoPE（分布式多模态 RoPE）解决视觉时空编码问题，通过 AR-DF（自回归离散扩散强迫）解决帧间损失不均衡问题，仅用 48 GPU 训练即可在 GenEval、VBench-I2V 和 VBench-T2V 上达到竞争力水平。
 
 **[LumosX: Relate Any Identities with Their Attributes for Personalized Video Generation](lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera.md)**
 
@@ -278,10 +338,6 @@ item_total: 97
 
 :   MIMIC 把"生成操作视频"拆成两阶段——先用交互-运动感知（IMA）注意力从参考视频里学出一串语义掩码作为运动轨迹，再用 Pair Prompt Control 把掩码渲染成画面，从而在保留接触丰富的操作语义的同时生成高保真、可控的操作视频。
 
-**[Mixture of Contexts for Long Video Generation](mixture_of_contexts_for_long_video_generation.md)**
-
-:   把长视频生成重新表述为"内部信息检索"问题，提出一个无参数但可训练的稀疏注意力路由模块 MoC——让每个 query 动态选取少量相关 chunk 加上强制 anchor（文本 + 本地窗口），并用因果掩码避免回路，从而在剪掉 85% token 对、注意力 FLOPs 降 7× 的同时，把分钟级视频的身份/动作/场景一致性维持住甚至做得更好。
-
 **[MoAlign: Motion-Centric Representation Alignment for Video Diffusion Models](moalign_motion-centric_representation_alignment_for_video_diffusion_models.md)**
 
 :   MoAlign 从冻结的视频编码器里**蒸馏出一个只编码运动、不掺外观的低维子空间**（用光流监督逼出来），再用软关系对齐把文生视频扩散模型的中层特征对齐到这个运动子空间，让模型在不加任何推理期条件/仿真的情况下生成物理上更合理的视频。
@@ -297,14 +353,6 @@ item_total: 97
 **[MoGA: Mixture-of-Groups Attention for End-to-End Long Video Generation](moga_mixture-of-groups_attention_for_end-to-end_long_video_generation.md)**
 
 :   MoGA 用一个轻量可学习的 token router 把 token 按语义分组、组内做全注意力，省掉了块稀疏注意力的"粗估块得分"环节，从而以约 58 万的上下文长度端到端生成分钟级、多镜头、480p/24fps 的长视频。
-
-**[MoSA: Motion-Coherent Human Video Generation via Structure-Appearance Decoupling](mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling.md)**
-
-:   提出 MoSA 框架，将人体视频生成拆分为"结构生成"（3D Transformer 先生成物理合理的运动骨骼）和"外观生成"（DiT 在骨骼引导下合成视频），并设计人体感知动态控制（HADC）模块将稀疏骨骼信号扩展到整个运动区域，配合密集跟踪损失和接触约束，在 FVD、CLIPSIM 等指标上全面超越 HunyuanVideo、Wan 2.1 等 SOTA。
-
-**[MotionStream: Real-Time Video Generation with Interactive Motion Controls](motionstream_real-time_video_generation_with_interactive_motion_controls.md)**
-
-:   提出MotionStream——首个运动控制的实时流式视频生成系统：先训练轻量track head的双向运动控制teacher，再通过Self Forcing + DMD蒸馏为因果student，引入注意力沉降（attention sink）+滚动KV缓存（rolling KV cache）实现训练-推理分布完全匹配，单H100 GPU上480P达17FPS/29FPS（+Tiny VAE），支持无限长度恒速生成。
 
 **[MotionWeaver: Holistic 4D-Anchored Framework for Multi-Humanoid Image Animation](motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation.md)**
 
@@ -326,33 +374,17 @@ item_total: 97
 
 :   把一段视频压缩成一个"小型卷积网络的权重"（即 NeRV 这种隐式神经表示 INR），再让扩散 Transformer 直接在这组高斯分布的权重 token 上去噪生成新视频——从而绕开传统视频 tokenizer 的逐帧特征图与跨帧注意力，得到更紧凑、解码更快、且分辨率/时长开销次线性增长的视频生成框架。
 
-**[NewtonGen: Physics-consistent and Controllable Text-to-Video Generation via Neural Newtonian Dynamics](newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura.md)**
-
-:   NewtonGen 把一个可学习的「神经牛顿动力学（NND）」模块塞进文本生成视频的管线里——先用 Neural ODE 从极少量物理干净数据学会各类牛顿运动的潜在动力学，再把预测出的未来物理状态转成结构化光流去引导视频生成器，从而做到物理一致且参数可控的视频生成。
-
 **[Phantom-Data: Towards a General Subject-Consistent Video Generation Dataset](phantom-data_towards_a_general_subject-consistent_video_generation_dataset.md)**
 
 :   针对主体到视频生成（S2V）里普遍的"copy-paste"问题，本文构造了第一个通用的跨配对（cross-pair）主体一致数据集 Phantom-Data——约 100 万对身份一致样本，通过"S2V 检测 → 上下文多样检索 → 先验引导身份核验"三段式流水线，从 5300 万视频和 30 亿图像里为每个主体找到不同场景下的参考图，从而在保持身份一致的同时大幅提升文本跟随能力和画质。
-
-**[$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models](phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo.md)**
-
-:   PhyWorldBench 构建了一个覆盖 50 类物理子现象、1,050 个提示词和 12 个主流文本到视频模型的大规模 benchmark，用人工评测与 context-aware MLLM 评估器系统揭示了当前视频生成模型在真实物理、复杂交互和反物理指令遵循上的明显短板。
 
 **[Pixel-Perfect Puppetry: Precision-Guided Enhancement for Face Image and Video Editing](pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi.md)**
 
 :   FlowGuide 把扩散 UNet bottleneck 中由编辑条件诱导的语义方向显式抽成正交基，再用原始路径与编辑路径的基向量几何对齐度动态修正去噪噪声，从而在人脸图像和视频编辑中更精确地改目标属性，同时尽量保留身份、背景和帧间一致性。
 
-**[PreciseCache: Precise Feature Caching for Efficient and High-fidelity Video Generation](precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener.md)**
-
-:   提出 PreciseCache——精确检测并跳过视频生成中真正冗余计算的即插即用加速框架，由 LFCache（步级，基于低频差异 LFD 度量）和 BlockCache（块级，基于输入输出差异度量）组成，在 Wan2.1-14B 等主流模型上实现平均 2.6× 加速且无明显质量损失。
-
 **[Pusa V1.0: Unlocking Temporal Control in Pretrained Video Diffusion Models via Vectorized Timestep Adaptation](pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec.md)**
 
 :   Pusa V1.0 把预训练视频扩散模型中的单一标量 timestep 改成逐帧 timestep 向量，通过非破坏式 Vectorized Timestep Adaptation 和极少量 LoRA 微调，让 Wan-T2V 在保留文生视频能力的同时零样本获得图生视频、首尾帧控制和视频延展能力，并在 VBench-I2V 上达到接近 Wan-I2V 的表现。
-
-**[QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification](quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q.md)**
-
-:   本文提出 QuantSparse 框架，首次将模型量化（quantization）与注意力稀疏化（attention sparsification）协同整合用于视频扩散 Transformer 压缩，通过多尺度显著注意力蒸馏（MSAD）和二阶稀疏注意力重参数化（SSAR）解决两者朴素结合导致的"放大注意力偏移"问题，在 HunyuanVideo-13B 上以 W4A8 + 15% 注意力密度实现 3.68× 存储压缩和 1.88× 推理加速，同时几乎无损保持生成质量。
 
 **[ReactID: Synchronizing Realistic Actions and Identity in Personalized Video Generation](reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener.md)**
 
@@ -370,18 +402,6 @@ item_total: 97
 
 :   Rolling Forcing 把逐帧自回归视频扩散改成可滚动的多帧联合去噪，并用初始帧 attention sink 锚住全局外观，从而在单卡上以接近 16 FPS 实时生成多分钟长视频，同时显著压低长期误差累积。
 
-**[SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer](sana-video_efficient_video_generation_with_block_linear_diffusion_transformer.md)**
-
-:   SANA-Video 用线性注意力替换视频 DiT 里的全注意力把复杂度从 $O(N^2)$ 降到 $O(N)$，又借线性注意力的累加性质设计了「常量显存」的块状自回归 KV cache，让一个 2B 小模型能在 64 张 H100 上花 12 天（仅 MovieGen 1% 成本）训出能生成 720×1280、分钟级长视频的模型，且在 VBench 上与 Wan2.1-14B 持平、推理快 16×。
-
-**[Self-Forcing++: Towards Minute-Scale High-Quality Video Generation](self-forcing_towards_minute-scale_high-quality_video_generation.md)**
-
-:   Self-Forcing++把短视频双向扩散 teacher 用作“短窗口纠错器”，在 student 自己生成的长视频轨迹上随机抽取退化片段做扩展 DMD 训练，并配合 rolling KV cache 与光流奖励，让 1.3B 自回归视频模型从 5 秒扩展到 100 秒乃至 4 分钟级生成，同时显著缓解过曝、变暗、停滞和误差累积。
-
-**[SIGMark: Scalable In-Generation Watermark with Blind Extraction for Video Diffusion](sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi.md)**
-
-:   SIGMark提出首个针对现代视频扩散模型的盲提取生成内水印框架，通过全局帧级伪随机编码(GF-PRC)实现常数级提取开销的盲水印，并设计分段分组排序(SGO)模块增强因果3D VAE下的时序鲁棒性，在HunyuanVideo和Wan-2.2上以512×16位容量达到90%+比特精度。
-
 **[SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution](simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio.md)**
 
 :   SimpleGVR 把级联文生视频里的超分（VSR）阶段整体搬进潜空间，用一个"潜空间上采样器"消除冗余的解码/重编码，再用两套贴合 AIGC 特性的退化策略 + 三项训练优化，让一个轻量扩散 VSR 在 AIGC100 上全面超越现有方法，并让"512p + 超分"的级联方案在质量和速度上都打过端到端直出 1080p。
@@ -394,10 +414,6 @@ item_total: 97
 
 :   本文提出 InstructVC 框架与其推理时实例 SteinsGate，用 MLLM 把长提示拆成「动作—时长」序列做细粒度时序控制，再用一个全新的 **Video Path Integral**（视频路径积分）把预训练 TI2V 扩散模型在推理时改造成"历史感知"的自回归续写模型，从而生成动作连贯、过渡自然的多动作长视频。
 
-**[Streaming Autoregressive Video Generation via Diagonal Distillation](streaming_autoregressive_video_generation_via_diagonal_distillation.md)**
-
-:   提出Diagonal Distillation（DiagDistill），通过对角线去噪策略（前段多步、后段少步）和流分布匹配损失，实现流式自回归视频生成的277.3倍加速，达到31 FPS实时生成。
-
 **[Streaming Drag-Oriented Interactive Video Manipulation: Drag Anything, Anytime!](streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime.md)**
 
 :   本文提出 REVEL 任务——让用户在自回归视频扩散模型流式生成的过程中"随时拖、拖任意物体"，并给出一个免训练方法 DragStream，用"自适应分布自校正"压住拖拽累积导致的隐空间漂移、用"空间-频率选择性优化"压住上文帧的干扰，在不微调模型的前提下实现高质量的流式拖拽式编辑与动画。
@@ -405,10 +421,6 @@ item_total: 97
 **[Syncphony: 用扩散 Transformer 实现音画同步的音频到视频生成](syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers.md)**
 
 :   Syncphony 在预训练 DiT 视频骨干上插入音频交叉注意力，配合「运动感知损失」强化高运动区域的监督、「Audio Sync Guidance」在采样时放大音频影响，生成 380×640、24fps、与音频精确同步的视频，并提出 CycleSync 这一基于视频反推音频的同步度量。
-
-**[Target-Aware Video Diffusion Models](target-aware_video_diffusion_models.md)**
-
-:   提出 target-aware 视频扩散模型，仅需一张输入图像和目标物体的分割 mask，即可生成演员与指定目标交互的视频；核心创新是引入 [TGT] 特殊 token 并设计选择性交叉注意力损失，使模型关注目标的空间位置，在目标对齐和视频质量上全面超越基线。
 
 **[The Quest for Generalizable Motion Generation: Data, Model, and Evaluation](the_quest_for_generalizable_motion_generation_data_model_and_evaluation.md)**
 
@@ -433,10 +445,6 @@ item_total: 97
 **[TS-Attn: Temporal-wise Separable Attention for Multi-Event Video Generation](ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation.md)**
 
 :   TS-Attn 提出一种训练无关的时序可分离交叉注意力机制，在预训练视频生成模型的早期去噪阶段重新分配动作区域与事件词之间的注意力，从而在单次复杂提示词推理中同时提升多事件完成度、时间顺序和视频一致性。
-
-**[TTOM: Test-Time Optimization and Memorization for Compositional Video Generation](ttom_test-time_optimization_and_memorization_for_compositional_video_generation.md)**
-
-:   提出 TTOM 框架，在推理时通过优化新增参数将视频生成模型的注意力与 LLM 生成的时空布局对齐，并用参数记忆机制保存历史优化上下文支持复用，在 T2V-CompBench 上相对提升 34%（CogVideoX）和 14%（Wan2.1）。
 
 **[UltraViCo: Breaking Extrapolation Limits in Video Diffusion Transformers](ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers.md)**
 

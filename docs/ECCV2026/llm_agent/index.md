@@ -1,18 +1,21 @@
 ---
 title: >-
-  ECCV2026 LLMAgent论文汇总 · 4篇论文解读
+  ECCV2026 LLMAgent论文汇总 · 5篇论文解读
 description: >-
-  4篇ECCV2026的 LLM Agent 方向论文解读，涵盖布局/合成、LLM、Agent、多模态等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  5篇ECCV2026的 LLM Agent 方向论文解读，涵盖 Agent、模型压缩、布局/合成、LLM、多模态等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ECCV2026"
   - "LLM Agent"
   - "论文解读"
   - "论文笔记"
+  - "Agent"
+  - "模型压缩"
   - "布局/合成"
   - "LLM"
-  - "Agent"
   - "多模态"
 item_list:
+  - u: "quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/"
+    t: "QuantV2X: A Fully Quantized Multi-Agent System for Cooperative Perception"
   - u: "guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/"
     t: "GUIDE: Resolving Domain Bias in GUI Agents through Real-Time Web Video Retrieval and Plug-and-Play Annotation"
   - u: "nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/"
@@ -21,15 +24,21 @@ item_list:
     t: "Think While You Map: Asynchronous Vision-Language Agents for Incremental 3D Scene Graphs"
   - u: "viscritic_visual_state_comparison_as_process_reward_for_gui_agents/"
     t: "VisCritic: Visual State Comparison as Process Reward for GUI Agents"
-item_total: 4
+item_total: 5
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🦾 LLM Agent
 
-**🎞️ ECCV2026** · **4** 篇论文解读
+**🎞️ ECCV2026** · **5** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (42)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (162)](../../ICLR2026/llm_agent/index.md) · [💬 ACL2026 (82)](../../ACL2026/llm_agent/index.md) · [🧪 ICML2026 (59)](../../ICML2026/llm_agent/index.md) · [🤖 AAAI2026 (33)](../../AAAI2026/llm_agent/index.md) · [🧠 NeurIPS2025 (39)](../../NeurIPS2025/llm_agent/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (45)](../../ICLR2027/llm_agent/index.md) · [🤖 AAAI2027 (13)](../../AAAI2027/llm_agent/index.md) · [🧠 NeurIPS2026 (157)](../../NeurIPS2026/llm_agent/index.md) · [💬 EMNLP2026 (34)](../../EMNLP2026/llm_agent/index.md) · [📷 CVPR2026 (45)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (211)](../../ICLR2026/llm_agent/index.md)
+
+🔥 **高频主题：** Agent ×2
+
+**[QuantV2X: A Fully Quantized Multi-Agent System for Cooperative Perception](quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception.md)**
+
+:   QuantV2X 提出首个全量化多智能体 V2X 协作感知系统，通过端到端量化神经网络模型和通信消息表征，在 INT4/INT8 低比特下保持全精度模型 99.8% 的感知精度，同时将系统端到端延迟降低 3.2 倍，在 V2X-Real 数据集上 mAP30 反超全精度基线 +9.5。
 
 **[GUIDE: Resolving Domain Bias in GUI Agents through Real-Time Web Video Retrieval and Plug-and-Play Annotation](guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_.md)**
 

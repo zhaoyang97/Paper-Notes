@@ -13,18 +13,18 @@ tags:
   - "LLM"
   - "问答"
 item_list:
+  - u: "shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/"
+    t: "SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction"
   - u: "analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/"
     t: "AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting"
-  - u: "improving_low-resource_morphological_inflection_via_self-supervised_objectives/"
-    t: "Improving Low-Resource Morphological Inflection via Self-Supervised Objectives"
   - u: "llm_back_gen_treebank/"
     t: "Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing"
+  - u: "improving_low-resource_morphological_inflection_via_self-supervised_objectives/"
+    t: "Improving Low-Resource Morphological Inflection via Self-Supervised Objectives"
   - u: "magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/"
     t: "Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities"
   - u: "qaencoder_aligned_representation/"
     t: "QAEncoder: Towards Aligned Representation Learning in Question Answering Systems"
-  - u: "shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/"
-    t: "SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction"
   - u: "whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/"
     t: "WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning"
 item_total: 7
@@ -39,17 +39,21 @@ item_total: 7
 
 🔥 **高频主题：** 自监督学习 ×4
 
+**[SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction](shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c.md)**
+
+:   提出 SHuBERT（Sign Hidden-Unit BERT），将语音自监督学习模型 HuBERT 的 masked cluster prediction 范式迁移到手语视频——对手部、面部、身体姿态四个流分别聚类并同时预测 masked 帧的聚类标签，在约 984 小时 ASL 视频上预训练后，在翻译/孤立识别/指拼检测多任务上达到公开数据 SOTA。
+
 **[AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting](analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-.md)**
 
 :   提出 AnalyticKWS，一种无需存储历史样本的关键词检测增量学习方法，通过冻结特征提取器 + 递归最小二乘解析解更新分类器，在 GSC 和 SC-100 数据集上超过了所有基于样本回放的方法，且训练时间和内存开销极低。
 
-**[Improving Low-Resource Morphological Inflection via Self-Supervised Objectives](improving_low-resource_morphological_inflection_via_self-supervised_objectives.md)**
-
-:   系统探索 13 种自监督辅助目标（自编码、CMLM、T5-style 等）在极低资源形态变化任务中的效果，发现无标注数据极少时自编码最优，数据增多后字符级 MLM 更好，按形态素边界采样掩码是最有前景的方向。
-
 **[Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing](llm_back_gen_treebank.md)**
 
 :   提出 LLM 反向生成 (LLM Back Generation) 方法，将不完整的跨领域句法树作为输入让 LLM 补全缺失词生成 treebank，并设计 span 级别对比学习预训练策略，实现跨领域成分句法分析的 SOTA 性能。
+
+**[Improving Low-Resource Morphological Inflection via Self-Supervised Objectives](improving_low-resource_morphological_inflection_via_self-supervised_objectives.md)**
+
+:   系统探索 13 种自监督辅助目标（自编码、CMLM、T5-style 等）在极低资源形态变化任务中的效果，发现无标注数据极少时自编码最优，数据增多后字符级 MLM 更好，按形态素边界采样掩码是最有前景的方向。
 
 **[Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities](magnet_augmenting_generative_decoders_with_representation_learning_and_infilling.md)**
 
@@ -58,10 +62,6 @@ item_total: 7
 **[QAEncoder: Towards Aligned Representation Learning in Question Answering Systems](qaencoder_aligned_representation.md)**
 
 :   提出 QAEncoder，一种免训练方法通过蒙特卡洛采样估计文档对应查询的期望嵌入作为文档表示的代理，配合文档指纹保持区分性，在 BEIR 上将 bge-large 从 58.5 提升到 61.8 NDCG@10，零额外存储和延迟开销。
-
-**[SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction](shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c.md)**
-
-:   提出 SHuBERT（Sign Hidden-Unit BERT），将语音自监督学习模型 HuBERT 的 masked cluster prediction 范式迁移到手语视频——对手部、面部、身体姿态四个流分别聚类并同时预测 masked 帧的聚类标签，在约 984 小时 ASL 视频上预训练后，在翻译/孤立识别/指拼检测多任务上达到公开数据 SOTA。
 
 **[WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning](whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con.md)**
 

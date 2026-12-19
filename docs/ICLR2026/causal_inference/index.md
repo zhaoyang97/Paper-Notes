@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 因果推理论文汇总 · 63篇论文解读
 description: >-
-  63篇ICLR2026的因果推理方向论文解读，涵盖对抗鲁棒、LLM、时序预测、推理等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
+  63篇ICLR2026的因果推理方向论文解读，涵盖对抗鲁棒、LLM、推理、时序预测等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想，助你快速跟进AI领域最新研究动态、学术前沿趋势与核心技术突破。
 tags:
   - "ICLR2026"
   - "因果推理"
@@ -10,21 +10,51 @@ tags:
   - "论文笔记"
   - "对抗鲁棒"
   - "LLM"
-  - "时序预测"
   - "推理"
+  - "时序预测"
 item_list:
-  - u: "a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/"
-    t: "A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators"
+  - u: "exploratory_causal_inference_in_saence/"
+    t: "Exploratory Causal Inference in SAEnce"
+  - u: "flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/"
+    t: "Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models"
+  - u: "resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/"
+    t: "Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement"
+  - u: "on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/"
+    t: "On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study"
+  - u: "efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/"
+    t: "Efficient Ensemble Conditional Independence Test Framework for Causal Discovery"
+  - u: "selfreflect_can_llms_communicate_their_internal_answer_distribution/"
+    t: "SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?"
+  - u: "function_induction_and_task_generalization_an_interpretability_study_with_off-by/"
+    t: "Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition"
+  - u: "self-supervised_learning_from_structural_invariance/"
+    t: "Self-Supervised Learning from Structural Invariance"
   - u: "action-guided_attention_for_video_action_anticipation/"
     t: "Action-Guided Attention for Video Action Anticipation"
+  - u: "an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/"
+    t: "An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes"
+  - u: "distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/"
+    t: "Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models"
+  - u: "counterfactual_explanations_on_robust_perceptual_geodesics/"
+    t: "Counterfactual Explanations on Robust Perceptual Geodesics"
+  - u: "debiased_front-door_learners_for_heterogeneous_effects/"
+    t: "Debiased Front-Door Learners for Heterogeneous Effects"
+  - u: "synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/"
+    t: "Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders"
+  - u: "direct_doubly_robust_estimation_of_conditional_quantile_contrasts/"
+    t: "Direct Doubly Robust Estimation of Conditional Quantile Contrasts"
+  - u: "journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/"
+    t: "Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference"
+  - u: "learning_robust_intervention_representations_with_delta_embeddings/"
+    t: "Learning Robust Intervention Representations with Delta Embeddings"
+  - u: "a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/"
+    t: "A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators"
   - u: "activecq_active_estimation_of_causal_quantities/"
     t: "ActiveCQ: Active Estimation of Causal Quantities"
   - u: "adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/"
     t: "Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference"
   - u: "alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/"
     t: "ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization"
-  - u: "an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/"
-    t: "An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes"
   - u: "beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/"
     t: "Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning"
   - u: "carl_preserving_causal_structure_in_representation_learning/"
@@ -43,36 +73,6 @@ item_list:
     t: "Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data"
   - u: "coarse-to-fine_learning_of_dynamic_causal_structures/"
     t: "Coarse-to-Fine Learning of Dynamic Causal Structures"
-  - u: "conditional_independent_component_analysis_for_estimating_causal_structure_with_/"
-    t: "Conditional Independent Component Analysis for Estimating Causal Structure with Latent Variables"
-  - u: "conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/"
-    t: "Conformalized Survival Counterfactuals Prediction for General Right-Censored Data"
-  - u: "counterfactual_explanations_on_robust_perceptual_geodesics/"
-    t: "Counterfactual Explanations on Robust Perceptual Geodesics"
-  - u: "counterfactual_llm-based_framework_for_measuring_rhetorical_style/"
-    t: "Counterfactual LLM-based Framework for Measuring Rhetorical Style"
-  - u: "counterfactual_structural_causal_bandits/"
-    t: "Counterfactual Structural Causal Bandits"
-  - u: "debiased_front-door_learners_for_heterogeneous_effects/"
-    t: "Debiased Front-Door Learners for Heterogeneous Effects"
-  - u: "designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/"
-    t: "Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning"
-  - u: "direct_doubly_robust_estimation_of_conditional_quantile_contrasts/"
-    t: "Direct Doubly Robust Estimation of Conditional Quantile Contrasts"
-  - u: "distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/"
-    t: "Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models"
-  - u: "efficient_and_sharp_off-policy_learning_under_unobserved_confounding/"
-    t: "Efficient and Sharp Off-Policy Learning under Unobserved Confounding"
-  - u: "efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/"
-    t: "Efficient Ensemble Conditional Independence Test Framework for Causal Discovery"
-  - u: "exploratory_causal_inference_in_saence/"
-    t: "Exploratory Causal Inference in SAEnce"
-  - u: "flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/"
-    t: "Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models"
-  - u: "foundation_models_for_causal_inference_via_prior-data_fitted_networks/"
-    t: "Foundation Models for Causal Inference via Prior-Data Fitted Networks"
-  - u: "frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/"
-    t: "Frequency-Domain Better than Time-Domain for Causal Structure Recovery in Dynamical Systems on Networks"
 item_total: 63
 ---
 
@@ -83,15 +83,79 @@ item_total: 63
 
 📌 **同领域跨会议浏览：** [📷 CVPR2026 (4)](../../CVPR2026/causal_inference/index.md) · [💬 ACL2026 (7)](../../ACL2026/causal_inference/index.md) · [🧪 ICML2026 (19)](../../ICML2026/causal_inference/index.md) · [🤖 AAAI2026 (7)](../../AAAI2026/causal_inference/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/causal_inference/index.md) · [📹 ICCV2025 (2)](../../ICCV2025/causal_inference/index.md)
 
-🔥 **高频主题：** 对抗鲁棒 ×4 · LLM ×3 · 时序预测 ×2 · 推理 ×2
+🔥 **高频主题：** 对抗鲁棒 ×4 · LLM ×3 · 推理 ×2 · 时序预测 ×2
 
-**[A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators](a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es.md)**
+**[Exploratory Causal Inference in SAEnce](exploratory_causal_inference_in_saence.md)**
 
-:   本文提出一套基于**相对误差**的 HTE 估计器评估框架：通过精心设计的加权最小二乘损失 + 平衡正则项 + Dragonnet 式神经网络，使相对误差估计在**结果回归模型设定错误**时仍保持 $\sqrt{n}$ 一致、渐近正态、置信区间有效（只需倾向得分模型正确），从而可靠地比较不同 HTE 估计器；并顺带衍生出一个聚合式 HTE 学习算法。
+:   本文提出"探索性因果推断"范式：不再让科学家事先假设要测什么效应，而是用基础模型+稀疏自编码器把高维原始观测（如蚂蚁行为视频）映射成可解释的神经通道，再用一个名为 **Neural Effect Search** 的递归分层检验算法，从数据里自动发现随机对照试验中被处理（treatment）真正影响的未知结果变量。
+
+**[Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models](flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere.md)**
+
+:   系统研究偏好模型对五种表面特征（冗长、结构化、术语、谄媚、模糊）的过度依赖——通过因果反事实对量化偏差来源于训练数据的分布不平衡，并提出基于**反事实数据增强 (CDA)** 的后训练方法，将模型与人类判断的平均失校准率从 39.4% 降至 32.5%。
+
+**[Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement](resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement.md)**
+
+:   提出 Knowledgeable-R1，一个基于强化学习的框架，通过联合采样参数知识（PK）和上下文知识（CK）的轨迹，结合局部/全局优势计算和自适应不对称优势变换，使 LLM 在 RAG 场景中能够抵抗误导性检索上下文的干扰，同时保留对可靠上下文的利用能力。
+
+**[On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study](on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study.md)**
+
+:   提出基于结构因果模型（SCM）的分解式评估框架，将 LLM 的反事实推理拆分为四个阶段（因果变量识别→因果图构建→干预识别→结果推理），在 11 个多模态数据集上系统诊断 LLM 在各阶段的能力瓶颈，并提出工具增强和高级 elicitation 策略来改善性能。
+
+**[Efficient Ensemble Conditional Independence Test Framework for Causal Discovery](efficient_ensemble_conditional_independence_test_framework_for_causal_discovery.md)**
+
+:   提出 E-CIT（集成条件独立性检验）框架，通过将数据分割为子集后独立执行检验并基于**稳定分布**的 p 值聚合方法合并结果，将任意条件独立性检验的计算复杂度降至关于样本量线性，同时在重尾噪声和真实数据等复杂场景下保持甚至提升检验功效。
+
+**[SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?](selfreflect_can_llms_communicate_their_internal_answer_distribution.md)**
+
+:   提出SelfReflect度量指标——一个衡量LLM自述不确定性摘要与其真实内部答案分布之间差异的信息论距离，发现现代LLM普遍无法自主反映内部不确定性，但通过采样多个输出并反馈到上下文中可以生成忠实的不确定性摘要。
+
+**[Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition](function_induction_and_task_generalization_an_interpretability_study_with_off-by.md)**
+
+:   通过 off-by-one addition（如 1+1=3, 2+2=5）这一反事实任务，利用 path patching 发现大语言模型内部存在 **function induction** 机制——一种超越 token 级别 pattern matching、在函数级别进行归纳推理的注意力头电路，并证明该机制可跨任务复用。
+
+**[Self-Supervised Learning from Structural Invariance](self-supervised_learning_from_structural_invariance.md)**
+
+:   提出 AdaSSL，通过引入潜变量建模正样本对之间的条件不确定性，推导出互信息的变分下界，使 SSL 能够处理自然配对数据中的复杂（多模态、异方差）条件分布，在因果表征学习、细粒度图像理解和视频世界模型上均优于基线。
 
 **[Action-Guided Attention for Video Action Anticipation](action-guided_attention_for_video_action_anticipation.md)**
 
 :   提出动作引导注意力 (AGA) 机制，用模型自身的动作预测序列作为注意力的 Query 和 Key（而非像素特征），结合自适应门控融合历史上下文和当前帧特征，在 EPIC-Kitchens-100 上实现从验证集到测试集的良好泛化，同时支持训练后的可解释性分析。
+
+**[An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes](an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes.md)**
+
+:   将因果推断中的半参数效率理论系统引入MDP的Q函数估计，证明经典的Q-regression和FQE本质上是有plug-in偏差的朴素学习器，并提出DRQQ-learner——一个同时具备双重鲁棒性、Neyman正交性和准oracle效率的元学习器，通过推导有效影响函数(EIF)构造去偏二阶段损失，在Taxi和Frozen Lake环境中全面超越基线方法。
+
+**[Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models](distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_.md)**
+
+:   首次在线性非高斯设定下、不依赖任何结构假设，给出了含潜变量和环的因果图之间分布等价性的完整图准则，核心工具是新提出的**边秩约束**（edge rank constraints），据此开发了遍历等价类和从数据恢复因果模型的算法——这是参数化因果模型中首个无结构假设的等价性刻画和发现方法。
+
+**[Counterfactual Explanations on Robust Perceptual Geodesics](counterfactual_explanations_on_robust_perceptual_geodesics.md)**
+
+:   提出 PCG（Perceptual Counterfactual Geodesic）方法，在鲁棒感知流形上通过测地线优化生成语义忠实的反事实解释，两阶段优化确保路径既感知自然又达到目标类别，在 AFHQ 上 FID=8.3 远优于 RSGD 的 12.9。
+
+**[Debiased Front-Door Learners for Heterogeneous Effects](debiased_front-door_learners_for_heterogeneous_effects.md)**
+
+:   本文把 back-door 设定下成熟的 DR-Learner 与 R-Learner 移植到**前门(front-door)识别**场景，提出 FD-DR-Learner 和 FD-R-Learner 两个去偏估计器，即使 nuisance 函数只以 $n^{-1/4}$ 的慢速率收敛，条件前门效应 $\tau(C)$ 仍能达到 quasi-oracle 速率。
+
+**[Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders](synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_.md)**
+
+:   提出 L-GMVAE（标签条件高斯混合 VAE）和 LAPACE 算法，通过在潜空间中学习每个类别的多个高斯聚类中心，然后从输入潜表征到目标类别中心进行线性插值，生成路径式反事实解释，同时保证有效性、似合性、多样性和对输入扰动的完美鲁棒性。
+
+**[Direct Doubly Robust Estimation of Conditional Quantile Contrasts](direct_doubly_robust_estimation_of_conditional_quantile_contrasts.md)**
+
+:   提出首个对条件分位数比较器 (CQC) 的**直接估计方法**，通过显式参数化 CQC 并结合双重鲁棒梯度下降，在理论上保持双重鲁棒性的同时，实验中在估计精度、可解释性和计算效率上全面优于现有的间接反演方法。
+
+**[Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference](journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_.md)**
+
+:   针对网络干扰下 A/B 测试中 GATE 估计的高方差问题，提出 Mean-in-Interior (MII) 估计器——仅对 cluster 内部节点取均值，大幅降低方差；再通过反事实预测器进行协变量偏移校正，得到增广版 AMII 估计器，同时实现低偏差和低方差。
+
+**[Learning Robust Intervention Representations with Delta Embeddings](learning_robust_intervention_representations_with_delta_embeddings.md)**
+
+:   提出因果 Delta 嵌入（CDE）框架，将干预/动作表示为预干预和后干预状态在潜空间中的向量差，通过独立性、稀疏性和不变性三种约束学习鲁棒的干预表示，在 Causal Triplet 挑战中显著超越基线的 OOD 泛化性能，且能自动发现反义动作的反平行语义结构。
+
+**[A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators](a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es.md)**
+
+:   本文提出一套基于**相对误差**的 HTE 估计器评估框架：通过精心设计的加权最小二乘损失 + 平衡正则项 + Dragonnet 式神经网络，使相对误差估计在**结果回归模型设定错误**时仍保持 $\sqrt{n}$ 一致、渐近正态、置信区间有效（只需倾向得分模型正确），从而可靠地比较不同 HTE 估计器；并顺带衍生出一个聚合式 HTE 学习算法。
 
 **[ActiveCQ: Active Estimation of Causal Quantities](activecq_active_estimation_of_causal_quantities.md)**
 
@@ -104,10 +168,6 @@ item_total: 63
 **[ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization](alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o.md)**
 
 :   针对短视频平台「消费驱动创作」场景中无真值标签、又存在系统级隐混淆的归因难题，本文用**前门准则 + 对抗式学习的代理中介**把每个消费触点对「用户是否上传」的因果 uplift 识别出来，并用对比学习保证大动作空间下的 overlap，在快手 4 亿 DAU 真实系统上把上传 AUC 提到 0.907（相对 SOTA +40%）、单位曝光效率提升 670%。
-
-**[An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes](an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes.md)**
-
-:   将因果推断中的半参数效率理论系统引入MDP的Q函数估计，证明经典的Q-regression和FQE本质上是有plug-in偏差的朴素学习器，并提出DRQQ-learner——一个同时具备双重鲁棒性、Neyman正交性和准oracle效率的元学习器，通过推导有效影响函数(EIF)构造去偏二阶段损失，在Taxi和Frozen Lake环境中全面超越基线方法。
 
 **[Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning](beyond_dags_a_latent_partial_causal_model_for_multimodal_learning.md)**
 
@@ -153,10 +213,6 @@ item_total: 63
 
 :   在「一般右删失 + 不同治疗方案」的临床场景下，本文用势结果框架 + 加权 conformal prediction 为反事实生存时间构造下预测界 (LPB)，把先前方法只能给出的 PAC 近似覆盖升级为**精确边际覆盖**，且对模型设定误差具有双重稳健性。
 
-**[Counterfactual Explanations on Robust Perceptual Geodesics](counterfactual_explanations_on_robust_perceptual_geodesics.md)**
-
-:   提出 PCG（Perceptual Counterfactual Geodesic）方法，在鲁棒感知流形上通过测地线优化生成语义忠实的反事实解释，两阶段优化确保路径既感知自然又达到目标类别，在 AFHQ 上 FID=8.3 远优于 RSGD 的 12.9。
-
 **[Counterfactual LLM-based Framework for Measuring Rhetorical Style](counterfactual_llm-based_framework_for_measuring_rhetorical_style.md)**
 
 :   这篇论文提出一个反事实 LLM 测量框架：在固定论文方法、实验和结果等实质内容 $X$ 的前提下，让不同修辞 persona 生成同一论文的反事实摘要，再用 LLM Judge 的成对比较和 Bradley-Terry 模型把抽象的“修辞强度” $Z$ 标定成连续分数；在 8,485 篇 ICLR 投稿上的实证分析显示，更强的愿景式修辞显著预测引用和媒体关注，并且 2023 年后的修辞增强与 LLM 写作辅助采用高度相关。
@@ -165,37 +221,13 @@ item_total: 63
 
 :   本文把结构因果 bandit（SCB）从 Pearl 因果层级的 L1/L2（观测+干预）层提升到 L3（反事实）层，提出 CTF-SCB 框架，把"如果某下游变量当初听到的是 $x'$ 而非 $x$ 会怎样"这类可实现的反事实动作纳入臂空间，并用一套图论刻画（CTF-MIS / CTF-POMIS / 反事实 regime 图）把指数级的臂空间剪到只剩"可能最优"的代表性子集，配标准 bandit 求解器即可拿到更低的累积 regret。
 
-**[Debiased Front-Door Learners for Heterogeneous Effects](debiased_front-door_learners_for_heterogeneous_effects.md)**
-
-:   本文把 back-door 设定下成熟的 DR-Learner 与 R-Learner 移植到**前门(front-door)识别**场景，提出 FD-DR-Learner 和 FD-R-Learner 两个去偏估计器，即使 nuisance 函数只以 $n^{-1/4}$ 的慢速率收敛，条件前门效应 $\tau(C)$ 仍能达到 quasi-oracle 速率。
-
 **[Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning](designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l.md)**
 
 :   针对"在时序实验里如何分配处理（新策略 vs 旧策略）才能让 ATE 估计的 MSE 最小"这个 A/B 测试设计问题，本文先用一个不可能性定理证明"不看全历史的分配策略必然次优"，再用 Transformer 把全历史编码成状态、用 double deep Q-network 直接以 MSE 作为（负）奖励来学最优分配策略，在合成数据、派单模拟器和真实网约车数据上 MSE 一致低于各类 switchback / MDP 设计。
 
-**[Direct Doubly Robust Estimation of Conditional Quantile Contrasts](direct_doubly_robust_estimation_of_conditional_quantile_contrasts.md)**
-
-:   提出首个对条件分位数比较器 (CQC) 的**直接估计方法**，通过显式参数化 CQC 并结合双重鲁棒梯度下降，在理论上保持双重鲁棒性的同时，实验中在估计精度、可解释性和计算效率上全面优于现有的间接反演方法。
-
-**[Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models](distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_.md)**
-
-:   首次在线性非高斯设定下、不依赖任何结构假设，给出了含潜变量和环的因果图之间分布等价性的完整图准则，核心工具是新提出的**边秩约束**（edge rank constraints），据此开发了遍历等价类和从数据恢复因果模型的算法——这是参数化因果模型中首个无结构假设的等价性刻画和发现方法。
-
 **[Efficient and Sharp Off-Policy Learning under Unobserved Confounding](efficient_and_sharp_off-policy_learning_under_unobserved_confounding.md)**
 
 :   本文为"存在未观测混淆"的个性化离线策略学习推导了价值函数锐界的**闭式表达 + 半参数有效估计量**，把原本不稳定的 minimax 优化化简为一次普通最小化，并证明最小化该估计量即可得到最优的混淆鲁棒策略。
-
-**[Efficient Ensemble Conditional Independence Test Framework for Causal Discovery](efficient_ensemble_conditional_independence_test_framework_for_causal_discovery.md)**
-
-:   提出 E-CIT（集成条件独立性检验）框架，通过将数据分割为子集后独立执行检验并基于**稳定分布**的 p 值聚合方法合并结果，将任意条件独立性检验的计算复杂度降至关于样本量线性，同时在重尾噪声和真实数据等复杂场景下保持甚至提升检验功效。
-
-**[Exploratory Causal Inference in SAEnce](exploratory_causal_inference_in_saence.md)**
-
-:   本文提出"探索性因果推断"范式：不再让科学家事先假设要测什么效应，而是用基础模型+稀疏自编码器把高维原始观测（如蚂蚁行为视频）映射成可解释的神经通道，再用一个名为 **Neural Effect Search** 的递归分层检验算法，从数据里自动发现随机对照试验中被处理（treatment）真正影响的未知结果变量。
-
-**[Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models](flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere.md)**
-
-:   系统研究偏好模型对五种表面特征（冗长、结构化、术语、谄媚、模糊）的过度依赖——通过因果反事实对量化偏差来源于训练数据的分布不平衡，并提出基于**反事实数据增强 (CDA)** 的后训练方法，将模型与人类判断的平均失校准率从 39.4% 降至 32.5%。
 
 **[Foundation Models for Causal Inference via Prior-Data Fitted Networks](foundation_models_for_causal_inference_via_prior-data_fitted_networks.md)**
 
@@ -204,10 +236,6 @@ item_total: 63
 **[Frequency-Domain Better than Time-Domain for Causal Structure Recovery in Dynamical Systems on Networks](frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami.md)**
 
 :   针对网络化动态系统的因果图恢复，本文从理论上证明频域 Wiener 滤波比时域更快（FFT 带来 $O(L^2/\log N)$ 加速），并发现频域复数估计独有的**相位信息**可在一大类网络上直接读出骨架与共同子节点（colliders），由此提出无需组合式 CI 测试的 "Wiener-Phase" 算法。
-
-**[Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition](function_induction_and_task_generalization_an_interpretability_study_with_off-by.md)**
-
-:   通过 off-by-one addition（如 1+1=3, 2+2=5）这一反事实任务，利用 path patching 发现大语言模型内部存在 **function induction** 机制——一种超越 token 级别 pattern matching、在函数级别进行归纳推理的注意力头电路，并证明该机制可跨任务复用。
 
 **[GDR-learners: Orthogonal Learning of Generative Models for Potential Outcomes](gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes.md)**
 
@@ -233,10 +261,6 @@ item_total: 63
 
 :   针对时序数据中"远古历史值直接影响当下"导致的虚假因果（长程 carry-over 混淆），本文先用证明把"OLS 打分→QR 分解的 R 矩阵对角线"与真实拓扑序绑定，再用有限步历史回归残差消除长程混淆，最后用 DQN 以 R 矩阵为状态高效搜索最优变量序，提出 LEVER 方法。
 
-**[Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference](journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_.md)**
-
-:   针对网络干扰下 A/B 测试中 GATE 估计的高方差问题，提出 Mean-in-Interior (MII) 估计器——仅对 cluster 内部节点取均值，大幅降低方差；再通过反事实预测器进行协变量偏移校正，得到增广版 AMII 估计器，同时实现低偏差和低方差。
-
 **[Learning Dynamic Causal Graphs Under Parametric Uncertainty via Polynomial Chaos Expansions](learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos.md)**
 
 :   把每条因果边的强度从"静态权重"升级成"操作参数 $\xi$ 的函数"，用多项式混沌展开 (PCE) 把这个函数学出来，从而发现随运行工况动态变化的因果结构，并给出可证明的可识别性与收敛保证。
@@ -244,10 +268,6 @@ item_total: 63
 **[Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects](learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects.md)**
 
 :   本文提出 **EGONETGNN**，用图神经网络**自动学习**网络同伴效应中的"暴露映射函数"（exposure mapping function），无需人工指定"被多少治疗过的邻居影响"，从而在影响机制未知、依赖局部结构（三角、聚类系数、属性相似度）时仍能稳健估计异质同伴效应。
-
-**[Learning Robust Intervention Representations with Delta Embeddings](learning_robust_intervention_representations_with_delta_embeddings.md)**
-
-:   提出因果 Delta 嵌入（CDE）框架，将干预/动作表示为预干预和后干预状态在潜空间中的向量差，通过独立性、稀疏性和不变性三种约束学习鲁棒的干预表示，在 Causal Triplet 挑战中显著超越基线的 OOD 泛化性能，且能自动发现反义动作的反平行语义结构。
 
 **[LLMs Struggle to Balance Reasoning and World Knowledge in Causal Narrative Understanding](llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under.md)**
 
@@ -277,10 +297,6 @@ item_total: 63
 
 :   本文为「避免坏未来」(AUF) 问题提出一个新的影响力度量 **influence power (InP)**——衡量「主动改动某个可操作变量」相比「让它自然发生」能把目标成功概率提高多少，并通过理论证明影响力与因果效应并不等价（弱因果甚至非因果变量也可能高度有用），最后用蒙特卡洛树搜索给出可从观测数据估计该量的实用算法。
 
-**[On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study](on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study.md)**
-
-:   提出基于结构因果模型（SCM）的分解式评估框架，将 LLM 的反事实推理拆分为四个阶段（因果变量识别→因果图构建→干预识别→结果推理），在 11 个多模态数据集上系统诊断 LLM 在各阶段的能力瓶颈，并提出工具增强和高级 elicitation 策略来改善性能。
-
 **[On the Identifiability of Causal Graphs with the Invariance Principle](on_the_identifiability_of_causal_graphs_with_the_invariance_principle.md)**
 
 :   本文证明在机制不变、噪声分布跨环境发生足够方差缩放的条件下，任意非线性可逆结构因果模型的完整因果图可由基础环境加两个辅助环境唯一识别，并用跟随证明思路的合成实验验证了这一可识别性现象。
@@ -301,29 +317,13 @@ item_total: 63
 
 :   本文提出一种利用「分层知识」(tiered knowledge) 从因果图中**删边**的方法，在保持 (条件) 因果效应可识别性不变的前提下，把识别问题约简到一张更小的子图上，并据此设计了一个 query-specific 因果发现算法，相比已有方法可获得指数级加速。
 
-**[Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement](resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement.md)**
-
-:   提出 Knowledgeable-R1，一个基于强化学习的框架，通过联合采样参数知识（PK）和上下文知识（CK）的轨迹，结合局部/全局优势计算和自适应不对称优势变换，使 LLM 在 RAG 场景中能够抵抗误导性检索上下文的干扰，同时保留对可靠上下文的利用能力。
-
 **[Score-based Greedy Search for Structure Identification of Partially Observed Causal Models](score-based_greedy_search_for_structure_identification_of_partially_observed_cau.md)**
 
 :   本文提出第一个带可识别性保证的、面向含隐变量因果模型的**分数贪婪搜索**方法 LGES：先用似然分数 + 最小维度建立"代数等价"判据，再用 Generalized N Factor Model（GNFM）这一弱图结构假设把代数等价收紧到马尔可夫等价类，最后用两个删边算子驱动的两阶段贪婪搜索高效恢复包含隐变量在内的整张结构，在小样本和真实心理学数据上都优于现有约束类方法。
 
-**[Self-Supervised Learning from Structural Invariance](self-supervised_learning_from_structural_invariance.md)**
-
-:   提出 AdaSSL，通过引入潜变量建模正样本对之间的条件不确定性，推导出互信息的变分下界，使 SSL 能够处理自然配对数据中的复杂（多模态、异方差）条件分布，在因果表征学习、细粒度图像理解和视频世界模型上均优于基线。
-
-**[SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?](selfreflect_can_llms_communicate_their_internal_answer_distribution.md)**
-
-:   提出SelfReflect度量指标——一个衡量LLM自述不确定性摘要与其真实内部答案分布之间差异的信息论距离，发现现代LLM普遍无法自主反映内部不确定性，但通过采样多个输出并反馈到上下文中可以生成忠实的不确定性摘要。
-
 **[Stochastic Neural Networks for Causal Inference with Missing Confounders](stochastic_neural_networks_for_causal_inference_with_missing_confounders.md)**
 
 :   本文提出 CI-StoNet：用一个随机神经网络（StoNet）把因果 DAG 的马尔可夫分解直接编码进网络结构，再用自适应随机梯度哈密顿蒙特卡洛（SGHMC）一边插补缺失的隐混杂因子、一边估计稀疏网络参数，从而在「没观测到全部混杂因子」的观测数据上给出有模型级可识别性保证、且非线性建模能力强的因果效应估计。
-
-**[Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders](synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_.md)**
-
-:   提出 L-GMVAE（标签条件高斯混合 VAE）和 LAPACE 算法，通过在潜空间中学习每个类别的多个高斯聚类中心，然后从输入潜表征到目标类别中心进行线性插值，生成路径式反事实解释，同时保证有效性、似合性、多样性和对输入扰动的完美鲁棒性。
 
 **[TCD-Arena: Assessing Robustness of Time Series Causal Discovery Methods Against Assumption Violations](tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a.md)**
 

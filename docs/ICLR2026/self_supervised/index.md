@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 自监督/表示学习论文汇总 · 81篇论文解读
+  ICLR2026 自监督/表示学习论文汇总 · 82篇论文解读
 description: >-
-  81篇ICLR2026的自监督/表示学习方向论文解读，涵盖自监督学习、对齐/RLHF、持续学习、对抗鲁棒、多模态、时序预测等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  82篇ICLR2026的自监督/表示学习方向论文解读，涵盖自监督学习、对齐/RLHF、持续学习、对抗鲁棒、多模态、时序预测等方向。覆盖该方向前沿研究进展与技术创新，每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICLR2026"
   - "自监督/表示学习"
@@ -15,12 +15,46 @@ tags:
   - "多模态"
   - "时序预测"
 item_list:
+  - u: "infonce_induces_gaussian_distribution/"
+    t: "InfoNCE Induces Gaussian Distribution"
+  - u: "difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/"
+    t: "Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective"
+  - u: "plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/"
+    t: "Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models"
+  - u: "uncover_underlying_correspondence_for_robust_multi-view_clustering/"
+    t: "Uncover Underlying Correspondence for Robust Multi-view Clustering"
+  - u: "ponderlm_pretraining_language_models_to_ponder_in_continuous_space/"
+    t: "PonderLM: Pretraining Language Models to Ponder in Continuous Space"
+  - u: "fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/"
+    t: "Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning"
+  - u: "regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/"
+    t: "Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models"
+  - u: "snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/"
+    t: "SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty"
+  - u: "maximizing_asynchronicity_in_event-based_neural_networks/"
+    t: "Maximizing Asynchronicity in Event-based Neural Networks"
+  - u: "why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/"
+    t: "Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning"
+  - u: "chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/"
+    t: "Chart Deep Research in LVLMs via Parallel Relative Policy Optimization"
+  - u: "exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c/"
+    t: "Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification"
+  - u: "maximizing_incremental_information_entropy_for_contrastive_learning/"
+    t: "Maximizing Incremental Information Entropy for Contrastive Learning"
+  - u: "soft_equivariance_regularization_for_invariant_self-supervised_learning/"
+    t: "Soft Equivariance Regularization for Invariant Self-Supervised Learning"
+  - u: "splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/"
+    t: "Splat and Distill: Augmenting Teachers with Feed-Forward 3D Reconstruction for 3D-Aware Distillation"
+  - u: "temporal_slowness_in_central_vision_drives_semantic_object_learning/"
+    t: "Temporal Slowness in Central Vision Drives Semantic Object Learning"
+  - u: "test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/"
+    t: "Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting"
+  - u: "adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/"
+    t: "Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts"
   - u: "a_bayesian_nonparametric_framework_for_learning_disentangled_representations/"
     t: "A Bayesian Nonparametric Framework for Learning Disentangled Representations"
   - u: "adaptive_gaussian_expansion_for_on-the-fly_category_discovery/"
     t: "Adaptive Gaussian Expansion for On-the-fly Category Discovery"
-  - u: "adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/"
-    t: "Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts"
   - u: "adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/"
     t: "Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning"
   - u: "architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/"
@@ -41,51 +75,89 @@ item_list:
     t: "Bures-Isotropy Alignment: Manifold Learning of Generalized Category Discovery"
   - u: "carl_camera-agnostic_representation_learning_for_spectral_image_analysis/"
     t: "CARL: Camera-Agnostic Representation Learning for Spectral Image Analysis"
-  - u: "chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/"
-    t: "Chart Deep Research in LVLMs via Parallel Relative Policy Optimization"
-  - u: "cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/"
-    t: "CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning"
-  - u: "contrastive_predictive_coding_done_right_for_mutual_information_estimation/"
-    t: "Contrastive Predictive Coding Done Right for Mutual Information Estimation"
-  - u: "csrv2_unlocking_ultra-sparse_embeddings/"
-    t: "CSRv2: Unlocking Ultra-Sparse Embeddings"
-  - u: "debiased_and_denoised_representation_learning_for_incomplete_multi-view_clusteri/"
-    t: "Debiased and Denoised Representation Learning for Incomplete Multi-view Clustering"
-  - u: "detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/"
-    t: "Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning"
-  - u: "difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/"
-    t: "Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective"
-  - u: "disentangled_representation_learning_through_unsupervised_symmetry_group_discove/"
-    t: "Disentangled representation learning through unsupervised symmetry group discovery"
-  - u: "disentanglement_of_variations_with_multimodal_generative_modeling/"
-    t: "Disentanglement of Variations with Multimodal Generative Modeling"
-  - u: "disentangling_the_factors_of_convergence_between_brains_and_dinov3/"
-    t: "Disentangling the Factors of Convergence between Brains and DINOv3"
-  - u: "diveq_differentiable_vector_quantization_using_the_reparameterization_trick/"
-    t: "DiVeQ: Differentiable Vector Quantization Using the Reparameterization Trick"
-  - u: "diverse_dictionary_learning/"
-    t: "Diverse Dictionary Learning"
-  - u: "dual_perspectives_on_non-contrastive_self-supervised_learning/"
-    t: "Dual Perspectives on Non-Contrastive Self-Supervised Learning"
-  - u: "equivariant_splitting_self-supervised_learning_from_incomplete_data/"
-    t: "Equivariant Splitting: Self-supervised learning from incomplete data"
-  - u: "exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c/"
-    t: "Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification"
-  - u: "fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/"
-    t: "FedOpenMatch: Towards Semi-Supervised Federated Learning in Open-Set Environments"
-  - u: "fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/"
-    t: "Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning"
-item_total: 81
+item_total: 82
 ---
 
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🔄 自监督/表示学习
 
-**🔬 ICLR2026** · **81** 篇论文解读
+**🔬 ICLR2026** · **82** 篇论文解读
 
-📌 **同领域跨会议浏览：** [📷 CVPR2026 (91)](../../CVPR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/self_supervised/index.md) · [🧠 NeurIPS2025 (34)](../../NeurIPS2025/self_supervised/index.md) · [📹 ICCV2025 (13)](../../ICCV2025/self_supervised/index.md)
+📌 **同领域跨会议浏览：** [🔬 ICLR2027 (7)](../../ICLR2027/self_supervised/index.md) · [🧠 NeurIPS2026 (9)](../../NeurIPS2026/self_supervised/index.md) · [🎞️ ECCV2026 (3)](../../ECCV2026/self_supervised/index.md) · [📷 CVPR2026 (97)](../../CVPR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md)
 
 🔥 **高频主题：** 自监督学习 ×14 · 对齐/RLHF ×7 · 持续学习 ×5 · 对抗鲁棒 ×4 · 多模态 ×3
+
+**[InfoNCE Induces Gaussian Distribution](infonce_induces_gaussian_distribution.md)**
+
+:   从理论上证明 InfoNCE 损失函数在两种互补机制下会诱导表征趋向高斯分布：经验理想化路线（对齐+球面均匀性→高斯）和正则化路线（消失正则项→各向同性高斯），并在合成数据和 CIFAR-10 上验证。
+
+**[Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective](difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect.md)**
+
+:   通过相似度图模型理论分析严格证明"困难样本"（跨类高相似度样本对）会损害无监督对比学习性能——困难样本使泛化误差界严格恶化，提出删除困难样本、调节 margin 和温度缩放三种理论指导的缓解策略，在 TinyImageNet 上带来高达 10.42% 的线性探测准确率提升。这一发现是反直觉的：深度学习中通常"更多数据更好"，但对比学习中精心移除困难样本反而有益。
+
+**[Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models](plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m.md)**
+
+:   CompSLOT 用 Slot Attention 从冻结 ViT 里无监督拆出图像的概念槽，再选出与类别相关的「原语」并把原语两两相似度对比蒸馏进任意持续学习器的 logits，从而以即插即用的方式给一大批基于基础模型的持续学习方法普遍涨点、缓解灾难性遗忘。
+
+**[Uncover Underlying Correspondence for Robust Multi-view Clustering](uncover_underlying_correspondence_for_robust_multi-view_clustering.md)**
+
+:   这篇论文把带噪多视图聚类中的跨视图对应关系看作隐藏变量，提出 CorreGen 用 EM 框架在嵌入空间里生成软对应分布，并通过 GMM 边际估计与虚拟样本机制同时处理同类样本被误当负例、错配样本和无法对齐样本，从而显著提升噪声对应场景下的聚类鲁棒性。
+
+**[PonderLM: Pretraining Language Models to Ponder in Continuous Space](ponderlm_pretraining_language_models_to_ponder_in_continuous_space.md)**
+
+:   提出 PonderLM，在预训练阶段引入"沉思"机制——将预测概率分布加权求和为连续嵌入后反复前向传播，无需标注数据或强化学习，使 2.8B 模型在 9 个下游任务上超越 6.9B 模型。
+
+**[Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning](fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce.md)**
+
+:   受果蝇嗅觉回路启发，提出 Fly-CL 框架，通过稀疏随机投影+top-k操作+流式岭分类三阶段渐进去相关，在预训练模型持续学习中大幅降低训练时间的同时达到SOTA水平。
+
+**[Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models](regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found.md)**
+
+:   提出 Regularized Latent Dynamics Prediction (RLDP)，通过在自监督的潜空间下一状态预测目标上添加简单的正交正则化来维持特征多样性，在零样本 RL 中匹配甚至超越复杂的 SOTA 表示学习方法，特别是在低覆盖率场景下优势显著。
+
+**[SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty](snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i.md)**
+
+:   SNAP-UQ 提出一种面向 TinyML 场景的单次前向传播不确定性估计方法：在骨干网络的选定层附加微型 int8 预测头，用自监督方式预测下一层的激活统计量，将实际激活与预测之间的偏差（"surprisal"）聚合为不确定性分数，无需额外前向传播、时序缓冲或集成，仅增加几十 KB 闪存即可在微控制器上实现可靠的分布偏移检测和故障检测。
+
+**[Maximizing Asynchronicity in Event-based Neural Networks](maximizing_asynchronicity_in_event-based_neural_networks.md)**
+
+:   提出EVA框架，将事件类比为语言token，用基于RWKV-6的线性注意力异步编码器实现逐事件特征更新，结合多表示预测(MRP)+下一表示预测(NRP)的自监督学习获得可泛化特征，首次在异步-同步(A2S)范式中成功完成高难度目标检测任务(Gen1数据集0.477 mAP)。
+
+**[Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning](why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic.md)**
+
+:   诊断出原型自监督学习中部分原型坍缩的根因是编码器与原型的联合优化导致的快捷学习，提出全解耦训练策略——用在线 GMM 独立估计原型——彻底消除坍缩并提升下游性能。
+
+**[Chart Deep Research in LVLMs via Parallel Relative Policy Optimization](chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization.md)**
+
+:   提出 PRPO（Parallel Relative Policy Optimization），通过在奖励维度和数据类型两个层面做并行解耦优化，解决 GRPO 在多维奖励信号干扰和异构数据梯度冲突下的训练瓶颈；同时构建 MCDR-Bench，基于"错误唯一性原则"将主观生成评估转化为客观错误识别，实现图表深度研究能力的量化评估。
+
+**[Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification](exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c.md)**
+
+:   发现病理基础模型特征具有低维流形几何结构（有效秩仅29.7/512维），而线性层会破坏这种结构导致少样本过拟合，提出即插即用的MR Block（冻结随机矩阵做几何锚+低秩残差路径做任务适配）在少样本WSI分类上达到SOTA。
+
+**[Maximizing Incremental Information Entropy for Contrastive Learning](maximizing_incremental_information_entropy_for_contrastive_learning.md)**
+
+:   提出IE-CL（Incremental-Entropy Contrastive Learning）框架，通过显式优化增强视图间的熵增益（而非仅最大化互信息），将编码器视为信息瓶颈并联合优化可学习变换（生成熵）与编码器正则化器（保留熵），在小batch设置下一致提升CIFAR-10/100、STL-10和ImageNet上的对比学习性能，且核心模块可即插即用集成到现有框架。
+
+**[Soft Equivariance Regularization for Invariant Self-Supervised Learning](soft_equivariance_regularization_for_invariant_self-supervised_learning.md)**
+
+:   提出 SER（Soft Equivariance Regularization），通过在 ViT 中间层施加软等变正则化、在最终层保持不变性目标的层解耦设计，在不引入额外模块的情况下，为不变性 SSL 方法（MoCo-v3, DINO, Barlow Twins）带来一致的分类精度和鲁棒性提升。
+
+**[Splat and Distill: Augmenting Teachers with Feed-Forward 3D Reconstruction for 3D-Aware Distillation](splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d.md)**
+
+:   在 student-teacher 蒸馏框架中，用预训练的前馈式 3D 重建模型（MVSplat）增强 teacher，将 2D 特征提升到 3D Gaussian 表示后渲染到新视角，从而让 student 学到几何一致的 3D-aware 2D 特征，在深度估计、法线估计、语义分割和多视图对应等下游任务上全面超越现有方法。
+
+**[Temporal Slowness in Central Vision Drives Semantic Object Learning](temporal_slowness_in_central_vision_drives_semantic_object_learning.md)**
+
+:   通过模拟人类中央视觉（注视点裁剪）和时间慢性原则（时间对比学习），在 Ego4D 数据上训练 SSL 模型，发现两者组合能有效提升语义对象表征——中央视觉强化前景提取，时间慢性在注视凝视期间蒸馏语义信息。
+
+**[Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting](test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting.md)**
+
+:   提出 Chroma——小型预训练时序模型组合（portfolio）框架：从通用模型通过后训练（post-training）产出频率/领域专家（训练加速 10×），测试时通过模型选择或贪心集成组合，4M 参数的 portfolio 在 Chronos Benchmark II 上匹配 205M-500M 参数的大型单体模型性能，同时推理计算远低于 test-time fine-tuning。
+
+**[Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts](adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat.md)**
+
+:   提出AdaTTT框架，通过动态特征感知self-supervised学习（自适应掩码策略）和原型引导的部分最优传输对齐，在ICU多中心EHR数据上实现鲁棒的测试时适应，用于提前24小时预测有创机械通气需求。
 
 **[A Bayesian Nonparametric Framework for Learning Disentangled Representations](a_bayesian_nonparametric_framework_for_learning_disentangled_representations.md)**
 
@@ -94,10 +166,6 @@ item_total: 81
 **[Adaptive Gaussian Expansion for On-the-fly Category Discovery](adaptive_gaussian_expansion_for_on-the-fly_category_discovery.md)**
 
 :   本文先证明了"即时类别发现"（OCD）任务存在一个被现有哈希方法忽视的性能下界，进而把 OCD 拆成"开放集识别 + 实时新类发现"两个子任务，用软阈值先把已知类直接判出，再用基于多元高斯密度的自适应高斯扩展（AGE）在线增量地聚出新类，在多个数据集上把整体准确率平均拉高约 10%。
-
-**[Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts](adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat.md)**
-
-:   提出AdaTTT框架，通过动态特征感知self-supervised学习（自适应掩码策略）和原型引导的部分最优传输对齐，在ICU多中心EHR数据上实现鲁棒的测试时适应，用于提前24小时预测有创机械通气需求。
 
 **[Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning](adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary.md)**
 
@@ -139,10 +207,6 @@ item_total: 81
 
 :   CARL 用「波长位置编码 + 自注意力-交叉注意力光谱编码器」把任意通道数（RGB/多光谱/高光谱）的光谱图像蒸馏成相机无关的特征表示，再配一套特征级光谱+空间自监督策略（CARL-SSL），首次实现跨相机的时空-光谱联合表示学习，在医学、自动驾驶、卫星三个领域都超过相机专属和通道无关基线。
 
-**[Chart Deep Research in LVLMs via Parallel Relative Policy Optimization](chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization.md)**
-
-:   提出 PRPO（Parallel Relative Policy Optimization），通过在奖励维度和数据类型两个层面做并行解耦优化，解决 GRPO 在多维奖励信号干扰和异构数据梯度冲突下的训练瓶颈；同时构建 MCDR-Bench，基于"错误唯一性原则"将主观生成评估转化为客观错误识别，实现图表深度研究能力的量化评估。
-
 **[CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning](cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning.md)**
 
 :   针对长尾半监督学习里 Logit Adjustment 的两块短板——「按频次计数高估头部类导致过度抑制」和「整体调整强度 $\tau$ 被当成固定超参、与类级调整脱节」——CoLA 用有效秩去重地估计无标注类分布（DDDE），再在一个镜像该分布的代理验证集上元学习出最优 $\tau$（LMC），在 4 个长尾基准上全面刷新 SOTA。
@@ -162,10 +226,6 @@ item_total: 81
 **[Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning](detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning.md)**
 
 :   针对持续学习里"记住过时知识反而拖累新任务"的负迁移问题，本文提出 DEDUCE 框架，先用可迁移性界或梯度冲突分析**检测**负迁移、再**决定**是否触发遗忘，最后用 batch 级的局部遗忘（LUM）+ 网络级的全局遗忘（GUM）**选择性地擦掉干扰性旧知识**，作为即插即用增强能挂在 9 种 CL 基线上、平均涨点最高 4.55%。
-
-**[Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective](difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect.md)**
-
-:   通过相似度图模型理论分析严格证明"困难样本"（跨类高相似度样本对）会损害无监督对比学习性能——困难样本使泛化误差界严格恶化，提出删除困难样本、调节 margin 和温度缩放三种理论指导的缓解策略，在 TinyImageNet 上带来高达 10.42% 的线性探测准确率提升。这一发现是反直觉的：深度学习中通常"更多数据更好"，但对比学习中精心移除困难样本反而有益。
 
 **[Disentangled representation learning through unsupervised symmetry group discovery](disentangled_representation_learning_through_unsupervised_symmetry_group_discove.md)**
 
@@ -195,17 +255,9 @@ item_total: 81
 
 :   把"等变成像（EI）"的不变性先验和"测量拆分（splitting）"的高效无偏特性结合起来，提出 Equivariant Splitting (ES) 损失，让网络仅凭**单个高度欠采样前向算子**下的不完整测量也能训出逼近 MMSE 的重建器，且无需 EI 那样多次前向评估。
 
-**[Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification](exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c.md)**
-
-:   发现病理基础模型特征具有低维流形几何结构（有效秩仅29.7/512维），而线性层会破坏这种结构导致少样本过拟合，提出即插即用的MR Block（冻结随机矩阵做几何锚+低秩残差路径做任务适配）在少样本WSI分类上达到SOTA。
-
 **[FedOpenMatch: Towards Semi-Supervised Federated Learning in Open-Set Environments](fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments.md)**
 
 :   本文首次提出"开集半监督联邦学习"（OSSFL）问题——客户端无标注数据里混有标签空间之外的未知类样本，并给出首个框架 FedOpenMatch，用一个被"梯度截断 + logit 调整"加固的 one-vs-all 离群检测器配合 logit 一致性正则，在联邦异构数据下把开集准确率最高提升 14.33%。
-
-**[Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning](fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce.md)**
-
-:   受果蝇嗅觉回路启发，提出 Fly-CL 框架，通过稀疏随机投影+top-k操作+流式岭分类三阶段渐进去相关，在预训练模型持续学习中大幅降低训练时间的同时达到SOTA水平。
 
 **[GUIDE: Gated Uncertainty-Informed Disentangled Experts for Long-tailed Recognition](guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio.md)**
 
@@ -223,10 +275,6 @@ item_total: 81
 
 :   针对"视图和标签同时缺失"的双缺失场景，SCSD 用一个跨视图共享的离散码本把不同视图量化对齐成一致表示，再用基于标签相关性的加权融合和"融合预测当教师"的自蒸馏，实现稳健的多视图多标签分类。
 
-**[InfoNCE Induces Gaussian Distribution](infonce_induces_gaussian_distribution.md)**
-
-:   从理论上证明 InfoNCE 损失函数在两种互补机制下会诱导表征趋向高斯分布：经验理想化路线（对齐+球面均匀性→高斯）和正则化路线（消失正则项→各向同性高斯），并在合成数据和 CIFAR-10 上验证。
-
 **[Learning Dynamics of Logits Debiasing for Long-Tailed Semi-Supervised Learning](learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning.md)**
 
 :   本文用"学习动力学"的视角统一解释了长尾半监督学习（LTSSL）中各类去偏方法的本质——都是在重塑梯度流，并据此提出免训练开销的动态剪枝框架 DyTrim，通过对有标注/无标注数据分别做类感知硬剪枝和置信度软剪枝，把梯度预算重新分配给真正纠偏的样本。
@@ -234,14 +282,6 @@ item_total: 81
 **[MaskCO: Masked Generation Drives Effective Representation Learning and Exploiting for Combinatorial Optimization](maskco_masked_generation_drives_effective_representation_learning_and_exploiting.md)**
 
 :   MaskCO 把"学习求解组合优化"重新定义为"在最优解上做掩码自监督"——遮住最优解的一部分让模型补全，把一个 (实例, 解) 对裂变成指数级的局部学习信号，再用"掩码-重构"循环在推理时反复擦写改进解，在 TSP/CVRP/MIS 上把最优性 gap 砍掉 99%+ 并提速约 10 倍。
-
-**[Maximizing Asynchronicity in Event-based Neural Networks](maximizing_asynchronicity_in_event-based_neural_networks.md)**
-
-:   提出EVA框架，将事件类比为语言token，用基于RWKV-6的线性注意力异步编码器实现逐事件特征更新，结合多表示预测(MRP)+下一表示预测(NRP)的自监督学习获得可泛化特征，首次在异步-同步(A2S)范式中成功完成高难度目标检测任务(Gen1数据集0.477 mAP)。
-
-**[Maximizing Incremental Information Entropy for Contrastive Learning](maximizing_incremental_information_entropy_for_contrastive_learning.md)**
-
-:   提出IE-CL（Incremental-Entropy Contrastive Learning）框架，通过显式优化增强视图间的熵增益（而非仅最大化互信息），将编码器视为信息瓶颈并联合优化可学习变换（生成熵）与编码器正则化器（保留熵），在小batch设置下一致提升CIFAR-10/100、STL-10和ImageNet上的对比学习性能，且核心模块可即插即用集成到现有框架。
 
 **[Mechanistic Independence: A Principle for Identifiable Disentangled Representations](mechanistic_independence_a_principle_for_identifiable_disentangled_representatio.md)**
 
@@ -283,14 +323,6 @@ item_total: 81
 
 :   本文提出 **PAS（Potential Adaptability Score）**——一个在**真正做域适应训练之前**、仅靠预训练模型的嵌入就能算出来的非对称分数，用目标样本到各源类质心的「最近 / 次近距离相对间隔」衡量源域与预训练模型对某个无标签目标任务的可迁移性，从而在一堆候选里挑出适配后目标精度最高的「源域 + 预训练模型」组合，省去逐一训练的巨大开销。
 
-**[Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models](plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m.md)**
-
-:   CompSLOT 用 Slot Attention 从冻结 ViT 里无监督拆出图像的概念槽，再选出与类别相关的「原语」并把原语两两相似度对比蒸馏进任意持续学习器的 logits，从而以即插即用的方式给一大批基于基础模型的持续学习方法普遍涨点、缓解灾难性遗忘。
-
-**[PonderLM: Pretraining Language Models to Ponder in Continuous Space](ponderlm_pretraining_language_models_to_ponder_in_continuous_space.md)**
-
-:   提出 PonderLM，在预训练阶段引入"沉思"机制——将预测概率分布加权求和为连续嵌入后反复前向传播，无需标注数据或强化学习，使 2.8B 模型在 9 个下游任务上超越 6.9B 模型。
-
 **[PredNext: Explicit Cross-View Temporal Prediction for Unsupervised Learning in Spiking Neural Networks](prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp.md)**
 
 :   PredNext 给脉冲神经网络（SNN）的自监督视频学习加了一个即插即用的"跨视图未来预测"模块——同时预测同一视频下一时间步和下一片段的特征，从而在不强行约束的前提下提升时序特征一致性，让深层 SNN 在 UCF101 等大规模视频上学到的无监督表示逼近 ImageNet 监督预训练的水平。
@@ -302,10 +334,6 @@ item_total: 81
 **[PromptHub: Enhancing Multi-Prompt Visual In-Context Learning with Locality-Aware Fusion, Concentration and Alignment](prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_.md)**
 
 :   PromptHub 把视觉上下文学习（VICL）的多提示融合从"逐 patch 拼接"升级为"嵌入空间里的局部性增强融合"，再配上预测/对齐/利用三个互补损失和针对 VICL 的数据增强，让骨干网络真正信任并用好融合提示，在分割、检测、上色三个任务上稳定超越前作 CONDENSER。
-
-**[Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models](regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found.md)**
-
-:   提出 Regularized Latent Dynamics Prediction (RLDP)，通过在自监督的潜空间下一状态预测目标上添加简单的正交正则化来维持特征多样性，在零样本 RL 中匹配甚至超越复杂的 SOTA 表示学习方法，特别是在低覆盖率场景下优势显著。
 
 **[Relationship Alignment for View-aware Multi-view Clustering](relationship_alignment_for_view-aware_multi-view_clustering.md)**
 
@@ -335,17 +363,9 @@ item_total: 81
 
 :   针对目标条件行为克隆（GCBC）无法"拼接"novel 状态-目标对的组合泛化缺陷，本文提出 BYOL-γ：一个用几何分布采样未来状态、从而逼近后继度量（successor measure）的自预测表示学习目标，作为 BC 的辅助损失既不需要 TD 学习也不需要负样本，在 OGBench 拼接任务上平均成功率超过所有对比方法。
 
-**[SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty](snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i.md)**
-
-:   SNAP-UQ 提出一种面向 TinyML 场景的单次前向传播不确定性估计方法：在骨干网络的选定层附加微型 int8 预测头，用自监督方式预测下一层的激活统计量，将实际激活与预测之间的偏差（"surprisal"）聚合为不确定性分数，无需额外前向传播、时序缓冲或集成，仅增加几十 KB 闪存即可在微控制器上实现可靠的分布偏移检测和故障检测。
-
 **[SnaPhArd Contrast Learning](snaphard_contrast_learning.md)**
 
 :   本文从最优性条件出发，理论证明了对比学习中"简单样本"会把最优解钉死、诱发解坍缩，进而提出 SPACL：用动态锚点+最远点迭代挑难正样本、用对抗生成器造难负样本、再用相对阈值筛掉平凡负样本，在图像分类、知识图谱链接预测和域外意图检测三类任务上一致超过或持平 SOTA。
-
-**[Soft Equivariance Regularization for Invariant Self-Supervised Learning](soft_equivariance_regularization_for_invariant_self-supervised_learning.md)**
-
-:   提出 SER（Soft Equivariance Regularization），通过在 ViT 中间层施加软等变正则化、在最终层保持不变性目标的层解耦设计，在不引入额外模块的情况下，为不变性 SSL 方法（MoCo-v3, DINO, Barlow Twins）带来一致的分类精度和鲁棒性提升。
 
 **[Spatial Structure and Selective Text Jointly Facilitate Image Clustering](spatial_structure_and_selective_text_jointly_facilitate_image_clustering.md)**
 
@@ -363,14 +383,6 @@ item_total: 81
 
 :   这篇论文提出 CartanFM，把潜表示空间约束成对称空间，并用 Cartan 分解与测地对称一致性把已观测组合上的对称性外推到未观测组合，在 dSprites、3D Shapes、MPI3D 等组合泛化基准上显著优于 VAE 与已有对称学习方法。
 
-**[Temporal Slowness in Central Vision Drives Semantic Object Learning](temporal_slowness_in_central_vision_drives_semantic_object_learning.md)**
-
-:   通过模拟人类中央视觉（注视点裁剪）和时间慢性原则（时间对比学习），在 Ego4D 数据上训练 SSL 模型，发现两者组合能有效提升语义对象表征——中央视觉强化前景提取，时间慢性在注视凝视期间蒸馏语义信息。
-
-**[Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting](test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting.md)**
-
-:   提出 Chroma——小型预训练时序模型组合（portfolio）框架：从通用模型通过后训练（post-training）产出频率/领域专家（训练加速 10×），测试时通过模型选择或贪心集成组合，4M 参数的 portfolio 在 Chronos Benchmark II 上匹配 205M-500M 参数的大型单体模型性能，同时推理计算远低于 test-time fine-tuning。
-
 **[TrainRef：用标签分布与极少参考样本策展数据，兼顾准确预测与可靠置信](trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat.md)**
 
 :   TrainRef 用一个极小（每类一张就够）的可信参考集 $D_\text{ref}$ 作为"外部正常性"来挑干净样本，并把标签从"非此即彼的类别"改写成"类别分布"，通过 MIM 预训练 → 影响函数筛样本 → 策展-训练协同进化三阶段，在 CIFAR-100/Animal-10N/WebVision 上同时把准确率和置信度校准（ECE）做到新 SOTA。
@@ -378,10 +390,6 @@ item_total: 81
 **[Two-Way is Better Than One: Bidirectional Alignment with Cycle Consistency for Exemplar-Free Class-Incremental Learning](two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex.md)**
 
 :   针对免样本类增量学习中"骨干网络更新导致旧类原型漂移"的难题，本文提出 BiCyc：在训练阶段同时学习「旧→新」适配器 $A$ 和「新→旧」蒸馏器 $D$，用停梯度门控和循环一致性损失把二者逼成互逆映射，从而把旧类高斯原型精确搬运到新特征空间；在 CIFAR-100 / TinyImageNet 等 from-scratch 基准上把遗忘率压到最低、准确率超过 AdaGauss 与 DPCR 等 SOTA。
-
-**[Uncover Underlying Correspondence for Robust Multi-view Clustering](uncover_underlying_correspondence_for_robust_multi-view_clustering.md)**
-
-:   这篇论文把带噪多视图聚类中的跨视图对应关系看作隐藏变量，提出 CorreGen 用 EM 框架在嵌入空间里生成软对应分布，并通过 GMM 边际估计与虚拟样本机制同时处理同类样本被误当负例、错配样本和无法对齐样本，从而显著提升噪声对应场景下的聚类鲁棒性。
 
 **[Understanding the Learning Phases in Self-Supervised Learning via Critical Periods](understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio.md)**
 
@@ -398,10 +406,6 @@ item_total: 81
 **[Unsupervised Representation Learning - An Invariant Risk Minimization Perspective](unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv.md)**
 
 :   本文把原本依赖标签的不变风险最小化（IRM）推广到无标签场景，把"不变性"重新定义为"特征分布跨环境对齐"，并给出线性高斯下的 PICA 和深度生成式的 VIAE 两种方法，在合成数据、改造版 MNIST 和 CelebA 上实现了不依赖标签的不变结构提取与跨环境泛化。
-
-**[Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning](why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic.md)**
-
-:   诊断出原型自监督学习中部分原型坍缩的根因是编码器与原型的联合优化导致的快捷学习，提出全解耦训练策略——用在线 GMM 独立估计原型——彻底消除坍缩并提升下游性能。
 
 **[XIL: Cross-Expanding Incremental Learning](xil_cross-expanding_incremental_learning.md)**
 
