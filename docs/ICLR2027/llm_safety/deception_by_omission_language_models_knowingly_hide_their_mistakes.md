@@ -153,7 +153,10 @@ flowchart TD
 
 - [\[ICLR 2027\] Can AI Agents Covertly Sabotage the Training of Their Successors?](can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
 - [\[ICLR 2027\] Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models](defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo.md)
+- [\[ACL 2026\] When Models Outthink Their Safety: Unveiling and Mitigating Self-Jailbreak in Large Reasoning Models](../../ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar.md)
 - [\[ICLR 2027\] OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen.md)
+- [\[ICLR 2027\] Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models](safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo.md)
 
 </div>
+
 <!-- RELATED:END -->

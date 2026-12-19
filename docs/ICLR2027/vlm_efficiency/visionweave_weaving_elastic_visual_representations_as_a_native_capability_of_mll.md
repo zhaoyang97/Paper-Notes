@@ -163,10 +163,12 @@ $$\mathcal{L}_{\mathrm{distill}} = \frac{1}{|y|} \sum_{t} \mathrm{KL}\Big(\wideh
 
 ## 相关论文
 
-- [\[ECCV 2026\] ViQ: Text-Aligned Visual Quantized Representations at Any Resolution](../../ECCV2026/vlm_efficiency/viq_text-aligned_visual_quantized_representations_at_any_resolution.md)
 - [\[AAAI 2027\] DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs](../../AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_.md)
+- [\[ECCV 2026\] ViQ: Text-Aligned Visual Quantized Representations at Any Resolution](../../ECCV2026/vlm_efficiency/viq_text-aligned_visual_quantized_representations_at_any_resolution.md)
 - [\[NeurIPS 2025\] ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism](../../NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism.md)
 - [\[ICLR 2026\] Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding](../../ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train.md)
+- [\[ICLR 2027\] Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models](just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

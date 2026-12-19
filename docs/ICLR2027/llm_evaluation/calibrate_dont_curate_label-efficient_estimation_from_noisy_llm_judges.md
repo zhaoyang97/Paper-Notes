@@ -147,6 +147,8 @@ $$g(p) = \sigma\!\left(a \cdot \log p + b \cdot \log(1-p) + c\right)$$
 - [\[ECCV 2024\] Instance-dependent Noisy-label Learning with Graphical Model Based Noise-rate Estimation](../../ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es.md)
 - [\[ICLR 2027\] You Don't Need to Run Every Eval](you_dont_need_to_run_every_eval.md)
 - [\[ICLR 2026\] Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges](../../ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges.md)
+- [\[ICLR 2026\] NAIPv2: Debiased Pairwise Learning for Efficient Paper Quality Estimation](../../ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation.md)
 
 </div>
+
 <!-- RELATED:END -->

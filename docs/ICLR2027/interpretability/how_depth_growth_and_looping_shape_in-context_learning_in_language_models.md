@@ -144,6 +144,8 @@ $$S_{\mathrm{ICL}} = \frac{1}{21}\sum_{j=40}^{60}\bar{\ell}_j - \frac{1}{21}\sum
 - [\[ICLR 2027\] Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data](subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait.md)
 - [\[ICLR 2026\] Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context](../../ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context.md)
 - [\[NeurIPS 2025\] Understanding Prompt Tuning and In-Context Learning via Meta-Learning](../../NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning.md)
+- [\[ICLR 2026\] From Data Statistics to Feature Geometry: How Correlations Shape Superposition](../../ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition.md)
 
 </div>
+
 <!-- RELATED:END -->

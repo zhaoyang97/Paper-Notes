@@ -155,4 +155,5 @@ PathLapPE 作为即插即用的位置编码，在预计算阶段移除自环、�
 - [\[ICLR 2026\] Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding](../../ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -158,8 +158,10 @@ ARBO 不对底层 LLM 做任何参数微调，所有搜索均基于冻结的推�
 
 - [\[NeurIPS 2025\] MetaBox-v2: A Unified Benchmark Platform for Meta-Black-Box Optimization](../../NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization.md)
 - [\[ICML 2025\] Meta-Black-Box-Optimization through Offline Q-function Learning (Q-Mamba)](../../ICML2025/reinforcement_learning/meta-black-box-optimization_through_offline_q-function_learning.md)
-- [\[ICLR 2027\] When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR](when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr.md)
 - [\[NeurIPS 2025\] Optimizing the Unknown: Black Box Bayesian Optimization with Energy-Based Model and Reinforcement Learning](../../NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a.md)
+- [\[ICLR 2027\] When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR](when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr.md)
+- [\[ICLR 2026\] A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization](../../ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza.md)
 
 </div>
+
 <!-- RELATED:END -->

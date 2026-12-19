@@ -149,9 +149,12 @@ $$\mathcal{L}_{\text{DPO}} = -\log \sigma\left(\beta\left[\log\frac{\pi_\theta(y
 
 ## 相关论文
 
-- [\[ICLR 2026\] Monitoring Decomposition Attacks with Lightweight Sequential Monitors](../../ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors.md)
 - [\[AAAI 2027\] Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models](../../AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models.md)
-- [\[ACL 2026\] Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage](../../ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via.md)
+- [\[ICLR 2026\] Monitoring Decomposition Attacks with Lightweight Sequential Monitors](../../ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors.md)
+- [\[NeurIPS 2026\] Untrusted Content Masking for Web Agents with Security Guarantees](../../NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees.md)
+- [\[NeurIPS 2026\] Training Deliberative Monitors for Black-Box Scheming Detection](../../NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d.md)
+- [\[NeurIPS 2026\] Phantom Transfer: Data Poisoning Can Survive Data-Level Defences](../../NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences.md)
 
 </div>
+
 <!-- RELATED:END -->

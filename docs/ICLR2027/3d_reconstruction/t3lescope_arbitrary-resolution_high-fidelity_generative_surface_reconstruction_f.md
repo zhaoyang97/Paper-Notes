@@ -173,6 +173,11 @@ $$\mathcal{L}_{\mathrm{FM}}(\theta_q) = \mathbb{E}_{x_0, t, \epsilon}\left[\left
 ## 相关论文
 
 - [\[ICLR 2027\] ReDT: Resolution-Decoupled Visual Geometry Transformer](redt_resolution-decoupled_visual_geometry_transformer.md)
+- [\[NeurIPS 2026\] GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction](../../NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction.md)
+- [\[ICLR 2027\] ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md)
+- [\[ICLR 2027\] RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction](rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr.md)
+- [\[ICLR 2027\] Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
 
 </div>
+
 <!-- RELATED:END -->

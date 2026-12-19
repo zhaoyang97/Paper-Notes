@@ -125,7 +125,9 @@ $$\bar{h}(\mathbf{w}) \triangleq \mathbb{E}\!\left[\|\mathbf{w}^{(1)} - \mathbf{
 - [\[ICLR 2027\] Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent](broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen.md)
 - [\[ICLR 2027\] Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization](rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz.md)
 - [\[ICLR 2027\] Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence](global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v.md)
+- [\[AAAI 2027\] The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads](../../AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif.md)
 - [\[ICLR 2026\] On the Convergence Direction of Gradient Descent](../../ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent.md)
 
 </div>
+
 <!-- RELATED:END -->

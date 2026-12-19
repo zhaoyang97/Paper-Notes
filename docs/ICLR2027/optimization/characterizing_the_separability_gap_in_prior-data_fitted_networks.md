@@ -152,6 +152,9 @@ $$D_{\mathrm{KL}}(p_0 \,\|\, p) = D_{\mathrm{KL}}(p_{0,X} \,\|\, p_X) + D_{\math
 - [\[ICLR 2027\] Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult](bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization.md)
 - [\[ICLR 2027\] Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models](prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec.md)
 - [\[ICLR 2027\] Spectra: Exact Component Transport for Test-Time Prior Adaptation in Simulation-Based Inference](spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b.md)
+- [\[ICML 2025\] Grokking at the Edge of Linear Separability](../../ICML2025/optimization/grokking_at_the_edge_of_linear_separability.md)
+- [\[ICLR 2027\] Traversing the solution space of neural networks with Hessian Null Space Continuation](traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -153,9 +153,12 @@ $$\mathcal{L}(\theta) = \hat{\mathcal{L}}_{\mathrm{GRPO}}(\theta) + \lambda\,\ha
 
 ## 相关论文
 
+- [\[ICLR 2027\] The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators](the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators.md)
 - [\[ICLR 2027\] Agent-Reflex: Teaching Language Agents to Act Reflectively](agent-reflex_teaching_language_agents_to_act_reflectively.md)
 - [\[ICLR 2027\] Context Language Models](context_language_models.md)
-- [\[ICLR 2027\] EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?](evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness.md)
+- [\[ICLR 2026\] K²-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control](../../ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr.md)
+- [\[AAAI 2026\] Co-EPG: A Framework for Co-Evolution of Planning and Grounding in Autonomous GUI Agents](../../AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin.md)
 
 </div>
+
 <!-- RELATED:END -->

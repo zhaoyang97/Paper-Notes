@@ -159,6 +159,9 @@ $$R_b^\star = \Pi_{\mathrm{SO}(3)}\!\left(\frac{1}{|\Omega_b|}\sum_{i\in\Omega_b
 - [\[ICLR 2027\] GeoWAM: Visual Geometry World Action Models for Autonomous Driving](geowam_visual_geometry_world_action_models_for_autonomous_driving.md)
 - [\[CVPR 2026\] VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving](../../CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f.md)
 - [\[ICLR 2027\] Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving](grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence.md)
+- [\[ECCV 2024\] Neural Volumetric World Models for Autonomous Driving](../../ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving.md)
+- [\[ICLR 2026\] Map as a Prompt: Learning Multi-Modal Spatial-Signal Foundation Models for Cross-scenario Wireless Localization](../../ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-.md)
 
 </div>
+
 <!-- RELATED:END -->

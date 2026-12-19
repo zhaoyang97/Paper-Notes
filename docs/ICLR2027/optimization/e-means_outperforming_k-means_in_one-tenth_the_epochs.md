@@ -166,6 +166,8 @@ $$N_j \leftarrow \gamma N_j + (1-\gamma) n_j, \qquad S_j \leftarrow \gamma S_j +
 - [\[ICLR 2026\] Scalable Second-Order Riemannian Optimization for K-means Clustering](../../ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering.md)
 - [\[AAAI 2026\] Convex Clustering Redefined: Robust Learning with the Median of Means Estimator](../../AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond.md)
 - [\[NeurIPS 2026\] Flash-KMeans: Fast and Memory-Efficient Exact K-Means](../../NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means.md)
+- [\[ICLR 2027\] Equivariance Breaks the Learning Rate](equivariance_breaks_the_learning_rate.md)
 
 </div>
+
 <!-- RELATED:END -->

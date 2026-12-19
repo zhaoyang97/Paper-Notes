@@ -156,9 +156,11 @@ CFA2 本身不微调 LLM 参数，仅依赖已有的预训练残差流 SAE（训
 ## 相关论文
 
 - [\[ICLR 2027\] DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection](darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_.md)
-- [\[ICLR 2026\] SlotGCG: Exploiting the Positional Vulnerability in LLMs for Jailbreak Attacks](../../ICLR2026/llm_safety/slotgcg_exploiting_the_positional_vulnerability_in_llms_for_jailbreak_attacks.md)
 - [\[ACL 2025\] CAVGAN: Unifying Jailbreak and Defense of LLMs via Generative Adversarial Attacks](../../ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks.md)
+- [\[ICLR 2026\] SlotGCG: Exploiting the Positional Vulnerability in LLMs for Jailbreak Attacks](../../ICLR2026/llm_safety/slotgcg_exploiting_the_positional_vulnerability_in_llms_for_jailbreak_attacks.md)
+- [\[ICLR 2027\] CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak](cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak.md)
 - [\[ACL 2025\] Bias in the Mirror: Are LLMs' Opinions Robust to Their Own Adversarial Attacks](../../ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks.md)
 
 </div>
+
 <!-- RELATED:END -->

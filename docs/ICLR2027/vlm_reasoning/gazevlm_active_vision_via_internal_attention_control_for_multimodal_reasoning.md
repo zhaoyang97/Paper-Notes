@@ -154,6 +154,8 @@ $$R(c) = R_{\text{correct}}(c) + R_{\text{format}}(c) + R_{\text{bbox}}(c) + R_{
 - [\[ICLR 2026\] CompoDistill: Attention Distillation for Compositional Reasoning in Multimodal LLMs](../../ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll.md)
 - [\[NeurIPS 2025\] FlexAC: Towards Flexible Control of Associative Reasoning in Multimodal Large Language Models](../../NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan.md)
 - [\[AAAI 2027\] Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning](../../AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied.md)
+- [\[ECCV 2026\] ScAle: Attention Head Scaling as a Minimal Adapter for Spatial Reasoning in Vision–Language Models](../../ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio.md)
 
 </div>
+
 <!-- RELATED:END -->

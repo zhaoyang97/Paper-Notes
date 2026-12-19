@@ -137,6 +137,8 @@ $$t_k(S) := \frac{d}{\bar{w}_k} + \min_{m \in [|S|]} \left[ \left( \frac{1}{m} \
 - [\[ICLR 2027\] PLADOS: A Parameter-free Landing Algorithm for Decentralized Optimization on the Stiefel Manifold](plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_.md)
 - [\[ICLR 2026\] Decentralized Nonconvex Optimization under Heavy-Tailed Noise: Normalization and Optimal Convergence](../../ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_.md)
 - [\[ICLR 2026\] A Block Coordinate Descent Method for Nonsmooth Composite Optimization under Orthogonality Constraints](../../ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort.md)
+- [\[ICLR 2027\] Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining](curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra.md)
 
 </div>
+
 <!-- RELATED:END -->

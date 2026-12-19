@@ -141,10 +141,11 @@ $$\text{DA}(s) = \mathds{1}\left[(\text{TPR}_{\text{human}}(s)-0.5)(\text{TPR}_{
 ## 相关论文
 
 - [\[NeurIPS 2025\] On Evaluating LLM Alignment by Evaluating LLMs as Judges](../../NeurIPS2025/llm_evaluation/on_evaluating_llm_alignment_by_evaluating_llms_as_judges.md)
-- [\[ICLR 2027\] Measuring Combinatorial Creativity in LLMs](measuring_combinatorial_creativity_in_llms.md)
 - [\[ICLR 2027\] EUDAIMONIA: Evaluating Undesirable Dynamics in AI](eudaimonia_evaluating_undesirable_dynamics_in_ai.md)
+- [\[ICLR 2027\] Measuring Combinatorial Creativity in LLMs](measuring_combinatorial_creativity_in_llms.md)
 - [\[ICML 2025\] Bounded Rationality for LLMs: Satisficing Alignment at Inference-Time](../../ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time.md)
 - [\[ICLR 2027\] Unsatz: Evaluating Scientific Discovery Without a Given Ansatz](unsatz_evaluating_scientific_discovery_without_a_given_ansatz.md)
 
 </div>
+
 <!-- RELATED:END -->

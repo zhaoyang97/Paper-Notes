@@ -164,4 +164,5 @@ $$r_q(x,q,k) = \begin{cases} -1, & \text{格式非法}, \\ d(x,q) + \lambda_v v(
 - [\[CVPR 2026\] TRivia: Self-supervised Fine-tuning of Vision-Language Models for Table Recognition](../../CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti.md)
 
 </div>
+
 <!-- RELATED:END -->

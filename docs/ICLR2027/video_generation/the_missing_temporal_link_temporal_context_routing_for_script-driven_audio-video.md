@@ -145,7 +145,9 @@ TCR 本身无任何可学习参数，训练直接在 LTX-2.3 底座上采用 LoR
 - [\[ICLR 2026\] JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization](../../ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor.md)
 - [\[ICLR 2027\] Geometry as Address: Routing Attention to Visual Memory for Long-Horizon Camera-Controlled Video Generation](geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c.md)
 - [\[AAAI 2027\] DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze](../../AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze.md)
+- [\[ICLR 2026\] TPDiff: Temporal Pyramid Video Diffusion Model](../../ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model.md)
 - [\[ICLR 2027\] WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation](welike2party_in-context_motion_transfer_for_multi-human_image_animation.md)
 
 </div>
+
 <!-- RELATED:END -->

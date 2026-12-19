@@ -168,9 +168,12 @@ VIG-Sampler 为完全免训练（training-free）的推理期采样算法，不�
 
 ## 相关论文
 
-- [\[ICLR 2027\] AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding](agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding.md)
-- [\[ICLR 2027\] VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric](visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric.md)
-- [\[ICLR 2027\] Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes](where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s.md)
+- [\[CVPR 2026\] Diffusion Guided Chain-of-Vision for Large Autoregressive Vision Models](../../CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models.md)
+- [\[CVPR 2026\] LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning](../../CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning.md)
+- [\[ICCV 2025\] Controlling Multimodal LLMs via Reward-guided Decoding](../../ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding.md)
+- [\[CVPR 2025\] Cross-modal Information Flow in Multimodal Large Language Models](../../CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models.md)
+- [\[NeurIPS 2026\] Exploring MLLM-Diffusion Information Transfer with MetaCanvas](../../NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -139,8 +139,9 @@ $$r_{n,t}^{(k)} = h_{n,t}^{(k)} - \left(h_{n,t}^{(k-1)} W_k + b_k\right)$$
 - [\[ICLR 2027\] Matryoshka attribution: Learning to attribute language model outputs to representations and weights](matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent.md)
 - [\[ACL 2026\] On Emergent Social World Models -- Evidence for Functional Integration of Theory of Mind and Pragmatic Reasoning in Language Models](../../ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory.md)
 - [\[ICML 2026\] Textual Supervision Enhances Geospatial Representations in Vision-Language Models](../../ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model.md)
+- [\[ICLR 2027\] Beliefs in feedback: Factored representations of interacting agents in transformers](beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme.md)
 - [\[ICLR 2027\] CANS: Capability-Preserving Neuron Steering for Large Language Models](cans_capability-preserving_neuron_steering_for_large_language_models.md)
-- [\[ICLR 2027\] From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models](from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan.md)
 
 </div>
+
 <!-- RELATED:END -->

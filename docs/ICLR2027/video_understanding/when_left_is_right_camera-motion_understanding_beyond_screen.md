@@ -154,6 +154,10 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{QA}} + \lambda_c \mathcal{L}_{\mathrm{camer
 
 - [\[ICLR 2027\] Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams](live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia.md)
 - [\[CVPR 2025\] Beyond Single-Sample: Reliable Multi-Sample Distillation for Video Understanding](../../CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding.md)
+- [\[ICLR 2026\] Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments](../../ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme.md)
+- [\[CVPR 2025\] HuMoCon: Concept Discovery for Human Motion Understanding](../../CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding.md)
+- [\[CVPR 2026\] DarkShake-DVS: Event-based Human Action Recognition under Low-light and Shaking Camera Conditions](../../CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c.md)
 
 </div>
+
 <!-- RELATED:END -->

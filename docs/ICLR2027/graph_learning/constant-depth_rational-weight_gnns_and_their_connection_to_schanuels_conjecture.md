@@ -144,9 +144,10 @@ $$C_i s_r + A_i \sum_{\ell=1}^{n}\alpha_\ell s_\ell = C_i s_t + A_i \sum_{\ell=1
 
 - [\[ICLR 2027\] Constant-Factor Local Approximation for Bipartite Densest Subgraph](constant-factor_local_approximation_for_bipartite_densest_subgraph.md)
 - [\[ICLR 2026\] On the Expressive Power of GNNs for Boolean Satisfiability](../../ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability.md)
-- [\[NeurIPS 2025\] Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation](../../NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical.md)
 - [\[ICLR 2027\] Multi-Attractor GNNs: Set-Valued Expressivity Beyond Unique Equilibria](multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria.md)
+- [\[NeurIPS 2025\] Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation](../../NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical.md)
 - [\[ACL 2026\] Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval](../../ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval.md)
 
 </div>
+
 <!-- RELATED:END -->

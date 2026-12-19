@@ -154,6 +154,8 @@ $$r = V_{\mathrm{fmt}}\left(1 + \lambda_{\mathrm{succ}} V_a + \lambda_{\mathrm{b
 - [\[ICLR 2027\] PrivacyAlign: Contextual Privacy Alignment for LLM Agents](privacyalign_contextual_privacy_alignment_for_llm_agents.md)
 - [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
 - [\[ACL 2026\] Maximizing Local Entropy Where It Matters: Prefix-Aware Localized LLM Unlearning](../../ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning.md)
+- [\[ICLR 2026\] Trust The Typical：把 LLM 安全护栏当作分布外检测来做](../../ICLR2026/llm_safety/trust_the_typical.md)
 
 </div>
+
 <!-- RELATED:END -->

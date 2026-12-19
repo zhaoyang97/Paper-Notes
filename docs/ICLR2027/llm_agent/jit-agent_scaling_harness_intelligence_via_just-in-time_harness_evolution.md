@@ -155,6 +155,9 @@ $$R^{\mathrm{rew}}_{i}=r_{i}+\lambda_{\mathrm{evo}}[r_{i}-b_{r}]_{+},\quad R^{\m
 - [\[ICLR 2027\] Learning from Research: Toward Lifelong Agent Harness Evolution](learning_from_research_toward_lifelong_agent_harness_evolution.md)
 - [\[ICLR 2027\] Scaling Multi-Agent Intelligence with Substrate-Centric Coordination](scaling_multi-agent_intelligence_with_substrate-centric_coordination.md)
 - [\[ICLR 2027\] EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?](evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness.md)
+- [\[ICLR 2027\] MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling](metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en.md)
+- [\[NeurIPS 2026\] Mstar: Every Task Deserves Its Own Memory Harness](../../NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness.md)
 
 </div>
+
 <!-- RELATED:END -->

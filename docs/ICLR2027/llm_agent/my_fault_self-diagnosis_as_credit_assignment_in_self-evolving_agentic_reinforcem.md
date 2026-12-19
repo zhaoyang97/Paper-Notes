@@ -160,9 +160,10 @@ $$\mathcal{L}_{\mathrm{actor}}(\theta)=-\frac{1}{N}\sum_{(q,i,t)}\sum_{\ell\in\m
 
 - [\[ICLR 2027\] ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning](arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning.md)
 - [\[NeurIPS 2026\] PiCA: Pivot-Based Credit Assignment for Search Agentic Reinforcement Learning](../../NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning.md)
-- [\[ICLR 2026\] AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning](../../ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc.md)
 - [\[ICLR 2027\] AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?](agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks.md)
+- [\[ICLR 2026\] AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning](../../ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc.md)
 - [\[ICLR 2027\] MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling](metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -158,6 +158,10 @@ $$\mathcal{L}_{\mathrm{CoCA}} = -\mathbb{E}_{x \sim \mathcal{D},\, \{y_i\}_{i=1}
 
 - [\[ICLR 2027\] Calibrating LLM Explanations to Human Decisions with Reinforcement Learning](calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning.md)
 - [\[ICML 2026\] TruthRL: Incentivizing Truthful LLMs via Reinforcement Learning](../../ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning.md)
+- [\[NeurIPS 2025\] DeepVideo-R1: Video Reinforcement Fine-Tuning via Difficulty-aware Regressive GRPO](../../NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa.md)
+- [\[NeurIPS 2025\] Strategyproof Reinforcement Learning from Human Feedback](../../NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback.md)
+- [\[ACL 2026\] Too Correct to Learn: Reinforcement Learning on Saturated Reasoning Data](../../ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data.md)
 
 </div>
+
 <!-- RELATED:END -->

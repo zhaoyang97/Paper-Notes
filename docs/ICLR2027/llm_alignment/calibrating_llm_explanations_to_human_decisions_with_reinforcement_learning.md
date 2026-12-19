@@ -158,4 +158,5 @@ $$J_{\mathrm{RL}}(\theta) = \mathbb{E}_{(x,y)\sim D}\mathbb{E}_{e\sim \pi_\theta
 - [\[ACL 2025\] Curiosity-Driven Reinforcement Learning from Human Feedback](../../ACL2025/llm_alignment/curiosity_driven_rlhf.md)
 
 </div>
+
 <!-- RELATED:END -->

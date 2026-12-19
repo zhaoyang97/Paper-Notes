@@ -162,6 +162,8 @@ MemCon 不更新 LLM 主干参数，也无任何控制器预训练阶段。不�
 - [\[ICLR 2027\] RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents](rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age.md)
 - [\[ICML 2026\] AdaMEM: Test-Time Adaptive Memory for Language Agents](../../ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents.md)
 - [\[ICLR 2027\] Learning What to Remember: Long-horizon Counterfactual Memory Optimization](learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md)
+- [\[ICLR 2027\] LongHarness: Advancing Agentic Reasoning over 100M-Token Corpora via Stateful Evidence Management](longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi.md)
 
 </div>
+
 <!-- RELATED:END -->

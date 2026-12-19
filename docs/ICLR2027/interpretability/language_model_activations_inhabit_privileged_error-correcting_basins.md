@@ -136,8 +136,9 @@ $$\gamma(\theta) = \|x\|_2 (u \sin\theta + \hat{x} \cos\theta)$$
 - [\[ICLR 2027\] Language models recognize dropout and Gaussian noise applied to their activations](language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation.md)
 - [\[ICLR 2027\] Steering Language Model Goals with Value Transplant](steering_language_model_goals_with_value_transplant.md)
 - [\[ICLR 2026\] REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering](../../ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo.md)
-- [\[ICLR 2026\] Fresh in Memory: Training-order Recency is Linearly Encoded in Language Model Activations](../../ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act.md)
 - [\[ICLR 2027\] Matryoshka attribution: Learning to attribute language model outputs to representations and weights](matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent.md)
+- [\[ICLR 2026\] Fresh in Memory: Training-order Recency is Linearly Encoded in Language Model Activations](../../ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act.md)
 
 </div>
+
 <!-- RELATED:END -->

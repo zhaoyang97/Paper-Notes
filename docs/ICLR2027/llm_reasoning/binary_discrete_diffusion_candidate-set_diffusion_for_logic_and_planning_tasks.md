@@ -157,6 +157,10 @@ $$e(z) = \frac{1}{\sqrt{|z|}} \sum_{c \in z} E_c, \qquad e(\emptyset) = 0.$$
 
 - [\[ICLR 2027\] LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning](ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md)
 - [\[ICLR 2026\] Improving Reasoning for Diffusion Language Models via Group Diffusion Policy Optimization](../../ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt.md)
+- [\[ICLR 2026\] On the Reasoning Abilities of Masked Diffusion Language Models](../../ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models.md)
+- [\[ICML 2026\] Prism: Efficient Test-Time Scaling via Hierarchical Search and Self-Verification for Discrete Diffusion Language Models](../../ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_.md)
+- [\[ICLR 2026\] LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning](../../ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

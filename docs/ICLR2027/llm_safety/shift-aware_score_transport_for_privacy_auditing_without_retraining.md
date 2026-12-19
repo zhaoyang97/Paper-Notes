@@ -134,7 +134,11 @@ $$\mathcal{O} = \frac{W(\bar{z}_M^P - \bar{z}_N^Q)}{\|W(\bar{z}_M^P - \bar{z}_N^
 ## 相关论文
 
 - [\[ICLR 2027\] Auditing Agent Harness Safety](auditing_agent_harness_safety.md)
+- [\[NeurIPS 2026\] A Unified Framework for Adversary-Aware Differential Privacy Bounds](../../NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds.md)
+- [\[ICML 2025\] The Canary's Echo: Auditing Privacy Risks of LLM-Generated Synthetic Text](../../ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text.md)
 - [\[ICLR 2027\] From Pixels to Privacy-Sensitive Features: An Information-Theoretic Framework for Reconstruction Bounds](from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for.md)
+- [\[AAAI 2027\] Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison](../../AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis.md)
 
 </div>
+
 <!-- RELATED:END -->

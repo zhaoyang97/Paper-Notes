@@ -156,4 +156,5 @@ ROMA-7B 以 Qwen2.5-Omni 7B 为底座，接入 2 帧版 AnyTouch 2 光学触觉�
 - [\[NeurIPS 2025\] Learning Interactive World Model for Object-Centric Reinforcement Learning](../../NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

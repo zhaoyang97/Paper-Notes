@@ -151,6 +151,10 @@ $$\phi_{d\to d+1}^j = \tau\,\operatorname{softplus}\!\left(\frac{\operatorname{s
 
 - [\[ICLR 2026\] ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning](../../ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning.md)
 - [\[ICLR 2027\] Towards Safe Autonomy for Computer Use](towards_safe_autonomy_for_computer_use.md)
+- [\[ICLR 2027\] CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs](ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms.md)
+- [\[NeurIPS 2026\] TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots](../../NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb.md)
+- [\[ICLR 2027\] Auditing Agent Harness Safety](auditing_agent_harness_safety.md)
 
 </div>
+
 <!-- RELATED:END -->

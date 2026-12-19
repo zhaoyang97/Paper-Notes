@@ -152,6 +152,8 @@ $$\min_{\phi_\theta, A, B, C, R} \frac{1}{N}\sum_{t}\Big\|\phi_\theta(s_{t+1}) -
 - [\[ICLR 2026\] Learning Massively Multitask World Models for Continuous Control](../../ICLR2026/reinforcement_learning/learning_massively_multitask_world_models_for_continuous_control.md)
 - [\[ICLR 2026\] WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control](../../ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c.md)
 - [\[ICML 2026\] DR.Q: Debiased Model-based Representations for Sample-efficient Continuous Control](../../ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control.md)
+- [\[AAAI 2027\] Zero-Shot Control from Latent World Models via Compiled Transition Memory](../../AAAI2027/reinforcement_learning/zero-shot_control_from_latent_world_models_via_compiled_transition_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

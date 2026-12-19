@@ -159,6 +159,8 @@ $$\mathcal{L}_{\mathrm{CD}} = \mathbb{E}\left[\lambda(s,s^{\prime})\left\|F_{\th
 - [\[ICLR 2026\] ViPRA: Video Prediction for Robot Actions](../../ICLR2026/robotics/vipra_video_prediction_for_robot_actions.md)
 - [\[CVPR 2026\] MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better Vision-Language-Action Generalization](../../CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu.md)
 - [\[NeurIPS 2026\] Action Images: End-to-End Policy Learning via Multiview Video Generation](../../NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation.md)
+- [\[ICLR 2027\] FastOPD: On-Policy Distillation for Lightweight VLA Deployment](fastopd_on-policy_distillation_for_lightweight_vla_deployment.md)
 
 </div>
+
 <!-- RELATED:END -->

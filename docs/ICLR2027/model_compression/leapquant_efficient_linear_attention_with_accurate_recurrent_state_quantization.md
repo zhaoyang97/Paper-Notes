@@ -157,4 +157,5 @@ $$\hat{R}_0^C = \operatorname{\mathtt{quant}}_b(C^{-1}R_0), \qquad S_p = \Gamma_
 - [\[NeurIPS 2025\] Linear Attention for Efficient Bidirectional Sequence Modeling](../../NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling.md)
 
 </div>
+
 <!-- RELATED:END -->

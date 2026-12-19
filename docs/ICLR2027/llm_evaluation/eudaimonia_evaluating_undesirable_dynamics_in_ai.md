@@ -145,10 +145,11 @@ $$\text{PRR} = \frac{\text{Repeat Rate}}{\text{Arise Rate}} = \frac{P(\text{第 
 ## 相关论文
 
 - [\[ICLR 2027\] ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds](explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds.md)
-- [\[NeurIPS 2026\] Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics](../../NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics.md)
 - [\[ICLR 2026\] PACEbench: A Framework for Evaluating Practical AI Cyber-Exploitation Capabilities](../../ICLR2026/llm_evaluation/pacebench_a_framework_for_evaluating_practical_ai_cyber-exploitation_capabilitie.md)
+- [\[NeurIPS 2026\] Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics](../../NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics.md)
 - [\[ICLR 2026\] SysMoBench: Evaluating AI on Formally Specifying Complex Real-World Systems](../../ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems.md)
 - [\[ICLR 2026\] CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale](../../ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale.md)
 
 </div>
+
 <!-- RELATED:END -->

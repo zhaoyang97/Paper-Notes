@@ -144,6 +144,8 @@ $$\frac{1}{d}\overline{\mathcal{E}}_t(\tau,n,d) \to \left(1-\frac{1}{\psi_d}\rig
 - [\[NeurIPS 2025\] Transfer Learning for Benign Overfitting in High-Dimensional Linear Regression](../../NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression.md)
 - [\[ICLR 2027\] Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size](uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio.md)
 - [\[ICLR 2026\] Risk Phase Transitions in Spiked Regression: Alignment Driven Benign and Catastrophic Overfitting](../../ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro.md)
+- [\[ICLR 2026\] Implicit Regularisation in Diffusion Models: An Algorithm-Dependent Generalisation Analysis](../../ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio.md)
 
 </div>
+
 <!-- RELATED:END -->

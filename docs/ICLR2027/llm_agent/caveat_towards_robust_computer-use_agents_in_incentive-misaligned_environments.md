@@ -179,6 +179,8 @@ CAVEAT-27B 的两阶段训练均采用标准自回归交叉熵损失，且仅在
 - [\[ICLR 2027\] OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew.md)
 - [\[ICLR 2026\] Just Do It!? Computer-Use Agents Exhibit Blind Goal-Directedness](../../ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness.md)
 - [\[ICLR 2027\] CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline](clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable.md)
+- [\[ICML 2026\] MacArena: Benchmarking Computer Use Agents on an Online macOS Environment](../../ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment.md)
 
 </div>
+
 <!-- RELATED:END -->

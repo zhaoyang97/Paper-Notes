@@ -138,10 +138,12 @@ $$\mathcal{A} = \mathcal{A}_{\text{comp}} \cup \mathcal{A}_{\text{eval}} \cup \{
 
 ## 相关论文
 
+- [\[ICLR 2027\] HapBO: Harnessed α–π Bayesian Optimization via Expert Natural Language Priors](hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors.md)
 - [\[ICLR 2026\] HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization](../../ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi.md)
 - [\[AAAI 2027\] LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization](../../AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization.md)
-- [\[ICLR 2026\] Landing with the Score: Riemannian Optimization through Denoising](../../ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising.md)
-- [\[ICLR 2027\] TestBED: An Open-Source Toolkit for Bayesian Experimental Design](testbed_an_open-source_toolkit_for_bayesian_experimental_design.md)
+- [\[ICLR 2026\] Combinatorial Bandit Bayesian Optimization for Tensor Outputs](../../ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs.md)
+- [\[ICLR 2026\] Symmetry-Aware Bayesian Optimization via Max Kernels](../../ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels.md)
 
 </div>
+
 <!-- RELATED:END -->

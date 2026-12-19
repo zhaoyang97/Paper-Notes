@@ -161,4 +161,5 @@ $$\mathcal{L}(\theta)=\frac{1}{T}\left[\sum_{t=1}^{T}(\mathcal{L}_{B,t}+\alpha\m
 - [\[NeurIPS 2025\] Learning Time-Scale Invariant Population-Level Neural Representations](../../NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations.md)
 
 </div>
+
 <!-- RELATED:END -->

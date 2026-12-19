@@ -152,7 +152,9 @@ flowchart TD
 - [\[ICLR 2027\] SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation](simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation.md)
 - [\[AAAI 2026\] SoMe: A Realistic Benchmark for LLM-based Social Media Agents](../../AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents.md)
 - [\[ICLR 2026\] MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use](../../ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use.md)
-- [\[ICLR 2027\] AgentBaton: Efficient Model Collaboration in Agentic Tasks](agentbaton_efficient_model_collaboration_in_agentic_tasks.md)
+- [\[ICLR 2026\] Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](../../ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models.md)
+- [\[CVPR 2026\] Resolving Evidence Sparsity: Agentic Context Engineering for Long-Document Understanding](../../CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders.md)
 
 </div>
+
 <!-- RELATED:END -->

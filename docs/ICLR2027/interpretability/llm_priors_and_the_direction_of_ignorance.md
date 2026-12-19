@@ -164,8 +164,9 @@ $$\bm{y}(\alpha) := \alpha \lambda \bm{d}_{\mathrm{prior}} + \bm{y}_{\mathrm{con
 - [\[ICLR 2027\] Towards interpreting any residual stream direction by scaling activation inversion](towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi.md)
 - [\[AAAI 2027\] The Direction-Radius Law](../../AAAI2027/interpretability/the_direction-radius_law.md)
 - [\[ICLR 2027\] dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_.md)
-- [\[ICLR 2027\] Causal and Interpretable Structures in LLM Compositional Tasks](causal_and_interpretable_structures_in_llm_compositional_tasks.md)
 - [\[ICLR 2026\] Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training](../../ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t.md)
+- [\[ICLR 2027\] Causal and Interpretable Structures in LLM Compositional Tasks](causal_and_interpretable_structures_in_llm_compositional_tasks.md)
 
 </div>
+
 <!-- RELATED:END -->

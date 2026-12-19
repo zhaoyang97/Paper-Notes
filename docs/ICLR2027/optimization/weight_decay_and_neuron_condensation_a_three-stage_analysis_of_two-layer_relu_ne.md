@@ -148,8 +148,9 @@ $$\Phi(\Theta) = \frac{1}{n}\sum_{i=1}^n (f_\Theta(x_i) - y_i)^2 + \frac{\lambda
 - [\[NeurIPS 2026\] The Symmetries of Three-Layer ReLU Networks](../../NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks.md)
 - [\[ICLR 2027\] Mapping the Emergence of Regularization-Driven Dynamics in Grokking](mapping_the_emergence_of_regularization-driven_dynamics_in_grokking.md)
 - [\[ICLR 2026\] Cautious Weight Decay](../../ICLR2026/optimization/cautious_weight_decay.md)
-- [\[ICLR 2027\] Diffusion Removes Langevin's Conditioning Dependence: A Sharp Gaussian Analysis](diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis.md)
 - [\[ICML 2026\] Sharp Description of Local Minima in the Loss Landscape of High-Dimensional Two-Layer ReLU Networks](../../ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-.md)
+- [\[ICLR 2027\] Diffusion Removes Langevin's Conditioning Dependence: A Sharp Gaussian Analysis](diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -165,4 +165,5 @@ $$\widetilde{\Phi}_{\mathrm{RC},\alpha} = \alpha\,\phi_{\mathrm{log}}(g, d_{i_0}
 - [\[ICLR 2027\] Provable Compositional Reasoning via Curriculum Learning](provable_compositional_reasoning_via_curriculum_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

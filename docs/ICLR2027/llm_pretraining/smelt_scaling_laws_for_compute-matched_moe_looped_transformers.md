@@ -150,6 +150,8 @@ $$\mathrm{CE\ Gain} = 1 - \frac{C_{\mathrm{tgt}}}{C_{\mathrm{ref}}}$$
 - [\[ICLR 2027\] Pretraining Latent Information Feedback Transformers with Teacher Supervision](pretraining_latent_information_feedback_transformers_with_teacher_supervision.md)
 - [\[ICLR 2027\] Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width](hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi.md)
 - [\[NeurIPS 2026\] How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models](../../NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode.md)
+- [\[NeurIPS 2025\] Gemstones: A Model Suite for Multi-Faceted Scaling Laws](../../NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws.md)
 
 </div>
+
 <!-- RELATED:END -->

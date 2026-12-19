@@ -141,7 +141,8 @@ $$\eta_t = \eta_0 + \min\left\{\frac{\sigma_t n}{2\beta D^2}\log\left(1 + t + \f
 - [\[ICLR 2026\] Lipschitz Bandits with Stochastic Delayed Feedback](../../ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback.md)
 - [\[ICLR 2027\] Universal interpolation for deep residual self-attention networks](universal_interpolation_for_deep_residual_self-attention_networks.md)
 - [\[ICLR 2026\] Online Inventory Optimization in Non-Stationary Environment](../../ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment.md)
-- [\[ICLR 2027\] Defensive Boosting for Online Probabilistic Forecasting](defensive_boosting_for_online_probabilistic_forecasting.md)
+- [\[NeurIPS 2025\] Computable Universal Online Learning](../../NeurIPS2025/learning_theory/computable_universal_online_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

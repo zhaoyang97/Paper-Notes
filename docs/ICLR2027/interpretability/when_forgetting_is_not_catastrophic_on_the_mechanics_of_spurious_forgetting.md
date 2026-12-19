@@ -145,6 +145,9 @@ $$\dot{s} = \alpha\sqrt{d}\,\frac{\sigma\left(\sigma\bar{\gamma}_{\mathrm{sh}} -
 - [\[ICLR 2026\] Learning is Forgetting: LLM Training As Lossy Compression](../../ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression.md)
 - [\[ICLR 2026\] When Thinking Backfires: Mechanistic Insights into Reasoning-Induced Misalignment](../../ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment.md)
 - [\[ICLR 2027\] Causal and Interpretable Structures in LLM Compositional Tasks](causal_and_interpretable_structures_in_llm_compositional_tasks.md)
+- [\[ICLR 2027\] Matryoshka attribution: Learning to attribute language model outputs to representations and weights](matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent.md)
+- [\[ICLR 2027\] The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning](the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso.md)
 
 </div>
+
 <!-- RELATED:END -->

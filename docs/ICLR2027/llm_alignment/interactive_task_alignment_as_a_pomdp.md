@@ -147,6 +147,9 @@ SFT 阶段采用标准交叉熵损失，在 500 条示范轨迹上全参数训�
 - [\[ICML 2026\] Operationalising the Superficial Alignment Hypothesis via Task Complexity](../../ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity.md)
 - [\[ICLR 2027\] Efficient Best-of-N Policy Evaluation for Inference-Time Alignment](efficient_best-of-n_policy_evaluation_for_inference-time_alignment.md)
 - [\[ICLR 2027\] Can You Trust Your Preference Models? Stackelberg Games for Alignment](can_you_trust_your_preference_models_stackelberg_games_for_alignment.md)
+- [\[ACL 2025\] AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs](../../ACL2025/llm_alignment/automixalign_adaptive_data_mixing.md)
+- [\[ACL 2025\] Atyaephyra at SemEval-2025 Task 4: Low-Rank Negative Preference Optimization](../../ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization.md)
 
 </div>
+
 <!-- RELATED:END -->

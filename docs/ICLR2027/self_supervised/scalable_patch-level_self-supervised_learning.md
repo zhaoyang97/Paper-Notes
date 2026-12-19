@@ -166,8 +166,9 @@ $$\mathcal{L} = w_{\text{vis}}\mathcal{L}_{\text{align}}^{\text{vis}} + w_{\text
 - [\[ECCV 2026\] ExPLoRe: Expert Patch-Level Loss Routing for Multi-Objective Masked Image Modeling](../../ECCV2026/self_supervised/explore_expert_patch-level_loss_routing_for_multi-objective_masked_image_modelin.md)
 - [\[ICLR 2027\] Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection](predictive_closure_a_set-level_characterization_of_jepas_feature_selection.md)
 - [\[CVPR 2026\] Franca: Nested Matryoshka Clustering for Scalable Visual Representation Learning](../../CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning.md)
-- [\[ICLR 2027\] Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data](rethinking_representation_geometry_in_supervised_contrastive_learning_under_long.md)
 - [\[NeurIPS 2025\] Self-Supervised Contrastive Learning is Approximately Supervised Contrastive Learning](../../NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea.md)
+- [\[ICLR 2026\] On the Alignment Between Supervised and Self-Supervised Contrastive Learning](../../ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

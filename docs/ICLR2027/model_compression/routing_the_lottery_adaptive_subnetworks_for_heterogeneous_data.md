@@ -157,10 +157,12 @@ $$J(M_i, M_j) = \frac{|M_i \cap M_j|}{|M_i \cup M_j|}$$
 
 ## 相关论文
 
-- [\[ICLR 2026\] A universal compression theory for lottery ticket hypothesis and neural scaling laws](../../ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_.md)
 - [\[CVPR 2026\] Adaptive Depth Lightweight RGB-T Tracking with Holistic Token Routing](../../CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing.md)
+- [\[ICLR 2026\] A universal compression theory for lottery ticket hypothesis and neural scaling laws](../../ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_.md)
 - [\[NeurIPS 2026\] HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization](../../NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio.md)
 - [\[CVPR 2025\] PrunNet: Learning Compatible Multi-Prize Subnetworks for Asymmetric Retrieval](../../CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval.md)
+- [\[ICML 2025\] Predictive Data Selection: The Data That Predicts Is the Data That Teaches](../../ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches.md)
 
 </div>
+
 <!-- RELATED:END -->

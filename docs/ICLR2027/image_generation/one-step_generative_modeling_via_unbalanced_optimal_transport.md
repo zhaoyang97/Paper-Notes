@@ -173,9 +173,11 @@ $$
 ## 相关论文
 
 - [\[ICLR 2027\] One-Step Generative Modeling via Wasserstein Gradient Flows](one-step_generative_modeling_via_wasserstein_gradient_flows.md)
-- [\[ICLR 2027\] Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models](trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode.md)
 - [\[NeurIPS 2026\] Beckmann Transport Models: From Autonomous Flows to One-Step Maps](../../NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps.md)
+- [\[ICLR 2027\] Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models](trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode.md)
 - [\[CVPR 2026\] ChordEdit: One-Step Low-Energy Transport for Image Editing](../../CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing.md)
+- [\[NeurIPS 2025\] Counterfactual Identifiability via Dynamic Optimal Transport](../../NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport.md)
 
 </div>
+
 <!-- RELATED:END -->

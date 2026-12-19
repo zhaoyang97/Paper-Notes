@@ -156,4 +156,5 @@ $$M_{\mathrm{pix}}(x) = \operatorname{down}_4\!\left(M(\operatorname{SR}_4(x))\r
 - [\[CVPR 2026\] Beyond the Golden Data: Resolving the Motion-Vision Quality Dilemma via Timestep Selective Training](../../CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_.md)
 
 </div>
+
 <!-- RELATED:END -->

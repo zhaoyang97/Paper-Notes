@@ -148,10 +148,11 @@ Compiler 输出提案后并不会直接覆盖上下文，而是由运行时执�
 ## 相关论文
 
 - [\[ICLR 2026\] AgentFold: Long-Horizon Web Agents with Proactive Context Folding](../../ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding.md)
-- [\[ICLR 2027\] LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles](longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles.md)
 - [\[ICLR 2027\] Context Language Models](context_language_models.md)
-- [\[ICLR 2027\] OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks.md)
+- [\[ICLR 2027\] LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles](longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles.md)
 - [\[ICLR 2027\] Emergent Collusion in Long-Horizon LLM Agent Interaction](emergent_collusion_in_long-horizon_llm_agent_interaction.md)
+- [\[ICML 2026\] ACON: Optimizing Context Compression for Long-horizon LLM Agents](../../ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

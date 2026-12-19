@@ -146,4 +146,5 @@ $$s_{\mathrm{gated}} = s_{\mathrm{ret}} \cdot \min\!\left(1,\; \frac{1 - s_{\mat
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

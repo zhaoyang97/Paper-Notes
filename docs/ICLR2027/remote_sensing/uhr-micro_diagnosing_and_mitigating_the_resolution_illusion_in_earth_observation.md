@@ -163,4 +163,5 @@ $$S_{\mathrm{box}}(g,p)=\mathrm{IoU}(g,p)+0.5(1-\mathrm{IoU}(g,p))C(g,p)\Lambda(
 - [\[ICLR 2026\] TerraFM: A Scalable Foundation Model for Unified Multisensor Earth Observation](../../ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -156,6 +156,8 @@ $$\mathcal{L}_{\text{FastOPD}}(\theta) = \mathcal{L}_{\text{SC}}(\theta) + \lamb
 - [\[ICLR 2027\] Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning](residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn.md)
 - [\[ICLR 2027\] The Low-Rank Structure of VLA Reinforcement Learning](the_low-rank_structure_of_vla_reinforcement_learning.md)
 - [\[ICLR 2027\] Video Prediction Policy 2: Predict Better, Act Better](video_prediction_policy_2_predict_better_act_better.md)
+- [\[ICLR 2027\] Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md)
 
 </div>
+
 <!-- RELATED:END -->

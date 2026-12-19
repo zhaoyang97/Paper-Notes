@@ -155,10 +155,12 @@ $$G_U = G_W V \Sigma_0, \qquad G_V = G_W^\top U \Sigma_0$$
 
 ## 相关论文
 
-- [\[ICLR 2027\] When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR](when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr.md)
 - [\[ACL 2026\] From Isolated Scoring to Collaborative Ranking: A Comparison-Native Framework for LLM-Based Paper Evaluation](../../ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for.md)
+- [\[ICLR 2027\] When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR](when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr.md)
 - [\[NeurIPS 2026\] Self-Distilled RLVR](../../NeurIPS2026/reinforcement_learning/self-distilled_rlvr.md)
 - [\[ICLR 2026\] Generalization of RLVR Using Causal Reasoning as a Testbed](../../ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed.md)
+- [\[ICLR 2026\] Menlo: From Preferences to Proficiency – Evaluating and Modeling Native-like Quality Across 47 Languages](../../ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua.md)
 
 </div>
+
 <!-- RELATED:END -->

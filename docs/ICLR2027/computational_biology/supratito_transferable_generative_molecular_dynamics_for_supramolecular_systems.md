@@ -137,8 +137,10 @@ $$\mathcal{L}_{\mathrm{SupraTITO}}=\mathbb{E}\!\left[\frac{1}{3\sum_{i}w_{i}}\su
 
 - [\[ICLR 2027\] KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots](koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d.md)
 - [\[ICLR 2026\] MarS-FM: Generative Modeling of Molecular Dynamics via Markov State Models](../../ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models.md)
-- [\[ICLR 2027\] SIGMA: Semantic Identifier Grouping for Molecular Autoregression](sigma_semantic_identifier_grouping_for_molecular_autoregression.md)
+- [\[ICLR 2026\] BioMD: All-atom Generative Model for Biomolecular Dynamics Simulation](../../ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation.md)
 - [\[ICLR 2027\] Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference](finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_.md)
+- [\[ICLR 2027\] SIGMA: Semantic Identifier Grouping for Molecular Autoregression](sigma_semantic_identifier_grouping_for_molecular_autoregression.md)
 
 </div>
+
 <!-- RELATED:END -->

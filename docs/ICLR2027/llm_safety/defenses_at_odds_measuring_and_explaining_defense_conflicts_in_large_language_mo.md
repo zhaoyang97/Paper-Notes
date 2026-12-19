@@ -170,7 +170,10 @@ $$\mathcal{L}(\theta) = \mathcal{L}_{D_2}(\theta) + \lambda \sum_{\ell \in K_1} 
 
 - [\[ACL 2025\] The Tug of War Within: Mitigating the Fairness-Privacy Conflicts in Large Language Models](../../ACL2025/llm_safety/tug_of_war_fairness_privacy.md)
 - [\[ICLR 2027\] OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen.md)
+- [\[ICLR 2027\] ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models](zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models.md)
 - [\[ICLR 2026\] Measuring Physical-World Privacy Awareness of Large Language Models: An Evaluation Benchmark](../../ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio.md)
+- [\[ICLR 2027\] Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models.md)
 
 </div>
+
 <!-- RELATED:END -->

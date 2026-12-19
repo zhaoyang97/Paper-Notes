@@ -148,9 +148,10 @@ $$\Delta = \mathbb{E}\!\left[p(r)\mid \theta_{\mathrm{fin}}=\mathrm{high}\right]
 
 - [\[ICLR 2027\] Can AI Agents Covertly Sabotage the Training of Their Successors?](can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
 - [\[ICLR 2027\] DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md)
-- [\[ICLR 2027\] Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
 - [\[NeurIPS 2026\] Securing AI Agents with Information-Flow Control](../../NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control.md)
+- [\[ICLR 2027\] Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
 - [\[NeurIPS 2026\] AI Agents May Always Fall for Prompt Injections](../../NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections.md)
 
 </div>
+
 <!-- RELATED:END -->

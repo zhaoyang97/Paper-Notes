@@ -163,6 +163,10 @@ $$\ell_{\mathrm{dec}}(\theta) = \mathbb{E}\!\left[\operatorname{BCE}(Y, h^\theta
 
 - [\[ICLR 2026\] Topological Flow Matching](../../ICLR2026/graph_learning/topological_flow_matching.md)
 - [\[ICLR 2026\] Bures-Wasserstein Flow Matching for Graph Generation](../../ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation.md)
+- [\[NeurIPS 2026\] DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](../../NeurIPS2026/graph_learning/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap.md)
+- [\[ICLR 2026\] Discrete Bayesian Sample Inference for Graph Generation](../../ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation.md)
+- [\[ECCV 2024\] Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching](../../ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching.md)
 
 </div>
+
 <!-- RELATED:END -->

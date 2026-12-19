@@ -154,4 +154,5 @@ $$\mathcal{L}(x, C) = \mathcal{L}_{\mathrm{global}}\!\left(y^{(C)}(x), y^{\star}
 - [\[CVPR 2026\] ThinkingViT: Matryoshka Thinking Vision Transformer for Elastic Inference](../../CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference.md)
 
 </div>
+
 <!-- RELATED:END -->

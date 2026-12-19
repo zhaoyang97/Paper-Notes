@@ -151,6 +151,10 @@ $$\mathcal{L}_{\text{ORHL}}(e) = \frac{1}{N}\sum_{i=1}^{N} \begin{cases} \frac{1
 
 - [\[ICML 2025\] TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state](../../ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_.md)
 - [\[AAAI 2026\] CometNet: Contextual Motif-guided Long-term Time Series Forecasting](../../AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting.md)
+- [\[ICLR 2027\] Learning Continuous Patient Trajectories from Electronic Health Records](learning_continuous_patient_trajectories_from_electronic_health_records.md)
+- [\[ICLR 2027\] Deep Time-series Forecasting Needs Kernelized Moment Balancing](deep_time-series_forecasting_needs_kernelized_moment_balancing.md)
+- [\[ICLR 2027\] WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting](whatif-bench_benchmarking_intervention-aware_time_series_forecasting.md)
 
 </div>
+
 <!-- RELATED:END -->

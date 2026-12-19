@@ -155,6 +155,9 @@ $$\mathcal{L}_{\mathrm{plan}} = \mathcal{L}_{\mathrm{pre}} + \lambda_{\mathrm{tr
 - [\[NeurIPS 2026\] DriveDreamer-Policy: A Geometry-Grounded World–Action Model for Unified Generation and Planning](../../NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio.md)
 - [\[ECCV 2024\] Neural Volumetric World Models for Autonomous Driving](../../ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving.md)
 - [\[ICLR 2027\] Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving](drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving.md)
+- [\[NeurIPS 2026\] UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation](../../NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m.md)
+- [\[ICLR 2026\] Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving](../../ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr.md)
 
 </div>
+
 <!-- RELATED:END -->

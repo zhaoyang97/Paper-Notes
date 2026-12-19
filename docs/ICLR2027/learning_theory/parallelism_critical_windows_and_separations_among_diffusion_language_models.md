@@ -122,11 +122,12 @@ $$\mathsf{TC}(X_s \mid X_t) \leqslant \frac{e^{2(t-s)}-1}{1-e^{-s}}\bigl(\mathsf
 
 ## 相关论文
 
-- [\[ICLR 2026\] Diffusion Language Models are Provably Optimal Parallel Samplers](../../ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers.md)
 - [\[ICLR 2026\] Provable Separations between Memorization and Generalization in Diffusion Models](../../ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models.md)
+- [\[ICLR 2026\] Diffusion Language Models are Provably Optimal Parallel Samplers](../../ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers.md)
 - [\[ICLR 2027\] Benign Overfitting Does Not Occur in Diffusion Models](benign_overfitting_does_not_occur_in_diffusion_models.md)
 - [\[ICLR 2027\] Mistake-Bounded Language Generation](mistake-bounded_language_generation.md)
 - [\[ICLR 2027\] Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size](uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio.md)
 
 </div>
+
 <!-- RELATED:END -->

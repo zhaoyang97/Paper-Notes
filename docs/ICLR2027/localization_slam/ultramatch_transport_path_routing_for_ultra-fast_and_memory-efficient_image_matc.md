@@ -168,3 +168,19 @@ $$\mathcal{L}_{\mathrm{rank}}=\frac{1}{|\mathcal{M}_{c}^{gt}|}\sum_{(i,j)\in\mat
 - 实验充分度: ⭐⭐⭐⭐⭐ 涵盖位姿估计、单应性、视觉定位、6K 分辨率扩展性、4 种主流架构的跨模型迁移、流式稠密对比、纯 FP32 控变量基准以及完整消融，论证非常扎实。
 - 写作质量: ⭐⭐⭐⭐⭐ 动机清晰、公式与复杂度分析简明准确，附录对工程细节和评测协议的交代透明规范。
 - 价值: ⭐⭐⭐⭐⭐ 首次在速度和显存上全面超越 SuperPoint+LightGlue 并将半稠密匹配推至 6K 分辨率，且路由模块可即插即用加速现有匹配器，实用价值极高。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[ICLR 2027\] Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
+- [\[ICLR 2027\] TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
+- [\[ICLR 2027\] UniPose9D: Universal Category-Agnostic Object Pose Estimation](unipose9d_universal_category-agnostic_object_pose_estimation.md)
+- [\[AAAI 2027\] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](../../AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)
+- [\[AAAI 2027\] StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry](../../AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr.md)
+
+</div>
+
+<!-- RELATED:END -->

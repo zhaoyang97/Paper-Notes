@@ -147,4 +147,5 @@ $$G^{\mathrm{Price\text{-}STL}}(m,C;\xi) = \bigl(\nabla V(X) - C^{-1}\xi,\ \oper
 - [\[ICLR 2027\] Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation](moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation.md)
 
 </div>
+
 <!-- RELATED:END -->

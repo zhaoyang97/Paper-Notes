@@ -149,3 +149,19 @@ $$\mathcal{L}_{\mathrm{struct}} = \frac{1}{VN(N-1)}\sum_{v}\sum_{i\neq j}\left(\
 - 实验充分度: ⭐⭐⭐⭐⭐ 控制变量极为严谨（统一 0.93B 骨干与协议横向对比 7 种潜在空间），兼顾表征诊断、重建、RGB 生成、独立 3D 一致性与原生几何评测；扣分点在于长序列与动态场景尚未定量化。
 - 写作质量: ⭐⭐⭐⭐⭐ 问题拆解、三步表征塑形与实验叙事逻辑严密，图表信息密度高且坦诚说明了 Raw L0 特殊词元控制等细节。
 - 价值: ⭐⭐⭐⭐⭐ 为「感知与生成共享几何原生潜在接口」提供了清晰可复现的范式，对 3D 一致视频生成与世界模型研究具有很高启发价值。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[ICLR 2027\] Procedura: Agentic 3D Modeling with Procedural Control](procedura_agentic_3d_modeling_with_procedural_control.md)
+- [\[NeurIPS 2026\] ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation](../../NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen.md)
+- [\[NeurIPS 2026\] MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation](../../NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md)
+- [\[ICLR 2027\] CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md)
+- [\[AAAI 2027\] TraceCAD: Trace-Guided Repair for Agentic CAD Generation](../../AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md)
+
+</div>
+
+<!-- RELATED:END -->

@@ -147,3 +147,19 @@ $$M_k = Q^{k-1}(J C \mathcal{R} + \mathcal{U})$$
 - 实验充分度: ⭐⭐⭐⭐⭐ 覆盖线性合成图谱验证、填充敏感性分析、9 个 PGO 基准和 10 个 BA 基准，并与 g2o/Ceres/RootBA/PowerBA 等强基线系统对比。
 - 写作质量: ⭐⭐⭐⭐⭐ 从直觉、算子推导、严谨证明到工程实现与局限讨论逻辑严密，主文清晰且附录翔实。
 - 价值: ⭐⭐⭐⭐⭐ 破解了 GBP 在大规模空间推理中长程收敛慢的核心痛点，在 PGO 与 BA 上均展现出实用级 SOTA 速度与精度。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[ICLR 2027\] UniPose9D: Universal Category-Agnostic Object Pose Estimation](unipose9d_universal_category-agnostic_object_pose_estimation.md)
+- [\[ICLR 2027\] TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
+- [\[ICLR 2027\] UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching](ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md)
+- [\[AAAI 2027\] PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](../../AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
+- [\[AAAI 2027\] StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry](../../AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr.md)
+
+</div>
+
+<!-- RELATED:END -->

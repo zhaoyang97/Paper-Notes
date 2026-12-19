@@ -142,6 +142,8 @@ $$\mathrm{Score}_i = \overline{\mathrm{SAR}}_i \times \left(\alpha \cdot \mathrm
 - [\[ICLR 2027\] Shutdown Sabotage Propensities in Multi-Agent Systems](shutdown_sabotage_propensities_in_multi-agent_systems.md)
 - [\[ICLR 2027\] Shift-Aware Score Transport for Privacy Auditing Without Retraining](shift-aware_score_transport_for_privacy_auditing_without_retraining.md)
 - [\[ICLR 2027\] DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md)
+- [\[ICLR 2027\] DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection](darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_.md)
 
 </div>
+
 <!-- RELATED:END -->

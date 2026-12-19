@@ -162,6 +162,8 @@ LongLive2.0-Robot 预训练在 64 张 H100 上耗时约 30,720 GPU 小时。下�
 - [\[NeurIPS 2026\] Fast-WAM: Do World Action Models Need Test-Time Future Imagination?](../../NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination.md)
 - [\[ICLR 2027\] OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining](openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai.md)
 - [\[ICLR 2027\] Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning](do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con.md)
+- [\[ICLR 2027\] World Action Modeling with Progressive Visual Planning](world_action_modeling_with_progressive_visual_planning.md)
 
 </div>
+
 <!-- RELATED:END -->

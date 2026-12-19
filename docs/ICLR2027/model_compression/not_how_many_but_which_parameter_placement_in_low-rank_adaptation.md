@@ -147,6 +147,8 @@ $$\hat{S}_{ij} = \left|\frac{1}{N}\sum_{k=1}^{N} g_{k,ij}\right|, \qquad \hat{F}
 - [\[ACL 2026\] Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation](../../ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt.md)
 - [\[ICLR 2027\] Parameter-Efficient Temporal Domain Generalization](parameter-efficient_temporal_domain_generalization.md)
 - [\[AAAI 2027\] HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning](../../AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter.md)
+- [\[ACL 2025\] Low-Rank Interconnected Adaptation across Layers](../../ACL2025/model_compression/low-rank_interconnected_adaptation_across_layers.md)
 
 </div>
+
 <!-- RELATED:END -->

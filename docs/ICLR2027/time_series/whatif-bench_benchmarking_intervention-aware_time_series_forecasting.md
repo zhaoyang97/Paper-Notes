@@ -145,9 +145,11 @@ $$\mathrm{Skill}_j(\mathcal{S}) = 1 - \exp\!\left(\frac{1}{|\mathcal{S}|}\sum_{\
 ## 相关论文
 
 - [\[ICLR 2027\] MUSE: Dependency-Aware Adaptation of a Frozen Vision Backbone for Multivariate Time Series Forecasting](muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti.md)
+- [\[ICLR 2026\] TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness](../../ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect.md)
 - [\[ICLR 2027\] Deep Time-series Forecasting Needs Kernelized Moment Balancing](deep_time-series_forecasting_needs_kernelized_moment_balancing.md)
 - [\[ICLR 2027\] TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models](tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode.md)
 - [\[ICLR 2027\] TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting](timevista_exploring_and_exploiting_vision-language_models_as_judges_for_time_ser.md)
 
 </div>
+
 <!-- RELATED:END -->

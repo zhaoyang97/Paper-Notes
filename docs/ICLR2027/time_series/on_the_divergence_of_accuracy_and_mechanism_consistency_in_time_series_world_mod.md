@@ -164,8 +164,9 @@ $$\mathcal{L}_{\mathrm{dir}} = \frac{1}{|\mathcal{P}_b|}\sum_{p \in \mathcal{P}_
 - [\[ICLR 2026\] Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?](../../ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated.md)
 - [\[ICML 2026\] Building Social World Models with Large Language Models](../../ICML2026/time_series/building_social_world_models_with_large_language_models.md)
 - [\[ICLR 2027\] TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models](tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode.md)
-- [\[NeurIPS 2025\] Diffusion Transformers as Open-World Spatiotemporal Foundation Models](../../NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models.md)
 - [\[ICLR 2027\] TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting](timevista_exploring_and_exploiting_vision-language_models_as_judges_for_time_ser.md)
+- [\[NeurIPS 2025\] Diffusion Transformers as Open-World Spatiotemporal Foundation Models](../../NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models.md)
 
 </div>
+
 <!-- RELATED:END -->

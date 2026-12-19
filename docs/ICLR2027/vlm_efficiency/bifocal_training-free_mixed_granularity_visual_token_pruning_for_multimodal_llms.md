@@ -159,7 +159,10 @@ Stage 1 决定了哪些多粒度视觉证据进入 LLM，但经过浅层因果�
 
 - [\[CVPR 2026\] ZOO-Prune: Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models](../../CVPR2026/vlm_efficiency/zoo-prune_training-free_token_pruning_via_zeroth-order_gradient_estimation_in_vi.md)
 - [\[AAAI 2027\] PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition](../../AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec.md)
+- [\[AAAI 2027\] Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs](../../AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i.md)
+- [\[NeurIPS 2025\] SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs](../../NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms.md)
 - [\[ICLR 2027\] Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models](just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

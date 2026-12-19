@@ -159,9 +159,11 @@ $$\hat{A}_t^{\mathrm{MOPD}} = \operatorname{clip}\!\left(\operatorname{sg}\!\lef
 ## 相关论文
 
 - [\[ICLR 2027\] ROMA: LLM System for Real-World Object-Centric Multi-Sensory Active Perception](roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception.md)
+- [\[NeurIPS 2026\] Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models](../../NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models.md)
 - [\[CVPR 2026\] SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation](../../CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n.md)
+- [\[CVPR 2026\] Dejavu: Towards Experience Feedback Learning for Embodied Intelligence](../../CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence.md)
 - [\[ICLR 2027\] SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](simplevln_towards_simple_and_frontier_vision-language_navigation.md)
-- [\[ICLR 2027\] TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback](tacforcing_streaming_action_generation_with_execution-time_tactile_feedback.md)
 
 </div>
+
 <!-- RELATED:END -->

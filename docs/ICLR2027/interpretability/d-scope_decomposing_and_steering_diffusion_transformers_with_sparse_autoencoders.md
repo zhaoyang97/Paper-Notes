@@ -163,6 +163,8 @@ $$\mathbf{h}'_{t,p} = \mathbf{h}_{t,p} + M_p\,\rho\,R(t)\,\hat{\mathbf{u}}_{i^\s
 - [\[ICML 2026\] Sparse Autoencoders are Topic Models](../../ICML2026/interpretability/sparse_autoencoders_are_topic_models.md)
 - [\[ICLR 2026\] The Price of Amortized inference in Sparse Autoencoders](../../ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders.md)
 - [\[ICLR 2026\] Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders](../../ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders.md)
+- [\[ECCV 2026\] Evaluating the Interpretability of Sparse Autoencoders with Concept Annotations](../../ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations.md)
 
 </div>
+
 <!-- RELATED:END -->

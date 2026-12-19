@@ -147,4 +147,5 @@ $$r_t = r_{\mathrm{task}}(s_t, a_t) - r_{\mathrm{safe}}(s_t, a_t) + \alpha\,y(\t
 - [\[NeurIPS 2025\] Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI Coordination](../../NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum.md)
 
 </div>
+
 <!-- RELATED:END -->

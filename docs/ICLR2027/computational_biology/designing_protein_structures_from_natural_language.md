@@ -157,10 +157,11 @@ $$\mathcal{L}_{\mathrm{align}} = -\frac{1}{|\mathcal{V}|}\sum_{(n,i)\in\mathcal{
 ## 相关论文
 
 - [\[ICML 2025\] Steering Protein Language Models](../../ICML2025/computational_biology/steering_protein_language_models.md)
-- [\[ICCV 2025\] MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild](../../ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild.md)
 - [\[ICLR 2026\] Controlling Repetition in Protein Language Models](../../ICLR2026/computational_biology/controlling_repetition_in_protein_language_models.md)
+- [\[ICCV 2025\] MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild](../../ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild.md)
 - [\[ICLR 2027\] RAGenome: Scaling Retrieval-Based Genomic Language Models to Long Contexts](ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts.md)
 - [\[ICLR 2026\] Towards Understanding the Shape of Representations in Protein Language Models](../../ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

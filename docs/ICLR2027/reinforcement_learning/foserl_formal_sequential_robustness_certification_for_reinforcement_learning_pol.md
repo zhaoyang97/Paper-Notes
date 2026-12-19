@@ -141,9 +141,10 @@ $$\mathcal{L} = c_\rho \operatorname{ReLU}\!\left(b_1 \kappa^T + b_3 \mathcal{G}
 
 - [\[ICLR 2026\] SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling](../../ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo.md)
 - [\[ICLR 2027\] Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies](hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies.md)
-- [\[AAAI 2026\] Formal Verification of Diffusion Auctions](../../AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions.md)
 - [\[ICLR 2026\] GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving](../../ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving.md)
+- [\[AAAI 2026\] Formal Verification of Diffusion Auctions](../../AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions.md)
 - [\[ICLR 2026\] Robustness in the Face of Partial Identifiability in Reward Learning](../../ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

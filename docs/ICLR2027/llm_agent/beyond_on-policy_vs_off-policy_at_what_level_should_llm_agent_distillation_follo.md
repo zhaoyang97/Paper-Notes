@@ -155,6 +155,9 @@ $$\mathcal{L}_{HA}(\theta) = \mathbb{E}_{(h,g)\sim d_H}\mathbb{E}_{u\sim r_A(\cd
 - [\[ICLR 2027\] DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents](divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t.md)
 - [\[ICLR 2026\] Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization](../../ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio.md)
 - [\[ICLR 2027\] Learning What to Remember: Long-horizon Counterfactual Memory Optimization](learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md)
+- [\[NeurIPS 2025\] Group-in-Group Policy Optimization for LLM Agent Training](../../NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training.md)
+- [\[ICLR 2027\] EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment](eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -149,10 +149,11 @@ $$M_{r,t} = \frac{100}{|\mathcal{T}|}\sum_{\tau \in \mathcal{T}}\frac{1}{3}\sum_
 ## 相关论文
 
 - [\[ICLR 2027\] Measuring Combinatorial Creativity in LLMs](measuring_combinatorial_creativity_in_llms.md)
+- [\[ICLR 2027\] Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver.md)
 - [\[ICLR 2027\] CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds](civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox.md)
 - [\[NeurIPS 2026\] MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI](../../NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai.md)
-- [\[ICLR 2027\] Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver.md)
 - [\[ICLR 2027\] EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights](eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights.md)
 
 </div>
+
 <!-- RELATED:END -->

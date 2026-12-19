@@ -154,6 +154,9 @@ $$\nabla_{x_{ij}} \mathcal{F}(X) = \frac{2}{Nn}\,\mathbb{E}_{f \sim \sigma}\!\le
 - [\[ICML 2025\] Statistical and Computational Guarantees of Kernel Max-Sliced Wasserstein Distances](../../ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan.md)
 - [\[ICLR 2027\] Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin.md)
 - [\[NeurIPS 2025\] Wasserstein Transfer Learning](../../NeurIPS2025/optimization/wasserstein_transfer_learning.md)
+- [\[ICLR 2027\] Acceleration and its Limits in Gaussian Variational Inference](acceleration_and_its_limits_in_gaussian_variational_inference.md)
+- [\[ICLR 2027\] Whitening Improves Robustness to Spurious Correlations in Linear Probes](whitening_improves_robustness_to_spurious_correlations_in_linear_probes.md)
 
 </div>
+
 <!-- RELATED:END -->

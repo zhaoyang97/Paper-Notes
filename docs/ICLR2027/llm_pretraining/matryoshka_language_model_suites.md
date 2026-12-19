@@ -157,6 +157,8 @@ $$\mathcal{L}_d^{M \to m} = -\sum_{v=1}^{V} \texttt{stop\_grad}\!\left(\sigma(l_
 - [\[ICLR 2027\] Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md)
 - [\[ICML 2025\] Metadata Conditioning Accelerates Language Model Pre-training](../../ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training.md)
 - [\[ICLR 2027\] Tapered Language Models](tapered_language_models.md)
+- [\[ACL 2026\] KoCo: Conditioning Language Model Pre-training on Knowledge Coordinates](../../ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -135,9 +135,10 @@ $$\psi(\lambda x) = (\lambda + \sqrt{\lambda})h(x) - 3L\sqrt{\lambda(1-\lambda)}
 
 - [\[ICLR 2027\] A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization](a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o.md)
 - [\[ICLR 2026\] Convergence of Regret Matching in Potential Games and Constrained Optimization](../../ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization.md)
+- [\[ICLR 2027\] From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences](from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence.md)
 - [\[ICLR 2027\] AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games](altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games.md)
-- [\[ICLR 2027\] Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation](moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation.md)
 - [\[ICLR 2027\] Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization](muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md)
 
 </div>
+
 <!-- RELATED:END -->

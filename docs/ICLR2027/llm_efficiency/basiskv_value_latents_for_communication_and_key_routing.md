@@ -184,6 +184,8 @@ BasisKV 完全是后训练（post-training）免微调方法，离线校准分�
 - [\[ICLR 2027\] RACE: RoPE-Aligned Attention Compression Based On Query-Key Activation Energies](race_rope-aligned_attention_compression_based_on_query-key_activation_energies.md)
 - [\[ICML 2026\] Q-Delta: Beyond Key–Value Associative State Evolution](../../ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution.md)
 - [\[ICLR 2027\] Variable-Width Transformers](variable-width_transformers.md)
+- [\[ICLR 2027\] MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100.md)
 
 </div>
+
 <!-- RELATED:END -->

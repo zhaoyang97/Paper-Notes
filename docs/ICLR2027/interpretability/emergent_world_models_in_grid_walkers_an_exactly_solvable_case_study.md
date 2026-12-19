@@ -149,6 +149,8 @@ $$\bm{o}_t^{\mathrm{attn}} \approx b + \frac{1}{t}\sum_{i=1}^{t} \bm{a}_{c_i} + 
 - [\[ICML 2025\] Do Sparse Autoencoders Generalize? A Case Study of Answerability](../../ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability.md)
 - [\[ACL 2026\] On Emergent Social World Models -- Evidence for Functional Integration of Theory of Mind and Pragmatic Reasoning in Language Models](../../ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory.md)
 - [\[ICLR 2027\] ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams](regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where.md)
+- [\[EMNLP 2026\] Causal Interventions on Continuous Variables: A Case Study on Verb Bias in Steering LLMs](../../EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri.md)
 
 </div>
+
 <!-- RELATED:END -->

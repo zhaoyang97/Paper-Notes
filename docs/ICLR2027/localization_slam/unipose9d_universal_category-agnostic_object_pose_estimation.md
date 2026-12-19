@@ -151,3 +151,19 @@ $$\mathcal{L}_{\mathrm{joint}} = -\log \sum_{g=1}^{G} \pi_g \, \mathcal{N}(\math
 - 实验充分度: ⭐⭐⭐⭐⭐ 横跨 8 个数据集（4 域内 + 2 跨领域 + 2 未见类别专项），补齐了统一混合训练基线、组件消融、延迟剖析与掩码/深度扰动测试。
 - 写作质量: ⭐⭐⭐⭐ 动机清晰、方法脉络与附录实现细节（含伪代码和精确维度）交代透明，对单目平移短板与评估口径差异也坦诚说明。
 - 价值: ⭐⭐⭐⭐⭐ 开源单模型统一方案具备很强的工程复用与研究基座价值，为无 CAD、无类别提示的通用 3D 物体感知提供了清晰范式。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[ICLR 2027\] UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching](ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md)
+- [\[ICLR 2027\] TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
+- [\[ICLR 2027\] Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
+- [\[AAAI 2027\] PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](../../AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
+- [\[AAAI 2027\] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](../../AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)
+
+</div>
+
+<!-- RELATED:END -->

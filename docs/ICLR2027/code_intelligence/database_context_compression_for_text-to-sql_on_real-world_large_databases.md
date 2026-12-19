@@ -167,6 +167,8 @@ flowchart TD
 - [\[ICLR 2027\] TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases](tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases.md)
 - [\[ACL 2026\] R$^3$-SQL: Ranking Reward and Resampling for Text-to-SQL](../../ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql.md)
 - [\[ICLR 2027\] DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis](datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis.md)
+- [\[ACL 2026\] PExA: Parallel Exploration Agent for Complex Text-to-SQL](../../ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql.md)
 
 </div>
+
 <!-- RELATED:END -->

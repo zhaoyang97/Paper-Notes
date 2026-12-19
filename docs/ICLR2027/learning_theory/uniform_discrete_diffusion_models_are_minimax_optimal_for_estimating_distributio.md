@@ -147,11 +147,12 @@ $$\widehat{\mathcal{L}}_{\mathcal{T}}^{\mathrm{DSE}}(\sigma) = \sum_{k=1}^N (t_k
 
 ## 相关论文
 
-- [\[ICLR 2026\] Information Estimation with Discrete Diffusion](../../ICLR2026/learning_theory/information_estimation_with_discrete_diffusion.md)
 - [\[ICLR 2027\] Bandits with Multiple Optimal Arms: Minimax Regret and Non-Adaptivity](bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity.md)
+- [\[ICLR 2026\] Information Estimation with Discrete Diffusion](../../ICLR2026/learning_theory/information_estimation_with_discrete_diffusion.md)
 - [\[ICLR 2027\] Benign Overfitting Does Not Occur in Diffusion Models](benign_overfitting_does_not_occur_in_diffusion_models.md)
 - [\[ICLR 2027\] Parallelism, critical windows, and separations among diffusion language models](parallelism_critical_windows_and_separations_among_diffusion_language_models.md)
 - [\[ICLR 2026\] Automata Learning and Identification of the Support of Language Models](../../ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -141,9 +141,12 @@ $$J(H^S, H^R) = \frac{1}{K} \sum_{s \in \mathcal{S}} \sum_{m \in \mathcal{M}} q^
 
 ## 相关论文
 
-- [\[NeurIPS 2025\] Buffer Layers for Test-Time Adaptation](../../NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation.md)
 - [\[ICLR 2027\] CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs](ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms.md)
+- [\[NeurIPS 2025\] Buffer Layers for Test-Time Adaptation](../../NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation.md)
 - [\[ICLR 2027\] Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
+- [\[ICLR 2027\] PrivacyAlign: Contextual Privacy Alignment for LLM Agents](privacyalign_contextual_privacy_alignment_for_llm_agents.md)
+- [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

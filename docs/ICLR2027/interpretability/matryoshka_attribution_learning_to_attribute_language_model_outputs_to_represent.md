@@ -170,4 +170,5 @@ $$\mathcal{F}_H^*(\mathbf{u}) = \alpha_H \mathcal{F}_H(\mathbf{u}) + (1 - \alpha
 - [\[ACL 2026\] AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations](../../ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model.md)
 
 </div>
+
 <!-- RELATED:END -->

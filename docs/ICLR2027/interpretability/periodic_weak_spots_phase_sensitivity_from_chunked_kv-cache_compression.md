@@ -150,8 +150,9 @@ $$\alpha_{j,i}^{K} = \frac{\exp(Z_i^{K} h_{j,i} + b_i^{K})}{\sum_{u=0}^{W-1} \ex
 - [\[AAAI 2026\] SparK: Query-Aware Unstructured Sparsity with Recoverable KV Cache Channel Pruning](../../AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin.md)
 - [\[ICLR 2027\] Causal and Interpretable Structures in LLM Compositional Tasks](causal_and_interpretable_structures_in_llm_compositional_tasks.md)
 - [\[ICLR 2027\] Beliefs in feedback: Factored representations of interacting agents in transformers](beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme.md)
-- [\[ICML 2026\] Global Plane Waves from Local Gaussians: Periodic Charge Densities in a Blink](../../ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink.md)
+- [\[NeurIPS 2026\] Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence](../../NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence.md)
 - [\[ICLR 2026\] Learning is Forgetting: LLM Training As Lossy Compression](../../ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression.md)
 
 </div>
+
 <!-- RELATED:END -->

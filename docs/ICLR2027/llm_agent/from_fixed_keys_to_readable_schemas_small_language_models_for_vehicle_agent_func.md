@@ -180,4 +180,5 @@ $$\mathcal{Y}_{\mathrm{FT}} = T \cup \{\bot\}, \qquad \mathcal{Y}_{\mathrm{SIP},
 - [\[ACL 2026\] Meta-Tool: Efficient Few-Shot Tool Adaptation for Small Language Models](../../ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

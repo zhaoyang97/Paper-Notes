@@ -162,3 +162,19 @@ $$b = \operatorname{median}_{u \in \Omega} \delta(u), \qquad e_{\text{profile}} 
 - 实验充分度: ⭐⭐⭐⭐⭐ 覆盖双基准（含排除自身来源与参考系评测）、跨模型家族迁移、双向消融、纯生成评测与真机操作闭环，证据扎实。
 - 写作质量: ⭐⭐⭐⭐⭐ 动机到方法层层递进，公式克制精准，附录完整公开了切片编码样例、提示词框架与失败案例。
 - 价值: ⭐⭐⭐⭐⭐ 直接打通手机扫描到 Isaac Sim 可仿真资产的最后一公里，对具身智能数据合成与 real-to-sim-to-real 迁移具有很强实用价值。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[NeurIPS 2026\] RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer](../../NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr.md)
+- [\[ICLR 2027\] LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md)
+- [\[ICLR 2027\] ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md)
+- [\[ICLR 2027\] RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting.md)
+- [\[ICLR 2027\] Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
+
+</div>
+
+<!-- RELATED:END -->

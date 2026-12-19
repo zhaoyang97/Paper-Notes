@@ -170,6 +170,8 @@ $$F_{1,\tau}(q) = \frac{2\,\mathrm{TP}_\tau(q)}{2\,\mathrm{TP}_\tau(q) + \mathrm
 - [\[ICCV 2025\] MC-Bench: A Benchmark for Multi-Context Visual Grounding in the Era of MLLMs](../../ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms.md)
 - [\[ACL 2026\] ChartDiff: A Large-Scale Benchmark for Comprehending Pairs of Charts](../../ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts.md)
 - [\[ACL 2026\] MedLayBench-V: A Large-Scale Benchmark for Expert-Lay Semantic Alignment in Medical Vision Language Models](../../ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic.md)
+- [\[NeurIPS 2026\] SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory](../../NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

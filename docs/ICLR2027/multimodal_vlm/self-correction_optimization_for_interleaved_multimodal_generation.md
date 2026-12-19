@@ -171,10 +171,12 @@ SCO 全程在测试时执行，预训练生成器参数完全冻结，不涉及�
 
 ## 相关论文
 
-- [\[CVPR 2026\] DuoGen: Towards Autonomous Interleaved Multimodal Generation](../../CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation.md)
 - [\[CVPR 2026\] MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction](../../CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se.md)
-- [\[ICLR 2027\] Vision as Unified Multimodal Generation](vision_as_unified_multimodal_generation.md)
+- [\[CVPR 2026\] DuoGen: Towards Autonomous Interleaved Multimodal Generation](../../CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation.md)
 - [\[ICCV 2025\] SC-Captioner: Improving Image Captioning with Self-Correction by Reinforcement Learning](../../ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le.md)
+- [\[ICLR 2027\] Vision as Unified Multimodal Generation](vision_as_unified_multimodal_generation.md)
+- [\[ICLR 2027\] Confidence Falls Short: Asymmetric Certainty Gains from Optimization Hinder Multimodal Classification](confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi.md)
 
 </div>
+
 <!-- RELATED:END -->

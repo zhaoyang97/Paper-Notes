@@ -155,6 +155,9 @@ $$\mathcal{L}(\theta) = \frac{1}{|\mathcal{D}_k|} \sum_{(t, i) \in \mathcal{D}_k
 - [\[ICLR 2027\] Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization](muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md)
 - [\[ICLR 2027\] ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation](encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat.md)
 - [\[ICLR 2026\] Differentiable Model Predictive Control on the GPU](../../ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu.md)
+- [\[ICLR 2026\] Predictive Differential Training Guided by Training Dynamics](../../ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics.md)
+- [\[ICLR 2026\] DADA: Dual Averaging with Distance Adaptation](../../ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation.md)
 
 </div>
+
 <!-- RELATED:END -->

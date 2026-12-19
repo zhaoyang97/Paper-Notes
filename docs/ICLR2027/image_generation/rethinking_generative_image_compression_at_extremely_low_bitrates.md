@@ -162,6 +162,8 @@ $$\mathcal{L}=\lambda_{\mathrm{rate}}\mathcal{R}_{y}+\lambda_{\mathrm{vq}}\mathc
 - [\[ICLR 2026\] Autoregressive-based Progressive Coding for Ultra-Low Bitrate Image Compression](../../ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression.md)
 - [\[ICCV 2025\] Learning to See in the Extremely Dark](../../ICCV2025/image_generation/learning_to_see_in_the_extremely_dark.md)
 - [\[CVPR 2026\] OntoAug: Rethinking Generative Data Augmentation via Ontology Guidance](../../CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance.md)
+- [\[NeurIPS 2025\] Diff-ICMH: Harmonizing Machine and Human Vision in Image Compression with Generative Prior](../../NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat.md)
 
 </div>
+
 <!-- RELATED:END -->

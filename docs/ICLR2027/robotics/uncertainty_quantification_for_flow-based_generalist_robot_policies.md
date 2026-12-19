@@ -150,6 +150,8 @@ $$w_k^{(r)} = \frac{\left(U_k^{(r)}\right)^{\tau}}{\sum_{k'=1}^{K}\left(U_{k'}^{
 - [\[ICLR 2027\] Manifold-Stable Flow Matching](manifold-stable_flow_matching.md)
 - [\[ICML 2026\] RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies](../../ICML2026/robotics/robomme_benchmarking_and_understanding_memory_for_robotic_generalist_policies.md)
 - [\[CVPR 2026\] FM-Steer: Enhance Generalist Policies with Value-Guided Cascaded Denoising](../../CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising.md)
+- [\[ICLR 2027\] FlowWAM: Optical Flow as a Unified Action Representation for World Action Models](flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md)
 
 </div>
+
 <!-- RELATED:END -->

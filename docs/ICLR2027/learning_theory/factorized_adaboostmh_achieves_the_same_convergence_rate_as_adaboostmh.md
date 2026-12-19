@@ -131,9 +131,11 @@ $$T_{\mathrm{fac,2}} = \left\lceil \frac{18\log(nK)}{\delta^2} \right\rceil + 1$
 ## 相关论文
 
 - [\[ICLR 2027\] Classification with Abstention under Class-Conditional Error Constraints: Minimax Rate and Algorithm](classification_with_abstention_under_class-conditional_error_constraints_minimax.md)
-- [\[ICLR 2027\] Mistake-Bounded Language Generation](mistake-bounded_language_generation.md)
-- [\[ICLR 2027\] Intelligence from Learnable Novelty](intelligence_from_learnable_novelty.md)
-- [\[ICLR 2027\] Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory](bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory.md)
+- [\[ICLR 2026\] Sharp Asymptotic Theory for Q-Learning with LD2Z Learning Rate and Its Generalization](../../ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen.md)
+- [\[ICLR 2026\] Polynomial Convergence of Riemannian Diffusion Models](../../ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models.md)
+- [\[ICLR 2026\] An Optimal Diffusion Approach to Quadratic Rate-Distortion Problems: New Solution and Approximation Methods](../../ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution.md)
+- [\[ICLR 2026\] Convergence Dynamics of Over-Parameterized Score Matching for a Single Gaussian](../../ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian.md)
 
 </div>
+
 <!-- RELATED:END -->

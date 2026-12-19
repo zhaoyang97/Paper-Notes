@@ -151,6 +151,9 @@ Delta-Matching 使全部七个注意力核心矩阵乘法均能以 E4M3 FP8 运�
 - [\[NeurIPS 2025\] Final-Model-Only Data Attribution with a Unifying View of Gradient-Based Methods](../../NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods.md)
 - [\[CVPR 2025\] Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior](../../CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior.md)
 - [\[ICCV 2025\] Image Intrinsic Scale Assessment: Bridging the Gap Between Quality and Resolution](../../ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution.md)
+- [\[NeurIPS 2026\] A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs](../../NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami.md)
+- [\[ACL 2025\] Synthesizing Post-Training Data for LLMs through Multi-Agent Simulation](../../ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation.md)
 
 </div>
+
 <!-- RELATED:END -->

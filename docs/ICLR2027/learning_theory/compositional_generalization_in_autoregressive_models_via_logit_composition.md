@@ -137,8 +137,11 @@ $$\hat{p}(y_t \mid x, y_{1:t-1}) \coloneqq \frac{1}{Z_t(x, y_{<t})}\, p_b(y_t \m
 ## 相关论文
 
 - [\[ICLR 2027\] Provable Compositional Reasoning via Curriculum Learning](provable_compositional_reasoning_via_curriculum_learning.md)
-- [\[ICLR 2026\] Memorizing Long-tail Data Can Help Generalization Through Composition](../../ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition.md)
 - [\[ICLR 2027\] Limitations on Autoregressive Token Generation via Sequential Sampling](limitations_on_autoregressive_token_generation_via_sequential_sampling.md)
+- [\[ICLR 2026\] Memorizing Long-tail Data Can Help Generalization Through Composition](../../ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition.md)
+- [\[ICLR 2027\] How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks](how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network.md)
+- [\[ICLR 2027\] Benign Overfitting Does Not Occur in Diffusion Models](benign_overfitting_does_not_occur_in_diffusion_models.md)
 
 </div>
+
 <!-- RELATED:END -->

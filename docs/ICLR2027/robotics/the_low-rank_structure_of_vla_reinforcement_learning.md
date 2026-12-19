@@ -157,8 +157,10 @@ $$r_{95}(\Delta W) = \min\left\{r : \frac{\sum_{i=1}^{r}\sigma_i^2}{\sum_i \sigm
 
 - [\[ICLR 2026\] SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning](../../ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning.md)
 - [\[ICLR 2027\] P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning](p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi.md)
-- [\[ICML 2026\] Neural Low-Discrepancy Sequences](../../ICML2026/robotics/neural_low-discrepancy_sequences.md)
 - [\[ICLR 2027\] FastOPD: On-Policy Distillation for Lightweight VLA Deployment](fastopd_on-policy_distillation_for_lightweight_vla_deployment.md)
+- [\[ICML 2026\] Neural Low-Discrepancy Sequences](../../ICML2026/robotics/neural_low-discrepancy_sequences.md)
+- [\[NeurIPS 2026\] VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models](../../NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio.md)
 
 </div>
+
 <!-- RELATED:END -->

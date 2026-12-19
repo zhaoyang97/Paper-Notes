@@ -131,6 +131,8 @@ Appendix H 与 Appendix I 通过 $n=100$ 节点的异步仿真对比了 Rennala 
 - [\[NeurIPS 2026\] AsyncMesh: Fully Asynchronous Optimization for Data and Pipeline Parallelism](../../NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism.md)
 - [\[NeurIPS 2025\] Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry](../../NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome.md)
 - [\[ICML 2026\] The Implicit Bias of Adam and Muon on Smooth Homogeneous Neural Networks](../../ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks.md)
+- [\[ICLR 2026\] Incentives in Federated Learning with Heterogeneous Agents](../../ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

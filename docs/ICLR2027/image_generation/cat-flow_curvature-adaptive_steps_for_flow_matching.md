@@ -149,6 +149,9 @@ CAT-OT 与 CAT-OV 均为完全无需训练（training-free）的推理期算法�
 - [\[ECCV 2026\] Curvature-Adaptive Consistency Flow Matching: Autonomous Trajectory Optimization via Reinforcement Learning](../../ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_.md)
 - [\[ICLR 2027\] NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning](normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear.md)
 - [\[ICLR 2027\] Improved Training of Strong Stochastic Flow Maps](improved_training_of_strong_stochastic_flow_maps.md)
+- [\[NeurIPS 2026\] Preconditioned Flow Matching](../../NeurIPS2026/image_generation/preconditioned_flow_matching.md)
+- [\[CVPR 2026\] Flow Matching for Multimodal Distributions](../../CVPR2026/image_generation/flow_matching_for_multimodal_distributions.md)
 
 </div>
+
 <!-- RELATED:END -->

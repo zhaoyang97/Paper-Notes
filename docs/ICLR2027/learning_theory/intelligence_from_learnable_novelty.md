@@ -153,6 +153,8 @@ $$
 - [\[ICLR 2026\] Deep Learning with Learnable Product-Structured Activations](../../ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations.md)
 - [\[ICLR 2027\] Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in.md)
 - [\[ICLR 2027\] Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification](multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst.md)
+- [\[ICLR 2027\] Provable Compositional Reasoning via Curriculum Learning](provable_compositional_reasoning_via_curriculum_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

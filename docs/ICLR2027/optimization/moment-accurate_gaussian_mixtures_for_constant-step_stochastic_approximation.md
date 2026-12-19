@@ -142,7 +142,8 @@ $$\frac{\mathbb{E}[F(X)-F(m_j)\mid \mathcal{C}_j]}{a} \to \frac{1}{2}\operatorna
 - [\[ICLR 2027\] A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization](a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o.md)
 - [\[ICLR 2026\] A Scalable Constant-Factor Approximation Algorithm for $W_p$ Optimal Transport](../../ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport.md)
 - [\[ICLR 2027\] Constant Regret in Finite Games via Higher-Order Optimism](constant_regret_in_finite_games_via_higher-order_optimism.md)
-- [\[ICLR 2026\] Shuffling the Data, Stretching the Step-Size: Sharper Bias in Constant Step-Size SGD](../../ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd.md)
+- [\[ICLR 2027\] Acceleration and its Limits in Gaussian Variational Inference](acceleration_and_its_limits_in_gaussian_variational_inference.md)
 
 </div>
+
 <!-- RELATED:END -->

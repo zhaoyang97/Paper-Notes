@@ -133,10 +133,12 @@ $$
 
 ## 相关论文
 
-- [\[ICLR 2026\] Inference-Time Personalized Safety Control via Paired Difference-in-Means Intervention](../../ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv.md)
 - [\[ICLR 2027\] Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time](despite_instructions_frontier_agents_improvise_covert_channels_at_test_time.md)
+- [\[ICLR 2026\] Inference-Time Personalized Safety Control via Paired Difference-in-Means Intervention](../../ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv.md)
+- [\[ICLR 2027\] Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models](safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo.md)
 - [\[ICLR 2026\] Early Signs of Steganographic Capabilities in Frontier LLMs](../../ICLR2026/llm_safety/early_signs_of_steganographic_capabilities_in_frontier_llms.md)
-- [\[ACL 2025\] Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs](../../ACL2025/llm_safety/fairness_difference_awareness.md)
+- [\[ICLR 2027\] Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs](causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -171,9 +171,11 @@ $$\mathcal{L}_{\mathrm{total}} = \mathcal{L}_{\mathrm{tok}} + \lambda_{\mathrm{G
 ## 相关论文
 
 - [\[ICML 2026\] End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer](../../ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer.md)
-- [\[CVPR 2026\] LacTokGen: Latent Consistency Tokenizer for 1024-pixel Image Generation by 256 Tokens](../../CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to.md)
 - [\[CVPR 2026\] MagicFuse: Single Image Fusion for Visual and Semantic Reinforcement](../../CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement.md)
+- [\[CVPR 2026\] LacTokGen: Latent Consistency Tokenizer for 1024-pixel Image Generation by 256 Tokens](../../CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to.md)
 - [\[ECCV 2024\] OMG: Occlusion-friendly Personalized Multi-concept Generation in Diffusion Models](../../ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models.md)
+- [\[CVPR 2025\] EvoTok: A Unified Image Tokenizer via Residual Latent Evolution for Visual Understanding and Generation](../../CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -169,4 +169,5 @@ $$\mathcal{L}^S(\phi) = -\frac{1}{|\mathcal{D}_t|}\sum_{(q_i, s_j) \in \mathcal{
 - [\[ICLR 2027\] Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning](teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

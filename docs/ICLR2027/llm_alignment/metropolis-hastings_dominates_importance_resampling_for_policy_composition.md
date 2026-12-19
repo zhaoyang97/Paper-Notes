@@ -162,6 +162,8 @@ $$D_f(H_M \| p) \le D_f(S_M \| p),$$
 - [\[ICLR 2027\] Efficient Best-of-N Policy Evaluation for Inference-Time Alignment](efficient_best-of-n_policy_evaluation_for_inference-time_alignment.md)
 - [\[AAAI 2026\] Importance-Aware Data Selection for Efficient LLM Instruction Tuning](../../AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning.md)
 - [\[ICLR 2026\] Token-Importance Guided Direct Preference Optimization (TI-DPO)](../../ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization.md)
+- [\[ACL 2025\] Mutual-Taught for Co-adapting Policy and Reward Models](../../ACL2025/llm_alignment/mutual_taught_policy_reward.md)
 
 </div>
+
 <!-- RELATED:END -->

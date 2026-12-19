@@ -159,8 +159,11 @@ $$
 ## 相关论文
 
 - [\[ICLR 2027\] Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning](teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning.md)
+- [\[EMNLP 2026\] Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following](../../EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain.md)
 - [\[ICLR 2027\] Nice Fold or Hero Call: Learning Budget-Efficient Thinking under Policy-Dependent Solvability](nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent.md)
-- [\[ICLR 2027\] LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning](ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md)
+- [\[NeurIPS 2026\] SFT-then-RL Outperforms Mixed-Policy Methods for LLM Reasoning](../../NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning.md)
+- [\[ACL 2026\] Think Outside the Policy: In-Context Steered Policy Optimization](../../ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization.md)
 
 </div>
+
 <!-- RELATED:END -->

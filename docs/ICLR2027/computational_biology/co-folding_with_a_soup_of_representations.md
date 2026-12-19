@@ -146,9 +146,12 @@ $$\hat{H} = \frac{w_{m^\star}\hat{H}^{(m^\star)} + \sum_{m \neq m^\star} w_m f_{
 
 ## 相关论文
 
-- [\[ICLR 2027\] Scalable Diffusion SBI for Compositional Inference under Simulator Misspecification](scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat.md)
 - [\[ICLR 2026\] PRISM: Enhancing Protein Inverse Folding through Fine-Grained Retrieval on Structure-Sequence Multimodal Representations](../../ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc.md)
 - [\[ICLR 2026\] HeurekaBench: A Benchmarking Framework for AI Co-scientist](../../ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist.md)
+- [\[ICLR 2026\] SimpleFold: Folding Proteins is Simpler Than You Think](../../ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think.md)
+- [\[ICML 2026\] Demystifying Multimodal Biomolecular Co-design with Intrinsic Geodesic Coupling](../../ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling.md)
+- [\[ICML 2025\] Compositional Flows for 3D Molecule and Synthesis Pathway Co-design](../../ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design.md)
 
 </div>
+
 <!-- RELATED:END -->

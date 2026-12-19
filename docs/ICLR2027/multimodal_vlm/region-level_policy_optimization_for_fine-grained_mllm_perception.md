@@ -169,4 +169,5 @@ $$\mathcal{L}_i = \mathcal{L}_{\mathrm{KL},i} + w_i\left(\mathcal{L}_{\mathrm{su
 - [\[ICLR 2027\] Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes](where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -144,10 +144,11 @@ $$r_t^{(\ell)} = \left[\bar{H}_t^{(\ell)};\,\bar{H}_{t-1}^{(\ell)};\,\bar{H}_t^{
 ## 相关论文
 
 - [\[ICML 2026\] EPiC: Efficient Video Camera Control Learning with Precise Anchor-Video Guidance](../../ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance.md)
-- [\[ECCV 2026\] AR-CoPO: Align Autoregressive Video Generation with Contrastive Policy Optimization](../../ECCV2026/video_generation/ar-copo_align_autoregressive_video_generation_with_contrastive_policy_optimizati.md)
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 - [\[ICLR 2027\] Learning the 4D World through Point Trajectory Forecasting](learning_the_4d_world_through_point_trajectory_forecasting.md)
 - [\[CVPR 2026\] Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm](../../CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig.md)
+- [\[ECCV 2026\] AR-CoPO: Align Autoregressive Video Generation with Contrastive Policy Optimization](../../ECCV2026/video_generation/ar-copo_align_autoregressive_video_generation_with_contrastive_policy_optimizati.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -164,7 +164,10 @@ $$z_t = \sigma\!\left([h_{t-1};\, q_t] W_g + b_g\right), \qquad h_t = z_t \odot 
 
 - [\[ICLR 2027\] Learning What to Remember: Long-horizon Counterfactual Memory Optimization](learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md)
 - [\[EMNLP 2026\] MultiSessionCollab: Learning User Preferences with Memory to Improve Long-Term Collaboration](../../EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co.md)
+- [\[ICLR 2026\] Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory](../../ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem.md)
 - [\[ACL 2026\] HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents](../../ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_.md)
+- [\[ICLR 2027\] Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents](memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -155,6 +155,9 @@ $$\mathcal{L}=\mathcal{L}_{\mathrm{CE}}(\hat{\mathbf{y}}_{\mathrm{Fused}},\,y)+\
 - [\[ICLR 2027\] Emergent World Models in Grid Walkers: An Exactly Solvable Case Study](emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study.md)
 - [\[NeurIPS 2025\] Additive Models Explained: A Computational Complexity Approach](../../NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach.md)
 - [\[ICLR 2026\] Persona Features Control Emergent Misalignment](../../ICLR2026/interpretability/persona_features_control_emergent_misalignment.md)
+- [\[ICML 2025\] What Makes an Ensemble (Un)interpretable?](../../ICML2025/interpretability/what_makes_an_ensemble_un_interpretable.md)
+- [\[ICML 2026\] BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking](../../ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking.md)
 
 </div>
+
 <!-- RELATED:END -->

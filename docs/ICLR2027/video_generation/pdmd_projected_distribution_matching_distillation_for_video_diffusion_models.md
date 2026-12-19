@@ -153,6 +153,8 @@ PDMD 保持 DMD 的原始损失函数、优化器与交替训练策略不变。�
 - [\[ICLR 2027\] Enhancing Autoregressive Video Generation via Representation Adversarial Distillation](enhancing_autoregressive_video_generation_via_representation_adversarial_distill.md)
 - [\[NeurIPS 2026\] CoDMD: Copula-aware Distribution Matching Distillation for Fast Video Generation](../../NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation.md)
 - [\[CVPR 2026\] Transition Matching Distillation for Fast Video Generation](../../CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation.md)
+- [\[ICLR 2027\] Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars](video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata.md)
 
 </div>
+
 <!-- RELATED:END -->

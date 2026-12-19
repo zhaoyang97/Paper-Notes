@@ -143,6 +143,10 @@ $$\left\|\frac{\nu_{\mathcal{K}}(\cdot)}{\widehat{\nu}(\cdot)}\right\|_{\infty} 
 
 - [\[ICLR 2027\] Compositional Generalization in Autoregressive Models via Logit Composition](compositional_generalization_in_autoregressive_models_via_logit_composition.md)
 - [\[ICML 2026\] Formalizing Learning from Language Feedback with Provable Guarantees](../../ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees.md)
+- [\[ICLR 2026\] Characterizing Pattern Matching and Its Limits on Compositional Task Structures](../../ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures.md)
+- [\[ICLR 2026\] Provable Separations between Memorization and Generalization in Diffusion Models](../../ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models.md)
+- [\[ICLR 2027\] Optimal VC Dimension of Contrastive Learning With Margin](optimal_vc_dimension_of_contrastive_learning_with_margin.md)
 
 </div>
+
 <!-- RELATED:END -->

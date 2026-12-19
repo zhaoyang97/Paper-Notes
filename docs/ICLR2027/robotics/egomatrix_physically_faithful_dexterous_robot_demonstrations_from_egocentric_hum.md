@@ -172,6 +172,8 @@ $$I_{t}^{\mathrm{syn}} = M_{t}^{\mathrm{sim}}\odot I_{t}^{\mathrm{sim}} + \left(
 - [\[ICLR 2027\] Perceive, Predict, and Plan: A Unified World Action Model for Egocentric Dexterous Manipulation](perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_.md)
 - [\[ICLR 2027\] DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md)
 - [\[ICML 2026\] Moving Out: Physically-grounded Human-AI Collaboration](../../ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration.md)
+- [\[CVPR 2026\] Beyond Mimicry: Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations](../../CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d.md)
 
 </div>
+
 <!-- RELATED:END -->

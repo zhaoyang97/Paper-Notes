@@ -151,4 +151,5 @@ $$\min_{\theta} \mathbb{E}_{(O_t, A_t)\sim \mathcal{D},\, k,\, \epsilon}\left[\l
 - [\[ICLR 2027\] Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence](capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence.md)
 
 </div>
+
 <!-- RELATED:END -->

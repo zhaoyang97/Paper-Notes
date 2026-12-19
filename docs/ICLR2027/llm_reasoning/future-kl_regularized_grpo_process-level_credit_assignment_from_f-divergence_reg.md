@@ -150,6 +150,9 @@ $$\mathcal{L}_{i,t}^{\rm PPO}(\theta) = \min\!\left(\rho_{i,t}\hat{A}_{i,t}^{\rm
 - [\[ICLR 2026\] On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning](../../ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning.md)
 - [\[NeurIPS 2026\] Credit Assignment with Resets in Language Model Reasoning](../../NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning.md)
 - [\[ACL 2026\] N-GRPO: Embedding-Level Neighbor Mixing for Enhanced Policy Optimization](../../ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization.md)
+- [\[NeurIPS 2025\] Segment Policy Optimization: Effective Segment-Level Credit Assignment in RL for Large Language Models](../../NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_.md)
+- [\[NeurIPS 2025\] Stop Summation: Min-Form Credit Assignment Is All Process Reward Model Needs for Reasoning](../../NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa.md)
 
 </div>
+
 <!-- RELATED:END -->

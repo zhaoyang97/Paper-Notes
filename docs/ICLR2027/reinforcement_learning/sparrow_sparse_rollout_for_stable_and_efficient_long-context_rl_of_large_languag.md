@@ -152,10 +152,11 @@ $$\mathcal{L}_{\text{LoRA}}(\phi) = \mathcal{L}_{\text{PPO\_Sparse}}(\phi) + \la
 ## 相关论文
 
 - [\[ICLR 2026\] SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models](../../ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models.md)
-- [\[ICLR 2026\] CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models](../../ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l.md)
-- [\[ICLR 2026\] BranchGRPO: Stable and Efficient GRPO with Structured Branching in Diffusion Models](../../ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode.md)
 - [\[NeurIPS 2026\] ECHO-2: A Large-Scale Distributed Rollout Framework for Cost-Efficient Reinforcement Learning](../../NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem.md)
+- [\[ICLR 2026\] CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models](../../ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l.md)
 - [\[ICLR 2027\] Bilinear World Models: Learning Representations with Structured Dynamics for Efficient Control](bilinear_world_models_learning_representations_with_structured_dynamics_for_effi.md)
+- [\[ICLR 2026\] Structured In-context Environment Scaling for Large Language Model Reasoning](../../ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

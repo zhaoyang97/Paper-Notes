@@ -140,9 +140,10 @@ $$\text{Closed Gap} = 1 - \frac{\mathrm{KL}(p_{\text{edited}} \,\|\, H_1)}{\math
 
 - [\[ICLR 2026\] Activation Steering with a Feedback Controller](../../ICLR2026/interpretability/activation_steering_with_a_feedback_controller.md)
 - [\[ICLR 2027\] A Theory of Platonic Representations in Language Models](a_theory_of_platonic_representations_in_language_models.md)
-- [\[ICLR 2026\] Language Models Use Lookbacks to Track Beliefs](../../ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs.md)
 - [\[ACL 2025\] Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations in Transformers](../../ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con.md)
+- [\[ICLR 2026\] Language Models Use Lookbacks to Track Beliefs](../../ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs.md)
 - [\[ICLR 2027\] D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders](d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md)
 
 </div>
+
 <!-- RELATED:END -->

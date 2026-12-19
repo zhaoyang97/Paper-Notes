@@ -143,4 +143,5 @@ $$P_{q,\tau}^{\mathsf{A}}(\mathsf{M}_{\mathrm{unif}}) \le (2e^2)^N q^{-\tau(1-\a
 - [\[NeurIPS 2025\] Least Squares Variational Inference](../../NeurIPS2025/optimization/least_squares_variational_inference.md)
 
 </div>
+
 <!-- RELATED:END -->

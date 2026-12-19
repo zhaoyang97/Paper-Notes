@@ -136,6 +136,8 @@ $$\hat{\mathcal{E}}_{\mathrm{total}}(\gamma) = \frac{C_1(\gamma)(\gamma^2\mathrm
 - [\[AAAI 2027\] When Does SGD Learn a Single Neuron beyond Gaussian Inputs?](../../AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs.md)
 - [\[ICML 2026\] Utility-Diversity Aware Online Batch Selection for LLM Supervised Fine-tuning](../../ICML2026/optimization/utility-diversity_aware_online_batch_selection_for_llm_supervised_fine-tuning.md)
 - [\[NeurIPS 2026\] Phases of Muon: When Muon Eclipses SignSGD](../../NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd.md)
+- [\[AAAI 2027\] When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks](../../AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks.md)
 
 </div>
+
 <!-- RELATED:END -->

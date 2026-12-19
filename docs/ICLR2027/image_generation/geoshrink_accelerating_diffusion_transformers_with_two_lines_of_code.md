@@ -146,9 +146,12 @@ $$v_t = v_t^{(1)} + \frac{v_t^{(1)} - v_t^{(2)}}{1 + \rho_t^2 \sin^2\theta},\qqu
 
 ## 相关论文
 
-- [\[ICLR 2027\] Registers Matter for Pixel-Space Diffusion Transformers](registers_matter_for_pixel-space_diffusion_transformers.md)
 - [\[ICLR 2026\] DiffSparse: Accelerating Diffusion Transformers with Learned Token Sparsity](../../ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity.md)
+- [\[ICLR 2027\] Registers Matter for Pixel-Space Diffusion Transformers](registers_matter_for_pixel-space_diffusion_transformers.md)
 - [\[ICLR 2027\] AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers](area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_.md)
+- [\[ICLR 2026\] Generation then Reconstruction: Accelerating Masked Autoregressive Models via Two-Stage Sampling](../../ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two.md)
+- [\[ICLR 2027\] Distilling Drifting Transformers with Representation Autoencoders](distilling_drifting_transformers_with_representation_autoencoders.md)
 
 </div>
+
 <!-- RELATED:END -->

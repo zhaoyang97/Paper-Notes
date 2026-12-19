@@ -152,3 +152,19 @@ Pixal3D 基于 TRELLIS.2 结构化潜在表示，通过两阶段流匹配生成�
 - 实验充分度: ⭐⭐⭐⭐☆ 覆盖单物体压力测试、真实/合成多物体场景、自建百物体基准及 3DGS 转网格应用，但消融仅覆盖融合策略，缺少对退化增强子项和锚点选择的细粒度消融
 - 写作质量: ⭐⭐⭐⭐⭐ 结构清晰，问题定义、坐标变换推导与评测协议交代得干净透明，局限性讨论诚恳
 - 价值: ⭐⭐⭐⭐⭐ 打通了“多视角视频/3DGS 世界模型 → 可编辑独立物体网格场景”的关键工程链路，兼顾强泛化性与基准贡献
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[NeurIPS 2026\] MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation](../../NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md)
+- [\[ICLR 2027\] Procedura: Agentic 3D Modeling with Procedural Control](procedura_agentic_3d_modeling_with_procedural_control.md)
+- [\[ICLR 2027\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation](gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation.md)
+- [\[ICLR 2027\] CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md)
+- [\[AAAI 2027\] TraceCAD: Trace-Guided Repair for Agentic CAD Generation](../../AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md)
+
+</div>
+
+<!-- RELATED:END -->

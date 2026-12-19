@@ -150,4 +150,5 @@ $$\widehat{X}(x,t)=T_c(t)T_r(x,t)X(x,0),\qquad T_c(t)=\operatorname{Exp}(\xi_c(t
 - [\[ICLR 2026\] CardioComposer: Leveraging Differentiable Geometry for Compositional Control of Anatomical Diffusion Models](../../ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a.md)
 
 </div>
+
 <!-- RELATED:END -->

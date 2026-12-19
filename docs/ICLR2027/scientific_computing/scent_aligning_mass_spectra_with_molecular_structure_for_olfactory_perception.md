@@ -153,6 +153,9 @@ $$\mathcal{L}_{\text{align}} = -\frac{1}{2N}\sum_{i=1}^{N}\left(\log\frac{e^{s_{
 
 - [\[ICLR 2027\] Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression](not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression.md)
 - [\[CVPR 2026\] NESTOR: A Nested MOE-based Neural Operator for Large-Scale PDE Pre-Training](../../CVPR2026/scientific_computing/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training.md)
+- [\[CVPR 2026\] Continuous Exposure-Time Modeling for Realistic Atmospheric Turbulence Synthesis](../../CVPR2026/scientific_computing/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis.md)
+- [\[CVPR 2026\] EHETM: High-Quality and Efficient Turbulence Mitigation with Events](../../CVPR2026/scientific_computing/high-quality_and_efficient_turbulence_mitigation_with_events.md)
 
 </div>
+
 <!-- RELATED:END -->

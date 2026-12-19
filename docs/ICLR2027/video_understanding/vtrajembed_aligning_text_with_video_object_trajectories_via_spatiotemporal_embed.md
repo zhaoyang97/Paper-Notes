@@ -161,6 +161,10 @@ $$L_{t\to v} = -\frac{1}{|\mathcal{B}|}\sum_{b\in\mathcal{B}}\log\frac{\sum_{p\i
 
 - [\[ICCV 2025\] DeSPITE: Exploring Contrastive Deep Skeleton-PointCloud-IMU-Text Embeddings for Action Recognition](../../ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a.md)
 - [\[ICLR 2027\] VEDJE: Video-Efficient Discriminative Joint Encoder for Scalable Video-Text Retrieval](vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri.md)
+- [\[ICCV 2025\] Aligning Effective Tokens with Video Anomaly in Large Language Models](../../ICCV2025/video_understanding/aligning_effective_tokens_with_video_anomaly_in_large_language_models.md)
+- [\[ICLR 2027\] SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking](sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking.md)
+- [\[ICLR 2026\] What Happens Next? Anticipating Future Motion by Generating Point Trajectories](../../ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories.md)
 
 </div>
+
 <!-- RELATED:END -->

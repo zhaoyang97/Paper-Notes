@@ -170,4 +170,5 @@ $$\mathcal{L} = \frac{1}{K}\sum_{k=1}^{K}\left(\mathcal{L}_{\mathrm{rgb}}^{k} + 
 - [\[CVPR 2026\] Captain Safari: A World Engine with Pose-Aligned 3D Memory](../../CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

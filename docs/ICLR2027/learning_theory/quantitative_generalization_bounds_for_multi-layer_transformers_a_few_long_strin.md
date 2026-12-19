@@ -139,7 +139,10 @@ $$\Pr_{w \sim \mathcal{D}_M}\bigl[T_s(w) \ne T_t(w)\bigr] \le \frac{\rho B_\delt
 
 - [\[ICLR 2026\] Quantitative Bounds for Length Generalization in Transformers](../../ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers.md)
 - [\[ICLR 2027\] "Deep lifts": Neural networks can generalize even with the dumbest optimizer](deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer.md)
+- [\[ICLR 2027\] Compositional Generalization in Autoregressive Models via Logit Composition](compositional_generalization_in_autoregressive_models_via_logit_composition.md)
 - [\[ICLR 2027\] Learnability and Competition in High-Dimensional Multi-Component ICA](learnability_and_competition_in_high-dimensional_multi-component_ica.md)
+- [\[ICLR 2026\] Memorizing Long-tail Data Can Help Generalization Through Composition](../../ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition.md)
 
 </div>
+
 <!-- RELATED:END -->

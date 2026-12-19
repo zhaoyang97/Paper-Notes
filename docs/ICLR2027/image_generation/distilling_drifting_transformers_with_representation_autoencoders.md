@@ -146,9 +146,10 @@ $$\mathbf{G}_\theta^{\text{IDG}}(\mathbf{z}, \omega) = \omega \mathbf{G}_\theta(
 
 - [\[ICLR 2026\] Diffusion Transformers with Representation Autoencoders](../../ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders.md)
 - [\[CVPR 2026\] MeanFlow Transformers with Representation Autoencoders](../../CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders.md)
-- [\[NeurIPS 2026\] Improved Baselines with Representation Autoencoders](../../NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders.md)
 - [\[NeurIPS 2026\] Generative Modeling via Drifting](../../NeurIPS2026/image_generation/generative_modeling_via_drifting.md)
+- [\[NeurIPS 2026\] Improved Baselines with Representation Autoencoders](../../NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders.md)
 - [\[ICLR 2027\] Registers Matter for Pixel-Space Diffusion Transformers](registers_matter_for_pixel-space_diffusion_transformers.md)
 
 </div>
+
 <!-- RELATED:END -->

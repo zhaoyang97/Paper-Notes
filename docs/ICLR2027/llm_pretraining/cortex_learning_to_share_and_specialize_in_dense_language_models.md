@@ -172,9 +172,10 @@ $$\mathrm{SLS}(m, k) = \Delta^{\mathrm{les}}_{m,k} - \frac{1}{K-1} \sum_{q \in \
 
 - [\[ICLR 2027\] Tapered Language Models](tapered_language_models.md)
 - [\[ICLR 2027\] Copy-Paste Language Models](copy-paste_language_models.md)
-- [\[ACL 2026\] Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective](../../ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le.md)
 - [\[ICLR 2027\] Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
+- [\[ACL 2026\] Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective](../../ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le.md)
 - [\[CVPR 2026\] Reconstructing CLIP for Open-Vocabulary Dense Perception](../../CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -163,11 +163,12 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{fam}} + 0.15\,\mathcal{L}_{\mathrm{op}} + 0
 
 ## 相关论文
 
+- [\[ECCV 2026\] Multi-Task Bayesian In-Context Learning](../../ECCV2026/aigc_detection/multi_task_bayesian_in_context_learning.md)
 - [\[ICLR 2027\] Relative Patch Response Learning for Generalizable AI-Generated Image Detection](relative_patch_response_learning_for_generalizable_ai-generated_image_detection.md)
-- [\[ACL 2025\] Learning to Rewrite: Generalized LLM-Generated Text Detection](../../ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection.md)
-- [\[ICLR 2026\] Learn-to-Distance: Distance Learning for Detecting LLM-Generated Text](../../ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text.md)
-- [\[CVPR 2026\] Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection](../../CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat.md)
 - [\[ICLR 2027\] Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos.md)
+- [\[ICLR 2027\] IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection](ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection.md)
+- [\[ICLR 2027\] Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech](tokens_change_structure_endures_spectral_watermarking_for_generated_speech.md)
 
 </div>
+
 <!-- RELATED:END -->

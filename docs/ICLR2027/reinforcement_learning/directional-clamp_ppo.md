@@ -137,6 +137,8 @@ DClamp-PPO 的完整训练目标沿用 Stable-Baselines3 的标准 PPO 形式，
 - [\[ICLR 2026\] Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning](../../ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode.md)
 - [\[ICLR 2027\] IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models](idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models.md)
 - [\[ICLR 2027\] Tail-Likelihood Reinforcement Learning](tail-likelihood_reinforcement_learning.md)
+- [\[ICLR 2027\] Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning](using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

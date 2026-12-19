@@ -159,7 +159,9 @@ $$
 - [\[ACL 2026\] ModeX: Evaluator-Free Best-of-N Selection for Open-Ended Generation](../../ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation.md)
 - [\[NeurIPS 2025\] Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](../../NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond.md)
 - [\[NeurIPS 2026\] SCOPE-RL: Stable and Quantitative Control of Policy Entropy in RL Post-Training](../../NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training.md)
+- [\[ICLR 2027\] Efficient Best-of-N Policy Evaluation for Inference-Time Alignment](efficient_best-of-n_policy_evaluation_for_inference-time_alignment.md)
 - [\[NeurIPS 2026\] Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks](../../NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope.md)
 
 </div>
+
 <!-- RELATED:END -->

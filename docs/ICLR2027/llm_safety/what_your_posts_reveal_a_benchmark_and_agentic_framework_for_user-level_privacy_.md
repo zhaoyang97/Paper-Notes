@@ -144,6 +144,10 @@ $$\mathrm{PES} = \frac{\sum_{j} g_j \cdot s_j}{\sum_{j} s_j}$$
 
 - [\[ICLR 2027\] INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems](infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst.md)
 - [\[ICLR 2027\] From Pixels to Privacy-Sensitive Features: An Information-Theoretic Framework for Reconstruction Bounds](from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for.md)
+- [\[ICLR 2027\] TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking](trace_task-aware_adaptive_self-evolving_agentic_jailbreaking.md)
+- [\[EMNLP 2026\] Understanding and Mitigating Cross-lingual Privacy Leakage via Language-specific and Universal Privacy Neurons](../../EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific.md)
+- [\[ICML 2025\] EgoPrivacy: What Your First-Person Camera Says About You?](../../ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -169,7 +169,9 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{state}} + \lambda_K \mathcal{L}_{\mathrm{tr
 - [\[ICLR 2027\] ForagerSim: Evaluating Embodied Map-Based Reasoning in Large-Scale Dynamic Worlds](foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds.md)
 - [\[AAAI 2027\] Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](../../AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode.md)
 - [\[NeurIPS 2025\] C-NAV: Towards Self-Evolving Continual Object Navigation in Open World](../../NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world.md)
+- [\[ICCV 2025\] TesserAct: Learning 4D Embodied World Models](../../ICCV2025/robotics/learning_4d_embodied_world_models.md)
 - [\[ICCV 2025\] NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments](../../ICCV2025/robotics/navmorph_a_self-evolving_world_model_for_vision-and-language_navigation_in_conti.md)
 
 </div>
+
 <!-- RELATED:END -->

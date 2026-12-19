@@ -171,7 +171,8 @@ $$M_{\ell h}\big(\hat{s}_{(k)}^{\ell h}\big) = s_{(k)}^{\ell h}, \qquad k = 1, \
 - [\[ICLR 2027\] KVpop - Key-Value Cache Compression with Predictive Online Pruning](kvpop_-_key-value_cache_compression_with_predictive_online_pruning.md)
 - [\[ICML 2026\] OBCache: Optimal Brain KV Cache Pruning for Efficient Long-Context LLM Inference](../../ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference.md)
 - [\[ICLR 2027\] SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL](sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl.md)
-- [\[AAAI 2027\] QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction](../../AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction.md)
+- [\[ICLR 2027\] Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head](scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-.md)
 
 </div>
+
 <!-- RELATED:END -->

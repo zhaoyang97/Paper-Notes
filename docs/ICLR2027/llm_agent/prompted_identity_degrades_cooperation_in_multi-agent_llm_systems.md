@@ -156,8 +156,12 @@ $$s^{\mathrm{adoption}}_{i \to j, r} = \overline{\log P}_i\!\left(\texttt{VOTE: 
 
 ## 相关论文
 
-- [\[ICLR 2027\] Scaling Multi-Agent Intelligence with Substrate-Centric Coordination](scaling_multi-agent_intelligence_with_substrate-centric_coordination.md)
+- [\[NeurIPS 2026\] Recursive Multi-Agent Systems](../../NeurIPS2026/llm_agent/recursive_multi-agent_systems.md)
 - [\[AAAI 2027\] RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems](../../AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen.md)
+- [\[NeurIPS 2026\] Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](../../NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems.md)
+- [\[ICLR 2027\] Scaling Multi-Agent Intelligence with Substrate-Centric Coordination](scaling_multi-agent_intelligence_with_substrate-centric_coordination.md)
+- [\[AAAI 2027\] ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems](../../AAAI2027/llm_agent/remas_cross-scenario_reusable_workflow_design_for_multi-agent_systems.md)
 
 </div>
+
 <!-- RELATED:END -->

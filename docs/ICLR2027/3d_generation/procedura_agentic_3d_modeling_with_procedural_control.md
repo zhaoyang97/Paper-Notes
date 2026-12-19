@@ -172,6 +172,11 @@ $$N_{\mathrm{vis}} = \bigl|\{\,i \neq b : \rho_i \ge \tau\,\}\bigr|, \qquad \tex
 ## 相关论文
 
 - [\[AAAI 2027\] TraceCAD: Trace-Guided Repair for Agentic CAD Generation](../../AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md)
+- [\[ICLR 2027\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation](gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation.md)
+- [\[NeurIPS 2026\] ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation](../../NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen.md)
+- [\[NeurIPS 2026\] MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation](../../NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md)
+- [\[ICLR 2027\] CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

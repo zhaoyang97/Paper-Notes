@@ -145,9 +145,11 @@ flowchart TD
 ## 相关论文
 
 - [\[ICLR 2027\] Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds](beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev.md)
-- [\[ICLR 2027\] Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence](capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence.md)
 - [\[ICLR 2026\] ExoPredicator: Learning Abstract Models of Dynamic Worlds for Robot Planning](../../ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning.md)
-- [\[ICLR 2027\] Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
+- [\[ICLR 2026\] Emergent Dexterity via Diverse Resets and Large-Scale Reinforcement Learning](../../ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning.md)
+- [\[ICLR 2026\] ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction](../../ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio.md)
+- [\[ICLR 2026\] RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](../../ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen.md)
 
 </div>
+
 <!-- RELATED:END -->

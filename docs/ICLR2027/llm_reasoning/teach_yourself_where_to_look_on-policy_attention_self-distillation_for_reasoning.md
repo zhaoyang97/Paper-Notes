@@ -165,4 +165,5 @@ OPASD 将每条轨迹上平均的 token 级前向 KL 损失 $\mathcal{L}_{\mathr
 - [\[CVPR 2026\] APPO: Attention-guided Perception Policy Optimization for Video Reasoning](../../CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

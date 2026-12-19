@@ -152,6 +152,8 @@ $$\mathcal{L}_{\text{AE}}(\mathbf{x}, \mathbf{y}) = 1 - \mathrm{sim}\big(\mathbf
 - [\[ICLR 2027\] Principled Nonlinear Concept Erasure and Steering](principled_nonlinear_concept_erasure_and_steering.md)
 - [\[ECCV 2026\] Evaluating the Interpretability of Sparse Autoencoders with Concept Annotations](../../ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations.md)
 - [\[ICLR 2027\] D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders](d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md)
+- [\[ICLR 2026\] Bridging Explainability and Embeddings: BEE Aware of Spuriousness](../../ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness.md)
 
 </div>
+
 <!-- RELATED:END -->

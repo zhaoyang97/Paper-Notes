@@ -157,10 +157,12 @@ Mem4Act 在单臂 16 任务的 RoboMME、双臂 9 任务的 RMBench 以及 YAM �
 
 ## 相关论文
 
-- [\[CVPR 2026\] AGiLe: Learning Robust Long-Horizon Manipulation via Affordance-Grounded Bidirectional Latent Planning](../../CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect.md)
 - [\[ICLR 2027\] VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method](voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method.md)
+- [\[CVPR 2026\] AGiLe: Learning Robust Long-Horizon Manipulation via Affordance-Grounded Bidirectional Latent Planning](../../CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect.md)
 - [\[NeurIPS 2025\] RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation](../../NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua.md)
 - [\[AAAI 2026\] Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward](../../AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le.md)
+- [\[CVPR 2026\] AstraNav-Memory: Contexts Compression for Long Memory](../../CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

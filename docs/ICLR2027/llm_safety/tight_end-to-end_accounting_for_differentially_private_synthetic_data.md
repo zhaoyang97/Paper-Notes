@@ -143,6 +143,8 @@ MixCal 的解法简洁而通用：先引入一个具备可加性的「虚拟预�
 - [\[ICLR 2027\] Differentially Private Mixing of Public Datasets Improves Private Learning](differentially_private_mixing_of_public_datasets_improves_private_learning.md)
 - [\[ACL 2026\] Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge](../../ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e.md)
 - [\[ACL 2026\] Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)](../../ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat.md)
+- [\[ICML 2025\] POPri: Private Federated Learning using Preference-Optimized Synthetic Data](../../ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data.md)
 
 </div>
+
 <!-- RELATED:END -->

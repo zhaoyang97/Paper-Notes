@@ -143,4 +143,5 @@ $$\mathcal{H}(q_\theta) = \frac{1}{M}\sum_{m=1}^{M}\mathcal{H}(q(X \mid m)) + \l
 - [\[ICLR 2026\] Riemannian Variational Flow Matching for Material and Protein Design](../../ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design.md)
 
 </div>
+
 <!-- RELATED:END -->

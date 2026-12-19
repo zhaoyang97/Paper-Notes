@@ -170,4 +170,5 @@ $$\mathcal{L}_{\mathrm{adv}} = \mathbb{E}_{\ell,p}\big[\mathrm{softplus}(-(D_{\e
 - [\[NeurIPS 2025\] Audio Super-Resolution with Latent Bridge Models](../../NeurIPS2025/image_restoration/audio_super-resolution_with_latent_bridge_models.md)
 
 </div>
+
 <!-- RELATED:END -->

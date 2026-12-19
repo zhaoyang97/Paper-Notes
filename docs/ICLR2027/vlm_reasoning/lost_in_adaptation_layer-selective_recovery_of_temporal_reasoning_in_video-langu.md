@@ -152,7 +152,9 @@ MERIT 全程无梯度更新、无可训练参数。离线搜索基于 `mergekit-
 - [\[ICML 2026\] Temporal-Aware Reasoning Optimization for Video Temporal Grounding](../../ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding.md)
 - [\[CVPR 2026\] Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos](../../CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide.md)
 - [\[ICLR 2026\] GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models](../../ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod.md)
-- [\[ICLR 2027\] VisualTrust: Video Reasoning under On-Screen Claim Framing](visualtrust_video_reasoning_under_on-screen_claim_framing.md)
+- [\[CVPR 2026\] Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning](../../CVPR2026/vlm_reasoning/streaming_video_crime_anticipation_with_spatio-temporal_causal_reasoning.md)
+- [\[NeurIPS 2026\] Temporal Backtracking Search for Test-time Generative Video Reasoning](../../NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -145,8 +145,11 @@ $$q_b(H_t) = \mathbf{1}\!\left[\max_{j: t_j \le t} \ell_j \ge k_b\right] \cdot \
 ## 相关论文
 
 - [\[ACL 2026\] SecureVibeBench: Evaluating Secure Coding Capabilities of Code Agents with Realistic Vulnerability Scenarios](../../ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis.md)
-- [\[ICLR 2027\] 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes](4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes.md)
-- [\[ICLR 2027\] SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions](swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi.md)
+- [\[ACL 2025\] DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal](../../ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_.md)
+- [\[ACL 2026\] CodeDistiller: Automatically Generating Code Libraries for Scientific Coding Agents](../../ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen.md)
+- [\[NeurIPS 2026\] MOSAIC-Bench: Measuring Compositional Vulnerability Induction in Coding Agents](../../NeurIPS2026/code_intelligence/mosaic-bench_measuring_compositional_vulnerability_induction_in_coding_agents.md)
+- [\[NeurIPS 2026\] TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering](../../NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee.md)
 
 </div>
+
 <!-- RELATED:END -->

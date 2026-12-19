@@ -158,8 +158,9 @@ $$\mathcal{L}_{\mathrm{FT}}(\phi) = \mathbb{E}_{\mathbb{P}_{\phi}^{\theta^{\math
 - [\[ICLR 2027\] Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity](few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity.md)
 - [\[NeurIPS 2025\] KLASS: KL-Guided Fast Inference in Masked Diffusion Models](../../NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models.md)
 - [\[NeurIPS 2025\] Remasking Discrete Diffusion Models with Inference-Time Scaling](../../NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling.md)
+- [\[ICLR 2027\] Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference](finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_.md)
 - [\[ICLR 2026\] Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics](../../ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics.md)
-- [\[ICML 2025\] UniSim: A Unified Simulator for Time-Coarsened Dynamics of Biomolecules](../../ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules.md)
 
 </div>
+
 <!-- RELATED:END -->

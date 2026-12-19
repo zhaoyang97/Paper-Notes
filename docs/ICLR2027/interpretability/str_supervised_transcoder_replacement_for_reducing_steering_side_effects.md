@@ -158,6 +158,8 @@ $$\mathcal{L}(\theta, u) = \mathcal{L}_{A}^{\mathrm{on}} + \mathcal{L}_{B}^{\mat
 - [\[ICLR 2027\] CANS: Capability-Preserving Neuron Steering for Large Language Models](cans_capability-preserving_neuron_steering_for_large_language_models.md)
 - [\[ICLR 2027\] Principled Nonlinear Concept Erasure and Steering](principled_nonlinear_concept_erasure_and_steering.md)
 - [\[ICLR 2027\] D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders](d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md)
+- [\[NeurIPS 2026\] Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention](../../NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve.md)
 
 </div>
+
 <!-- RELATED:END -->

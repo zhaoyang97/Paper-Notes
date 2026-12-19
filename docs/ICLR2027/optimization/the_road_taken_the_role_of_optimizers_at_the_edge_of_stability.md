@@ -178,4 +178,5 @@ $$\bigl(1 - 2\operatorname{Med}(\zeta)\bigr)^2 + \operatorname{IQR}(\zeta)^2 = r
 - [\[ICML 2026\] Conflicting Biases at the Edge of Stability: Norm versus Sharpness Regularization](../../ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization.md)
 
 </div>
+
 <!-- RELATED:END -->

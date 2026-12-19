@@ -142,10 +142,11 @@ $$B(A,B)=\max_{s\in\mathcal{G}}\Big[L_{\mathrm{path}}(s)-\big((1-s)L_{A}+sL_{B}\
 ## 相关论文
 
 - [\[ICLR 2027\] Mapping the Solution-Set Structure of Grokking on Latin Squares](mapping_the_solution-set_structure_of_grokking_on_latin_squares.md)
+- [\[ICLR 2027\] Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design](search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri.md)
 - [\[ICLR 2027\] Weight Decay and Neuron Condensation: A Three-Stage Analysis of Two-Layer ReLU Networks](weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne.md)
 - [\[ICML 2025\] Emergence in Non-Neural Models: Grokking Modular Arithmetic via Average Gradient Outer Product](../../ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_.md)
-- [\[ICLR 2027\] Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design](search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri.md)
 - [\[CVPR 2026\] Mapping Networks](../../CVPR2026/optimization/mapping_networks.md)
 
 </div>
+
 <!-- RELATED:END -->

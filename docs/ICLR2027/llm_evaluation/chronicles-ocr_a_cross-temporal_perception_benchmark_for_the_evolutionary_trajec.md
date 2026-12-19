@@ -161,4 +161,5 @@ $$\text{NED}=1-\frac{D(s_{\text{pred}},s_{\text{gt}})}{\max(|s_{\text{pred}}|,|s
 - [\[NeurIPS 2025\] PARROT: A Benchmark for Evaluating LLMs in Cross-System SQL Translation](../../NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation.md)
 
 </div>
+
 <!-- RELATED:END -->

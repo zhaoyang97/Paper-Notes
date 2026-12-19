@@ -144,6 +144,8 @@ $$\mathcal{L}_n^{\mathrm{meta}} = (1 - \alpha_t)\mathcal{L}_n^{\mathrm{imt}} + \
 - [\[ICLR 2026\] $\mu$LO: Compute-Efficient Meta-Generalization of Learned Optimizers](../../ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers.md)
 - [\[ICLR 2026\] Celo2: Towards Learned Optimization Free Lunch](../../ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch.md)
 - [\[ICLR 2027\] Equivariance Breaks the Learning Rate](equivariance_breaks_the_learning_rate.md)
+- [\[ICLR 2027\] DCEmbed: Scalable Optimization over Neural Surrogates](dcembed_scalable_optimization_over_neural_surrogates.md)
 
 </div>
+
 <!-- RELATED:END -->

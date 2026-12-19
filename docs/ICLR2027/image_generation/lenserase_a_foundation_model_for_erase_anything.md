@@ -173,7 +173,9 @@ $$\hat{I}_{\text{output}}^{\mathrm{TF}}=\mathcal{C}^{-1}\!\left[\alpha\odot\math
 - [\[CVPR 2026\] You Only Erase Once: Erasing Anything without Bringing Unexpected Content](../../CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content.md)
 - [\[CVPR 2026\] CoD: A Diffusion Foundation Model for Image Compression](../../CVPR2026/image_generation/cod_a_diffusion_foundation_model_for_image_compression.md)
 - [\[ICML 2025\] GRAM: A Generative Foundation Reward Model for Reward Generalization](../../ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization.md)
+- [\[CVPR 2025\] Visual Persona: Foundation Model for Full-Body Human Customization](../../CVPR2025/image_generation/visual_persona_foundation_model_for_full-body_human_customization.md)
 - [\[CVPR 2025\] CustAny: Customizing Anything from A Single Example](../../CVPR2025/image_generation/custany_customizing_anything_from_a_single_example.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -142,9 +142,12 @@ $$\eta' = \frac{\eta}{\sqrt{f}}$$
 
 ## 相关论文
 
-- [\[ICLR 2027\] Muon is Not That Special: Random or Inverted Spectra Work Just as Well](muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well.md)
 - [\[ICLR 2026\] MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates](../../ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates.md)
+- [\[ICLR 2026\] Learning to Recall with Transformers Beyond Orthogonal Embeddings](../../ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings.md)
 - [\[ICML 2025\] Can Transformers Learn Full Bayesian Inference In Context?](../../ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context.md)
+- [\[NeurIPS 2026\] Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation](../../NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation.md)
+- [\[ICLR 2026\] The Potential of Second-Order Optimization for LLMs: A Study with Full Gauss-Newton](../../ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -152,9 +152,10 @@ $$
 
 - [\[ICLR 2027\] Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in.md)
 - [\[ICLR 2027\] Limitations on Autoregressive Token Generation via Sequential Sampling](limitations_on_autoregressive_token_generation_via_sequential_sampling.md)
+- [\[ICLR 2026\] Tokenisation over Bounded Alphabets is Hard](../../ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard.md)
 - [\[ICLR 2027\] Parallelism, critical windows, and separations among diffusion language models](parallelism_critical_windows_and_separations_among_diffusion_language_models.md)
 - [\[NeurIPS 2026\] Contrastive Identification and Generation in the Limit](../../NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit.md)
-- [\[ICLR 2026\] Tokenisation over Bounded Alphabets is Hard](../../ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard.md)
 
 </div>
+
 <!-- RELATED:END -->

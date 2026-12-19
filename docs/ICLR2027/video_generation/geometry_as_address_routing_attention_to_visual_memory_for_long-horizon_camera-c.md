@@ -157,8 +157,11 @@ GEAR 在冻结的 Wan2.1-I2V-14B 上联合优化 rank-32 的 LoRA 适配器（�
 ## 相关论文
 
 - [\[ICLR 2027\] MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation](merope_metric_rotary_position_embedding_for_camera-controlled_video_generation.md)
-- [\[ICLR 2027\] The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation](the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video.md)
 - [\[ICML 2026\] MotiMotion: Motion-Controlled Video Generation with Visual Reasoning](../../ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning.md)
+- [\[ICLR 2027\] The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation](the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video.md)
+- [\[NeurIPS 2025\] VORTA: Efficient Video Diffusion via Routing Sparse Attention](../../NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention.md)
+- [\[CVPR 2026\] Unified Camera Positional Encoding for Controlled Video Generation](../../CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

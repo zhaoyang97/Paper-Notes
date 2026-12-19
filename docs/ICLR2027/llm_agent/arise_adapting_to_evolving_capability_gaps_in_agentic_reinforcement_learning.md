@@ -153,6 +153,9 @@ $$A_j = (1 - \lambda) A_j^{\mathrm{task}} + \frac{\lambda}{|\mathcal{I}|} \sum_{
 - [\[ICLR 2027\] My Fault: Self-Diagnosis as Credit Assignment in Self-Evolving Agentic Reinforcement Learning](my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem.md)
 - [\[ICLR 2026\] AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning](../../ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc.md)
 - [\[ICLR 2026\] MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents](../../ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents.md)
+- [\[NeurIPS 2026\] PACE: A Proxy for Agentic Capability Evaluation](../../NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation.md)
+- [\[ICLR 2027\] Co-Evolving Acting and Forecasting for Language Agents](co-evolving_acting_and_forecasting_for_language_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

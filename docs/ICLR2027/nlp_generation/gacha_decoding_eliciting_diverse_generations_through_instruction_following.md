@@ -153,4 +153,5 @@ $$q(z_{1:T} \mid x) = \prod_{t=1}^{T} q(z_t \mid x, z_{<t})$$
 - [\[CVPR 2025\] ArtFormer: Controllable Generation of Diverse 3D Articulated Objects](../../CVPR2025/nlp_generation/artformer_controllable_generation_of_diverse_3d_articulated_objects.md)
 
 </div>
+
 <!-- RELATED:END -->

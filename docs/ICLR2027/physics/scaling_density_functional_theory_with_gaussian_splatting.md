@@ -166,6 +166,8 @@ Kohn-Sham 轨道必须满足正交归一约束 $\bm{C}^{\top}\bm{S}(\Theta)\bm{C
 - [\[ICLR 2026\] Orbital Transformers for Predicting Wavefunctions in Time-Dependent Density Functional Theory](../../ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func.md)
 - [\[NeurIPS 2025\] High-order Equivariant Flow Matching for Density Functional Theory Hamiltonian Prediction](../../NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p.md)
 - [\[ICLR 2027\] Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space](learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi.md)
+- [\[ICLR 2027\] Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction](scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict.md)
 
 </div>
+
 <!-- RELATED:END -->

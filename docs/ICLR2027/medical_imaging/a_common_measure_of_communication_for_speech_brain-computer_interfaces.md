@@ -135,6 +135,9 @@ $$I_{\mathrm{OVMI}}(S) = C(S)\Bigl[H(q_S) - h_V(P)\Bigr], \quad q_S(j) = P\,p_S(
 - [\[NeurIPS 2026\] NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces](../../NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in.md)
 - [\[NeurIPS 2026\] LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces](../../NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces.md)
 - [\[ICML 2025\] The Brain's Bitter Lesson: Scaling Speech Decoding With Self-Supervised Learning](../../ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning.md)
+- [\[NeurIPS 2025\] NeurIPT: Foundation Model for Neural Interfaces](../../NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces.md)
+- [\[ICLR 2027\] LD-RSVIS: A Large-Scale and Diverse Benchmark for Referring Surgical Video Instrument Segmentation](ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru.md)
 
 </div>
+
 <!-- RELATED:END -->

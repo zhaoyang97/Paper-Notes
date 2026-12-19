@@ -143,4 +143,5 @@ $$\frac{1}{K}\sum_{k<K} \mathbb{E}\left\|\operatorname{grad} f(\bar{X}_k)\right\
 - [\[ICLR 2027\] Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent](broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen.md)
 
 </div>
+
 <!-- RELATED:END -->

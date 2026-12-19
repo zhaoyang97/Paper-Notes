@@ -167,4 +167,5 @@ $$v = v_u + w_{\text{cfg}}(v_r - v_u) + w_{\text{rg}}(v_r - v_{nr})$$
 - [\[NeurIPS 2026\] PixelDiT2: Representation-Grounded Pixel Diffusion Transformers](../../NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers.md)
 
 </div>
+
 <!-- RELATED:END -->

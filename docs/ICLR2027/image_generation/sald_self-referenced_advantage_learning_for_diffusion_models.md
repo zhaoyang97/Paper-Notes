@@ -166,8 +166,9 @@ $$\ell_i^{\mathrm{SAD}} = \frac{w(t_{\mathrm{h},i})}{D}\sum_{p=1}^{D} M_{i,p}\, 
 - [\[ICLR 2026\] RefAny3D: 3D Asset-Referenced Diffusion Models for Image Generation](../../ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation.md)
 - [\[ICLR 2026\] TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models](../../ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models.md)
 - [\[CVPR 2025\] Image Referenced Sketch Colorization Based on Animation Creation Workflow](../../CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow.md)
-- [\[ICLR 2027\] From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models](from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode.md)
 - [\[ICLR 2027\] NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning](normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear.md)
+- [\[ICLR 2027\] From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models](from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode.md)
 
 </div>
+
 <!-- RELATED:END -->

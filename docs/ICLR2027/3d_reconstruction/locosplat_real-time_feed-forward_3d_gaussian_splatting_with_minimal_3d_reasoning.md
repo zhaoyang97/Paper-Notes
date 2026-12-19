@@ -157,8 +157,12 @@ $$\mathcal{L} = \sum_{m=1}^{M} \Big[ \ell\big(\hat{\mathbf{I}}^{(m)}_{\mathcal{G
 
 ## 相关论文
 
-- [\[ICLR 2027\] ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md)
 - [\[ICLR 2027\] RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting.md)
+- [\[ICLR 2027\] ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md)
+- [\[ICLR 2027\] Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
+- [\[AAAI 2027\] GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting](../../AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting.md)
+- [\[AAAI 2027\] Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](../../AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data.md)
 
 </div>
+
 <!-- RELATED:END -->

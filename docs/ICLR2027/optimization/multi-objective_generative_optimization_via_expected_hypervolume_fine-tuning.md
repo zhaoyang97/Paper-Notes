@@ -167,8 +167,9 @@ $$p_{k+1} \in \arg\max_{p} \left\{ \mathbb{E}_{X \sim p} \left[ f_{n, p_k}(X) - 
 - [\[ICLR 2027\] Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning](learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t.md)
 - [\[ICLR 2026\] In-Context Multi-Objective Optimization](../../ICLR2026/optimization/in-context_multi-objective_optimization.md)
 - [\[NeurIPS 2026\] Jacobian Descent for Multi-Objective Optimization](../../NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization.md)
-- [\[ICML 2026\] Multi-Objective Bayesian Optimization via Adaptive ε-Constraints Decomposition](../../ICML2026/optimization/multi-objective_bayesian_optimization_via_adaptive_varepsilon-constraints_decomp.md)
 - [\[ICLR 2027\] Interacting Particle Guidance for Sampling Reward-tilted Generative Priors](interacting_particle_guidance_for_sampling_reward-tilted_generative_priors.md)
+- [\[ICML 2026\] Multi-Objective Bayesian Optimization via Adaptive ε-Constraints Decomposition](../../ICML2026/optimization/multi-objective_bayesian_optimization_via_adaptive_varepsilon-constraints_decomp.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -142,4 +142,5 @@ $$e(s,a,g)=-\frac{d_{\mathbb{H}^{n}_{c}}\big(\phi(s,a),\psi(g)\big)}{\tau},\quad
 - [\[ICLR 2027\] Taylor Representations for Model-Free RL in Networked MDPs](taylor_representations_for_model-free_rl_in_networked_mdps.md)
 
 </div>
+
 <!-- RELATED:END -->

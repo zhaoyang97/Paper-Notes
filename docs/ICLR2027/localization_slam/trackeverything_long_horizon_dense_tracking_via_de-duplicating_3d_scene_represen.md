@@ -145,3 +145,19 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{coord}} + \lambda_{\mathrm{vis}}\mathcal{L}
 - 实验充分度: ⭐⭐⭐⭐⭐ 覆盖 TAPVid-3D 短/长序列、PointOdyssey 1000+ 帧扩展性、查询点数扩展曲线、详尽消融以及跨几何源与吞吐评测，且统一重跑了所有基线协议。
 - 写作质量: ⭐⭐⭐⭐⭐ 问题切入敏锐，架构与符号定义清晰，附录补齐了逆体素化、梯度流与数据集纠错细节，可读性极高。
 - 价值: ⭐⭐⭐⭐⭐ 首次使单卡 1000+ 帧全场景稠密 3D 追踪成为现实，为动态 3D 世界模型、具身操作与 3D VLM 提供了极具潜力的底层动态表征。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[AAAI 2027\] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](../../AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)
+- [\[AAAI 2027\] PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](../../AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
+- [\[ICLR 2027\] UniPose9D: Universal Category-Agnostic Object Pose Estimation](unipose9d_universal_category-agnostic_object_pose_estimation.md)
+- [\[ICLR 2027\] UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching](ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md)
+- [\[ICLR 2027\] Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
+
+</div>
+
+<!-- RELATED:END -->

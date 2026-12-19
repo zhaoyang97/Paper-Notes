@@ -135,6 +135,8 @@ $$\mathcal{J}_{\text{DP}} = \max_{r}\left|\sum_{i=1}^{N} L_{i,r} - \mu_{\text{lo
 - [\[NeurIPS 2025\] A Unified Framework for Establishing the Universal Approximation of Transformer-Type Architectures](../../NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima.md)
 - [\[NeurIPS 2025\] FlowMoE: A Scalable Pipeline Scheduling Framework for Distributed Mixture-of-Experts Training](../../NeurIPS2025/llm_efficiency/flowmoe_a_scalable_pipeline_scheduling_framework_for_distributed_mixture-of-expe.md)
 - [\[NeurIPS 2026\] Load Balancing Mixture of Experts with Similarity Preserving Routers](../../NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers.md)
+- [\[ICLR 2026\] Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism](../../ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p.md)
 
 </div>
+
 <!-- RELATED:END -->

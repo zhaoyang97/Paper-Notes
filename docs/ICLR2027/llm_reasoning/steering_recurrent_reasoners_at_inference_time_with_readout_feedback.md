@@ -145,6 +145,10 @@ RoFB 是纯推理时（test-time）干预，不修改模型参数，也不需要
 
 - [\[ICLR 2026\] MoDr: Mixture-of-Depth-Recurrent Transformers for Test-Time Reasoning](../../ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning.md)
 - [\[ICML 2026\] Inference Time Optimization with Confidence Dynamics](../../ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics.md)
+- [\[AAAI 2027\] Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models](../../AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin.md)
+- [\[ICLR 2026\] Fixing the Broken Compass: Diagnosing and Improving Inference-Time Reward Modeling](../../ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin.md)
+- [\[ICLR 2026\] RL of Thoughts: Navigating LLM Reasoning with Inference-Time Reinforcement Learning](../../ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni.md)
 
 </div>
+
 <!-- RELATED:END -->

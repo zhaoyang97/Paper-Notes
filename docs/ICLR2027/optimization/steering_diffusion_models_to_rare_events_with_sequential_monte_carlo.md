@@ -144,6 +144,9 @@ DireSMC 是完全免训练的推理时采样与估计算法，直接复用预训
 - [\[NeurIPS 2026\] Diffusion Path Samplers via Sequential Monte Carlo](../../NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo.md)
 - [\[ICLR 2027\] Learn Feasibility Once, Optimize All Objectives: Derivative-Free Diffusion Models for Chance-Constrained Programming](learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_.md)
 - [\[ICML 2026\] Efficient Stochastic Optimisation via Sequential Monte Carlo](../../ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo.md)
+- [\[ICLR 2027\] Diffusion Removes Langevin's Conditioning Dependence: A Sharp Gaussian Analysis](diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis.md)
+- [\[ICLR 2027\] ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation](encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat.md)
 
 </div>
+
 <!-- RELATED:END -->

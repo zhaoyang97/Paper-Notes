@@ -162,6 +162,8 @@ $$w_t = w_{\text{start}} \left(\frac{w_{\min}}{w_{\text{start}}}\right)^{\frac{t
 - [\[NeurIPS 2026\] PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers](../../NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers.md)
 - [\[NeurIPS 2026\] SEGA: Spectral-Energy Guided Attention for Resolution Extrapolation in Diffusion Transformers](../../NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_.md)
 - [\[ICLR 2027\] Registers Matter for Pixel-Space Diffusion Transformers](registers_matter_for_pixel-space_diffusion_transformers.md)
+- [\[ICLR 2027\] GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code](geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code.md)
 
 </div>
+
 <!-- RELATED:END -->

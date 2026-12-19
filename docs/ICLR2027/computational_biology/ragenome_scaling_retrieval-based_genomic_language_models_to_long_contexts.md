@@ -155,7 +155,8 @@ $$\mathcal{L}_{\text{MLM}}=-\sum_{i\in M}\log p_{\theta}(x_{i}\mid x_{\setminus 
 - [\[NeurIPS 2025\] Remasking Discrete Diffusion Models with Inference-Time Scaling](../../NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling.md)
 - [\[ICLR 2027\] Designing Protein Structures from Natural Language](designing_protein_structures_from_natural_language.md)
 - [\[ICLR 2026\] DriftLite: Lightweight Drift Control for Inference-Time Scaling of Diffusion Models](../../ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode.md)
-- [\[ICLR 2026\] Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?](../../ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations.md)
+- [\[ICML 2025\] Steering Protein Language Models](../../ICML2025/computational_biology/steering_protein_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -145,9 +145,10 @@ $$\mathcal{L}_{\mathrm{EHRFlow}} = \mathbb{E}_{(\mathcal{W}, \Delta, \mathcal{H}
 
 - [\[ACL 2025\] CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](../../ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h.md)
 - [\[ICML 2025\] Foundation Models for Clinical Records at Health System Scale](../../ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale.md)
-- [\[AAAI 2027\] HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling](../../AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_.md)
 - [\[ICLR 2027\] CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting](ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore.md)
+- [\[AAAI 2027\] HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling](../../AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_.md)
 - [\[ICLR 2027\] Learning Collective Dynamics with Differentiable Gaussian Representations](learning_collective_dynamics_with_differentiable_gaussian_representations.md)
 
 </div>
+
 <!-- RELATED:END -->

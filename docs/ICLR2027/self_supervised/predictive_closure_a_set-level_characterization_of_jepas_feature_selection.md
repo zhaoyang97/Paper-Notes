@@ -167,6 +167,9 @@ $$
 - [\[ICLR 2027\] Scalable Patch-Level Self-Supervised Learning](scalable_patch-level_self-supervised_learning.md)
 - [\[NeurIPS 2026\] SPHERE-JEPA: Spherical Prediction with Homogeneous Embeddings](../../NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings.md)
 - [\[ICLR 2026\] Bidirectional Predictive Coding](../../ICLR2026/self_supervised/bidirectional_predictive_coding.md)
+- [\[ICLR 2026\] Self-Predictive Representations for Combinatorial Generalization in Behavioral Cloning](../../ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c.md)
+- [\[ICML 2025\] A Bayesian Model Selection Criterion for Selecting Pretraining Checkpoints](../../ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -136,9 +136,10 @@ Theorem 4 进一步给出了最优正则化下混合岭回归的缩放指数 $\G
 
 - [\[ICLR 2027\] How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks](how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network.md)
 - [\[ICLR 2027\] Learnability and Competition in High-Dimensional Multi-Component ICA](learnability_and_competition_in_high-dimensional_multi-component_ica.md)
-- [\[ICLR 2026\] High-dimensional Analysis of Synthetic Data Selection](../../ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection.md)
 - [\[ICLR 2026\] Learning under Quantization for High-Dimensional Linear Regression](../../ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression.md)
-- [\[ICLR 2026\] Theory of Scaling Laws for In-Context Regression: Depth, Width, Context and Time](../../ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time.md)
+- [\[ICLR 2026\] High-dimensional Analysis of Synthetic Data Selection](../../ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection.md)
+- [\[ICLR 2027\] Weighting Schedules Govern What and When Score-Based Generative Models Learn from Multimodal Data](weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro.md)
 
 </div>
+
 <!-- RELATED:END -->

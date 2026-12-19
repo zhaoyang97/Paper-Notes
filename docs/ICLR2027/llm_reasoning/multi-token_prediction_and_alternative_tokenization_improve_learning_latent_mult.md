@@ -144,4 +144,5 @@ $$L_{\mathrm{RITF}}(i) = -\sum_{j=i}^{k} \log \frac{\exp(u_j^i)}{\sum_{v \in \ma
 - [\[EMNLP 2026\] PRISM: Agentic Retrieval with LLMs for Multi-Hop Question Answering](../../EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764.md)
 
 </div>
+
 <!-- RELATED:END -->

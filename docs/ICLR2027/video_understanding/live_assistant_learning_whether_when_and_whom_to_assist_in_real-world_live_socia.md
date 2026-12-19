@@ -145,6 +145,8 @@ $$\mathcal{L}_{\mathrm{SM\text{-}GSPO}} = \frac{1}{\sum_g T_g}\sum_{g,t}\ell(\rh
 - [\[ICLR 2027\] CogniRoute: Learning to Route Social Evidence in Omni-Modal Models](cogniroute_learning_to_route_social_evidence_in_omni-modal_models.md)
 - [\[ICLR 2027\] When Left Is Right? Camera-Motion Understanding beyond Screen](when_left_is_right_camera-motion_understanding_beyond_screen.md)
 - [\[ICLR 2027\] SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking](sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking.md)
+- [\[CVPR 2026\] StreamReady: Learning What to Answer and When in Long Streaming Videos](../../CVPR2026/video_understanding/streamready_learning_what_to_answer_and_when_in_long_streaming_videos.md)
 
 </div>
+
 <!-- RELATED:END -->

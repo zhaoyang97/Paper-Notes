@@ -129,8 +129,12 @@ $$\Phi(H, A \otimes B) := \frac{\mathrm{tr}(H(A \otimes B)^{-1}) / (mn)}{|H|^{1/
 
 ## 相关论文
 
-- [\[ICLR 2027\] JARQ: Joint Alternating Refinement for Quantization](jarq_joint_alternating_refinement_for_quantization.md)
 - [\[CVPR 2025\] FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation](../../CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_.md)
+- [\[ICLR 2027\] JARQ: Joint Alternating Refinement for Quantization](jarq_joint_alternating_refinement_for_quantization.md)
+- [\[ICLR 2026\] HEAPr: Hessian-based Efficient Atomic Expert Pruning in Output Space](../../ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space.md)
+- [\[NeurIPS 2026\] LARK: Learnability-Grounded Trajectory Selection for Efficient Reasoning Distillation](../../NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis.md)
+- [\[ICLR 2026\] OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework](../../ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework.md)
 
 </div>
+
 <!-- RELATED:END -->

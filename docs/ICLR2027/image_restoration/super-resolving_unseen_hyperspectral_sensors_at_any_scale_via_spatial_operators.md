@@ -144,6 +144,10 @@ $$\hat{Y} = W_s X, \qquad W_s = U_s + R_{Z,s} K_{Z,s}, \qquad W_s \mathbf{1} = \
 
 - [\[CVPR 2026\] Enhancing Unregistered Hyperspectral Image Super-Resolution via Unmixing-based Abundance Fusion Learning](../../CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a.md)
 - [\[ECCV 2026\] Fidelity- and Perception-Aware Local Implicit Attention for Arbitrary-Scale Image Super-Resolution](../../ECCV2026/image_restoration/fidelity-_and_perception-aware_local_implicit_attention_for_arbitrary-scale_imag.md)
+- [\[ECCV 2024\] Seeing the Unseen: A Frequency Prompt Guided Transformer for Image Restoration](../../ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration.md)
+- [\[CVPR 2025\] Complexity Experts are Task-Discriminative Learners for Any Image Restoration](../../CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration.md)
+- [\[CVPR 2026\] VoDaSuRe: A Large-Scale Dataset Revealing Domain Shift in Volumetric Super-Resolution](../../CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu.md)
 
 </div>
+
 <!-- RELATED:END -->

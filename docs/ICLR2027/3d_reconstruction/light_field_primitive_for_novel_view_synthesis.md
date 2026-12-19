@@ -148,3 +148,19 @@ $$\mathcal{L} = (1 - \lambda_{\mathrm{d}})\mathcal{L}_1 + \lambda_{\mathrm{d}}\m
 - 实验充分度: ⭐⭐⭐⭐⭐ 覆盖标准 NVS、多尺度抗锯齿、散焦去模糊与重聚焦、鱼眼与透明物体 5 大场景，并配以扎实的消融实验与机理验证。
 - 写作质量: ⭐⭐⭐⭐⭐ 叙事主线极为清晰，从“光线陈述 vs 3D 中介”的哲学切入到附录的工程推导一气呵成，且坦诚披露局限与亮度误差。
 - 价值: ⭐⭐⭐⭐⭐ 为统一处理非理想相机与复杂光学效应提供了简洁优雅的新表示范式，其无投影分块光栅化与反射域 ASG 也具备直接工程复用价值。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[ICLR 2027\] WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention](worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention.md)
+- [\[NeurIPS 2026\] Déjà View: Looping Transformers for Multi-View 3D Reconstruction](../../NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction.md)
+- [\[NeurIPS 2026\] GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction](../../NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction.md)
+- [\[ICLR 2027\] LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md)
+- [\[NeurIPS 2026\] No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos](../../NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_.md)
+
+</div>
+
+<!-- RELATED:END -->

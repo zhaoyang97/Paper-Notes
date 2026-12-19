@@ -147,6 +147,8 @@ NGC 本身无任何可学习参数，不改变世界模型的训练目标或规�
 - [\[NeurIPS 2026\] Predictive but Not Plannable: RC-aux for Latent World Models](../../NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models.md)
 - [\[ICLR 2027\] Factorization Regret mediates compositional generalization in latent space](factorization_regret_mediates_compositional_generalization_in_latent_space.md)
 - [\[NeurIPS 2026\] Self-Improving World Modelling with Latent Actions](../../NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions.md)
+- [\[NeurIPS 2025\] Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization](../../NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen.md)
 
 </div>
+
 <!-- RELATED:END -->

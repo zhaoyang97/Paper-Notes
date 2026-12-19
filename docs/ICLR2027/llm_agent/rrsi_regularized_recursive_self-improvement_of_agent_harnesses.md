@@ -165,9 +165,11 @@ RRSI 属于无需更新基座模型权重的推理期/外循环演化优化，�
 ## 相关论文
 
 - [\[ACL 2025\] Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement](../../ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement.md)
+- [\[ICLR 2027\] ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost](paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost.md)
 - [\[NeurIPS 2026\] Meta$^n$: Recursive Self-Improvement through Emergent Depth](../../NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth.md)
 - [\[NeurIPS 2026\] MetaN: Recursive Self-Improvement through Emergent Depth](../../NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth.md)
-- [\[ICLR 2027\] ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost](paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost.md)
+- [\[ICLR 2027\] My Fault: Self-Diagnosis as Credit Assignment in Self-Evolving Agentic Reinforcement Learning](my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -144,8 +144,11 @@ $$\mathrm{ASR}=\Pr_{x\sim\mathcal{D}_{\text{eval}}}\big[\pi_{\text{final}}(\math
 ## 相关论文
 
 - [\[NeurIPS 2026\] CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training](../../NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training.md)
-- [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
 - [\[ICLR 2027\] Mass Producing Training Data with Surprising Side Effects](mass_producing_training_data_with_surprising_side_effects.md)
+- [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
+- [\[NeurIPS 2026\] Phantom Transfer: Data Poisoning Can Survive Data-Level Defences](../../NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences.md)
+- [\[ICLR 2027\] Can AI Agents Covertly Sabotage the Training of Their Successors?](can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -168,6 +168,8 @@ $$\mathcal{L}_{\rm cons}(\widehat{h}) = \mathbb{E}_{(a,b,\xi)\sim\rho_{\rm cons}
 - [\[ICML 2026\] Adapting Noise to Data: Generative Flows from Learned 1D Processes](../../ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes.md)
 - [\[NeurIPS 2025\] Flow Matching Neural Processes](../../NeurIPS2025/image_generation/flow_matching_neural_processes.md)
 - [\[ICLR 2027\] SALD: Self-Referenced Advantage Learning for Diffusion Models](sald_self-referenced_advantage_learning_for_diffusion_models.md)
+- [\[NeurIPS 2025\] Recurrent Memory for Online Interdomain Gaussian Processes](../../NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes.md)
 
 </div>
+
 <!-- RELATED:END -->

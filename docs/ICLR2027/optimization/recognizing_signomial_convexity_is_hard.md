@@ -147,6 +147,10 @@ $$\Psi_L(y)=\sum_{i,j=1}^n (e^{Ly_i}+e^{-Ly_i})(e^{y_j}+e^{-y_j}) = \sum_{i,j=1}
 
 - [\[ICLR 2026\] Bilevel Optimization with Lower-Level Uniform Convexity: Theory and Algorithm](../../ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm.md)
 - [\[ICLR 2026\] Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers](../../ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay.md)
+- [\[ICLR 2027\] Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization](muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md)
+- [\[ICLR 2027\] e-means: Outperforming k-means (in one-tenth the epochs)](e-means_outperforming_k-means_in_one-tenth_the_epochs.md)
+- [\[ICLR 2027\] Stochastic Non-Smooth Convex Optimization with Unbounded Gradients](stochastic_non-smooth_convex_optimization_with_unbounded_gradients.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -157,9 +157,11 @@ $$\nabla_{f_{\theta}(o)}\ell_{\mathrm{HT}} = \frac{r}{\sigma_{\theta}^{2}(o)}\,w
 ## 相关论文
 
 - [\[NeurIPS 2026\] How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning](../../NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin.md)
-- [\[ICLR 2027\] DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md)
 - [\[ICLR 2026\] Masked Generative Policy for Robotic Control](../../ICLR2026/robotics/masked_generative_policy_for_robotic_control.md)
+- [\[ICLR 2027\] DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md)
 - [\[ICLR 2027\] Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md)
+- [\[ICLR 2027\] FastOPD: On-Policy Distillation for Lightweight VLA Deployment](fastopd_on-policy_distillation_for_lightweight_vla_deployment.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -165,4 +165,5 @@ $$\mathcal{L}_{\mathrm{adv}}^{\Phi} = -\mathbb{E}_{\hat{\mathbf{z}}\sim p_{\thet
 - [\[ICCV 2025\] Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis](../../ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i.md)
 
 </div>
+
 <!-- RELATED:END -->

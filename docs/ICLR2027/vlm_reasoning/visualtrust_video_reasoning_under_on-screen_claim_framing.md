@@ -163,6 +163,8 @@ DEAR 因此把冲突发现从答题流程中剥离出来，交给一个独立调
 - [\[ICLR 2027\] Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models](lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu.md)
 - [\[ECCV 2026\] RoadBench: Benchmarking MLLMs on Fine-Grained Spatial Understanding and Reasoning under Urban Road Scenarios](../../ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning.md)
 - [\[ACL 2026\] TableVista: Benchmarking Multimodal Table Reasoning under Visual and Structural Complexity](../../ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c.md)
+- [\[ICML 2026\] LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations](../../ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -140,6 +140,8 @@ $$\widehat{y}_d^{\mathrm{C}}(S) = \mathrm{clip}_{[0,1]}\!\left(b_d + \max_{g \in
 - [\[ICLR 2026\] PLoP: Precise LoRA Placement for Efficient Finetuning of Large Models](../../ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models.md)
 - [\[ICLR 2027\] On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction](on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com.md)
 - [\[ICLR 2027\] MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models](melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo.md)
+- [\[AAAI 2027\] TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning](../../AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio.md)
 
 </div>
+
 <!-- RELATED:END -->

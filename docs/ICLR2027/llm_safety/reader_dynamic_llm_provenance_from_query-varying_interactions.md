@@ -146,6 +146,8 @@ $$S_c(\mathcal{X}_{1:K}) = \frac{1}{K} \sum_{k=1}^{K} \log\!\left(q_\theta(c \mi
 - [\[EMNLP 2026\] Mitigating LLM Over-Refusal via Dynamic Semantic Routing Calibration](../../EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413.md)
 - [\[ICLR 2027\] Sequential Data Poisoning in LLM Post-Training](sequential_data_poisoning_in_llm_post-training.md)
 - [\[ICLR 2027\] PrivacyAlign: Contextual Privacy Alignment for LLM Agents](privacyalign_contextual_privacy_alignment_for_llm_agents.md)
+- [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

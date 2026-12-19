@@ -163,6 +163,8 @@ $$\widehat{L}_k = L_\infty + C_1(B_1 + t_k^{\mathrm{eff}})^{-a_1} + C_2 \sum_{j=
 - [\[ICLR 2027\] Matryoshka Language Model Suites](matryoshka_language_model_suites.md)
 - [\[ICLR 2027\] Nested Sparsity for Scalable Pretraining and Continual Learning](nested_sparsity_for_scalable_pretraining_and_continual_learning.md)
 - [\[ICLR 2027\] CORTEX: Learning to Share and Specialize in Dense Language Models](cortex_learning_to_share_and_specialize_in_dense_language_models.md)
+- [\[ICLR 2027\] Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -162,7 +162,8 @@ ScholarEvolve 全程冻结任务基座模型参数 $\theta$，不涉及任何梯
 - [\[ICLR 2027\] EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?](evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness.md)
 - [\[ICLR 2027\] From Uncertainty to Action: Learning to Steer LLM Agents](from_uncertainty_to_action_learning_to_steer_llm_agents.md)
 - [\[ICLR 2027\] Learning to Simulate Individuals from Macro Social Signals](learning_to_simulate_individuals_from_macro_social_signals.md)
-- [\[ICLR 2027\] ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning](arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning.md)
+- [\[NeurIPS 2026\] Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists](../../NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai.md)
 
 </div>
+
 <!-- RELATED:END -->

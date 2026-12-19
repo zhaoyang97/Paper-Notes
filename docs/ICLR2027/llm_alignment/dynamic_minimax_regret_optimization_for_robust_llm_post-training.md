@@ -157,6 +157,8 @@ $$\mathbb{E}\bigl[R^{\rho,\gamma}(\operatorname{DUCB-OGD}_{T})\bigr] \leq O\bigl
 - [\[ICLR 2027\] Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning](post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun.md)
 - [\[ACL 2025\] Robust Preference Optimization via Dynamic Target Margins](../../ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins.md)
 - [\[NeurIPS 2026\] Consolidating Rewarded Perturbations for LLM Post-Training](../../NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training.md)
+- [\[NeurIPS 2025\] Trajectory Balance with Asynchrony: Decoupling Exploration and Learning for Fast, Scalable LLM Post-Training](../../NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_.md)
 
 </div>
+
 <!-- RELATED:END -->

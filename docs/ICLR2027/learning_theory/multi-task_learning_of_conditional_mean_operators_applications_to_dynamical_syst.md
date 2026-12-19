@@ -179,7 +179,10 @@ $$\widehat{\mathcal{L}^{(k)}} = \frac{\|\mathbf{Q}^{(k)}\|_{\mathrm{F}}^2 - \|\o
 
 - [\[ICLR 2027\] Consistent Learning-to-Defer with Expert-Conditional Advice](consistent_learning-to-defer_with_expert-conditional_advice.md)
 - [\[ICLR 2026\] On learning linear dynamical systems in context with attention layers](../../ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers.md)
+- [\[ICLR 2026\] Epistemic Uncertainty Quantification To Improve Decisions From Black-Box Models](../../ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models.md)
 - [\[ICLR 2026\] A New Approach to Controlling Linear Dynamical Systems](../../ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems.md)
+- [\[NeurIPS 2025\] Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification](../../NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua.md)
 
 </div>
+
 <!-- RELATED:END -->

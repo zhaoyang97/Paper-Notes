@@ -157,6 +157,8 @@ $$E_G(u,b)=\frac{1}{3}\|H_G u-b\|_2^2 + \sum_{i=1}^3 b_i(1-b_i) + (\mathbf{1}^\t
 - [\[ICLR 2026\] Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs](../../ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs.md)
 - [\[ICLR 2026\] Dynamic Multi-sample Mixup with Gradient Exploration for Open-set Graph Anomaly Detection](../../ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_.md)
 - [\[ICLR 2027\] Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture](constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture.md)
+- [\[ICLR 2026\] Graph Representational Learning: When Does More Expressivity Hurt Generalization?](../../ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization.md)
 
 </div>
+
 <!-- RELATED:END -->

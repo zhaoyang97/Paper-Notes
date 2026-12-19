@@ -134,6 +134,9 @@ $$w(\widehat{y}, y) = \sqrt{D(\widehat{\sigma}, \sigma)\, D(\widehat{\tau}, \tau
 - [\[ICLR 2026\] Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning](../../ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning.md)
 - [\[ICLR 2026\] ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization](../../ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization.md)
 - [\[ICLR 2027\] Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale](multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult.md)
+- [\[ICLR 2026\] LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction](../../ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative.md)
+- [\[NeurIPS 2026\] A Theory of Online Learning with Autoregressive Chain-of-Thought Reasoning](../../NeurIPS2026/llm_reasoning/a_theory_of_online_learning_with_autoregressive_chain_of_thought_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

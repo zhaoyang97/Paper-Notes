@@ -171,8 +171,9 @@ $$\widehat{Q}_\theta^{\,\mathrm{tilt}}(\mathbf{n}_0 \mid \mathbf{n}_t, t) = \pro
 - [\[ICLR 2027\] Neural Petri flows for chemical reactions](neural_petri_flows_for_chemical_reactions.md)
 - [\[ICML 2026\] CountsDiff: A Diffusion Model on the Natural Numbers for Generation and Imputation of Count-Based Data](../../ICML2026/computational_biology/countsdiff_a_diffusion_model_on_the_natural_numbers_for_generation_and_imputatio.md)
 - [\[NeurIPS 2025\] Beyond Chemical QA: Evaluating LLM's Chemical Reasoning with Modular Chemical Operations](../../NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper.md)
-- [\[ICLR 2026\] Count Bridges enable Modeling and Deconvolving Transcriptomic Data](../../ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data.md)
 - [\[CVPR 2026\] Hyperbolic Busemann Neural Networks](../../CVPR2026/computational_biology/hyperbolic_busemann_neural_networks.md)
+- [\[AAAI 2027\] MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction](../../AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_.md)
 
 </div>
+
 <!-- RELATED:END -->

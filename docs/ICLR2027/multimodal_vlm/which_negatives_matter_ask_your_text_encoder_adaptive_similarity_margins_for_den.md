@@ -146,4 +146,5 @@ $$\mathcal{L} = \mathcal{L}_{\text{HN}} + \lambda \mathcal{L}_{\text{tok}}, \qqu
 - [\[ICLR 2027\] PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles](polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles.md)
 
 </div>
+
 <!-- RELATED:END -->

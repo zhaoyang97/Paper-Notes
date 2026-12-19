@@ -150,7 +150,9 @@ $$x_{t,h}^{i,s} = \operatorname*{argmin}_{x \in \mathcal{X}_i}\left\{\eta_h \lan
 - [\[ICLR 2027\] Normal-Form Correlation in Markov Games](normal-form_correlation_in_markov_games.md)
 - [\[ICLR 2027\] Nonstationary Generalized Linear Bandits with Discounted Online Mirror Descent](nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent.md)
 - [\[ICML 2025\] Solving Zero-Sum Convex Markov Games](../../ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games.md)
+- [\[ICML 2026\] Bilevel Optimization over Saddle Points of Zero-Sum Markov Games](../../ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games.md)
 - [\[ICLR 2027\] Mastering Atari 2600 Games With Discovered Options](mastering_atari_2600_games_with_discovered_options.md)
 
 </div>
+
 <!-- RELATED:END -->

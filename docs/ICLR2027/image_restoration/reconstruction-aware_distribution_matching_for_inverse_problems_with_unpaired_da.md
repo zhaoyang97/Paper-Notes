@@ -163,6 +163,8 @@ $$g_k = g_F + \lambda c_k g_G, \qquad c_k = \min\!\left(1,\; \frac{\|g_F\|_2}{\|
 - [\[ICLR 2027\] Livin' on a Prior: Likelihood Score Approximation for Inverse Problems](livin_on_a_prior_likelihood_score_approximation_for_inverse_problems.md)
 - [\[ICLR 2027\] LyapuFlow: Controlling Generative Flows with Lyapunov Feedback for Inverse Problems](lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble.md)
 - [\[ICLR 2027\] Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling](getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam.md)
+- [\[CVPR 2026\] Edit-aware RAW Reconstruction](../../CVPR2026/image_restoration/edit-aware_raw_reconstruction.md)
 
 </div>
+
 <!-- RELATED:END -->

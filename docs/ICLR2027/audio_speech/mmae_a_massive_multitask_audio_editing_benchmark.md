@@ -137,6 +137,8 @@ $$\text{EMR} = \frac{1}{N}\sum_{i=1}^{N} \mathbb{I}\!\left(\forall r \in \mathca
 - [\[ICLR 2027\] MuLA-Bench: A Multilingual Long-Form Audio Understanding Benchmark via Multi-Tier Auditing](mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier.md)
 - [\[ICLR 2026\] MMSU: A Massive Multi-task Spoken Language Understanding and Reasoning Benchmark](../../ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark.md)
 - [\[ICLR 2026\] SmartDJ: Declarative Audio Editing with Audio Language Model](../../ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model.md)
+- [\[ICLR 2027\] AudioFM: Towards General Purpose Audio Representation Learning](audiofm_towards_general_purpose_audio_representation_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

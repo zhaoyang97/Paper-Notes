@@ -150,3 +150,19 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{scene}} + \lambda_u\mathcal{L}_{\mathrm{2D}
 - 实验充分度: ⭐⭐⭐⭐☆ 覆盖 DyCheck、NVIDIA 与 DAVIS，主对比、四项核心消融、运动对应、中间帧插值与耗时拆分齐全，但缺少对长遮挡突变与支撑步长敏感性的定量分析
 - 写作质量: ⭐⭐⭐⭐⭐ 动机到公式推导再到附录实现细节条理极清晰，主文与补充材料符号完全自洽
 - 价值: ⭐⭐⭐⭐☆ 为单目 4D 动态重建提供了优雅的测量-状态解耦与连续时间动力学范式，对动态 3DGS 与具身场景建模有直接借鉴意义
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[NeurIPS 2026\] Point4D: Long-Range 4D Motion Reconstruction](../../NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction.md)
+- [\[ICLR 2027\] Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
+- [\[NeurIPS 2026\] No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos](../../NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_.md)
+- [\[ICLR 2027\] LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md)
+- [\[ICLR 2027\] ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md)
+
+</div>
+
+<!-- RELATED:END -->

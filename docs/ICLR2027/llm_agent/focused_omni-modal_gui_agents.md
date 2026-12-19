@@ -153,8 +153,11 @@ $$\mathcal{L}_{\mathrm{act}}(\phi) = -\frac{1}{|\mathcal{D}_{\mathrm{tr}}|}\sum_
 ## 相关论文
 
 - [\[ICLR 2027\] LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles](longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles.md)
-- [\[AAAI 2027\] Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms](../../AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms.md)
 - [\[NeurIPS 2026\] BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks](../../NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas.md)
+- [\[AAAI 2027\] Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms](../../AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms.md)
+- [\[EMNLP 2026\] GUI-PRA: Process Reward Agents for GUI Tasks](../../EMNLP2026/llm_agent/gui_pra_process_reward_agents_for_gui_tasks.md)
+- [\[ACL 2025\] GUI Agents: A Survey](../../ACL2025/llm_agent/gui_agents_a_survey.md)
 
 </div>
+
 <!-- RELATED:END -->

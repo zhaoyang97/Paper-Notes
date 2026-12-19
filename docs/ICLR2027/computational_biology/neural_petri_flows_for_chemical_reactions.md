@@ -160,9 +160,10 @@ Token game 训练时无需人为规定编辑顺序：对每条反应，从映射
 
 - [\[ICLR 2027\] CRNDiff: Count-Native Diffusion Framework via Chemical Reaction Networks](crndiff_count-native_diffusion_framework_via_chemical_reaction_networks.md)
 - [\[NeurIPS 2025\] Beyond Chemical QA: Evaluating LLM's Chemical Reasoning with Modular Chemical Operations](../../NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper.md)
-- [\[ICLR 2027\] BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings](brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i.md)
 - [\[NeurIPS 2025\] Amortized Sampling with Transferable Normalizing Flows](../../NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows.md)
+- [\[ICLR 2027\] BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings](brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i.md)
 - [\[ICLR 2026\] PETRI: Learning Unified Cell Embeddings from Unpaired Modalities via Early-Fusion Joint Reconstruction](../../ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion.md)
 
 </div>
+
 <!-- RELATED:END -->

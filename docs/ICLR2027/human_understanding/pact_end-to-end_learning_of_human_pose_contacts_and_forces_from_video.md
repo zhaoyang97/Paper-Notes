@@ -163,6 +163,9 @@ $$\mathcal{L}_{\text{phys}} = \sum_t \left(\lambda_F\,\rho_{\delta_F}\!\left(\fr
 - [\[CVPR 2025\] CryptoFace: End-to-End Encrypted Face Recognition](../../CVPR2025/human_understanding/cryptoface_end-to-end_encrypted_face_recognition.md)
 - [\[CVPR 2025\] WiLoR: End-to-end 3D Hand Localization and Reconstruction in-the-wild](../../CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild.md)
 - [\[CVPR 2026\] MatchED: Crisp Edge Detection Using End-to-End, Matching-based Supervision](../../CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision.md)
+- [\[CVPR 2026\] UniLS: End-to-End Audio-Driven Avatars for Unified Listening and Speaking](../../CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking.md)
+- [\[ICLR 2027\] IMU4D: 4D Human-Object Understanding from Wearable IMUs](imu4d_4d_human-object_understanding_from_wearable_imus.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -137,9 +137,11 @@ $$
 ## 相关论文
 
 - [\[ICLR 2027\] Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference](beyond_point_predictions_distribution-informed_prediction-powered_inference.md)
-- [\[ICLR 2027\] Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity](arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi.md)
-- [\[ICLR 2027\] Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in.md)
-- [\[ICLR 2027\] Dirichlet Follow-the-Leader Closes the Gap in Simultaneous Multiclass U-Calibration](dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat.md)
+- [\[AAAI 2027\] Verifiability by Typing for Tree Ensembles](../../AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles.md)
+- [\[ICLR 2026\] To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking](../../ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking.md)
+- [\[AAAI 2026\] A Switching Framework for Online Interval Scheduling with Predictions](../../AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr.md)
+- [\[ICLR 2026\] Tree-sliced Sobolev IPM](../../ICLR2026/learning_theory/tree-sliced_sobolev_ipm.md)
 
 </div>
+
 <!-- RELATED:END -->

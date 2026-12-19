@@ -176,8 +176,11 @@ OnDesign 无需微调 LLM 参数，也不需要独立的离线预训练或算法
 ## 相关论文
 
 - [\[NeurIPS 2025\] Automated Algorithm Design via Nevanlinna-Pick Interpolation](../../NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation.md)
+- [\[ICLR 2027\] HapBO: Harnessed α–π Bayesian Optimization via Expert Natural Language Priors](hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors.md)
+- [\[ICLR 2027\] BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks](bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll.md)
 - [\[ICLR 2026\] Scaling Multi-Task Bayesian Optimization with Large Language Models](../../ICLR2026/optimization/scaling_multi-task_bayesian_optimization_with_large_language_models.md)
 - [\[ICLR 2026\] Adaptive Acquisition Selection for Bayesian Optimization with Large Language Models](../../ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod.md)
 
 </div>
+
 <!-- RELATED:END -->

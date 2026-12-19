@@ -150,6 +150,8 @@ $$\phi_t(x) = \operatorname{silu}(W_{0,t} x) \odot (W_{2,t} x), \qquad f_{W_t}(x
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 - [\[NeurIPS 2026\] Addressable Memory for Video World Models](../../NeurIPS2026/video_generation/addressable_memory_for_video_world_models.md)
 - [\[NeurIPS 2026\] RISE-Video: Can Video Generators Decode Implicit World Rules?](../../NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules.md)
+- [\[CVPR 2025\] Navigation World Models](../../CVPR2025/video_generation/navigation_world_models.md)
 
 </div>
+
 <!-- RELATED:END -->

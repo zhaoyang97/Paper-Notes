@@ -167,6 +167,8 @@ $$
 - [\[ICML 2026\] Reward Shaping for (Inference-Time) Alignment: A Stackelberg Game Perspective](../../ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective.md)
 - [\[ICML 2025\] AssistanceZero: Scalably Solving Assistance Games](../../ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games.md)
 - [\[ICLR 2026\] Cognitive models can reveal interpretable value trade-offs in language models](../../ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models.md)
+- [\[NeurIPS 2025\] Preference Learning with Lie Detectors can Induce Honesty or Evasion](../../NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion.md)
 
 </div>
+
 <!-- RELATED:END -->

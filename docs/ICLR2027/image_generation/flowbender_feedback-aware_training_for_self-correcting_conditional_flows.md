@@ -175,6 +175,8 @@ $$\mathbf{v}_{\text{cfg}} = w \cdot \mathbf{v}_{\text{ref}} + (1 - w) \cdot \mat
 - [\[ICLR 2027\] One-Step Generative Modeling via Wasserstein Gradient Flows](one-step_generative_modeling_via_wasserstein_gradient_flows.md)
 - [\[ICLR 2027\] SALD: Self-Referenced Advantage Learning for Diffusion Models](sald_self-referenced_advantage_learning_for_diffusion_models.md)
 - [\[ICLR 2027\] Improved Training of Strong Stochastic Flow Maps](improved_training_of_strong_stochastic_flow_maps.md)
+- [\[ICLR 2026\] SONA: Learning Conditional, Unconditional, and Matching-Aware Discriminator](../../ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator.md)
 
 </div>
+
 <!-- RELATED:END -->

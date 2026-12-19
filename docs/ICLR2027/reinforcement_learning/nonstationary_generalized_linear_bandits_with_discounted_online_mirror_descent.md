@@ -147,6 +147,9 @@ $$\theta_{t+1} \in \mathop{\mathrm{argmin}}_{\theta \in \Theta} \left\{ \langle 
 - [\[ICLR 2027\] An analysis of Mirror-Descent Soft Actor-Critic](an_analysis_of_mirror-descent_soft_actor-critic.md)
 - [\[NeurIPS 2025\] Generalized Linear Bandits: Almost Optimal Regret with One-Pass Update](../../NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update.md)
 - [\[ICLR 2026\] Single Index Bandits: Generalized Linear Contextual Bandits with Unknown Reward Functions](../../ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f.md)
+- [\[ICLR 2027\] Independent Reinforcement Learning in Discounted Markov Games](independent_reinforcement_learning_in_discounted_markov_games.md)
+- [\[NeurIPS 2026\] Flow Matching Policy Optimization with Mirror Descent and Entropy Constraints](../../NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints.md)
 
 </div>
+
 <!-- RELATED:END -->

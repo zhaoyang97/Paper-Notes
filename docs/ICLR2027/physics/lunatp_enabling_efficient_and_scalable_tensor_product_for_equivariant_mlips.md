@@ -141,10 +141,12 @@ $$q_{m_1 m_2}\mathbf{C}_{m_1 m_2}^p + q_{m'_1 m'_2}\mathbf{C}_{m'_1 m'_2}^p = (q
 
 ## 相关论文
 
-- [\[NeurIPS 2026\] Structured Unitary Tensor Network Representations for Circuit-Efficient Quantum Data Encoding](../../NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_.md)
 - [\[ICLR 2026\] AQER: A Scalable and Efficient Data Loader for Digital Quantum Computers](../../ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers.md)
+- [\[NeurIPS 2026\] Structured Unitary Tensor Network Representations for Circuit-Efficient Quantum Data Encoding](../../NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_.md)
 - [\[ICLR 2027\] Langevin Flow Maps: Efficient Molecular Dynamics and Transition Path Sampling](langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling.md)
 - [\[ICLR 2027\] Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction](scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict.md)
+- [\[NeurIPS 2026\] Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps](../../NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps.md)
 
 </div>
+
 <!-- RELATED:END -->

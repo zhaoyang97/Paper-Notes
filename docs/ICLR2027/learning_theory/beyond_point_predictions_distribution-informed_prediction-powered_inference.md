@@ -147,6 +147,8 @@ $$\frac{1}{|\mathcal{D}_k|} \sum_{i \in \mathcal{D}_k} \left[ U_\theta(X_i, Y_i)
 - [\[ICLR 2026\] Multiple-Prediction-Powered Inference](../../ICLR2026/learning_theory/multiple-prediction-powered_inference.md)
 - [\[ICLR 2027\] Tree Search With Distributional Predictions](tree_search_with_distributional_predictions.md)
 - [\[ICLR 2027\] Martingalized U-statistics-based sequential inference: a blessing of degeneracy](martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy.md)
+- [\[ICLR 2027\] Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -142,8 +142,10 @@ $$\lambda\!\left(\mathscr{L}_{u\to W}^{\rho,\rho'}(\theta^\dagger)\right) = (2M)
 
 - [\[ICLR 2027\] Universal interpolation for deep residual self-attention networks](universal_interpolation_for_deep_residual_self-attention_networks.md)
 - [\[ICLR 2027\] How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks](how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network.md)
-- [\[ICLR 2027\] Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones](quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin.md)
-- [\[ICLR 2027\] Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity](arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi.md)
+- [\[ICLR 2026\] Random Label Prediction Heads for Studying Memorization in Deep Neural Networks](../../ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks.md)
+- [\[ICLR 2026\] On Universality of Deep Equivariant Networks](../../ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks.md)
+- [\[ICLR 2026\] Tversky Neural Networks: Psychologically Plausible Deep Learning with Differentiable Tversky Similarity](../../ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia.md)
 
 </div>
+
 <!-- RELATED:END -->

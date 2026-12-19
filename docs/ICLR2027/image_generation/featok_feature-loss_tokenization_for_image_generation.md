@@ -166,7 +166,9 @@ $$\mathcal{L}_{\mathrm{FeaTok}} = \mathbb{E}_{x}\!\left[\mathcal{L}_{\mathrm{fea
 - [\[CVPR 2025\] Language-Guided Image Tokenization for Generation](../../CVPR2025/image_generation/language-guided_image_tokenization_for_generation.md)
 - [\[CVPR 2026\] MacTok: Robust Continuous Tokenization for Image Generation](../../CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation.md)
 - [\[ICLR 2026\] Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss](../../ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo.md)
+- [\[CVPR 2026\] Spherical Leech Quantization for Visual Tokenization and Generation](../../CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation.md)
 - [\[NeurIPS 2026\] Representation Fréchet Loss for Visual Generation](../../NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

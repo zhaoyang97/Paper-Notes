@@ -157,4 +157,5 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{focal}} + \lambda_1 \mathcal{L}_1 + \lambda
 - [\[ICLR 2026\] Vulcan: 为边缘智能裁剪紧凑的类特定视觉 Transformer](../../ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence.md)
 
 </div>
+
 <!-- RELATED:END -->

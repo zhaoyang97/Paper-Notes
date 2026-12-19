@@ -146,6 +146,8 @@ $$\mathcal{L}_{\mathrm{distill}} = \mathbb{E}_{y \sim \pi_\theta(\cdot \mid x)} 
 - [\[NeurIPS 2026\] Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding](../../NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou.md)
 - [\[ICLR 2027\] Region-Level Policy Optimization for Fine-grained MLLM Perception](region-level_policy_optimization_for_fine-grained_mllm_perception.md)
 - [\[AAAI 2027\] Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs](../../AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms.md)
+- [\[ICLR 2027\] PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles](polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles.md)
 
 </div>
+
 <!-- RELATED:END -->

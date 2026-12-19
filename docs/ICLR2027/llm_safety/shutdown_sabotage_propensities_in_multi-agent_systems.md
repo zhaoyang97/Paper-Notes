@@ -142,8 +142,9 @@ flowchart TD
 - [\[ICLR 2027\] Agent Harness Distillation: Inference-Time Harness Extraction and Exploitation in Autonomous Multi-Agent Systems](agent_harness_distillation_inference-time_harness_extraction_and_exploitation_in.md)
 - [\[NeurIPS 2026\] The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems](../../NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems.md)
 - [\[ICLR 2027\] Auditing Agent Harness Safety](auditing_agent_harness_safety.md)
-- [\[ICML 2025\] TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems](../../ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems.md)
 - [\[ICLR 2027\] Can AI Agents Covertly Sabotage the Training of Their Successors?](can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
+- [\[NeurIPS 2026\] FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems](../../NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in.md)
 
 </div>
+
 <!-- RELATED:END -->

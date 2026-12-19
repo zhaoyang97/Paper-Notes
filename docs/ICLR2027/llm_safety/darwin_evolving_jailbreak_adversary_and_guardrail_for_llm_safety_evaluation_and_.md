@@ -167,8 +167,10 @@ $$\mathcal{L}_{\mathrm{Guard}}(\theta) = \mathbb{E}_{(x, y_x) \sim \mathcal{D}_{
 
 - [\[ICLR 2027\] Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs](causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md)
 - [\[ICLR 2027\] TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking](trace_task-aware_adaptive_self-evolving_agentic_jailbreaking.md)
-- [\[ACL 2026\] On Safety Risks in Experience-Driven Self-Evolving Agents](../../ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents.md)
-- [\[ACL 2025\] AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection](../../ACL2025/llm_safety/agrail_a_lifelong_agent_guardrail_with_effective_and_adaptive_safety_detection.md)
+- [\[AAAI 2027\] Detection Is Not Protection: What Public Audits Certify After LLM Reranking](../../AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking.md)
+- [\[NeurIPS 2026\] TextSeal: A Localized LLM Watermark for Provenance & Distillation Protection](../../NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection.md)
+- [\[ICLR 2027\] Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning](open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning.md)
 
 </div>
+
 <!-- RELATED:END -->

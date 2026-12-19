@@ -158,6 +158,9 @@ $$A_x(x^i, x^j) = \min\!\left\{1,\; \exp\!\left[(\hat{\beta}_i - \hat{\beta}_j)\
 - [\[ICML 2026\] MōLe-Λ: Learning the Coupled-Cluster Response State for Energies, Gradients, and Properties](../../ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr.md)
 - [\[ICLR 2026\] Learning Escorted Protocols For Multistate Free-Energy Estimation](../../ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation.md)
 - [\[NeurIPS 2026\] Optimal Ansatz-free Hamiltonian Learning In Situ](../../NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ.md)
+- [\[AAAI 2027\] TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction](../../AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo.md)
+- [\[AAAI 2026\] PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics](../../AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote.md)
 
 </div>
+
 <!-- RELATED:END -->

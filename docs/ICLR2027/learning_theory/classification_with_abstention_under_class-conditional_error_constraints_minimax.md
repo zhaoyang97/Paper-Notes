@@ -143,6 +143,8 @@ $$\ell_{\mathrm{amb},\phi}^{\mathrm{add}}(f_0, f_1; x) := \left[\phi(f_0(x)) + \
 - [\[ICLR 2027\] Consistent Learning-to-Defer with Expert-Conditional Advice](consistent_learning-to-defer_with_expert-conditional_advice.md)
 - [\[ICLR 2027\] Factorized AdaBoost.MH Achieves the Same Convergence Rate as AdaBoost.MH](factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh.md)
 - [\[ICLR 2026\] Practical Estimation of the Optimal Classification Error with Soft Labels and Calibration](../../ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca.md)
+- [\[ICLR 2027\] Bandits with Multiple Optimal Arms: Minimax Regret and Non-Adaptivity](bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity.md)
 
 </div>
+
 <!-- RELATED:END -->

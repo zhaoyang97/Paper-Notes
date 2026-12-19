@@ -164,6 +164,9 @@ $$s_{i,c} = \begin{cases} \max_{p \in \Omega_i:\,\hat{z}_i(p)=c} P_{i,c}(p), & \
 - [\[CVPR 2026\] YieldSAT: A Multimodal Benchmark Dataset for High-Resolution Crop Yield Prediction](../../CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio.md)
 - [\[ECCV 2024\] Cross-Platform Video Person ReID: A New Benchmark Dataset and Adaptation Approach](../../ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach.md)
 - [\[ICLR 2026\] SelvaBox: A high-resolution dataset for tropical tree crown detection](../../ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection.md)
+- [\[AAAI 2027\] GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality](../../AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality.md)
+- [\[CVPR 2026\] Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark](../../CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark.md)
 
 </div>
+
 <!-- RELATED:END -->

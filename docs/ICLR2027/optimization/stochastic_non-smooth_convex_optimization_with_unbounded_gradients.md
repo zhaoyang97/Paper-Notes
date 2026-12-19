@@ -148,4 +148,5 @@ $$
 - [\[ICLR 2027\] Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets](lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets.md)
 
 </div>
+
 <!-- RELATED:END -->

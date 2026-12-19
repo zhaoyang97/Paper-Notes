@@ -145,9 +145,12 @@ flowchart TD
 
 ## 相关论文
 
-- [\[ACL 2025\] Can Indirect Prompt Injection Attacks Be Detected and Removed?](../../ACL2025/llm_safety/indirect_prompt_injection_detection.md)
-- [\[ICLR 2027\] What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media](what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_.md)
 - [\[ICLR 2027\] Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models.md)
+- [\[ICLR 2027\] What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media](what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_.md)
+- [\[ACL 2025\] Can Indirect Prompt Injection Attacks Be Detected and Removed?](../../ACL2025/llm_safety/indirect_prompt_injection_detection.md)
+- [\[ICLR 2027\] TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking](trace_task-aware_adaptive_self-evolving_agentic_jailbreaking.md)
+- [\[ICLR 2027\] Shutdown Sabotage Propensities in Multi-Agent Systems](shutdown_sabotage_propensities_in_multi-agent_systems.md)
 
 </div>
+
 <!-- RELATED:END -->

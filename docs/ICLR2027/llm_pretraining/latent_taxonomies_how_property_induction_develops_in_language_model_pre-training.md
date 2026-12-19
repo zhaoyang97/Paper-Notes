@@ -140,9 +140,10 @@ $$\text{induction advantage} \coloneq \frac{1}{|F|}\sum_{f\in F}\bigg(\log p\big
 
 - [\[NeurIPS 2026\] How to Train Your Latent Diffusion Language Model Jointly with the Latent Space](../../NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space.md)
 - [\[ICLR 2027\] Matryoshka Language Model Suites](matryoshka_language_model_suites.md)
-- [\[ICLR 2027\] Pretraining Latent Information Feedback Transformers with Teacher Supervision](pretraining_latent_information_feedback_transformers_with_teacher_supervision.md)
 - [\[ICLR 2027\] UltraBERT: Beyond the Limit of BERT Pre-Training](ultrabert_beyond_the_limit_of_bert_pre-training.md)
+- [\[ICLR 2027\] Pretraining Latent Information Feedback Transformers with Teacher Supervision](pretraining_latent_information_feedback_transformers_with_teacher_supervision.md)
 - [\[ICLR 2027\] Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
 
 </div>
+
 <!-- RELATED:END -->

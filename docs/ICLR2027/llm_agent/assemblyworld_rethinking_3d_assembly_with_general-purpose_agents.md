@@ -168,10 +168,12 @@ $$\mathrm{PA}=\frac{1}{n}\sum_{i=1}^{n}\mathbf{1}[e_i\le 0.01],\qquad \mathrm{SR
 
 ## 相关论文
 
-- [\[ICLR 2027\] From Uncertainty to Action: Learning to Steer LLM Agents](from_uncertainty_to_action_learning_to_steer_llm_agents.md)
-- [\[ICLR 2027\] Focused Omni-Modal GUI Agents](focused_omni-modal_gui_agents.md)
+- [\[NeurIPS 2026\] General Agent Evaluation](../../NeurIPS2026/llm_agent/general_agent_evaluation.md)
+- [\[ACL 2025\] OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use](../../ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use.md)
+- [\[ECCV 2026\] NaLA: A 3D Native LLM Layout Agent for High-quality 3D Scene Generation](../../ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation.md)
 - [\[ICLR 2026\] OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds](../../ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds.md)
-- [\[ICLR 2027\] Co-Evolving Acting and Forecasting for Language Agents](co-evolving_acting_and_forecasting_for_language_agents.md)
+- [\[ICLR 2026\] SciNav: A General Agent Framework for Scientific Coding Tasks](../../ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks.md)
 
 </div>
+
 <!-- RELATED:END -->

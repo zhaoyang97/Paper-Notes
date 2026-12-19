@@ -143,8 +143,11 @@ $$\mathcal{L}_{\text{adapt}} = \frac{1}{T_y} \sum_{t=1}^{T_y} \sum_{v \in \mathc
 ## 相关论文
 
 - [\[ICLR 2027\] Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs](bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms.md)
-- [\[CVPR 2026\] Curvature-Aware Zeroth-Order Optimization for Memory-Efficient Test-Time Adaptation](../../CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat.md)
 - [\[CVPR 2026\] MM-SeR: Multimodal Self-Refinement for Lightweight Image Captioning](../../CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning.md)
+- [\[CVPR 2026\] Curvature-Aware Zeroth-Order Optimization for Memory-Efficient Test-Time Adaptation](../../CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat.md)
+- [\[ECCV 2026\] Paying More Attention to Visual Tokens in Self-Evolving Large Multimodal Models](../../ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models.md)
+- [\[ICML 2026\] Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs](../../ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms.md)
 
 </div>
+
 <!-- RELATED:END -->

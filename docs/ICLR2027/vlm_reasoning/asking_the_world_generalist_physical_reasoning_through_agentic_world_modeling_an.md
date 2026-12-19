@@ -189,6 +189,8 @@ $$\bm{\mu}_{k+1} = \alpha \bm{\mu}_k + (1-\alpha)\widehat{\bm{\mu}}_k, \qquad \b
 - [\[ICLR 2026\] Reasoning in Space via Grounding in the World](../../ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world.md)
 - [\[CVPR 2026\] Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World](../../CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea.md)
 - [\[ICLR 2027\] Reason Through the Latent! Making Latent Visual Reasoning Necessary](reason_through_the_latent_making_latent_visual_reasoning_necessary.md)
+- [\[ICLR 2026\] SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning](../../ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

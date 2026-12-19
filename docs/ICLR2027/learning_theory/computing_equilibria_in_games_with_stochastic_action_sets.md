@@ -133,7 +133,11 @@ $$\operatorname{SPR}(\hat{\mu}_1(\tilde{w}_1), \hat{\mu}_2(\tilde{w}_2))^2 \le O
 ## 相关论文
 
 - [\[ICLR 2026\] Online Decision Making with Generative Action Sets](../../ICLR2026/learning_theory/online_decision_making_with_generative_action_sets.md)
+- [\[ICLR 2026\] Differentially Private Equilibrium Finding in Polymatrix Games](../../ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games.md)
 - [\[ICLR 2026\] Computing Equilibrium beyond Unilateral Deviation](../../ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation.md)
+- [\[ICLR 2026\] Expressive Power of Implicit Models: Rich Equilibria and Test-Time Scaling](../../ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling.md)
+- [\[ICLR 2026\] Testing Most Influential Sets](../../ICLR2026/learning_theory/testing_most_influential_sets.md)
 
 </div>
+
 <!-- RELATED:END -->

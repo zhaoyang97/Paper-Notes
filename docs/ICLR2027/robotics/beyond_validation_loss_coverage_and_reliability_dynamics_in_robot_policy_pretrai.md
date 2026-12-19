@@ -157,4 +157,5 @@ $$\mathcal{L}_{\mathrm{aug}} = \frac{1}{2}\,\mathbb{E}_{(o,a)\sim\mathcal{D}}\le
 - [\[ICLR 2027\] FastOPD: On-Policy Distillation for Lightweight VLA Deployment](fastopd_on-policy_distillation_for_lightweight_vla_deployment.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -167,6 +167,8 @@ $$r = v \cdot m_{\text{tool}} \cdot \ell - 0.2\, n_{\text{fmt}} - 0.2\, f_{\text
 - [\[ICLR 2027\] CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments](caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments.md)
 - [\[ICLR 2027\] Schema: Discovering Unknown Environments via Agentic Program Induction](schema_discovering_unknown_environments_via_agentic_program_induction.md)
 - [\[AAAI 2027\] Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms](../../AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms.md)
+- [\[ICLR 2026\] ViMo: A Generative Visual GUI World Model for App Agents](../../ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

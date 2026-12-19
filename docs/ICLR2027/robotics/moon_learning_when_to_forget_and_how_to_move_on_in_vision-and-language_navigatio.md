@@ -154,6 +154,8 @@ $$R_i = \mathbf{1}[\mathrm{succ}_i] \left(\lambda + (1-\lambda)\frac{d_0}{\max(d
 - [\[ICLR 2026\] Ground Slow, Move Fast: A Dual-System Foundation Model for Generalizable Vision-Language Navigation](../../ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la.md)
 - [\[ICLR 2027\] When Do Discrete Actions Make Good Continuous Controllers?](when_do_discrete_actions_make_good_continuous_controllers.md)
 - [\[ICLR 2027\] VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method](voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method.md)
+- [\[NeurIPS 2026\] How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning](../../NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin.md)
 
 </div>
+
 <!-- RELATED:END -->

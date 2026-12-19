@@ -165,6 +165,8 @@ $$
 - [\[CVPR 2026\] Let Your Image Move with Your Motion! – Implicit Multi-Object Multi-Motion Transfer](../../CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans.md)
 - [\[CVPR 2026\] One-to-All Animation: Alignment-Free Character Animation and Image Pose Transfer](../../CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer.md)
 - [\[ICLR 2026\] MotionWeaver: Holistic 4D-Anchored Framework for Multi-Humanoid Image Animation](../../ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation.md)
+- [\[ECCV 2026\] EMOSH: Expressive Motion and Shape Disentanglement for Human Animation](../../ECCV2026/video_generation/emosh_expressive_motion_and_shape_disentanglement_for_human_animation.md)
 
 </div>
+
 <!-- RELATED:END -->

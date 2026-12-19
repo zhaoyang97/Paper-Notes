@@ -149,4 +149,5 @@ $$\boldsymbol{Q}^\top \boldsymbol{V} \boldsymbol{K} = \sum_{j=1}^{D} \min\left[t
 - [\[ICLR 2026\] Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures](../../ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi.md)
 
 </div>
+
 <!-- RELATED:END -->

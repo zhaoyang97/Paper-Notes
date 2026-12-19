@@ -140,9 +140,11 @@ $$\log \widehat{T} = \alpha + \beta \log T + \varepsilon$$
 ## 相关论文
 
 - [\[AAAI 2027\] Improve Multi-Instruction Image Editing with Multimodal Structured Reasoning Runtime Control](../../AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run.md)
+- [\[ICLR 2027\] The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators](the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators.md)
 - [\[ICLR 2027\] EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?](evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness.md)
 - [\[ICLR 2027\] ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?](servelearnbench_how_well_can_agents_self-improve_from_serving_experience.md)
 - [\[ICLR 2027\] Can It Actually Work? Synthesizing Functional CAD Mechanisms](can_it_actually_work_synthesizing_functional_cad_mechanisms.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -124,11 +124,12 @@ $$|\mathbf{B}| \ge \frac{1}{H!} c_{G,d}(\rho)^{2H}$$
 
 ## 相关论文
 
-- [\[AAAI 2027\] Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention](../../AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention.md)
 - [\[ICLR 2027\] Universal interpolation for deep residual self-attention networks](universal_interpolation_for_deep_residual_self-attention_networks.md)
+- [\[AAAI 2027\] Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention](../../AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention.md)
 - [\[ICLR 2027\] Weighting Schedules Govern What and When Score-Based Generative Models Learn from Multimodal Data](weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro.md)
 - [\[ICLR 2027\] When do data mixtures improve scaling laws? Insights from high-dimensional regression.](when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres.md)
 - [\[ICLR 2026\] The Effect of Attention Head Count on Transformer Approximation](../../ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation.md)
 
 </div>
+
 <!-- RELATED:END -->

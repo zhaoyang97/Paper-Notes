@@ -144,3 +144,19 @@ $$\mathcal{L} = \frac{1}{\sum_{r}|\Omega_{r}|}\sum_{r}\sum_{u\in\Omega_{r}}\math
 - 实验充分度: ⭐⭐⭐⭐⭐ 覆盖 8 个合成/真实、成对/视频基准，包含 sim-to-real、多主干消融、O-SCD 专题对比、光照鲁棒性、鬼影点云量化及真实机器人在线部署验证。
 - 写作质量: ⭐⭐⭐⭐⭐ 动机清晰、结构紧凑，从注意力探针直觉到模型设计、数据集构建与系统落地环环相扣，局限性分析诚实深入。
 - 价值: ⭐⭐⭐⭐⭐ 提供了面向机器人长期自主运行的亚秒级 4D 变化感知范式与大规模 Argos-CD 基准，对具身智能与空间理解社区具有很高实用价值。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[AAAI 2027\] CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](../../AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
+- [\[AAAI 2027\] ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction](../../AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md)
+- [\[AAAI 2027\] In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments](../../AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human.md)
+- [\[ICLR 2027\] S4VY: Segment Anything in Feed-Forward 4D Visual Geometry](s4vy_segment_anything_in_feed-forward_4d_visual_geometry.md)
+- [\[ICLR 2027\] Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting](sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting.md)
+
+</div>
+
+<!-- RELATED:END -->

@@ -149,4 +149,5 @@ $$\mathcal{L}_{\mathrm{VLM}} = -\sum_{j=1}^{N} \log p_\theta(z_j \mid I^0, c, z_
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

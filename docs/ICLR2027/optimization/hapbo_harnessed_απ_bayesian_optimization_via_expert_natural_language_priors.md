@@ -143,6 +143,8 @@ $$x_t \in \arg\max_{x\in\mathcal{X}} A_t(x)\,M(x), \qquad M(x) = (1-\alpha) + \a
 - [\[ICLR 2026\] Incorporating Expert Priors into Bayesian Optimization via Dynamic Mean Decay](../../ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay.md)
 - [\[ICLR 2027\] Online Automated Algorithm Design with Large Language Models](online_automated_algorithm_design_with_large_language_models.md)
 - [\[ICLR 2027\] Interacting Particle Guidance for Sampling Reward-tilted Generative Priors](interacting_particle_guidance_for_sampling_reward-tilted_generative_priors.md)
+- [\[ICLR 2027\] BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks](bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll.md)
 
 </div>
+
 <!-- RELATED:END -->

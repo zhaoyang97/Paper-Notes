@@ -161,6 +161,8 @@ $$
 - [\[ICLR 2027\] SALD: Self-Referenced Advantage Learning for Diffusion Models](sald_self-referenced_advantage_learning_for_diffusion_models.md)
 - [\[ICLR 2027\] From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models](from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode.md)
 - [\[ICLR 2027\] Scaling Transformer Energy-Based Models for High Quality Image Synthesis](scaling_transformer_energy-based_models_for_high_quality_image_synthesis.md)
+- [\[ICLR 2027\] A Latent Distribution Perspective on Evaluating and Improving Latent Generative Models](a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_.md)
 
 </div>
+
 <!-- RELATED:END -->

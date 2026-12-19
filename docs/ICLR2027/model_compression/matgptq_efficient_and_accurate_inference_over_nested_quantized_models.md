@@ -152,6 +152,8 @@ MatGPTQ 为完全无梯度的训练后量化算法，不涉及反向传播训练
 - [\[AAAI 2026\] First-Order Error Matters: Accurate Compensation for Quantized Large Language Models](../../AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod.md)
 - [\[ICLR 2027\] SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability](sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability.md)
 - [\[ICLR 2026\] SSDi8: Accurate and Efficient 8-bit Quantization for State Space Duality](../../ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality.md)
+- [\[ACL 2025\] Spectra 1.1: Scaling Laws and Efficient Inference for Ternary Language Models](../../ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

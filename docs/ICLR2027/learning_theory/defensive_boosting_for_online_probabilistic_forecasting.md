@@ -155,6 +155,9 @@ $$\operatorname{edge}_{\mathcal{H}}(w) \le \frac{A_H\sqrt{TB_T} + B_H/2}{T\rho_w
 - [\[ICLR 2027\] Universal Online Convex Optimization With Delayed Feedback](universal_online_convex_optimization_with_delayed_feedback.md)
 - [\[ICLR 2026\] Boosting for Predictive Sufficiency](../../ICLR2026/learning_theory/boosting_for_predictive_sufficiency.md)
 - [\[NeurIPS 2025\] Revisiting Agnostic Boosting](../../NeurIPS2025/learning_theory/revisiting_agnostic_boosting.md)
+- [\[ICLR 2026\] Robustness of Probabilistic Models to Low-Quality Data: A Multi-Perspective Analysis](../../ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy.md)
+- [\[ICLR 2026\] Online Decision-Focused Learning](../../ICLR2026/learning_theory/online_decision-focused_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

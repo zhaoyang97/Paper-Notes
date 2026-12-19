@@ -143,9 +143,10 @@ $$\mathcal{L}_{\text{co-state}}(\theta, W) = \mathbb{E}_{t}\left[\,\big\|W h_t -
 
 - [\[ICLR 2026\] Distributional value gradients for stochastic environments](../../ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments.md)
 - [\[ICLR 2027\] FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies](foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol.md)
-- [\[ICLR 2026\] Recurrent Action Transformer with Memory](../../ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory.md)
 - [\[AAAI 2026\] DiffOP: Reinforcement Learning of Optimization-Based Control Policies via Implicit Policy Gradients](../../AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici.md)
+- [\[ICLR 2026\] Recurrent Action Transformer with Memory](../../ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory.md)
 - [\[NeurIPS 2026\] Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor’s Internal States](../../NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -164,4 +164,5 @@ $$
 - [\[ICLR 2027\] LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs](lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips.md)
 
 </div>
+
 <!-- RELATED:END -->

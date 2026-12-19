@@ -163,8 +163,11 @@ $$\mathcal{L}_{\mathrm{PSD}} = -\sum_{d \in \mathcal{D}_{\mathrm{PSD}}} \sum_{\e
 ## 相关论文
 
 - [\[ICLR 2027\] Can It Actually Work? Synthesizing Functional CAD Mechanisms](can_it_actually_work_synthesizing_functional_cad_mechanisms.md)
-- [\[ICLR 2027\] Personal AI Agent for Camera Roll VQA](personal_ai_agent_for_camera_roll_vqa.md)
 - [\[ICLR 2027\] Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?](beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo.md)
+- [\[ICLR 2027\] Personal AI Agent for Camera Roll VQA](personal_ai_agent_for_camera_roll_vqa.md)
+- [\[ACL 2026\] How Adversarial Environments Mislead Agentic AI](../../ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai.md)
+- [\[ICML 2025\] xChemAgents: Agentic AI for Explainable Quantum Chemistry](../../ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -149,6 +149,9 @@ $$U_{\mathrm{unaligned}}(p) = \underbrace{3\,\sigma_{\mathrm{true}}^2(p)}_{\text
 - [\[ICLR 2027\] LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md)
 - [\[AAAI 2027\] Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](../../AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data.md)
 - [\[ICLR 2027\] RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting.md)
+- [\[AAAI 2027\] Physically Based Neural Inverse Rendering for Reflectance-Aware Non-Line-of-Sight Reconstruction](../../AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh.md)
+- [\[ICLR 2027\] Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -138,6 +138,8 @@ Theorem 2 证明未中心化的权重和 $\sum_{i=1}^N \omega(r_i) S(x, z_i)$ �
 - [\[ICLR 2026\] All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](../../ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning.md)
 - [\[ICLR 2026\] Policy Likelihood-based Query Sampling and Critic-Exploited Reset for Efficient Preference-based Reinforcement Learning](../../ICLR2026/reinforcement_learning/policy_likelihood-based_query_sampling_and_critic-exploited_reset_for_efficient_.md)
 - [\[ICLR 2027\] Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning](using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning.md)
+- [\[ICLR 2027\] Tropical Reinforcement Learning](tropical_reinforcement_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

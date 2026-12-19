@@ -139,6 +139,10 @@ $$\min_{\lambda \in \Delta_k} \; \frac{1}{|D_{\lambda}^{\text{priv}}|} \sum_{(x,
 
 - [\[ICLR 2027\] Differentially Private Synthetic Data from Sliced Chebyshev Moments](differentially_private_synthetic_data_from_sliced_chebyshev_moments.md)
 - [\[ICLR 2027\] Tight End-to-End Accounting for Differentially Private Synthetic Data](tight_end-to-end_accounting_for_differentially_private_synthetic_data.md)
+- [\[NeurIPS 2026\] SynBench: A Benchmark for Differentially Private Text Generation](../../NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation.md)
+- [\[NeurIPS 2025\] On the Sample Complexity of Differentially Private Policy Optimization](../../NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization.md)
+- [\[ICLR 2026\] Secret-Protected Evolution for Differentially Private Synthetic Text Generation](../../ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

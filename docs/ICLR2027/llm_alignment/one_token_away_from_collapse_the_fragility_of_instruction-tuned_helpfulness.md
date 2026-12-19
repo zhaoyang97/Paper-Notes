@@ -145,6 +145,8 @@ $$\text{PPL}(r \mid q) = \exp\!\left(-\frac{1}{N}\sum_{i=1}^{N}\log P_{\theta_{\
 - [\[NeurIPS 2025\] T-SHIRT: Token-Selective Hierarchical Data Selection for Instruction Tuning](../../NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning.md)
 - [\[ACL 2025\] Jailbreaking? One Step Is Enough!](../../ACL2025/llm_alignment/jailbreaking_one_step_is_enough.md)
 - [\[ICLR 2026\] Don't Throw Away Your Pretrained Model](../../ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model.md)
+- [\[ICML 2026\] SFT Overtraining Predicts Rank Inversion via Entropy Collapse Under RLVR](../../ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr.md)
 
 </div>
+
 <!-- RELATED:END -->

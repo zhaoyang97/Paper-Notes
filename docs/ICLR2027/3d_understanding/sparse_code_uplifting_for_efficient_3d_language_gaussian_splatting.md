@@ -149,3 +149,19 @@ $$\hat{\mathbf{w}}_i = \frac{\text{Top}_K(\mathbf{w}_i)}{\|\text{Top}_K(\mathbf{
 - 实验充分度: ⭐⭐⭐⭐☆ 覆盖三大基准，统一同步时钟重测时间、显存与 FPS，消融和熵分析扎实，但 3D-OVS 上略逊于部分基线且缺少代码开源链接。
 - 写作质量: ⭐⭐⭐⭐⭐ 动机梳理清晰，问题、方法与实验数据环环相扣，公式简洁且附录补充分析详尽。
 - 价值: ⭐⭐⭐⭐⭐ 将 3DLGS 单场景重建从数小时降到 1 分钟以内且不牺牲存储、渲染速度和精度，工程落地价值极高。
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## 相关论文
+
+- [\[AAAI 2027\] GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding](../../AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding.md)
+- [\[AAAI 2027\] ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction](../../AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md)
+- [\[AAAI 2027\] CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](../../AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
+- [\[NeurIPS 2026\] Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](../../NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_.md)
+- [\[ICLR 2027\] Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection](argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md)
+
+</div>
+
+<!-- RELATED:END -->

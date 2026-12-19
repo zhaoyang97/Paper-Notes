@@ -147,6 +147,8 @@ $$\mathcal{L}_{\mathrm{ans}} = -\frac{1}{|\mathcal{B}|}\sum_{i \in \mathcal{B}}\
 - [\[NeurIPS 2026\] What’s Holding Back Latent Visual Reasoning?](../../NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning.md)
 - [\[CVPR 2026\] Latent Implicit Visual Reasoning](../../CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning.md)
 - [\[CVPR 2026\] Monet: Reasoning in Latent Visual Space Beyond Image and Language](../../CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language.md)
+- [\[NeurIPS 2026\] Visual Latents Know More Than They Say: Unsilencing Latent Reasoning in MLLMs](../../NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms.md)
 
 </div>
+
 <!-- RELATED:END -->

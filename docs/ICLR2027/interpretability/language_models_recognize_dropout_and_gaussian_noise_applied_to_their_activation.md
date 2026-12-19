@@ -140,6 +140,8 @@ Dropout 率 $p$ 与高斯噪声标准差 $\sigma$ 的数值尺度在不同架构
 - [\[NeurIPS 2026\] Training Language Models to Explain Their Own Computations](../../NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations.md)
 - [\[ICLR 2026\] Noise Stability of Transformer Models](../../ICLR2026/interpretability/noise_stability_of_transformer_models.md)
 - [\[ICLR 2027\] A Theory of Platonic Representations in Language Models](a_theory_of_platonic_representations_in_language_models.md)
+- [\[ICLR 2027\] From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models](from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan.md)
 
 </div>
+
 <!-- RELATED:END -->

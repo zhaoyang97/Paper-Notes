@@ -160,9 +160,10 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{video}} + \mathcal{L}_{\mathrm{param}} + \m
 
 - [\[ICLR 2027\] FlowWAM: Optical Flow as a Unified Action Representation for World Action Models](flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md)
 - [\[ICLR 2027\] World Action Modeling with Progressive Visual Planning](world_action_modeling_with_progressive_visual_planning.md)
-- [\[ICLR 2027\] Video Prediction Policy 2: Predict Better, Act Better](video_prediction_policy_2_predict_better_act_better.md)
 - [\[CVPR 2026\] Motus: A Unified Latent Action World Model](../../CVPR2026/robotics/motus_a_unified_latent_action_world_model.md)
+- [\[ICLR 2027\] Video Prediction Policy 2: Predict Better, Act Better](video_prediction_policy_2_predict_better_act_better.md)
 - [\[ICLR 2027\] CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces](cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i.md)
 
 </div>
+
 <!-- RELATED:END -->

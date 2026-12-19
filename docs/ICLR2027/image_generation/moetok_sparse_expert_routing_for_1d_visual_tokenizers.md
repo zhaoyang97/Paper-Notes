@@ -160,6 +160,8 @@ $$\mathcal{L}=\lambda_{\mathrm{rec}}\mathcal{L}_{\mathrm{rec}}+\lambda_{\mathrm{
 - [\[CVPR 2026\] VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations](../../CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso.md)
 - [\[ICLR 2026\] Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models](../../ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models.md)
 - [\[ICLR 2027\] AffineTok: Semantic Affine Consistency for Diffusion-Friendly Visual Tokenizer](affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer.md)
+- [\[CVPR 2025\] MExD: An Expert-Infused Diffusion Model for Whole-Slide Image Classification](../../CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification.md)
 
 </div>
+
 <!-- RELATED:END -->

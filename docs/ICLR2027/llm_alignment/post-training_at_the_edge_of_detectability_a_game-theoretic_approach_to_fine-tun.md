@@ -139,6 +139,8 @@ Algorithm 1 采用随机二分法求解该求根问题：初始令 $\beta_{\math
 - [\[ICLR 2027\] Dynamic Minimax Regret Optimization for Robust LLM Post-Training](dynamic_minimax_regret_optimization_for_robust_llm_post-training.md)
 - [\[ICLR 2026\] Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability](../../ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab.md)
 - [\[NeurIPS 2026\] Consolidating Rewarded Perturbations for LLM Post-Training](../../NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training.md)
+- [\[ICLR 2026\] Anchored Supervised Fine-Tuning](../../ICLR2026/llm_alignment/anchored_supervised_fine-tuning.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -142,6 +142,9 @@ $$R_{\mathrm{fwd}}(\ell) = \frac{\mathrm{DiD}[-L_{\mathrm{out}}](\theta_{\mathrm
 - [\[ACL 2025\] Mechanistic Interpretability of Emotion Inference in Large Language Models](../../ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models.md)
 - [\[ICLR 2026\] On the Predictive Power of Representation Dispersion in Language Models](../../ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models.md)
 - [\[ICLR 2027\] A Theory of Platonic Representations in Language Models](a_theory_of_platonic_representations_in_language_models.md)
+- [\[ACL 2026\] Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization](../../ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta.md)
+- [\[ACL 2026\] Fine-Grained Analysis of Shared Syntactic Mechanisms in Language Models](../../ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

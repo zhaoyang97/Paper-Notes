@@ -151,11 +151,12 @@ LoTiC 直接复用对应下游任务的原生损失（分类交叉熵或语言�
 
 ## 相关论文
 
-- [\[CVPR 2026\] S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain](../../CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain.md)
 - [\[ICLR 2027\] LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking](looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking.md)
+- [\[CVPR 2026\] S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain](../../CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain.md)
 - [\[NeurIPS 2026\] HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization](../../NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio.md)
 - [\[ICLR 2027\] Not How Many, But Which: Parameter Placement in Low-Rank Adaptation](not_how_many_but_which_parameter_placement_in_low-rank_adaptation.md)
 - [\[ICML 2025\] Parameter-Efficient Fine-Tuning of State Space Models](../../ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models.md)
 
 </div>
+
 <!-- RELATED:END -->

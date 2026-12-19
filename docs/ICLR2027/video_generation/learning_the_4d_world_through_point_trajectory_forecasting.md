@@ -161,10 +161,12 @@ VPM 采用固定总步数 12,000 步的三阶段渐进训练策略（全过程�
 
 ## 相关论文
 
-- [\[CVPR 2026\] FlexTraj: Image-to-Video Generation with Flexible Point Trajectory Control](../../CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control.md)
 - [\[ICLR 2026\] Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control](../../ICLR2026/video_generation/learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory.md)
+- [\[CVPR 2026\] FlexTraj: Image-to-Video Generation with Flexible Point Trajectory Control](../../CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control.md)
 - [\[NeurIPS 2026\] OpenCoF: Learning to Reason Through Video Generation](../../NeurIPS2026/video_generation/opencof_learning_to_reason_through_video_generation.md)
 - [\[AAAI 2027\] VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning](../../AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning.md)
+- [\[ICLR 2027\] Can Video World Models Track Unobserved World States?](can_video_world_models_track_unobserved_world_states.md)
 
 </div>
+
 <!-- RELATED:END -->

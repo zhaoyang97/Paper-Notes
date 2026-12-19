@@ -145,4 +145,5 @@ Qwen-Image-MTEdit 基于 Qwen-Image-Edit-Causal 在 MTEdit 上进行监督微调
 - [\[ICLR 2027\] VibeEdit: Image Editing with Canvas Instructions](vibeedit_image_editing_with_canvas_instructions.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -152,6 +152,9 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{geometry}} + \lambda_o \mathcal{L}_{\mathrm
 - [\[NeurIPS 2026\] RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer](../../NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr.md)
 - [\[ICLR 2027\] T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images](t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f.md)
 - [\[NeurIPS 2026\] TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention](../../NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio.md)
+- [\[ICLR 2027\] VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering](vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering.md)
+- [\[ICLR 2027\] USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -183,8 +183,9 @@ $$\mathcal{L}_{\mathrm{RL}} = \alpha \mathcal{L}_{\mathrm{latent}}^{\mathrm{clip
 - [\[ICLR 2026\] RL of Thoughts: Navigating LLM Reasoning with Inference-Time Reinforcement Learning](../../ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni.md)
 - [\[ICLR 2027\] Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks](binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks.md)
 - [\[ICLR 2027\] Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space](next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten.md)
-- [\[NeurIPS 2025\] SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](../../NeurIPS2025/llm_reasoning/swe-rl_advancing_llm_reasoning_via_reinforcement_learning_on_open_software_evolu.md)
 - [\[ICLR 2026\] LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning](../../ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning.md)
+- [\[NeurIPS 2025\] SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](../../NeurIPS2025/llm_reasoning/swe-rl_advancing_llm_reasoning_via_reinforcement_learning_on_open_software_evolu.md)
 
 </div>
+
 <!-- RELATED:END -->

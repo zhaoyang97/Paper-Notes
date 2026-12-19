@@ -131,8 +131,11 @@ $$u_{k+1} = u_k - \eta \rho \frac{r_k}{\left(\|r_k\|_{L^2(\rho)}^2 + c\right)^p}
 ## 相关论文
 
 - [\[ICLR 2027\] The Road Taken: The Role of Optimizers at the Edge of Stability](the_road_taken_the_role_of_optimizers_at_the_edge_of_stability.md)
-- [\[ICLR 2027\] AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games](altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games.md)
 - [\[NeurIPS 2025\] Unveiling the Power of Multiple Gossip Steps: A Stability-Based Generalization Analysis in Decentralized Training](../../NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an.md)
+- [\[NeurIPS 2026\] Edge of Stochastic Stability: Revisiting the Edge of Stability for SGD](../../NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd.md)
+- [\[ICLR 2027\] AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games](altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games.md)
+- [\[ICLR 2027\] ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training](expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training.md)
 
 </div>
+
 <!-- RELATED:END -->

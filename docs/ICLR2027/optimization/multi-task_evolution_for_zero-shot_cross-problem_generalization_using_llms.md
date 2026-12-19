@@ -155,10 +155,12 @@ $$J_{\mathrm{comp}}(\mathcal{H}) = \frac{1}{|\mathcal{C}_{\geq 2}|}\sum_{C \in \
 
 ## 相关论文
 
-- [\[ICLR 2026\] AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms](../../ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo.md)
 - [\[CVPR 2025\] Conformal Prediction for Zero-Shot Models](../../CVPR2025/optimization/conformal_prediction_for_zero-shot_models.md)
+- [\[ICLR 2026\] AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms](../../ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo.md)
 - [\[ICLR 2027\] Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design](search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri.md)
+- [\[NeurIPS 2025\] Verbalized Algorithms: Zero-shot Classical Algorithmic Reasoning for Correctness and Runtime Guarantees](../../NeurIPS2025/optimization/verbalized_algorithms.md)
 - [\[ICLR 2026\] Scaling Multi-Task Bayesian Optimization with Large Language Models](../../ICLR2026/optimization/scaling_multi-task_bayesian_optimization_with_large_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

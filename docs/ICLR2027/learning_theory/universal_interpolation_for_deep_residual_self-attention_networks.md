@@ -136,9 +136,10 @@ $$\dim \mathcal{S}_X^{\mathrm{c}} = N(n-1)d + d\,\operatorname{rank} X_1$$
 
 - [\[ICLR 2027\] Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention](inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at.md)
 - [\[ICLR 2027\] "Deep lifts": Neural networks can generalize even with the dumbest optimizer](deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer.md)
-- [\[ICLR 2027\] Universal Online Convex Optimization With Delayed Feedback](universal_online_convex_optimization_with_delayed_feedback.md)
 - [\[ICLR 2026\] Poly-attention: a general scheme for higher-order self-attention](../../ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention.md)
+- [\[ICLR 2027\] Universal Online Convex Optimization With Delayed Feedback](universal_online_convex_optimization_with_delayed_feedback.md)
 - [\[ICLR 2026\] On Universality of Deep Equivariant Networks](../../ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks.md)
 
 </div>
+
 <!-- RELATED:END -->

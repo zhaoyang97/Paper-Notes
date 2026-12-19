@@ -174,4 +174,5 @@ $$\gamma := \frac{N_{\text{decode}} \cdot R}{N_{\text{accept},1}\cdot d_1 + N_{\
 - [\[AAAI 2027\] RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](../../AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_.md)
 
 </div>
+
 <!-- RELATED:END -->

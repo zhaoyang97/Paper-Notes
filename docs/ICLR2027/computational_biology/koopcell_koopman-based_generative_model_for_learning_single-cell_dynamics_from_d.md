@@ -152,11 +152,12 @@ $$\mathcal{L}_{\mathrm{KC}} = \mathcal{L}_{\mathrm{VAE}} + \mathcal{L}_{\mathrm{
 
 ## 相关论文
 
-- [\[ICLR 2026\] Learning Explicit Single-Cell Dynamics Using ODE Representations](../../ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations.md)
 - [\[ICLR 2027\] SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems](supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems.md)
+- [\[ICLR 2026\] Learning Explicit Single-Cell Dynamics Using ODE Representations](../../ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations.md)
 - [\[ICLR 2027\] Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference](finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_.md)
 - [\[NeurIPS 2025\] Generative Distribution Embeddings: Lifting Autoencoders to the Space of Distributions for Multiscale Representation Learning](../../NeurIPS2025/computational_biology/generative_distribution_embeddings_lifting_autoencoders_to_the_space_of_distribu.md)
 - [\[ICLR 2026\] BioMD: All-atom Generative Model for Biomolecular Dynamics Simulation](../../ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation.md)
 
 </div>
+
 <!-- RELATED:END -->

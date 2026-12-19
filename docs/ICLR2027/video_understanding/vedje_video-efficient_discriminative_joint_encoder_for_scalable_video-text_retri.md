@@ -152,4 +152,5 @@ $$\mathcal{L} = \mathcal{L}_{\mathrm{vtm}} + \mathcal{L}_{\mathrm{vtc}} + \mathc
 - [\[ECCV 2024\] Rethinking Video-Text Understanding: Retrieval from Counterfactually Augmented Data](../../ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da.md)
 
 </div>
+
 <!-- RELATED:END -->

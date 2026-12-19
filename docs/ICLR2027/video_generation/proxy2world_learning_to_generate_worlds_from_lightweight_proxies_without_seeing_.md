@@ -140,8 +140,12 @@ $$\mathcal{L} = \mathbb{E}\left[\sum_{m \in \{q, h\}} w_m \left\|\mathbf{v}_\the
 
 ## 相关论文
 
+- [\[NeurIPS 2025\] Seeing the Wind from a Falling Leaf](../../NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf.md)
 - [\[ICLR 2027\] Learning the 4D World through Point Trajectory Forecasting](learning_the_4d_world_through_point_trajectory_forecasting.md)
+- [\[CVPR 2025\] Dynamic Camera Poses and Where to Find Them](../../CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them.md)
+- [\[CVPR 2026\] Stand-In: A Lightweight and Plug-and-Play Identity Control for Video Generation](../../CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation.md)
 - [\[ICLR 2027\] VR-JEPA: Learning Contrastive-State Latent Guidance for Generation-based Video Reasoning](vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re.md)
 
 </div>
+
 <!-- RELATED:END -->

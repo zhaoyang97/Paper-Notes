@@ -140,6 +140,8 @@ $$m(z_i \mid S) = -\frac{1}{N}\nabla_\theta f(\hat{\theta})^\top u_i + \frac{1}{
 - [\[ICLR 2027\] dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_.md)
 - [\[ICLR 2027\] WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing](wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing.md)
 - [\[ICLR 2027\] Matryoshka attribution: Learning to attribute language model outputs to representations and weights](matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent.md)
+- [\[ICLR 2026\] Dissecting Representation Misalignment in Contrastive Learning via Influence Function](../../ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun.md)
 
 </div>
+
 <!-- RELATED:END -->

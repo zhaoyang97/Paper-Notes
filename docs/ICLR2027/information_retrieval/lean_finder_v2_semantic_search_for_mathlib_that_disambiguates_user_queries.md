@@ -183,4 +183,5 @@ $$s_i(p) = \frac{\lambda_{\mathrm{abs}}}{\log_2(\mathrm{rank}_i(p)+1)} + \lambda
 - [\[ACL 2025\] Uncovering Visual-Semantic Psycholinguistic Properties from the Distributional Structure of Text Embedding Space](../../ACL2025/information_retrieval/psycholinguistic_visual_semantic.md)
 
 </div>
+
 <!-- RELATED:END -->

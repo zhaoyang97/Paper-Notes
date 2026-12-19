@@ -149,7 +149,9 @@ Claude Opus 4.8 Run 1 生成的候选模型依次通过交付、原生执行与�
 - [\[ICLR 2027\] CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline](clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable.md)
 - [\[ICLR 2027\] The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark](the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve.md)
 - [\[ICLR 2027\] AgentBaton: Efficient Model Collaboration in Agentic Tasks](agentbaton_efficient_model_collaboration_in_agentic_tasks.md)
-- [\[ICLR 2027\] OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks.md)
+- [\[ICML 2026\] Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation](../../ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_.md)
+- [\[ICLR 2026\] CoMind: Towards Community-Driven Agents for Machine Learning Engineering](../../ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering.md)
 
 </div>
+
 <!-- RELATED:END -->

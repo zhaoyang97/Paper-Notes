@@ -145,8 +145,11 @@ $$\left(\frac{d\Delta\bm{x}_i}{dz}\right)^{\!\top}\bar{\bm{x}}_i^+ = -\left(\fra
 ## 相关论文
 
 - [\[ICLR 2026\] $\partial^\infty$-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids](../../ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different.md)
-- [\[ICLR 2026\] GenSR: Symbolic Regression based on Equation Generative Space](../../ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space.md)
+- [\[NeurIPS 2025\] Simulation-Based Inference for Neutrino Interaction Model Parameter Tuning](../../NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning.md)
 - [\[ICLR 2026\] OrthoSolver: A Neural Proper Orthogonal Decomposition Solver For PDEs](../../ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes.md)
+- [\[ICLR 2026\] GenSR: Symbolic Regression based on Equation Generative Space](../../ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space.md)
+- [\[NeurIPS 2025\] Enforcing Governing Equation Constraints in Neural PDE Solvers via Training-free Projections](../../NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free.md)
 
 </div>
+
 <!-- RELATED:END -->

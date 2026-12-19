@@ -151,6 +151,9 @@ $$\mathrm{score}(q, m) = s_m + \frac{\mathrm{Rel}(q, m)}{\max_{m' \in D} \mathrm
 - [\[ICLR 2027\] JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution.md)
 - [\[NeurIPS 2026\] Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions](../../NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions.md)
 - [\[ICLR 2027\] Prompted Identity Degrades Cooperation in Multi-Agent LLM Systems](prompted_identity_degrades_cooperation_in_multi-agent_llm_systems.md)
+- [\[ACL 2025\] METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling](../../ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling.md)
+- [\[CVPR 2026\] EpiAgent: An Agent-Centric System for Ancient Inscription Restoration](../../CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration.md)
 
 </div>
+
 <!-- RELATED:END -->

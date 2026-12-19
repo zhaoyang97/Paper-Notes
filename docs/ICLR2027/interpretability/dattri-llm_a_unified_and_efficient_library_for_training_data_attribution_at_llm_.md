@@ -152,6 +152,8 @@ $$\gamma := \operatorname{vec}(\mathrm{D}W) = \sum_{t=1}^{T} a_t \otimes g_t$$
 - [\[ICLR 2027\] LLM Priors and the Direction of Ignorance](llm_priors_and_the_direction_of_ignorance.md)
 - [\[ICLR 2027\] Causal and Interpretable Structures in LLM Compositional Tasks](causal_and_interpretable_structures_in_llm_compositional_tasks.md)
 - [\[ICLR 2027\] Interaction-Aware Influence Functions for Group Attribution](interaction-aware_influence_functions_for_group_attribution.md)
+- [\[ICLR 2026\] Influence Dynamics and Stagewise Data Attribution](../../ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution.md)
 
 </div>
+
 <!-- RELATED:END -->

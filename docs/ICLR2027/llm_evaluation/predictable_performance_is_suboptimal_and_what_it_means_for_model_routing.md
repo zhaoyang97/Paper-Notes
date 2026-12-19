@@ -152,6 +152,8 @@ $$\mathbb{E}[u \epsilon_1(X)] \leq \sqrt{\min\{\rho, 1-\rho\}\left[\delta_{P_1}(
 - [\[NeurIPS 2026\] ProactBench: Beyond What The User Asked For](../../NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for.md)
 - [\[NeurIPS 2026\] Soft Contamination Means Benchmarks Test Shallow Generalization](../../NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization.md)
 - [\[ICLR 2027\] Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods](does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee.md)
+- [\[NeurIPS 2025\] Predicting the Performance of Black-Box LLMs through Follow-Up Queries](../../NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries.md)
 
 </div>
+
 <!-- RELATED:END -->

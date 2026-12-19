@@ -168,6 +168,8 @@ $$\mathcal{L}_{\textsc{RPM}} = -\mathbb{E}_i \log \sigma\!\left(\beta \left[\log
 - [\[ICLR 2027\] Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning](post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun.md)
 - [\[ICLR 2027\] Calibrating LLM Explanations to Human Decisions with Reinforcement Learning](calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning.md)
 - [\[ICLR 2026\] Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability](../../ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab.md)
+- [\[NeurIPS 2026\] Consolidating Rewarded Perturbations for LLM Post-Training](../../NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training.md)
 
 </div>
+
 <!-- RELATED:END -->

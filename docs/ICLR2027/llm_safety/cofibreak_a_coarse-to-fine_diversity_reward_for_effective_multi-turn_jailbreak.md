@@ -156,8 +156,12 @@ $$
 
 ## 相关论文
 
-- [\[ICLR 2026\] Automatic Dialectic Jailbreak: A Framework for Generating Effective Jailbreak Strategies](../../ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str.md)
 - [\[ICLR 2027\] LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse](lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi.md)
+- [\[NeurIPS 2026\] MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support](../../NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support.md)
+- [\[ICLR 2026\] Automatic Dialectic Jailbreak: A Framework for Generating Effective Jailbreak Strategies](../../ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str.md)
+- [\[ICLR 2027\] Shutdown Sabotage Propensities in Multi-Agent Systems](shutdown_sabotage_propensities_in_multi-agent_systems.md)
+- [\[ICLR 2027\] Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs](causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md)
 
 </div>
+
 <!-- RELATED:END -->

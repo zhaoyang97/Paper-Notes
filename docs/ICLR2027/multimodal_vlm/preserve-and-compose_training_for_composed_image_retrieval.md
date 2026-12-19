@@ -182,4 +182,5 @@ $$S_j = \cos(q, g_j) + \lambda \cos(q - q_0, \; g_j - r)$$
 - [\[CVPR 2025\] CoLLM: A Large Language Model for Composed Image Retrieval](../../CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval.md)
 
 </div>
+
 <!-- RELATED:END -->

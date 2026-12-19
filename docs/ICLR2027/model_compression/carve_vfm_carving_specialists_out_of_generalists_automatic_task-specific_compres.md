@@ -155,7 +155,11 @@ Carve VFM 的核心压缩流程完全免骨干反向传播训练。进化搜索�
 ## 相关论文
 
 - [\[ICML 2026\] PRISM: Synergizing Vision Foundation Models via Self-Organized Expert Specialization](../../ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat.md)
+- [\[ICLR 2026\] Adaptive Nonlinear Compression for Large Foundation Models](../../ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models.md)
+- [\[ICML 2026\] End-to-End Compression for Tabular Foundation Models](../../ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models.md)
 - [\[ICLR 2026\] UNITE: Universal Knowledge Integration from Task-Specific Experts](../../ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts.md)
+- [\[CVPR 2026\] SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models](../../CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation.md)
 
 </div>
+
 <!-- RELATED:END -->

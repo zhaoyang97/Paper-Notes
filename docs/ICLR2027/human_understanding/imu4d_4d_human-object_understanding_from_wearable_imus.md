@@ -179,6 +179,11 @@ $$\mathcal{L}_{\mathrm{motion}} = \frac{1}{3}\left(\mathcal{L}_{\mathrm{CE}}^{\m
 ## 相关论文
 
 - [\[ICCV 2025\] HUMOTO: A 4D Dataset of Mocap Human Object Interactions](../../ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions.md)
+- [\[ICCV 2025\] KinMo: Kinematic-Aware Human Motion Understanding and Generation](../../ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation.md)
+- [\[CVPR 2026\] HUMAPS-4D: A Multimodal Dataset for HUman Motion Analysis with Physiological and Semantic informations](../../CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_.md)
+- [\[ICLR 2027\] PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video](pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video.md)
+- [\[CVPR 2026\] Ground Reaction Inertial Poser: Physics-based Human Motion Capture from Sparse IMUs and Insole Pressure Sensors](../../CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im.md)
 
 </div>
+
 <!-- RELATED:END -->

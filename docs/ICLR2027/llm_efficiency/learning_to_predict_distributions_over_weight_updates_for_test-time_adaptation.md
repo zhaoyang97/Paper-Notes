@@ -171,6 +171,8 @@ $$\mathcal{L}_{\text{best-of-}K}(x, y) = \min_{k \in \{1,\dots,K\}} \left[ -\log
 - [\[ICLR 2026\] In-Place Test-Time Training](../../ICLR2026/llm_efficiency/in-place_test-time_training.md)
 - [\[ICLR 2026\] Test-Time Training Done Right](../../ICLR2026/llm_efficiency/test-time_training_done_right.md)
 - [\[ICLR 2026\] Guided Speculative Inference for Efficient Test-Time Alignment of LLMs](../../ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms.md)
+- [\[ICLR 2026\] LoRAGen: Structure-Aware Weight Space Learning for LoRA Generation](../../ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -155,4 +155,5 @@ Theorem 4 证明，在忠实性与非退化条件下，隐变量条件独立 $L_
 - [\[ICLR 2026\] Conditional Independent Component Analysis for Estimating Causal Structure with Latent Variables](../../ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_.md)
 
 </div>
+
 <!-- RELATED:END -->

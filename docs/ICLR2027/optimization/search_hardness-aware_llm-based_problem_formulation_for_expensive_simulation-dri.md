@@ -139,8 +139,11 @@ $$\mathcal{F}^* = \arg\max_{\mathcal{F} \in \widehat{\Phi}_{\mathcal{R}}} \frac{
 ## 相关论文
 
 - [\[ICLR 2027\] BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks](bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll.md)
-- [\[ICLR 2027\] Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs](multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms.md)
 - [\[ICLR 2026\] Improving LLM-based Global Optimization with Search Space Partitioning](../../ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning.md)
+- [\[ICLR 2027\] Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs](multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms.md)
+- [\[AAAI 2026\] Co-Layout: LLM-driven Co-optimization for Interior Layout](../../AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout.md)
+- [\[ICLR 2027\] Mapping the Emergence of Regularization-Driven Dynamics in Grokking](mapping_the_emergence_of_regularization-driven_dynamics_in_grokking.md)
 
 </div>
+
 <!-- RELATED:END -->

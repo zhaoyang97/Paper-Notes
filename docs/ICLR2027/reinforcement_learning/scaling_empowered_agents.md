@@ -145,7 +145,8 @@ $$r_{\mathrm{pot}}(s) = \frac{1}{8} \sum_{k=1}^{8} Q_{\mathrm{eff}}(s, a_k; s, z
 - [\[ICLR 2026\] ComputerRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents](../../ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age.md)
 - [\[ICLR 2027\] GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents](grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents.md)
 - [\[NeurIPS 2025\] Reinforcement Learning Teachers of Test Time Scaling](../../NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling.md)
-- [\[ICLR 2026\] The Art of Scaling Reinforcement Learning Compute for LLMs](../../ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms.md)
+- [\[ICLR 2026\] The State of Reinforcement Finetuning for Transformer-based Agents](../../ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

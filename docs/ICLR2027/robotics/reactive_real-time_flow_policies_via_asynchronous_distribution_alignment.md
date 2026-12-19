@@ -138,6 +138,8 @@ $$k^\star = \arg\max_{k \in \{1, \ldots, K\}} \pi_{\mathrm{VLA}}(U^k \mid o^+)$$
 - [\[ICLR 2027\] Uncertainty Quantification for Flow-Based Generalist Robot Policies](uncertainty_quantification_for_flow-based_generalist_robot_policies.md)
 - [\[ICLR 2027\] OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework](openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-.md)
 - [\[ICLR 2027\] Manifold-Stable Flow Matching](manifold-stable_flow_matching.md)
+- [\[ICLR 2026\] Real-Time Robot Execution with Masked Action Chunking](../../ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking.md)
 
 </div>
+
 <!-- RELATED:END -->

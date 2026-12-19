@@ -159,4 +159,5 @@ $$R_{\text{opt}} = \frac{D^*}{N^*} = 6^{\frac{\beta-\alpha}{\alpha+\beta}}\left(
 - [\[ICLR 2027\] Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width](hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi.md)
 
 </div>
+
 <!-- RELATED:END -->

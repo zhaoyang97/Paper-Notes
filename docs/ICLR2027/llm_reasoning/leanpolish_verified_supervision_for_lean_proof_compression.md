@@ -174,9 +174,11 @@ $$\text{Token Reduction (\%)} = 100 \cdot \frac{\sum_{f \in \mathcal{F}} \left[L
 ## 相关论文
 
 - [\[ICLR 2026\] Process-Verified Reinforcement Learning for Theorem Proving via Lean](../../ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean.md)
-- [\[ICLR 2026\] Premise Selection for a Lean Hammer](../../ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer.md)
+- [\[ICLR 2026\] When Reasoning Meets Compression: Understanding the Effects of LLMs Compression on Large Reasoning Models](../../ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant.md)
 - [\[ICLR 2027\] h1: A Taste of the Bitter Lesson in Automated Theorem Proving](h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving.md)
+- [\[ICLR 2026\] Premise Selection for a Lean Hammer](../../ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer.md)
 - [\[ICLR 2026\] ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization](../../ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -166,6 +166,10 @@ SpatialCritic 基于 Qwen3-VL-8B（另在 Qwen3-VL-30B 上验证同款脚手架�
 
 - [\[ECCV 2024\] Getting it Right: Improving Spatial Consistency in Text-to-Image Models](../../ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models.md)
 - [\[ICLR 2027\] WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing](weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an.md)
+- [\[CVPR 2026\] Self-Corrected Image Generation with Explainable Latent Rewards](../../CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards.md)
+- [\[NeurIPS 2026\] Gen-Searcher: Reinforcing Agentic Search for Image Generation](../../NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation.md)
+- [\[ICLR 2027\] Registers Matter for Pixel-Space Diffusion Transformers](registers_matter_for_pixel-space_diffusion_transformers.md)
 
 </div>
+
 <!-- RELATED:END -->

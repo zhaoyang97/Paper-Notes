@@ -163,4 +163,5 @@ $$\kappa(\mathbf{A}_{d_k'}) \le \sqrt{1 + f^2 d_k'(d_k - d_k')}\,\frac{\sigma_1(
 - [\[ICLR 2026\] SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention](../../ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte.md)
 
 </div>
+
 <!-- RELATED:END -->

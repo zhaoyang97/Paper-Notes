@@ -151,8 +151,10 @@ PRISM 完全在测试时运行，不更新底层 VLM 或文生图模型参数。
 
 - [\[CVPR 2026\] Breaking the Regional Perception Bottleneck of Multimodal Large Language Models via External Reasoning Framework](../../CVPR2026/vlm_reasoning/breaking_the_regional_perception_bottleneck_of_multimodal_large_language_models_.md)
 - [\[EMNLP 2026\] Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning](../../EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul.md)
-- [\[ICLR 2027\] GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning](gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning.md)
 - [\[CVPR 2026\] Seeing What Matters: A Training-Free Self-Guided Framework for Multimodal Detail Perception and Reasoning](../../CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_.md)
+- [\[NeurIPS 2025\] Retrv-R1: A Reasoning-Driven MLLM Framework for Universal and Efficient Multimodal Retrieval](../../NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda.md)
+- [\[ICML 2026\] CSMR (Look on Demand): A Cognitive Scheduling Framework for Visual Evidence Acquisition in Multimodal Reasoning](../../ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_.md)
 
 </div>
+
 <!-- RELATED:END -->

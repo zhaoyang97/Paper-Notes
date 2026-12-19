@@ -153,6 +153,8 @@ $$E_{\text{KMB-DF}} = \alpha \sum_{k=1}^{K} \xi_{n_k} + (1 - \alpha) \sum_{n=1}^
 - [\[NeurIPS 2025\] Selective Learning for Deep Time Series Forecasting](../../NeurIPS2025/time_series/selective_learning_for_deep_time_series_forecasting.md)
 - [\[ICLR 2026\] DistDF: Time-series Forecasting Needs Joint-distribution Wasserstein Alignment](../../ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment.md)
 - [\[ICLR 2027\] WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting](whatif-bench_benchmarking_intervention-aware_time_series_forecasting.md)
+- [\[ICLR 2027\] TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting](timevista_exploring_and_exploiting_vision-language_models_as_judges_for_time_ser.md)
 
 </div>
+
 <!-- RELATED:END -->

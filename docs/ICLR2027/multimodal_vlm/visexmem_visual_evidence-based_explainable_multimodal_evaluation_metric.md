@@ -178,7 +178,10 @@ $$\mathcal{L}_{\mathrm{Stage3}} = -\mathcal{J}_{\mathrm{sem}} + \lambda_{\mathrm
 
 - [\[NeurIPS 2026\] The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric](../../NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric.md)
 - [\[CVPR 2026\] Learning complete and explainable visual representations from itemized text supervision](../../CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe.md)
-- [\[CVPR 2026\] Multi-Metric Representation Learning Strategy Based on Clustering for Fine-Grained Multimodal Sentiment Analysis](../../CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain.md)
+- [\[ACL 2026\] Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation](../../ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge.md)
+- [\[NeurIPS 2026\] VistaQA: Benchmarking Joint Visual Question Answering and Pixel-Level Evidence](../../NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence.md)
+- [\[ACL 2026\] Tree-of-Evidence: Efficient "System 2" Search for Faithful Multimodal Grounding](../../ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding.md)
 
 </div>
+
 <!-- RELATED:END -->
