@@ -346,7 +346,7 @@ item_total: 665
 
 ---
 
-## 🧱 重建与渲染 (11) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (11) { #3d_reconstruction }
 
 - [Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
 - [Light Field Primitive for Novel View Synthesis](3d_reconstruction/light_field_primitive_for_novel_view_synthesis.md)
@@ -359,7 +359,7 @@ item_total: 665
 - [USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f.md)
 - [VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering](3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering.md)
 
-[查看全部11篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部11篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -372,7 +372,7 @@ item_total: 665
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (3) { #3d_understanding }
+## 🗺️ 3D 场景理解 (3) { #3d_understanding }
 
 - [Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection](3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md)
 - [S4VY: Segment Anything in Feed-Forward 4D Visual Geometry](3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry.md)
@@ -380,7 +380,7 @@ item_total: 665
 
 ---
 
-## 🧭 几何匹配与定位 (4) { #localization_slam }
+## 🧭 3D 定位与 SLAM (4) { #localization_slam }
 
 - [Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
 - [TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)

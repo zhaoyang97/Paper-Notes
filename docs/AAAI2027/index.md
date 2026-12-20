@@ -282,7 +282,7 @@ item_total: 271
 
 ---
 
-## 🧱 重建与渲染 (5) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (5) { #3d_reconstruction }
 
 - [From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding](3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an.md)
 - [Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i.md)
@@ -299,7 +299,7 @@ item_total: 271
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (5) { #3d_understanding }
+## 🗺️ 3D 场景理解 (5) { #3d_understanding }
 
 - [CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
 - [FlexPT: Learning Flexible Point Transformers with FlexBuckets](3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets.md)
@@ -309,7 +309,7 @@ item_total: 271
 
 ---
 
-## 🧭 几何匹配与定位 (3) { #localization_slam }
+## 🧭 3D 定位与 SLAM (3) { #localization_slam }
 
 - [PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
 - [RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)

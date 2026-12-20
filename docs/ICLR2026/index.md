@@ -393,7 +393,7 @@ item_total: 5307
 
 ---
 
-## 🧱 重建与渲染 (77) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (77) { #3d_reconstruction }
 
 - [True Self-Supervised Novel View Synthesis is Transferable](3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable.md)
 - [Sharp Monocular View Synthesis in Less Than a Second](3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second.md)
@@ -406,7 +406,7 @@ item_total: 5307
 - [Learning Physics-Grounded 4D Dynamics with Neural Gaussian Force Fields](3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields.md)
 - [MEGS2: Memory-Efficient Gaussian Splatting via Spherical Gaussians and Unified Pruning](3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr.md)
 
-[查看全部77篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部77篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -427,7 +427,7 @@ item_total: 5307
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (21) { #3d_understanding }
+## 🗺️ 3D 场景理解 (21) { #3d_understanding }
 
 - [Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images](3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model.md)
 - [PartSAM: A Scalable Promptable Part Segmentation Model Trained on Native 3D Data](3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data.md)
@@ -440,11 +440,11 @@ item_total: 5307
 - [Exploring the Potential of Encoder-free Architectures in 3D LMMs](3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms.md)
 - [GOLDILOCS: General Object-Level Detection and Labeling of Changes in Scenes](3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes.md)
 
-[查看全部21篇「3D 表示与场景理解」论文 →](3d_understanding/index.md)
+[查看全部21篇「3D 场景理解」论文 →](3d_understanding/index.md)
 
 ---
 
-## 📏 深度、法线与立体 (10) { #depth_stereo }
+## 📏 3D 深度与立体 (10) { #depth_stereo }
 
 - [DepthLM: Metric Depth from Vision Language Models](depth_stereo/depthlm_metric_depth_from_vision_language_models.md)
 - [DA$^{2}$: Depth Anything in Any Direction](depth_stereo/da2_depth_anything_in_any_direction.md)
@@ -459,7 +459,7 @@ item_total: 5307
 
 ---
 
-## 🧭 几何匹配与定位 (12) { #localization_slam }
+## 🧭 3D 定位与 SLAM (12) { #localization_slam }
 
 - [WAFT: Warping-Alone Field Transforms for Optical Flow](localization_slam/waft_warping-alone_field_transforms_for_optical_flow.md)
 - [$\pi^3$: Permutation-Equivariant Visual Geometry Learning](localization_slam/pi3_permutation-equivariant_visual_geometry_learning.md)
@@ -472,7 +472,7 @@ item_total: 5307
 - [RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo](localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene.md)
 - [Special Unitary Parameterized Estimators of Rotation](localization_slam/special_unitary_parameterized_estimators_of_rotation.md)
 
-[查看全部12篇「几何匹配与定位」论文 →](localization_slam/index.md)
+[查看全部12篇「3D 定位与 SLAM」论文 →](localization_slam/index.md)
 
 ---
 

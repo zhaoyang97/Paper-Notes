@@ -377,7 +377,7 @@ item_total: 1380
 
 ---
 
-## 🧱 重建与渲染 (20) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (20) { #3d_reconstruction }
 
 - [Rethinking Rainy 3D Scene Reconstruction via Perspective Transforming and Brightness Tuning](3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright.md)
 - [Dynamic Gaussian Scene Reconstruction from Unsynchronized Videos](3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos.md)
@@ -390,7 +390,7 @@ item_total: 1380
 - [FantasyStyle: Controllable Stylized Distillation for 3D Gaussian Splatting](3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting.md)
 - [IE-SRGS: An Internal-External Knowledge Fusion Framework for High-Fidelity 3D Gaussian Splatting Super-Resolution](3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau.md)
 
-[查看全部20篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部20篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -407,7 +407,7 @@ item_total: 1380
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (16) { #3d_understanding }
+## 🗺️ 3D 场景理解 (16) { #3d_understanding }
 
 - [SplatSSC: Decoupled Depth-Guided Gaussian Splatting for Semantic Scene Completion](3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion.md)
 - [Open-World 3D Scene Graph Generation for Retrieval-Augmented Reasoning](3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning.md)
@@ -420,11 +420,11 @@ item_total: 1380
 - [Retrieving Objects from 3D Scenes with Box-Guided Open-Vocabulary Instance Segmentation](3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme.md)
 - [EPSegFZ: Efficient Point Cloud Semantic Segmentation for Few- and Zero-Shot Scenarios](3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena.md)
 
-[查看全部16篇「3D 表示与场景理解」论文 →](3d_understanding/index.md)
+[查看全部16篇「3D 场景理解」论文 →](3d_understanding/index.md)
 
 ---
 
-## 📏 深度、法线与立体 (4) { #depth_stereo }
+## 📏 3D 深度与立体 (4) { #depth_stereo }
 
 - [Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues](depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere.md)
 - [Enhancing Generalization of Depth Estimation Foundation Model via Weakly-Supervised Adaptation with Regularization](depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi.md)
@@ -433,7 +433,7 @@ item_total: 1380
 
 ---
 
-## 🧭 几何匹配与定位 (1) { #localization_slam }
+## 🧭 3D 定位与 SLAM (1) { #localization_slam }
 
 - [FoundationSLAM: Unleashing the Power of Depth Foundation Models for End-to-End Dense Visual SLAM](localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for.md)
 

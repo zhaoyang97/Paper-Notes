@@ -2,7 +2,7 @@
 title: >-
   ICCV2025 论文汇总 · 1315篇论文解读，每篇5分钟读懂核心思想
 description: >-
-  1315篇ICCV2025论文解读，涵盖图像生成(219篇)、多模态 VLM(122篇)、自动驾驶(96篇)、语义分割(75篇)、人体理解(74篇)、重建与渲染(65篇)、视频理解(59篇)、模型压缩(52篇)等 44个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  1315篇ICCV2025论文解读，涵盖图像生成(219篇)、多模态 VLM(122篇)、自动驾驶(96篇)、语义分割(75篇)、人体理解(74篇)、3D 重建与渲染(65篇)、视频理解(59篇)、模型压缩(52篇)等 44个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ICCV2025"
   - "ICCV2025论文汇总"
@@ -15,7 +15,7 @@ tags:
   - "自动驾驶"
   - "语义分割"
   - "人体理解"
-  - "重建与渲染"
+  - "3D 重建与渲染"
   - "视频理解"
   - "模型压缩"
 item_list:
@@ -85,7 +85,7 @@ item_total: 1315
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📹 ICCV2025 论文汇总
 
-1315篇ICCV2025论文解读，涵盖 [图像生成(219篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(122篇)](multimodal_vlm/index.md){ .conf-featured-link }、[自动驾驶(96篇)](autonomous_driving/index.md){ .conf-featured-link }、[语义分割(75篇)](segmentation/index.md){ .conf-featured-link }、[人体理解(74篇)](human_understanding/index.md){ .conf-featured-link }、[重建与渲染(65篇)](3d_reconstruction/index.md){ .conf-featured-link }、[视频理解(59篇)](video_understanding/index.md){ .conf-featured-link }、[模型压缩(52篇)](model_compression/index.md){ .conf-featured-link }、[目标检测(29篇)](object_detection/index.md){ .conf-featured-link }、[视频生成(51篇)](video_generation/index.md){ .conf-featured-link }、[3D 生成与编辑(39篇)](3d_generation/index.md){ .conf-featured-link }、[3D 表示与场景理解(38篇)](3d_understanding/index.md){ .conf-featured-link }、[安全(35篇)](llm_safety/index.md){ .conf-featured-link }等 44个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+1315篇ICCV2025论文解读，涵盖 [图像生成(219篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(122篇)](multimodal_vlm/index.md){ .conf-featured-link }、[自动驾驶(96篇)](autonomous_driving/index.md){ .conf-featured-link }、[语义分割(75篇)](segmentation/index.md){ .conf-featured-link }、[人体理解(74篇)](human_understanding/index.md){ .conf-featured-link }、[3D 重建与渲染(65篇)](3d_reconstruction/index.md){ .conf-featured-link }、[视频理解(59篇)](video_understanding/index.md){ .conf-featured-link }、[模型压缩(52篇)](model_compression/index.md){ .conf-featured-link }、[目标检测(29篇)](object_detection/index.md){ .conf-featured-link }、[视频生成(51篇)](video_generation/index.md){ .conf-featured-link }、[3D 生成与编辑(39篇)](3d_generation/index.md){ .conf-featured-link }、[3D 场景理解(38篇)](3d_understanding/index.md){ .conf-featured-link }、[安全(35篇)](llm_safety/index.md){ .conf-featured-link }等 44个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -323,7 +323,7 @@ item_total: 1315
 
 ---
 
-## 🧱 重建与渲染 (65) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (65) { #3d_reconstruction }
 
 - [RayZer: A Self-supervised Large View Synthesis Model](3d_reconstruction/rayzer_a_self-supervised_large_view_synthesis_model.md)
 - [Self-Ensembling Gaussian Splatting for Few-Shot Novel View Synthesis](3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis.md)
@@ -336,7 +336,7 @@ item_total: 1315
 - [NeuraLeaf: Neural Parametric Leaf Models with Shape and Deformation Disentanglement](3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme.md)
 - [No Pose at All: Self-Supervised Pose-Free 3D Gaussian Splatting from Sparse Views](3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views.md)
 
-[查看全部65篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部65篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -357,7 +357,7 @@ item_total: 1315
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (38) { #3d_understanding }
+## 🗺️ 3D 场景理解 (38) { #3d_understanding }
 
 - [Easy3D: A Simple Yet Effective Method for 3D Interactive Segmentation](3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation.md)
 - [Find Any Part in 3D](3d_understanding/find_any_part_in_3d.md)
@@ -370,11 +370,11 @@ item_total: 1315
 - [Bridging 3D Anomaly Localization and Repair via High-Quality Continuous Geometric Representation](3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit.md)
 - [CF³: Compact and Fast 3D Feature Fields](3d_understanding/cf3_compact_and_fast_3d_feature_fields.md)
 
-[查看全部38篇「3D 表示与场景理解」论文 →](3d_understanding/index.md)
+[查看全部38篇「3D 场景理解」论文 →](3d_understanding/index.md)
 
 ---
 
-## 📏 深度、法线与立体 (15) { #depth_stereo }
+## 📏 3D 深度与立体 (15) { #depth_stereo }
 
 - [Diving into the Fusion of Monocular Priors for Generalized Stereo Matching](depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching.md)
 - [FlashDepth: Real-time Streaming Video Depth Estimation at 2K Resolution](depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution.md)
@@ -387,11 +387,11 @@ item_total: 1315
 - [Omni-DC: Highly Robust Depth Completion with Multiresolution Depth Integration](depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration.md)
 - [One Look is Enough: Seamless Patchwise Refinement for Zero-Shot Monocular Depth Estimation on High-Resolution Images](depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e.md)
 
-[查看全部15篇「深度、法线与立体」论文 →](depth_stereo/index.md)
+[查看全部15篇「3D 深度与立体」论文 →](depth_stereo/index.md)
 
 ---
 
-## 🧭 几何匹配与定位 (28) { #localization_slam }
+## 🧭 3D 定位与 SLAM (28) { #localization_slam }
 
 - [Back on Track: Bundle Adjustment for Dynamic Scene Reconstruction](localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction.md)
 - [Image as an IMU: Estimating Camera Motion from a Single Motion-Blurred Image](localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image.md)
@@ -404,7 +404,7 @@ item_total: 1315
 - [4D Gaussian Splatting SLAM](localization_slam/4d_gaussian_splatting_slam.md)
 - [Adversarial Exploitation of Data Diversity Improves Visual Localization](localization_slam/adversarial_exploitation_of_data_diversity_improves_visual_localization.md)
 
-[查看全部28篇「几何匹配与定位」论文 →](localization_slam/index.md)
+[查看全部28篇「3D 定位与 SLAM」论文 →](localization_slam/index.md)
 
 ---
 

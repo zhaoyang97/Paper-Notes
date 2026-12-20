@@ -2,7 +2,7 @@
 title: >-
   ECCV2026 论文汇总 · 420篇论文解读，每篇5分钟读懂核心思想
 description: >-
-  420篇ECCV2026论文解读，涵盖图像生成(56篇)、多模态 VLM(39篇)、自动驾驶(33篇)、人体理解(26篇)、视频生成(26篇)、重建与渲染(23篇)、VLM Reasoning(18篇)、目标检测(17篇)等 34个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  420篇ECCV2026论文解读，涵盖图像生成(56篇)、多模态 VLM(39篇)、自动驾驶(33篇)、人体理解(26篇)、视频生成(26篇)、3D 重建与渲染(23篇)、VLM Reasoning(18篇)、目标检测(17篇)等 34个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ECCV2026"
   - "ECCV2026论文汇总"
@@ -15,7 +15,7 @@ tags:
   - "自动驾驶"
   - "人体理解"
   - "视频生成"
-  - "重建与渲染"
+  - "3D 重建与渲染"
   - "VLM Reasoning"
   - "目标检测"
 item_list:
@@ -85,7 +85,7 @@ item_total: 420
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🎞️ ECCV2026 论文汇总
 
-420篇ECCV2026论文解读，涵盖 [图像生成(56篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(39篇)](multimodal_vlm/index.md){ .conf-featured-link }、[自动驾驶(33篇)](autonomous_driving/index.md){ .conf-featured-link }、[人体理解(26篇)](human_understanding/index.md){ .conf-featured-link }、[视频生成(26篇)](video_generation/index.md){ .conf-featured-link }、[重建与渲染(23篇)](3d_reconstruction/index.md){ .conf-featured-link }、[其他(19篇)](others/index.md){ .conf-featured-link }、[VLM Reasoning(18篇)](vlm_reasoning/index.md){ .conf-featured-link }、[目标检测(17篇)](object_detection/index.md){ .conf-featured-link }、[语义分割(14篇)](segmentation/index.md){ .conf-featured-link }、[图像恢复(12篇)](image_restoration/index.md){ .conf-featured-link }、[视频理解(12篇)](video_understanding/index.md){ .conf-featured-link }、[模型压缩(12篇)](model_compression/index.md){ .conf-featured-link }等 34个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+420篇ECCV2026论文解读，涵盖 [图像生成(56篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(39篇)](multimodal_vlm/index.md){ .conf-featured-link }、[自动驾驶(33篇)](autonomous_driving/index.md){ .conf-featured-link }、[人体理解(26篇)](human_understanding/index.md){ .conf-featured-link }、[视频生成(26篇)](video_generation/index.md){ .conf-featured-link }、[3D 重建与渲染(23篇)](3d_reconstruction/index.md){ .conf-featured-link }、[其他(19篇)](others/index.md){ .conf-featured-link }、[VLM Reasoning(18篇)](vlm_reasoning/index.md){ .conf-featured-link }、[目标检测(17篇)](object_detection/index.md){ .conf-featured-link }、[语义分割(14篇)](segmentation/index.md){ .conf-featured-link }、[图像恢复(12篇)](image_restoration/index.md){ .conf-featured-link }、[视频理解(12篇)](video_understanding/index.md){ .conf-featured-link }、[模型压缩(12篇)](model_compression/index.md){ .conf-featured-link }等 34个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -248,7 +248,7 @@ item_total: 420
 
 ---
 
-## 🧱 重建与渲染 (23) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (23) { #3d_reconstruction }
 
 - [Physically Grounded 3D Generative Reconstruction under Hand Occlusion using Proprioception and Multi-Contact Touch](3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop.md)
 - [Progressive Pose-Guided 4D Animal Reconstruction from Monocular Video](3d_reconstruction/progressive_pose-guided_4d_animal_reconstruction_from_monocular_video.md)
@@ -261,7 +261,7 @@ item_total: 420
 - [Diffusion-Based Material Regularization for Physics-Based Inverse Rendering](3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering.md)
 - [Diffusion-Based Material Regularization for Physics-Based Inverse Rendering](3d_reconstruction/diffusion_based_material_regularization_for_physics_based_inverse_rendering.md)
 
-[查看全部23篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部23篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -279,7 +279,7 @@ item_total: 420
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (6) { #3d_understanding }
+## 🗺️ 3D 场景理解 (6) { #3d_understanding }
 
 - [DeWorldSG: Depth-Aware 3D Semantic Scene Graph Generation via World-Model Priors](3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors.md)
 - [Agentic Collaborative Cognition for Zero-Shot 3D Understanding](3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding.md)
@@ -290,7 +290,7 @@ item_total: 420
 
 ---
 
-## 📏 深度、法线与立体 (4) { #depth_stereo }
+## 📏 3D 深度与立体 (4) { #depth_stereo }
 
 - [AerialMetric: Benchmarking and Adapting UAV Monocular Metric Depth Estimation in the Real World](depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_.md)
 - [Gaussian Belief Propagation Network for Depth Completion](depth_stereo/gaussian_belief_propagation_network_for_depth_completion.md)
@@ -299,7 +299,7 @@ item_total: 420
 
 ---
 
-## 🧭 几何匹配与定位 (10) { #localization_slam }
+## 🧭 3D 定位与 SLAM (10) { #localization_slam }
 
 - [VOCA: Visual Odometry with Codec Awareness](localization_slam/voca_visual_odometry_with_codec_awareness.md)
 - [EPO: Boosting 3D Foundation Models with Edge-based Pose Optimization](localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization.md)

@@ -2,7 +2,7 @@
 title: >-
   CVPR2026 论文汇总 · 4062篇论文解读，每篇5分钟读懂核心思想
 description: >-
-  4062篇CVPR2026论文解读，涵盖图像生成(495篇)、多模态 VLM(427篇)、重建与渲染(221篇)、人体理解(218篇)、视频理解(190篇)、视频生成(188篇)、医学图像(181篇)、自动驾驶(176篇)等 42个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  4062篇CVPR2026论文解读，涵盖图像生成(495篇)、多模态 VLM(427篇)、3D 重建与渲染(221篇)、人体理解(218篇)、视频理解(190篇)、视频生成(188篇)、医学图像(181篇)、自动驾驶(176篇)等 42个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "CVPR2026"
   - "CVPR2026论文汇总"
@@ -12,7 +12,7 @@ tags:
   - "论文笔记"
   - "图像生成"
   - "多模态 VLM"
-  - "重建与渲染"
+  - "3D 重建与渲染"
   - "人体理解"
   - "视频理解"
   - "视频生成"
@@ -85,7 +85,7 @@ item_total: 4062
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📷 CVPR2026 论文汇总
 
-4062篇CVPR2026论文解读，涵盖 [图像生成(495篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(427篇)](multimodal_vlm/index.md){ .conf-featured-link }、[重建与渲染(221篇)](3d_reconstruction/index.md){ .conf-featured-link }、[人体理解(218篇)](human_understanding/index.md){ .conf-featured-link }、[视频理解(190篇)](video_understanding/index.md){ .conf-featured-link }、[视频生成(188篇)](video_generation/index.md){ .conf-featured-link }、[医学图像(181篇)](medical_imaging/index.md){ .conf-featured-link }、[自动驾驶(176篇)](autonomous_driving/index.md){ .conf-featured-link }、[目标检测(105篇)](object_detection/index.md){ .conf-featured-link }、[语义分割(125篇)](segmentation/index.md){ .conf-featured-link }、[机器人/具身智能(163篇)](robotics/index.md){ .conf-featured-link }、[图像恢复(140篇)](image_restoration/index.md){ .conf-featured-link }、[遥感(65篇)](remote_sensing/index.md){ .conf-featured-link }等 42个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+4062篇CVPR2026论文解读，涵盖 [图像生成(495篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(427篇)](multimodal_vlm/index.md){ .conf-featured-link }、[3D 重建与渲染(221篇)](3d_reconstruction/index.md){ .conf-featured-link }、[人体理解(218篇)](human_understanding/index.md){ .conf-featured-link }、[视频理解(190篇)](video_understanding/index.md){ .conf-featured-link }、[视频生成(188篇)](video_generation/index.md){ .conf-featured-link }、[医学图像(181篇)](medical_imaging/index.md){ .conf-featured-link }、[自动驾驶(176篇)](autonomous_driving/index.md){ .conf-featured-link }、[目标检测(105篇)](object_detection/index.md){ .conf-featured-link }、[语义分割(125篇)](segmentation/index.md){ .conf-featured-link }、[机器人/具身智能(163篇)](robotics/index.md){ .conf-featured-link }、[图像恢复(140篇)](image_restoration/index.md){ .conf-featured-link }、[遥感(65篇)](remote_sensing/index.md){ .conf-featured-link }等 42个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -312,7 +312,7 @@ item_total: 4062
 
 ---
 
-## 🧱 重建与渲染 (221) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (221) { #3d_reconstruction }
 
 - [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time.md)
 - [SAM 3D: 3Dfy Anything in Images](3d_reconstruction/sam_3d_3dfy_anything_in_images.md)
@@ -325,7 +325,7 @@ item_total: 4062
 - [Selfi: Self-improving Reconstruction Engine via 3D Geometric Feature Alignment](3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment.md)
 - [Evidential Neural Radiance Fields](3d_reconstruction/evidential_neural_radiance_fields.md)
 
-[查看全部221篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部221篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -346,7 +346,7 @@ item_total: 4062
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (101) { #3d_understanding }
+## 🗺️ 3D 场景理解 (101) { #3d_understanding }
 
 - [Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding](3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding.md)
 - [S2AM3D: Scale-controllable Part Segmentation of 3D Point Clouds](3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud.md)
@@ -359,11 +359,11 @@ item_total: 4062
 - [Uni3R: Unified 3D Reconstruction and Semantic Understanding via Generalizable Gaussian Splatting from Unposed Multi-View Images](3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau.md)
 - [Changes in Real Time: Online Scene Change Detection with Multi-View Fusion](3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion.md)
 
-[查看全部101篇「3D 表示与场景理解」论文 →](3d_understanding/index.md)
+[查看全部101篇「3D 场景理解」论文 →](3d_understanding/index.md)
 
 ---
 
-## 📏 深度、法线与立体 (43) { #depth_stereo }
+## 📏 3D 深度与立体 (43) { #depth_stereo }
 
 - [SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping](depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine.md)
 - [What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching?](depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching.md)
@@ -376,11 +376,11 @@ item_total: 4062
 - [Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation](depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation.md)
 - [InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields](depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i.md)
 
-[查看全部43篇「深度、法线与立体」论文 →](depth_stereo/index.md)
+[查看全部43篇「3D 深度与立体」论文 →](depth_stereo/index.md)
 
 ---
 
-## 🧭 几何匹配与定位 (100) { #localization_slam }
+## 🧭 3D 定位与 SLAM (100) { #localization_slam }
 
 - [FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement](localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi.md)
 - [From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection](localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection.md)
@@ -393,7 +393,7 @@ item_total: 4062
 - [Linear Fundamental Matrix Estimation from 7 or 5 Points](localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points.md)
 - [Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics](localization_slam/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics.md)
 
-[查看全部100篇「几何匹配与定位」论文 →](localization_slam/index.md)
+[查看全部100篇「3D 定位与 SLAM」论文 →](localization_slam/index.md)
 
 ---
 

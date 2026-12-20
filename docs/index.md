@@ -77,10 +77,10 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ICLR2027/robotics/">机器人/具身智能 35</a>
 <a class="area-tag" href="ICLR2027/autonomous_driving/">自动驾驶 4</a>
-<a class="area-tag" href="ICLR2027/3d_reconstruction/">重建与渲染 11</a>
+<a class="area-tag" href="ICLR2027/3d_reconstruction/">3D 重建与渲染 11</a>
 <a class="area-tag" href="ICLR2027/3d_generation/">3D 生成与编辑 4</a>
-<a class="area-tag" href="ICLR2027/3d_understanding/">3D 表示与场景理解 3</a>
-<a class="area-tag" href="ICLR2027/localization_slam/">几何匹配与定位 4</a>
+<a class="area-tag" href="ICLR2027/3d_understanding/">3D 场景理解 3</a>
+<a class="area-tag" href="ICLR2027/localization_slam/">3D 定位与 SLAM 4</a>
 <a class="area-tag" href="ICLR2027/segmentation/">语义分割 1</a>
 <a class="area-tag" href="ICLR2027/image_restoration/">图像恢复 11</a>
 <a class="area-tag" href="ICLR2027/human_understanding/">人体理解 2</a>
@@ -166,10 +166,10 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="AAAI2027/robotics/">机器人/具身智能 14</a>
 <a class="area-tag" href="AAAI2027/autonomous_driving/">自动驾驶 3</a>
-<a class="area-tag" href="AAAI2027/3d_reconstruction/">重建与渲染 5</a>
+<a class="area-tag" href="AAAI2027/3d_reconstruction/">3D 重建与渲染 5</a>
 <a class="area-tag" href="AAAI2027/3d_generation/">3D 生成与编辑 2</a>
-<a class="area-tag" href="AAAI2027/3d_understanding/">3D 表示与场景理解 5</a>
-<a class="area-tag" href="AAAI2027/localization_slam/">几何匹配与定位 3</a>
+<a class="area-tag" href="AAAI2027/3d_understanding/">3D 场景理解 5</a>
+<a class="area-tag" href="AAAI2027/localization_slam/">3D 定位与 SLAM 3</a>
 <a class="area-tag" href="AAAI2027/object_detection/">目标检测 4</a>
 <a class="area-tag" href="AAAI2027/segmentation/">语义分割 4</a>
 <a class="area-tag" href="AAAI2027/image_restoration/">图像恢复 5</a>
@@ -256,10 +256,10 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="NeurIPS2026/robotics/">机器人/具身智能 59</a>
 <a class="area-tag" href="NeurIPS2026/autonomous_driving/">自动驾驶 15</a>
-<a class="area-tag" href="NeurIPS2026/3d_reconstruction/">重建与渲染 10</a>
+<a class="area-tag" href="NeurIPS2026/3d_reconstruction/">3D 重建与渲染 10</a>
 <a class="area-tag" href="NeurIPS2026/3d_generation/">3D 生成与编辑 3</a>
-<a class="area-tag" href="NeurIPS2026/3d_understanding/">3D 表示与场景理解 2</a>
-<a class="area-tag" href="NeurIPS2026/localization_slam/">几何匹配与定位 1</a>
+<a class="area-tag" href="NeurIPS2026/3d_understanding/">3D 场景理解 2</a>
+<a class="area-tag" href="NeurIPS2026/localization_slam/">3D 定位与 SLAM 1</a>
 <a class="area-tag" href="NeurIPS2026/object_detection/">目标检测 3</a>
 <a class="area-tag" href="NeurIPS2026/segmentation/">语义分割 1</a>
 <a class="area-tag" href="NeurIPS2026/image_restoration/">图像恢复 2</a>
@@ -407,11 +407,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ECCV2026/robotics/">机器人/具身智能 16</a>
 <a class="area-tag" href="ECCV2026/autonomous_driving/">自动驾驶 33</a>
-<a class="area-tag" href="ECCV2026/3d_reconstruction/">重建与渲染 23</a>
+<a class="area-tag" href="ECCV2026/3d_reconstruction/">3D 重建与渲染 23</a>
 <a class="area-tag" href="ECCV2026/3d_generation/">3D 生成与编辑 9</a>
-<a class="area-tag" href="ECCV2026/3d_understanding/">3D 表示与场景理解 6</a>
-<a class="area-tag" href="ECCV2026/depth_stereo/">深度、法线与立体 4</a>
-<a class="area-tag" href="ECCV2026/localization_slam/">几何匹配与定位 10</a>
+<a class="area-tag" href="ECCV2026/3d_understanding/">3D 场景理解 6</a>
+<a class="area-tag" href="ECCV2026/depth_stereo/">3D 深度与立体 4</a>
+<a class="area-tag" href="ECCV2026/localization_slam/">3D 定位与 SLAM 10</a>
 <a class="area-tag" href="ECCV2026/object_detection/">目标检测 17</a>
 <a class="area-tag" href="ECCV2026/segmentation/">语义分割 14</a>
 <a class="area-tag" href="ECCV2026/image_restoration/">图像恢复 12</a>
@@ -489,11 +489,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="CVPR2026/robotics/">机器人/具身智能 163</a>
 <a class="area-tag" href="CVPR2026/autonomous_driving/">自动驾驶 176</a>
-<a class="area-tag" href="CVPR2026/3d_reconstruction/">重建与渲染 221</a>
+<a class="area-tag" href="CVPR2026/3d_reconstruction/">3D 重建与渲染 221</a>
 <a class="area-tag" href="CVPR2026/3d_generation/">3D 生成与编辑 93</a>
-<a class="area-tag" href="CVPR2026/3d_understanding/">3D 表示与场景理解 101</a>
-<a class="area-tag" href="CVPR2026/depth_stereo/">深度、法线与立体 43</a>
-<a class="area-tag" href="CVPR2026/localization_slam/">几何匹配与定位 100</a>
+<a class="area-tag" href="CVPR2026/3d_understanding/">3D 场景理解 101</a>
+<a class="area-tag" href="CVPR2026/depth_stereo/">3D 深度与立体 43</a>
+<a class="area-tag" href="CVPR2026/localization_slam/">3D 定位与 SLAM 100</a>
 <a class="area-tag" href="CVPR2026/object_detection/">目标检测 105</a>
 <a class="area-tag" href="CVPR2026/segmentation/">语义分割 125</a>
 <a class="area-tag" href="CVPR2026/image_restoration/">图像恢复 140</a>
@@ -581,11 +581,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ICLR2026/robotics/">机器人/具身智能 166</a>
 <a class="area-tag" href="ICLR2026/autonomous_driving/">自动驾驶 53</a>
-<a class="area-tag" href="ICLR2026/3d_reconstruction/">重建与渲染 77</a>
+<a class="area-tag" href="ICLR2026/3d_reconstruction/">3D 重建与渲染 77</a>
 <a class="area-tag" href="ICLR2026/3d_generation/">3D 生成与编辑 23</a>
-<a class="area-tag" href="ICLR2026/3d_understanding/">3D 表示与场景理解 21</a>
-<a class="area-tag" href="ICLR2026/depth_stereo/">深度、法线与立体 10</a>
-<a class="area-tag" href="ICLR2026/localization_slam/">几何匹配与定位 12</a>
+<a class="area-tag" href="ICLR2026/3d_understanding/">3D 场景理解 21</a>
+<a class="area-tag" href="ICLR2026/depth_stereo/">3D 深度与立体 10</a>
+<a class="area-tag" href="ICLR2026/localization_slam/">3D 定位与 SLAM 12</a>
 <a class="area-tag" href="ICLR2026/object_detection/">目标检测 34</a>
 <a class="area-tag" href="ICLR2026/segmentation/">语义分割 31</a>
 <a class="area-tag" href="ICLR2026/image_restoration/">图像恢复 65</a>
@@ -753,10 +753,10 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ICML2026/robotics/">机器人/具身智能 54</a>
 <a class="area-tag" href="ICML2026/autonomous_driving/">自动驾驶 8</a>
-<a class="area-tag" href="ICML2026/3d_reconstruction/">重建与渲染 6</a>
+<a class="area-tag" href="ICML2026/3d_reconstruction/">3D 重建与渲染 6</a>
 <a class="area-tag" href="ICML2026/3d_generation/">3D 生成与编辑 5</a>
-<a class="area-tag" href="ICML2026/3d_understanding/">3D 表示与场景理解 4</a>
-<a class="area-tag" href="ICML2026/localization_slam/">几何匹配与定位 2</a>
+<a class="area-tag" href="ICML2026/3d_understanding/">3D 场景理解 4</a>
+<a class="area-tag" href="ICML2026/localization_slam/">3D 定位与 SLAM 2</a>
 <a class="area-tag" href="ICML2026/object_detection/">目标检测 6</a>
 <a class="area-tag" href="ICML2026/segmentation/">语义分割 14</a>
 <a class="area-tag" href="ICML2026/image_restoration/">图像恢复 22</a>
@@ -846,11 +846,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="AAAI2026/robotics/">机器人/具身智能 34</a>
 <a class="area-tag" href="AAAI2026/autonomous_driving/">自动驾驶 63</a>
-<a class="area-tag" href="AAAI2026/3d_reconstruction/">重建与渲染 20</a>
+<a class="area-tag" href="AAAI2026/3d_reconstruction/">3D 重建与渲染 20</a>
 <a class="area-tag" href="AAAI2026/3d_generation/">3D 生成与编辑 8</a>
-<a class="area-tag" href="AAAI2026/3d_understanding/">3D 表示与场景理解 16</a>
-<a class="area-tag" href="AAAI2026/depth_stereo/">深度、法线与立体 4</a>
-<a class="area-tag" href="AAAI2026/localization_slam/">几何匹配与定位 1</a>
+<a class="area-tag" href="AAAI2026/3d_understanding/">3D 场景理解 16</a>
+<a class="area-tag" href="AAAI2026/depth_stereo/">3D 深度与立体 4</a>
+<a class="area-tag" href="AAAI2026/localization_slam/">3D 定位与 SLAM 1</a>
 <a class="area-tag" href="AAAI2026/object_detection/">目标检测 29</a>
 <a class="area-tag" href="AAAI2026/segmentation/">语义分割 29</a>
 <a class="area-tag" href="AAAI2026/image_restoration/">图像恢复 13</a>
@@ -940,11 +940,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="NeurIPS2025/robotics/">机器人/具身智能 80</a>
 <a class="area-tag" href="NeurIPS2025/autonomous_driving/">自动驾驶 47</a>
-<a class="area-tag" href="NeurIPS2025/3d_reconstruction/">重建与渲染 40</a>
+<a class="area-tag" href="NeurIPS2025/3d_reconstruction/">3D 重建与渲染 40</a>
 <a class="area-tag" href="NeurIPS2025/3d_generation/">3D 生成与编辑 12</a>
-<a class="area-tag" href="NeurIPS2025/3d_understanding/">3D 表示与场景理解 13</a>
-<a class="area-tag" href="NeurIPS2025/depth_stereo/">深度、法线与立体 5</a>
-<a class="area-tag" href="NeurIPS2025/localization_slam/">几何匹配与定位 6</a>
+<a class="area-tag" href="NeurIPS2025/3d_understanding/">3D 场景理解 13</a>
+<a class="area-tag" href="NeurIPS2025/depth_stereo/">3D 深度与立体 5</a>
+<a class="area-tag" href="NeurIPS2025/localization_slam/">3D 定位与 SLAM 6</a>
 <a class="area-tag" href="NeurIPS2025/object_detection/">目标检测 27</a>
 <a class="area-tag" href="NeurIPS2025/segmentation/">语义分割 45</a>
 <a class="area-tag" href="NeurIPS2025/image_restoration/">图像恢复 29</a>
@@ -1034,11 +1034,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ICCV2025/robotics/">机器人/具身智能 34</a>
 <a class="area-tag" href="ICCV2025/autonomous_driving/">自动驾驶 96</a>
-<a class="area-tag" href="ICCV2025/3d_reconstruction/">重建与渲染 65</a>
+<a class="area-tag" href="ICCV2025/3d_reconstruction/">3D 重建与渲染 65</a>
 <a class="area-tag" href="ICCV2025/3d_generation/">3D 生成与编辑 39</a>
-<a class="area-tag" href="ICCV2025/3d_understanding/">3D 表示与场景理解 38</a>
-<a class="area-tag" href="ICCV2025/depth_stereo/">深度、法线与立体 15</a>
-<a class="area-tag" href="ICCV2025/localization_slam/">几何匹配与定位 28</a>
+<a class="area-tag" href="ICCV2025/3d_understanding/">3D 场景理解 38</a>
+<a class="area-tag" href="ICCV2025/depth_stereo/">3D 深度与立体 15</a>
+<a class="area-tag" href="ICCV2025/localization_slam/">3D 定位与 SLAM 28</a>
 <a class="area-tag" href="ICCV2025/object_detection/">目标检测 29</a>
 <a class="area-tag" href="ICCV2025/segmentation/">语义分割 75</a>
 <a class="area-tag" href="ICCV2025/image_restoration/">图像恢复 32</a>
@@ -1124,10 +1124,10 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ICML2025/robotics/">机器人/具身智能 21</a>
 <a class="area-tag" href="ICML2025/autonomous_driving/">自动驾驶 10</a>
-<a class="area-tag" href="ICML2025/3d_reconstruction/">重建与渲染 2</a>
+<a class="area-tag" href="ICML2025/3d_reconstruction/">3D 重建与渲染 2</a>
 <a class="area-tag" href="ICML2025/3d_generation/">3D 生成与编辑 1</a>
-<a class="area-tag" href="ICML2025/3d_understanding/">3D 表示与场景理解 5</a>
-<a class="area-tag" href="ICML2025/localization_slam/">几何匹配与定位 2</a>
+<a class="area-tag" href="ICML2025/3d_understanding/">3D 场景理解 5</a>
+<a class="area-tag" href="ICML2025/localization_slam/">3D 定位与 SLAM 2</a>
 <a class="area-tag" href="ICML2025/object_detection/">目标检测 12</a>
 <a class="area-tag" href="ICML2025/segmentation/">语义分割 18</a>
 <a class="area-tag" href="ICML2025/image_restoration/">图像恢复 5</a>
@@ -1301,11 +1301,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="CVPR2025/robotics/">机器人/具身智能 44</a>
 <a class="area-tag" href="CVPR2025/autonomous_driving/">自动驾驶 93</a>
-<a class="area-tag" href="CVPR2025/3d_reconstruction/">重建与渲染 121</a>
+<a class="area-tag" href="CVPR2025/3d_reconstruction/">3D 重建与渲染 121</a>
 <a class="area-tag" href="CVPR2025/3d_generation/">3D 生成与编辑 41</a>
-<a class="area-tag" href="CVPR2025/3d_understanding/">3D 表示与场景理解 47</a>
-<a class="area-tag" href="CVPR2025/depth_stereo/">深度、法线与立体 23</a>
-<a class="area-tag" href="CVPR2025/localization_slam/">几何匹配与定位 38</a>
+<a class="area-tag" href="CVPR2025/3d_understanding/">3D 场景理解 47</a>
+<a class="area-tag" href="CVPR2025/depth_stereo/">3D 深度与立体 23</a>
+<a class="area-tag" href="CVPR2025/localization_slam/">3D 定位与 SLAM 38</a>
 <a class="area-tag" href="CVPR2025/object_detection/">目标检测 38</a>
 <a class="area-tag" href="CVPR2025/segmentation/">语义分割 96</a>
 <a class="area-tag" href="CVPR2025/image_restoration/">图像恢复 44</a>
@@ -1390,11 +1390,11 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="ECCV2024/robotics/">机器人/具身智能 14</a>
 <a class="area-tag" href="ECCV2024/autonomous_driving/">自动驾驶 61</a>
-<a class="area-tag" href="ECCV2024/3d_reconstruction/">重建与渲染 61</a>
+<a class="area-tag" href="ECCV2024/3d_reconstruction/">3D 重建与渲染 61</a>
 <a class="area-tag" href="ECCV2024/3d_generation/">3D 生成与编辑 26</a>
-<a class="area-tag" href="ECCV2024/3d_understanding/">3D 表示与场景理解 20</a>
-<a class="area-tag" href="ECCV2024/depth_stereo/">深度、法线与立体 11</a>
-<a class="area-tag" href="ECCV2024/localization_slam/">几何匹配与定位 18</a>
+<a class="area-tag" href="ECCV2024/3d_understanding/">3D 场景理解 20</a>
+<a class="area-tag" href="ECCV2024/depth_stereo/">3D 深度与立体 11</a>
+<a class="area-tag" href="ECCV2024/localization_slam/">3D 定位与 SLAM 18</a>
 <a class="area-tag" href="ECCV2024/object_detection/">目标检测 31</a>
 <a class="area-tag" href="ECCV2024/segmentation/">语义分割 53</a>
 <a class="area-tag" href="ECCV2024/image_restoration/">图像恢复 38</a>

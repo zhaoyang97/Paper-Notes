@@ -85,7 +85,7 @@ item_total: 945
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🧠 NeurIPS2026 论文汇总
 
-945篇NeurIPS2026论文解读，涵盖 [LLM Agent(157篇)](llm_agent/index.md){ .conf-featured-link }、[图像生成(59篇)](image_generation/index.md){ .conf-featured-link }、[机器人/具身智能(59篇)](robotics/index.md){ .conf-featured-link }、[安全(48篇)](llm_safety/index.md){ .conf-featured-link }、[多模态 VLM(47篇)](multimodal_vlm/index.md){ .conf-featured-link }、[模型压缩(44篇)](model_compression/index.md){ .conf-featured-link }、[LLM 其他(40篇)](llm_nlp/index.md){ .conf-featured-link }、[LLM 评测(36篇)](llm_evaluation/index.md){ .conf-featured-link }、[时间序列(15篇)](time_series/index.md){ .conf-featured-link }、[目标检测(3篇)](object_detection/index.md){ .conf-featured-link }、[3D 表示与场景理解(2篇)](3d_understanding/index.md){ .conf-featured-link }、[重建与渲染(10篇)](3d_reconstruction/index.md){ .conf-featured-link }、[强化学习(35篇)](reinforcement_learning/index.md){ .conf-featured-link }等 46个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+945篇NeurIPS2026论文解读，涵盖 [LLM Agent(157篇)](llm_agent/index.md){ .conf-featured-link }、[图像生成(59篇)](image_generation/index.md){ .conf-featured-link }、[机器人/具身智能(59篇)](robotics/index.md){ .conf-featured-link }、[安全(48篇)](llm_safety/index.md){ .conf-featured-link }、[多模态 VLM(47篇)](multimodal_vlm/index.md){ .conf-featured-link }、[模型压缩(44篇)](model_compression/index.md){ .conf-featured-link }、[LLM 其他(40篇)](llm_nlp/index.md){ .conf-featured-link }、[LLM 评测(36篇)](llm_evaluation/index.md){ .conf-featured-link }、[时间序列(15篇)](time_series/index.md){ .conf-featured-link }、[目标检测(3篇)](object_detection/index.md){ .conf-featured-link }、[3D 场景理解(2篇)](3d_understanding/index.md){ .conf-featured-link }、[3D 重建与渲染(10篇)](3d_reconstruction/index.md){ .conf-featured-link }、[强化学习(35篇)](reinforcement_learning/index.md){ .conf-featured-link }等 46个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -363,7 +363,7 @@ item_total: 945
 
 ---
 
-## 🧱 重建与渲染 (10) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (10) { #3d_reconstruction }
 
 - [Déjà View: Looping Transformers for Multi-View 3D Reconstruction](3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction.md)
 - [Point4D: Long-Range 4D Motion Reconstruction](3d_reconstruction/point4d_long-range_4d_motion_reconstruction.md)
@@ -386,14 +386,14 @@ item_total: 945
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (2) { #3d_understanding }
+## 🗺️ 3D 场景理解 (2) { #3d_understanding }
 
 - [Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_.md)
 - [Diffusion Masked Pretraining for Dynamic Point Cloud](3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud.md)
 
 ---
 
-## 🧭 几何匹配与定位 (1) { #localization_slam }
+## 🧭 3D 定位与 SLAM (1) { #localization_slam }
 
 - [MoSE3: Learning World-Space SE(3) at Every Pixel](localization_slam/mose3_learning_world_space_se3_at_every_pixel.md)
 

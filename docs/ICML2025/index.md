@@ -354,7 +354,7 @@ item_total: 1061
 
 ---
 
-## 🧱 重建与渲染 (2) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (2) { #3d_reconstruction }
 
 - [High Dynamic Range Novel View Synthesis with Single Exposure](3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure.md)
 - [PhysicsNeRF: Physics-Guided 3D Reconstruction from Sparse Views](3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views.md)
@@ -367,7 +367,7 @@ item_total: 1061
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (5) { #3d_understanding }
+## 🗺️ 3D 场景理解 (5) { #3d_understanding }
 
 - [ReferSplat: Referring Segmentation in 3D Gaussian Splatting](3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting.md)
 - [GAPrompt: Geometry-Aware Point Cloud Prompt for 3D Vision Model](3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model.md)
@@ -377,7 +377,7 @@ item_total: 1061
 
 ---
 
-## 🧭 几何匹配与定位 (2) { #localization_slam }
+## 🧭 3D 定位与 SLAM (2) { #localization_slam }
 
 - [Symmetry-Robust 3D Orientation Estimation](localization_slam/symmetry-robust_3d_orientation_estimation.md)
 - [VTGaussian-SLAM: RGBD SLAM for Large Scale Scenes with Splatting View-Tied 3D Gaussians](localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau.md)

@@ -2,7 +2,7 @@
 title: >-
   ECCV2024 论文汇总 · 868篇论文解读，每篇5分钟读懂核心思想
 description: >-
-  868篇ECCV2024论文解读，涵盖图像生成(119篇)、人体理解(70篇)、重建与渲染(61篇)、自动驾驶(61篇)、语义分割(53篇)、视频理解(51篇)、多模态 VLM(46篇)、图像恢复(38篇)等 42个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  868篇ECCV2024论文解读，涵盖图像生成(119篇)、人体理解(70篇)、3D 重建与渲染(61篇)、自动驾驶(61篇)、语义分割(53篇)、视频理解(51篇)、多模态 VLM(46篇)、图像恢复(38篇)等 42个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "ECCV2024"
   - "ECCV2024论文汇总"
@@ -12,7 +12,7 @@ tags:
   - "论文笔记"
   - "图像生成"
   - "人体理解"
-  - "重建与渲染"
+  - "3D 重建与渲染"
   - "自动驾驶"
   - "语义分割"
   - "视频理解"
@@ -85,7 +85,7 @@ item_total: 868
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 🎞️ ECCV2024 论文汇总
 
-868篇ECCV2024论文解读，涵盖 [图像生成(119篇)](image_generation/index.md){ .conf-featured-link }、[人体理解(70篇)](human_understanding/index.md){ .conf-featured-link }、[重建与渲染(61篇)](3d_reconstruction/index.md){ .conf-featured-link }、[自动驾驶(61篇)](autonomous_driving/index.md){ .conf-featured-link }、[语义分割(53篇)](segmentation/index.md){ .conf-featured-link }、[视频理解(51篇)](video_understanding/index.md){ .conf-featured-link }、[多模态 VLM(46篇)](multimodal_vlm/index.md){ .conf-featured-link }、[其他(46篇)](others/index.md){ .conf-featured-link }、[自监督/表示学习(19篇)](self_supervised/index.md){ .conf-featured-link }、[图像恢复(38篇)](image_restoration/index.md){ .conf-featured-link }、[目标检测(31篇)](object_detection/index.md){ .conf-featured-link }、[医学图像(28篇)](medical_imaging/index.md){ .conf-featured-link }、[3D 生成与编辑(26篇)](3d_generation/index.md){ .conf-featured-link }等 42个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+868篇ECCV2024论文解读，涵盖 [图像生成(119篇)](image_generation/index.md){ .conf-featured-link }、[人体理解(70篇)](human_understanding/index.md){ .conf-featured-link }、[3D 重建与渲染(61篇)](3d_reconstruction/index.md){ .conf-featured-link }、[自动驾驶(61篇)](autonomous_driving/index.md){ .conf-featured-link }、[语义分割(53篇)](segmentation/index.md){ .conf-featured-link }、[视频理解(51篇)](video_understanding/index.md){ .conf-featured-link }、[多模态 VLM(46篇)](multimodal_vlm/index.md){ .conf-featured-link }、[其他(46篇)](others/index.md){ .conf-featured-link }、[自监督/表示学习(19篇)](self_supervised/index.md){ .conf-featured-link }、[图像恢复(38篇)](image_restoration/index.md){ .conf-featured-link }、[目标检测(31篇)](object_detection/index.md){ .conf-featured-link }、[医学图像(28篇)](medical_imaging/index.md){ .conf-featured-link }、[3D 生成与编辑(26篇)](3d_generation/index.md){ .conf-featured-link }等 42个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -279,7 +279,7 @@ item_total: 868
 
 ---
 
-## 🧱 重建与渲染 (61) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (61) { #3d_reconstruction }
 
 - [Analytic-Splatting: Anti-Aliased 3D Gaussian Splatting via Analytic Integration](3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration.md)
 - [Flash Cache: Reducing Bias in Radiance Cache Based Inverse Rendering](3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering.md)
@@ -292,7 +292,7 @@ item_total: 868
 - [A Compact Dynamic 3D Gaussian Representation for Real-Time Dynamic View Synthesis](3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy.md)
 - [A Probability-guided Sampler for Neural Implicit Surface Rendering](3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend.md)
 
-[查看全部61篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部61篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -313,7 +313,7 @@ item_total: 868
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (20) { #3d_understanding }
+## 🗺️ 3D 场景理解 (20) { #3d_understanding }
 
 - [Bi-directional Contextual Attention for 3D Dense Captioning](3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning.md)
 - [PointLLM: Empowering Large Language Models to Understand Point Clouds](3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds.md)
@@ -326,11 +326,11 @@ item_total: 868
 - [FlashSplat: 2D to 3D Gaussian Splatting Segmentation Solved Optimally](3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally.md)
 - [Gaussian Grouping: Segment and Edit Anything in 3D Scenes](3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes.md)
 
-[查看全部20篇「3D 表示与场景理解」论文 →](3d_understanding/index.md)
+[查看全部20篇「3D 场景理解」论文 →](3d_understanding/index.md)
 
 ---
 
-## 📏 深度、法线与立体 (11) { #depth_stereo }
+## 📏 3D 深度与立体 (11) { #depth_stereo }
 
 - [Binomial Self-compensation for Motion Error in Dynamic 3D Scanning](depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning.md)
 - [Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions](depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition.md)
@@ -343,11 +343,11 @@ item_total: 868
 - [SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models](depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d.md)
 - [SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition](depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com.md)
 
-[查看全部11篇「深度、法线与立体」论文 →](depth_stereo/index.md)
+[查看全部11篇「3D 深度与立体」论文 →](depth_stereo/index.md)
 
 ---
 
-## 🧭 几何匹配与定位 (18) { #localization_slam }
+## 🧭 3D 定位与 SLAM (18) { #localization_slam }
 
 - [A Direct Approach to Viewing Graph Solvability](localization_slam/a_direct_approach_to_viewing_graph_solvability.md)
 - [Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration](localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio.md)
@@ -360,7 +360,7 @@ item_total: 868
 - [FastCAD: Real-Time CAD Retrieval and Alignment from Scans and Videos](localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos.md)
 - [GaussReg: Fast 3D Registration with Gaussian Splatting](localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting.md)
 
-[查看全部18篇「几何匹配与定位」论文 →](localization_slam/index.md)
+[查看全部18篇「3D 定位与 SLAM」论文 →](localization_slam/index.md)
 
 ---
 

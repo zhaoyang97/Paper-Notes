@@ -2,7 +2,7 @@
 title: >-
   CVPR2025 论文汇总 · 1818篇论文解读，每篇5分钟读懂核心思想
 description: >-
-  1818篇CVPR2025论文解读，涵盖图像生成(313篇)、多模态 VLM(137篇)、重建与渲染(121篇)、人体理解(109篇)、语义分割(96篇)、自动驾驶(93篇)、视频生成(88篇)、医学图像(82篇)等 45个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
+  1818篇CVPR2025论文解读，涵盖图像生成(313篇)、多模态 VLM(137篇)、3D 重建与渲染(121篇)、人体理解(109篇)、语义分割(96篇)、自动驾驶(93篇)、视频生成(88篇)、医学图像(82篇)等 45个方向。每篇含一句话总结、核心思想、方法详解、实验结果与局限性分析，5分钟读懂一篇论文核心思想。
 tags:
   - "CVPR2025"
   - "CVPR2025论文汇总"
@@ -12,7 +12,7 @@ tags:
   - "论文笔记"
   - "图像生成"
   - "多模态 VLM"
-  - "重建与渲染"
+  - "3D 重建与渲染"
   - "人体理解"
   - "语义分割"
   - "自动驾驶"
@@ -85,7 +85,7 @@ item_total: 1818
 <!-- 由 src/gen_blog_index.py 自动生成 -->
 # 📷 CVPR2025 论文汇总
 
-1818篇CVPR2025论文解读，涵盖 [图像生成(313篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(137篇)](multimodal_vlm/index.md){ .conf-featured-link }、[重建与渲染(121篇)](3d_reconstruction/index.md){ .conf-featured-link }、[人体理解(109篇)](human_understanding/index.md){ .conf-featured-link }、[语义分割(96篇)](segmentation/index.md){ .conf-featured-link }、[自动驾驶(93篇)](autonomous_driving/index.md){ .conf-featured-link }、[视频生成(88篇)](video_generation/index.md){ .conf-featured-link }、[医学图像(82篇)](medical_imaging/index.md){ .conf-featured-link }、[目标检测(38篇)](object_detection/index.md){ .conf-featured-link }、[图像恢复(44篇)](image_restoration/index.md){ .conf-featured-link }、[视频理解(70篇)](video_understanding/index.md){ .conf-featured-link }、[可解释性(22篇)](interpretability/index.md){ .conf-featured-link }、[遥感(12篇)](remote_sensing/index.md){ .conf-featured-link }等 45个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
+1818篇CVPR2025论文解读，涵盖 [图像生成(313篇)](image_generation/index.md){ .conf-featured-link }、[多模态 VLM(137篇)](multimodal_vlm/index.md){ .conf-featured-link }、[3D 重建与渲染(121篇)](3d_reconstruction/index.md){ .conf-featured-link }、[人体理解(109篇)](human_understanding/index.md){ .conf-featured-link }、[语义分割(96篇)](segmentation/index.md){ .conf-featured-link }、[自动驾驶(93篇)](autonomous_driving/index.md){ .conf-featured-link }、[视频生成(88篇)](video_generation/index.md){ .conf-featured-link }、[医学图像(82篇)](medical_imaging/index.md){ .conf-featured-link }、[目标检测(38篇)](object_detection/index.md){ .conf-featured-link }、[图像恢复(44篇)](image_restoration/index.md){ .conf-featured-link }、[视频理解(70篇)](video_understanding/index.md){ .conf-featured-link }、[可解释性(22篇)](interpretability/index.md){ .conf-featured-link }、[遥感(12篇)](remote_sensing/index.md){ .conf-featured-link }等 45个方向。每篇解读包括一句话总结、核心思想、方法详解、实验结果与局限性分析，帮助你5 分钟读懂一篇论文核心思想。
 
 <div class="conf-index" markdown>
 
@@ -333,7 +333,7 @@ item_total: 1818
 
 ---
 
-## 🧱 重建与渲染 (121) { #3d_reconstruction }
+## 🧱 3D 重建与渲染 (121) { #3d_reconstruction }
 
 - [3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting](3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting.md)
 - [Multi-view Reconstruction via SfM-guided Monocular Depth Estimation](3d_reconstruction/multi-view_reconstruction_via_sfm-guided_monocular_depth_estimation.md)
@@ -346,7 +346,7 @@ item_total: 1818
 - [High-fidelity 3D Object Generation from Single Image with RGBN-Volume Gaussian Reconstruction Model](3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r.md)
 - [Event Fields: Capturing Light Fields at High Speed, Resolution, and Dynamic Range](3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range.md)
 
-[查看全部121篇「重建与渲染」论文 →](3d_reconstruction/index.md)
+[查看全部121篇「3D 重建与渲染」论文 →](3d_reconstruction/index.md)
 
 ---
 
@@ -367,7 +367,7 @@ item_total: 1818
 
 ---
 
-## 🗺️ 3D 表示与场景理解 (47) { #3d_understanding }
+## 🗺️ 3D 场景理解 (47) { #3d_understanding }
 
 - [Open-Vocabulary Functional 3D Scene Graphs for Real-World Indoor Spaces](3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces.md)
 - [CrossOver: 3D Scene Cross-Modal Alignment](3d_understanding/crossover_3d_scene_cross-modal_alignment.md)
@@ -380,11 +380,11 @@ item_total: 1818
 - [BFANet: Revisiting 3D Semantic Segmentation with Boundary Feature Analysis](3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis.md)
 - [Relation3D: Enhancing Relation Modeling for Point Cloud Instance Segmentation](3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation.md)
 
-[查看全部47篇「3D 表示与场景理解」论文 →](3d_understanding/index.md)
+[查看全部47篇「3D 场景理解」论文 →](3d_understanding/index.md)
 
 ---
 
-## 📏 深度、法线与立体 (23) { #depth_stereo }
+## 📏 3D 深度与立体 (23) { #depth_stereo }
 
 - [FoundationStereo: Zero-Shot Stereo Matching](depth_stereo/foundationstereo_zero-shot_stereo_matching.md)
 - [Seurat: From Moving Points to Depth](depth_stereo/seurat_from_moving_points_to_depth.md)
@@ -397,11 +397,11 @@ item_total: 1818
 - [PS-EIP: Robust Photometric Stereo Based on Event Interval Profile](depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile.md)
 - [Blurry-Edges: Photon-Limited Depth Estimation from Defocused Boundaries](depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries.md)
 
-[查看全部23篇「深度、法线与立体」论文 →](depth_stereo/index.md)
+[查看全部23篇「3D 深度与立体」论文 →](depth_stereo/index.md)
 
 ---
 
-## 🧭 几何匹配与定位 (38) { #localization_slam }
+## 🧭 3D 定位与 SLAM (38) { #localization_slam }
 
 - [VGGT: Visual Geometry Grounded Transformer](localization_slam/vggt_visual_geometry_grounded_transformer.md)
 - [MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos](localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos.md)
@@ -414,7 +414,7 @@ item_total: 1818
 - [Matrix3D: Large Photogrammetry Model All-in-One](localization_slam/matrix3d_large_photogrammetry_model_all-in-one.md)
 - [MUSt3R: Multi-view Network for Stereo 3D Reconstruction](localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction.md)
 
-[查看全部38篇「几何匹配与定位」论文 →](localization_slam/index.md)
+[查看全部38篇「3D 定位与 SLAM」论文 →](localization_slam/index.md)
 
 ---
 
