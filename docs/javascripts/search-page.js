@@ -213,11 +213,11 @@
   // Site taxonomy labels; unknown historical slugs fall back to readable names.
   var AREA_LABELS = {
     "3d_vision": "3D 视觉",
-    "3d_reconstruction": "重建与渲染",
+    "3d_reconstruction": "3D 重建与渲染",
     "3d_generation": "3D 生成与编辑",
-    "3d_understanding": "3D 表示与场景理解",
-    "depth_stereo": "深度、法线与立体",
-    "localization_slam": "几何匹配与定位",
+    "3d_understanding": "3D 场景理解",
+    "depth_stereo": "3D 深度与立体",
+    "localization_slam": "3D 定位与 SLAM",
     "aigc_detection": "AIGC 检测",
     "anomaly_detection": "异常检测",
     "audio_speech": "音频/语音",
@@ -238,13 +238,15 @@
     "knowledge_editing": "知识编辑",
     "learning_theory": "学习理论",
     "llm_agent": "LLM Agent",
-    "llm_alignment": "对齐 / RLHF",
+    "llm_alignment": "对齐与后训练",
+    "llm_data": "LLM 数据",
     "llm_efficiency": "LLM 效率",
     "llm_evaluation": "LLM 评测",
     "llm_nlp": "LLM 其他",
     "llm_pretraining": "预训练",
     "llm_reasoning": "LLM Reasoning",
     "llm_safety": "安全",
+    "long_context": "LLM Context",
     "medical_imaging": "医学图像",
     "medical_nlp": "医疗 LLM",
     "model_compression": "模型压缩",
@@ -652,13 +654,12 @@
 
   // Site taxonomy plus legacy areas still linked from conference navigation.
   var AREA_GROUPS = [
-    ["LLM", ["llm_reasoning", "llm_agent", "llm_alignment", "llm_safety", "ai_safety", "hallucination", "llm_evaluation", "llm_efficiency", "llm_pretraining", "knowledge_editing", "llm_nlp"]],
-    ["LLM 应用", ["nlp_understanding", "nlp_generation", "dialogue", "multilingual_mt", "information_retrieval", "code_intelligence", "knowledge_graph", "financial_nlp", "information_extraction"]],
-    ["生成与多模态", ["image_generation", "video_generation", "multimodal_vlm", "vlm_reasoning", "vlm_efficiency", "audio_speech", "aigc_detection", "generative_models", "generative_model"]],
-    ["视觉感知", ["3d_vision", "3d_reconstruction", "3d_generation", "3d_understanding", "depth_stereo", "localization_slam", "object_detection", "segmentation", "image_restoration", "remote_sensing", "anomaly_detection", "human_understanding", "video_understanding"]],
-    ["决策与具身", ["autonomous_driving", "robotics", "reinforcement_learning", "recommender", "game_theory"]],
-    ["基础与理论", ["self_supervised", "optimization", "learning_theory", "causal_inference", "interpretability", "model_compression", "graph_learning", "federated_learning", "time_series", "active_learning", "bayesian_learning", "benchmarks", "combinatorial_optimization", "distributed_training", "neural_networks", "representation_learning", "tabular"]],
-    ["科学与跨学科", ["medical_imaging", "medical_nlp", "computational_biology", "physics", "scientific_computing", "earth_science", "signal_comm", "social_computing", "ai_for_science", "healthcare", "materials_science", "neuroscience", "quantum_computing"]],
+    ["大语言模型", ["llm_reasoning", "llm_agent", "llm_alignment", "llm_pretraining", "llm_data", "long_context", "llm_evaluation", "llm_efficiency", "information_retrieval", "code_intelligence", "multilingual_mt", "llm_nlp"]],
+    ["生成与多模态", ["image_generation", "video_generation", "multimodal_vlm", "vlm_reasoning", "vlm_efficiency", "audio_speech"]],
+    ["视觉、3D 与具身智能", ["robotics", "autonomous_driving", "3d_reconstruction", "3d_generation", "3d_understanding", "depth_stereo", "localization_slam", "object_detection", "segmentation", "image_restoration", "human_understanding", "video_understanding"]],
+    ["强化学习、压缩与理论", ["reinforcement_learning", "model_compression", "optimization", "learning_theory", "self_supervised", "causal_inference", "graph_learning", "time_series"]],
+    ["安全与可解释", ["llm_safety", "interpretability", "hallucination", "aigc_detection"]],
+    ["AI for Science 与应用", ["medical_imaging", "medical_nlp", "computational_biology", "physics", "remote_sensing", "recommender", "social_computing"]],
     ["其他", ["others"]],
   ];
 
