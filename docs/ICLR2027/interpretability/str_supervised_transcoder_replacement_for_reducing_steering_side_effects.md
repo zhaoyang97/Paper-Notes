@@ -13,17 +13,17 @@ tags:
   - "表征解耦"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STR: Supervised Transcoder Replacement for Reducing Steering Side Effects
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32519](https://arxiv.org/abs/2609.32519)  
 **OpenReview**: [https://openreview.net/forum?id=HNZY0zgzZX](https://openreview.net/forum?id=HNZY0zgzZX)  
 **领域**: 可解释性  
-**关键词**: 激活引导, 稀疏转换器, 引导副作用, 模型安全性, 表征解耦
+**关键词**: 激活引导, 稀疏转换器, 引导副作用, 模型安全性, 表征解耦  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/)  
 
 ## 一句话总结
 本文提出监督式转换器替换（STR），在引导层用稀疏 Transcoder 替换原始 MLP 并结合辅助引导向量做监督训练，使未内置安全保护目标的激活引导方法（如 CAA、SSV）也能在不改变自身拟合目标的前提下，将未见安全基准上的越狱攻击成功率从 42.46%/34.97% 降至 14.42%/12.91% 同时保持甚至提升目标控制效用。

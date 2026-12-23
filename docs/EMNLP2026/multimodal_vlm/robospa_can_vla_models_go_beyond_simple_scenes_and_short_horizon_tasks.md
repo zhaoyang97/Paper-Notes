@@ -13,17 +13,17 @@ tags:
   - "基准测试与诊断"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RoboSPA: Can VLA Models Go Beyond Simple Scenes and Short-Horizon Tasks?
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/](https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1021/)  
 **代码**: [https://github.com/fanzhenxuan/RoboSPA](https://github.com/fanzhenxuan/RoboSPA)  
 **领域**: 多模态VLM  
-**关键词**: 具身智能, VLA模型, 细粒度空间推理, 长程流程规划, 基准测试与诊断
+**关键词**: 具身智能, VLA模型, 细粒度空间推理, 长程流程规划, 基准测试与诊断  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/](https://papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/)  
 
 ## 一句话总结
 针对现有 VLA 模型评测过度局限于结构化简单场景与短程任务的问题，本文提出了包含 56 个基础任务、5 个难度等级（280 个任务变体）和 52.7 万条专家轨迹的具身操作基准 RoboSPA，通过目标归一化精度与步骤级进度等诊断指标，系统揭示了主流模型在细粒度空间定位、长程执行与记忆密集规划中的性能坍塌。

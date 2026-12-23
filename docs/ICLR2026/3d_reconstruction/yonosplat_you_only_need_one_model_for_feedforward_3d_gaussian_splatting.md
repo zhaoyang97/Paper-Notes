@@ -13,18 +13,18 @@ tags:
   - "内参预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # YoNoSplat: You Only Need One Model for Feedforward 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ImRhA9xmay](https://openreview.net/forum?id=ImRhA9xmay)  
 **项目页**: [botaoye.github.io/yonosplat](https://botaoye.github.io/yonosplat/)  
 **代码**: 待确认（项目页未给出明确仓库链接，⚠️ 以原文为准）  
 **领域**: 重建与渲染  
-**关键词**: 前馈3D高斯、无位姿重建、混合强迫训练、尺度歧义、内参预测
+**关键词**: 前馈3D高斯、无位姿重建、混合强迫训练、尺度歧义、内参预测  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/)  
 
 ## 一句话总结
 YoNoSplat 用一个前馈模型，从任意数量、无位姿、无标定的多视图图像里直接预测每视图局部 3D 高斯 + 相机位姿 + 内参，再聚合成全局场景；靠"混合强迫（mix-forcing）"训练策略和成对距离归一化 + 内参条件嵌入两招，解决位姿/几何纠缠和尺度歧义，在有位姿/无位姿两种设定下都做到 SOTA，100 张图 2.69 秒重建一个场景。

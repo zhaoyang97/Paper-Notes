@@ -13,18 +13,18 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When and How Much to Imagine: Adaptive Test-Time Scaling with World Models for Visual Spatial Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08236](https://arxiv.org/abs/2602.08236)  
 **论文**: [https://arxiv.org/abs/2602.08236](https://arxiv.org/abs/2602.08236)  
 **代码**: [https://adaptive-visual-tts.github.io](https://adaptive-visual-tts.github.io)  
 **领域**: VLM 推理  
-**关键词**: 视觉空间推理, 世界模型, 测试时计算扩展, 自适应门控, GRPO
+**关键词**: 视觉空间推理, 世界模型, 测试时计算扩展, 自适应门控, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/)  
 
 ## 一句话总结
 针对多模态大模型在空间推理中无节制调用世界模型导致算力浪费与幻觉噪声的痛点，本文提出了自适应测试时视觉想象控制框架 AVIC 及基于 GRPO 强化学习训练的 AVIC-R，实现了根据视觉充分性自适应决定“何时想象”与“想象多少”，以更低的世界模型调用次数和语言 token 消耗超越了常开想象基线与强商业模型。

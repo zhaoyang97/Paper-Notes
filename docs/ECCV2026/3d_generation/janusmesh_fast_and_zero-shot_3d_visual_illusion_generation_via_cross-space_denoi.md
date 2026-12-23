@@ -13,18 +13,18 @@ tags:
   - "视角约束纹理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JanusMesh: Fast and Zero-Shot 3D Visual Illusion Generation via Cross-Space Denoising
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.20563](https://arxiv.org/abs/2606.20563)  
 **项目页面**: https://siang1105.github.io/JanusMesh.github.io/  
 **代码**: 暂无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D视觉幻觉, 零样本生成, 跨空间去噪, SDF融合, 视角约束纹理
+**关键词**: 3D视觉幻觉, 零样本生成, 跨空间去噪, SDF融合, 视角约束纹理  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/)  
 
 ## 一句话总结
 JanusMesh 提出一个零样本两阶段框架，利用 TRELLIS 结构化 3D 隐空间的双分支去噪与 SDF 融合生成多语义几何体，再通过视角约束的纹理合成赋予各视角对应的外观，在 3–5 分钟内即可生成高质量 3D 视觉幻觉网格。

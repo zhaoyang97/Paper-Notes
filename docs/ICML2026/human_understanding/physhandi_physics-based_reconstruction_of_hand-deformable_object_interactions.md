@@ -13,17 +13,17 @@ tags:
   - "逆向物理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhysHanDI: Physics-Based Reconstruction of Hand-Deformable Object Interactions
 
-**网页版**: [https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09538](https://arxiv.org/abs/2605.09538)  
 **代码**: 未公开  
 **领域**: 人体理解  
-**关键词**: 手物交互、可变形物体、Spring-Mass、MANO、逆向物理
+**关键词**: 手物交互、可变形物体、Spring-Mass、MANO、逆向物理  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/)  
 
 ## 一句话总结
 本文提出 PhysHanDI，把 MANO 手模型和 Spring-Mass 软体模型耦合起来，用稠密手网格驱动可变形物体的物理仿真，并反向利用物体仿真去精化手的重建，在稀疏视角 RGB-D 视频上同时拿到了手和软物的稠密 3D 重建 SOTA。

@@ -7,17 +7,17 @@ tags:
   - "3D生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Topology-Preserved Auto-regressive Mesh Generation in the Manner of Weaving Silk
 
-- **网页版**: [https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/](https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/)
 - **会议**: ICLR 2026
 - **arXiv**: [2507.02477](https://arxiv.org/abs/2507.02477)
 - **代码**: [项目页面](https://gaochao-s.github.io/pages/MeshSilksong/)
 - **领域**: 3D 视觉 / Mesh 生成
 - **关键词**: Mesh Generation, Auto-regressive, Topology Preservation, Mesh Tokenization, Manifold, Watertight
+- **网页版**: [https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/](https://papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/)
 
 ## 一句话总结
 

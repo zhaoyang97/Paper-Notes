@@ -13,18 +13,18 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MOON: Learning When to Forget and How to Move On in Vision-and-Language Navigation
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.33546](https://arxiv.org/abs/2610.33546)  
 **OpenReview**: [https://openreview.net/forum?id=enCg96m4Dp](https://openreview.net/forum?id=enCg96m4Dp)  
 **代码**: [https://github.com/AutoLab-SAI-SJTU/MOON](https://github.com/AutoLab-SAI-SJTU/MOON)  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉语言导航, 偏航恢复, 行为惯性, 历史遗忘, GRPO
+**关键词**: 视觉语言导航, 偏航恢复, 行为惯性, 历史遗忘, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/)  
 
 ## 一句话总结
 针对视觉语言导航策略偏航后被视觉历史锁死而拒绝转向的「行为惯性」问题，MOON 在冻结的导航策略上仅增加不到 1% 的双 LoRA 参数（共形校准偏航评判器 + GRPO 恢复策略），学会「何时清空历史」与「清空后如何恢复」，在 R2R-CE 和 RxR-CE 上分别将基线成功率提升 5.2 和 6.0 个百分点，且无需重训即可在零样本 HM3D-OVON 上提升 16.5 个百分点。

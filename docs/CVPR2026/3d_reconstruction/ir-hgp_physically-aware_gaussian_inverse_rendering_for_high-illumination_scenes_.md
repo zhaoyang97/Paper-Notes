@@ -14,17 +14,17 @@ tags:
   - "HDR色调映射"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IR-HGP: Physically-Aware Gaussian Inverse Rendering for High-Illumination Scenes via Generative Priors
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅、逆向渲染、高光照场景、可见性分解、扩散光照先验、HDR色调映射
+**关键词**: 3D高斯泼溅、逆向渲染、高光照场景、可见性分解、扩散光照先验、HDR色调映射  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/)  
 
 ## 一句话总结
 IR-HGP 用三个协同模块（混合可见性分解 HVD、生成式光照先验 GIFP、物理感知辐射校正 PARC）把 3DGS 逆向渲染拓展到强光照/强镜面反射场景，解决"阴影和高光被烘焙进材质"的难题，在重光照和新视角合成上达到 SOTA（合成集均值 PSNR 33.61），同时保持实时渲染。

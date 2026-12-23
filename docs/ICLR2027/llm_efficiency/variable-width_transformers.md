@@ -13,18 +13,18 @@ tags:
   - "KV 缓存压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Variable-Width Transformers
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.18246](https://arxiv.org/abs/2606.18246)  
 **OpenReview**: [https://openreview.net/forum?id=6pbC57phxh](https://openreview.net/forum?id=6pbC57phxh)  
 **代码**: [https://github.com/ZhaofengWu/variable-width-transformers](https://github.com/ZhaofengWu/variable-width-transformers)  
 **领域**: LLM 效率  
-**关键词**: 可变宽度 Transformer, 非均匀容量分配, 残差流缩放, 预训练扩展律, KV 缓存压缩
+**关键词**: 可变宽度 Transformer, 非均匀容量分配, 残差流缩放, 预训练扩展律, KV 缓存压缩  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/)  
 
 ## 一句话总结
 本文打破 Transformer 各层等宽的默认假设，提出早晚层宽、中间层窄的 $\times$ 形可变宽度架构 `><former` 与无参数残差流延续缩放机制，在 200M 至 2B 稠密模型及 3B/1B MoE 上以更低 FLOPs 和更小 KV 缓存持续优于等参数等宽基线（拟合扩展律下达到同等损失可省 22% FLOPs 与 15% KV 缓存）。

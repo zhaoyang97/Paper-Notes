@@ -12,17 +12,17 @@ tags:
   - "One-Shot"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OS-FED: One Snapshot Is All You Need
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_OS-Fed_One_Snapshot_Is_All_You_Need_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: 联邦学习, 通信效率, 梯度压缩, 数据蒸馏, One-Shot
+**关键词**: 联邦学习, 通信效率, 梯度压缩, 数据蒸馏, One-Shot  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/)  
 
 ## 一句话总结
 OS-FED 把客户端整段本地训练的累积梯度"画"成一张 224×224 的合成图像 + 一组可学习标签（一个 snapshot），每轮只传这一张图，服务器单步前反传就能恢复并聚合全局更新，相比 SOTA 把通信量降 1.5–16×、收敛加快 18–45%。

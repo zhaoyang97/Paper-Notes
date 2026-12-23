@@ -13,17 +13,17 @@ tags:
   - "高斯混合模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Kaleidoscopic Scintillation Event Imaging
 
-**网页版**: [https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/](https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bocchieri_Kaleidoscopic_Scintillation_Event_Imaging_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bocchs.github.io/kaleidoscopic_scintillator)  
 **领域**: 其他  
-**关键词**: 闪烁体, 单光子相机, 万花筒成像, 3D 定位, 高斯混合模型
+**关键词**: 闪烁体, 单光子相机, 万花筒成像, 3D 定位, 高斯混合模型  
+**网页版**: [https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/](https://papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/)  
 
 ## 一句话总结
 把辐射探测重新表述为一个计算机视觉问题：用一个"万花筒"形（四面镜面的金字塔）闪烁体，让单次闪烁事件在单光子相机里同时成出"直射像 + 多个镜像反射像"，再用一个所有分量都由事件 3D 坐标 $p_0$ 参数化的高斯混合模型 + EM 算法反解出事件的三维位置，在极端缺光（每个事件几十个光子）条件下把 3D 定位误差从约 0.8 mm 压到约 0.14 mm。

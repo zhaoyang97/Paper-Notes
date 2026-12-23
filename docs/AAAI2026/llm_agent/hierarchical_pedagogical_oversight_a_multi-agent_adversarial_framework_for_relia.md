@@ -13,17 +13,17 @@ tags:
   - "辩论协议"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical Pedagogical Oversight: A Multi-Agent Adversarial Framework for Reliable AI Tutoring
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22496](https://arxiv.org/abs/2512.22496)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 多智能体对抗框架, 教育AI, 谄媚性, 教学质量评估, 辩论协议
+**关键词**: 多智能体对抗框架, 教育AI, 谄媚性, 教学质量评估, 辩论协议  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/)  
 
 ## 一句话总结
 

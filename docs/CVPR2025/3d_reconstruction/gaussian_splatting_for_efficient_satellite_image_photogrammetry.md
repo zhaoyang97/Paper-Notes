@@ -13,17 +13,17 @@ tags:
   - "遥感"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gaussian Splatting for Efficient Satellite Image Photogrammetry (EOGS)
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.13047](https://arxiv.org/abs/2412.13047)  
 **代码**: [https://mezzelfo.github.io/EOGS/](https://mezzelfo.github.io/EOGS/)  
 **领域**: 重建与渲染  
-**关键词**: 高斯溅射, 卫星摄影测量, 数字高程模型, 阴影建模, 遥感
+**关键词**: 高斯溅射, 卫星摄影测量, 数字高程模型, 阴影建模, 遥感  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/)  
 
 ## 一句话总结
 本文提出 EOGS，首个基于 3D 高斯溅射的地球观测框架，通过仿射相机近似、阴影映射和三种正则化策略，在卫星图像三维重建任务上达到与 EO-NeRF 相当的精度，同时训练速度快 300 倍（3 分钟 vs 15 小时）。

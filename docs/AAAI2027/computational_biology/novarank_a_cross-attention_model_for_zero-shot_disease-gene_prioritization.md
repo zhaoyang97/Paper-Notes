@@ -12,16 +12,16 @@ tags:
   - "正例-未标注学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization
 
-**网页版**: [https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.06905](https://arxiv.org/abs/2612.06905)  
 **领域**: 计算生物  
 **关键词**: 基因优先级排序、零样本、交叉注意力、正例-未标注学习  
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/)  
 
 ## 一句话总结
 

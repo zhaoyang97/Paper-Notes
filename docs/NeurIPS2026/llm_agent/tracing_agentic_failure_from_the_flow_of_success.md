@@ -12,18 +12,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tracing Agentic Failure from the Flow of Success
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.12747](https://arxiv.org/abs/2607.12747)  
 **OpenReview**: [https://openreview.net/forum?id=dPFKov09YE](https://openreview.net/forum?id=dPFKov09YE)  
 **代码**: [https://github.com/deeplearning-wisc/OAT](https://github.com/deeplearning-wisc/OAT)  
 **领域**: LLM Agent  
-**关键词**: 故障归因, 智能体系统, 单类学习, 神经受控微分方程, 异常检测
+**关键词**: 故障归因, 智能体系统, 单类学习, 神经受控微分方程, 异常检测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/)  
 
 ## 一句话总结
 针对大语言模型智能体长程任务故障定位难题，本文提出基于神经受控微分方程（Neural CDE）的无监督故障归因方法 Oat，仅在成功轨迹上学习正常潜在动态流，推理时无需调用大模型即可毫秒级精确定位失败步骤。

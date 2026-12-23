@@ -7,17 +7,17 @@ tags:
   - "模型压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StepFun-Formalizer: Unlocking the Autoformalization Potential of LLMs Through Knowledge-Reasoning Fusion
 
-- **网页版**: [https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/)
 - **会议**: AAAI 2026
 - **arXiv**: [2508.04440](https://arxiv.org/abs/2508.04440)
 - **代码**: [stepfun-ai/StepFun-Formalizer](https://github.com/stepfun-ai/StepFun-Formalizer)
 - **领域**: 自动形式化 / 数学推理
 - **关键词**: Autoformalization, Lean 4, 知识蒸馏, 推理模板, RLVR, SFT, 形式化验证
+- **网页版**: [https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/)
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "机器人具身智能"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EgoTac: In-the-wild Tactile Prediction from Egocentric Vision
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.15060](https://arxiv.org/abs/2608.15060)  
 **代码**: [https://egotac.github.io/](https://egotac.github.io/)  
 **领域**: 机器人  
-**关键词**: 触觉预测、第一人称视觉、MANO手部拓扑、多模态学习、机器人具身智能
+**关键词**: 触觉预测、第一人称视觉、MANO手部拓扑、多模态学习、机器人具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/)  
 
 ## 一句话总结
 EgoTac 构建了首个对齐到双手机器人/人手 MANO 拓扑网格的 570 万级多模态触觉-接触数据集，并设计了结合时序视觉注意力与自适应层归一化（AdaLN）解码器的视觉到触觉模型，实现了在野外第一人称视频下对双手连续法向力场与接触状态的端到端联合预测。

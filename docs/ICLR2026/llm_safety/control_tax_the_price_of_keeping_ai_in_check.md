@@ -13,17 +13,17 @@ tags:
   - "审计预算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Control Tax: The Price of Keeping AI in Check
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BpyR6Wkl1c](https://openreview.net/forum?id=BpyR6Wkl1c)  
 **代码**: https://github.com/MikhailTerekhov/control-tax-code  
 **领域**: 安全  
-**关键词**: AI 控制, 可信监控, 代码后门, 博弈论, 审计预算
+**关键词**: AI 控制, 可信监控, 代码后门, 博弈论, 审计预算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/)  
 
 ## 一句话总结
 这篇论文提出"控制税（Control Tax）"——即把 AI 控制（AIC）措施接入流水线所需付出的运营与金钱成本，先用 APPS 代码后门任务实测一批前沿模型当 monitor 的 ROC 性能，再用博弈论把这些 ROC 曲线翻译成"给定审计预算下的安全概率"，最终画出"安全 vs 监控花费"的帕累托前沿，告诉实践者最贵的监控器并不一定最安全。

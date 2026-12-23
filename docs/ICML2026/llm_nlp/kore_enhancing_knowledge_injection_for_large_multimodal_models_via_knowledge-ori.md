@@ -13,17 +13,17 @@ tags:
   - "数据增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.19316](https://arxiv.org/abs/2510.19316)  
 **代码**: 未明确（论文提及"接受后公开"）  
 **领域**: LLM 其他  
-**关键词**: 知识注入, 多模态大模型, 灾难性遗忘, 零空间投影, 数据增强
+**关键词**: 知识注入, 多模态大模型, 灾难性遗忘, 零空间投影, 数据增强  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/)  
 
 ## 一句话总结
 KORE 通过两阶段"知识导向控制"为 LMM 注入新知识 — 一边把单条事实自动扩成结构化的多轮对话+指令任务（提升泛化），一边用先前知识的协方差矩阵零空间初始化 LoRA 适配器（最小化对旧能力的干扰），在 LLaVA-v1.5 / Qwen2.5-VL 上同时实现强适配和强保留。

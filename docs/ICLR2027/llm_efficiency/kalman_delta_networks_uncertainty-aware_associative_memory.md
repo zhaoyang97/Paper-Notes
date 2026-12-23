@@ -13,17 +13,17 @@ tags:
   - "不确定性估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Kalman Delta Networks: Uncertainty-aware Associative Memory
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.07816](https://arxiv.org/abs/2609.07816)  
 **代码**: [https://github.com/ngocbh/kalman-delta-networks](https://github.com/ngocbh/kalman-delta-networks)  
 **领域**: LLM效率  
-**关键词**: 线性注意力, 状态空间模型, 卡尔曼滤波, 关联记忆, 不确定性估计
+**关键词**: 线性注意力, 状态空间模型, 卡尔曼滤波, 关联记忆, 不确定性估计  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/)  
 
 ## 一句话总结
 本文提出 Kalman Delta Networks（KDN），将线性注意力的关联记忆建模为线性高斯状态空间模型，通过可并行扫描的对角与各向同性卡尔曼滤波显式追踪记忆不确定性以自适应调节写入增益，在 750M 和 1.3B 预训练规模下全面超越 KDA、GDN-2 与 Mamba-3 等循环基线。

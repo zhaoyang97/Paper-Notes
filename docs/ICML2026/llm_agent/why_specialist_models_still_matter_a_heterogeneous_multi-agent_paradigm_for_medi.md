@@ -13,17 +13,17 @@ tags:
   - "证据融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/)  
 **会议**: ICML2026  
 **arXiv**: [2605.29744](https://arxiv.org/abs/2605.29744)  
 **代码**: 未见公开代码  
 **领域**: LLM Agent  
 **关键词**: 医疗多智能体, 专科模型, 临床决策支持, 不确定性路由, 证据融合  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/)  
 
 ## 一句话总结
 HetMedAgent 将通用 LLM、模态专科模型和临床医生组织成异构多智能体系统，通过冲突感知证据融合与不确定性路由，在心血管和胸片临床决策任务上证明专科模型与人类监督仍是医疗 AI 中不可替代的组成部分。

@@ -13,16 +13,16 @@ tags:
   - "视觉评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Improve Multi-Instruction Image Editing with Multimodal Structured Reasoning Runtime Control
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/](https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2603.16967](https://arxiv.org/abs/2603.16967)  
 **领域**: LLM Agent  
 **关键词**: 多指令图像编辑、智能体运行时、结构化推理、状态回溯、视觉评估  
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/](https://papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/)  
 
 ## 一句话总结
 

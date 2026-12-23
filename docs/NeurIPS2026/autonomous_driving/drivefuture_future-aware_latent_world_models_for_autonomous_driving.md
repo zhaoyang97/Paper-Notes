@@ -12,17 +12,17 @@ tags:
   - "NAVSIM基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DriveFuture: Future-Aware Latent World Models for Autonomous Driving
 
-**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09701](https://arxiv.org/abs/2605.09701)  
 **OpenReview**: [https://openreview.net/forum?id=tITD5xFjY8](https://openreview.net/forum?id=tITD5xFjY8)  
 **领域**: 自动驾驶  
 **关键词**: 自动驾驶, 潜在世界模型, 扩散轨迹规划, 未来条件引导, NAVSIM基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/)  
 
 ## 一句话总结
 DriveFuture 针对端到端自动驾驶中潜在世界模型仅作为未来预测目标而未直接参与决策的瓶颈，提出将真实/预测的未来潜在状态显式作为扩散规划器的双重条件，配合渐进式前瞻引导（PFG）打破推理期循环依赖，在 NAVSIM-v2 navhard 榜单取得 55.5 EPDMS 的 SOTA 表现。

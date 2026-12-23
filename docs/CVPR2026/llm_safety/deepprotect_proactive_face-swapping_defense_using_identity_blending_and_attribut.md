@@ -13,17 +13,17 @@ tags:
   - "GAN"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DeepProtect: Proactive Face-Swapping Defense using Identity Blending and Attribute Distortion
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_DeepProtect_Proactive_Face-Swapping_Defense_using_Identity_Blending_and_Attribute_Distortion_CVPR_2026_paper.html)  
 **代码**: https://github.com/BACKAI/DeepProtect  
 **领域**: 安全  
 **关键词**: 主动防御, 换脸 deepfake, 身份混合, 对抗水印, StyleGAN W+ 空间  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/)  
 
 ## 一句话总结
 DeepProtect 在上传人脸前给图像「打预防针」：先在 StyleGAN 的 W+ 隐空间把目标身份和若干视觉相似但身份不同的人脸做逐通道混合、稀释掉可被提取的身份特征，再沿文本提示指定的人脸部件（如鼻子、眉毛）方向嵌入不可见对抗水印，使得后续任何换脸模型生成的 deepfake 都被破坏，同时保护图本身几乎看不出改动。

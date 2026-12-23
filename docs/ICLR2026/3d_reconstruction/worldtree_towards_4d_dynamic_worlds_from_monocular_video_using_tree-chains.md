@@ -13,17 +13,17 @@ tags:
   - "树结构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WorldTree: Towards 4D Dynamic Worlds from Monocular Video Using Tree-Chains
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026](https://openreview.net/)（⚠️ 以原文为准）  
 **代码**: https://github.com/iCVTEAM/WorldTree  
 **领域**: 重建与渲染  
-**关键词**: 单目动态重建, 4D 重建, 3D Gaussian Splatting, 时序分层, 树结构
+**关键词**: 单目动态重建, 4D 重建, 3D Gaussian Splatting, 时序分层, 树结构  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/)  
 
 ## 一句话总结
 WorldTree 用一棵「时序划分树」把单目视频按时间二分成由粗到细的子区间逐层优化，再用「空间祖先链」把每个子节点和它的所有祖先节点串起来做空间互补与运动表征特化，从而在单目动态重建上同时解决「全局时序优化」和「层级空间耦合」两大顽疾，LPIPS 在 NVIDIA-LS 上比次优方法降 8.26%、mLPIPS 在 DyCheck 上降 9.09%。

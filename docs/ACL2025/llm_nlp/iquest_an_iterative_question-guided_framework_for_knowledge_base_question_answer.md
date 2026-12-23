@@ -13,17 +13,17 @@ tags:
   - "实体探索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # iQUEST: An Iterative Question-Guided Framework for Knowledge Base Question Answering
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/](https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01784](https://arxiv.org/abs/2506.01784)  
 **代码**: [GitHub](https://github.com/Wangshuaiia/iQUEST)  
 **领域**: LLM 其他  
-**关键词**: 知识图谱问答, 多跳推理, 子问题引导, GNN, 实体探索
+**关键词**: 知识图谱问答, 多跳推理, 子问题引导, GNN, 实体探索  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/](https://papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/)  
 
 ## 一句话总结
 

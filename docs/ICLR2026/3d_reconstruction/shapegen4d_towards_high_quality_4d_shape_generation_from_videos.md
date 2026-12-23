@@ -13,17 +13,17 @@ tags:
   - "网格序列"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ShapeGen4D: Towards High Quality 4D Shape Generation from Videos
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r9AJisFLLo](https://openreview.net/forum?id=r9AJisFLLo)  
 **项目页**: [https://shapegen4d.github.io/](https://shapegen4d.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 4D形状生成, 视频条件生成, 潜在扩散Transformer, 时序一致性, 网格序列
+**关键词**: 4D形状生成, 视频条件生成, 潜在扩散Transformer, 时序一致性, 网格序列  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/)  
 
 ## 一句话总结
 ShapeGen4D 把一个大规模预训练的 3D 形状扩散模型直接改造成「视频→4D 网格序列」的前馈生成器，通过时序对齐的潜在编码、时空注意力和跨帧共享噪声三招，端到端生成几何一致、能处理拓扑变化与体积涨缩的动态网格序列，几何精度全面超过 L4GM、V2M4、GVFD 等基线。

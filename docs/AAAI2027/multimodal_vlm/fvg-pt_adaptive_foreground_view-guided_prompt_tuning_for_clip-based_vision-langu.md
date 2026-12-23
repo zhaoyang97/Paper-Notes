@@ -13,17 +13,17 @@ tags:
   - "少样本分类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FVG-PT: Adaptive Foreground View-Guided Prompt Tuning for CLIP-based Vision-Language Models
 
-**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2603.08708](https://arxiv.org/abs/2603.08708)  
 **代码**: [https://github.com/JREion/FVG-PT](https://github.com/JREion/FVG-PT)  
 **领域**: 多模态VLM  
 **关键词**: 提示调优、前景蒸馏、图文对齐、先验校准、少样本分类  
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/)  
 
 ## 一句话总结
 

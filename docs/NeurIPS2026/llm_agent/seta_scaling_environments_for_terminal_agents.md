@@ -13,18 +13,18 @@ tags:
   - "自动可执行评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SETA: Scaling Environments for Terminal Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/](https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.10891](https://arxiv.org/abs/2607.10891)  
 **OpenReview**: [https://openreview.net/forum?id=9UIuxqt9cc](https://openreview.net/forum?id=9UIuxqt9cc)  
 **代码**: [https://github.com/camel-ai/seta](https://github.com/camel-ai/seta)  
 **领域**: LLM Agent  
-**关键词**: 终端智能体, 强化学习, 环境合成, 自适应演化, 自动可执行评测
+**关键词**: 终端智能体, 强化学习, 环境合成, 自适应演化, 自动可执行评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/](https://papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/)  
 
 ## 一句话总结
 针对终端交互智能体缺乏规模化训练环境与可靠验证信号的瓶颈，本文提出 SETA 框架，通过源自多样人类真实问答的 SETA-Synth 与基于模型能力边界动态调控难度与多样性的 SETA-Evol，构建出包含 4,567 个可执行且带单元测试的开源终端强化学习环境集 SETA-Env，在 Qwen3-8B 与 DeepSeek-V4-Flash 上显著刷新了 Terminal-Bench 2.0 评测表现。

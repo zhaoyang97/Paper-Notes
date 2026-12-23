@@ -12,17 +12,17 @@ tags:
   - "模型异构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SubFLOT：基于最优传输的高效个性化联邦学习子模型抽取
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Submodel_Extraction_for_Efficient_and_Personalized_Federated_Learning_via_Optimal_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: 联邦学习, 网络剪枝, 最优传输, 个性化, 模型异构
+**关键词**: 联邦学习, 网络剪枝, 最优传输, 个性化, 模型异构  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/)  
 
 ## 一句话总结
 SubFLOT 把"个性化剪枝"从客户端搬到服务端：用客户端的历史模型当作本地数据分布的代理，靠最优传输（Wasserstein 距离最小化）在服务端就为每个设备裁出贴合它数据的异构子模型，再配一个随剪枝率自适应的正则项稳住本地训练、一个同款 OT 对齐的聚合模块缓解参数漂移，在 8 个数据集上大幅超过 9 个 SOTA 联邦剪枝方法。

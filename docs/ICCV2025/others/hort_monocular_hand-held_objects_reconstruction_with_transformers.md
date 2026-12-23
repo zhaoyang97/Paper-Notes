@@ -7,12 +7,10 @@ tags:
   - "其他"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HORT: Monocular Hand-held Objects Reconstruction with Transformers
-
-**网页版**: [https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [https://zerchen.github.io/projects/hort.html](https://zerchen.github.io/projects/hort.html)
 - **领域**: 3D视觉 / 手持物体重建
 - **关键词**: Hand-Object Reconstruction, Point Cloud, Transformer, Coarse-to-Fine, Monocular 3D
+- **网页版**: [https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/)
 
 ## 一句话总结
 提出 HORT，基于 Transformer 的粗到细框架，从单目图像高效重建手持物体的稠密3D点云，通过整合图像特征和3D手部几何信息联合预测物体点云及其相对手部的位姿，在准确率和推理速度上均达到 SOTA。

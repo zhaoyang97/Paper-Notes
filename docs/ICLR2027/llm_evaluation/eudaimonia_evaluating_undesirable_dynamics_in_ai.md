@@ -13,17 +13,17 @@ tags:
   - "多轮对话安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EUDAIMONIA: Evaluating Undesirable Dynamics in AI
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.30654](https://arxiv.org/abs/2605.30654)  
 **OpenReview**: [https://openreview.net/forum?id=FjFgIPVp2X](https://openreview.net/forum?id=FjFgIPVp2X)  
 **领域**: LLM 评测  
-**关键词**: 社会对齐评测, 拟人化与情感依赖, 真实对话基准, LLM-as-a-Judge, 多轮对话安全
+**关键词**: 社会对齐评测, 拟人化与情感依赖, 真实对话基准, LLM-as-a-Judge, 多轮对话安全  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/)  
 
 ## 一句话总结
 本文提出面向人机社交边界的 Social AI Design Code，并基于 WildChat 真实对话通过弱到强级联过滤、多模型联合重标注与受控改写构建了包含 969 条首轮查询（3,147 项违规检测）及 229 段留存多轮对话（728 项检测）的 EUDAIMONIA 基准，在 26 个主流 LLM 上揭示了能力提升与延伸思考均不能自动消除社交对齐风险。

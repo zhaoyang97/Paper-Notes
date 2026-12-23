@@ -13,17 +13,17 @@ tags:
   - "LLaMA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PointLLM: Empowering Large Language Models to Understand Point Clouds
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)  
 **会议**: ECCV2024  
 **arXiv**: [2308.16911](https://arxiv.org/abs/2308.16911)  
 **代码**: [https://github.com/OpenRobotLab/PointLLM](https://github.com/OpenRobotLab/PointLLM)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云理解, 多模态LLM, 3D物体描述, 指令微调, LLaMA
+**关键词**: 点云理解, 多模态LLM, 3D物体描述, 指令微调, LLaMA  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)  
 
 ## 一句话总结
 将点云编码器（Point-BERT）通过 MLP 投影层对接 LLaMA 大语言模型，构建 PointLLM；利用 730K 指令数据（660K 简述 + 70K 复杂指令）两阶段训练后，在 3D 物体分类上达到 53.4% 生成式准确率（超越 LLaVA-13B 的 44.2%），在物体描述任务上人类评估胜率 55%（超越人工标注）。

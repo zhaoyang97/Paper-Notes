@@ -13,17 +13,17 @@ tags:
   - "ModernBERT 过滤"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EDUMATH: Generating Standards-aligned Educational Math Word Problems
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.06965](https://arxiv.org/abs/2510.06965)  
 **代码**: https://github.com/bryanchrist/EDUMATH  
 **领域**: LLM 其他  
-**关键词**: 数学应用题生成、标准对齐、教师标注、KTO、ModernBERT 过滤
+**关键词**: 数学应用题生成、标准对齐、教师标注、KTO、ModernBERT 过滤  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/)  
 
 ## 一句话总结
 作者把"按 K-12 数学课程标准生成应用题（MWP）"任务系统化，搜集了 11,000+ 由真实美国教师标注的 MWP 训练数据 STEM，用 SFT + KTO + ModernBERT 过滤训出 EDUMATH-12B/30B 两个开源 SOTA 生成器，并在 3-5 年级真实学生身上做了第一个 RCT，发现学生在 LLM 题与人写题上正确率相当但**几乎一致偏好定制 LLM 题**。

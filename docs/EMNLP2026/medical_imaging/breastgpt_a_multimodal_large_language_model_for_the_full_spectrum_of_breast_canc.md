@@ -13,17 +13,17 @@ tags:
   - "BreastStage基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.740/)  
 **代码**: [https://yangyy-liu.github.io/BreastGPT.io](https://yangyy-liu.github.io/BreastGPT.io)  
 **领域**: 医学图像  
-**关键词**: 医疗多模态大模型、乳腺癌临床全流程、双分支视觉编码、概念保持视觉压缩、BreastStage基准
+**关键词**: 医疗多模态大模型、乳腺癌临床全流程、双分支视觉编码、概念保持视觉压缩、BreastStage基准  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/)  
 
 ## 一句话总结
 针对现有医疗多模态大模型局限于单一模态和孤立临床阶段的缺陷，BreastGPT 提出了贯穿乳腺癌筛查、诊断到治疗规划全流程的多模态大模型，通过双分支视觉编码与基于概念覆盖的无训练视觉 Token 压缩机制，统一处理放射学影像与十亿像素级病理全切片图像（WSI），在提出的 BreastStage-Bench 上大幅超越通用与专用多模态模型。

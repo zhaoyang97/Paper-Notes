@@ -13,18 +13,18 @@ tags:
   - "免训练高分辨率生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SEGA: Spectral-Energy Guided Attention for Resolution Extrapolation in Diffusion Transformers
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22668](https://arxiv.org/abs/2605.22668)  
 **OpenReview**: [https://openreview.net/forum?id=IUujREirW0](https://openreview.net/forum?id=IUujREirW0)  
 **代码**: [https://rajabi2001.github.io/sega/](https://rajabi2001.github.io/sega/)  
 **领域**: 图像生成  
-**关键词**: 扩散Transformer, 分辨率外推, 旋转位置编码, 频域能量引导, 免训练高分辨率生成
+**关键词**: 扩散Transformer, 分辨率外推, 旋转位置编码, 频域能量引导, 免训练高分辨率生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/)  
 
 ## 一句话总结
 针对 DiT 在推理期外推至超训练分辨率时注意力稀释与频带缩放失衡的问题，提出免训练的 SEGA 方法，通过潜变量频谱分析自适应调节各 RoPE 维度的注意力缩放尺度，在无需微调的前提下显著改善 4K/超高分辨率生成的全局结构与细节质感。

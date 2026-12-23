@@ -13,19 +13,19 @@ tags:
   - "分布对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond SFT-to-RL: Pre-alignment via Black-box On-policy Distillation for Multimodal RL
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.28123](https://arxiv.org/abs/2604.28123)  
 **OpenReview**: [https://openreview.net/forum?id=NrU0jOBYTv](https://openreview.net/forum?id=NrU0jOBYTv)  
 **论文**: [https://arxiv.org/abs/2604.28123](https://arxiv.org/abs/2604.28123)  
 **代码**: [https://github.com/XIAO4579/PRISM](https://github.com/XIAO4579/PRISM)  
 **领域**: 多模态大模型  
-**关键词**: 多模态大语言模型、强化学习、在线策略蒸馏、混合专家判别器、分布对齐
+**关键词**: 多模态大语言模型、强化学习、在线策略蒸馏、混合专家判别器、分布对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/)  
 
 ## 一句话总结
 针对传统 SFT 带来的分布漂移会严重扭曲视觉感知与逻辑推理、损害后续多模态强化学习的问题，PRISM 在 SFT 与 RLVR 之间引入黑盒在线策略对抗蒸馏作为显式预对齐阶段，利用视觉与推理专家的解耦奖励校准模型生成分布，显著提升下游强化学习性能。

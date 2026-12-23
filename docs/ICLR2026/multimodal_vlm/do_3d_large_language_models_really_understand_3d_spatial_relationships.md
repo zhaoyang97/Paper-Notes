@@ -13,17 +13,17 @@ tags:
   - "视角旋转"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do 3D Large Language Models Really Understand 3D Spatial Relationships?
 
-**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3vlMiJwo8b](https://openreview.net/forum?id=3vlMiJwo8b)  
 **代码**: https://real-3dqa.github.io/ （Code & Dataset 项目页）  
 **领域**: 多模态VLM  
-**关键词**: 3D-LLM、空间推理、语言捷径、诊断基准、视角旋转
+**关键词**: 3D-LLM、空间推理、语言捷径、诊断基准、视角旋转  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/)  
 
 ## 一句话总结
 作者发现现有 3D 大语言模型（3D-LLM）在 SQA3D 等基准上的高分很大程度是"语言捷径"刷出来的——一个**完全不看 3D 输入、只在文本问答对上微调的"盲模型"**就能打平甚至超过 SOTA；为此他们构造了更严苛的 Real-3DQA 基准（过滤掉不依赖 3D 就能猜对的题 + 引入视角旋转一致性评测），并提出 3D 重加权微调（3DR-FT）逼模型真正用上 3D 线索。

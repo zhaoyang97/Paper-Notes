@@ -15,17 +15,17 @@ tags:
   - "点云图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Text-to-3D by Stitching a Multi-view Reconstruction Network to a Video Generator
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.13454](https://arxiv.org/abs/2510.13454)  
 **代码**: [项目页面](https://gohyojun15.github.io/VIST3A/)  
 **领域**: 3D生成与编辑  
-**关键词**: 文生3D, 模型拼接, 视频生成器, 3D重建, 3DGS, 直接奖励微调, 点云图
+**关键词**: 文生3D, 模型拼接, 视频生成器, 3D重建, 3DGS, 直接奖励微调, 点云图  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/)  
 
 ## 一句话总结
 提出VIST3A框架——通过模型拼接(model stitching)将预训练视频生成器的latent空间与前馈3D重建模型(如AnySplat/MVDUSt3R/VGGT)无缝对接，再用直接奖励微调(direct reward finetuning)对齐生成模型与拼接后的3D解码器，实现高质量端到端text-to-3DGS和text-to-pointmap生成，在T3Bench/SceneBench/DPG-Bench上全面超越现有方法。

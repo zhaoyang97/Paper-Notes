@@ -14,19 +14,19 @@ tags:
   - "RAW图像重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # X2HDR: HDR Image Generation in a Perceptually Uniform Space
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04814](https://arxiv.org/abs/2602.04814)  
 **OpenReview**: [https://openreview.net/forum?id=xjyKFJeXLL](https://openreview.net/forum?id=xjyKFJeXLL)  
 **论文**: [https://arxiv.org/abs/2602.04814](https://arxiv.org/abs/2602.04814)  
 **代码**: [https://X2HDR.github.io/](https://X2HDR.github.io/)  
 **领域**: 图像生成  
-**关键词**: 高动态范围图像生成, 感知均匀编码, PU21, 扩散变换器, RAW图像重建
+**关键词**: 高动态范围图像生成, 感知均匀编码, PU21, 扩散变换器, RAW图像重建  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/)  
 
 ## 一句话总结
 X2HDR 用 PU21 编码 HDR/RAW 图像；在配对帧实验中，冻结的 LDR VAE 重建 PU21 编码 HDR 的保真度接近、但不等同于 LDR。该框架只微调去噪器的 LoRA，分别实现文本到 HDR 生成和单张 RAW 到 HDR 重建。

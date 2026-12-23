@@ -13,17 +13,17 @@ tags:
   - "视频目标分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GMOS: Grounding Moving Object Segmentation in 3D Space and Time
 
-**网页版**: [https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30352](https://arxiv.org/abs/2605.30352)  
 **代码**: [https://www.robots.ox.ac.uk/vgg/research/gmos/](https://www.robots.ox.ac.uk/vgg/research/gmos/)  
 **领域**: 语义分割  
-**关键词**: 运动物体分割, 3D几何感知, 瞬时运动状态, 提议与传播框架, 视频目标分割
+**关键词**: 运动物体分割, 3D几何感知, 瞬时运动状态, 提议与传播框架, 视频目标分割  
+**网页版**: [https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/)  
 
 ## 一句话总结
 针对传统运动物体分割重度依赖2D光流/轨迹先验且将运动粗暴视为序列级全局属性的瓶颈，牛津大学VGG团队提出首个直接面向原生RGB输入的时空几何对齐框架GMOS，结合前馈3D重构先验与瞬时运动状态评估，在全新基准MOS-I与多项经典评测上取得显著SOTA。

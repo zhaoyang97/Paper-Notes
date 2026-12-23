@@ -13,17 +13,17 @@ tags:
   - "电动汽车充电优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Predicting Public Health Impacts of Electricity Usage
 
-**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.22031](https://arxiv.org/abs/2511.22031)  
 **代码**: [https://github.com/Ren-Research/Health-Impact-Predictor](https://github.com/Ren-Research/Health-Impact-Predictor)  
 **领域**: 遥感  
-**关键词**: 公共健康, 电力系统, 空气污染, 端到端预测, 电动汽车充电优化
+**关键词**: 公共健康, 电力系统, 空气污染, 端到端预测, 电动汽车充电优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/)  
 
 ## 一句话总结
 提出 HealthPredictor，一个将电力消费端到端映射到公共健康损害（以 $/MWh 计量）的 AI 流水线，包含燃料组合预测、空气质量转换和健康影响评估三个模块，健康驱动优化比燃料组合驱动基线显著降低健康影响预测误差，并在电动汽车充电调度案例中实现 24-42% 的健康损害减少。

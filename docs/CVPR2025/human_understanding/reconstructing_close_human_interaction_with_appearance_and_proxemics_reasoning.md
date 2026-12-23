@@ -13,17 +13,17 @@ tags:
   - "近距离交互"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reconstructing Close Human Interaction with Appearance and Proxemics Reasoning
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.02565](https://arxiv.org/abs/2507.02565)  
 **代码**: [https://www.buzhenhuang.com/works/CloseApp.html](https://www.buzhenhuang.com/works/CloseApp.html)  
 **领域**: 人体理解  
-**关键词**: 人体交互重建, 3D高斯喷射, 社会距离学先验, 双分支优化, 近距离交互
+**关键词**: 人体交互重建, 3D高斯喷射, 社会距离学先验, 双分支优化, 近距离交互  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/)  
 
 ## 一句话总结
 

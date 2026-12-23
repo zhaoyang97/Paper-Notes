@@ -13,17 +13,17 @@ tags:
   - "形变场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TG-Field: Geometry-Aware Radiative Gaussian Fields for Tomographic Reconstruction
 
-**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.11705](https://arxiv.org/abs/2602.11705)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: CT重建, 3D高斯溅射, 稀疏视角, 动态CT, 形变场
+**关键词**: CT重建, 3D高斯溅射, 稀疏视角, 动态CT, 形变场  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "具身智能"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DynaFLIP: Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30350](https://arxiv.org/abs/2605.30350)  
 **项目**: [https://dynaflip-robotics.github.io](https://dynaflip-robotics.github.io)  
 **领域**: 机器人  
-**关键词**: 机器人感知, 动力学感知表示, 三模态对齐, 单纯形体积最小化, 具身智能
+**关键词**: 机器人感知, 动力学感知表示, 三模态对齐, 单纯形体积最小化, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/)  
 
 ## 一句话总结
 DynaFLIP 将机器人的运动与动力学理解前移至视觉感知预训练阶段，利用视频构建图像状态转移、语言指令与三维流（3D flow）三模态元组，通过结合余弦正则与对比学习的单纯形体积最小化，训练出强泛化的单图动力学感知视觉编码器。

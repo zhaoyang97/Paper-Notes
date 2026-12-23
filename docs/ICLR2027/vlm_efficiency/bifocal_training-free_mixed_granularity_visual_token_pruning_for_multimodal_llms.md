@@ -13,18 +13,18 @@ tags:
   - "视觉定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18399](https://arxiv.org/abs/2610.18399)  
 **OpenReview**: [https://openreview.net/forum?id=NNNxGpgVJ3](https://openreview.net/forum?id=NNNxGpgVJ3)  
 **代码**: [https://github.com/EIT-NLP/Bifocal](https://github.com/EIT-NLP/Bifocal)  
 **领域**: VLM Efficiency  
-**关键词**: 视觉 token 剪枝, 多模态大语言模型, 混合粒度, 训练无关, 视觉定位
+**关键词**: 视觉 token 剪枝, 多模态大语言模型, 混合粒度, 训练无关, 视觉定位  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/)  
 
 ## 一句话总结
 针对现有训练无关视觉 token 剪枝在通用 VQA 上看似无损、但在 OCR 与视觉定位等细粒度任务上严重崩塌的问题，本文提出训练无关的两阶段混合粒度剪枝方法 Bifocal：在进入 LLM 前分别分配预算保留查询聚焦证据、图像固有证据与残差池化粗粒度上下文，在 LLM 内部再结合局部密度加权注意力进一步剪枝，在仅保留约 1/4 视觉 token 时于三个主流 MLLM 家族的五大能力组全部维持 90% 以上性能。

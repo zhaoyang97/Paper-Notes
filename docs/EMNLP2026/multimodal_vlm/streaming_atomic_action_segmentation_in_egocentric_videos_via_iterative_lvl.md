@@ -13,16 +13,16 @@ tags:
   - "迭代流式蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Streaming Atomic Action Segmentation in Egocentric Videos via Iterative LVLM-to-Streaming Distillation
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/](https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1163/)  
 **领域**: 多模态VLM  
-**关键词**: 流式视频理解, 第一人称动作分割, 原子动作, 视觉语言大模型, 迭代流式蒸馏
+**关键词**: 流式视频理解, 第一人称动作分割, 原子动作, 视觉语言大模型, 迭代流式蒸馏  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/](https://papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/)  
 
 ## 一句话总结
 CoTT 提出通过视觉语言大模型（LVLM）构建时序转移链生成无标注伪标签，并将其蒸馏至轻量级因果循环在线模型 CoTT-Lite，结合自迭代自举机制显著提升时序一致性，在无人工标注监督下实现了竞争力的第一人称流式原子动作分割。

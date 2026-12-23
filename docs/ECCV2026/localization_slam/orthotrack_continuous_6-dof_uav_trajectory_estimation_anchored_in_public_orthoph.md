@@ -13,18 +13,18 @@ tags:
   - "免训练位姿估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OrthoTrack: Continuous 6-DoF UAV Trajectory Estimation Anchored in Public Orthophotos
 
-**网页版**: [https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25245](https://arxiv.org/abs/2606.25245)  
 **代码**: [https://github.com/cvg/orthotrack](https://github.com/cvg/orthotrack)  
 **项目页**: https://orthotrack.ethz.ch  
 **领域**: 几何匹配与定位  
-**关键词**: UAV轨迹估计, 正射影像, 稠密匹配, 光流跟踪, 免训练位姿估计
+**关键词**: UAV轨迹估计, 正射影像, 稠密匹配, 光流跟踪, 免训练位姿估计  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/)  
 
 ## 一句话总结
 OrthoTrack 提出一种免训练的无人机6-DoF连续轨迹估计系统，仅利用公开的正射影像（DOP）和地表模型（DSM），通过"关键帧稠密匹配锚定 + 帧间光流传播"的交替策略，在无需GPS、IMU或后处理对齐的条件下，以实时帧率实现亚米级绝对度量位姿估计，并配套发布了大规模多模态基准 MovingDrone。

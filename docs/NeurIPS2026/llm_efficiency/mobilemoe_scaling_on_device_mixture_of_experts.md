@@ -13,16 +13,16 @@ tags:
   - "算子融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MobileMoE: Scaling On-Device Mixture of Experts
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27358](https://arxiv.org/abs/2605.27358)  
 **领域**: LLM效率  
-**关键词**: 混合专家模型, 端侧部署, 缩放定律, 量化感知训练, 算子融合
+**关键词**: 混合专家模型, 端侧部署, 缩放定律, 量化感知训练, 算子融合  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/)  
 
 ## 一句话总结
 针对端侧算力与 DRAM 严苛约束，提出首个亚十亿激活参数的端侧混合专家模型家族 MobileMoE，通过软硬件联合约束缩放定律确立“适度稀疏 + 细粒度专家 + 共享专家”最优架构，结合四阶段训练与 ExecuTorch 融合算子，在匹配 INT4 内存下实现比密集基线快 1.8-3.8 倍的端侧预填和 2.2-3.4 倍的解码加速。

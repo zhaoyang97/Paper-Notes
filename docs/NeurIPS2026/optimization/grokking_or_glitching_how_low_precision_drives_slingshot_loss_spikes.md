@@ -13,17 +13,17 @@ tags:
   - "数值特征膨胀 (NFI)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Grokking or Glitching? How Low-Precision Drives Slingshot Loss Spikes
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06152](https://arxiv.org/abs/2605.06152)  
 **代码**: [https://github.com/google-deepmind/nanodo](https://github.com/google-deepmind/nanodo)  
 **领域**: 优化/理论  
-**关键词**: 弹弓机制 (Slingshot), 浮点精度限制, 吸收误差, 神经坍缩 (Neural Collapse), 数值特征膨胀 (NFI)
+**关键词**: 弹弓机制 (Slingshot), 浮点精度限制, 吸收误差, 神经坍缩 (Neural Collapse), 数值特征膨胀 (NFI)  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/)  
 
 ## 一句话总结
 论文证明无正则长周期训练中周期性出现的“弹弓”损失尖峰（Slingshot Loss Spikes）并非模型固有的优化动态，而是交叉熵中低浮点精度吸收误差破坏类别梯度的零和约束后，引发分类器与特征均值反向指数膨胀（数值特征膨胀 NFI），进而因梯度突然重现与 Adam 膨胀步长共同诱发的大幅参数震荡。

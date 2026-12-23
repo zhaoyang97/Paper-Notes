@@ -13,17 +13,17 @@ tags:
   - "分辨率无关渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Station2Radar: Query-Conditioned Gaussian Splatting for Precipitation Field
 
-**网页版**: [https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00418](https://arxiv.org/abs/2603.00418)  
 **代码**: 无  
 **领域**: 图像恢复  
-**关键词**: 高斯溅射, 降水场重建, 隐式神经表示, 卫星-站点融合, 分辨率无关渲染
+**关键词**: 高斯溅射, 降水场重建, 隐式神经表示, 卫星-站点融合, 分辨率无关渲染  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/)  
 
 ## 一句话总结
 提出 Query-Conditioned Gaussian Splatting (QCGS)，首次将 2D 高斯溅射引入降水场生成任务，融合卫星图像与自动气象站稀疏观测，实现无雷达条件下分辨率灵活的降水场重建，RMSE 较传统网格化产品提升超 50%。

@@ -13,17 +13,17 @@ tags:
   - "正常性建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hunting Normality from Query Sample via Residual Learning for Generalist Anomaly Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Hunting_Normality_from_Query_Sample_via_Residual_Learning_for_Generalist_CVPR_2026_paper.html)  
 **代码**: 论文提及 "Code is available at HNQ-GAD"（⚠️ 完整仓库链接以原文/项目页为准）  
 **领域**: 目标检测  
-**关键词**: 通用异常检测, 残差特征, 跨域泛化, 注意力代理, 正常性建模
+**关键词**: 通用异常检测, 残差特征, 跨域泛化, 注意力代理, 正常性建模  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/)  
 
 ## 一句话总结
 针对通用异常检测（GAD）中「直接建模残差分布」会因残差与实例特征不一致而误判的问题，本文不再直接对残差分类，而是把残差当成**向导**：用可学习代理从残差里抽取模式（RFL），再借这些残差代理从支持集聚合查询相关的「正常性代理」（NLS），最后用正常性代理去查询特征里**搜寻正常区域**（HNQ）来定位异常，在工业→工业、工业→医学的跨域基准上取得有竞争力的少样本性能。

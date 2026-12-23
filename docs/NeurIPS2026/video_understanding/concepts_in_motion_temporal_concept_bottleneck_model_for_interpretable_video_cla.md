@@ -13,17 +13,17 @@ tags:
   - "概念干预"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.20899](https://arxiv.org/abs/2509.20899)  
 **代码**: [https://github.com/patrick-knab/MoTIF](https://github.com/patrick-knab/MoTIF)  
 **领域**: 视频理解 / Video Understanding  
 **关键词**: 概念瓶颈模型, 视频分类, 可解释性, 对角时间注意力, 概念干预  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/)  
 
 ## 一句话总结
 针对传统概念瓶颈模型在视频任务中难以建模时间动态且标准 Transformer 跨通道混叠会破坏概念归因的困境，本文提出了 MoTIF，通过逐概念独立的对角时间自注意力与 VLM 驱动的时空概念发现，在保持严格概念可解释性与支持干预的同时显著缩小了与黑盒视频模型的性能差距。

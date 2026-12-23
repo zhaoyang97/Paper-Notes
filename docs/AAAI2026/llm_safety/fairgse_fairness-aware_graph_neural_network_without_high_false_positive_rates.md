@@ -13,17 +13,17 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FairGSE: Fairness-Aware Graph Neural Network without High False Positive Rates
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12132](https://arxiv.org/abs/2511.12132)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 图神经网络, 公平性, 假阳性率, 结构熵, 对比学习
+**关键词**: 图神经网络, 公平性, 假阳性率, 结构熵, 对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/)  
 
 ## 一句话总结
 首次揭示公平感知 GNN 中的"FPR 捷径"问题——现有方法通过大量误判负样本为正来达到公平指标，提出 FairGSE 框架通过最大化二维结构熵重新加权图边来同时改善公平性并降低假阳性率，FPR 降低 39%。

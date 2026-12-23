@@ -13,17 +13,17 @@ tags:
   - "实时推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VIMCAN: Visual-Inertial 3D Human Pose Estimation with Hybrid Mamba-Cross-Attention Network
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.07552](https://arxiv.org/abs/2605.07552)  
 **代码**: https://github.com/Eddieyzp/VIMCAN (有)  
 **领域**: 人体理解  
-**关键词**: 视觉-惯性融合、3D人体姿态、Mamba、Cross-Attention、实时推理
+**关键词**: 视觉-惯性融合、3D人体姿态、Mamba、Cross-Attention、实时推理  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/)  
 
 ## 一句话总结
 VIMCAN 把 Mamba 的线性复杂度时序建模和 Cross-Attention 的跨模态空间推理拼成一个混合架构，用 RGB 关键点 + 可穿戴 IMU 融合估计 3D 人体姿态，在 TotalCapture 上做到 17.2 mm MPJPE 的同时支持消费级硬件 60+ FPS 实时推理。

@@ -13,17 +13,17 @@ tags:
   - "AI研究者责任"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Position: AI Researchers Must Help Lead Arms Control to Mitigate Military AI Risks
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11533](https://arxiv.org/abs/2606.11533)  
 **代码**: 无（立场文 / position paper）  
 **领域**: 安全  
-**关键词**: 军事AI, 军控, 核威慑类比, 升级风险, AI研究者责任
+**关键词**: 军事AI, 军控, 核威慑类比, 升级风险, AI研究者责任  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/)  
 
 ## 一句话总结
 这是一篇立场文，主张**AI 研究者不能只盯着遥远的超级智能风险，而必须主动牵头军事 AI 的"军控"（arms control）技术研究**——文章用核武器军控的历史经验做模板，论证当前前沿模型一旦接入军事系统会带来升级、对齐造假、人类逐步失权等可验证性极差的新风险，而现有军控外交工具完全没准备好，因此呼吁 AI 研究者与军控外交专家建立正式协作机制，把验证、可信、透明这些技术难题做出来。

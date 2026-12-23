@@ -13,18 +13,18 @@ tags:
   - "open-source framework"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LineFlow: A Framework to Learn Active Control of Production Lines
 
-**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/)  
 **会议**: ICML2025  
 **arXiv**: [2505.06744](https://arxiv.org/abs/2505.06744)  
 **代码**: [hs-kempten/lineflow](https://github.com/hs-kempten/lineflow)  
 **作者**: Kai Müller, Martin Wenzel, Tobias Windisch
 **领域**: 强化学习  
-**关键词**: production line control, reinforcement-learning, discrete-event simulation, manufacturing optimization, open-source framework
+**关键词**: production line control, reinforcement-learning, discrete-event simulation, manufacturing optimization, open-source framework  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/)  
 
 ## 一句话总结
 

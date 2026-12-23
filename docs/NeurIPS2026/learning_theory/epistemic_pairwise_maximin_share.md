@@ -13,17 +13,17 @@ tags:
   - "词典序极大极小"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Epistemic Pairwise Maximin Share
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18921](https://arxiv.org/abs/2606.18921)  
 **OpenReview**: [https://openreview.net/forum?id=6pVA0fm67W](https://openreview.net/forum?id=6pVA0fm67W)  
 **领域**: 学习理论  
-**关键词**: 不可分物品公平分配, 配对最大最小份额, 认知松弛, 嫉妒消除循环算法, 词典序极大极小
+**关键词**: 不可分物品公平分配, 配对最大最小份额, 认知松弛, 嫉妒消除循环算法, 词典序极大极小  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/)  
 
 ## 一句话总结
 本文首次形式化引入认知配对最大最小份额（EPMMS）与认知群组最大最小份额（EGMMS），打破了 EEFX 现有技术（消圈与孤立划分者）无法直接迁移的理论壁垒，证明了加性效用下多项式时间可求 4/5-EPMMS 分配，双值效用下多项式时间存在精确 EGMMS 分配，并在 MMS 普遍不存在的 3 智能体与双类型智能体设定下证明了精确 EPMMS 的必然存在性。

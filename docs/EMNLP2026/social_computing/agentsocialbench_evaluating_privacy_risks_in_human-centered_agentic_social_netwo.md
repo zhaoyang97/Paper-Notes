@@ -12,17 +12,17 @@ tags:
 date: 2026-11-19
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentSocialBench: Evaluating Privacy Risks in Human-Centered Agentic Social Networks
 
-**网页版**: [https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1789/)  
 **代码**: [https://github.com/kingofspace0wzz/agentsocialbench](https://github.com/kingofspace0wzz/agentsocialbench)  
 **领域**: 其他  
-**关键词**: 智能体社交网络, 隐私泄露评测, 上下文完整性, 抽象悖论, 多智能体协同
+**关键词**: 智能体社交网络, 隐私泄露评测, 上下文完整性, 抽象悖论, 多智能体协同  
+**网页版**: [https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/)  
 
 ## 一句话总结
 针对个性化 LLM 智能体团队代表真实人类参与跨域协同与复杂多方社交时隐私保护机制的缺失，本文提出首个以人为中心的智能体社交网络隐私基准 AgentSocialBench（涵盖 7 类场景共 352 个任务），系统揭示了跨领域协同中居高不下的泄露压力，并首次发现了通过提示词教学“合规抽象”反而显著增加局部泄露表面积的“抽象悖论”。

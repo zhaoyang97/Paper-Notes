@@ -13,18 +13,18 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PrivacyAlign: Contextual Privacy Alignment for LLM Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.21710](https://arxiv.org/abs/2606.21710)  
 **OpenReview**: [https://openreview.net/forum?id=DaxTQCSuCf](https://openreview.net/forum?id=DaxTQCSuCf)  
 **论文**: [Project Page](https://privacyalign.github.io/)  
 **领域**: LLM 安全  
-**关键词**: 上下文隐私, LLM Agent, 隐私对齐, 标注条件奖励建模, 强化学习
+**关键词**: 上下文隐私, LLM Agent, 隐私对齐, 标注条件奖励建模, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/)  
 
 ## 一句话总结
 本文构建了首个基于人类精细标注的智能体上下文隐私对齐数据集与基准 PrivacyAlign，并提出标注条件成对奖励建模（Annotation-Conditioned Reward Modeling），通过强化学习使 4B-8B 开源小模型在保护隐私与保留任务关键信息之间取得显著平衡，大幅逼近闭源前沿模型。

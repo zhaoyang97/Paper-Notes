@@ -13,16 +13,16 @@ tags:
   - "重建评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Physically Based Neural Inverse Rendering for Reflectance-Aware Non-Line-of-Sight Reconstruction
 
-**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2612.03146](https://arxiv.org/abs/2612.03146)  
 **领域**: 重建与渲染  
 **关键词**: 实验室成像、逆渲染、表面反射率、瞬态成像、重建评测  
+**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/)  
 
 ## 一句话总结
 论文以固定的实验室几何估计为基础，从间接光的瞬态响应拟合反射属性；在合成场景中，虚拟波域版本提高了结构相似度和瞬态重叠，但峰值信噪比不是最高。

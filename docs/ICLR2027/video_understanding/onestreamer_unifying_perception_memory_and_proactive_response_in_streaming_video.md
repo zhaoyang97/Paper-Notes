@@ -13,18 +13,18 @@ tags:
   - "响应时机校准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction
 
-**网页版**: [https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01762](https://arxiv.org/abs/2610.01762)  
 **OpenReview**: [https://openreview.net/forum?id=K9GXRUMM70](https://openreview.net/forum?id=K9GXRUMM70)  
 **论文**: [Project Page](https://mcg-nju.github.io/OneStreamer)  
 **领域**: 视频理解  
-**关键词**: 流式视频大模型, 主动交互, 分层字幕记忆, 状态转移学习, 响应时机校准
+**关键词**: 流式视频大模型, 主动交互, 分层字幕记忆, 状态转移学习, 响应时机校准  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/)  
 
 ## 一句话总结
 OneStreamer 通过统一的主动生成接口，将与查询无关的分层字幕记忆写入（PHCM）、按输出锚点定额筛选的主动状态转移学习（PSTL）以及证据对齐的百万级流式语料（OneStreamer-1M）融为一体，仅用 4B 参数就在 8 个在线视频理解与主动交互基准上全部刷新最佳成绩。

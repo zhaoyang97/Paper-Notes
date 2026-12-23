@@ -14,17 +14,17 @@ tags:
   - "位置偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the Sensitivity of Instruction-tuned LLMs to Harmful Sentences in Long Inputs
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1484/)  
 **代码**: [https://github.com/FaezeGhorbanpour/LLMsHarmSensitivityInLongInputs](https://github.com/FaezeGhorbanpour/LLMsHarmSensitivityInLongInputs)  
 **领域**: 大模型安全  
-**关键词**: 敏感度分析、长上下文评估、有害内容抽取、稀释效应、位置偏差
+**关键词**: 敏感度分析、长上下文评估、有害内容抽取、稀释效应、位置偏差  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/)  
 
 ## 一句话总结
 本文系统评估了指令微调大模型在长文本（最高 30,000 tokens）中稀疏嵌入有害句子时的检测与定位敏感度，发现模型存在先升后降的非单调流行度敏感性、显著的稀释效应、前置优先的位置偏差以及对隐式有害识别脆弱等核心规律。

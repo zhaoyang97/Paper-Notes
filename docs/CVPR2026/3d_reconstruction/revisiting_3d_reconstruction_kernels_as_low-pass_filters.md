@@ -13,17 +13,17 @@ tags:
   - "抗混叠"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting 3D Reconstruction Kernels as Low-Pass Filters
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Revisiting_3D_Reconstruction_Kernels_as_Low-Pass_Filters_CVPR_2026_paper.html)  
 **代码**: 缓存中未给出  
 **领域**: 重建与渲染  
-**关键词**: 信号处理, 理想低通滤波器, Jinc 核, 调制核, 抗混叠
+**关键词**: 信号处理, 理想低通滤波器, Jinc 核, 调制核, 抗混叠  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/)  
 
 ## 一句话总结
 把 3D Gaussian Splatting 的"重建核"重新理解成信号重建里的"低通滤波器"，指出 Gaussian / 指数 / Student's t 都是不理想的低通滤波器（高频泄漏导致混叠），于是提出对应理想低通滤波器的 **Jinc 核**，并用余弦**调制核**在"频域保真"和"空间快衰减"之间折中，在低/高分辨率新视角合成上都优于 3DGS 与 SSS。

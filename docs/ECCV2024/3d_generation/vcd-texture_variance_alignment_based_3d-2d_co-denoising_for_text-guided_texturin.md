@@ -8,16 +8,16 @@ tags:
   - "3D生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VCD-Texture: Variance Alignment based 3D-2D Co-Denoising for Text-Guided Texturing
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/](https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04461](https://arxiv.org/abs/2407.04461)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/](https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)  
 
 ## 一句话总结
 

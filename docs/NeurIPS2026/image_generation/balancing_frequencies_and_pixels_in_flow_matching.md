@@ -13,17 +13,17 @@ tags:
   - "谱偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Balancing Frequencies and Pixels in Flow Matching
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2609.02748](https://arxiv.org/abs/2609.02748)  
 **代码**: [https://github.com/LucasDegeorge/fv-loss](https://github.com/LucasDegeorge/fv-loss)  
 **领域**: 图像生成  
-**关键词**: 流匹配、频域平衡、焦点对数频域损失、像素级生成、谱偏差
+**关键词**: 流匹配、频域平衡、焦点对数频域损失、像素级生成、谱偏差  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/)  
 
 ## 一句话总结
 针对像素空间流匹配模型中标准回归目标被低频能量主导、导致细节与纹理收敛迟缓的问题，本文提出焦点对数频域损失（$f$-loss）并配合向像素空间 $v$-loss 平滑过渡的动态调度方案（$fv$-loss），无需改动网络架构即可带来最高 40% 的收敛加速，并在 ImageNet 生成中取得更优的 FID 与高保真细节。

@@ -13,17 +13,17 @@ tags:
   - "自演化蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Repurposing 3D Generative Model for Autoregressive Layout Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Repurposing_3D_Generative_Model_for_Autoregressive_Layout_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/fenghora/LaviGen  
 **领域**: 3D生成与编辑  
-**关键词**: 3D布局生成, 自回归生成, 3D生成模型复用, 物理合理性, 自演化蒸馏
+**关键词**: 3D布局生成, 自回归生成, 3D生成模型复用, 物理合理性, 自演化蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/)  
 
 ## 一句话总结
 LaviGen 把预训练的原生 3D 生成模型「改造」成自回归布局生成器，直接在原生 3D 空间里一个个地摆放物体，让生成的场景布局既物理合理（不碰撞、不出界、不漂浮）又语义连贯，相比 SOTA 物理合理性高 19%、推理快约 65%。

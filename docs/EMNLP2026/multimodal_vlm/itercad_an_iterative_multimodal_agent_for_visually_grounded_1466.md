@@ -13,17 +13,17 @@ tags:
   - "幸存者偏差消除"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1466/)  
 **代码**: [https://github.com/KnowledgeXLab/IterCAD](https://github.com/KnowledgeXLab/IterCAD)  
 **领域**: 多模态VLM  
-**关键词**: 多模态Agent, 参数化CAD生成, 闭环自纠错, 强化学习, 幸存者偏差消除
+**关键词**: 多模态Agent, 参数化CAD生成, 闭环自纠错, 强化学习, 幸存者偏差消除  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/)  
 
 ## 一句话总结
 IterCAD 针对传统 CAD 程序合成"开环单次生成"与人类工程实践不符及评测幸存者偏差的问题，提出基于"观察与循环"（Look and Loop）哲学的多模态智能体框架，结合渐进式冷启动 SFT、具备几何可行前缀屏蔽（GVPM）的分组序列策略优化（GSPO）以及消除幸存者偏差的 CD-TR 评估标准，实现了高精度、交互式的工程图代码生成与局部编辑。

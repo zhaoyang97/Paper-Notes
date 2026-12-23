@@ -15,17 +15,17 @@ tags:
   - "参数高效微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20409](https://arxiv.org/abs/2602.20409)  
 **代码**: [SarthakM320/CLIPoint3D](https://github.com/SarthakM320/CLIPoint3D)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D点云域自适应, CLIP, 视觉-语言模型, 少样本学习, 无监督域自适应, 最优传输, 参数高效微调
+**关键词**: 3D点云域自适应, CLIP, 视觉-语言模型, 少样本学习, 无监督域自适应, 最优传输, 参数高效微调  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/)  
 
 ## 一句话总结
 

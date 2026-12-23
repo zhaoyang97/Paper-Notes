@@ -13,17 +13,17 @@ tags:
   - "视差估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stereo Any Video: Temporally Consistent Stereo Matching
 
-**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.05549](https://arxiv.org/abs/2503.05549)  
 **代码**: [项目页面](https://tomtomtommi.github.io/StereoAnyVideo/)  
 **领域**: 深度、法线与立体  
-**关键词**: 视频立体匹配, 时序一致性, 单目深度先验, 代价体, 视差估计
+**关键词**: 视频立体匹配, 时序一致性, 单目深度先验, 代价体, 视差估计  
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/)  
 
 ## 一句话总结
 提出Stereo Any Video框架，通过融合单目视频深度基础模型先验(Video Depth Anything)、全对全配对相关(all-to-all-pair correlation)和时序凸上采样(temporal convex upsampling)三大核心模块，在不依赖相机位姿或光流的前提下实现空间精确且时序一致的视频立体匹配，在多个数据集零样本设定下达到SOTA。

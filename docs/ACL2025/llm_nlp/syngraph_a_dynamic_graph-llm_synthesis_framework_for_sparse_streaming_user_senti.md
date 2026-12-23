@@ -13,18 +13,18 @@ tags:
   - "用户建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SynGraph: A Dynamic Graph-LLM Synthesis Framework for Sparse Streaming User Sentiment Analysis
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04619](https://arxiv.org/abs/2503.04619)  
 **作者**: Xin Zhang (Manchester), Qiyu Wei (Manchester), Yingjie Zhu (HIT), Linhai Zhang (KCL), Deyu Zhou (SEU), Sophia Ananiadou (Manchester)
 **代码**: 未公开  
 **领域**: LLM 其他  
-**关键词**: 流式情感分析, 数据稀疏, 动态图, LLM数据增强, 用户建模
+**关键词**: 流式情感分析, 数据稀疏, 动态图, LLM数据增强, 用户建模  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/)  
 
 ## 一句话总结
 

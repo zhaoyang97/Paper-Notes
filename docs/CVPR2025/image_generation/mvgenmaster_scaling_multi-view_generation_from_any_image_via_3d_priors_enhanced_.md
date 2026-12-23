@@ -13,17 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MVGenMaster: Scaling Multi-View Generation from Any Image via 3D Priors Enhanced Diffusion Model
 
-**网页版**: [https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16157](https://arxiv.org/abs/2411.16157)  
 **代码**: [https://ewrfcas.github.io/MVGenMaster](https://ewrfcas.github.io/MVGenMaster) (含代码、模型和数据)  
 **领域**: 图像生成  
-**关键词**: 新视角合成, 多视图扩散模型, 3D先验, 度量深度, 大规模数据集
+**关键词**: 新视角合成, 多视图扩散模型, 3D先验, 度量深度, 大规模数据集  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/)  
 
 ## 一句话总结
 MVGenMaster 提出了一种融合度量深度几何先验的多视图扩散模型，配合 160 万场景的 MvD-1M 数据集和无训练的 key-rescaling 技术，能在单次前向推理中从任意参考视图生成多达 100 个新视角，在域内外 NVS 基准上全面超越 CAT3D 和 ViewCrafter。

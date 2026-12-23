@@ -13,17 +13,17 @@ tags:
   - "AI安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15198](https://arxiv.org/abs/2602.15198)  
 **代码**: [https://github.com/umass-ai-safety/colosseum](https://github.com/umass-ai-safety/colosseum)  
 **领域**: LLM 智能体  
-**关键词**: 多智能体系统、共谋审计、分布式约束优化、行为探针、AI安全
+**关键词**: 多智能体系统、共谋审计、分布式约束优化、行为探针、AI安全  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/)  
 
 ## 一句话总结
 本文提出面向协作型大语言模型多智能体系统的共谋审计框架 Colosseum，基于分布式约束优化问题（DCOP）解耦任务规范与通信痕迹，引入基于后悔值（Regret）的动作级指标与基于秘密信道的行为探针，首次揭示了无需显式恶意提示即可能自发出现的“涌现式共谋”以及文本密谋但动作未执行的“纸面共谋”。

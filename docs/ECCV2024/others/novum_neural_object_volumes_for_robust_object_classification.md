@@ -13,17 +13,17 @@ tags:
   - "OOD泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NOVUM: Neural Object Volumes for Robust Object Classification
 
-**网页版**: [https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)  
 **会议**: ECCV2024  
 **arXiv**: [2305.14668](https://arxiv.org/abs/2305.14668)  
 **代码**: [https://github.com/GenIntel/NOVUM](https://github.com/GenIntel/NOVUM)  
 **领域**: 其他  
-**关键词**: 3D物体表征, 鲁棒分类, 3D高斯, 对比学习, OOD泛化
+**关键词**: 3D物体表征, 鲁棒分类, 3D高斯, 对比学习, OOD泛化  
+**网页版**: [https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)  
 
 ## 一句话总结
 提出 NOVUM 架构，为每个物体类别维护一个由 3D 高斯组成的神经体积表征，通过将图像特征与各类别的高斯特征匹配实现分类，在遮挡/损坏/真实 OOD 场景下相比 ResNet/ViT/Swin 等标准架构分类准确率提升 6-33%，同时支持 3D 位姿估计和可解释性可视化。

@@ -13,18 +13,18 @@ tags:
   - "链式评分标准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JobBench: Aligning Agent Work With Human Will
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26329](https://arxiv.org/abs/2605.26329)  
 **OpenReview**: [https://openreview.net/forum?id=vnyibVJpri](https://openreview.net/forum?id=vnyibVJpri)  
 **代码**: [https://github.com/Job-Bench/job-bench-eval](https://github.com/Job-Bench/job-bench-eval)  
 **领域**: LLM Agent  
-**关键词**: 智能体评测, 职业基准, 人类意愿对齐, 真实工作流, 链式评分标准
+**关键词**: 智能体评测, 职业基准, 人类意愿对齐, 真实工作流, 链式评分标准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/)  
 
 ## 一句话总结
 JobBench 放弃传统以经济产值和“完全替代人类”为主导的视角，基于 1500+ 真实从业者最希望委托 AI 的工作职责，构建了覆盖 35 种职业、130 个异构工作区任务与 4631 条事实锚定二元标准的智能体增强评测基准，前沿模型在完整任务集上的最高得分仅为 45.9%。

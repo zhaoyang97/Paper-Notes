@@ -13,17 +13,17 @@ tags:
   - "可编辑装配体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Procedura: Agentic 3D Modeling with Procedural Control
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.26238](https://arxiv.org/abs/2608.26238)  
 **OpenReview**: [https://openreview.net/forum?id=vYtczQfbP9](https://openreview.net/forum?id=vYtczQfbP9)  
 **领域**: 3D生成与编辑  
-**关键词**: 程序化 3D 建模、智能体 3D 生成、构造实体几何（CSG）、类型化配合约束、可编辑装配体
+**关键词**: 程序化 3D 建模、智能体 3D 生成、构造实体几何（CSG）、类型化配合约束、可编辑装配体  
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/)  
 
 ## 一句话总结
 Procedura 利用冻结的大语言模型将 3D 物体编写为带类型化配合（typed mates）约束的参数化 CSG 装配程序，通过逐部件求解位姿、确定性校验与解耦视觉评审，在无需任何 3D 训练的条件下，在 MechBench-36 与 P3D-Bench 上全面超越原生 3D 生成模型和现有 3D 代码智能体，并直接产出可编辑、带部件材质且可在 Isaac Sim 验证的关节化资产。

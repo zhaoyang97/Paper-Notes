@@ -7,12 +7,10 @@ tags:
   - "图像生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # No Calibration, No Depth, No Problem: Cross-Sensor View Synthesis with 3D Consistency
-
-**网页版**: [https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/)  
 
 ## 基本信息
 
@@ -22,6 +20,7 @@ tags:
 - **代码**: 待确认（有项目页）
 - **领域**: 3D视觉 / 跨传感器视图合成
 - **关键词**: Cross-Sensor View Synthesis, RGB-X Alignment, 3D Gaussian Splatting, Image Matching, Confidence-Aware Densification
+- **网页版**: [https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/)
 
 ## 一句话总结
 

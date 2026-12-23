@@ -13,17 +13,17 @@ tags:
   - "对比对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ORD: Object-Relation Decoupling for Generalized 3D Visual Grounding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_ORD_Object-Relation_Decoupling_for_Generalized_3D_Visual_Grounding_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D 视觉定位、目标-锚点关系、谓词解耦、相对几何、对比对齐
+**关键词**: 3D 视觉定位、目标-锚点关系、谓词解耦、相对几何、对比对齐  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/)  
 
 ## 一句话总结
 ORD 提出"物体-关系解耦"框架，把目标-锚点的空间关系当作一等几何/语义原语显式建模——用锚点中心的相对几何 + 谓词解耦的跨模态对齐 + 锚点引导回归，切断"从实体名走捷径"的依赖，在 NR3D/SR3D 等多个 3D 视觉定位基准上稳超 SOTA。

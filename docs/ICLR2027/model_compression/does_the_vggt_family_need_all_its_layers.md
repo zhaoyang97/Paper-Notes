@@ -13,17 +13,17 @@ tags:
   - "表示冗余"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Does the VGGT Family Need All Its Layers?
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/](https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36842](https://arxiv.org/abs/2609.36842)  
 **OpenReview**: [https://openreview.net/forum?id=FVjawByGSK](https://openreview.net/forum?id=FVjawByGSK)  
 **领域**: 模型压缩  
-**关键词**: 层剪枝, VGGT 家族, 3D 重建, 闭式校准, 表示冗余
+**关键词**: 层剪枝, VGGT 家族, 3D 重建, 闭式校准, 表示冗余  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/](https://papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/)  
 
 ## 一句话总结
 本文系统探测了 VGGT、$\pi^3$ 和 VGGT-$\Omega$ 三个前馈 3D 几何 Transformer 的层冗余分布，发现其普遍存在「早宽晚窄」的双冗余区间，并据此提出基于近似可加性与 CKA 代理的双区间层剪枝及自适应 token 类型感知闭式恢复，仅用 100 个校准场景即可零重训删去至多 44.5% 聚合器参数且几乎不损相机位姿与稠密重建精度。

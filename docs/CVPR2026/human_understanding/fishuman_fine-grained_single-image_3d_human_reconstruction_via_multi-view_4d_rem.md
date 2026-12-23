@@ -13,17 +13,17 @@ tags:
   - "统一UV纹理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FISHuman: Fine-grained Single-image 3D Human Reconstruction via Multi-view 4D Remeshing
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FISHuman_Fine-grained_Single-image_3D_Human_Reconstruction_via_Multi-view_4D_Remeshing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解  
 **关键词**: 单图人体重建, 多视频扩散, 4D Remeshing, 顶点形变, 统一UV纹理  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/)  
 
 ## 一句话总结
 FISHuman 用「3D 感知的双流视频扩散模型」把一张照片扩成多视角对齐的 RGB+法线序列，再用一个「4D Remeshing」模块把这些**不一致**的多视角帧的像素漂移转成可控的逐顶点形变，从而从单图重建出几何精细、纹理逼真、可直接绑骨动画的 3D 人体，在 2K2K / Sizer 上几何与外观指标全面超过 PSHuman、Human3Diffusion 等 SOTA。

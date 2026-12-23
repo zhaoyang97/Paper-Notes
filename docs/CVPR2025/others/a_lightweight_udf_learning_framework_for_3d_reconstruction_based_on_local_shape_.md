@@ -13,17 +13,17 @@ tags:
   - "表面重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Lightweight UDF Learning Framework for 3D Reconstruction Based on Local Shape Functions
 
-**网页版**: [https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.01330](https://arxiv.org/abs/2407.01330)  
 **代码**: [https://jbhu67.github.io/LoSF-UDF.github.io/](https://jbhu67.github.io/LoSF-UDF.github.io/)  
 **领域**: 其他  
-**关键词**: 无符号距离场, 点云重建, 局部形状函数, 轻量化网络, 表面重建
+**关键词**: 无符号距离场, 点云重建, 局部形状函数, 轻量化网络, 表面重建  
+**网页版**: [https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/)  
 
 ## 一句话总结
 本文提出LoSF-UDF，一种基于局部形状函数学习无符号距离场（UDF）的轻量级框架，仅需在合成的局部点云patch上训练一次（653KB参数、0.5GB数据），即可泛化重建各种类型的3D表面，且对噪声和离群点具有鲁棒性。

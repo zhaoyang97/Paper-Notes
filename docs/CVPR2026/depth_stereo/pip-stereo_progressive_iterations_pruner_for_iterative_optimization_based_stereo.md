@@ -13,17 +13,17 @@ tags:
   - "单目深度先验迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PIP-Stereo: Progressive Iterations Pruner for Iterative Optimization based Stereo Matching
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20496](https://arxiv.org/abs/2602.20496)  
 **代码**: [GitHub](https://github.com/XPENG-Aridge-AI)  
 **领域**: 深度、法线与立体  
-**关键词**: 立体匹配, 迭代优化裁剪, 边缘部署, FlashGRU, 单目深度先验迁移
+**关键词**: 立体匹配, 迭代优化裁剪, 边缘部署, FlashGRU, 单目深度先验迁移  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/)  
 
 ## 一句话总结
 揭示迭代立体匹配中视差更新的空间稀疏性和时间冗余性，提出渐进迭代裁剪（PIP）将32次迭代压缩到1次、协同学习范式实现无需独立单目编码器的深度先验迁移、以及硬件感知的 FlashGRU 算子（7.28× 加速），使高精度迭代立体匹配首次在 Jetson Orin NX 上实现实时推理（75ms/帧，320×640）。

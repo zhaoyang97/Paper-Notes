@@ -13,17 +13,17 @@ tags:
   - "排名聚合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Evaluation Metrics for Grammatical Error Correction: Why Use a Different Evaluation Process than Human?
 
-**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/](https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.09416](https://arxiv.org/abs/2502.09416)  
 **代码**: [gotutiyan/gec-metrics](https://github.com/gotutiyan/gec-metrics)  
 **领域**: LLM评测  
-**关键词**: 语法纠错评估, TrueSkill, 元评估, 句级比较, 排名聚合
+**关键词**: 语法纠错评估, TrueSkill, 元评估, 句级比较, 排名聚合  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/](https://papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "entropy selection"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01606](https://arxiv.org/abs/2503.01606)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: open-domain QA, embedding-level reranking, contrastive learning, exploratory embedding, entropy selection
+**关键词**: open-domain QA, embedding-level reranking, contrastive learning, exploratory embedding, entropy selection  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/)  
 
 ## 一句话总结
 EmbQA 提出嵌入级 ODQA 框架，用轻量线性层和无监督对比学习优化查询表示实现段落重排序，并引入基于序统计量的探索性嵌入扩展候选答案多样性，配合熵选择机制自动选答，在 4 个 ODQA 数据集上以更低计算成本超越 SuRe 等 prompt 级方法。

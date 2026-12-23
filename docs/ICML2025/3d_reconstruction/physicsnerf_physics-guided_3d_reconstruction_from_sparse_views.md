@@ -13,17 +13,17 @@ tags:
   - "泛化分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhysicsNeRF: Physics-Guided 3D Reconstruction from Sparse Views
 
-**网页版**: [https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23481](https://arxiv.org/abs/2505.23481)  
 **代码**: [有](https://github.com/bmrayan/PhysicsNeRF)  
 **领域**: 重建与渲染  
-**关键词**: NeRF, 稀疏视角, 物理先验, 3D重建, 泛化分析
+**关键词**: NeRF, 稀疏视角, 物理先验, 3D重建, 泛化分析  
+**网页版**: [https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/)  
 
 ## 一句话总结
 

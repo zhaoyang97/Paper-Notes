@@ -13,17 +13,17 @@ tags:
   - "排列不变损失"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_SeeGroup_Multi-Layer_Depth_Estimation_of_Transparent_Surfaces_via_Self-Determined_Grouping_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 多层深度估计, 透明物体, 自定群组, 强度函数, 排列不变损失
+**关键词**: 多层深度估计, 透明物体, 自定群组, 强度函数, 排列不变损失  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/)  
 
 ## 一句话总结
 SeeGroup 把透明物体的多层深度建模成一条沿深度轴的"强度函数"，用递归分解模块让模型自己决定该怎么把各层深度归组、再配一个对层序排列不变的似然损失，在 LayeredDepth 真实基准上把四元组相对深度准确率从 61.34% 提升到 70.09%。

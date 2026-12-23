@@ -13,18 +13,18 @@ tags:
   - "自评批判奖励"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06642](https://arxiv.org/abs/2605.06642)  
 **OpenReview**: [https://openreview.net/forum?id=Tyr5VMW1pW](https://openreview.net/forum?id=Tyr5VMW1pW)  
 **代码**: [https://github.com/xxyQwQ/StraTA](https://github.com/xxyQwQ/StraTA)  
 **领域**: 其他  
-**关键词**: 智能体强化学习、轨迹级抽象、分层GRPO、最远点采样、自评批判奖励
+**关键词**: 智能体强化学习、轨迹级抽象、分层GRPO、最远点采样、自评批判奖励  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/)  
 
 ## 一句话总结
 针对传统反应式智能体在长程决策中探索盲目与信用分配困难的痛点，StraTA 提出在交互初始显式采样紧凑的全局策略指导后续所有动作，并通过分层 GRPO 框架、基于语义嵌入的最远点采样多样性增强以及批判性自评价辅助惩罚，实现了端到端策略生成与动作执行的联合优化。

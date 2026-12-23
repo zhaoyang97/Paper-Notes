@@ -13,17 +13,17 @@ tags:
   - "自适应剪枝"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UrbanGS：面向几何精确的大规模城市高斯泼溅的高效可扩展架构
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L3utaw6SD9](https://openreview.net/forum?id=L3utaw6SD9)  
 **代码**: 暂未公开（论文承诺接收后在 GitHub 发布）  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 大规模场景重建, 城市重建, 深度-法线正则, 自适应剪枝
+**关键词**: 高斯泼溅, 大规模场景重建, 城市重建, 深度-法线正则, 自适应剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/)  
 
 ## 一句话总结
 UrbanGS 用「深度一致的 D-Normal 双监督正则 + 几何感知置信度加权 + 空间自适应高斯剪枝 + 统一分区」四件套，把 3DGS 扩展到城市级场景，在渲染质量、几何精度和显存效率上同时超过 CityGaussian-v2、VCR-GauS 等方法，且单卡 A5000 也能跑不爆显存。

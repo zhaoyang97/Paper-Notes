@@ -13,17 +13,17 @@ tags:
   - "中间域"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Progressive Classifier and Feature Extractor Adaptation for Unsupervised Domain Adaptation on Point Clouds
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)  
 **会议**: ECCV2024  
 **arXiv**: [2311.16474](https://arxiv.org/abs/2311.16474)  
 **代码**: [https://github.com/xiaoyao3302/PCFEA](https://github.com/xiaoyao3302/PCFEA)  
 **领域**: 3D表示与场景理解  
-**关键词**: 无监督域自适应, 点云分类, 渐进式训练, 特征增强, 中间域
+**关键词**: 无监督域自适应, 点云分类, 渐进式训练, 特征增强, 中间域  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)  
 
 ## 一句话总结
 提出 PCFEA 方法用于点云无监督域自适应，通过渐进构建从源域到目标域的中间域，在宏观层面用目标风格特征增强训练分类器（PTFA），微观层面引导特征提取器向中间域对齐（IDFA），在 PointDA-10 上均值准确率达 76.5%（超 SOTA +2.9%），GraspNetPC-10 上达 87.6%（超 SOTA +13.7%）。

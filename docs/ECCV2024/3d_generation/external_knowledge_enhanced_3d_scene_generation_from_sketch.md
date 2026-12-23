@@ -13,17 +13,17 @@ tags:
   - "知识图谱推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # External Knowledge Enhanced 3D Scene Generation from Sketch
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/](https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14121](https://arxiv.org/abs/2403.14121)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D场景生成, 草图引导, 外部知识库, 扩散模型, 知识图谱推理
+**关键词**: 3D场景生成, 草图引导, 外部知识库, 扩散模型, 知识图谱推理  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/](https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)  
 
 ## 一句话总结
 

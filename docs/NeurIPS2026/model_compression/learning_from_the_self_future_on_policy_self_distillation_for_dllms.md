@@ -13,17 +13,17 @@ tags:
   - "推理能力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning from the Self-future: On-policy Self-distillation for dLLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18195](https://arxiv.org/abs/2606.18195)  
 **代码**: [https://github.com/xingzhejun/d-OPSD](https://github.com/xingzhejun/d-OPSD)  
 **领域**: 模型压缩  
-**关键词**: 扩散语言模型, 在策略自蒸馏, 后训练, 样本效率, 推理能力
+**关键词**: 扩散语言模型, 在策略自蒸馏, 后训练, 样本效率, 推理能力  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/)  
 
 ## 一句话总结
 针对扩散语言模型任意顺序非自回归生成的特性，本文提出首个专用在策略自蒸馏框架 d-OPSD，通过后缀条件注入模型自生成的未来经验构建自教师，并引入步级散度监督替代传统的自回归前缀与token级监督，仅用 RLVR 约 10% 的优化步数即在数学推理和规划任务上达到更优性能。

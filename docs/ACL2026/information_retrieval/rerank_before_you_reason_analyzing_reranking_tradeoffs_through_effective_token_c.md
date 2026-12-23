@@ -13,17 +13,17 @@ tags:
   - "检索增强推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rerank Before You Reason: Analyzing Reranking Tradeoffs through Effective Token Cost in Deep Search Agents
 
-**网页版**: [https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.14224](https://arxiv.org/abs/2601.14224)  
 **代码**: [https://github.com/sahel-sh/DeepHone](https://github.com/sahel-sh/DeepHone)  
 **领域**: 信息检索  
-**关键词**: 深度搜索智能体, 重排序, 推理预算分配, 有效token成本, 检索增强推理
+**关键词**: 深度搜索智能体, 重排序, 推理预算分配, 有效token成本, 检索增强推理  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/)  
 
 ## 一句话总结
 本文系统研究了深度搜索智能体中 listwise 重排序的效率-效果权衡，提出 Effective Token Cost (ETC) 指标，发现中等深度重排序通常比增加搜索时推理预算更具成本效益，在更低 token 开销下达到相当甚至更高的端到端准确率。

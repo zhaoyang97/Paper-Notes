@@ -13,17 +13,17 @@ tags:
   - "超点"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OVSeg3R: Learn Open-vocabulary Instance Segmentation from 2D via 3D Reconstruction
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rIMOXvaLAe](https://openreview.net/forum?id=rIMOXvaLAe)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词汇3D实例分割, 3D重建, 2D到3D提升, 视角级监督, 超点
+**关键词**: 开放词汇3D实例分割, 3D重建, 2D到3D提升, 视角级监督, 超点  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/)  
 
 ## 一句话总结
 OVSeg3R 是一套训练方案：直接拿 2D 视频经 3D 重建得到的点云当输入，把开放词汇 2D 实例分割结果借助重建提供的 2D-3D 对应关系投影到 3D 当标注，再用「视角级实例划分」(VIP) 和「2D 实例边界感知超点」(IBSp) 稳住训练，把一个闭集 SOTA 3D 分割器扩成开放词汇模型，在 ScanNet200 上整体 +2.3 mAP、新类 +7.7 mAP。

@@ -12,16 +12,16 @@ tags:
   - "分层检索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation
 
-**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10478](https://arxiv.org/abs/2612.10478)  
 **领域**: 信息检索/RAG  
 **关键词**: 同行评审答辩、检索增强生成、结果极性、分层检索  
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/)  
 
 ## 一句话总结
 

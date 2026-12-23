@@ -13,17 +13,17 @@ tags:
   - "floater抑制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ActivePolicy: Active Gaussian Reconstruction and Optimization Strategy Based on Global-Local Information Gain
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ActivePolicy_Active_Gaussian_Reconstruction_and_Optimization_Strategy_Based_on_Global-Local_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 主动重建, 3D高斯泼溅, Next-Best-View, 图谱分析, floater抑制
+**关键词**: 主动重建, 3D高斯泼溅, Next-Best-View, 图谱分析, floater抑制  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/)  
 
 ## 一句话总结
 ActivePolicy 把主动 3D 高斯重建的下一最佳视角（NBV）选择改写成一个**图谱稳定性优化问题**——构建一张同时编码几何不确定性、渲染质量和视角冗余的 GL-Graph，用归一化拉普拉斯的 Fiedler 向量挑视角；再配一套基于黎曼深度流形不一致的 floater 检测 + 置信加权随机 dropout（4D-Reg）抑制稀疏视角过拟合，在 Replica/MP3D 上同时拿到 SOTA 的几何完整度和渲染保真度。

@@ -6,18 +6,18 @@ description: "斯坦福大学与威斯康星大学麦迪逊分校提出 P-Bench 
 tags: [LLM Agent, 假设检验, 强化学习, 统计推断, P-Bench]
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.07437](https://arxiv.org/abs/2608.07437)  
 **OpenReview**: [https://openreview.net/forum?id=ShMNgympCf](https://openreview.net/forum?id=ShMNgympCf)  
 **论文**: [https://arxiv.org/abs/2608.07437](https://arxiv.org/abs/2608.07437)  
 **领域**: LLM Agent  
-**关键词**: 假设检验, LLM Agent, 强化学习, 统计推断, P-Bench
+**关键词**: 假设检验, LLM Agent, 强化学习, 统计推断, P-Bench  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 
 ## 一句话总结
 Fisher-R1 用可核验的合成任务训练开放权重智能体，在 425 道真实数据任务组成的 P-Bench 上评测；14B 版本在困难集的 Strict 单次成功率为 33.0%，高于表中各基线，但仍有约三分之二的单次尝试未通过。

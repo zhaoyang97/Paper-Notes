@@ -13,17 +13,17 @@ tags:
   - "视觉里程计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SCE-SLAM: Scale-Consistent Monocular SLAM via Scene Coordinate Embeddings
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SCE-SLAM_Scale-Consistent_Monocular_SLAM_via_Scene_Coordinate_Embeddings_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 单目SLAM, 尺度漂移, 场景坐标嵌入, 束调整, 视觉里程计
+**关键词**: 单目SLAM, 尺度漂移, 场景坐标嵌入, 束调整, 视觉里程计  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/)  
 
 ## 一句话总结
 SCE-SLAM 在帧到帧单目 SLAM 的光流分支之外并联一条「场景坐标分支」，用可学习的 patch 级场景坐标嵌入把 3D 几何关系编码到一个统一尺度参照下，靠几何调制注意力跨窗口传播尺度、再用 3D 坐标约束把束调整往参照尺度上拉，从而在保持 36 FPS 实时性的同时显著抑制长序列尺度漂移（KITTI 平均 ATE 从 DPVO 的 53.61m 降到 25.79m，加回环 14.07m）。

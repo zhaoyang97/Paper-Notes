@@ -14,17 +14,17 @@ tags:
   - "OCR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.02888](https://arxiv.org/abs/2603.02888)  
 **代码**: 无  
 **领域**: LLM Agent  
 **关键词**: 多Agent框架, 地标感知, 多模态视频检索, 越南场景, CLIP, OCR  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/)  
 
 ## 一句话总结
 

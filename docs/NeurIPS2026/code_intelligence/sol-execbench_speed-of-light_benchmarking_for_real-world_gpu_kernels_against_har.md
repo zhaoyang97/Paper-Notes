@@ -12,18 +12,18 @@ tags:
   - "作弊防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19173](https://arxiv.org/abs/2603.19173)  
 **OpenReview**: [https://openreview.net/forum?id=TE8B0CjNsw](https://openreview.net/forum?id=TE8B0CjNsw)  
 **代码**: [https://github.com/NVIDIA/SOL-ExecBench](https://github.com/NVIDIA/SOL-ExecBench)  
 **领域**: 代码智能  
-**关键词**: GPU算子优化, 光速基准(Speed-of-Light), 基准评测, Blackwell架构, 作弊防御
+**关键词**: GPU算子优化, 光速基准(Speed-of-Light), 基准评测, Blackwell架构, 作弊防御  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/)  
 
 ## 一句话总结
 针对智能体生成与优化 GPU 算子缺乏绝对硬件物理性能参考及评测沙箱漏洞的问题，NVIDIA 提出了基于硬件物理光速性能极限（Speed-of-Light, SOL）的真实算子基准 SOL-ExecBench，覆盖 124 个模型提取的 235 个核心算子问题与抗作弊评测沙箱。

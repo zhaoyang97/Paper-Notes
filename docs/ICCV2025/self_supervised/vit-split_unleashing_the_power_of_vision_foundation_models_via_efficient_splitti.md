@@ -13,17 +13,17 @@ tags:
   - "语义分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ViT-Split: Unleashing the Power of Vision Foundation Models via Efficient Splitting Heads
 
-**网页版**: [https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.03433](https://arxiv.org/abs/2506.03433)  
 **代码**: [jackyfl.github.io/vitsplit.github.io](https://jackyfl.github.io/vitsplit.github.io/)  
 **领域**: 自监督学习  
-**关键词**: 视觉基础模型, 高效适配器, DINOv2, 分层特征, 语义分割
+**关键词**: 视觉基础模型, 高效适配器, DINOv2, 分层特征, 语义分割  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "线性加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PLADOS: A Parameter-free Landing Algorithm for Decentralized Optimization on the Stiefel Manifold
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07750](https://arxiv.org/abs/2610.07750)  
 **OpenReview**: [https://openreview.net/forum?id=HwXLxgDn5l](https://openreview.net/forum?id=HwXLxgDn5l)  
 **领域**: 优化/理论  
-**关键词**: 去中心化优化, Stiefel 流形, 无收缩着陆算法, 无参惩罚, 线性加速
+**关键词**: 去中心化优化, Stiefel 流形, 无收缩着陆算法, 无参惩罚, 线性加速  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/)  
 
 ## 一句话总结
 本文提出了一种面向 Stiefel 流形去中心化随机优化的无参着陆算法 PLADOS，将固定系数 $\gamma=1/3$ 的多项式着陆映射与单轮邻域通信和局部随机梯度更新相结合，在无需收缩分解、无需梯度追踪、无需调优惩罚参数的条件下，证明了 $O(\sigma/\sqrt{nbK}+(n\xi^2)^{1/3}/K^{2/3})$ 的节点数线性加速收敛率。

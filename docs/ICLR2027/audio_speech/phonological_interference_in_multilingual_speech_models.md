@@ -13,18 +13,18 @@ tags:
   - "推理时干预"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Phonological Interference in Multilingual Speech Models
 
-**网页版**: [https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/](https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11275](https://arxiv.org/abs/2610.11275)  
 **OpenReview**: [https://openreview.net/forum?id=XSBrOVGVXn](https://openreview.net/forum?id=XSBrOVGVXn)  
 **论文**: [https://moranyanuka.github.io/phonological-interference](https://moranyanuka.github.io/phonological-interference)  
 **领域**: 音频/语音  
-**关键词**: 多语言语音模型, 音位干扰, 语码转换, 语言子空间, 推理时干预
+**关键词**: 多语言语音模型, 音位干扰, 语码转换, 语言子空间, 推理时干预  
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/](https://papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/)  
 
 ## 一句话总结
 本文揭示了多语言音位级语音模型在语码转换与未见语言上的系统性失效机制——音位干扰（模型基于全局上下文推断单一语言并强加其音系，覆盖局部音位决策），将其因果溯源至模型内部的 15 维白化语言子空间，并提出无需外部语言标签的推理时修复方法窗口化语言估计（WLE），在两个音位识别器与一个 TTS 模型上消除了 34%–69% 的干扰且几乎不损单语性能。

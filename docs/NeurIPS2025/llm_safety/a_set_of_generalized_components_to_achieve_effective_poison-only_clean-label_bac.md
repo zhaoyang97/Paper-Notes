@@ -13,17 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Set of Generalized Components to Achieve Effective Poison-only Clean-label Backdoor Attacks with Collaborative Sample Selection and Triggers
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19947](https://arxiv.org/abs/2509.19947)  
 **代码**: [https://github.com/HITSZ-wzx/GeneralComponents](https://github.com/HITSZ-wzx/GeneralComponents)  
 **领域**: 安全  
-**关键词**: backdoor attack, 干净标签, 样本选择, 触发器优化, 对抗鲁棒性
+**关键词**: backdoor attack, 干净标签, 样本选择, 触发器优化, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/)  
 
 ## 一句话总结
 

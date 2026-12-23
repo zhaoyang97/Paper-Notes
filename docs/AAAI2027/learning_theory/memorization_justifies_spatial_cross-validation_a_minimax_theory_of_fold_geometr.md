@@ -13,16 +13,16 @@ tags:
   - "外推稳定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memorization Justifies Spatial Cross-Validation: A Minimax Theory of Fold Geometry Under Dependence
 
-**网页版**: [https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/](https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/)  
 **会议**: AAAI 2027（仅作者自报录用，未独立核验）  
 **arXiv**: [2612.07170](https://arxiv.org/abs/2612.07170)  
 **领域**: 学习理论  
 **关键词**: 空间交叉验证、折划分几何、极小极大风险估计、记忆、外推稳定性  
+**网页版**: [https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/](https://papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/)  
 
 ## 一句话总结
 

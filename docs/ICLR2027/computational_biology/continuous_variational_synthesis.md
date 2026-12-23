@@ -13,17 +13,17 @@ tags:
   - "蛋白质与调控元件设计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Continuous Variational Synthesis
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35083](https://arxiv.org/abs/2609.35083)  
 **OpenReview**: [https://openreview.net/forum?id=mYDDvIglKc](https://openreview.net/forum?id=mYDDvIglKc)  
 **领域**: 计算生物  
-**关键词**: 变分合成, DNA 文库设计, 后训练量化, 反向 KL 微调, 蛋白质与调控元件设计
+**关键词**: 变分合成, DNA 文库设计, 后训练量化, 反向 KL 微调, 蛋白质与调控元件设计  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/)  
 
 ## 一句话总结
 本文提出连续变分合成（cVS），先在无约束的连续单纯形空间中通过梯度下降进行前向 KL 预训练与反向 KL 微调，再经后训练量化映射到合成仪的离散碱基混合目录，在酶、多肽、抗体 CDRH3 与启动子设计四类任务上全面推进质量-多样性帕累托前沿，并经湿实验测序验证其在体外得以保持。

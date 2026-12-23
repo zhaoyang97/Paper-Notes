@@ -13,17 +13,17 @@ tags:
   - "计算复杂性下界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Independent Reinforcement Learning in Discounted Markov Games
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.00504](https://arxiv.org/abs/2609.00504)  
 **OpenReview**: [https://openreview.net/forum?id=vgtizm0RIC](https://openreview.net/forum?id=vgtizm0RIC)  
 **领域**: 强化学习  
-**关键词**: 独立强化学习, 折扣马尔可夫博弈, 粗相关均衡, 乐观在线镜像下降, 计算复杂性下界
+**关键词**: 独立强化学习, 折扣马尔可夫博弈, 粗相关均衡, 乐观在线镜像下降, 计算复杂性下界  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/)  
 
 ## 一句话总结
 本文在完全去中心化（radically uncoupled）的折扣一般和马尔可夫博弈中，一方面在「PPAD 的指数时间假设（ETH for PPAD）」下证明了不存在多项式时间算法能计算逆多项式精度的稀疏近似粗相关均衡（CCE），另一方面提出了首个无需博弈结构假设、具拟多项式时间与样本复杂度保证的分层乐观在线镜像下降（Layered OOMD）算法（覆盖全反馈与轨迹级部分反馈）。

@@ -13,16 +13,16 @@ tags:
   - "课程学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AnyBand: Unified Multi-Bandwidth Speech Extension via Frequency-Aware In-Context Spectral Infilling
 
-**网页版**: [https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/](https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2608.00572](https://arxiv.org/abs/2608.00572)  
 **领域**: 音频/语音  
 **关键词**: 语音带宽扩展、频谱补全、条件流匹配、频率注意力、课程学习  
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/](https://papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/)  
 
 ## 一句话总结
 

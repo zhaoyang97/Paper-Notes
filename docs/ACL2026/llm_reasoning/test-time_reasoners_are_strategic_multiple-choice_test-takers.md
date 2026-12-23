@@ -13,17 +13,17 @@ tags:
   - "推理轨迹"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers
 
-**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/)  
 **会议**: ACL2026  
 **arXiv**: [2510.07761](https://arxiv.org/abs/2510.07761)  
 **代码**: https://github.com/nbalepur/mcqa-shortcuts  
 **领域**: Reasoning  
-**关键词**: 多选题评测、测试时推理、partial-input、choices-only、推理轨迹
+**关键词**: 多选题评测、测试时推理、partial-input、choices-only、推理轨迹  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/)  
 
 ## 一句话总结
 这篇论文系统比较 12 个推理 LLM 在完整多选题和只看选项的多选题上的表现，发现测试时推理确实会让模型在 choices-only 场景中高于随机，但推理轨迹显示其中不全是浅层作弊，也包含推断缺失问题、排除错误选项和调用事实知识等更像“策略性应试”的行为。

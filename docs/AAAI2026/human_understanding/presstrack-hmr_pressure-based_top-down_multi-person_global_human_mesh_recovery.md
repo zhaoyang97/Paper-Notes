@@ -13,17 +13,17 @@ tags:
   - "触觉交互"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PressTrack-HMR: Pressure-Based Top-Down Multi-Person Global Human Mesh Recovery
 
-**网页版**: [https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09147](https://arxiv.org/abs/2511.09147)  
 **代码**: [github.com/Jiayue-Yuan/PressTrack-HMR](https://github.com/Jiayue-Yuan/PressTrack-HMR)  
 **领域**: 人体理解  
-**关键词**: 人体网格恢复, 压力传感, 多人跟踪, 隐私保护, 触觉交互
+**关键词**: 人体网格恢复, 压力传感, 多人跟踪, 隐私保护, 触觉交互  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/)  
 
 ## 一句话总结
 

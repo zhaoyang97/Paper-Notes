@@ -13,17 +13,17 @@ tags:
   - "薛定谔桥"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SplineFlow: Flow Matching for Dynamical Systems with B-Spline Interpolants
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23072](https://arxiv.org/abs/2601.23072)  
 **代码**: [https://github.com/santanurathod/SplineFlow](https://github.com/santanurathod/SplineFlow)  
 **领域**: 优化/理论  
-**关键词**: 连续归一化流, 流匹配, 动力系统, B样条插值, 薛定谔桥
+**关键词**: 连续归一化流, 流匹配, 动力系统, B样条插值, 薛定谔桥  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/)  
 
 ## 一句话总结
 针对传统流匹配采用分段线性插值监督信号导致动力系统曲率失真与震荡的问题，本文提出基于 Cox-de Boor 递归 B 样条插值构建条件概率路径的 SplineFlow，兼具确定性 ODE 动力学渐进导数逼近保证与随机 SDE 漂移-得分回归能力。

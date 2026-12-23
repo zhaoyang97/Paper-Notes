@@ -13,17 +13,17 @@ tags:
   - "Plücker射线"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Less You Depend, the More You Learn: Synthesizing Novel Views from Sparse, Unposed Images with Minimal 3D Knowledge
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QXc2NBJFHr](https://openreview.net/forum?id=QXc2NBJFHr)  
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 前馈式新视角合成, 无位姿, 数据可扩展性, 隐式3D, Plücker射线  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/)  
 
 ## 一句话总结
 本文系统论证了「越少依赖显式 3D 知识，越能从大数据中学到东西」这一可扩展性规律，并据此提出 UP-LVSM——一个完全不需要显式场景结构和相机位姿标注的纯 Transformer 前馈 NVS 框架，靠自监督学到的「Latent Plücker Learner」从无位姿的 2D 图像直接合成高保真新视角，性能反超了用真值位姿训练的方法。

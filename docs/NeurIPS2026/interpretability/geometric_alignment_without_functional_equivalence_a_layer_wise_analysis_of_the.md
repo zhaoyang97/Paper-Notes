@@ -11,17 +11,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometric Alignment without Functional Equivalence: A Layer-wise Analysis of the Speech–Text Modality Gap
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.01502](https://arxiv.org/abs/2603.01502)  
 **代码**: [https://github.com/mhhsu/speech-llm-modality-gap](https://github.com/mhhsu/speech-llm-modality-gap)  
 **领域**: 可解释性  
-**关键词**: 语音大模型、模态差距、几何对齐、功能等价性、注意力干预
+**关键词**: 语音大模型、模态差距、几何对齐、功能等价性、注意力干预  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/)  
 
 ## 一句话总结
 论文揭示端到端语音大语言模型在语义匹配问题上的语音-文本性能差距并非单纯源于表征未对齐：在中层表征已实现高几何对齐度（CKA）的情况下，深层候选答案边距仍发生显著偏离，且深层注意力过度发散对答案分离具有因果影响。

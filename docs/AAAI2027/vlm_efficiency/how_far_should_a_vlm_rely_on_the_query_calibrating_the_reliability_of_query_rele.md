@@ -13,17 +13,17 @@ tags:
   - "行列式点过程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning
 
-**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.10361](https://arxiv.org/abs/2612.10361)  
 **代码**: [https://github.com/jayaylee/ReCaP](https://github.com/jayaylee/ReCaP)  
 **领域**: VLM Efficiency  
 **关键词**: 视觉 token 剪枝、查询相关性、可靠性校准、视觉显著性、行列式点过程  
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/)  
 
 ## 一句话总结
 

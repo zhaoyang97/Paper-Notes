@@ -13,17 +13,17 @@ tags:
   - "COLMAP-free"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3DEgo: 3D Editing on the Go!
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10102](https://arxiv.org/abs/2407.10102)  
 **代码**: [https://3dego.github.io/](https://3dego.github.io/) (有项目页面)  
 **领域**: 重建与渲染  
 **关键词**: 3D编辑, 3D Gaussian Splatting, 多视角一致性, 文本引导编辑, COLMAP-free  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)  
 
 ## 一句话总结
 3DEgo将传统三阶段3D编辑流程（COLMAP位姿估计→未编辑场景初始化→迭代编辑更新）压缩为单阶段框架：先用自回归噪声混合模块对视频帧进行多视角一致的2D编辑，再用COLMAP-free的3DGS从编辑后帧直接重建3D场景，速度提升约10倍且支持任意来源视频。

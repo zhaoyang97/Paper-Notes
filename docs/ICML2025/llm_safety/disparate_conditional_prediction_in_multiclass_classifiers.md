@@ -13,17 +13,17 @@ tags:
   - "线性规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Disparate Conditional Prediction in Multiclass Classifiers
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/)  
 **会议**: ICML 2025  
 **arXiv**: [2206.03234](https://arxiv.org/abs/2206.03234)  
 **代码**: [sivansabato/DCPmulticlass](https://github.com/sivansabato/DCPmulticlass)  
 **领域**: 安全  
-**关键词**: 公平性审计, 多类分类, 等化赔率, 差异条件预测, 线性规划
+**关键词**: 公平性审计, 多类分类, 等化赔率, 差异条件预测, 线性规划  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/)  
 
 ## 一句话总结
 

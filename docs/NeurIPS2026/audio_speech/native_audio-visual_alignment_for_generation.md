@@ -13,18 +13,18 @@ tags:
   - "分类器无关引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Native Audio-Visual Alignment for Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30073](https://arxiv.org/abs/2605.30073)  
 **OpenReview**: [https://openreview.net/forum?id=teLwLWInBc](https://openreview.net/forum?id=teLwLWInBc)  
 **代码**: [https://ernie-research.github.io/NAVA](https://ernie-research.github.io/NAVA)  
 **领域**: 音频/语音  
-**关键词**: 联合音视频生成, 原生音视频对齐, MMDiT, 上下文音色条件化, 分类器无关引导
+**关键词**: 联合音视频生成, 原生音视频对齐, MMDiT, 上下文音色条件化, 分类器无关引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/)  
 
 ## 一句话总结
 针对联合音视频生成中双塔后验对齐割裂跨模态演化与完全统一三模态空间缠绕语义控制的痛点，NAVA提出以解耦外部上下文的原生音视频对齐架构，结合分层对齐后统一融合的MMDiT与语境音色条件化，以仅6.3B参数实现精准时序音画同步、高质视频生成与可控音色绑定。

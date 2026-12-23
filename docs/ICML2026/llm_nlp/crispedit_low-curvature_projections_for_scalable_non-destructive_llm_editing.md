@@ -13,17 +13,17 @@ tags:
   - "能力保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/](https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.15823](https://arxiv.org/abs/2602.15823)  
 **代码**: https://github.com/zarifikram/CrispEdit  
 **领域**: LLM 其他  
-**关键词**: Gauss-Newton Hessian, K-FAC, Bregman divergence, 矩阵无关投影, 能力保持
+**关键词**: Gauss-Newton Hessian, K-FAC, Bregman divergence, 矩阵无关投影, 能力保持  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/](https://papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/)  
 
 ## 一句话总结
 把 LLM 编辑写成"最小化编辑损失 s.t. 能力损失不变"的约束优化, 用 Bregman 散度等价转化为 Gauss-Newton Hessian 的低曲率子空间投影, 再借 K-FAC + 一个无需显式构造投影矩阵的 Kronecker 特征基技巧, 让 3000 条编辑在 A40 上 6 分钟跑完, 同时把 LLaMA-3-8B 的 MMLU/IFEval/ARC-C/TruthfulQA/GSM8K 平均掉点压到 < 1%, 显著优于 AlphaEdit / MEMIT / 微调。

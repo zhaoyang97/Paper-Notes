@@ -12,17 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JuDi: Revisiting Judge Decoding from First Principles via Training-Free Distributional Divergence
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.150/)  
 **代码**: [https://github.com/sunshy-1/JuDi](https://github.com/sunshy-1/JuDi)  
 **领域**: LLM 评测  
-**关键词**: 投机采样、裁判解码、KL 散度、无训练验证、逻辑转折词
+**关键词**: 投机采样、裁判解码、KL 散度、无训练验证、逻辑转折词  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/)  
 
 ## 一句话总结
 揭示裁判解码（Judge Decoding）中通过昂贵监督学习到的 token 关键性判别本质等价于草稿与目标模型间的分布发散，提出基于无训练 KL 散度的轻量验证准则与高置信度兜底机制，彻底免除数据挖掘与分类器训练。

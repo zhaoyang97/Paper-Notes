@@ -13,17 +13,17 @@ tags:
   - "评估指标"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # gec-metrics: A Unified Library for Grammatical Error Correction Evaluation
 
-**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19388](https://arxiv.org/abs/2505.19388)  
 **代码**: [GitHub](https://github.com/gotutiyan/gec-metrics)  
 **领域**: LLM评测  
 **关键词**: 语法纠错评估, 统一框架, 元评估, GEC, 评估指标  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "多任务学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MVGD: Zero-Shot Novel View and Depth Synthesis with Multi-View Geometric Diffusion
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.18804](https://arxiv.org/abs/2501.18804)  
 **代码**: [项目页面](https://mvgd.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 深度估计, 扩散模型, 多视图几何, 多任务学习
+**关键词**: 新视角合成, 深度估计, 扩散模型, 多视图几何, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/)  
 
 ## 一句话总结
 

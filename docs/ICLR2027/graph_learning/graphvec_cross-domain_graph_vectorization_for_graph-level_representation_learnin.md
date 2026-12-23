@@ -13,17 +13,17 @@ tags:
   - "图基础模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.04244](https://arxiv.org/abs/2602.04244)  
 **OpenReview**: [https://openreview.net/forum?id=2lFqeLZcwb](https://openreview.net/forum?id=2lFqeLZcwb)  
 **领域**: 图学习  
-**关键词**: 跨领域图表示学习, 图向量化, 谱嵌入对齐, 参考分布学习, 图基础模型
+**关键词**: 跨领域图表示学习, 图向量化, 谱嵌入对齐, 参考分布学习, 图基础模型  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/)  
 
 ## 一句话总结
 本文提出不依赖大语言模型的跨领域图向量化模型 GraphVec，通过多尺度全局关系谱特征、最大密度正交均值对齐以及分层参考分布编码，将不同领域的异构图映射到统一固定维度的向量空间，在跨领域少样本图分类和图聚类任务上持续超越现有图预训练与图基础模型基线。

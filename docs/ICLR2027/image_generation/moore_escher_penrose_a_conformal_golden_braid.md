@@ -13,17 +13,17 @@ tags:
   - "零样本图像生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Moore, Escher, Penrose: A Conformal Golden Braid
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02210](https://arxiv.org/abs/2610.02210)  
 **OpenReview**: [https://openreview.net/forum?id=LHm0tOWX3c](https://openreview.net/forum?id=LHm0tOWX3c)  
 **领域**: 图像生成  
-**关键词**: 共形变换, 扩散模型受限采样, 广义逆, 埃舍尔递归图像, 零样本图像生成
+**关键词**: 共形变换, 扩散模型受限采样, 广义逆, 埃舍尔递归图像, 零样本图像生成  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/)  
 
 ## 一句话总结
 本文提出一种无需训练的编织采样方法，通过为非可逆埃舍尔共形变换 $T$ 构造匹配的自反广义逆 $T^\dagger$，在冻结的文生图扩散/流匹配模型采样过程中交替于无扭曲德罗斯特源空间与扭曲埃舍尔空间之间去噪，从而生成语义连贯且满足递归几何约束的自指场景。

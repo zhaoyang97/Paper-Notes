@@ -13,17 +13,17 @@ tags:
   - "Muon 优化器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.28442](https://arxiv.org/abs/2608.28442)  
 **OpenReview**: [https://openreview.net/forum?id=C6FKzgeUB4](https://openreview.net/forum?id=C6FKzgeUB4)  
 **领域**: 优化/理论  
-**关键词**: 大语言模型预训练, 多尺度动量, 球面约束, 平行移动, Muon 优化器
+**关键词**: 大语言模型预训练, 多尺度动量, 球面约束, 平行移动, Muon 优化器  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/)  
 
 ## 一句话总结
 本文提出曲率条件化的球面约束多尺度动量方法（以 `MuonM` 为代表），仅在损失地形的平坦子空间注入慢衰减动量以降低梯度噪声，同时以可学习半径的 Frobenius 球面约束配合平行移动消除参数范数膨胀与有效学习率坍缩，在 0.12B–2.3B 稠密与 MoE 模型预训练中稳定将验证损失较 Muon 降低约 0.03、较球面约束 MuonS 降低约 0.02。

@@ -13,18 +13,18 @@ tags:
   - "模型修改攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fingerprinting Deep Neural Networks for Ownership Protection: An Analytical Approach
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sg3UNWKVFt](https://openreview.net/forum?id=sg3UNWKVFt)  
 **论文**: OpenReview  
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 模型指纹, 所有权验证, 对抗样本, 决策边界, 模型修改攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/)  
 
 ## 一句话总结
 AnaFP 把深度网络所有权保护中的“指纹应该离决策边界多远”从经验调参问题改写成 stretch factor 的可行区间求解问题，用鲁棒性下界和唯一性上界共同约束对抗样本指纹，在 CNN、MLP 和 GNN 上都比现有指纹方法更稳定地区分盗版模型与独立训练模型。

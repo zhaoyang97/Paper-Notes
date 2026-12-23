@@ -13,17 +13,17 @@ tags:
   - "单目视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Inferring Compositional 4D Scenes without Ever Seeing One
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gokmen_Inferring_Compositional_4D_Scenes_without_Ever_Seeing_One_CVPR_2026_paper.html)  
 **代码**: https://github.com/insait-institute/COM4D  
 **领域**: 重建与渲染  
-**关键词**: 4D场景重建, 组合生成, 扩散Transformer, 注意力混合, 单目视频
+**关键词**: 4D场景重建, 组合生成, 扩散Transformer, 注意力混合, 单目视频  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/)  
 
 ## 一句话总结
 COM4D 从单段单目视频里同时重建出"多个静态物体 + 多个动态物体"的完整、持久 4D 场景，关键在于把空间组合推理和单物体时序动态**分别**从两类易得数据里学成两种注意力，再在推理时用 **Attention Mixing** 把它们拼起来——整个过程**从未见过任何 4D 组合训练样本**。

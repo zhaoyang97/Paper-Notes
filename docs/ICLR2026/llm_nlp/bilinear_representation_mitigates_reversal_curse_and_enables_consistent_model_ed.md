@@ -13,17 +13,17 @@ tags:
   - "knowledge graph"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bilinear Representation Mitigates Reversal Curse and Enables Consistent Model Editing
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21993](https://arxiv.org/abs/2509.21993)  
 **代码**: 有（GPT-NeoX 框架）  
 **领域**: LLM 其他  
-**关键词**: reversal curse, bilinear representation, model editing, relational structure, knowledge graph
+**关键词**: reversal curse, bilinear representation, model editing, relational structure, knowledge graph  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/)  
 
 ## 一句话总结
 通过在合成关系知识图谱上从头训练 Transformer，发现适当正则化会使模型隐层涌现出双线性关系结构（bilinear relational structure），该结构不仅能克服逆向诅咒（reversal curse），还能实现编辑单个事实后逻辑一致地传播到相关事实。

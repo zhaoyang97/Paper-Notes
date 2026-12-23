@@ -13,17 +13,17 @@ tags:
   - "Gauss-Newton"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Deceptron: Learned Local Inverses for Fast and Stable Physics Inversion
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.21076](https://arxiv.org/abs/2511.21076)  
 **代码**: [aadityakachhadiya/deceptron-ml4ps2025](https://github.com/aadityakachhadiya/deceptron-ml4ps2025)  
 **领域**: 安全  
-**关键词**: inverse problems, physics inversion, learned preconditioning, Jacobian composition, Gauss-Newton
+**关键词**: inverse problems, physics inversion, learned preconditioning, Jacobian composition, Gauss-Newton  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/)  
 
 ## 一句话总结
 提出 Deceptron 双向模块，通过学习可微分前向代理的局部逆映射并引入 Jacobian Composition Penalty (JCP)，在求解物理逆问题时将输出空间的残差拉回输入空间，实现类 Gauss-Newton 的预条件梯度更新，迭代次数大幅减少（Heat-1D 约 20 倍加速）。

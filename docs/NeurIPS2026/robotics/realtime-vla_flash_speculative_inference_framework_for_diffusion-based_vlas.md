@@ -13,18 +13,18 @@ tags:
   - "机器人实时控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13778](https://arxiv.org/abs/2605.13778)  
 **论文**: [https://arxiv.org/abs/2605.13778](https://arxiv.org/abs/2605.13778)  
 **项目页**: [https://dexmal.github.io/realtime-vla-flash](https://dexmal.github.io/realtime-vla-flash)  
 **领域**: 多模态 VLM  
-**关键词**: 具身智能、视觉语言动作模型、投机推理、流匹配、机器人实时控制
+**关键词**: 具身智能、视觉语言动作模型、投机推理、流匹配、机器人实时控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/)  
 
 ## 一句话总结
 针对基于流匹配的扩散型视觉-语言-动作模型推理延迟高、难以满足高频闭环控制的瓶颈，本文提出 Realtime-VLA FLASH 投机推理框架，利用单层 Gemma 草稿模型快速生成候选动作块，结合流匹配插值轨迹在动作专家上做免序列去噪的低开销并行验证，并辅以夹爪状态触发的相位感知回退机制，在 LIBERO 仿真与真实传送带分拣任务上实现了 3.04 倍的端到端推理加速且几乎无损成功率。

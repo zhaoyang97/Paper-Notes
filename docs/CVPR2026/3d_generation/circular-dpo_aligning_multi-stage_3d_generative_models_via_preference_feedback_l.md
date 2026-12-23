@@ -13,17 +13,17 @@ tags:
   - "Trellis"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Circular-DPO: Aligning Multi-Stage 3D Generative Models via Preference Feedback Loop
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Circular-DPO_Aligning_Multi-Stage_3D_Generative_Models_via_Preference_Feedback_Loop_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  
 **领域**: 3D生成与编辑  
 **关键词**: 3D生成, 偏好对齐, DPO, 多阶段流水线, Trellis  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/)  
 
 ## 一句话总结
 针对 Trellis 这类「先生成稀疏结构、再填充局部细节」的两阶段 3D 生成模型，作者用一个「数据回路」把末阶段 DPO 对齐后产生的偏好信号绕过中间不可微的离散化操作、反编码回首阶段去训练，再配合两道噪声过滤权重，让几何与纹理被联合对齐——ImageReward 比 Trellis 基线提升 35.15%、Reward3D 提升 21.44%。

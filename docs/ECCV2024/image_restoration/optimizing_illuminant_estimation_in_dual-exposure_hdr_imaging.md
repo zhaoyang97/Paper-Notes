@@ -13,16 +13,16 @@ tags:
   - "色彩恒常性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Optimizing Illuminant Estimation in Dual-Exposure HDR Imaging
 
-**网页版**: [https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 图像恢复  
-**关键词**: 光源估计, HDR成像, 双曝光, 白平衡, 色彩恒常性
+**关键词**: 光源估计, HDR成像, 双曝光, 白平衡, 色彩恒常性  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)  
 
 ## 一句话总结
 本文提出从双曝光 HDR 图像对中提取一种简洁的双曝光特征（DEF），并基于此构建了两个超轻量级光源估计器 EMLP 和 ECCC，在仅使用几百到几千个参数的情况下即可达到或超越需要数十万参数的先前方法的性能。

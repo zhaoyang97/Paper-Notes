@@ -13,17 +13,17 @@ tags:
   - "泛化性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # To Use or not to Use Muon: How Simplicity Bias in Optimizers Matters
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/](https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.00742](https://arxiv.org/abs/2603.00742)  
 **OpenReview**: [https://openreview.net/forum?id=e0JZEibtrY](https://openreview.net/forum?id=e0JZEibtrY)  
 **领域**: 优化/理论  
-**关键词**: Muon 优化器, 简单性偏置, 谱梯度下降, 线性注意力动力学, 泛化性
+**关键词**: Muon 优化器, 简单性偏置, 谱梯度下降, 线性注意力动力学, 泛化性  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/](https://papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/)  
 
 ## 一句话总结
 本文从理论与实验两方面揭示了 Muon 优化器加速收敛的隐性代价：梯度正交化虽然绕过了梯度下降的鞍点，但也抹平了逐主成分、逐注意力头的简单性偏置，导致模型在伪特征、跨模态路由与循环序列外推任务中更容易死记硬背而难以学出可泛化的共享结构。

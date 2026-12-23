@@ -13,17 +13,17 @@ tags:
   - "图像修复"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Aligned Novel View Image and Geometry Synthesis via Cross-modal Attention Instillation
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vjvwYexMQn](https://openreview.net/forum?id=vjvwYexMQn)  
 **代码**: [https://cvlab-kaist.github.io/MoAI/](https://cvlab-kaist.github.io/MoAI/)  
 **领域**: 重建与渲染  
 **关键词**: novel view synthesis, geometry completion, diffusion, cross-modal attention, warping-and-inpainting  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/)  
 
 ## 一句话总结
 把多视角新视角合成重新表述为"图像 + 几何"的双分支扩散修复任务，并用 **MoAI（cross-Modal Attention Instillation）** 把图像分支的注意力图注入几何分支，从无位姿参考图直接生成对齐的新视角图像与点云，在外推视角下达到 SOTA。

@@ -12,17 +12,17 @@ tags:
   - "自适应停止"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Select, Label, Evaluate: Active Testing in NLP
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/](https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1160/)  
 **代码**: [https://github.com/amazon-science/NLPActiveTesting](https://github.com/amazon-science/NLPActiveTesting)  
 **领域**: LLM推理  
-**关键词**: 主动测试, 模型评测, 样本选择, 自适应停止准则, 逆概率加权
+**关键词**: 主动测试, 模型评测, 样本选择, 自适应停止准则, 逆概率加权  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/](https://papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/)  
 
 ## 一句话总结
 本文首次形式化了NLP领域的主动测试（Active Testing）范式，提出通过轻量自注意力头方差度量不确定性的无监督采样策略Agreement及自适应停止准则，在18个数据集上仅需标注5%–10%测试样本即可将模型性能评估误差稳定控制在1%以内。

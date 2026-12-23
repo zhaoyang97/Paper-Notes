@@ -13,17 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SORA: Free Second-Order Attacks in Fast Adversarial Training
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/](https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00738](https://arxiv.org/abs/2606.00738)  
 **代码**: https://github.com/SecondOrderAT/SORA  
 **领域**: 安全  
 **关键词**: 快速对抗训练, 灾难性过拟合, 二阶优化, 自适应步长, 鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/](https://papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/)  
 
 ## 一句话总结
 本文从二阶视角重新审视单步对抗训练中的灾难性过拟合（CO），提出零成本曲率指标 PertAlign 来提前预警 CO，并据此推导出 SORA：一种用上一步反向传播梯度免费估计 Hessian、按通道随机化采样最优步长的自适应快速对抗训练算法，在 6 个数据集和 4 种架构上仅用同一组超参就稳定避免 CO 并刷新单步 AT 的鲁棒/干净精度 trade-off。

@@ -14,17 +14,17 @@ tags:
   - "天气预报"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Smoothness Errors in Dynamics Models and How to Avoid Them
 
-**网页版**: [https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05352](https://arxiv.org/abs/2602.05352)  
 **代码**: 有（论文末尾提供）  
 **领域**: 物理/科学计算  
-**关键词**: GNN, 网格学习, 过平滑/欠平滑, Unitary 卷积, Rayleigh 商, 天气预报
+**关键词**: GNN, 网格学习, 过平滑/欠平滑, Unitary 卷积, Rayleigh 商, 天气预报  
+**网页版**: [https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/)  
 
 ## 一句话总结
 作者从理论上指出 Kiani 等人的 "unitary GNN" 因为强行保持 Rayleigh 商而对热扩散这类"天然会变光滑"的物理系统过度约束，进而提出"松弛 unitary 卷积"（R-UniGraph / R-UniMesh）并把整套 Rayleigh 商-unitary 卷积框架从图扩展到三角网格，在 MeshPDE 与 WeatherBench22 上同时超越多类强基线。

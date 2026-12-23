@@ -13,17 +13,17 @@ tags:
   - "训练课程调度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31918](https://arxiv.org/abs/2610.31918)  
 **OpenReview**: [https://openreview.net/forum?id=gJbDXyh1pV](https://openreview.net/forum?id=gJbDXyh1pV)  
 **领域**: LLM Agent  
-**关键词**: LLM 智能体蒸馏, 在策略蒸馏, 特权信息自蒸馏, 层次化在策略度, 训练课程调度
+**关键词**: LLM 智能体蒸馏, 在策略蒸馏, 特权信息自蒸馏, 层次化在策略度, 训练课程调度  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/)  
 
 ## 一句话总结
 针对交互式 LLM 智能体蒸馏中“在策略 vs. 离策略”二元视角过粗的问题，本文提出层次化智能体蒸馏框架，将交互历史来源与当前动作前缀来源解耦为四种配置（TT/ST/TS/SS），通过三阶段受控研究证明：单配置下学生历史配教师动作（ST）最强、全在策略（SS）最弱，但混合训练时配对方式与保留少量 TT/SS 同样关键，且前期前置 TT、后期后置 SS 的调度显著优于静态配比。

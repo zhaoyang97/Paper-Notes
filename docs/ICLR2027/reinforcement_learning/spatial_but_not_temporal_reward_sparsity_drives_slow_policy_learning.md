@@ -13,17 +13,17 @@ tags:
   - "强化学习理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.37882](https://arxiv.org/abs/2611.37882)  
 **OpenReview**: [https://openreview.net/forum?id=KuFXfejndl](https://openreview.net/forum?id=KuFXfejndl)  
 **领域**: 强化学习  
-**关键词**: 奖励稀疏性, 策略梯度动力学, 空间稀疏与时间稀疏, 隐式课程学习, 强化学习理论
+**关键词**: 奖励稀疏性, 策略梯度动力学, 空间稀疏与时间稀疏, 隐式课程学习, 强化学习理论  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/)  
 
 ## 一句话总结
 本文构建并解析求解了一个可同时解耦空间与时间奖励稀疏性的连续目标追踪最小模型，证明空间稀疏性会导致学习时间随初始误差与空间维度呈指数级放缓，而时间稀疏性仅引入收敛仍为指数级快的轨迹精修阶段，并揭示高方差环境状态特征可诱导权重瞬态增大从而形成将指数放缓降为多项式级收敛的隐式课程学习机制。

@@ -13,17 +13,17 @@ tags:
   - "经验回放"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1263/)  
 **代码**: [https://github.com/jins7/LatentEvolve](https://github.com/jins7/LatentEvolve)  
 **领域**: 大模型推理  
-**关键词**: 测试时扩展, 隐空间推理, 互补学习系统, 自进化推理, 经验回放
+**关键词**: 测试时扩展, 隐空间推理, 互补学习系统, 自进化推理, 经验回放  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/)  
 
 ## 一句话总结
 LatentEvolve 借鉴认知科学中的互补学习系统（CLS）理论，构建了白天快速情景检索与夜间慢速程序化记忆整合的双阶段隐空间测试时扩展框架，使冻结参数的大语言模型无需外部标签即可在连续解决问题的过程中自我进化。

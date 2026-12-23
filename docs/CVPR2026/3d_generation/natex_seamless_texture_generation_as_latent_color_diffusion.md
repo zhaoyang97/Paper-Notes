@@ -13,17 +13,17 @@ tags:
   - "DiT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NaTex: Seamless Texture Generation as Latent Color Diffusion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_NaTex_Seamless_Texture_Generation_as_Latent_Color_Diffusion_CVPR_2026_paper.html)  
 **代码**: 项目页 https://natex-ldm.github.io （代码待确认）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D纹理生成, 颜色点云, 潜在扩散, 几何控制, DiT
+**关键词**: 3D纹理生成, 颜色点云, 潜在扩散, 几何控制, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/)  
 
 ## 一句话总结
 NaTex 把"给 3D 网格上色"重新定义成在 3D 空间里直接预测颜色场——用一个几何感知的颜色点云 VAE 把纹理压成有序潜在集合，再用多控制 DiT 做潜在颜色扩散，彻底绕开多视图扩散（MVD）烘焙路线在遮挡、对齐和跨视图一致性上的固有缺陷，在纹理连贯性和对齐上显著超过此前方法。

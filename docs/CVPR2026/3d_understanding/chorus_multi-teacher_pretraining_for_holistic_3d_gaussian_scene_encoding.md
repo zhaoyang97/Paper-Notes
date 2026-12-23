@@ -13,17 +13,17 @@ tags:
   - "跨模态蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Chorus_Multi-Teacher_Pretraining_for_Holistic_3D_Gaussian_Scene_Encoding_CVPR_2026_paper.html)  
 **代码**: 有（原文称 code 与 model 已开源，具体 URL 以 CVF 论文页为准 ⚠️）  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D高斯泼溅, 多教师蒸馏, 场景编码预训练, 开放词表分割, 跨模态蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/)  
 
 ## 一句话总结
 Chorus 把语言对齐（SigLIP2）、通用视觉（DINOv3）、物体感知（PE-Spatial）三类 2D 基础模型当老师，用「共享 3DGS 编码器 + 各教师独立 projector」一次性蒸馏出一个全能的前馈 3D 高斯场景编码器，在语义/实例分割、开放词表、VQA 等一大批任务上同时刷到 SOTA，且训练场景比点云预训练基线少 8.32×～39.9×。

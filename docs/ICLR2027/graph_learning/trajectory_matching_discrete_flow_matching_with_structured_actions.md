@@ -13,16 +13,16 @@ tags:
   - "分子生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Trajectory Matching: Discrete Flow Matching with Structured Actions
 
-**网页版**: [https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32602](https://arxiv.org/abs/2610.32602)  
 **领域**: 图学习  
-**关键词**: 离散流匹配, 结构化动作空间, 轨迹匹配, 图生成, 分子生成
+**关键词**: 离散流匹配, 结构化动作空间, 轨迹匹配, 图生成, 分子生成  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/)  
 
 ## 一句话总结
 本文提出轨迹匹配（Trajectory Matching）框架，通过在训练时对连接源状态与目标状态的完整动作轨迹（而非仅端点对）进行条件化，将离散流匹配推广至可变尺寸、多组件协同且存在前置依赖的用户自定义动作空间，在树生成上实现 100% 构造级合法性，并将 MOSES 分子生成合法率从 92.8% 提升至 99.2%。

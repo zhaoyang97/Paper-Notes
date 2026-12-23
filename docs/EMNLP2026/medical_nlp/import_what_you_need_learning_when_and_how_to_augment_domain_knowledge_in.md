@@ -13,17 +13,17 @@ tags:
   - "动态知识注入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Import What You Need: Learning When and How to Augment Domain Knowledge in Clinical LLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1022/)  
 **代码**: [https://github.com/ChenC2002/ReTA/](https://github.com/ChenC2002/ReTA/)  
 **领域**: 医疗NLP  
 **关键词**: 电子病历, 知识图谱增强, 强化学习路由, 拓扑增强, 动态知识注入  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/)  
 
 ## 一句话总结
 针对临床纵向预测中外部知识图谱注入盲目扩展导致的噪声稀释与计算膨胀问题，本文提出 ReTA 框架，将知识增强建模为逐就诊的强化学习路由策略，在离线蒸馏的高质量模板库上动态决策执行特征软注入、拓扑硬嫁接或自适应跳过，并借助双通道解耦编码实现高精度与低延迟的统一。

@@ -13,17 +13,17 @@ tags:
   - "相机感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Spatial-Temporal Consistency for 3D Semantic Scene Completion
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Learning_Spatial-Temporal_Consistency_for_3D_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 语义场景补全, 时序一致性, 占用预测, 体素细化, 相机感知
+**关键词**: 语义场景补全, 时序一致性, 占用预测, 体素细化, 相机感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/)  
 
 ## 一句话总结
 ConSSC 把历史 RGB 帧 lift 到统一的 3D 占用空间，用「分层体素细化」补几何、用「时序语义聚合」补语义，在不加任何额外传感器的前提下把纯相机的语义场景补全推到 SemanticKITTI / KITTI-360 新 SOTA（IoU 48.17 / 48.79，mIoU 19.20 / 20.85）。

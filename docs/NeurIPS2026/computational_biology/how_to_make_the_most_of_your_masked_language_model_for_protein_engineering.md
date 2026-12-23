@@ -13,17 +13,17 @@ tags:
   - "多目标优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How to make the most of your masked language model for protein engineering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/](https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.10302](https://arxiv.org/abs/2603.10302)  
 **OpenReview**: [https://openreview.net/forum?id=b0V2pP79ls](https://openreview.net/forum?id=b0V2pP79ls)  
 **领域**: 计算生物  
-**关键词**: 蛋白质工程, 掩码语言模型, 随机束搜索, 抗体优化, 多目标优化
+**关键词**: 蛋白质工程, 掩码语言模型, 随机束搜索, 抗体优化, 多目标优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/](https://papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/)  
 
 ## 一句话总结
 本文针对掩码蛋白质语言模型在抗体定向进化中难以兼顾似然度、多样性与湿实验多目标优化的难题，提出基于伪对数似然度快速邻域近似的随机束搜索算法，不仅实现多目标无梯度引导，更通过业内罕见的大规模湿实验闭环验证了其显著优势。

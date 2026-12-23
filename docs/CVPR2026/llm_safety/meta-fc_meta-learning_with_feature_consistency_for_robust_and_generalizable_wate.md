@@ -13,17 +13,17 @@ tags:
   - "即插即用训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Meta-FC: Meta-Learning with Feature Consistency for Robust and Generalizable Watermarking
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.html)  
 **代码**: 已开源（论文称 open-source，⚠️ 具体地址以原文为准）  
 **领域**: 安全  
-**关键词**: 鲁棒水印, 元学习, 特征一致性, 失真不变表示, 即插即用训练
+**关键词**: 鲁棒水印, 元学习, 特征一致性, 失真不变表示, 即插即用训练  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/)  
 
 ## 一句话总结
 Meta-FC 把深度水印里"每个 batch 随机选一种失真训练"（SRD）的老套路换成元学习——每个 batch 抽多种失真做 meta-train、留一种当"未知失真"做 meta-test，再加一个特征一致性损失对齐解码器特征，让水印模型学到失真不变表示；作为即插即用策略套在 5 个现成模型上，在高强度/组合/未知失真下平均把准确率提升 1.59%/4.71%/2.38%。

@@ -13,17 +13,17 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Photo-Guided Tooth Segmentation on 3D Oral Scan Model
 
-**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Photo-Guided_Tooth_Segmentation_on_3D_Oral_Scan_Model_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据集将公开）  
 **领域**: 医学图像  
-**关键词**: 牙齿分割, 口内扫描, 跨模态融合, 多视角, 对比学习
+**关键词**: 牙齿分割, 口内扫描, 跨模态融合, 多视角, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/)  
 
 ## 一句话总结
 PMTSeg 第一次把口内照片当作"纹理外挂"喂给 3D 口内扫描（IOS）模型的牙齿分割网络——用可微相机对齐把照片对到 3D 网格上、用门控自适应融合任意张数照片、再用对比一致性把可见区域的语义"搬运"到不可见区域，在牙缝和牙龈交界这些纯几何最难啃的地方拿到 96.17 mIoU / 92.53 B-IoU 的新 SOTA。

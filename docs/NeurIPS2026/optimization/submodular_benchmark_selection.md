@@ -14,18 +14,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Submodular Benchmark Selection
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02209](https://arxiv.org/abs/2605.02209)  
 **OpenReview**: [https://openreview.net/forum?id=a2E0uvY4DZ](https://openreview.net/forum?id=a2E0uvY4DZ)  
 **代码**: [https://github.com/smolix/benchmark-selection](https://github.com/smolix/benchmark-selection)  
 **领域**: 优化/理论  
-**关键词**: 子模优化、大语言模型评测、互信息最大化、高斯过程传感器放置、矩阵填补
+**关键词**: 子模优化、大语言模型评测、互信息最大化、高斯过程传感器放置、矩阵填补  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/)  
 
 ## 一句话总结
 将大模型基准套件子集挑选严格形式化为多元高斯分布下的子模优化问题，证明贪心互信息选择在极小评测子集下通过捕捉与未选基准的紧密耦合显著优于贪心熵选择（主成分 Cholesky 分解），仅需 5 个 MMLU 学科即可实现高斯条件期望插补 $R^2 \ge 0.91$。

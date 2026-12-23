@@ -13,17 +13,17 @@ tags:
   - "in-the-wild T2I"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffGraph: An Automated Agent-driven Model Merging Framework for In-the-Wild Text-to-Image Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DiffGraph_An_Automated_Agent-driven_Model_Merging_Framework_for_In-the-Wild_Text-to-Image_CVPR_2026_paper.html)  
 **代码**: [项目页](https://zhuoling.site/DiffGraph)  
 **领域**: 文本生成图像 / 模型合并 / Agent  
 **关键词**: 模型合并, 扩散专家模型, LLM Agent, 图自编码器(VGAE), in-the-wild T2I  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/)  
 
 ## 一句话总结
 DiffGraph 把网上海量的扩散专家模型（checkpoint / LoRA）组织成一张"万能图"，再用两个 LLM agent 解析用户 prompt、动态激活子图，并用一个变分图自编码器（VGAE）预测各专家的合并系数，从而免训练、免测试时优化地按需合并任意数量专家，在 DABench / DiffusionDB 上的人类偏好指标全面领先。

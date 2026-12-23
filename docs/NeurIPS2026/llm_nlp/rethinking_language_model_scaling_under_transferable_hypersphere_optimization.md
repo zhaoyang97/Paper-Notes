@@ -13,18 +13,18 @@ tags:
   - "训练稳定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Language Model Scaling under Transferable Hypersphere Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28743](https://arxiv.org/abs/2603.28743)  
 **OpenReview**: [https://openreview.net/forum?id=Yiph6nL9MR](https://openreview.net/forum?id=Yiph6nL9MR)  
 **代码**: [https://github.com/microsoft/ArchScale](https://github.com/microsoft/ArchScale)  
 **领域**: LLM 其他  
-**关键词**: 超球面优化, 学习率迁移律, Muon 优化器, 混合专家模型, 训练稳定性
+**关键词**: 超球面优化, 学习率迁移律, Muon 优化器, 混合专家模型, 训练稳定性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/)  
 
 ## 一句话总结
 针对大语言模型在二阶/矩阵预条件优化器下缺乏跨算力超参迁移律且规模化易失稳的问题，本文提出基于 Frobenius 超球面约束的 HyperP 参数化框架与 SqrtGate 路由机制，首次实现跨模型宽度、深度、数据量及 MoE 粒度的最优学习率零样本迁移，在 $6\times 10^{21}$ FLOPs 算力下取得 1.58 倍计算效率杠杆并实现表征稳定性迁移。

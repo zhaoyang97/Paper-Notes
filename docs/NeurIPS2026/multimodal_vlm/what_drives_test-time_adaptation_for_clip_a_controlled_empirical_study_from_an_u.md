@@ -12,18 +12,18 @@ tags:
   - "无监督代理信号"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from an Update Perspective
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14299](https://arxiv.org/abs/2606.14299)  
 **OpenReview**: [https://openreview.net/forum?id=jUrzOPgzZq](https://openreview.net/forum?id=jUrzOPgzZq)  
 **代码**: [https://github.com/walawalagoose/TTABC](https://github.com/walawalagoose/TTABC)  
 **领域**: 多模态VLM  
-**关键词**: CLIP测试时自适应, 视觉语言模型, 分布偏移, 经验性基准, 无监督代理信号
+**关键词**: CLIP测试时自适应, 视觉语言模型, 分布偏移, 经验性基准, 无监督代理信号  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/)  
 
 ## 一句话总结
 提出了统一评测基准 TTABC 并按测试时更新目标将现有 20+ 种 TTA4CLIP 方法划分为参数型、状态型与推理型三类范式，通过可控实验揭示出自适应收益主要源于测试时证据与可靠无监督代理，而非重度参数优化，且不同分布偏移场景下不存在普适最优范式。

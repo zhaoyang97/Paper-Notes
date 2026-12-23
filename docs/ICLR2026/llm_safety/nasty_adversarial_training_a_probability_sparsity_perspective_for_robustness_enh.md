@@ -14,17 +14,17 @@ tags:
   - "类间间隔"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Nasty Adversarial Training: A Probability Sparsity Perspective for Robustness Enhancement
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eCXpA14KHd](https://openreview.net/forum?id=eCXpA14KHd)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 对抗训练, 鲁棒性, 概率稀疏, Nasty Training, 知识产权保护, 类间间隔  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/)  
 
 ## 一句话总结
 本文把原本用于"防模型被蒸馏"的 Nasty Training 借来增强对抗鲁棒性：通过一个 vanilla 训练的"对手模型"做散度正则，逼迫目标模型输出**稀疏的概率分布**，从而拉大类间间隔、增大决策边界余量，以极低开销在 CIFAR / ImageNet 上取得 SOTA 鲁棒性，并给出了可解释的空间度量视角。

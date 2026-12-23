@@ -13,17 +13,17 @@ tags:
   - "双向注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SUNDER: Selective Unmasking for Text Understanding
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.825/)  
 **代码**: [https://github.com/alphaeusdm/SUNDER.git](https://github.com/alphaeusdm/SUNDER.git)  
 **领域**: LLM 其他  
-**关键词**: 文本理解, 因果掩码, 选择性解掩, 命名实体识别, 双向注意力
+**关键词**: 文本理解, 因果掩码, 选择性解掩, 命名实体识别, 双向注意力  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/)  
 
 ## 一句话总结
 针对 Decoder-only 架构在命名实体识别、观点抽取等语义理解任务中因自回归单向注意力而缺失后向上下文的问题，本文提出 SUNDER，仅在输入正文边界内选择性移除因果掩码实现局部双向注意力，在保持自回归生成优势的同时带来高达 17.3 个百分点的 F1 提升。

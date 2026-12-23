@@ -13,17 +13,17 @@ tags:
   - "单目几何先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Surface Reconstruction from 3D Gaussian Splatting via Local Structural Hints
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)  
 **会议**: ECCV 2024  
 **论文链接**: [OpenReview](https://openreview.net/forum?id=cwrF0p1Oqh) | [DOI](https://doi.org/10.1007/978-3-031-72627-9_25)
 **代码**: [GitHub](https://github.com/QianyiWu/gsrec)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 表面重建, 移动最小二乘, 神经隐式场, 单目几何先验
+**关键词**: 3D高斯溅射, 表面重建, 移动最小二乘, 神经隐式场, 单目几何先验  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)  
 
 ## 一句话总结
 针对3DGS在表面重建质量差的问题，提出利用单目法向/深度先验来增强高斯原语的几何组织性，并通过移动最小二乘（MLS）构建局部符号距离场，再联合学习神经隐式网络进行正则化，显著提升了3DGS的表面重建精度。

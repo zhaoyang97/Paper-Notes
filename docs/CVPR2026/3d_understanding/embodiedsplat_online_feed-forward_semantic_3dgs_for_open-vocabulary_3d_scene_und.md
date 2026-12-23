@@ -13,17 +13,17 @@ tags:
   - "语义嵌入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EmbodiedSplat: Online Feed-Forward Semantic 3DGS for Open-Vocabulary 3D Scene Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04254](https://arxiv.org/abs/2603.04254)  
 **代码**: 有（项目主页 EmbodiedSplat.io）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯泼溅, 开放词汇场景理解, 在线重建, 前馈式3DGS, 语义嵌入
+**关键词**: 3D高斯泼溅, 开放词汇场景理解, 在线重建, 前馈式3DGS, 语义嵌入  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/)  
 
 ## 一句话总结
 

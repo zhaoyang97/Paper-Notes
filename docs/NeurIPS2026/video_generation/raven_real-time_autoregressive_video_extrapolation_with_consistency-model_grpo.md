@@ -13,18 +13,18 @@ tags:
   - "训练期推断对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RAVEN: Real-time Autoregressive Video Extrapolation with Consistency-model GRPO
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15190](https://arxiv.org/abs/2605.15190)  
 **论文**: [https://arxiv.org/abs/2605.15190](https://arxiv.org/abs/2605.15190)  
 **代码**: [https://yanzuo.lu/raven](https://yanzuo.lu/raven)  
 **领域**: 视频生成  
-**关键词**: 自回归视频生成, 视频扩散模型, 渐进一致性模型, GRPO, 训练期推断对齐
+**关键词**: 自回归视频生成, 视频扩散模型, 渐进一致性模型, GRPO, 训练期推断对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/)  
 
 ## 一句话总结
 针对因果自回归视频扩散蒸馏中训练与推断历史分布失配及历史表征缺乏端到端监督的问题，RAVEN 通过重排自展开序列实现端到端跨块监督，并提出直接作用于一致性高斯转移核的 CM-GRPO 在线强化学习算法，在 1.3B 规模上实现高质量实时自回归流式视频生成。

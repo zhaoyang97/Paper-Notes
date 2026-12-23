@@ -13,17 +13,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TimeClaw: A Time-Series AI Agent with Exploratory Execution Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10038](https://arxiv.org/abs/2605.10038)  
 **OpenReview**: [https://openreview.net/forum?id=MK0e2fxdTl](https://openreview.net/forum?id=MK0e2fxdTl)  
 **领域**: 时间序列  
 **关键词**: 时间序列智能体, 探索性执行学习, 工具先验坍塌, 层次化经验蒸馏, 任务感知工具丢弃  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/)  
 
 ## 一句话总结
 TimeClaw 针对时序智能体在数值可验证任务中“仅凭完成度监督”和“工具先验坍塌”两大瓶颈，构建了“探索-比较-蒸馏-重注入”闭环，利用真实误差指标对比候选执行轨迹并提炼参数外层次化经验，在基座模型完全冻结下刷新了 17 项金融与气象基准任务。

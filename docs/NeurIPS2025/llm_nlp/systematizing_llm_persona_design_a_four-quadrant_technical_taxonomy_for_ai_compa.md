@@ -13,17 +13,17 @@ tags:
   - "Embodied Intelligence"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Systematizing LLM Persona Design: A Four-Quadrant Technical Taxonomy for AI Companions
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/)  
 **会议**: NeurIPS 2025 (LLM Persona Workshop)  
 **arXiv**: [2511.02979](https://arxiv.org/abs/2511.02979)  
 **代码**: 无  
 **领域**: AI Safety / LLM Applications  
-**关键词**: LLM Persona, AI Companion, Taxonomy, Virtual Companionship, Embodied Intelligence
+**关键词**: LLM Persona, AI Companion, Taxonomy, Virtual Companionship, Embodied Intelligence  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/)  
 
 ## 一句话总结
 

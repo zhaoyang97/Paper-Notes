@@ -13,17 +13,17 @@ tags:
   - "无失真约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07235](https://arxiv.org/abs/2602.07235)  
 **OpenReview**: [https://openreview.net/forum?id=FoM8DBv8MZ](https://openreview.net/forum?id=FoM8DBv8MZ)  
 **领域**: 安全  
-**关键词**: 大语言模型水印, 多字节嵌入, 最优传输, 信道编码, 无失真约束
+**关键词**: 大语言模型水印, 多字节嵌入, 最优传输, 信道编码, 无失真约束  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/)  
 
 ## 一句话总结
 将大模型无失真水印建模为带边信息的信道编码问题，通过随机线性编码与单位圆最优传输（Sinkhorn 算法）求解，实现了在数百 token 内无失真嵌入数字节有效载荷并达到理论香农信道容量。

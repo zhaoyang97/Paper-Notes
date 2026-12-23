@@ -13,17 +13,17 @@ tags:
   - "自回归/非自回归模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Segment for Vehicle Routing Problems
 
-**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pN261iTKvr](https://openreview.net/forum?id=pN261iTKvr)  
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 车辆路径问题, 神经组合优化, 迭代搜索加速, 问题分解, 自回归/非自回归模型  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/)  
 
 ## 一句话总结
 作者发现迭代式 VRP 求解器在搜索过程中大量边其实早已"稳定不变"、反复优化它们纯属浪费算力，于是提出 First-Segment-Then-Aggregate（FSTA）分解框架把稳定段聚合成超节点、只让求解器去啃不稳定部分，再用神经网络 L2Seg（含自回归、非自回归及二者协同三种变体）学会判断哪些段该聚合，从而把 LKH-3/LNS/L2D 等 SOTA 求解器加速 2~7 倍。

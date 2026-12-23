@@ -16,17 +16,17 @@ tags:
   - "QR decomposition"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rooftop Wind Field Reconstruction Using Sparse Sensors: From Deterministic to Generative Learning Methods
 
-**网页版**: [https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13077](https://arxiv.org/abs/2603.13077)  
 **代码**: [GitHub](https://github.com/Yng314/windreconstruction)  
 **领域**: 风场重建 / 流体力学与深度学习  
 **关键词**: wind field reconstruction, sparse sensors, PIV, Kriging, UNet, CWGAN, ViTAE, sensor optimization, QR decomposition  
+**网页版**: [https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/)  
 
 ## 一句话总结
 

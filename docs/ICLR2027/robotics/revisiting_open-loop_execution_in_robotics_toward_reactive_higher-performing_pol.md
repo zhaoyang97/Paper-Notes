@@ -13,18 +13,18 @@ tags:
   - "闭环反应式控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.15938](https://arxiv.org/abs/2608.15938)  
 **OpenReview**: [https://openreview.net/forum?id=E8kCaahqbf](https://openreview.net/forum?id=E8kCaahqbf)  
 **论文**: [Project Page](https://revisiting-open-loop-action-chunking.github.io/)  
 **领域**: 机器人/具身智能  
-**关键词**: 动作分块, 模仿学习, 扩散策略, 长上下文策略, 闭环反应式控制
+**关键词**: 动作分块, 模仿学习, 扩散策略, 长上下文策略, 闭环反应式控制  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/)  
 
 ## 一句话总结
 本文通过受控实验揭示长开环动作分块执行（action chunking）的主要作用是补偿短上下文策略模仿非马尔可夫人类演示时的隐状态混叠，并提出双编码器长上下文扩散策略，在 4 个仿真基准与 2 个真机灵巧双臂任务上恢复了最优高频闭环反应式控制（真机成功率最高达 90% 和 85%，超越短上下文长开环基线）。

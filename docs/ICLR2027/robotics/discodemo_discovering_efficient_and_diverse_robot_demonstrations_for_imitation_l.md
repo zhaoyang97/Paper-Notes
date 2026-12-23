@@ -13,19 +13,19 @@ tags:
   - "视觉运动策略"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32093](https://arxiv.org/abs/2610.32093)  
 **OpenReview**: [https://openreview.net/forum?id=LclbQDEggR](https://openreview.net/forum?id=LclbQDEggR)  
 **论文**: [Project Page](https://davian-robotics.github.io/DiscoDemo/)  
 **代码**: [https://github.com/DAVIAN-Robotics/DiscoDemo](https://github.com/DAVIAN-Robotics/DiscoDemo)  
 **领域**: 机器人/具身智能  
-**关键词**: 模仿学习, 强化学习数据生成, 技能发现, 反向课程学习, 视觉运动策略
+**关键词**: 模仿学习, 强化学习数据生成, 技能发现, 反向课程学习, 视觉运动策略  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/)  
 
 ## 一句话总结
 本文提出 DiscoDemo，将特权状态强化学习策略用作视觉运动模仿学习的数据生成器，通过大规模并行反向课程、成功门控多样性目标与安全塑形/过滤机制，自主发现多种高效且安全的成功解法；在四项操作任务上微调 DROID 预训练的 $\pi_{0.5}$ VLA 时，仿真平均成功率较最强基线从 40% 提升至 62%，真机零样本部署从 39% 提升至 78%。

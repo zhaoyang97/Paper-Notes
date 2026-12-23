@@ -13,16 +13,16 @@ tags:
   - "多模态长上下文推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AnaBench for Enhancing Scientific Table & Figure Analysis
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1454/)  
 **领域**: 多模态 VLM  
-**关键词**: 科学图表分析、多智能体协同、ANABENCH 基准、模块化强化学习、多模态长上下文推理
+**关键词**: 科学图表分析、多智能体协同、ANABENCH 基准、模块化强化学习、多模态长上下文推理  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/)  
 
 ## 一句话总结
 本文提出了包含 9 大学科、170 个细分子领域及 63,178 个实例的学术图表分析基准 ANABENCH，并构建了解耦规划、检索、生成与批判的四智能体协同框架 ANAGENT，通过模块化 SFT 与针对性 GRPO 强化学习，在零样本与少样本设定下相比基线取得最高 +42.12% 的显著分析质量提升。

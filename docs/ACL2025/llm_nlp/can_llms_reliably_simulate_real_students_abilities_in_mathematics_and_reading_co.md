@@ -13,17 +13,17 @@ tags:
   - "提示学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can LLMs Reliably Simulate Real Students' Abilities in Mathematics and Reading Comprehension?
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.08232](https://arxiv.org/abs/2507.08232)  
 **代码**: [GitHub](https://github.com/kvadityasrivatsa/IRT-for-LLMs-as-Students)  
 **领域**: LLM 其他  
-**关键词**: LLM评估, 模拟学生, 项目反应理论(IRT), 教育评估, Persona Prompting
+**关键词**: LLM评估, 模拟学生, 项目反应理论(IRT), 教育评估, Persona Prompting  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/)  
 
 ## 一句话总结
 

@@ -12,18 +12,18 @@ tags:
   - "旋转位置编码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RigidFormer: Learning Rigid Dynamics using Transformers
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09196](https://arxiv.org/abs/2605.09196)  
 **OpenReview**: [https://openreview.net/forum?id=QWRZoUcNGH](https://openreview.net/forum?id=QWRZoUcNGH)  
 **论文**: [https://arxiv.org/abs/2605.09196](https://arxiv.org/abs/2605.09196)  
 **领域**: 物理/科学计算  
-**关键词**: 刚体动力学, 物理仿真, 无网格点云, Transformer, 旋转位置编码
+**关键词**: 刚体动力学, 物理仿真, 无网格点云, Transformer, 旋转位置编码  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/)  
 
 ## 一句话总结
 针对传统基于网格和顶点消息传递的刚体物理仿真计算冗余与拓扑依赖痛点，RigidFormer 提出一种物体级无网格 Transformer 仿真器，结合锚点旋转位置编码（ARoPE）、锚点-顶点池化（AVP）与可微 Kabsch 刚体投影，在仅需点云输入下实现高保真度、跨步长可控的超实时（23.9 FPS）多刚体接触动力学建模。

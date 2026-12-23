@@ -13,18 +13,18 @@ tags:
   - "推理评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.15617](https://arxiv.org/abs/2603.15617)  
 **OpenReview**: [https://openreview.net/forum?id=W98s9QNzlX](https://openreview.net/forum?id=W98s9QNzlX)  
 **代码**: [https://github.com/ewang26/HorizonMath](https://github.com/ewang26/HorizonMath)  
 **领域**: LLM评测  
-**关键词**: HorizonMath, 数学发现, 自动验证, 生成器-验证器鸿沟, 推理评测
+**关键词**: HorizonMath, 数学发现, 自动验证, 生成器-验证器鸿沟, 推理评测  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/)  
 
 ## 一句话总结
 本文提出包含 113 道以未解研究问题为主的数学基准 HorizonMath 及配套开源自动验证框架，借助「生成器-验证器鸿沟」无需形式化证明或人工评审即可自动化评测前沿模型的数学发现能力，并在评测中实际发现了 6 个新研究结果。

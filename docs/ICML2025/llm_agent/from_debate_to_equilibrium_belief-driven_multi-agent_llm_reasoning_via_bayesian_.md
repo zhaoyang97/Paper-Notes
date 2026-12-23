@@ -13,13 +13,13 @@ tags:
   - "Scalable Reasoning"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Debate to Equilibrium: Belief-Driven Multi-Agent LLM Reasoning via Bayesian Nash Equilibrium
 
+**会议**: ICML 2025  
 **网页版**: [https://papernotes.org/ICML2025/llm_agent/from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_/](https://papernotes.org/ICML2025/llm_agent/from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_/)  
-**会议**: ICML 2025
 
 **arXiv**: [2506.08292](https://arxiv.org/abs/2506.08292)
 

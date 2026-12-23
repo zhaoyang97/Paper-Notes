@@ -13,17 +13,17 @@ tags:
   - "视觉工具调用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OpenSearch-VL: An Open Recipe for Frontier Multimodal Search Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05185](https://arxiv.org/abs/2605.05185)  
 **OpenReview**: [https://openreview.net/forum?id=V30OG7luk1](https://openreview.net/forum?id=V30OG7luk1)  
 **领域**: 多模态 VLM  
 **关键词**: 多模态智能体, 深度搜索, 强化学习, 致命感知掩码, 视觉工具调用  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/)  
 
 ## 一句话总结
 针对前沿多模态深度搜索智能体训练数据封闭与长程交互级联崩溃的痛点，OpenSearch-VL 提出了包含基于维基图谱的源锚点多跳问答数据合成、主动感知修补与检索一体化工具库、以及带单侧优势截断的致命感知 GRPO 强化学习算法的完整开源方案。

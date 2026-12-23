@@ -13,18 +13,18 @@ tags:
   - "解耦置信度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # $R^3$: 3D Reconstruction via Relative Regression
 
-**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26519](https://arxiv.org/abs/2605.26519)  
 **论文**: [https://arxiv.org/abs/2605.26519](https://arxiv.org/abs/2605.26519)  
 **项目**: [https://kevinxu02.github.io/r3-site](https://kevinxu02.github.io/r3-site)  
 **领域**: 重建与渲染  
 **关键词**: 三维重建, 相对位姿回归, 前馈几何模型, 流式重建, 解耦置信度  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/)  
 
 ## 一句话总结
 $R^3$ 将前馈三维重建重塑为两两相对位姿回归与全局聚合框架，利用轻量级 MLP 预测解耦的旋转与平移置信度，以统一原语驱动损失加权、流式轨迹聚合及有界关键帧库管理，在保持 372M 紧凑参数的同时支持无界长流式与离线全上下文重建。

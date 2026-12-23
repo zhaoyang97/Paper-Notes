@@ -13,16 +13,16 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Test-taking to Cognitive Scaffolding: A Pedagogical Diagnostic Benchmark for LLMs on English Standardized Tests
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.149/)  
 **领域**: LLM 评测  
-**关键词**: 认知诊断基准, 英语标准化考试, 多模态推理, 干扰项诱因分析, 教学支架干预
+**关键词**: 认知诊断基准, 英语标准化考试, 多模态推理, 干扰项诱因分析, 教学支架干预  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/)  
 
 ## 一句话总结
 本文提出了首个面向大语言模型的标准化考试教学诊断基准 ESTBOOK，涵盖 5 大主流英语考试与 10,576 道多模态题目，通过将解题过程形式化为结构化认知轨迹并构建认知陷阱干扰项，揭示了大模型在中间约束绑定步骤的"整合瓶颈"，并验证了基于诊断引导的轻量级认知支架干预的显著有效性。

@@ -13,17 +13,17 @@ tags:
   - "RGB 视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ov3R: Open-Vocabulary Semantic 3D Reconstruction from RGB Videos
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Ov3R_Open-Vocabulary_Semantic_3D_Reconstruction_from_RGB_Videos_CVPR_2026_paper.html)  
 **代码**: 项目页 https://zorangong.github.io/Ov3R_page/  
 **领域**: 重建与渲染  
-**关键词**: 开放词表分割、3D重建、CLIP、Spatial AI、RGB 视频
+**关键词**: 开放词表分割、3D重建、CLIP、Spatial AI、RGB 视频  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/)  
 
 ## 一句话总结
 Ov3R 只用 RGB 视频流，就能同时做稠密 3D 重建和开放词表 3D 语义分割：一个把 CLIP 语义直接灌进重建网络的 CLIP3R 负责出几何 + 物体级语义，一个融合 CLIP3R/DINO/3D-CLIP 三路特征的 2D-3D OVS 负责把 2D 语义"抬"到 3D，在 Replica/7Scenes 重建和 Replica/ScanNet 开放词表分割上都刷到 SOTA，且保持约 15 FPS。

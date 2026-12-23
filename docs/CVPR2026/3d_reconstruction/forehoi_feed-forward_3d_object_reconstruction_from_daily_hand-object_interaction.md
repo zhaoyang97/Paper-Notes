@@ -13,17 +13,17 @@ tags:
   - "遮挡补全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ForeHOI: Feed-forward 3D Object Reconstruction from Daily Hand-Object Interaction Videos
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ForeHOI_Feed-forward_3D_Object_Reconstruction_from_Daily_Hand-Object_Interaction_Videos_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tao-11-chen/ForeHOI  
 **领域**: 重建与渲染  
 **关键词**: 手物交互, 前馈重建, 3D形状补全, 扩散模型, 遮挡补全  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/)  
 
 ## 一句话总结
 ForeHOI 用一个端到端前馈网络，直接从单目手物交互视频里重建被手严重遮挡的物体几何——靠扩散模型双分支同时预测"补全后的 2D 物体掩码"和"完整 3D 体素"并让两者双向交互，把过去要几小时优化的任务压到一分钟内，且精度反超优化类方法。

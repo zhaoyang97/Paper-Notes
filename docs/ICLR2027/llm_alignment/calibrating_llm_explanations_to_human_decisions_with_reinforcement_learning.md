@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Calibrating LLM Explanations to Human Decisions with Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17306](https://arxiv.org/abs/2610.17306)  
 **OpenReview**: [https://openreview.net/forum?id=m9ha86BKg6](https://openreview.net/forum?id=m9ha86BKg6)  
 **领域**: LLM对齐  
-**关键词**: LLM 对齐, 决策理论强化学习, 人类决策模拟器, 解释校准, GRPO
+**关键词**: LLM 对齐, 决策理论强化学习, 人类决策模拟器, 解释校准, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出决策理论强化学习框架 HD-RL，先在真实人类决策数据上训练人类决策模拟器作为代理奖励模型，再通过 GRPO 直接优化大语言模型的解释生成策略以最大化人类下游决策准确率，在 AI 文本检测和政治演讲党派识别任务上分别将人类准确率提升至 63.8% 和 61.7%，较 RLHF、RLVR 等基线高出 8 至 13 个百分点。

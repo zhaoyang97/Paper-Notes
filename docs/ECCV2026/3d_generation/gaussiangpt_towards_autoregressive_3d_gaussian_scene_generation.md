@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GaussianGPT: Towards Autoregressive 3D Gaussian Scene Generation
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.26661](https://arxiv.org/abs/2603.26661)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
 **关键词**: 3D高斯溅射, 自回归生成, 场景生成, 向量量化, Transformer  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/)  
 
 ## 一句话总结
 GaussianGPT 将 3D 高斯场景压缩为离散 token 序列，用带 3D 旋转位置编码的因果 Transformer 做逐 token 自回归预测，首次在 3D 高斯场景生成上实现纯自回归范式，在形状合成和场景生成上达到或超越扩散模型 SOTA，并天然支持场景补全和外扩。

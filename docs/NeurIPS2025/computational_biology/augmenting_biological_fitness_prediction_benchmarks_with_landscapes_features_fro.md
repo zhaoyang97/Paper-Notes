@@ -13,17 +13,17 @@ tags:
   - "组合突变"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GraphFLA: Augmenting Biological Fitness Prediction Benchmarks with Landscape Features
 
-**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/](https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24826](https://arxiv.org/abs/2510.24826)  
 **代码**: [https://github.com/COLA-Laboratory/GraphFLA](https://github.com/COLA-Laboratory/GraphFLA)  
 **领域**: 生物信息学 / Benchmark 方法论  
-**关键词**: 适应度景观, 蛋白质工程, landscape特征, 模型诊断, 组合突变
+**关键词**: 适应度景观, 蛋白质工程, landscape特征, 模型诊断, 组合突变  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/](https://papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/)  
 
 ## 一句话总结
 GraphFLA 是一个高效的适应度景观分析框架——计算 20 个生物学意义的景观特征（粗糙度/上位性/可导航性/中性），在 5300+ 真实景观（ProteinGym/RNAGym/CIS-BP）上揭示模型性能高度依赖景观拓扑，如 VenusREM 在高可导航性景观上优于 ProSST 但在高上位性景观上弱于后者，处理百万突变体仅需 20 秒（vs MAGELLAN 5 小时）。

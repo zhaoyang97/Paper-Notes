@@ -12,18 +12,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Theory-Scale Auto-Formalization of Logics for Computer Science
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.26525](https://arxiv.org/abs/2606.26525)  
 **OpenReview**: [https://openreview.net/forum?id=iKP2FDkWuw](https://openreview.net/forum?id=iKP2FDkWuw)  
 **论文**: [https://arxiv.org/abs/2606.26525](https://arxiv.org/abs/2606.26525)  
 **领域**: 代码智能  
-**关键词**: 自动形式化, 交互式定理证明, Lean 4, 理论级基准, 形式验证
+**关键词**: 自动形式化, 交互式定理证明, Lean 4, 理论级基准, 形式验证  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/)  
 
 ## 一句话总结
 针对现有自动形式化局限于孤立命题翻译且高度依赖成熟数学库的缺陷，本文基于经典教材《Logics for Computer Science》构建了首个从零起步、覆盖85K行Lean 4代码的理论级基准LCS-Bench，并提出基于DefEq的声明等价性判定协议，揭示了前沿大模型在理论级形式化中最高仅达20.1%通过率的严峻瓶颈。

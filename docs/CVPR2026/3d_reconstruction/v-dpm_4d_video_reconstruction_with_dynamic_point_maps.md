@@ -13,16 +13,16 @@ tags:
   - "视频深度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # V-DPM: 4D Video Reconstruction with Dynamic Point Maps
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sucar_V-DPM_4D_Video_Reconstruction_with_Dynamic_Point_Maps_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
-**关键词**: 动态点图, 前馈 4D 重建, 场景流, VGGT, 视频深度
+**关键词**: 动态点图, 前馈 4D 重建, 场景流, VGGT, 视频深度  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/)  
 
 ## 一句话总结
 V-DPM 把只能处理图像对的「动态点图（Dynamic Point Map, DPM）」扩展到整段视频，通过一个「时变 + 时不变」两阶段点图分解和一个时间条件解码器，在预训练好的静态重建器 VGGT 上只用少量合成数据微调，就实现了单次前馈的 4D 重建——同时恢复出 3D 形状、相机参数和场景中每个点的运动，2-view 误差比此前 SOTA 低约 5 倍。

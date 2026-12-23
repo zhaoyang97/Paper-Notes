@@ -13,17 +13,17 @@ tags:
   - "水印可检测性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Watermark: A Selective Watermarking Framework for Large Language Models via Multi-Objective Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15976](https://arxiv.org/abs/2510.15976)  
 **代码**: [https://github.com/fattyray/learning-to-watermark](https://github.com/fattyray/learning-to-watermark)  
 **领域**: AI安全  
-**关键词**: LLM水印, 选择性水印, 多目标优化, 文本质量, 水印可检测性
+**关键词**: LLM水印, 选择性水印, 多目标优化, 文本质量, 水印可检测性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/)  
 
 ## 一句话总结
 提出LTW（Learning to Watermark）框架，使用一个轻量级选择器网络基于句子嵌入、token熵和当前水印比例来自适应决定何时施加水印，通过多目标优化（MGDA）在可检测性和文本质量之间达到Pareto最优，在不降低检测性能的前提下显著提升水印文本质量。

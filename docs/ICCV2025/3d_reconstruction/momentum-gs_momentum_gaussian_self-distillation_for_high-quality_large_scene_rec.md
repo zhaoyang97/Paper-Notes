@@ -13,17 +13,17 @@ tags:
   - "分块并行训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Momentum-GS: Momentum Gaussian Self-Distillation for High-Quality Large Scene Reconstruction
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04887](https://arxiv.org/abs/2412.04887)  
 **代码**: [https://jixuan-fan.github.io/Momentum-GS_Page/](https://jixuan-fan.github.io/Momentum-GS_Page/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 大规模场景重建, 动量自蒸馏, 混合表示, 分块并行训练
+**关键词**: 3D高斯溅射, 大规模场景重建, 动量自蒸馏, 混合表示, 分块并行训练  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/)  
 
 ## 一句话总结
 

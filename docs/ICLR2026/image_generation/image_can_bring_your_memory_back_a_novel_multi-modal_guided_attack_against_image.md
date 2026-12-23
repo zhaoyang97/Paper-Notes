@@ -13,17 +13,17 @@ tags:
   - "鲁棒性审计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Image Can Bring Your Memory Back: A Novel Multi-Modal Guided Attack against Image Generation Model Unlearning
 
-**网页版**: [https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.07139](https://arxiv.org/abs/2507.07139)  
 **代码**: [GitHub](https://github.com/ryliu68/RECALL)  
 **领域**: 扩散模型 / 遗忘 / 安全  
 **关键词**: 机器遗忘攻击, 多模态对抗, 图像prompt, 扩散模型安全, 鲁棒性审计  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/)  
 
 ## 一句话总结
 

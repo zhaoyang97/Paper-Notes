@@ -13,18 +13,18 @@ tags:
   - "Splatter Image"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bolt3D: Generating 3D Scenes in Seconds
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14445](https://arxiv.org/abs/2503.14445)  
 **代码**: [szymanowiczs.github.io/bolt3d](https://szymanowiczs.github.io/bolt3d) (项目主页，代码未开源)  
 **领域**: 重建与渲染  
 **关键词**: 潜在扩散模型, 3D高斯表示, 前馈式生成, 几何VAE, Splatter Image  
-**作者**: Stanislaw Szymanowicz, Jason Y. Zhang, Pratul Srinivasan, Ruiqi Gao, Arthur Brussee, Aleksander Hołyński, Ricardo Martin-Brualla, Jonathan T. Barron, Philipp Henzler (Google Research / Oxford)
+**作者**: Stanislaw Szymanowicz, Jason Y. Zhang, Pratul Srinivasan, Ruiqi Gao, Arthur Brussee, Aleksander Hołyński, Ricardo Martin-Brualla, Jonathan T. Barron, Philipp Henzler (Google Research / Oxford)  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "自训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do It Yourself: Learning Semantic Correspondence from Pseudo-Labels
 
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.05312](https://arxiv.org/abs/2506.05312)  
 **代码**: [https://genintel.github.io/DIY-SC](https://genintel.github.io/DIY-SC)  
 **领域**: 几何匹配与定位  
-**关键词**: 语义对应, 伪标签, 3D感知, 基础模型, 自训练
+**关键词**: 语义对应, 伪标签, 3D感知, 基础模型, 自训练  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "AsynKV"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Don’t Pause! Every prediction matters in a streaming video
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.24317](https://arxiv.org/abs/2604.24317)  
 **论文**: [Project Page](https://arxiv.org/abs/2604.24317)  
 **领域**: 视频理解  
-**关键词**: 流式视频理解, 主动式VideoQA, SPOT-Bench, Timeliness-F1, AsynKV
+**关键词**: 流式视频理解, 主动式VideoQA, SPOT-Bench, Timeliness-F1, AsynKV  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/)  
 
 ## 一句话总结
 针对现有流式视频基准仅采用“暂停-提问-播放”事后评估且忽略无动作空白期（dead-time）的缺陷，本文提出了首个全面评测连续主动干预能力的基准 SPOT-Bench 与时间敏感性指标 Timeliness-F1，并设计了无需训练的异步键值缓存管理方法 AsynKV。

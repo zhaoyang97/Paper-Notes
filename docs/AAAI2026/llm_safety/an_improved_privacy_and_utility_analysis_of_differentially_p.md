@@ -13,17 +13,17 @@ tags:
   - "隐私效用权衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # An Improved Privacy and Utility Analysis of Differentially Private SGD with Bounded Domain and Smooth Losses
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.17772v4](https://arxiv.org/abs/2502.17772v4)  
 **代码**: [https://github.com/HauLiang/DPSGD-DC](https://github.com/HauLiang/DPSGD-DC)  
 **领域**: 安全  
 **关键词**: 差分隐私, DPSGD, Rényi差分隐私, 有界域, 隐私效用权衡  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/)  
 
 ## 一句话总结
 在仅假设损失函数L-光滑（不需要凸性）的条件下，为DPSGD推导出了更紧的闭式RDP隐私界，并首次在有界域场景下给出了完整的收敛性/效用分析，揭示了较小的参数域直径可以同时改善隐私和效用。

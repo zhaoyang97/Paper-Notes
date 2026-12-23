@@ -13,17 +13,17 @@ tags:
   - "Cramer 法则"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Solving Minimal Problems Without Matrix Inversion Using FFT-Based Interpolation
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.06572](https://arxiv.org/abs/2605.06572)  
 **代码**: https://github.com/hayden-86/fft-minimal-solvers (有)  
 **领域**: 几何匹配与定位  
-**关键词**: 最小问题, 稀疏结式, 隐变量消元, FFT 插值, Cramer 法则
+**关键词**: 最小问题, 稀疏结式, 隐变量消元, FFT 插值, Cramer 法则  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/)  
 
 ## 一句话总结
 这篇论文提出一种**无矩阵求逆**的最小问题（minimal problem）求解器构造方法：用隐变量稀疏结式把多元多项式方程组化成关于隐变量 $x_1$ 的一元行列式多项式，再用 **IFFT 插值**从单位圆上的采样值数值重建该多项式的系数（绕开符号展开），最后用 Cramer 法则配合 GCD 准则鲁棒回代其余未知量；在 14 个相机位姿类最小问题上实现了**零失败率**的数值稳定性，并在小规模问题上平均提速约 30%。

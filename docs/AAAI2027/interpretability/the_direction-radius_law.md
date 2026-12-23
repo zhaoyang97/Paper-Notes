@@ -12,17 +12,17 @@ tags:
   - "激活替换"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Direction-Radius Law
 
-**网页版**: [https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.09733](https://arxiv.org/abs/2612.09733)  
 **代码**: [https://github.com/NessimBenA/direction-radius-law](https://github.com/NessimBenA/direction-radius-law)  
 **领域**: 可解释性  
 **关键词**: 残差流、激活几何、方向–半径定律、激活替换  
+**网页版**: [https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/)  
 
 ## 一句话总结
 

@@ -12,17 +12,17 @@ tags:
   - "逆向优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Zero-Shot Large Language Model Agents for Fully Automated Radiotherapy Treatment Planning
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11754](https://arxiv.org/abs/2510.11754)  
 **代码**: 无  
 **领域**: LLM Agent / Medical AI  
 **关键词**: LLM Agent、放射治疗计划、零样本推理、IMRT、逆向优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/)  
 
 ## 一句话总结
 

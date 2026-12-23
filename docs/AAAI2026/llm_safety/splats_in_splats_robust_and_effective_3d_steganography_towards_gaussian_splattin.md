@@ -13,17 +13,17 @@ tags:
   - "信息隐藏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Splats in Splats: Robust and Effective 3D Steganography towards Gaussian Splatting
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.03121](https://arxiv.org/abs/2412.03121)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 3D隐写术, 高斯溅射, 球谐函数, 版权保护, 信息隐藏
+**关键词**: 3D隐写术, 高斯溅射, 球谐函数, 版权保护, 信息隐藏  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/)  
 
 ## 一句话总结
 

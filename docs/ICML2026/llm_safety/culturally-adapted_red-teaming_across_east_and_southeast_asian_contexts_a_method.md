@@ -13,17 +13,17 @@ tags:
   - "直接翻译"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Culturally-Adapted Red-Teaming Across East and Southeast Asian Contexts: A Methodological and Comparative Analysis
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09178](https://arxiv.org/abs/2606.09178)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 红队测试, 多语言安全评测, 文化适配, 攻击成功率, 直接翻译
+**关键词**: 红队测试, 多语言安全评测, 文化适配, 攻击成功率, 直接翻译  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/)  
 
 ## 一句话总结
 作者指出"把英文安全基准直译成目标语言"会系统性低估大模型的真实风险，于是为韩/日/泰/高棉四种语言各构造了 500 条直译（DT）+ 500 条文化适配（CA）的配对红队数据，证明 CA 在全部 16 个语言×模型组合上都让攻击成功率更高（平均 +9.3 个百分点），从而论证多语言安全评测必须做到"文化适配"而非仅仅"语言翻译"。

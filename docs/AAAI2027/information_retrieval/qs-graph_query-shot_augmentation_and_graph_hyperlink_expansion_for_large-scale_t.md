@@ -12,16 +12,16 @@ tags:
   - "残差图传播"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval
 
-**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.04768](https://arxiv.org/abs/2612.04768)  
 **领域**: 信息检索/RAG  
 **关键词**: 工具检索、查询样例、意图原型、残差图传播  
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/)  
 
 ## 一句话总结
 

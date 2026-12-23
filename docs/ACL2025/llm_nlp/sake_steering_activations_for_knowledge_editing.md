@@ -12,17 +12,17 @@ tags:
   - "鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAKE: Steering Activations for Knowledge Editing
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01751](https://arxiv.org/abs/2503.01751)  
 **代码**: [axa-rev-research/knowledge-editing](https://github.com/axa-rev-research/knowledge-editing)  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, 激活引导, 最优传输, 分布映射, 鲁棒性
+**关键词**: 知识编辑, 激活引导, 最优传输, 分布映射, 鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/)  
 
 ## 一句话总结
 

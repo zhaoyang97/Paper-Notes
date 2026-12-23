@@ -13,19 +13,19 @@ tags:
   - "新视角重演"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23772](https://arxiv.org/abs/2610.23772)  
 **OpenReview**: [https://openreview.net/forum?id=ZpqxgJ9Swp](https://openreview.net/forum?id=ZpqxgJ9Swp)  
 **论文**: [Project Page](https://simongiebenhain.github.io/video-diffusion-avatars/)  
 **代码**: [https://github.com/SimonGiebenhain/video-diffusion-avatars](https://github.com/SimonGiebenhain/video-diffusion-avatars)  
 **领域**: 视频生成  
-**关键词**: 视频扩散模型, 3D 虚拟人, 表情解耦, 相机与姿态控制, 新视角重演
+**关键词**: 视频扩散模型, 3D 虚拟人, 表情解耦, 相机与姿态控制, 新视角重演  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/)  
 
 ## 一句话总结
 本文提出 Video Diffusion Avatars（VDA），不再构建显式 3DGS 资产或依赖 3DMM 表情参数，而是通过表情解耦、Plücker 射线着色的代理网格与公开多视角相机三元组微调，将预训练视频扩散模型 WAN-Animate-14B 直接驯化为可独立控制视角、上半身姿态与细腻表情的单图 3D 虚拟人，在 BecomingLit 上将人脸 LPIPS 降低 29%、感知视频质量 JOD 提升 66%。

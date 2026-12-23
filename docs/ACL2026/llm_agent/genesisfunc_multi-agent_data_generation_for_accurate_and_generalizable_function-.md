@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GenesisFunc: Multi-Agent Data Generation for Accurate and Generalizable Function-Calling
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/](https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/)  
 **会议**: ACL2026  
 **arXiv**: [2605.28835](https://arxiv.org/abs/2605.28835)  
 **代码**: https://github.com/famoustourist/GenesisFunc  
 **领域**: LLM Agent  
 **关键词**: Function Calling, 多代理数据生成, 工具学习, 合成数据质检, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/](https://papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/)  
 
 ## 一句话总结
 GenesisFunc 用可靠工具池、多代理对话生成和多阶段质检自动构造高质量函数调用训练数据，微调 Qwen3-8B 后在 BFCL、API-Bank 和 ACEBench 上超过同规模开源函数调用模型，并展示出向更多工具和多轮 RL 训练扩展的潜力。

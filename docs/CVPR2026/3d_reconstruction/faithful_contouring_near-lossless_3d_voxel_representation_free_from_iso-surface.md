@@ -13,17 +13,17 @@ tags:
   - "VAE"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Faithful Contouring: Near-Lossless 3D Voxel Representation Free from Iso-surface
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/](https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Faithful_Contouring_Near-Lossless_3D_Voxel_Representation_Free_from_Iso-surface_CVPR_2026_paper.html)  
 **代码**: https://github.com/Luo-Yihao/FaithC  
 **领域**: 重建与渲染  
-**关键词**: 体素表示, 网格重建, 无符号距离场, 锐边保持, VAE
+**关键词**: 体素表示, 网格重建, 无符号距离场, 锐边保持, VAE  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/](https://papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/)  
 
 ## 一句话总结
 本文提出 Faithful Contouring（FaithC），一种**绕开符号距离场（SDF）与 Marching Cubes 等值面提取**的稀疏体素表示：直接从原始三角网格在每个体素内拟合「锚点 + 连接关系」并存成 FCT token，支持 2048+ 分辨率，重建误差低到 $10^{-5}$ 量级，配套双模 VAE 在 Chamfer Distance 上比强基线降 93%、F-score 提升 35%。

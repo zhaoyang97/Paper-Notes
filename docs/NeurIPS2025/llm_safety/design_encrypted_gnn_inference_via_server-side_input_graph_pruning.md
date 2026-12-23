@@ -13,17 +13,17 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05649](https://arxiv.org/abs/2507.05649)  
 **代码**: [https://github.com/LabRAI/DESIGN](https://github.com/LabRAI/DESIGN)  
 **领域**: 安全  
-**关键词**: 同态加密, GNN推理, 图剪枝, 自适应多项式激活, 隐私保护
+**关键词**: 同态加密, GNN推理, 图剪枝, 自适应多项式激活, 隐私保护  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/)  
 
 ## 一句话总结
 提出 DESIGN 框架，在全同态加密(FHE)下通过服务器端输入图剪枝和自适应多项式激活度分配两阶段优化，相比 SEAL 基线加速 FHE GNN 推理约 2× 并维持有竞争力的准确率。

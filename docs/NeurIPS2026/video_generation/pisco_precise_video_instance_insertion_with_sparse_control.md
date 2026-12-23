@@ -13,17 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PISCO: Precise Video Instance Insertion with Sparse Control
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/](https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2602.08277](https://arxiv.org/abs/2602.08277)  
 **论文**: [项目页](https://xiangbogaobarry.github.io/PISCO/)  
 **领域**: 视频生成  
 **关键词**: 视频实例插入、稀疏关键帧控制、时序掩码、深度条件、视频扩散模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/](https://papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/)  
 
 ## 一句话总结
 

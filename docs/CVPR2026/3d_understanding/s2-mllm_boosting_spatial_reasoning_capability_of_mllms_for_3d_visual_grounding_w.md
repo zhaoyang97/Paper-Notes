@@ -13,17 +13,17 @@ tags:
   - "隐式空间推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # S$^2$-MLLM: Boosting Spatial Reasoning Capability of MLLMs for 3D Visual Grounding with Structural Guidance
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_S2-MLLM_Boosting_Spatial_Reasoning_Capability_of_MLLMs_for_3D_Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/IRMVLab/S2-MLLM.git  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D视觉定位, MLLM, 空间推理, 前馈3D重建, 隐式空间推理
+**关键词**: 3D视觉定位, MLLM, 空间推理, 前馈3D重建, 隐式空间推理  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/)  
 
 ## 一句话总结
 S²-MLLM 让多模态大模型（MLLM）做 3D 视觉定位（3DVG）时**不再依赖推理阶段昂贵的点云重建+多视角渲染**，而是在训练时把前馈 3D 重建当作「空间引导」联合优化、再配一个把 3D 坐标/相机光线注入视觉特征的结构增强模块，使模型在潜空间里**隐式**完成 3D 空间推理，在 ScanRefer / Nr3D / Sr3D 上既涨点又只用 25% 训练开销、推理零额外延迟。

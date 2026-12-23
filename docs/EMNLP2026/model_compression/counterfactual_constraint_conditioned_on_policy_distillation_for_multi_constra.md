@@ -14,16 +14,16 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following
 
-**网页版**: [https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1037/)  
 **领域**: 模型压缩  
-**关键词**: 在线策略蒸馏, 多约束指令遵循, 反事实评分, 奖励塑形, 强化学习
+**关键词**: 在线策略蒸馏, 多约束指令遵循, 反事实评分, 奖励塑形, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/)  
 
 ## 一句话总结
 针对多约束指令遵循中教师模型联合分布导致的“约束稀释”问题，本文提出反事实约束条件在线蒸馏（CC-OPD），通过对同一学生生成轨迹进行留一法反事实教师评分，提取逐约束、逐 token 的对数似然差异作为密集塑形奖励，无需外部验证器即可显著超越强基线，使 1.5B 学生在多维基准上反超 7B 教师。

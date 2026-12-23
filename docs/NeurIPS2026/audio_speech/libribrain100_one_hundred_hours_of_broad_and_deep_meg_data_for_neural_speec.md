@@ -13,17 +13,17 @@ tags:
   - "跨被试泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LibriBrain100: One Hundred Hours of Broad and Deep MEG Data for Neural Speech Decoding at Scale
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.25204](https://arxiv.org/abs/2608.25204)  
 **代码**: [https://huggingface.co/datasets/pnpl/LibriBrain2](https://huggingface.co/datasets/pnpl/LibriBrain2)  
 **领域**: 音频/语音  
-**关键词**: 脑机接口, 神经语音解码, 脑磁图 (MEG), 词分类, 跨被试泛化
+**关键词**: 脑机接口, 神经语音解码, 脑磁图 (MEG), 词分类, 跨被试泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/)  
 
 ## 一句话总结
 LibriBrain100 构建了超 100 小时的非侵入脑磁图 (MEG) 连续自然语音感知数据集与基准评测体系，包含单一被试 80 小时深度数据与 32 名新被试浅层多被试数据，并通过监督微调 MEG-XL 验证了深度数据向浅层被试的强泛化能力。

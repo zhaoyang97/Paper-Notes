@@ -9,15 +9,15 @@ tags:
   - 自监督学习
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Escaping Plato's Cave: Towards the Alignment of 3D and Text Latent Spaces
 
-**网页版**: [https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/](https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/)  
 **会议**: CVPR 2025  
 **机构**: École Polytechnique / Sapienza Università di Roma / UT Austin  
 **关键词**: 3D-Text对齐、CCA、子空间投影、跨模态检索  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/](https://papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/)  
 
 ## 一句话总结
 

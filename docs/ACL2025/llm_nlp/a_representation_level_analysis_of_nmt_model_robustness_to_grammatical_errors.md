@@ -13,17 +13,17 @@ tags:
   - "CKA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Representation Level Analysis of NMT Model Robustness to Grammatical Errors
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21224](https://arxiv.org/abs/2505.21224)  
 **代码**: [GitHub](https://github.com/issam9/nmt-robustness-analysis)  
 **领域**: LLM 其他  
-**关键词**: NMT鲁棒性, 语法错误, 表示分析, Robustness Heads, CKA
+**关键词**: NMT鲁棒性, 语法错误, 表示分析, Robustness Heads, CKA  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "3D 重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PoInit-of-View: Poisoning Initialization of Views Transfers Across Multiple 3D Reconstruction Systems
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.16540](https://arxiv.org/abs/2604.16540)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 投毒攻击, SfM 初始化, 跨视图不一致, 黑盒迁移, 3D 重建
+**关键词**: 投毒攻击, SfM 初始化, 跨视图不一致, 黑盒迁移, 3D 重建  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/)  
 
 ## 一句话总结
 这篇论文发现 3D 重建管线的几何核心——SfM 初始化模块本身就是一个可被攻击的"命门"：作者提出 PoInit-of-View，往多视图输入图像里注入人眼几乎不可见的扰动，专门破坏不同视图间的局部梯度一致性，使 SfM 的特征匹配崩溃、相机注册数从近百降到个位数，从而让下游 MVS/NeRF/3DGS 全线失败，且这种攻击不依赖具体重建架构、能黑盒迁移（如 3DGS→NeRF 上 PSNR 比单视图基线再多降 25.1%）。

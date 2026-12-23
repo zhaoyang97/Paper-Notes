@@ -13,16 +13,16 @@ tags:
   - "一阶价格拍卖"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLM-Auction: Generative Auction towards LLM-Native Advertising
 
-**网页版**: [https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.10551](https://arxiv.org/abs/2512.10551)  
 **领域**: AIGC检测  
 **关键词**: 大模型原生广告, 生成式拍卖机制, 偏好对齐, 机制设计, 一阶价格拍卖  
+**网页版**: [https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/)  
 
 ## 一句话总结
 本文提出了首个将拍卖机制与文本生成深度融合的学习型生成式拍卖框架 LLM-Auction，通过将广告分配转化为大模型与兼顾广告主价值及用户体验目标的偏好对齐过程，在单次前向推理中内化响应级外部性并实现高分配效率与优良博弈性质。

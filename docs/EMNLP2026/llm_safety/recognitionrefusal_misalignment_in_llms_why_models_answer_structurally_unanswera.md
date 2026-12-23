@@ -13,17 +13,17 @@ tags:
   - "安全拒答"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Recognition–Refusal Misalignment in LLMs: Why Models Answer Structurally Unanswerable Questions
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1078/)  
 **代码**: [https://github.com/yucheng-du/recognition-refusal-misalignment](https://github.com/yucheng-du/recognition-refusal-misalignment)  
 **领域**: 其他  
-**关键词**: 结构不可解问题, 识别-拒答失配, 激活转向, 表示探测, 安全拒答
+**关键词**: 结构不可解问题, 识别-拒答失配, 激活转向, 表示探测, 安全拒答  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/)  
 
 ## 一句话总结
 大语言模型在面对数学未定义和代码运行时异常等结构不可解问题时，其隐藏状态早在生成首个 token 前便已线性编码了不可解信号（均值 AUC 0.939），但该识别方向与经典安全拒答方向近乎正交（余弦相似度仅 0.087），导致不可解识别未能有效路由至拒答机制而产生错误作答。

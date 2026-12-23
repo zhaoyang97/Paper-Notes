@@ -13,17 +13,17 @@ tags:
   - "鲁棒性度量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # D²GS: Depth-and-Density Guided Gaussian Splatting for Stable and Accurate Sparse-View Reconstruction
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7yvz93kBw9](https://openreview.net/forum?id=7yvz93kBw9)  
 **代码**: [项目页](https://insta360-research-team.github.io/DDGS-website/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视图重建, 3D高斯泼溅, 深度先验, 自适应 Dropout, 鲁棒性度量
+**关键词**: 稀疏视图重建, 3D高斯泼溅, 深度先验, 自适应 Dropout, 鲁棒性度量  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/)  
 
 ## 一句话总结
 D²GS 针对稀疏视图下 3DGS 的「近处过拟合、远处欠拟合」两大失效模式，用「深度+密度引导的 Dropout」抑制近场冗余高斯、用「距离感知保真增强」补强远场监督，并提出基于最优传输的 Inter-Model Robustness 指标量化重建稳定性，在 LLFF / MipNeRF360 上同时刷新画质与鲁棒性。

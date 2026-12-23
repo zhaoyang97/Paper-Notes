@@ -13,17 +13,17 @@ tags:
   - "泛化性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MARCO: Navigating the Unseen Space of Semantic Correspondence
 
-**网页版**: [https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/)  
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2604.18267](https://arxiv.org/abs/2604.18267)  
 **代码**: [https://visinf.github.io/MARCO](https://visinf.github.io/MARCO)  
 **领域**: 其他  
-**关键词**: 语义对应, DINOv2, 自蒸馏, 粗到细, 泛化性
+**关键词**: 语义对应, DINOv2, 自蒸馏, 粗到细, 泛化性  
+**网页版**: [https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/)  
 
 ## 一句话总结
 

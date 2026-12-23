@@ -13,17 +13,17 @@ tags:
   - "流匹配单步推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Edit2Perceive: Image Editing Diffusion Models Are Strong Dense Perceivers
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Edit2Perceive_Image_Editing_Diffusion_Models_Are_Strong_Dense_Perceivers_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/Edit2Perceive  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 表面法线估计, 交互式抠图, 图像编辑扩散, 流匹配单步推理
+**关键词**: 单目深度估计, 表面法线估计, 交互式抠图, 图像编辑扩散, 流匹配单步推理  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/)  
 
 ## 一句话总结
 作者发现"图像编辑（I2I）扩散模型"天生就是确定性的图到图映射，比通常用的"文生图（T2I）"模型更适合做稠密感知，于是把 FLUX.1 Kontext 编辑器全参微调成统一的深度/法线/抠图感知器，配上像素空间一致性损失和理论最优的平方根深度映射，仅用 7 万多张训练图就在三个任务上单步推理打到 SOTA。

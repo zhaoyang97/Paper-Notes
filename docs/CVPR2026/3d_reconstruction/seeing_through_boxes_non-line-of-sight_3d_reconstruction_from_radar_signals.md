@@ -13,17 +13,17 @@ tags:
   - "视觉先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Seeing through boxes: Non-Line-of-Sight 3D Reconstruction from Radar Signals
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Seeing_through_boxes_Non-Line-of-Sight_3D_Reconstruction_from_Radar_Signals_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 非视距重建, 射频/雷达成像, 神经隐式表面, 符号距离场, 视觉先验  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/)  
 
 ## 一句话总结
 针对毫米波雷达"穿透遮挡看箱内物体"时重建噪声大、训练不稳、表面位置含糊的问题，本文提出 GeRaF 2.0：把箱外可见（LoS）几何和箱内隐藏（NLoS）几何统一进一个 ULoS 符号距离场，用视觉预训练 SDF 给射频重建做稳定初始化，并用两阶段训练 + 相对 SDF 对齐把表面精确锁在零等值面上，刷新了射频 3D 重建的 SOTA。

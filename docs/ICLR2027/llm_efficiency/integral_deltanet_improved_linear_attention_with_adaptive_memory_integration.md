@@ -13,18 +13,18 @@ tags:
   - "长上下文建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/](https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.32063](https://arxiv.org/abs/2611.32063)  
 **OpenReview**: [https://openreview.net/forum?id=2RuXSrvuem](https://openreview.net/forum?id=2RuXSrvuem)  
 **代码**: [https://github.com/junsoo424/Integral-DeltaNet](https://github.com/junsoo424/Integral-DeltaNet)  
 **领域**: LLM 效率  
-**关键词**: 线性注意力, DeltaNet, 双时间尺度记忆, 自适应读出, 长上下文建模
+**关键词**: 线性注意力, DeltaNet, 双时间尺度记忆, 自适应读出, 长上下文建模  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/](https://papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/)  
 
 ## 一句话总结
 Integral DeltaNet 在快速更新的 delta 记忆状态之外并行维护一个逐通道加权累积历史状态的慢速积分状态，并在读出阶段按输入自适应融合两者，同时给出硬件高效的分块并行算法，在 340M 和 1.3B 预训练规模上全面提升了 KDA 与 GDN-2 在语言建模、长上下文检索与长度外推上的表现。

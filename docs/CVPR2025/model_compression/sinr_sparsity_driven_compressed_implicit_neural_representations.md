@@ -13,17 +13,17 @@ tags:
   - "INR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SiNR: Sparsity Driven Compressed Implicit Neural Representations
 
-**网页版**: [https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/](https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19576](https://arxiv.org/abs/2503.19576)  
 **代码**: [https://dsgrad.github.io/SINR](https://dsgrad.github.io/SINR)  
 **领域**: 模型压缩  
-**关键词**: 隐式神经表示, 信号压缩, 稀疏编码, 压缩感知, INR
+**关键词**: 隐式神经表示, 信号压缩, 稀疏编码, 压缩感知, INR  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/](https://papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/)  
 
 ## 一句话总结
 

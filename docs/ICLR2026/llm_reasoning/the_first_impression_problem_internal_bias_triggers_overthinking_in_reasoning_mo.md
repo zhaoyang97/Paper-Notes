@@ -13,18 +13,18 @@ tags:
   - "注意力机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The First Impression Problem: Internal Bias Triggers Overthinking in Reasoning Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/)  
 **会议**: ICLR 2026 (Poster)  
 **arXiv**: [2505.16448](https://arxiv.org/abs/2505.16448)  
 **作者**: Renfei Dang, Zhening Li, Shujian Huang, Jiajun Chen（南京大学）  
 **代码**: 无  
 **领域**: LLM 推理 (LLM Reasoning)  
-**关键词**: 过度思考, 内部偏差, 推理模型, 因果干预, 注意力机制
+**关键词**: 过度思考, 内部偏差, 推理模型, 因果干预, 注意力机制  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/)  
 
 ## 一句话总结
 

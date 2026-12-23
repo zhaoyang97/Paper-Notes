@@ -13,16 +13,16 @@ tags:
   - "几何对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/](https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31204](https://arxiv.org/abs/2606.31204)  
 **领域**: 3D生成与编辑  
-**关键词**: 合成数据, 扩散模型, 自适应条件控制, 多智能体VLM, 几何对齐
+**关键词**: 合成数据, 扩散模型, 自适应条件控制, 多智能体VLM, 几何对齐  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/](https://papernotes.org/ECCV2026/3d_generation/ac3s_adaptive_conditioning_for_3d-aware_synthetic_data_generation/)  
 
 ## 一句话总结
 

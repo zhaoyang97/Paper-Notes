@@ -13,19 +13,19 @@ tags:
   - "Finish-time Fairness"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Justitia: Fair and Efficient Scheduling of Task-parallel LLM Agents with Selective Pampering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/](https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2510.17015](https://arxiv.org/abs/2510.17015)  
 **论文**: [https://arxiv.org/abs/2510.17015](https://arxiv.org/abs/2510.17015) [https://openreview.net/forum?id=4goa2ZsfNl](https://openreview.net/forum?id=4goa2ZsfNl)  
 **代码**: 待确认  
 **领域**: llm_agent  
-**关键词**: LLM Agent, Task-parallel Scheduling, Selective Pampering, Generalized Processor Sharing, KV Cache Bottleneck, Finish-time Fairness
+**关键词**: LLM Agent, Task-parallel Scheduling, Selective Pampering, Generalized Processor Sharing, KV Cache Bottleneck, Finish-time Fairness  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/](https://papernotes.org/NeurIPS2026/llm_agent/justitia_fair_and_efficient_scheduling_of_task_parallel_llm_agents_with_selectiv/)  
 
 ## 一句话总结
 Justitia 针对多租户共享 GPU 集群上任务并行型大模型智能体（Task-parallel LLM Agents）的服务瓶颈，提出“选择性宠溺（Selective Pampering）”调度原则，结合以显存时空开销为核心的开销建模、轻量级特定智能体 MLP 需求预测以及基于虚拟时间的 GPS 公平排队算法，在严格保证最坏时延有界的前提下将智能体平均完成时间大幅缩短 57.5%。

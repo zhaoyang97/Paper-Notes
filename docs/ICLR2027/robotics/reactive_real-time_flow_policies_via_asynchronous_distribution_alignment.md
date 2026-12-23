@@ -13,17 +13,17 @@ tags:
   - "分布对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36540](https://arxiv.org/abs/2609.36540)  
 **OpenReview**: [https://openreview.net/forum?id=yfkWCScRbj](https://openreview.net/forum?id=yfkWCScRbj)  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉语言动作模型, 异步实时控制, 流匹配蒸馏, 动作分块, 分布对齐
+**关键词**: 视觉语言动作模型, 异步实时控制, 流匹配蒸馏, 动作分块, 分布对齐  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/)  
 
 ## 一句话总结
 针对异步执行视觉语言动作模型（VLA）时因非马尔可夫人类演示导致的动作分布坍缩与反应性丧失问题，本文提出递归流场蒸馏（RFD）与提议-裁决（Propose–Resolve）两阶段分布对齐框架，在 LIBERO 上追平同步 VLA 成功率，并在 RoboMimic 上保留约 80% 的原始性能（较现有异步方法高约 30 个百分点）。

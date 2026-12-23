@@ -13,17 +13,17 @@ tags:
   - "即插即用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPAN: Spatial-Projection Alignment for Monocular 3D Object Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.06702](https://arxiv.org/abs/2511.06702)  
 **代码**: [项目主页](https://wyfdut.github.io/SPAN/)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 几何一致性, 空间对齐, 投影约束, 即插即用
+**关键词**: 单目3D检测, 几何一致性, 空间对齐, 投影约束, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/)  
 
 ## 一句话总结
 

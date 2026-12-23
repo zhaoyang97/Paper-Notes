@@ -13,17 +13,17 @@ tags:
   - "纹理细化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3DEnhancer: Consistent Multi-View Diffusion for 3D Enhancement
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/](https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.18565](https://arxiv.org/abs/2412.18565)  
 **代码**: [https://github.com/yihangluo/3DEnhancer](https://github.com/yihangluo/3DEnhancer)  
 **领域**: 重建与渲染  
-**关键词**: 多视图扩散, 3D增强, 视图一致性, 极线聚合, 纹理细化
+**关键词**: 多视图扩散, 3D增强, 视图一致性, 极线聚合, 纹理细化  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/](https://papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/)  
 
 ## 一句话总结
 

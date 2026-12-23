@@ -13,17 +13,17 @@ tags:
   - "动态激活"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AcTTA: Rethinking Test-Time Adaptation via Dynamic Activation
 
-**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26096](https://arxiv.org/abs/2603.26096)  
 **代码**: [https://hyeongyu-kim.github.io/actta/](https://hyeongyu-kim.github.io/actta/)  
 **领域**: 遥感  
-**关键词**: 测试时自适应, 激活函数, 分布偏移, 归一化层, 动态激活
+**关键词**: 测试时自适应, 激活函数, 分布偏移, 归一化层, 动态激活  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/)  
 
 ## 一句话总结
 本文提出 AcTTA，一种基于动态激活函数调制的测试时自适应框架，通过将传统固定激活函数重参数化为可学习形式（包含激活中心偏移和非对称梯度斜率），在推理时自适应调整激活行为以应对分布偏移，在 CIFAR10-C/CIFAR100-C/ImageNet-C 上一致超越基于归一化层的 TTA 方法。

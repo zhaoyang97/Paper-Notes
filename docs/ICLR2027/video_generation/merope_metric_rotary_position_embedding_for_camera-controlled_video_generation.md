@@ -13,18 +13,18 @@ tags:
   - "视频扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.01252](https://arxiv.org/abs/2609.01252)  
 **OpenReview**: [https://openreview.net/forum?id=RAEvAORlmQ](https://openreview.net/forum?id=RAEvAORlmQ)  
 **论文**: [Project Page](https://qiaozhijian.github.io/merope)  
 **领域**: 视频生成  
-**关键词**: 相机控制视频生成, 旋转位置编码, 度量位姿, 极线视差, 视频扩散模型
+**关键词**: 相机控制视频生成, 旋转位置编码, 度量位姿, 极线视差, 视频扩散模型  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/)  
 
 ## 一句话总结
 本文提出了一种严格保范的相对相机位置编码 MeRoPE，通过按查询相机分组、将射线局部旋转、原始度量平移与球面极线视差锚点解耦为正交旋转块，在保留真实物理尺度的同时彻底消除大基线场景下的注意力对数与特征范数爆炸，在 nuScenes 和 PanShot 基准上均取得了最佳的旋转-平移联合一致性。

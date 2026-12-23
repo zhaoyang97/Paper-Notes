@@ -13,17 +13,17 @@ tags:
   - "multilingual NLU"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Language Fusion for Parameter-Efficient Cross-lingual Transfer (FLARE)
 
-**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.06892](https://arxiv.org/abs/2501.06892)  
 **代码**: [https://github.com/pnborchert/FLARE](https://github.com/pnborchert/FLARE)  
 **领域**: 多语言翻译  
-**关键词**: cross-lingual transfer, LoRA, language fusion, adapter bottleneck, multilingual NLU
+**关键词**: cross-lingual transfer, LoRA, language fusion, adapter bottleneck, multilingual NLU  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/)  
 
 ## 一句话总结
 FLARE 在 LoRA 适配器的低秩瓶颈中通过轻量线性/非线性变换融合源语言（英语）和目标语言的逐层表示，无需额外参数即可实现参数高效的跨语言迁移，在 Llama 3.1 上 QA 精确匹配提升 4.9%。

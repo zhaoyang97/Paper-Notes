@@ -13,17 +13,17 @@ tags:
   - "可扩展提示集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Enhancing the Security of Visual Speaker Authentication Based on Dynamic Lip-Print Analysis
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/](https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Enhancing_the_Security_of_Visual_Speaker_Authentication_Based_on_Dynamic_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 视觉说话人认证, 动态唇纹, 视素分析, DeepFake防御, 可扩展提示集  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/](https://papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/)  
 
 ## 一句话总结
 本文提出以「视素组合」作为视觉说话人认证（VSA）的分析单元，把每个人独有的连续视素说话习惯抽成「动态唇纹」，配合一个逐层帧差的多层动态增强编码器，使系统能在不重训、不补录用户视频的前提下扩展认证提示集，并显著增强对重放攻击与多种 DeepFake 的抵抗力（VSA/GRID/TCD-TIMIT 上 AUC 普遍逼近 1.0、HTER 低至 0.1–0.2%）。

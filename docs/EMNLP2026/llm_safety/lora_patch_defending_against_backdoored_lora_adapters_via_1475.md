@@ -13,17 +13,17 @@ tags:
   - "供应链安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LoRA-Patch: Defending Against Backdoored LoRA Adapters via Directional Steering
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1475/)  
 **代码**: [https://github.com/FOXVEDA/LoRA-Patch](https://github.com/FOXVEDA/LoRA-Patch)  
 **领域**: LLM 安全  
-**关键词**: 后门防御, LoRA适配器, 激活引导, 拒绝几何, 供应链安全
+**关键词**: 后门防御, LoRA适配器, 激活引导, 拒绝几何, 供应链安全  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/)  
 
 ## 一句话总结
 针对第三方LoRA适配器可能暗藏恶意后门且下游基座模型需保持冻结的安全挑战，LoRA-Patch利用后门注入破坏残差流拒绝方向几何稳定性的几何信号，在完全不修改基座模型和适配器权重的前提下，通过层级正交方向引导实现免触发器、低开销的后门实时抑制与良性效能保留。

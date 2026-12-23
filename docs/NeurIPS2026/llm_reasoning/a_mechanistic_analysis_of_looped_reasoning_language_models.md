@@ -13,17 +13,17 @@ tags:
   - "注意力汇"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Mechanistic Analysis of Looped Reasoning Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11791](https://arxiv.org/abs/2604.11791)  
 **代码**: [https://github.com/TrelisResearch/nanochat/tree/recursive](https://github.com/TrelisResearch/nanochat/tree/recursive)  
 **领域**: Reasoning  
-**关键词**: 循环推理大模型, 机械可解释性, 循环不动点, 推理阶段, 注意力汇
+**关键词**: 循环推理大模型, 机械可解释性, 循环不动点, 推理阶段, 注意力汇  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/)  
 
 ## 一句话总结
 通过对循环推理语言模型隐状态与注意力模式的机械可解释性分析，本文揭示出循环块内的各层在循环展开中收敛于互不相同的循环不动点，形成稳定的隐空间循环轨迹，并在深度上周期性复现传统前馈 Transformer 的推理阶段（Stages of Inference）。

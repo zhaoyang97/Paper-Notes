@@ -13,17 +13,17 @@ tags:
   - "多智能体强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Flow Matching for Offline Reinforcement Learning with Discrete Actions
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06138](https://arxiv.org/abs/2602.06138)  
 **OpenReview**: [https://openreview.net/forum?id=ImlV9V1zY1](https://openreview.net/forum?id=ImlV9V1zY1)  
 **领域**: 强化学习  
-**关键词**: 离线强化学习, 离散流匹配, 连续时间马尔可夫链, 多目标强化学习, 多智能体强化学习
+**关键词**: 离线强化学习, 离散流匹配, 连续时间马尔可夫链, 多目标强化学习, 多智能体强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/)  
 
 ## 一句话总结
 本文提出了面向离散动作空间的生成式离线强化学习框架 QDFM，利用连续时间马尔可夫链构建跳至终点率场并结合 Q 加权流匹配目标，无需辅助分类器即可在理论上严格恢复 KL 正则化最优策略。

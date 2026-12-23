@@ -13,17 +13,17 @@ tags:
   - "LLM可靠性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KScope: A Framework for Characterizing the Knowledge Status of Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07458](https://arxiv.org/abs/2506.07458)  
 **代码**: [https://github.com/xiaoyuxin1002/KScope](https://github.com/xiaoyuxin1002/KScope)  
 **领域**: LLM 其他  
 **关键词**: 知识状态刻画, 知识冲突, 层次化统计检验, RAG知识更新, LLM可靠性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/)  
 
 ## 一句话总结
 提出LLM知识状态的五分类法（一致正确/冲突正确/缺失/冲突错误/一致错误）和KScope层次化统计检验框架，通过重复采样+多步假设检验精确刻画LLM对给定问题的知识模式结构，并系统研究上下文如何更新各状态，发现受约束的上下文摘要+增强可信度平均提升4.3%的知识更新成功率。

@@ -13,18 +13,18 @@ tags:
   - "预测-校正采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spherical Flows for Sampling Categorical Data
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/](https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05629](https://arxiv.org/abs/2605.05629)  
 **论文**: [https://arxiv.org/abs/2605.05629](https://arxiv.org/abs/2605.05629) [https://openreview.net/forum?id=uVMZotQcJ7](https://openreview.net/forum?id=uVMZotQcJ7)  
 **代码**: [https://github.com/jannis-chemseddine/spherical-flows](https://github.com/jannis-chemseddine/spherical-flows)  
 **领域**: 图像生成  
-**关键词**: 连续扩散模型、流匹配、von Mises-Fisher 分布、离散数据生成、预测-校正采样
+**关键词**: 连续扩散模型、流匹配、von Mises-Fisher 分布、离散数据生成、预测-校正采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/](https://papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/)  
 
 ## 一句话总结
 针对离散序列生成中欧氏连续流存在的模长漂移与维度缩放问题，本文在单位球面 $\mathbb{S}^{d-1}$ 上构建以 von Mises-Fisher（vMF）分布为条件路径的流模型，利用径向对称性将连续性方程化简为一维标量 ODE 并推导解析分数，单模型统一了 ODE、SDE 与预测-校正采样。

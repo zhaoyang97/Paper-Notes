@@ -13,17 +13,17 @@ tags:
   - "特征保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Implicit Filtering for Learning Neural Signed Distance Functions from 3D Point Clouds
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13342](https://arxiv.org/abs/2407.13342)  
 **代码**: [https://list17.github.io/ImplicitFilter](https://list17.github.io/ImplicitFilter) (有项目页)  
 **领域**: 重建与渲染  
-**关键词**: 隐式场, 符号距离函数, 点云重建, 双边滤波, 特征保持
+**关键词**: 隐式场, 符号距离函数, 点云重建, 双边滤波, 特征保持  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)  
 
 ## 一句话总结
 

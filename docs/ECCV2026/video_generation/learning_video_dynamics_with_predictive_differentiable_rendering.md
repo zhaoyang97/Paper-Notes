@@ -13,17 +13,17 @@ tags:
   - "即插即用适配器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Video Dynamics with Predictive Differentiable Rendering
 
-**网页版**: [https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31050](https://arxiv.org/abs/2606.31050)  
 **代码**: 待确认  
 **领域**: 视频生成  
 **关键词**: 视频预测, 可微渲染, 2D高斯泼溅, 连续表示, 即插即用适配器  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/)  
 
 ## 一句话总结
 提出 Predictive Differentiable Rendering（PDR）框架，通过在现有像素空间预测器后附加轻量 PredGS 适配器将粗预测映射为 2D 高斯参数，经 CUDA 加速的可微渲染器生成连续空间预测再与像素预测融合，以极小计算开销显著缓解确定性视频预测的过度平滑问题。

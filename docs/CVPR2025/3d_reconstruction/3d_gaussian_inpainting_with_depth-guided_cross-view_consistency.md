@@ -13,17 +13,17 @@ tags:
   - "3DGS"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D Gaussian Inpainting with Depth-Guided Cross-View Consistency
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.11801](https://arxiv.org/abs/2502.11801)  
 **代码**: [https://peterjohnsonhuang.github.io/3dgic-pages](https://peterjohnsonhuang.github.io/3dgic-pages)  
 **领域**: 重建与渲染  
 **关键词**: 3D Inpainting, Object Removal, Cross-View Consistency, Depth-Guided Mask, 3DGS  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/)  
 
 ## 一句话总结
 提出3DGIC，通过**深度引导的跨视角一致修复**框架实现3D高斯场景中的物体移除与修补——利用渲染深度图从其他视角发现被掩码区域中的可见背景像素来精化修补掩码，再用参考视角的2D修补结果通过3D投影约束其他视角的一致性，在SPIn-NeRF数据集上FID和LPIPS全面超越现有方法。

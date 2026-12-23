@@ -13,17 +13,17 @@ tags:
   - "引导反向传播"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FeatureFool: Zero-Query Fooling of Video Models via Feature Map
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_FeatureFool_Zero-Query_Fooling_of_Video_Models_via_Feature_Map_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 零查询攻击, 黑盒对抗攻击, 特征图, 视频LLM, 引导反向传播  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/)  
 
 ## 一句话总结
 FeatureFool 提出首个**零查询**的视频黑盒对抗攻击：从一个公开预训练 3D-CNN 上、对"最大光流帧"用引导反向传播抽出一张富含运动语义的特征图，把它作为通用扰动广播到目标视频的每一帧，无需任何查询即可让传统视频分类器误判（ASR >70%），并能让 Video-LLM 漏判暴力/色情等有害内容（ASR >70%），同时画质几乎无损（SSIM >0.87、PSNR >28dB）。

@@ -13,18 +13,18 @@ tags:
   - "在线感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Streaming Visual Geometry Transformer
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/](https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5APgTKsnx8](https://openreview.net/forum?id=5APgTKsnx8)  
 **论文**: [项目页](https://wzzheng.net/StreamVGGT/)  
 **代码**: https://github.com/（项目页指向 StreamVGGT）  
 **领域**: 重建与渲染  
-**关键词**: 流式3D重建, 因果Transformer, KV缓存记忆, 知识蒸馏, 在线感知
+**关键词**: 流式3D重建, 因果Transformer, KV缓存记忆, 知识蒸馏, 在线感知  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/](https://papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/)  
 
 ## 一句话总结
 本文提出 StreamVGGT，把离线全局注意力的 VGGT 改造成「时序因果注意力 + 缓存记忆 token」的因果 Transformer，让 3D 几何重建可以随视频帧逐帧增量更新（延迟从 $O(N^2)$ 降到 $O(N)$），并用原版 VGGT 作教师蒸馏来低成本训练，在多个 3D 重建/深度/位姿基准上逼近离线 VGGT、超过现有流式方法。

@@ -12,17 +12,17 @@ tags:
   - "成对微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories
 
-**网页版**: [https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10386](https://arxiv.org/abs/2612.10386)  
 **代码**: [https://github.com/UESTC1010/ContraDetect](https://github.com/UESTC1010/ContraDetect)  
 **领域**: AIGC检测  
 **关键词**: 机器生成文本检测、对比似然、位置加权、成对微调  
+**网页版**: [https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/)  
 
 ## 一句话总结
 ContraDetect 用同一个语言模型对比两种写作先验下的逐词元似然，把保留的机器方向证据按位置加权；在完整 MIRAGE 上，冻结版和用域外样本微调的版本分别得到 0.7679 和 0.9897 的宏平均 AUROC。

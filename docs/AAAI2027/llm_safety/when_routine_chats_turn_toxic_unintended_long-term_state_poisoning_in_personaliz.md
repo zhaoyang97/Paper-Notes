@@ -12,16 +12,16 @@ tags:
   - "写回审计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/)  
 **会议**: AAAI2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2605.06731](https://arxiv.org/abs/2605.06731)  
 **领域**: 安全  
 **关键词**: 个性化智能体、持久状态、授权漂移、写回审计  
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/)  
 
 ## 一句话总结
 

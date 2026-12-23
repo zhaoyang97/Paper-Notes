@@ -13,18 +13,18 @@ tags:
   - "多模态基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HumanPCR: Probing MLLM Capabilities in Diverse Human-Centric Scenes
 
-**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I6LUSZMJLa](https://openreview.net/forum?id=I6LUSZMJLa)  
 **论文**: [OpenReview](https://openreview.net/forum?id=I6LUSZMJLa)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 评测基准 / 人类中心视觉理解  
 **关键词**: MLLM评测、人类中心场景、视频推理、主动视觉证据、多模态基准  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/)  
 
 ## 一句话总结
 

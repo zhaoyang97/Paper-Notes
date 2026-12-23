@@ -13,17 +13,17 @@ tags:
   - "文本引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Iris: Integrating Language into Diffusion-based Monocular Depth Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Iris_Integrating_Language_into_Diffusion-based_Monocular_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: [项目页 Iris-website](https://adonis-galaxy.github.io/Iris-website/)  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 扩散模型, 语言条件, 视觉-语言, 文本引导
+**关键词**: 单目深度估计, 扩散模型, 语言条件, 视觉-语言, 文本引导  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/)  
 
 ## 一句话总结
 Iris 系统性验证了一个朴素假设——给基于扩散的单目深度估计器额外喂一段描述场景物体的文本，能借助文生图预训练里学到的"文本↔3D 场景"条件分布缩小深度解空间，从而在 Marigold/Lotus/E2E-FT 三种扩散 MDE 上整体提升零样本精度，对小目标和模糊区域尤其有效，还能加速训练和推理收敛。

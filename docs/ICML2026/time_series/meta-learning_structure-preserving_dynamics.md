@@ -13,17 +13,17 @@ tags:
   - "SVD modulation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Meta-learning Structure-Preserving Dynamics
 
-**网页版**: [https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.11205](https://arxiv.org/abs/2508.11205)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: Hamiltonian NN, GENERIC, 调制元学习, 低秩适配, SVD modulation
+**关键词**: Hamiltonian NN, GENERIC, 调制元学习, 低秩适配, SVD modulation  
+**网页版**: [https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/)  
 
 ## 一句话总结
 把 modulation-based 元学习（hyper-network 把 latent code $\bm{z}^{(k)}$ 映射成层级调制参数）系统性地引入 Hamiltonian / GENERIC 神经网络，提出两种新颖调制——latent multi-rank (MR) 与 latent SVD-like 调制，让一个共享网络在不知道系统参数 $\bm{\mu}$ 的情况下少样本适配整族新参数实例，同时严格保持能量守恒 / 耗散结构。

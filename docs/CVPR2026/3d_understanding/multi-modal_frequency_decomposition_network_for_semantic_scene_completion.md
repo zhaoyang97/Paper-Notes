@@ -13,17 +13,17 @@ tags:
   - "轻量网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-modal Frequency Decomposition Network for Semantic Scene Completion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_Multi-modal_Frequency_Decomposition_Network_for_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 语义场景补全, 频域分解, RGB-D多模态融合, 细节补偿, 轻量网络
+**关键词**: 语义场景补全, 频域分解, RGB-D多模态融合, 细节补偿, 轻量网络  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/)  
 
 ## 一句话总结
 MFDNet 把 RGB-D 语义场景补全（SSC）的多模态融合从空间域搬到频域：用 MAFF 在多频带上自适应对齐并融合语义/几何特征、用 FDC 把浅层高频细节补回粗补全结果，从而在「模态对齐」和「细节保留」之间取得平衡，参数量减少 54.4% 的同时在 NYUv2 / NYUCAD 上刷到 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "空间焦点损失"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SteerVTE: Seamless Video Text Editing with Style and Glyph Control
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.23254](https://arxiv.org/abs/2606.23254)  
 **OpenReview**: [https://openreview.net/forum?id=vMuUnsiZxf](https://openreview.net/forum?id=vMuUnsiZxf)  
 **领域**: 图像生成  
-**关键词**: 视频文本编辑, 扩散变换器, 字体风格迁移, 双粒度字形控制, 空间焦点损失
+**关键词**: 视频文本编辑, 扩散变换器, 字体风格迁移, 双粒度字形控制, 空间焦点损失  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/)  
 
 ## 一句话总结
 SteerVTE 冻结预训练视频扩散变换器并引入轻量化文本上下文适配器，协同原生分辨率视觉语言模型风格编码、行/字符双粒度字形引导与字形感知空间焦点损失，实现笔画级精准、风格一致且时间连贯的视频文本编辑。

@@ -13,17 +13,17 @@ tags:
   - "跨构型机器人操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.07398](https://arxiv.org/abs/2609.07398)  
 **代码**: [https://github.com/OpenWAM-Official/OpenWAM](https://github.com/OpenWAM-Official/OpenWAM)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界-动作模型, 具身预训练, 模块化架构, 视频生成先验, 跨构型机器人操作
+**关键词**: 世界-动作模型, 具身预训练, 模块化架构, 视频生成先验, 跨构型机器人操作  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/)  
 
 ## 一句话总结
 本文提出开源模块化世界-动作模型研究栈 OpenWAM，通过控制变量实验提炼出“视频生成先验继承—双系统同步去噪协同—人手/机器人单阶段联合预训练”的设计配方，并据此预训练出在 8 个仿真基准与 3 类真机平台上均达一线水准的 OpenWAM-α。

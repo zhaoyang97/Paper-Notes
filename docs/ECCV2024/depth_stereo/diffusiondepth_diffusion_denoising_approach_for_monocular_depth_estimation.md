@@ -13,17 +13,17 @@ tags:
   - "自扩散"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffusionDepth: Diffusion Denoising Approach for Monocular Depth Estimation
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2303.05021](https://arxiv.org/abs/2303.05021)  
 **代码**: [https://github.com/duanyiqun/DiffusionDepth](https://github.com/duanyiqun/DiffusionDepth)  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 扩散模型, 去噪过程, 深度精细化, 自扩散
+**关键词**: 单目深度估计, 扩散模型, 去噪过程, 深度精细化, 自扩散  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)  
 
 ## 一句话总结
 

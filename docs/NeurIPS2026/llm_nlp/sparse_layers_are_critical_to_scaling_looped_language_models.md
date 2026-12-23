@@ -13,19 +13,19 @@ tags:
   - "路由分流"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Sparse Layers are Critical to Scaling Looped Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09165](https://arxiv.org/abs/2605.09165)  
 **OpenReview**: [https://openreview.net/forum?id=zt77AglOvq](https://openreview.net/forum?id=zt77AglOvq)  
 **论文**: [https://arxiv.org/abs/2605.09165](https://arxiv.org/abs/2605.09165)  
 **领域**: LLM 其他  
-**关键词**: 循环语言模型, 混合专家模型, 缩放定律, 早退推理, 路由分流
+**关键词**: 循环语言模型, 混合专家模型, 缩放定律, 早退推理, 路由分流  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/sparse_layers_are_critical_to_scaling_looped_language_models/)  
 
 ## 一句话总结
 本文通过严格的等算力（IsoFLOP）对照实验证明，稀疏混合专家（MoE）层能通过跨循环路由分流打破权重绑定的表达力瓶颈，解决循环语言模型（Looped LM）的缩放赤字，并在循环边界实现天然且高效的免训练早退推理。

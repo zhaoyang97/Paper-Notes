@@ -13,17 +13,17 @@ tags:
   - "收敛复杂度下界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stochastic Non-Smooth Convex Optimization with Unbounded Gradients
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.15522](https://arxiv.org/abs/2605.15522)  
 **OpenReview**: [https://openreview.net/forum?id=wDgx4gxcxR](https://openreview.net/forum?id=wDgx4gxcxR)  
 **领域**: 优化/理论  
-**关键词**: 广义 Lipschitz 优化, 非光滑凸优化, Clipped AdamW, 指数衰减, 收敛复杂度下界
+**关键词**: 广义 Lipschitz 优化, 非光滑凸优化, Clipped AdamW, 指数衰减, 收敛复杂度下界  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/)  
 
 ## 一句话总结
 本文提出梯度范数受最优性间隙仿射上界约束的 $(M_0, M_1)$-广义 Lipschitz 非光滑优化函数类，证明带裁剪与指数衰减的标量步长 AdamW 在随机凸设定下能消除 SGD 与 AdaGrad 无法避免的指数级复杂度因子，并可推广至广义 Hölder 光滑、拟星凸与对角/矩阵预条件场景。

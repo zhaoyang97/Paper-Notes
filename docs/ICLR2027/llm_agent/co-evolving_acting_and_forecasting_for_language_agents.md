@@ -13,18 +13,18 @@ tags:
   - "样本效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Co-Evolving Acting and Forecasting for Language Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20597](https://arxiv.org/abs/2610.20597)  
 **OpenReview**: [https://openreview.net/forum?id=cESlRJI2Yk](https://openreview.net/forum?id=cESlRJI2Yk)  
 **代码**: [https://github.com/ulab-uiuc/CoPE](https://github.com/ulab-uiuc/CoPE)  
 **领域**: LLM Agent  
-**关键词**: 语言智能体, 强化学习, 多步动作预测, GRPO, 样本效率
+**关键词**: 语言智能体, 强化学习, 多步动作预测, GRPO, 样本效率  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/)  
 
 ## 一句话总结
 本文提出 CoPE，在 GRPO 策略优化的同时利用同一 LLM 骨干对成功轨迹进行多步未来动作预测，使执行与预测通过轨迹采集和隐式时序集成协同演化，在不增加推理开销的前提下显著提升了长程语言智能体的任务表现与样本效率（在 ScienceWorld 上较 GRPO 提升 2.0 倍样本效率与 8.0 个百分点成功率）。

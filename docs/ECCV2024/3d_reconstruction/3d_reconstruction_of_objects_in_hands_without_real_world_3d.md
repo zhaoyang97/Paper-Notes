@@ -13,17 +13,17 @@ tags:
   - "synthetic-to-real"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D Reconstruction of Objects in Hands without Real World 3D Supervision
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.03036](https://arxiv.org/abs/2305.03036)  
 **代码**: 无（有项目主页）  
 **领域**: 重建与渲染  
 **关键词**: hand-object reconstruction, visual hull, shape prior, occupancy network, synthetic-to-real  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)  
 
 ## 一句话总结
 提出HORSE框架，通过从野外视频中提取多视角2D mask监督（以手部姿态作为物体姿态代理）和从合成3D形状集合中学习2D切片对抗形状先验，训练occupancy网络从单张RGB图像重建手持物体3D形状，在不使用任何真实世界3D标注的情况下，在MOW数据集上超越使用3D监督的方法11.6%。

@@ -13,16 +13,16 @@ tags:
   - "AdaIN"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A3GS: Arbitrary Artistic Style into Arbitrary 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3DGS风格迁移, 零样本, 前馈网络, 图卷积网络, AdaIN
+**关键词**: 3DGS风格迁移, 零样本, 前馈网络, 图卷积网络, AdaIN  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/)  
 
 ## 一句话总结
 提出A3GS——首个前馈式零样本3DGS风格迁移框架，通过GCN自编码器将3DGS场景编码到潜在空间并用AdaIN注入任意风格特征，仅需10秒即可完成任意风格到任意3D场景的迁移，速度比优化方法快两个数量级。

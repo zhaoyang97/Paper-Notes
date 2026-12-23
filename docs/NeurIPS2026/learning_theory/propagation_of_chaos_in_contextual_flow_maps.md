@@ -12,18 +12,18 @@ tags:
   - "McKean-Vlasov动力系统"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Propagation of Chaos in Contextual Flow Maps
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.16747](https://arxiv.org/abs/2605.16747)  
 **OpenReview**: [https://openreview.net/forum?id=dQwi4yaHoE](https://openreview.net/forum?id=dQwi4yaHoE)  
 **论文**: [https://arxiv.org/abs/2605.16747](https://arxiv.org/abs/2605.16747)  
 **领域**: 学习理论  
-**关键词**: 混沌传播, 上下文流映射, Transformer理论, 在线梯度下降, McKean-Vlasov动力系统
+**关键词**: 混沌传播, 上下文流映射, Transformer理论, 在线梯度下降, McKean-Vlasov动力系统  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/)  
 
 ## 一句话总结
 将深层 Transformer 抽象为特定标记在上下文经验测度下演化的上下文流映射（CFM），基于 McKean-Vlasov 动力系统与混沌传播机制建立了沿网络深度一致的前向偏差界，并借助全新欧拉伴随方程与收缩性分析证明了在线梯度下降（OGD）训练轨迹沿所有迭代步一致收敛至理想无限上下文系统，首次在深层注意力网络中将通用 Wasserstein 速率 $n^{-1/d}$ 提升至无量纲常数的参数化速率 $n^{-1/2}$。

@@ -13,16 +13,16 @@ tags:
   - "核密度估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Designing Reinforcement Learning for Diffusion Models: A Unified Path-Space View
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.14430](https://arxiv.org/abs/2608.14430)  
 **领域**: 图像生成  
-**关键词**: 扩散模型强化学习, 流匹配后训练, 路径空间重要性采样, 价值梯度方差缩减, 核密度估计
+**关键词**: 扩散模型强化学习, 流匹配后训练, 路径空间重要性采样, 价值梯度方差缩减, 核密度估计  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/)  
 
 ## 一句话总结
 本文从连续时间路径空间重要性采样与价值梯度方差缩减出发，将扩散模型逆向轨迹策略梯度（如 Flow-GRPO）与前向加噪匹配（如 AWM、DiffusionNFT）统一到单一五参数设计空间中，并提出复用组内轨迹的多样本 KDE 价值梯度估计器与尺度有界权重准则，在 SD3.5-Medium 与 Qwen-Image 上实现了显著更快的 RL 收敛速度与更高奖励。

@@ -13,17 +13,17 @@ tags:
   - "自动秩选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bayesian Tensor Decomposition with Diffusion Model Prior
 
-**网页版**: [https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03212](https://arxiv.org/abs/2606.03212)  
 **代码**: [GitHub](https://github.com/taozerui/DiffBCP)  
 **领域**: 图像恢复  
 **关键词**: 张量分解, 扩散模型先验, 贝叶斯推断, 图像修复, 自动秩选择  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/)  
 
 ## 一句话总结
 

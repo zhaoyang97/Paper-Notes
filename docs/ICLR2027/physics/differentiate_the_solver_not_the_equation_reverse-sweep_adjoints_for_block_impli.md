@@ -13,17 +13,17 @@ tags:
   - "弹性动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Differentiate the Solver, Not the Equation: Reverse-Sweep Adjoints for Block Implicit Simulation
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.08559](https://arxiv.org/abs/2608.08559)  
 **OpenReview**: [https://openreview.net/forum?id=QSQXQsIZLO](https://openreview.net/forum?id=QSQXQsIZLO)  
 **领域**: 物理/科学计算  
-**关键词**: 可微物理仿真, 块隐式求解器, 伴随方法, 顶点块下降, 弹性动力学
+**关键词**: 可微物理仿真, 块隐式求解器, 伴随方法, 顶点块下降, 弹性动力学  
+**网页版**: [https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/)  
 
 ## 一句话总结
 本文提出面向块坐标隐式物理求解器的“求解器级微分”框架，通过逆序执行与前向同构的局部 $3\times 3$ 伴随求解替代全局稀疏伴随方程与展开式自动微分，在有限迭代深度下达到机器精度，比展开式自动微分提速 $33\times$、省显存 $71\times$，并首次在单卡上将可微弹性接触仿真扩展至 $10^6$ 个软体（约 800 万顶点）。

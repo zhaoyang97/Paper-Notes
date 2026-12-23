@@ -13,17 +13,17 @@ tags:
   - "伪观测生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Deceptive-NeRF/3DGS: Diffusion-Generated Pseudo-observations for High-Quality Sparse-View Reconstruction
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)  
 **会议**: ECCV2024  
 **arXiv**: [2305.15171](https://arxiv.org/abs/2305.15171)  
 **代码**: [https://xinhangliu.com/deceptive-nerf-3dgs](https://xinhangliu.com/deceptive-nerf-3dgs)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视图重建, 扩散模型, NeRF, 3D高斯Splatting, 伪观测生成
+**关键词**: 稀疏视图重建, 扩散模型, NeRF, 3D高斯Splatting, 伪观测生成  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)  
 
 ## 一句话总结
 利用微调的 Stable Diffusion + ControlNet 将粗糙 NeRF/3DGS 渲染结果转化为高质量伪观测图像，将稀疏输入视图增密 5-10 倍后重新训练，在 Hypersim/LLFF/ScanNet 等数据集上超越 FreeNeRF 等方法 1-2dB PSNR，训练速度比扩散正则化方法快约 10 倍。

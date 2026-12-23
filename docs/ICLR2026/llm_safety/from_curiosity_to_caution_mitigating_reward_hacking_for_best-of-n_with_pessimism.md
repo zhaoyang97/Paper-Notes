@@ -14,17 +14,17 @@ tags:
   - "OOD 检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Curiosity to Caution: Mitigating Reward Hacking for Best-of-$N$ with Pessimism
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EZn2TmBBfF](https://openreview.net/forum?id=EZn2TmBBfF)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: Best-of-N, 奖励攻击, 悲观主义, 不确定性估计, RND, OOD 检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/)  
 
 ## 一句话总结
 把强化学习里"好奇心（curiosity）"奖励预测误差当作探索信号的思路反过来用——训练一个预测器去拟合奖励模型在典型回复上的内部特征，用预测误差作为"分布外不确定性"惩罚奖励分数，从而让 Best-of-$N$ 采样在 $N$ 增大时不再被奖励攻击拖垮，反而单调变好。

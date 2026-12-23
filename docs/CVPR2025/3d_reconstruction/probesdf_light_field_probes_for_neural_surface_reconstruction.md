@@ -13,17 +13,17 @@ tags:
   - "球谐函数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ProbeSDF: Light Field Probes for Neural Surface Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10084](https://arxiv.org/abs/2412.10084)  
 **代码**: [https://gitlab.inria.fr/projects-morpheo/ProbeSDF](https://gitlab.inria.fr/projects-morpheo/ProbeSDF)  
 **领域**: 重建与渲染  
-**关键词**: 神经表面重建, 光场探针, SDF, 外观建模, 球谐函数
+**关键词**: 神经表面重建, 光场探针, SDF, 外观建模, 球谐函数  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/)  
 
 ## 一句话总结
 

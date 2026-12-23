@@ -13,17 +13,17 @@ tags:
   - "根轨迹分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Road Taken: The Role of Optimizers at the Edge of Stability
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.18415](https://arxiv.org/abs/2608.18415)  
 **OpenReview**: [https://openreview.net/forum?id=jEb5mFuMoP](https://openreview.net/forum?id=jEb5mFuMoP)  
 **领域**: 优化/理论  
-**关键词**: 稳定性边缘, 学习阻抗, 一阶优化器, 方向平滑度, 根轨迹分析
+**关键词**: 稳定性边缘, 学习阻抗, 一阶优化器, 方向平滑度, 根轨迹分析  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/)  
 
 ## 一句话总结
 本文指出经典稳定性边缘（EoS）理论因默认优化器总是占据最大曲率特征方向而存在高达 $\times 21.1$ 的优化器相关系统偏移，并基于优化器实际执行的更新方向提出「学习阻抗」$\zeta$ 与「实现稳定性边缘」$\hat{\zeta}$，在消除系统偏移的同时将计算开销降低 95.3%。

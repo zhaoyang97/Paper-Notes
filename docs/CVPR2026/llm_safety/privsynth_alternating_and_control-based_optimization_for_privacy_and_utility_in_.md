@@ -13,17 +13,17 @@ tags:
   - "数据选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PrivSynth: Alternating and Control-Based Optimization for Privacy and Utility in Synthetic Data
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PrivSynth_Alternating_and_Control-Based_Optimization_for_Privacy_and_Utility_in_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 合成数据、隐私-效用权衡、最优控制、Pontryagin 极大值原理、数据选择  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/)  
 
 ## 一句话总结
 PrivSynth 把"合成数据生成的隐私-效用权衡"建模成一个**双目标优化**问题，并在生成器与数据选择参数之间交替优化，再把数据选择这一步重写成**离散时间最优控制**问题、用 Pontryagin 极大值原理（PMP）求解，在保证下游效用的同时把成员推断攻击成功率从 48% 压到约 2%。

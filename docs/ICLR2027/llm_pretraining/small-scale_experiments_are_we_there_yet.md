@@ -12,17 +12,17 @@ tags:
   - "噪声二次极限"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Small-Scale Experiments: Are We There Yet?
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.11859](https://arxiv.org/abs/2608.11859)  
 **OpenReview**: [https://openreview.net/forum?id=hAZxes7EMV](https://openreview.net/forum?id=hAZxes7EMV)  
 **领域**: 预训练  
-**关键词**: 缩放定律, 超参数调优, 小规模实验, 噪声二次极限, 预训练
+**关键词**: 缩放定律, 超参数调优, 小规模实验, 噪声二次极限, 预训练  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/)  
 
 ## 一句话总结
 本文揭示小规模语言模型缩放定律屡屡失效的真正症结在于超参数调优不足：小模型对超参数高度敏感，而随规模扩大超参数损失面趋于低维、调优变易；基于此，作者提出一套结合噪声二次极限、缩放定律与困惑度-能力对应的诊断式小规模实验方法论，并推导出计算最优的跨尺度调优预算分配法则，在 4M–134M 参数规模上成功复现了 Pre-Norm 优于 Post-Norm 的结论。

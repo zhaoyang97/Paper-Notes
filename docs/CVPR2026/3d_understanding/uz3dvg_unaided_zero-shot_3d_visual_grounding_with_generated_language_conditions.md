@@ -13,17 +13,17 @@ tags:
   - "几何感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UZ3DVG: Unaided Zero-Shot 3D Visual Grounding with Generated Language Conditions
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UZ3DVG_Unaided_Zero-Shot_3D_Visual_Grounding_with_Generated_Language_Conditions_CVPR_2026_paper.html)  
 **代码**: https://github.com/tanwb/UZ3DVG  
 **领域**: 3D表示与场景理解  
-**关键词**: 零样本3D视觉定位, 点云, 推理链蒸馏, 伪标签, 几何感知
+**关键词**: 零样本3D视觉定位, 点云, 推理链蒸馏, 伪标签, 几何感知  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/)  
 
 ## 一句话总结
 UZ3DVG 把 VLM 从推理链路里彻底踢出去——只在训练时用它给 RGB-D 场景自动生成「3D 空间描述伪标签 + 推理链」，再把这套推理逻辑蒸馏进一个轻量学生网络，使得推理阶段**只吃点云和文本**、不依赖任何 2D 图像或 LLM/VLM 交互，在 ScanRefer / NR3D 上取得零样本 SOTA 的同时把速度拉到 7.69 FPS（比现有方法快约 38 倍）。

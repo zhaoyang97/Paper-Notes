@@ -13,17 +13,17 @@ tags:
   - "HSIC"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Amortized Linear-time Exact Shapley Value for Product-Kernel Methods
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.16516](https://arxiv.org/abs/2505.16516)  
 **代码**: [https://anonymous.4open.science/r/PKeX-Shapley-B1C0/](https://anonymous.4open.science/r/PKeX-Shapley-B1C0/)  
 **领域**: 可解释性  
 **关键词**: 夏普利值、乘积核方法、初等对称多项式、可解释性、统计差异解释  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/)  
 
 ## 一句话总结
 

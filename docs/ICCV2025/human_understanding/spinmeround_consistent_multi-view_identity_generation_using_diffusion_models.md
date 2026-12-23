@@ -14,17 +14,17 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpinMeRound: Consistent Multi-View Identity Generation Using Diffusion Models
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/)  
 **会议**: ICCV2025  
 **arXiv**: [2504.10716](https://arxiv.org/abs/2504.10716)  
 **代码**: 暂未开源  
 **领域**: 人体理解  
-**关键词**: 多视角生成, 扩散模型, 人脸新视角合成, 身份保持, 法线估计, 3D Gaussian Splatting
+**关键词**: 多视角生成, 扩散模型, 人脸新视角合成, 身份保持, 法线估计, 3D Gaussian Splatting  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/)  
 
 ## 一句话总结
 

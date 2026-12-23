@@ -13,16 +13,16 @@ tags:
   - "一致性微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MVInverse: Feed-forward Multiview Inverse Rendering in Seconds
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MVInverse_Feed-forward_Multiview_Inverse_Rendering_in_Seconds_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
-**关键词**: 多视图逆渲染, 前馈预测, 交替注意力, SVBRDF, 一致性微调
+**关键词**: 多视图逆渲染, 前馈预测, 交替注意力, SVBRDF, 一致性微调  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/)  
 
 ## 一句话总结
 MVInverse 用一个 VGGT 风格的交替注意力 Transformer，单次前馈就从多视图 RGB 序列里同时预测出逐视图一致的反照率、金属度、粗糙度、法线和漫反射阴影，把过去需要逐场景优化几分钟到几小时的多视图逆渲染压到几秒，并配合自监督一致性微调让模型在真实视频上也稳定不闪烁。

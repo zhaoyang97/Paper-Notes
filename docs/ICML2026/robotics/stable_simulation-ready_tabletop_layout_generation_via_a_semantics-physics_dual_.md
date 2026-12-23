@@ -13,17 +13,17 @@ tags:
   - "渐进式推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STABLE: Simulation-Ready Tabletop Layout Generation via a Semantics–Physics Dual System
 
-**网页版**: [https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16137](https://arxiv.org/abs/2605.16137)  
 **代码**: https://stable-tabletop.github.io  
 **领域**: 机器人  
-**关键词**: 桌面场景生成、语义-物理双系统、Flow Matching、SDF 碰撞损失、渐进式推理
+**关键词**: 桌面场景生成、语义-物理双系统、Flow Matching、SDF 碰撞损失、渐进式推理  
+**网页版**: [https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/)  
 
 ## 一句话总结
 STABLE 把"任务指令→可仿真桌面场景"拆成 LLM-based Semantic Reasoner（出粗布局）和 flow-matching + SDF 损失的 Physics Corrector（修位姿），并让两者按 task-critical → background 三阶段交替迭代，最终在 MesaTask-10K 上把物体碰撞数压到 0、任务对齐 AwS 拉到 99.0%。

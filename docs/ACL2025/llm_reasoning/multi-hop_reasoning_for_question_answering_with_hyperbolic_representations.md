@@ -7,17 +7,17 @@ tags:
   - "Reasoning"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-Hop Reasoning for Question Answering with Hyperbolic Representations
 
-- **网页版**: [https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/](https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/)
 - **会议**: ACL 2025
 - **arXiv**: [2507.03612](https://arxiv.org/abs/2507.03612)
 - **代码**: 未公开（使用了开源的 [2WikiMultiHop 评估代码](https://github.com/Alab-NII/2wikimultihop) 和 Poincaré 层实现）
 - **领域**: NLP Understanding / 多跳推理 / 双曲表示学习
 - **关键词**: 多跳推理, 双曲空间, Poincaré Ball, 知识图谱, 问答系统, 曲率初始化
+- **网页版**: [https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/](https://papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/)
 
 ## 一句话总结
 

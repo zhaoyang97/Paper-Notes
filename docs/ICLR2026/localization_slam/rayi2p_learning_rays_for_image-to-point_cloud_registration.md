@@ -13,17 +13,17 @@ tags:
   - "可微位姿回归"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RayI2P: Learning Rays for Image-to-Point Cloud Registration
 
-**网页版**: [https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=arfeGsDWoq](https://openreview.net/forum?id=arfeGsDWoq)  
 **代码**: 待确认（作者承诺录用后开源）  
 **领域**: 几何匹配与定位  
-**关键词**: 图像-点云配准, 相机位姿估计, 射线表示, 跨模态, 可微位姿回归
+**关键词**: 图像-点云配准, 相机位姿估计, 射线表示, 跨模态, 可微位姿回归  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/)  
 
 ## 一句话总结
 本文把图像-点云配准从"建立 2D-3D 对应点"改写成"为每个图像 patch 预测一束 3D 射线"，再用一个可微的射线引导回归模块直接估计相机 6-DoF 位姿，从根上绕开了投影歧义与尺度不一致，在 KITTI / nuScenes 上刷新了配准精度。

@@ -13,17 +13,17 @@ tags:
   - "测试时优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Registration-Free Learnable Multi-View Capture of Faces in Dense Semantic Correspondence
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01450](https://arxiv.org/abs/2605.01450)  
 **代码**: https://filby89.github.io/mochi (有)  
 **领域**: 人体理解  
-**关键词**: 多视角人脸重建, 稠密语义对应, FLAME, 免配准训练, 测试时优化
+**关键词**: 多视角人脸重建, 稠密语义对应, FLAME, 免配准训练, 测试时优化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/)  
 
 ## 一句话总结
 MOCHI 是首个**不需要预先配准数据**就能训练的多视角稠密对应人脸重建框架，靠"伪线性逆运动学求解器 + 可微 pointmap/法线损失 + 合成数据训练的稠密关键点"三件套直接从原始扫描学拓扑一致的 FLAME 网格，再加一个轻量测试时优化（TTO），重建精度反超了它本想替代的、又慢又费人工的传统配准流水线。

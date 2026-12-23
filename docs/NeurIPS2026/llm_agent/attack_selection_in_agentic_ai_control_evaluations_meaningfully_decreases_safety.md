@@ -13,18 +13,18 @@ tags:
   - "安全评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06529](https://arxiv.org/abs/2606.06529)  
 **OpenReview**: [https://openreview.net/forum?id=epUTu7x3Fj](https://openreview.net/forum?id=epUTu7x3Fj)  
 **代码**: [https://anonymous.4open.science/r/agentic-attack-selection/README.md](https://anonymous.4open.science/r/agentic-attack-selection/README.md)  
 **领域**: LLM Agent  
-**关键词**: AI控制, 攻击选择, 智能体红蓝对抗, 可信监控, 安全评估
+**关键词**: AI控制, 攻击选择, 智能体红蓝对抗, 可信监控, 安全评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/)  
 
 ## 一句话总结
 论文揭示了现有智能体 AI 控制评测中假设攻击者无差别发起攻击的系统性乐观偏差，提出并验证了任务级启动策略与轮次级终止策略的双重攻击选择机制，证明具备选择能力的攻击者在不变动攻击能力的前提下可使实证安全率下降达 20~28 个百分点。

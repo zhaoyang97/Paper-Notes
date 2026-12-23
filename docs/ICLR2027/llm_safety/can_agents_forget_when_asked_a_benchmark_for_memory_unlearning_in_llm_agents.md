@@ -13,18 +13,18 @@ tags:
   - "抽取攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18052](https://arxiv.org/abs/2610.18052)  
 **OpenReview**: [https://openreview.net/forum?id=ByTiyPcxn0](https://openreview.net/forum?id=ByTiyPcxn0)  
 **代码**: [https://github.com/Nboxff/bemula-benchmark](https://github.com/Nboxff/bemula-benchmark)  
 **领域**: LLM 安全  
-**关键词**: 记忆遗忘, LLM Agent, 基准测试, 隐私保护, 抽取攻击
+**关键词**: 记忆遗忘, LLM Agent, 基准测试, 隐私保护, 抽取攻击  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/)  
 
 ## 一句话总结
 本文提出首个面向 LLM 智能体长期记忆遗忘的评测基准 Bemula（50 组跨会话成对对话、135 条六类遗忘请求、1,742 道测试题），实测发现所有主流记忆系统在三大基座模型上的端到端请求通过率均不超过 1.5%，暴露出「删不掉、抗不住抽取、或者过度误删」的普遍缺陷。

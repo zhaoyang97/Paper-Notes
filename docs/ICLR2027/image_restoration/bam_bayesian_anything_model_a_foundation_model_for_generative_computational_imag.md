@@ -13,18 +13,18 @@ tags:
   - "基础模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BAM! Bayesian Anything Model: a foundation model for generative computational imaging
 
-**网页版**: [https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39660](https://arxiv.org/abs/2609.39660)  
 **OpenReview**: [https://openreview.net/forum?id=yOjWFGknrm](https://openreview.net/forum?id=yOjWFGknrm)  
 **论文**: [Project Page](https://bayesian-anything-model.github.io/)  
 **领域**: 图像恢复  
-**关键词**: 计算成像, 逆问题, 条件流映射, 后验采样, 基础模型
+**关键词**: 计算成像, 逆问题, 条件流映射, 后验采样, 基础模型  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/)  
 
 ## 一句话总结
 本文提出仅 36M 参数的物理感知计算成像基础模型 BAM，将算子条件化的 RAM 骨干升级为条件流映射，在推理时直接输入物理前向算子即可用 3 步完成高质量贝叶斯后验采样，在多个线性与弱非线性逆问题上以极低计算成本超越专用模型与零样本扩散求解器。

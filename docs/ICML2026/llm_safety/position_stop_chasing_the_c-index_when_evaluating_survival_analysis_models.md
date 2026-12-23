@@ -13,17 +13,17 @@ tags:
   - "Ladder Hypothesis"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Position: Stop Chasing the C-index when Evaluating Survival Analysis Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2506.02075](https://arxiv.org/abs/2506.02075)  
 **代码**: https://github.com/thecml/position-cindex  
 **领域**: 安全  
-**关键词**: 生存分析、C-index、删失假设、评估指标、Ladder Hypothesis
+**关键词**: 生存分析、C-index、删失假设、评估指标、Ladder Hypothesis  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/)  
 
 ## 一句话总结
 作者审计了 2023–2025 年 92 篇生存分析论文，发现约 72% 的工作所用评估指标（尤其是被滥用的 C-index）与其建模目标和删失假设不对齐，并提出"双螺旋阶梯假设"（Ladder Hypothesis）：模型与指标必须站在同一级"删失假设"上，否则报告的性能与排名都可能是偏差伪影。

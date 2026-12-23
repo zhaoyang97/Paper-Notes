@@ -13,16 +13,16 @@ tags:
   - "风格迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Generalized Multimodal Homography Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_Towards_Generalized_Multimodal_Homography_Estimation_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  
-**关键词**: 单应性估计, 多模态配准, 零样本泛化, 数据合成, 风格迁移
+**关键词**: 单应性估计, 多模态配准, 零样本泛化, 数据合成, 风格迁移  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/)  
 
 ## 一句话总结
 针对单应性估计模型"换个模态就失灵"的痛点，本文用风格迁移从一张图合成纹理/颜色各异但结构不变的不对齐图像对（自带真值偏移），让模型在合成数据上有监督训练即可零样本泛化到未见模态；同时设计 CCNet 融合跨尺度信息并把颜色从特征中解耦，进一步把跨数据集 MACE 误差大幅压低。

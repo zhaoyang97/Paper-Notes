@@ -12,17 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MultiSessionCollab: Learning User Preferences with Memory to Improve Long-Term Collaboration
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.124/)  
 **代码**: [https://github.com/Shuhaibm/multisessioncollab](https://github.com/Shuhaibm/multisessioncollab)  
 **领域**: LLM Agent  
 **关键词**: 长期协作记忆, 用户偏好学习, 多会话交互, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/)  
 
 ## 一句话总结
 本文提出了多会话人机协作基准 MultiSessionCollab 与专为学习用户偏好设计的长期记忆架构，利用用户在交互中纠正偏好的行为信号构建强化学习奖励，通过 GRPO 训练智能体生成高完备性、无幻觉的会话反思，显著提升了长周期协作的任务成功率并大幅降低了用户沟通负担。

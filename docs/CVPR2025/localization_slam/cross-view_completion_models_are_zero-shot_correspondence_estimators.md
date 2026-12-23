@@ -13,17 +13,17 @@ tags:
   - "深度估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cross-View Completion Models are Zero-shot Correspondence Estimators
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09072](https://arxiv.org/abs/2412.09072)  
 **代码**: [cvlab-kaist.github.io/ZeroCo](https://cvlab-kaist.github.io/ZeroCo/)  
 **领域**: 几何匹配与定位  
-**关键词**: 跨视图补全, 零样本匹配, 交叉注意力, 代价体, 深度估计
+**关键词**: 跨视图补全, 零样本匹配, 交叉注意力, 代价体, 深度估计  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/)  
 
 ## 一句话总结
 

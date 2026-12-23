@@ -13,18 +13,18 @@ tags:
   - "物理反馈强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/)  
 **会议**: ICLR 2027  
 **arXiv**: [2511.22963](https://arxiv.org/abs/2511.22963)  
 **OpenReview**: [https://openreview.net/forum?id=MAiXYYMfGy](https://openreview.net/forum?id=MAiXYYMfGy)  
 **论文**: [Project Page](https://humanoidlla.github.io/)  
 **领域**: 机器人/具身智能  
-**关键词**: 人形机器人全身控制, 大语言动作模型, 统一运动词表, 运动思维链, 物理反馈强化学习
+**关键词**: 人形机器人全身控制, 大语言动作模型, 统一运动词表, 运动思维链, 物理反馈强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/)  
 
 ## 一句话总结
 本文提出大语言动作模型 Humanoid-LLA，通过构建统一的人-人形机器人离散运动词表、蒸馏词表引导的底层控制器并结合视觉增强运动思维链 SFT 与仿真物理反馈 GRPO 微调，将自由形式自然语言直接映射为物理可执行的人形机器人全身动作，在文本到人形运动基准与真机跨本体部署上均显著优于现有方法。

@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPARS3R: Semantic Prior Alignment and Regularization for Sparse 3D Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12592](https://arxiv.org/abs/2411.12592)  
 **代码**: [github](https://github.com/snldmt/SPARS3R)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角重建, 3D高斯泼溅, 点云对齐, 语义分割, 新视角合成
+**关键词**: 稀疏视角重建, 3D高斯泼溅, 点云对齐, 语义分割, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/)  
 
 ## 一句话总结
 

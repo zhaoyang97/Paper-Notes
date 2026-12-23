@@ -13,17 +13,17 @@ tags:
   - "子图嵌入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mesh Mamba: A Unified State Space Model for Saliency Prediction in Non-Textured and Textured Meshes
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01466](https://arxiv.org/abs/2504.01466)  
 **代码**: [https://github.com/kaviezhang/MeshMamba](https://github.com/kaviezhang/MeshMamba)  
 **领域**: 3D表示与场景理解  
-**关键词**: 网格显著性, 状态空间模型, Mamba, 纹理对齐, 子图嵌入
+**关键词**: 网格显著性, 状态空间模型, Mamba, 纹理对齐, 子图嵌入  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/)  
 
 ## 一句话总结
 本文提出Mesh Mamba，首个基于状态空间模型（SSM）的统一网格显著性预测模型，通过纹理对齐、子图嵌入和双向SSM，实现对有纹理和无纹理3D网格的高质量视觉注意力预测，并构建了首个系统对比有/无纹理条件下显著性差异的数据集。

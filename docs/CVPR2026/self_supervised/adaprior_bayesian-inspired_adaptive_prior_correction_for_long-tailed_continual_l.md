@@ -13,17 +13,17 @@ tags:
   - "模型诱导先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AdaPrior: Bayesian-Inspired Adaptive Prior Correction for Long-Tailed Continual Learning
 
-**网页版**: [https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhat_AdaPrior_Bayesian-Inspired_Adaptive_Prior_Correction_for_Long-Tailed_Continual_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Opencoder053/AdaPrior  
 **领域**: 持续学习 / 长尾识别  
-**关键词**: 长尾类增量学习, 贝叶斯先验修正, EMA 先验估计, logit 调整, 模型诱导先验
+**关键词**: 长尾类增量学习, 贝叶斯先验修正, EMA 先验估计, logit 调整, 模型诱导先验  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/)  
 
 ## 一句话总结
 AdaPrior 把长尾类增量学习（LTCIL）重新理解成"模型诱导先验漂移"问题，用 EMA 在线估计模型自己学到的先验 $P_m(y)$，再在训练损失和推理后处理两处用它做贝叶斯对齐去偏，单阶段、即插即用，在 CIFAR100-LT / ImageNet-subset-LT / iNaturalist18-subset 上一致超过近期 LTCIL 基线。

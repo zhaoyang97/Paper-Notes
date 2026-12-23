@@ -13,17 +13,17 @@ tags:
   - "经验学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NADER: Neural Architecture Design via Multi-Agent Collaboration
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19206](https://arxiv.org/abs/2412.19206)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 神经架构设计、多Agent协作、LLM驱动NAS、DAG图表示、经验学习
+**关键词**: 神经架构设计、多Agent协作、LLM驱动NAS、DAG图表示、经验学习  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/)  
 
 ## 一句话总结
 NADER 将神经架构设计建模为多 LLM Agent 协作任务——Reader 读论文提炼知识、Proposer 生成改进方案、Modifier 用 DAG 图实现修改、Reflector 从失败中学习经验，仅 10 次试验即突破 NAS-Bench-201 搜索空间的准确率上限，在 CIFAR-100 上达 74.51%（搜索空间最优 73.51%）。

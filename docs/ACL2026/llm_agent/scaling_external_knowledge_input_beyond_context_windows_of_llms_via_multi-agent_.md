@@ -13,17 +13,17 @@ tags:
   - "知识同步"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling External Knowledge Input Beyond Context Windows of LLMs via Multi-Agent Collaboration
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.21471](https://arxiv.org/abs/2505.21471)  
 **代码**: [GitHub](https://github.com/THUNLP-MT/ExtAgents)  
 **领域**: LLM Agent  
-**关键词**: 上下文窗口扩展, 多智能体协作, 外部知识扩展, 多跳问答, 知识同步
+**关键词**: 上下文窗口扩展, 多智能体协作, 外部知识扩展, 多跳问答, 知识同步  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/)  
 
 ## 一句话总结
 

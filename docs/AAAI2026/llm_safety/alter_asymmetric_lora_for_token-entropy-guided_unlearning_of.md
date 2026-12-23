@@ -13,17 +13,17 @@ tags:
   - "知识解耦"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ALTER: Asymmetric LoRA for Token-Entropy-Guided Unlearning of LLMs
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.01792v1](https://arxiv.org/abs/2603.01792v1)  
 **代码**: [https://github.com/MastrOrigami/ALTER.git](https://github.com/MastrOrigami/ALTER.git)  
 **领域**: 模型压缩  
 **关键词**: 机器遗忘, 非对称LoRA, Token熵, 参数隔离, 知识解耦  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "解耦式 3D 编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PercHead: Perceptual Head Model for Single-Image 3D Head Reconstruction & Editing
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oroz_PercHead_Perceptual_Head_Model_for_Single-Image_3D_Head_Reconstruction__CVPR_2026_paper.html)  
 **代码**: https://antoniooroz.github.io/PercHead/ （项目页，含训练/推理代码与交互式 GUI）  
 **领域**: 人体理解  
-**关键词**: 单图 3D 头部重建, 感知损失, DINOv2, Gaussian Splatting, 解耦式 3D 编辑
+**关键词**: 单图 3D 头部重建, 感知损失, DINOv2, Gaussian Splatting, 解耦式 3D 编辑  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/)  
 
 ## 一句话总结
 PercHead 用一张图重建出对极端视角都鲁棒的 3D 一致头部：核心是抛弃 L1/LPIPS 这类像素级监督，改用 DINOv2 + SAM 2.1 基础模型的中间特征构造"纯感知损失"，配合 ViT 架构（2D 编码器 + FLAME 模板初始化的 3D 解码器 + 高斯泼溅），在 Ava-256 极端视角上 LPIPS、DreamSim、ArcFace 全面领先，并只需换掉编码器就扩展成"分割图控几何 + 文本/参考图控风格"的解耦式 3D 编辑。

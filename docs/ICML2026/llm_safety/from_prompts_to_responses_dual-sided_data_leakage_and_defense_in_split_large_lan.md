@@ -13,17 +13,17 @@ tags:
   - "大语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Prompts to Responses: Dual-Sided Data Leakage and Defense in Split Large Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/)  
 **会议**: ICML2026  
 **arXiv**: [2606.14210](https://arxiv.org/abs/2606.14210)  
 **代码**: https://github.com/FLAIR-THU/VFLAIR-LLM  
 **领域**: 安全  
-**关键词**: 拆分学习, 模型反演攻击, 隐私保护, 互信息正则, 大语言模型
+**关键词**: 拆分学习, 模型反演攻击, 隐私保护, 互信息正则, 大语言模型  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/)  
 
 ## 一句话总结
 在「拆分大语言模型（Split-LLM）」里，私有数据其实从模型头和模型尾**两端**都会泄漏；这篇论文一边提出 PIDI 攻击——用双侧初始化 + 分块反演同时高保真地重建出用户的输入提示和模型生成的回复，一边提出 ADMI 防御——用适配器局部预热 + 互信息正则在几乎不掉点的前提下把两端攻击成功率压到接近零。

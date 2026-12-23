@@ -14,17 +14,17 @@ tags:
   - "智能体选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2604.17148](https://arxiv.org/abs/2604.17148)  
 **代码**: [UNITES-Lab/GoA](https://github.com/UNITES-Lab/GoA)  
 **领域**: LLM Agent  
 **关键词**: 多智能体 LLM, 图结构, 消息传递, Mixture-of-Agents, 测试时推理, 智能体选择  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/)  
 
 ## 一句话总结
 GoA 把多 LLM 协作建模成一张动态有向图——先用 model card 选出最相关的少数智能体当节点，再按互评分数构边并做双向消息传递，最后用图池化聚合，仅用 3 个智能体就超过了用满 6 个智能体的 Mixture-of-Agents 等基线。

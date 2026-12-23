@@ -13,17 +13,17 @@ tags:
   - "几何一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StereoGS: Sparse-View 3D Gaussian Splatting via Stereo Priors
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/](https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30545](https://arxiv.org/abs/2606.30545)  
 **代码**: [https://stringerywh00.github.io/StereoGS_project_page/](https://stringerywh00.github.io/StereoGS_project_page/) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角新视角合成、3D高斯溅射、立体先验、深度正则化、几何一致性
+**关键词**: 稀疏视角新视角合成、3D高斯溅射、立体先验、深度正则化、几何一致性  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/](https://papernotes.org/ECCV2026/3d_reconstruction/stereogs_sparse-view_3d_gaussian_splatting_via_stereo_priors/)  
 
 ## 一句话总结
 

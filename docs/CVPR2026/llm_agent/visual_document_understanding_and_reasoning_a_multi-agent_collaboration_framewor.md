@@ -13,16 +13,16 @@ tags:
   - "自我纠错"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Visual Document Understanding and Reasoning: A Multi-Agent Collaboration Framework with Agent-Wise Adaptive Test-Time Scaling
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/](https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Visual_Document_Understanding_and_Reasoning_A_Multi-Agent_Collaboration_Framework_with_CVPR_2026_paper.html)  
 **领域**: LLM Agent  
-**关键词**: 视觉文档理解, 多智能体协作, 测试时缩放, 过程奖励, 自我纠错
+**关键词**: 视觉文档理解, 多智能体协作, 测试时缩放, 过程奖励, 自我纠错  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/](https://papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/)  
 
 ## 一句话总结
 MACT 把"单模型一把梭"的视觉文档问答拆成规划、执行、判断、回答四个分工明确的智能体，并按每个智能体的认知负荷自适应分配测试时算力（而非统一堆参数），在 15 个基准上以 <30B 参数稳进前三、平均比基座模型提升 9.9–11.5%。

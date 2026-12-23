@@ -13,17 +13,17 @@ tags:
   - "几何一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Rays to Projections: Better Inputs for Feed-Forward View Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_From_Rays_to_Projections_Better_Inputs_for_Feed-Forward_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: 项目页 https://wuzirui.github.io/pvsm-web （代码、数据、模型承诺开源）  
 **领域**: 图像生成  
 **关键词**: 前馈视图合成, 投影式条件, 点云栅格化, 掩码自编码预训练, 几何一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/)  
 
 ## 一句话总结
 针对前馈视图合成里把相机编码成 Plücker 射线导致的脆弱性，本文改用"目标视角点云投影图"作为条件输入，把脆弱的几何回归问题重写成稳定的图到图翻译问题，并配上一套 MAE 自监督预训练，在标准 NVS 基准和自建的视角一致性基准上都超过射线条件的 baseline。

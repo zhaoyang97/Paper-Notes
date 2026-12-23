@@ -13,17 +13,17 @@ tags:
   - "随机近似 CLT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2604.22948](https://arxiv.org/abs/2604.22948)  
 **代码**: 待确认  
 **领域**: LLM 其他  
 **关键词**: MCMC、非马尔可夫采样、score-tilt、自排斥、随机近似 CLT  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/)  
 
 ## 一句话总结
 SRMC 用一个 $d$ 维的 running score 平均（而不是 $|\mathcal{X}|$ 维的经验测度）来记录历史，再通过指数 score-tilt 把这段历史折成一个"排斥已访问区域"的代理目标 $\pi_\theta$，套在任何 base MCMC kernel 外面，就能在通用状态空间下用常数内存实现非马尔可夫、低方差、保持归一化无关性的采样器。

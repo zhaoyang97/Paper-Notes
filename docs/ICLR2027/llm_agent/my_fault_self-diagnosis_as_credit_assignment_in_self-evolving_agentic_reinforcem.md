@@ -13,18 +13,18 @@ tags:
   - "长程规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # My Fault: Self-Diagnosis as Credit Assignment in Self-Evolving Agentic Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01161](https://arxiv.org/abs/2610.01161)  
 **OpenReview**: [https://openreview.net/forum?id=UtOpoFqHdi](https://openreview.net/forum?id=UtOpoFqHdi)  
 **代码**: [https://github.com/SKYLENAGE-AI/FAULT_Agentic_RL](https://github.com/SKYLENAGE-AI/FAULT_Agentic_RL)  
 **领域**: LLM Agent  
-**关键词**: 智能体强化学习, 信用分配, 自我诊断, 错误定价, 长程规划
+**关键词**: 智能体强化学习, 信用分配, 自我诊断, 错误定价, 长程规划  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/)  
 
 ## 一句话总结
 本文提出 FAULT 框架，通过可验证的结构化自我诊断定位智能体轨迹中的错误步骤，并依据终端任务结果在线学习各类错误的相对代价，将有界惩罚预算守恒分配至对应步骤，在 ALFWorld 上将有效训练信号覆盖率提升至 95% 并将 Qwen3-4B 成功率提高到 91.0%。

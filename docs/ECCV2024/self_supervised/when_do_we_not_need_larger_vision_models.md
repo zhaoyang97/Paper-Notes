@@ -13,17 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Do We Not Need Larger Vision Models?
 
-**网页版**: [https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.13043](https://arxiv.org/abs/2403.13043)  
 **代码**: [https://github.com/bfshi/scaling_on_scales](https://github.com/bfshi/scaling_on_scales)  
 **领域**: 自监督学习  
-**关键词**: 多尺度特征, 视觉模型缩放, S2-Wrapper, ViT, 多模态大模型
+**关键词**: 多尺度特征, 视觉模型缩放, S2-Wrapper, ViT, 多模态大模型  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)  
 
 ## 一句话总结
 提出 Scaling on Scales (S2) 策略：冻结小模型（如 ViT-B）在多个图像尺度上运行并拼接特征，无需增加参数即可在分类、分割、深度估计、MLLM 等任务上匹敌甚至超越大模型（ViT-H/G），并从理论和实验上论证了大模型学到的表征大部分可由多尺度小模型线性近似。

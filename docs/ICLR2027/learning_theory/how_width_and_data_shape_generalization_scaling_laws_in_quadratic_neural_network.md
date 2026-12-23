@@ -13,18 +13,18 @@ tags:
   - "近似消息传递"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.28242](https://arxiv.org/abs/2606.28242)  
 **OpenReview**: [https://openreview.net/forum?id=BspLB4V0W5](https://openreview.net/forum?id=BspLB4V0W5)  
 **代码**: [https://github.com/SPOC-group/WidthQuadraticNetworks](https://github.com/SPOC-group/WidthQuadraticNetworks)  
 **领域**: 学习理论  
-**关键词**: 缩放律, 二次神经网络, 特征学习, 隐式正则化, 近似消息传递
+**关键词**: 缩放律, 二次神经网络, 特征学习, 隐式正则化, 近似消息传递  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/)  
 
 ## 一句话总结
 本文通过将带 $\ell_2$ 正则化的有限宽两层二次神经网络 ERM 映射为带秩约束的半正定矩阵感知问题，并借助非渐近近似消息传递（AMP）状态演化方程，刻画了特征学习机制下超额测试误差随宽度、样本数、正则化强度与目标谱结构联合变化的完整相图，证明有限宽度不仅决定容量，还作为隐式正则化器在最优宽度处达到与最优权重衰减及训练后剪枝等价的贝叶斯最优缩放率。

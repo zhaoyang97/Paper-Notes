@@ -13,17 +13,17 @@ tags:
   - "实时定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Monocular SLAM with Spatio-Temporal Scene Modeling
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Piedade_Revisiting_Monocular_SLAM_with_Spatio-Temporal_Scene_Modeling_CVPR_2026_paper.html)  
 **代码**: 将开源（项目页 merl.com/research/highlights/slam-mer）  
 **领域**: 几何匹配与定位  
-**关键词**: 单目 SLAM, 时空建模, 免标定, 前馈几何先验, 实时定位
+**关键词**: 单目 SLAM, 时空建模, 免标定, 前馈几何先验, 实时定位  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/)  
 
 ## 一句话总结
 针对免标定单目 SLAM"要么慢、要么不模块化"的痛点，提出从零用 C++ 实现的 **SLAM-MER** 管线，用"时间缓冲（最近关键帧）+ 空间 3D 网格（早期重建区域）"双路查询 3D 点做定位，只在关键帧上调用前馈深度模型（MASt3R），把稀疏关键点定位和半稠密锚点表示融合，实现 **80+ FPS** 实时（远超 MASt3R-SLAM ~13 FPS、VGGT-SLAM <5 FPS）且定位精度持平或更优。

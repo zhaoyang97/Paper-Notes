@@ -13,17 +13,17 @@ tags:
   - "LLM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mitigating Negative Interference in Multilingual Sequential Knowledge Editing through Null-Space Constraints
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10800](https://arxiv.org/abs/2506.10800)  
 **代码**: [有 (GitHub)](https://github.com/VRCMF/LangEdit.git)  
 **领域**: LLM 其他  
-**关键词**: 多语言知识编辑, 零空间投影, 负干扰, 序列编辑, LLM
+**关键词**: 多语言知识编辑, 零空间投影, 负干扰, 序列编辑, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/)  
 
 ## 一句话总结
 

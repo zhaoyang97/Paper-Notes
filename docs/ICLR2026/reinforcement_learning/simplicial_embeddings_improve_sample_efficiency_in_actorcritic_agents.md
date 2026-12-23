@@ -13,17 +13,17 @@ tags:
   - "FastTD3"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents
 
-**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mCpq1GCKxA](https://openreview.net/forum?id=mCpq1GCKxA)  
 **代码**: 待确认  
 **领域**: 强化学习 / actor-critic / 样本效率  
-**关键词**: 单纯形嵌入, actor-critic, 样本效率, 表征坍塌, FastTD3
+**关键词**: 单纯形嵌入, actor-critic, 样本效率, 表征坍塌, FastTD3  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
 
 ## 一句话总结
 这篇论文把 Simplicial Embeddings (SEM) 作为一个轻量的表征几何约束插入 actor-critic 网络，让 actor 和 critic 的隐藏特征落在多个 simplex 的乘积空间中，从而缓解非平稳 bootstrapping 带来的表征坍塌，并在 FastTD3、FastSAC、PPO 以及多类机器人和 Atari 环境上提升样本效率。

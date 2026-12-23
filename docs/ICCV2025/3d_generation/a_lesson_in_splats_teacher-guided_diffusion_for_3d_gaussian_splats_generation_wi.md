@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Lesson in Splats: Teacher-Guided Diffusion for 3D Gaussian Splats Generation with 2D Supervision
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.00623](https://arxiv.org/abs/2412.00623)  
 **代码**: [https://lesson-in-splats.github.io/](https://lesson-in-splats.github.io/)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D高斯喷溅, 扩散模型, 2D监督, 教师引导, 新视角合成
+**关键词**: 3D高斯喷溅, 扩散模型, 2D监督, 教师引导, 新视角合成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/)  
 
 ## 一句话总结
 本文提出了一种仅使用2D图像监督来训练3D扩散模型的新框架——通过将确定性3D重建模型作为"噪声教师"生成3D噪声样本，并结合多步去噪策略和循环一致性正则化，实现了超越教师模型的3D高斯喷溅生成质量（PSNR提升0.5-0.85）。

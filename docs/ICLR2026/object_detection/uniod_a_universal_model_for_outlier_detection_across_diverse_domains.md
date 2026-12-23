@@ -13,17 +13,17 @@ tags:
   - "泛化界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniOD: A Universal Model for Outlier Detection across Diverse Domains
 
-**网页版**: [https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Eu25AOvORb](https://openreview.net/forum?id=Eu25AOvORb)  
 **代码**: https://github.com/fudazhiaka/UniOD  
 **领域**: 目标检测  
-**关键词**: 通用离群检测, 相似度图, SVD 特征统一, 节点分类, 泛化界
+**关键词**: 通用离群检测, 相似度图, SVD 特征统一, 节点分类, 泛化界  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/)  
 
 ## 一句话总结
 UniOD 用一批历史带标签数据集训练**一个**通用离群检测模型：先把任意维度/语义的表格数据集统一成"多尺度相似度图 + SVD 特征"，再用 GIN+GT 双路图网络把离群检测转成节点二分类，训练完成后对**任何未见过的新数据集免训练、免调参**直接打异常分数，在 30 个基准上平均 AUROC/AUPRC 超过 17 个基线且耗时更低。

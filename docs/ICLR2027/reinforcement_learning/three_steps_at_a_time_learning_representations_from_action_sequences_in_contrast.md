@@ -13,18 +13,18 @@ tags:
   - "自监督强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Three Steps at a Time: Learning Representations from Action Sequences in Contrastive RL
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.30640](https://arxiv.org/abs/2608.30640)  
 **OpenReview**: [https://openreview.net/forum?id=hR6UurFESW](https://openreview.net/forum?id=hR6UurFESW)  
 **代码**: [https://github.com/M-Korniak/action-chunked-contrastive-rl](https://github.com/M-Korniak/action-chunked-contrastive-rl)  
 **领域**: 强化学习  
-**关键词**: 对比强化学习, 动作分块, 表示学习, 目标条件强化学习, 自监督强化学习
+**关键词**: 对比强化学习, 动作分块, 表示学习, 目标条件强化学习, 自监督强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/)  
 
 ## 一句话总结
 本文将对比强化学习（CRL）的 Critic 输入与 Actor 输出从单步原子动作扩展为长度为 $H$ 的动作块（默认 $H=3$），在不改变轨迹采样和损失结构的前提下，在离线 OGBench 操作任务与在线 JaxGCRL 基准上分别取得 +31.7% 和 +93.1% 的平均成功率提升，并揭示动作块通过提供更多未来目标互信息直接改善了 Critic 表示质量。

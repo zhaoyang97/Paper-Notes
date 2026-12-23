@@ -13,16 +13,16 @@ tags:
   - "双路探索与恢复"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BEAR: Budgeted Evidence Allocation for Multi-Document Reasoning
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1348/)  
 **领域**: LLM推理  
-**关键词**: 证据分配, 分层语义索引, 预算感知推理, 多文档推理, 双路探索与恢复
+**关键词**: 证据分配, 分层语义索引, 预算感知推理, 多文档推理, 双路探索与恢复  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/)  
 
 ## 一句话总结
 针对多文档推理中长上下文计算开销巨大与扁平检索断章取义的矛盾，本文提出 BEAR 框架，通过离线构建文档级分层语义森林，在在线推理阶段以固定证据上下文预算为约束，交替执行「大模型引导摘要探索」与「结构化树扩展恢复」双路互补路由，以约 4K token 的紧凑证据在 2Wiki、LoCoMo 等多个基准上取得最优检索推理性能。

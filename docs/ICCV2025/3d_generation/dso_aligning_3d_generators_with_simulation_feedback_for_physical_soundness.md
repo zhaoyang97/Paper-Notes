@@ -7,12 +7,10 @@ tags:
   - "3D生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DSO: Aligning 3D Generators with Simulation Feedback for Physical Soundness
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -21,6 +19,7 @@ tags:
 - **领域**: 3D Vision / 物理稳定性
 - **关键词**: 3D生成, 物理仿真反馈, DPO/DRO对齐, 扩散模型微调, 自支撑
 - **作者**: Ruining Li, Chuanxia Zheng, Christian Rupprecht, Andrea Vedaldi (Oxford VGG)
+- **网页版**: [https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/)
 
 ## 一句话总结
 

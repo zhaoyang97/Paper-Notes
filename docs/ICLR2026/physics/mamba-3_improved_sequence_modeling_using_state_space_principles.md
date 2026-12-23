@@ -13,17 +13,17 @@ tags:
   - "MIMO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mamba-3: Improved Sequence Modeling using State Space Principles
 
-**网页版**: [https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/](https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.15569](https://arxiv.org/abs/2603.15569)  
 **代码**: [有](https://github.com/state-spaces/mamba)  
 **领域**: 物理/科学计算  
-**关键词**: 状态空间模型, Mamba, 序列建模, 推理效率, MIMO
+**关键词**: 状态空间模型, Mamba, 序列建模, 推理效率, MIMO  
+**网页版**: [https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/](https://papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/)  
 
 ## 一句话总结
 

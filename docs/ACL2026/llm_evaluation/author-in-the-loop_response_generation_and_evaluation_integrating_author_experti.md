@@ -13,17 +13,17 @@ tags:
   - "评估框架"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Author-in-the-Loop Response Generation and Evaluation: Integrating Author Expertise and Intent in Responses to Peer Review
 
-**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/](https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.11173](https://arxiv.org/abs/2602.11173)  
 **代码**: [https://github.com/UKPLab/acl2026-respgen-respeval](https://github.com/UKPLab/acl2026-respgen-respeval)  
 **领域**: LLM评测  
-**关键词**: 作者回复生成, 同行评审, 人在回路, 可控文本生成, 评估框架
+**关键词**: 作者回复生成, 同行评审, 人在回路, 可控文本生成, 评估框架  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/](https://papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/)  
 
 ## 一句话总结
 

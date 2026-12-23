@@ -12,17 +12,17 @@ tags:
   - "相对差异"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs
 
-**网页版**: [https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.08801](https://arxiv.org/abs/2612.08801)  
 **代码**: [https://github.com/hedongxiao-tju/RAIL-GAD](https://github.com/hedongxiao-tju/RAIL-GAD)  
 **领域**: 图学习  
 **关键词**: 多关系图、节点异常检测、零样本迁移、相对差异  
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/)  
 
 ## 一句话总结
 

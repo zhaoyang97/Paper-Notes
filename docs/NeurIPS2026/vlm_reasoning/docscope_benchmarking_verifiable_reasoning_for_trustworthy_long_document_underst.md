@@ -13,17 +13,17 @@ tags:
   - "细粒度审计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08888](https://arxiv.org/abs/2605.08888)  
 **代码**: [https://github.com/MiliLab/DocScope](https://github.com/MiliLab/DocScope)  
 **领域**: VLM Reasoning  
-**关键词**: 多模态大模型, 长文档问答, 可验证推理, 证据链定位, 细粒度审计
+**关键词**: 多模态大模型, 长文档问答, 可验证推理, 证据链定位, 细粒度审计  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/)  
 
 ## 一句话总结
 提出了首个将长文档问答形式化为包含证据页、证据边界框、事实陈述与最终答案的四阶结构化推理轨迹基准 DocScope，揭示出即使在答案正确的样本中完整证据链比例最高也仅有 29%，证实端到端答案准确率无法替代细粒度证据链评测。

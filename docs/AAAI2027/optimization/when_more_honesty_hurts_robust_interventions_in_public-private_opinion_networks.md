@@ -13,17 +13,17 @@ tags:
   - "树上动态规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks
 
-**网页版**: [https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.10514](https://arxiv.org/abs/2612.10514)  
 **代码**: [https://doi.org/10.5281/zenodo.24867469](https://doi.org/10.5281/zenodo.24867469)  
 **领域**: 优化/理论  
 **关键词**: 图博弈、纯纳什均衡、阈值级联、鲁棒优化、树上动态规划  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/)  
 
 ## 一句话总结
 

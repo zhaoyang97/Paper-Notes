@@ -13,17 +13,17 @@ tags:
   - "非IID数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Client2Vec: Improving Federated Learning by Distribution Shifts Aware Client Indexing
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.16233](https://arxiv.org/abs/2405.16233)  
 **代码**: [https://github.com/LINs-lab/client2vec](https://github.com/LINs-lab/client2vec)  
 **领域**: 安全  
-**关键词**: 联邦学习, 分布偏移, 客户端索引, CLIP, 非IID数据
+**关键词**: 联邦学习, 分布偏移, 客户端索引, CLIP, 非IID数据  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/)  
 
 ## 一句话总结
 

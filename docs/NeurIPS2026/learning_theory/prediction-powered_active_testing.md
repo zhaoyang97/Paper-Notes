@@ -12,17 +12,17 @@ tags:
   - "置信区间"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Prediction-Powered Active Testing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.08347](https://arxiv.org/abs/2607.08347)  
 **OpenReview**: [https://openreview.net/forum?id=7YBe8ZysCG](https://openreview.net/forum?id=7YBe8ZysCG)  
 **领域**: 学习理论  
-**关键词**: 主动测试, 预测增强推断, 控制变量, 风险估计, 置信区间
+**关键词**: 主动测试, 预测增强推断, 控制变量, 风险估计, 置信区间  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/)  
 
 ## 一句话总结
 提出预测驱动的主动测试框架（PPAT），将 LURE 无偏主动估计器与廉价黑盒预测构建的零均值控制变量相结合，通过残差化损失与自适应采样提议大幅降低估计方差，并首次为主动测试建立了中心极限定理与渐近有效置信区间。

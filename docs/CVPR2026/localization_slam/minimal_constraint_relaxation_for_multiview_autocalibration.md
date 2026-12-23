@@ -13,17 +13,17 @@ tags:
   - "同伦延拓"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Minimal Constraint Relaxation for Multiview Autocalibration
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kosaka_Minimal_Constraint_Relaxation_for_Multiview_Autocalibration_CVPR_2026_paper.html)  
 **代码**: 有（论文称已在 GitHub 开源，未给出确切地址 ⚠️）  
 **领域**: 几何匹配与定位  
-**关键词**: 自标定, Kruppa 方程, 极小问题, 约束松弛, 同伦延拓
+**关键词**: 自标定, Kruppa 方程, 极小问题, 约束松弛, 同伦延拓  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/)  
 
 ## 一句话总结
 针对三视图 Kruppa 自标定方程"过约束（45 个方程、5 个未知量）导致无解或病态"的老问题，本文提出"极小松弛（minimal relaxation）"框架——系统性地只保留方程的某个子集，用符号计算 + 数值同伦延拓穷举所有能得到有限解的子集，发现唯一可行的 $(1,2,2)$ 选取模式，再用 Jacobian 条件数离线挑出一个"全局最优（Global-Best）"松弛，在合成与真实数据上都比经典 Kruppa 公式和近期分支定界方法更稳更准。

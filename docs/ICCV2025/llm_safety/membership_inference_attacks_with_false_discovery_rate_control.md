@@ -13,17 +13,17 @@ tags:
   - "隐私安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Membership Inference Attacks with False Discovery Rate Control
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07066](https://arxiv.org/abs/2508.07066)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 成员推理攻击, 错误发现率控制, 保形推断, 多假设检验, 隐私安全  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/)  
 
 ## 一句话总结
 提出MIAFdR，首个能提供错误发现率（FDR）理论保证的成员推理攻击方法，通过设计新颖的非成员一致性分数函数和基于调整的成员判定策略来控制FDR，可作为即插即用的wrapper无缝集成到现有MIA方法中，在保持攻击性能的同时提供FDR控制。

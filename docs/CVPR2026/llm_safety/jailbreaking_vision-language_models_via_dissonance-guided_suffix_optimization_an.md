@@ -13,17 +13,17 @@ tags:
   - "跨模型迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Jailbreaking Vision-Language Models via Dissonance-Guided Suffix Optimization and Image-Phrase Injection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pi_Jailbreaking_Vision-Language_Models_via_Dissonance-Guided_Suffix_Optimization_and_Image-Phrase_Injection_CVPR_2026_paper.html)  
 **代码**: https://github.com/TrustedLLM/DGSIP  
 **领域**: 安全  
-**关键词**: VLM 越狱、对抗后缀、预测失谐、图像短语注入、跨模型迁移
+**关键词**: VLM 越狱、对抗后缀、预测失谐、图像短语注入、跨模型迁移  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/)  
 
 ## 一句话总结
 DGSIP 用一个"未对齐向导模型"和目标 VLM 在每个 token 位置上的**预测分布差异（失谐）**来无梯度地搜索对抗后缀，并在后缀优化卡住时切换到"把诱导短语渲染进图像"的视觉注入，两者交替进行，在 AdvBench 上对 MiniGPT-4/InstructBLIP 打到 100% 攻击成功率，且对 GPT-4o-Mini、Gemini、Qwen2.5-VL 等黑盒商用模型也有明显迁移效果。

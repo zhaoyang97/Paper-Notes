@@ -12,17 +12,17 @@ tags:
   - "符号子空间"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking State Tracking in Recurrent Models Through Error Control Dynamics
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07755](https://arxiv.org/abs/2605.07755)  
 **OpenReview**: [https://openreview.net/forum?id=WUTtJ13Ih0](https://openreview.net/forum?id=WUTtJ13Ih0)  
 **领域**: 学习理论  
-**关键词**: 循环神经网络, 状态空间模型, 状态追踪, 误差控制动力学, 符号子空间
+**关键词**: 循环神经网络, 状态空间模型, 状态追踪, 误差控制动力学, 符号子空间  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/)  
 
 ## 一句话总结
 本文从误差控制动力学视角重新审视循环模型的状态追踪问题，证明了仿射循环模型（含 SSM 与线性注意力）在保持状态表示时对符号区分子空间具有严格的中性性而无法纠偏，进而建立了可辨识度比率与有限泛化视界的定量预测理论。

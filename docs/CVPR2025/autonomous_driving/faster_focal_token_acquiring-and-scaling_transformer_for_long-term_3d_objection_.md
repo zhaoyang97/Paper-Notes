@@ -14,17 +14,17 @@ tags:
   - "点云序列"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FASTer: Focal Token Acquiring-and-Scaling Transformer for Long-term 3D Object Detection
 
-**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01899](https://arxiv.org/abs/2503.01899)  
 **代码**: [MSunDYY/FASTer](https://github.com/MSunDYY/FASTer)  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, 时序融合, 焦点token, 自适应缩放, 分组层次融合, 点云序列
+**关键词**: 3D目标检测, 时序融合, 焦点token, 自适应缩放, 分组层次融合, 点云序列  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/)  
 
 ## 一句话总结
 

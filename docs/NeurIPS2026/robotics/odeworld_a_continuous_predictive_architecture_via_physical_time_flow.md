@@ -13,17 +13,17 @@ tags:
   - "机器人策略学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ODEWorld: A Continuous Predictive Architecture via Physical-Time Flow
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/](https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.27924](https://arxiv.org/abs/2607.27924)  
 **代码**: [https://github.com/AIR-Zhan/ODEWorld](https://github.com/AIR-Zhan/ODEWorld)  
 **领域**: 机器人  
-**关键词**: 连续时间世界模型, 物理时间流, 常微分方程, 潜在动力学解耦, 机器人策略学习
+**关键词**: 连续时间世界模型, 物理时间流, 常微分方程, 潜在动力学解耦, 机器人策略学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/](https://papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/)  
 
 ## 一句话总结
 提出基于物理时间流（PT-Flow）的连续时间潜在世界模型 ODEWorld，通过显式解耦静态上下文与一阶直接速度监督，将未来状态预测重构为紧凑潜空间中的常微分方程（ODE）数值积分，实现了任意时间分辨率预测、反向生成并有效杜绝了表征崩溃。

@@ -12,18 +12,18 @@ tags:
 date: 2026-10-31
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection
 
-**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.05552](https://arxiv.org/abs/2601.05552)  
 **OpenReview**: [https://openreview.net/forum?id=tLTO6bWhaB](https://openreview.net/forum?id=tLTO6bWhaB)  
 **代码**: [https://github.com/gaobb/UniADet](https://github.com/gaobb/UniADet)  
 **领域**: 目标检测  
-**关键词**: 异常检测、无语言基础模型、解耦分类与分割、零样本与少样本泛化、特征流形解耦
+**关键词**: 异常检测、无语言基础模型、解耦分类与分割、零样本与少样本泛化、特征流形解耦  
+**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/)  
 
 ## 一句话总结
 发现通用视觉异常检测中文本编码器的实质仅为推导分类与分割的决策超平面权重，进而提出极简的无语言通用异常检测框架 UniADet，通过对全局分类与局部分割以及跨层多尺度特征权重进行完全解耦，仅需约 0.002M 学习参数便在工业与医学 14 个基准上大幅刷新零样本和少样本 SOTA，并首次在少样本下击败全监督 SOTA。

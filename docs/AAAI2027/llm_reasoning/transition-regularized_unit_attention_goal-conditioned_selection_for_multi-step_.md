@@ -13,17 +13,17 @@ tags:
   - "前提覆盖"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.07618](https://arxiv.org/abs/2612.07618)  
 **代码**: [https://github.com/JavisOS/TRUA-AAAI27](https://github.com/JavisOS/TRUA-AAAI27)  
 **领域**: Reasoning  
 **关键词**: 多步文本推理、单元注意力、目标条件化、转移正则化、前提覆盖  
+**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/)  
 
 ## 一句话总结
 

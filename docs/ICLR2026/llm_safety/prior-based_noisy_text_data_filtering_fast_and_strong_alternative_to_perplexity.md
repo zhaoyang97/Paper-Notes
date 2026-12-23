@@ -13,17 +13,17 @@ tags:
   - "数据质量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Prior-based Noisy Text Data Filtering: Fast and Strong Alternative for Perplexity
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.18577](https://arxiv.org/abs/2509.18577)  
 **代码**: [GitHub](https://github.com/ybseo-ac/prior_filter)  
 **领域**: 安全  
-**关键词**: 数据过滤, 预训练, 困惑度, 词频先验, 数据质量
+**关键词**: 数据过滤, 预训练, 困惑度, 词频先验, 数据质量  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/)  
 
 ## 一句话总结
 

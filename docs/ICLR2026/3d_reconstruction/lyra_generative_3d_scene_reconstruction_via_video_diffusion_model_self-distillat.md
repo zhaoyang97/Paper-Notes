@@ -13,18 +13,18 @@ tags:
   - "4D 场景生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tIVCfVnIHo](https://openreview.net/forum?id=tIVCfVnIHo)  
 **项目主页**: [https://research.nvidia.com/labs/toronto-ai/lyra](https://research.nvidia.com/labs/toronto-ai/lyra)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 视频扩散模型, 自蒸馏, 前馈三维重建, 4D 场景生成  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/)  
 
 ## 一句话总结
 Lyra 用一个相机可控的视频扩散模型当"老师"、用 RGB 解码分支去监督一个新加的 3DGS 解码分支当"学生"，实现完全不用真实多视角数据、仅靠合成视频自蒸馏就能从单图/单视频前馈生成显式 3D（乃至 4D）高斯场景。

@@ -14,16 +14,16 @@ tags:
   - "思维链丢弃"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.03784](https://arxiv.org/abs/2606.03784)  
 **领域**: 机器人/具身智能  
-**关键词**: 具身思维链、视觉语言动作模型、通用机器人操作、流匹配扩散策略、思维链丢弃
+**关键词**: 具身思维链、视觉语言动作模型、通用机器人操作、流匹配扩散策略、思维链丢弃  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/)  
 
 ## 一句话总结
 论文系统探究了具身思维链在机器人控制中的表征机制与缩放瓶颈，提出结合辅助 Choice Policy、知识截断 KV 缓存与思维链丢弃的 ERVLA 模型，实现了高维连续动作与结构化推理的端到端表征协同。

@@ -13,16 +13,16 @@ tags:
   - "开放集检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Interactive 3D Object Detection with Prompts
 
-**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, 交互式标注, 2D提示, 多模态融合, 开放集检测
+**关键词**: 3D目标检测, 交互式标注, 2D提示, 多模态融合, 开放集检测  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)  
 
 ## 一句话总结
 

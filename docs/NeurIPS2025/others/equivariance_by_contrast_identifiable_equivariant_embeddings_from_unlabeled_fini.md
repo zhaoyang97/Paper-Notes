@@ -12,17 +12,17 @@ tags:
   - "可辨识性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Equivariance by Contrast: Identifiable Equivariant Embeddings from Unlabeled Finite Group Actions
 
-**网页版**: [https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21706](https://arxiv.org/abs/2510.21706)  
 **代码**: 未提供  
 **领域**: 表示学习 / 群论  
 **关键词**: 等变表示, 对比学习, 非线性ICA, 群表示, 可辨识性  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/)  
 
 ## 一句话总结
 

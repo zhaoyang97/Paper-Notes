@@ -13,17 +13,17 @@ tags:
   - "多视图一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
 
-**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.01222](https://arxiv.org/abs/2607.01222)  
 **代码**: [https://github.com/YueHan99/Ink3D.TextureGen](https://github.com/YueHan99/Ink3D.TextureGen)  
 **领域**: 重建与渲染  
-**关键词**: 3D纹理生成, 视频生成模型, 几何感知注意力, 神经纹理烘焙, 多视图一致性
+**关键词**: 3D纹理生成, 视频生成模型, 几何感知注意力, 神经纹理烘焙, 多视图一致性  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 Ink3D将3D纹理生成解耦为"几何优先、纹理其次"的两阶段管线：先用现成3D模型生成白模几何，再通过条件视频生成模型OrbitPainter合成密集轨道扫描视频，最后用TextureOptimizer神经烘焙模块将多视图纹理融合到几何体上，从而借助大规模预训练视频先验实现现有3D生成方法难以企及的极复杂纹理合成。

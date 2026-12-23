@@ -13,17 +13,17 @@ tags:
   - "多智能体数据构建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VMD-FACT: A New Video Dataset and MLLM-based method for Detecting Realistic AI-Generated Video Misinformation
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/](https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.html)  
 **代码**: https://gitee.com/VR_NAVE/ravm （有）  
 **领域**: 安全  
-**关键词**: 视频虚假信息检测, AI生成内容, 多模态大模型, 证据图, 多智能体数据构建
+**关键词**: 视频虚假信息检测, AI生成内容, 多模态大模型, 证据图, 多智能体数据构建  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/](https://papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/)  
 
 ## 一句话总结
 针对"AI生成视频虚假信息高度真实、跨模态一致、现有数据集编辑痕迹明显"的检测盲区，本文用多智能体框架迭代生成 9049 对真实感极强的 claim–video 伪造样本构成 RAVM 数据集，并提出把"多模态证据 + 事实核查结果 + 它们的依赖"建成有向无环证据图的 IEEG 模型，在 RAVM 上以 7B 参数（75.99% Accuracy）超过 25 个开源/闭源 MLLM（含 Gemini 2.5 的 68.89%）。

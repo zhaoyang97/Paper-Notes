@@ -13,17 +13,17 @@ tags:
   - "视频生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exploring MLLM-Diffusion Information Transfer with MetaCanvas
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/](https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.11464](https://arxiv.org/abs/2512.11464)  
 **代码**: [https://metacanvas.github.io](https://metacanvas.github.io)  
 **领域**: 多模态 VLM  
 **关键词**: 多模态大模型与扩散模型桥接, 空间与时空潜空间规划, 隐式视觉草图, 可学习画布标记, 视频生成与编辑  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/](https://papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/)  
 
 ## 一句话总结
 MetaCanvas 提出在 MLLM 输入端引入可学习多维画布标记（Canvas Tokens），使多模态大模型能够在空间与时空潜空间中直接进行结构化规划，并通过轻量级双模块连接器无损注入扩散生成器加噪潜变量中，在极低训练开销下大幅提升图像与视频编辑及生成的位置精度与跨模态对齐。

@@ -13,17 +13,17 @@ tags:
   - "任务注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets
 
-**网页版**: [https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.08013](https://arxiv.org/abs/2506.08013)  
 **代码**: https://github.com/astra-vision/StableMTL （有）  
 **领域**: 自监督学习  
-**关键词**: 多任务学习, 潜空间回归, 部分标注, 域泛化, 任务注意力
+**关键词**: 多任务学习, 潜空间回归, 部分标注, 域泛化, 任务注意力  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/)  
 
 ## 一句话总结
 StableMTL 把预训练潜扩散模型（Stable Diffusion）改造成"单步潜空间回归器"，在三个各自只标注了部分任务的合成数据集上联合训练 7 个密集预测任务（语义/法向/深度/光流/场景流/着色/反照率），用统一的潜空间 MSE 损失替代逐任务损失、用"主流-辅助流"的 N-to-one 任务注意力促进任务间知识共享，在 8 个真实 benchmark 上以 +4.78 的 Δm 超过部分标注 MTL 基线并强泛化到分布外域。

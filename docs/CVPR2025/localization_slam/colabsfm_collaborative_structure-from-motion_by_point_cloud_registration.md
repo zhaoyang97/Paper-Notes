@@ -13,17 +13,17 @@ tags:
   - "三维重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ColabSfM: Collaborative Structure-from-Motion by Point Cloud Registration
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17093](https://arxiv.org/abs/2503.17093)  
 **代码**: [https://github.com/EricssonResearch/ColabSfM](https://github.com/EricssonResearch/ColabSfM)  
 **领域**: 几何匹配与定位  
-**关键词**: 协同SfM, 点云配准, 地图融合, 隐私保护, 三维重建
+**关键词**: 协同SfM, 点云配准, 地图融合, 隐私保护, 三维重建  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/)  
 
 ## 一句话总结
 

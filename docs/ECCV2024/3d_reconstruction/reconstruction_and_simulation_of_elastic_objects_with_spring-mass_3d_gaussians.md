@@ -13,17 +13,17 @@ tags:
   - "物理仿真"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spring-Gaus: Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09434](https://arxiv.org/abs/2403.09434)  
 **代码**: [https://zlicheng.com/spring_gaus](https://zlicheng.com/spring_gaus)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯, 弹性物体, 弹簧质点模型, 系统辨识, 物理仿真
+**关键词**: 3D高斯, 弹性物体, 弹簧质点模型, 系统辨识, 物理仿真  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)  
 
 ## 一句话总结
 提出 Spring-Gaus，将可学习的 3D 弹簧-质点模型集成到 3D Gaussian Splatting 中，从多视角视频重建弹性物体的外观、几何和物理动力学参数，支持未来预测和不同条件下的仿真。

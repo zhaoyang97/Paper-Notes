@@ -13,17 +13,17 @@ tags:
   - "单特征激活引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39625](https://arxiv.org/abs/2609.39625)  
 **OpenReview**: [https://openreview.net/forum?id=GXJlfZBXPl](https://openreview.net/forum?id=GXJlfZBXPl)  
 **领域**: 可解释性  
-**关键词**: 稀疏自编码器, 扩散 Transformer, 视觉证据索引, 对比检索, 单特征激活引导
+**关键词**: 稀疏自编码器, 扩散 Transformer, 视觉证据索引, 对比检索, 单特征激活引导  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/)  
 
 ## 一句话总结
 D-Scope 将扩散 Transformer（DiT）稀疏自编码器（SAE）特征的高激活图像块聚合为 SigLIP 2 视觉质心，使任意文本查询无需逐特征文本标注或目标图激活即可检索单个解码器方向并执行空间掩码引导，在 1,000 组细粒度编辑基准上仅凭单个特征即可恢复最高 86% 的 Oracle Dense 区域目标对齐增益。

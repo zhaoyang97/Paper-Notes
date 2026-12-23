@@ -13,17 +13,17 @@ tags:
   - "优化误差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2612.06845](https://arxiv.org/abs/2612.06845)  
 **OpenReview**: [https://openreview.net/forum?id=G7oo8Xl4y4](https://openreview.net/forum?id=G7oo8Xl4y4)  
 **领域**: 优化/理论  
-**关键词**: 随机舍入, 定点网格, 梯度下降, 到达时间, 优化误差
+**关键词**: 随机舍入, 定点网格, 梯度下降, 到达时间, 优化误差  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/)  
 
 ## 一句话总结
 本文在二次目标与定点网格设定下，将带随机舍入的梯度下降（SR-GD）建模为离散马尔可夫链，严格刻画了到达网格极小值的时间与优化误差，证明其收敛性不再仅由海森谱决定，而是会因特征基旋转或极小值相对网格的位置产生从 $O(\log d)$ 到 $e^{\Omega(d)}$ 的指数级分化。

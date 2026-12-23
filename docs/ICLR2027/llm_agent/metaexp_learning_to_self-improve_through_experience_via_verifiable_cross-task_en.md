@@ -13,17 +13,17 @@ tags:
   - "测试时适应"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.21492](https://arxiv.org/abs/2610.21492)  
 **OpenReview**: [https://openreview.net/forum?id=ZJIqqHVTnE](https://openreview.net/forum?id=ZJIqqHVTnE)  
 **领域**: LLM Agent  
-**关键词**: 经验学习, 智能体自我进化, 跨任务环境扩展, Agent Skills, 测试时适应
+**关键词**: 经验学习, 智能体自我进化, 跨任务环境扩展, Agent Skills, 测试时适应  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/)  
 
 ## 一句话总结
 MetaExp 通过构建「共享工具」与「共享工作流」两类可验证的跨任务家族并采集顺序交互与反思轨迹来微调模型，使冻结参数的 LLM Agent 在未见过的任务分布上仅靠从零积累外部技能即可持续自我提升（SpreadsheetBench +8.5、APEX-Agents 峰值 +2.3、AutomationBench +14.8）。

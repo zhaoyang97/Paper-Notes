@@ -14,17 +14,17 @@ tags:
   - "局部精细定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RepoNav: From Snippet Retrieval to File-Centered Repository Navigation for Code Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1474/)  
 **代码**: [https://github.com/CCChz233/reponav](https://github.com/CCChz233/reponav)  
 **领域**: LLM推理  
-**关键词**: 代码智能体, 仓库级代码导航, 代码检索, 结构化脚手架, 局部精细定位
+**关键词**: 代码智能体, 仓库级代码导航, 代码检索, 结构化脚手架, 局部精细定位  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/)  
 
 ## 一句话总结
 针对代码智能体在代码仓库级定位中普遍存在的「找对文件却找错函数」的文件-函数鸿沟，RepoNav 提出一种轻量级检索后导航接口，在不改动底层稠密检索器与不预建全局图的前提下，将扁平代码片段重组为以文件为中心的紧凑树状脚手架并辅以按需符号浏览工具，在 LocBench 和 SWE-QA-Bench 上显著提升函数级定位精度与跨文件证据综合能力。

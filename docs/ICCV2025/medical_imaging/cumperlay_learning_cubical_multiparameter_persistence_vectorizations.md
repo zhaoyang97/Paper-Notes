@@ -13,18 +13,18 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CuMPerLay: Learning Cubical Multiparameter Persistence Vectorizations
 
-**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/](https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.12795](https://arxiv.org/abs/2510.12795)  
 **代码**: [circle-group/cumperlay](https://github.com/circle-group/cumperlay)  
 **领域**: 医学图像 / 拓扑深度学习  
 **关键词**: 多参数持久同调, 立方复形, 可微向量化, 拓扑数据分析, Swin Transformer  
-**机构**: Imperial College London + UT Dallas
+**机构**: Imperial College London + UT Dallas  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/](https://papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/)  
 
 ## 一句话总结
 

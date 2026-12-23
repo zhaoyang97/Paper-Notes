@@ -13,17 +13,17 @@ tags:
   - "黑盒规约"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.20968](https://arxiv.org/abs/2609.20968)  
 **OpenReview**: [https://openreview.net/forum?id=WDdONsxZOk](https://openreview.net/forum?id=WDdONsxZOk)  
 **领域**: 优化/理论  
-**关键词**: 动态遗憾, 切换遗憾, 在线凸优化, 无偏随机序列, 黑盒规约
+**关键词**: 动态遗憾, 切换遗憾, 在线凸优化, 无偏随机序列, 黑盒规约  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/)  
 
 ## 一句话总结
 本文通过构造“逐轮无偏、方差受控且切换次数少”的辅助随机比较器序列，结合扩大可行域上的光滑代理损失，将非平稳在线凸优化中的动态遗憾最小化黑盒规约到切换遗憾最小化，以极简框架在一般凸、强凸和指数凹三类损失上均取得（对数因子意义下）极小极大最优的动态遗憾界，并将强凸与指数凹损失的维度依赖分别改进至与维度无关和 $d^{2/3}$。

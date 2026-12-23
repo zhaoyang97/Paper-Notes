@@ -13,17 +13,17 @@ tags:
   - "工业机器人抓取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-Object Perception Transformer (3PT)
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kalra_3D-Object_Perception_Transformer_3PT_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://www.intrinsic.ai/publications/3pt-cvpr2026）  
 **领域**: 几何匹配与定位  
 **关键词**: 零样本6DoF位姿估计, 3D物体检测, 多视角RGB, 早融合检测, 工业机器人抓取  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/)  
 
 ## 一句话总结
 3PT 用一个端到端训练、直接以 CAD 模型为条件的统一 Transformer 框架（检测 + 物体分组 + 迭代精化）替代了现有"冻结基础模型拼装 + 依赖深度"的零样本 3D 物体感知流水线，仅靠多视角 RGB 就在 BOP 系列基准的检测和 6DoF 位姿上大幅超过 SOTA（工业数据集位姿 AP-mm 相对提升 56.5%），并在 BOP Challenge 2025 的 11 个赛道中拿下 7 个第一。

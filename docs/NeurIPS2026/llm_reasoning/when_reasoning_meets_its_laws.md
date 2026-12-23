@@ -13,17 +13,17 @@ tags:
   - "监督微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Reasoning Meets Its Laws
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.17901](https://arxiv.org/abs/2512.17901)  
 **代码**: [https://github.com/ASTRAL-Group/LoRe](https://github.com/ASTRAL-Group/LoRe)  
 **领域**: 大模型推理  
-**关键词**: 大语言模型推理, 推理定律, 计算量单调性, 可组合性, 监督微调
+**关键词**: 大语言模型推理, 推理定律, 计算量单调性, 可组合性, 监督微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/)  
 
 ## 一句话总结
 提出了大模型推理定律（LoRe）理论框架，形式化了推理计算量随问题复杂度线性增长与准确率指数衰减的核心规律，并通过单调性与可组合性双重性质构建了评测基准 LoRe-Bench，提出基于组合计算量约束的 SFT-Compo 微调方法显著提升了大模型的通用推理能力。

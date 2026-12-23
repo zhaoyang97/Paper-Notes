@@ -13,17 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17041](https://arxiv.org/abs/2604.17041)  
 **代码**: https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint (有)  
 **领域**: 安全  
-**关键词**: 模型指纹, 版权验证, 视觉-语言模型, 文本水印蒸馏, 对抗鲁棒性
+**关键词**: 模型指纹, 版权验证, 视觉-语言模型, 文本水印蒸馏, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/)  
 
 ## 一句话总结
 针对开源大视觉-语言模型（LVLM）被盗用的版权追踪问题，SIF 先用语义散度攻击（SDA）揭示已有指纹"语义反常、易被检测删除"的致命缺陷，再提出把文本解码水印蒸馏进触发图像、并对最坏情况表征扰动做鲁棒优化的非侵入式指纹方案，使被盗模型在标准解码下仍生成"语义自然却带可验证水印"的回答，在量化/微调/输入扰动/SDA 防御下都比 PLA 等基线高出数倍 FMR。

@@ -13,17 +13,17 @@ tags:
   - "3D渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlareX: A Physics-Informed Dataset for Lens Flare Removal via 2D Synthesis and 3D Rendering
 
-**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09995](https://arxiv.org/abs/2510.09995)  
 **代码**: [https://github.com/qulishen/FlareX](https://github.com/qulishen/FlareX)  
 **领域**: 图像恢复  
-**关键词**: 镜头光晕去除, 数据集, 物理仿真, 2D合成, 3D渲染
+**关键词**: 镜头光晕去除, 数据集, 物理仿真, 2D合成, 3D渲染  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/)  
 
 ## 一句话总结
 提出 FlareX 数据集，通过参数化模板创建、基于光照定律的 2D 合成和基于物理引擎的 3D 渲染三个阶段生成物理真实的镜头光晕数据，训练的模型在真实世界测试集上显著超越此前所有数据集。

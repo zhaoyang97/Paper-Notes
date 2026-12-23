@@ -12,18 +12,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22535](https://arxiv.org/abs/2605.22535)  
 **OpenReview**: [https://openreview.net/forum?id=dtdZBik7WV](https://openreview.net/forum?id=dtdZBik7WV)  
 **代码**: [https://github.com/EuniAI/TerminalWorld](https://github.com/EuniAI/TerminalWorld)  
 **领域**: 其他  
-**关键词**: 终端智能体评测、逆向工程、Docker环境复现、执行反馈校准、效率悖论
+**关键词**: 终端智能体评测、逆向工程、Docker环境复现、执行反馈校准、效率悖论  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/)  
 
 ## 一句话总结
 TerminalWorld 通过从 80,870 个 asciinema 真实终端会话中逆向工程意图、自动化构建 Docker 容器并引入三方试错闭环校准测试集，构建了包含 1,530 个任务（及 200 个高质量人审 Verified 核心子集）的真实终端评测基准，实验证明前沿模型在真实环境下面临 62.5% 的性能天花板和失败开销倍增的效率悖论。

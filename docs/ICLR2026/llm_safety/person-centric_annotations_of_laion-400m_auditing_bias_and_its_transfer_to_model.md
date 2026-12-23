@@ -13,17 +13,17 @@ tags:
   - "稀疏自编码器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Person-Centric Annotations of LAION-400M: Auditing Bias and Its Transfer to Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t3ZMiHhqXm](https://openreview.net/forum?id=t3ZMiHhqXm)  
 **代码**: 有（论文 Code is available here，需申请获取带人口属性标签的数据）  
 **领域**: 安全  
-**关键词**: 数据集偏见, LAION-400M, 人口属性标注, 偏见迁移, 稀疏自编码器
+**关键词**: 数据集偏见, LAION-400M, 人口属性标注, 偏见迁移, 稀疏自编码器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/)  
 
 ## 一句话总结
 作者为整个 LAION-400M 数据集生成了 2.76 亿个人物边界框 + 感知性别/种族标签 + 人物级 caption，用这套首次覆盖全量 web 数据的标注审计出"男性、黑人、中东裔被过度关联到犯罪和负面内容"等系统性偏见，并证明 CLIP 与 Stable Diffusion 中 60–70% 的性别偏见可以用数据里"性别-概念共现频率"的一条线性拟合直接预测出来。

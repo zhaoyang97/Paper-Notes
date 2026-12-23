@@ -13,18 +13,18 @@ tags:
   - "LLM safety"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Defense Against Prompt Injection Attack by Leveraging Attack Techniques
 
-**网页版**: [https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.00459](https://arxiv.org/abs/2411.00459)  
 **代码**: [GitHub](https://github.com/LukeChen-go/pia-defense-by-attack)  
 **机构**: NUS & HKUST & HIT-Shenzhen
 **领域**: LLM安全  
-**关键词**: prompt injection, defense, attack techniques, shield prompt, fake completion, LLM safety
+**关键词**: prompt injection, defense, attack techniques, shield prompt, fake completion, LLM safety  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/)  
 
 ## 一句话总结
 

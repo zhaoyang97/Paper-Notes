@@ -13,17 +13,17 @@ tags:
   - "实时推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TokenHand: Discrete Token Representation for Efficient Hand Mesh Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 手部网格重建, 离散 token, 向量量化, 分类式重建, 实时推理
+**关键词**: 手部网格重建, 离散 token, 向量量化, 分类式重建, 实时推理  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/)  
 
 ## 一句话总结
 TokenHand 把一只 3D 手编码成 $M$ 个共享码本里的离散 token，再把"从单张图重建手网格"这件事从回归问题改写成 token 分类问题——分类器只需预测每个 token 的类别，一个预训练好的轻量解码器就能无后处理地还原 778 顶点网格，在 FreiHAND 上做到 PA-MPJPE 5.7mm、65 FPS、参数量仅 3.0M。

@@ -13,17 +13,17 @@ tags:
   - "白化加权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05125](https://arxiv.org/abs/2602.05125)  
 **OpenReview**: [https://openreview.net/forum?id=HY04Lr2rBq](https://openreview.net/forum?id=HY04Lr2rBq)  
 **领域**: 对齐/RLHF  
-**关键词**: 评分细则生成、大语言模型裁判、奖励建模、强化微调、白化加权
+**关键词**: 评分细则生成、大语言模型裁判、奖励建模、强化微调、白化加权  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/)  
 
 ## 一句话总结
 提出了递归评分细则分解（RRD）框架，通过递归分解粗粒度准则、过滤方向偏差与冗余项并采用白化空间均匀加权，构建出高信息量、高覆盖度且无冗余的评分细则集合，显著提升了大模型裁判的偏好判决准确率，并为开放式生成任务的强化微调（RFT）提供了强效稳定的奖励信号。

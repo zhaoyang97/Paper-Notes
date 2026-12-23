@@ -13,17 +13,17 @@ tags:
   - "离群点度量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dehallu3D: Hallucination-Mitigated 3D Generation from a Single Image via Cyclic View Consistency Refinement
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Dehallu3D_Hallucination-Mitigated_3D_Generation_from_a_Single_Image_via_Cyclic_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 单图三维生成, 大重建模型幻觉, 网格优化, 深度一致性, 离群点度量
+**关键词**: 单图三维生成, 大重建模型幻觉, 网格优化, 深度一致性, 离群点度量  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/)  
 
 ## 一句话总结
 针对大重建模型把稀疏多视图"脑补"成离群结构（孔洞、突刺）这一幻觉问题，Dehallu3D 在单图到网格的重建流程后接一个即插即用的循环视图一致性精修模块（CVCR），用 360° 环绕的密集相邻视图深度一致性约束抹平离群点、同时用自适应平滑保留尖锐特征，并提出 ORM 指标专门量化离群程度，在 GSO 上几何与外观指标全面领先。

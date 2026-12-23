@@ -13,16 +13,16 @@ tags:
   - "多步工具编排"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MedInsightBench: Evaluating Medical Analytics Agents on Multi-Modal Clinical Records
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1272/)  
 **领域**: 医疗 LLM  
-**关键词**: 医疗智能体评测, 多模态病理分析, 临床洞见发现, 全切片病理图像, 多步工具编排
+**关键词**: 医疗智能体评测, 多模态病理分析, 临床洞见发现, 全切片病理图像, 多步工具编排  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/)  
 
 ## 一句话总结
 本文提出了首个面向多模态病理全切片与临床报告的多步目标驱动型医疗洞见发现基准 MedInsightBench（含 332 个 TCGA 严选病例与 3,933 条专家核验洞见），并设计了协同视觉线索锚定、专用病理工具深析与多轮追问推进的多智能体系统 MedInsightAgent，系统性攻克了大模型在复杂临床推理中易保守、易脱节与缺乏深层推断能力的缺陷。

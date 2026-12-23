@@ -13,17 +13,17 @@ tags:
   - "分类体系"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Responsible Evaluation of AI for Mental Health
 
-**网页版**: [https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.00065](https://arxiv.org/abs/2602.00065)  
 **代码**: [https://ukplab.github.io/nlp-mh-evals/](https://ukplab.github.io/nlp-mh-evals/)  
 **领域**: 医学图像  
-**关键词**: 心理健康AI, 评估框架, 临床效度, 负责任AI, 分类体系
+**关键词**: 心理健康AI, 评估框架, 临床效度, 负责任AI, 分类体系  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/)  
 
 ## 一句话总结
 本文通过系统分析 135 篇 ACL Anthology 论文，揭示 AI 心理健康工具评估中的五大缺陷（依赖通用指标、缺乏人类评估、忽视安全与公平等），并提出融合临床心理测量学与实施科学的跨学科评估分类体系（assessment/intervention/information synthesis × validity/reliability/implementation/maintenance）。

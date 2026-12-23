@@ -13,17 +13,17 @@ tags:
   - "冲激噪声"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Masked Symbol Modeling for Demodulation of Oversampled Baseband Communication Signals
 
-**网页版**: [https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01428](https://arxiv.org/abs/2512.01428)  
 **代码**: [https://github.com/OguzBedir/Masked_Symbol_Modeling](https://github.com/OguzBedir/Masked_Symbol_Modeling)  
 **领域**: 物理/科学计算  
-**关键词**: 掩码符号建模, 通信物理层, Transformer, 脉冲成形, 冲激噪声
+**关键词**: 掩码符号建模, 通信物理层, Transformer, 脉冲成形, 冲激噪声  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/)  
 
 ## 一句话总结
 

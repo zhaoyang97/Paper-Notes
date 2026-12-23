@@ -13,18 +13,18 @@ tags:
   - "动态基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28407](https://arxiv.org/abs/2603.28407)  
 **OpenReview**: [https://openreview.net/forum?id=iGWauw47NW](https://openreview.net/forum?id=iGWauw47NW)  
 **代码**: [https://github.com/MiroMindAI/MiroEval](https://github.com/MiroMindAI/MiroEval)  
 **领域**: 多模态VLM  
-**关键词**: 深度研究智能体, 多模态评测, 过程级评估, 事实性核查, 动态基准
+**关键词**: 深度研究智能体, 多模态评测, 过程级评估, 事实性核查, 动态基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/)  
 
 ## 一句话总结
 针对现有深度研究评测仅盯静态终稿且缺乏多模态支持的痛点，MiroEval 构建了包含 100 个真实需求任务（70 文本 + 30 多模态）的双路径可刷新基准，并提出结合自适应任务评语、动静态跨源事实性核查与过程级因果轨迹审计的三维评估体系，全面诊断 13 款前沿系统的研究全流程。

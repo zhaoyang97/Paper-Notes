@@ -14,17 +14,17 @@ tags:
   - "词汇语法特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Human-Like Are Large Language Models? A Register-Aware Linguistic Evaluation Framework
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.34/)  
 **代码**: [https://github.com/BjoernNieth/Register_Aware_LLMs](https://github.com/BjoernNieth/Register_Aware_LLMs)  
 **领域**: LLM评测  
-**关键词**: 语域感知, 语言学评测, 最大均值差异, Biber特征, 人类相似度
+**关键词**: 语域感知, 语言学评测, 最大均值差异, Biber特征, 人类相似度  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/)  
 
 ## 一句话总结
 

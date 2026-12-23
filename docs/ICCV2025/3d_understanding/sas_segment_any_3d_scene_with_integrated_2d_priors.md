@@ -13,17 +13,17 @@ tags:
   - "模型能力构建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAS: Segment Any 3D Scene with Integrated 2D Priors
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08512](https://arxiv.org/abs/2503.08512)  
 **代码**: [项目页面](https://peoplelu.github.io/SAS.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词汇3D分割, 多模型融合, 知识蒸馏, 扩散模型, 模型能力构建
+**关键词**: 开放词汇3D分割, 多模型融合, 知识蒸馏, 扩散模型, 模型能力构建  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/)  
 
 ## 一句话总结
 

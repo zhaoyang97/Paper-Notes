@@ -13,17 +13,17 @@ tags:
   - "流式传输"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Motion Matters: Compact Gaussian Streaming for Free-Viewpoint Video Reconstruction
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16533](https://arxiv.org/abs/2505.16533)  
 **代码**: [项目主页](https://chenjiacong-1005.github.io/ComGS/)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 自由视点视频, 在线重建, 运动建模, 流式传输
+**关键词**: 3D Gaussian Splatting, 自由视点视频, 在线重建, 运动建模, 流式传输  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/)  
 
 ## 一句话总结
 提出ComGS框架，利用动态场景中运动的局部性和一致性，通过仅约200个关键点驱动整个运动区域的高斯点运动，实现了相比3DGStream 159倍、相比QUEEN 14倍的存储压缩，同时保持了竞争性的视觉质量和渲染速度。

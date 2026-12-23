@@ -13,18 +13,18 @@ tags:
   - "偏微分方程泛函推断"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Debiased Neural Operators
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/debiased_neural_operators/](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.19296](https://arxiv.org/abs/2604.19296)  
 **OpenReview**: [https://openreview.net/forum?id=mQdVK1aZXM](https://openreview.net/forum?id=mQdVK1aZXM)  
 **代码**: [https://anonymous.4open.science/r/1C71](https://anonymous.4open.science/r/1C71)  
 **领域**: 物理/科学计算  
-**关键词**: 神经算子, 去偏机器学习, Neyman 正交估计, Riesz 回归, 偏微分方程泛函推断
+**关键词**: 神经算子, 去偏机器学习, Neyman 正交估计, Riesz 回归, 偏微分方程泛函推断  
+**网页版**: [https://papernotes.org/ICLR2027/physics/debiased_neural_operators/](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/)  
 
 ## 一句话总结
 本文提出面向神经算子下游标量泛函推断的半参数去偏框架 DOPE，将神经算子视为算子值冗余函数，利用 Riesz 回归与自动微分构造 Neyman 正交一步去偏估计量，在不规则稀疏观测下消除一阶代入偏差，在药代动力学、2D Darcy 流与真实变压器数据 ETTh1 上相比朴素代入估计将 RMSE 最高降低 35.4% 至 90.8%。

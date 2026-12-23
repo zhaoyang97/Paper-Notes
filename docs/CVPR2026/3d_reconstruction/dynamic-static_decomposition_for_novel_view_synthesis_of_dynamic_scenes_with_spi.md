@@ -13,17 +13,17 @@ tags:
   - "侧视图评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dynamic-Static Decomposition for Novel View Synthesis of Dynamic Scenes with Spiking Neurons
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Dynamic-Static_Decomposition_for_Novel_View_Synthesis_of_Dynamic_Scenes_with_CVPR_2026_paper.html)  
 **代码**: https://zju-bmi-lab.github.io/SpikeMaskGS-homepage （项目主页）  
 **领域**: 重建与渲染  
 **关键词**: 动静分解, 3D高斯泼溅, 脉冲神经元, 4D掩码场, 侧视图评测  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/)  
 
 ## 一句话总结
 针对动态场景 3DGS 动静分解中"掩码先验不准"和"标签表示不当"两大痛点，本文用一个 4D 时空细粒度掩码场提供监督、再用脉冲神经元把动静标签直接优化成离散的 0/1，从而精确地把高斯分到动态/静态两类，在精细运动、运动边界和侧视图上都拿到 SOTA 渲染质量且保持实时帧率。

@@ -13,18 +13,18 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Framework for Double-Blind Federated Adaptation of Foundation Models
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.01289](https://arxiv.org/abs/2502.01289)  
 **代码**: [https://github.com/tnurbek/blindfed](https://github.com/tnurbek/blindfed)  
 **作者**: Nurbek Tastan (MBZUAI), Karthik Nandakumar (MBZUAI / MSU)  
 **领域**: 安全  
 **关键词**: 双盲联邦学习, 全同态加密, 分割学习, 基础模型适配, 隐私保护  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/)  
 
 ## 一句话总结
 BlindFed提出了双盲联邦基础模型适配框架：通过FHE友好的架构重设计（多项式近似非线性操作）+ 两阶段分割学习（离线知识蒸馏 + 在线加密推理）+ 隐私增强（样本置换 + 随机块采样），在数据方看不到模型、模型方看不到数据的约束下实现了接近LoRA的适配精度。

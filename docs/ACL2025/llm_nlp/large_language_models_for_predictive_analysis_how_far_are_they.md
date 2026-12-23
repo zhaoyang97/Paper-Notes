@@ -14,18 +14,18 @@ tags:
   - "LLM evaluation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Large Language Models for Predictive Analysis: How Far Are They?
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/](https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/)  
 **会议**: ACL 2025  
 **作者**: Qin Chen, Yuanyi Ren, Xiaojun Ma, Yuyang Shi (Peking University, Harvard University)  
 **arXiv**: [2505.17149](https://arxiv.org/abs/2505.17149)  
 **代码**: GitHub  
 **领域**: LLM/NLP, 基准评测  
 **关键词**: predictive analysis, benchmark, code generation, text analysis, text-code alignment, LLM evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/](https://papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/)  
 
 ## 一句话总结
 

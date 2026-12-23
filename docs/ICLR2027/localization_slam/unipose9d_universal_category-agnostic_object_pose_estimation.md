@@ -13,18 +13,18 @@ tags:
   - "N-hop Kabsch-Umeyama"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniPose9D: Universal Category-Agnostic Object Pose Estimation
 
-**网页版**: [https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.09985](https://arxiv.org/abs/2607.09985)  
 **OpenReview**: [https://openreview.net/forum?id=e7s283zt6q](https://openreview.net/forum?id=e7s283zt6q)  
 **代码**: [https://github.com/qq456cvb/UniPose9D](https://github.com/qq456cvb/UniPose9D)  
 **领域**: 几何匹配与定位  
-**关键词**: 9D物体位姿估计, 类别无关位姿, 点对NOCS预测, 高斯混合流匹配, N-hop Kabsch-Umeyama
+**关键词**: 9D物体位姿估计, 类别无关位姿, 点对NOCS预测, 高斯混合流匹配, N-hop Kabsch-Umeyama  
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/)  
 
 ## 一句话总结
 UniPose9D 提出了一个无需类别标签、CAD 模型、均值形状先验或参考视角的通用类别无关 9D 物体位姿估计模型，通过点对 NOCS 与尺度的联合高斯混合流匹配以及尺度解耦的自适应 N-hop Kabsch-Umeyama 求解器，在 8 个数据集上实现了有竞争力的域内精度与显著领先的跨类别、跨领域泛化能力。

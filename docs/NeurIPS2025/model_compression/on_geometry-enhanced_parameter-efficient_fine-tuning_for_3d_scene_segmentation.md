@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On Geometry-Enhanced Parameter-Efficient Fine-Tuning for 3D Scene Segmentation
 
-**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22444](https://arxiv.org/abs/2505.22444)  
 **代码**: [https://github.com/LiyaoTang/GEM](https://github.com/LiyaoTang/GEM)  
 **领域**: 模型压缩  
-**关键词**: 参数高效微调, 点云分割, 几何编码, 3D场景理解, Transformer
+**关键词**: 参数高效微调, 点云分割, 几何编码, 3D场景理解, Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/)  
 
 ## 一句话总结
 

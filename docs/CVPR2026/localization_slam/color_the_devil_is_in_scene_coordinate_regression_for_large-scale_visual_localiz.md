@@ -13,17 +13,17 @@ tags:
   - "检索特征一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoLoR: The Devil is in Scene Coordinate Regression for Large-Scale Visual Localization
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_CoLoR_The_Devil_is_in_Scene_Coordinate_Regression_for_Large-Scale_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  
 **领域**: 几何匹配与定位  
 **关键词**: 视觉定位, 场景坐标回归, 多视/单视点划分, 伪深度自举, 检索特征一致性  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/)  
 
 ## 一句话总结
 CoLoR 把大规模场景坐标回归（SCR）失败的"罪魁"诊断为单视点无监督和全局/局部特征不一致，用"多视/单视点显式划分 + 两阶段强监督（多视重投影 + 伪深度自举）"给场景里**每一个点**都补上监督、再用 MoCo 对比学习把局部特征重训成像素级检索特征，在 Aachen 和现代百货大楼等大规模数据集上把 SCR 推到 SOTA，并以几十 MB 的地图把和特征匹配（FM）方法的精度差距大幅缩小。

@@ -13,17 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Robust Adversarial Quantification via Conflict-Aware Evidential Deep Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=27oJibuygA](https://openreview.net/forum?id=27oJibuygA)  
 **代码**: https://github.com/team-daniel/cedl  
 **领域**: 安全  
-**关键词**: 证据深度学习, 不确定性量化, 冲突感知, OOD检测, 对抗鲁棒性
+**关键词**: 证据深度学习, 不确定性量化, 冲突感知, OOD检测, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/)  
 
 ## 一句话总结
 针对证据深度学习（EDL）在对抗扰动下会"自信地犯错"的痛点，本文提出一个无需重训的后处理方法 C-EDL：对每个输入生成多个保标签的变换视图，量化这些视图在证据空间里的"冲突"，并据此按需衰减证据来放大不确定性，从而把 OOD 数据的覆盖率最多降 ≈55%、对抗数据覆盖率最多降 ≈90%，同时几乎不损失 ID 精度与推理效率。

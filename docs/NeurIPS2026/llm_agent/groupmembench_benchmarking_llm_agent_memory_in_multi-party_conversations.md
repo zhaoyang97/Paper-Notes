@@ -13,17 +13,17 @@ tags:
   - "对抗性评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14498](https://arxiv.org/abs/2605.14498)  
 **代码**: [https://github.com/microsoft/GroupMemBench](https://github.com/microsoft/GroupMemBench)  
 **领域**: LLM智能体  
-**关键词**: 智能体记忆, 多人会话基准, 观点追踪, 心智模型词汇漂移, 对抗性评测
+**关键词**: 智能体记忆, 多人会话基准, 观点追踪, 心智模型词汇漂移, 对抗性评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/)  
 
 ## 一句话总结
 针对传统智能体记忆仅面向单用户成对交互的缺陷，本文提出了首个面向多人多群组会话的长期记忆基准 GroupMemBench，通过图驱动可控会话合成与对抗性提问评估，揭示出主流记忆系统在群组动态下普遍崩溃且甚至落后于传统 BM25 检索。

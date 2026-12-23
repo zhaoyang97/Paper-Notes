@@ -13,17 +13,17 @@ tags:
   - "宽深联合缩放"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Matryoshka Language Model Suites
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.09703](https://arxiv.org/abs/2608.09703)  
 **代码**: [https://huggingface.co/nthngdy/matryoshka-3B](https://huggingface.co/nthngdy/matryoshka-3B)  
 **领域**: 预训练  
-**关键词**: 嵌套语言模型套件, 联合预训练, 在线知识蒸馏, 推测解码, 宽深联合缩放
+**关键词**: 嵌套语言模型套件, 联合预训练, 在线知识蒸馏, 推测解码, 宽深联合缩放  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/)  
 
 ## 一句话总结
 本文提出 Matryoshka 语言模型套件预训练框架，将不同宽度与深度的多个子模型端到端嵌套在单一架构中联合训练，在 500M/1.5B/3B 套件上以减少 36% 的训练算力达到与独立训练基线几乎持平的基准精度和更优的域外困惑度，同时将推测解码吞吐量提升 14%–26%。

@@ -13,17 +13,17 @@ tags:
   - "Best Buddies"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Best Segmentation Buddies for Image-Shape Correspondence
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.18193](https://arxiv.org/abs/2605.18193)  
 **代码**: https://threedle.github.io/bsb/ (项目主页)  
 **领域**: 几何匹配与定位  
-**关键词**: 图像-形状对应, 跨模态匹配, 特征蒸馏, 零样本分割, Best Buddies
+**关键词**: 图像-形状对应, 跨模态匹配, 特征蒸馏, 零样本分割, Best Buddies  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/)  
 
 ## 一句话总结
 本文提出 Best Segmentation Buddies（BSB），把"像素-顶点互为最近邻"这个在图像↔3D网格之间几乎无法成立的硬约束，松弛成"分割区域级别的互最近邻"，从而在无标注、零训练的情况下，把一张野外图像里点击的语义部件，对应到一个无纹理 3D 网格上的对应部件。

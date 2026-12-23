@@ -13,18 +13,18 @@ tags:
   - "特征中心"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Feature-Centric Unsupervised Node Representation Learning Without Homophily Assumption
 
-**网页版**: [https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.15112](https://arxiv.org/abs/2512.15112)  
 **作者**: Sunwoo Kim, Soo Yong Lee, Kyungho Kim, Hyunjin Hwang, Jaemin Yoo, Kijung Shin (KAIST)  
 **代码**: [GitHub](https://github.com/kswoo97/unsupervised-non-homophilic)  
 **领域**: 图学习  
 **关键词**: 无监督节点表示学习, 图卷积, 非同配图, 聚类, 特征中心  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/)  
 
 ## 一句话总结
 

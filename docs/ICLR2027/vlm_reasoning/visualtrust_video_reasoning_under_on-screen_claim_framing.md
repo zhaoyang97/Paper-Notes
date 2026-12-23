@@ -13,18 +13,18 @@ tags:
   - "免训练智能体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VisualTrust: Video Reasoning under On-Screen Claim Framing
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.21159](https://arxiv.org/abs/2610.21159)  
 **OpenReview**: [https://openreview.net/forum?id=eHZTS0CUu4](https://openreview.net/forum?id=eHZTS0CUu4)  
 **代码**: [https://github.com/huachao0124/VisualTrust](https://github.com/huachao0124/VisualTrust)  
 **领域**: VLM Reasoning  
-**关键词**: 视频多模态推理, 屏幕声明框架, 模态冲突仲裁, 反事实评测, 免训练智能体
+**关键词**: 视频多模态推理, 屏幕声明框架, 模态冲突仲裁, 反事实评测, 免训练智能体  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/)  
 
 ## 一句话总结
 本文系统揭示了视频多模态大语言模型（MLLM）在面对叠加于画面中的误导性声明时会放弃视觉证据转而顺从文字的「声明顺从（claim deference）」现象，构建了包含 5,063 个三条件反事实样本的 VisualTrust 基准，并提出免训练的证据仲裁与阅读解耦智能体 DEAR，在三个闭源模型上将误导声明条件下的准确率从 47.2–64.0% 提升至 81.8–85.2%，同时将陷阱答案选择率从 34.4–50.8% 降至 11.6–15.0%。

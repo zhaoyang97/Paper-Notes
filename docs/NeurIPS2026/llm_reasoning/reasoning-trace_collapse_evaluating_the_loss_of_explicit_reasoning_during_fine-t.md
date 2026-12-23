@@ -13,17 +13,17 @@ tags:
   - "损失掩码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21127](https://arxiv.org/abs/2605.21127)  
 **代码**: [https://github.com/itsluketwist/thinkpack](https://github.com/itsluketwist/thinkpack)  
 **领域**: LLM 推理  
-**关键词**: 推理模型, 显式推理轨迹, 轨迹坍缩, 结构化评估, 损失掩码
+**关键词**: 推理模型, 显式推理轨迹, 轨迹坍缩, 结构化评估, 损失掩码  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/)  
 
 ## 一句话总结
 针对显式推理模型在无推理轨迹的标准指令微调中退化为仅输出最终答案的结构性失效现象，本文形式化了“推理轨迹坍缩”（Reasoning-Trace Collapse），提出了将结构有效性与答案正确性解耦的评估框架 ThinkPack，并证明轻量级损失掩码策略可在无需教师蒸馏的情况下有效保留推理行为。

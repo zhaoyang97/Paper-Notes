@@ -13,17 +13,17 @@ tags:
   - "物体恒存"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 4D Primitive-Mâché: Glueing Primitives for Persistent 4D Scene Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mazur_4D_Primitive-Mache_Glueing_Primitives_for_Persistent_4D_Scene_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 项目页 https://makezur.github.io/4DPM/ （未明确给出代码仓库）  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 动态场景, 刚体图元, 单目视频, 物体恒存
+**关键词**: 4D重建, 动态场景, 刚体图元, 单目视频, 物体恒存  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/)  
 
 ## 一句话总结
 4DPM 把随手拍的单目 RGB 视频拆成一组刚性运动的 3D 图元（primitive），用稠密 2D 对应把每个图元在时间上"粘"起来，只需对每个图元估一个 SE(3) 位姿就能把所有历史观测重映射到任意时刻，从而在每一帧都给出**完整且持久**的场景几何，甚至能维持被遮挡物体的位置（物体恒存）。

@@ -12,16 +12,16 @@ tags:
   - "策略反思"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Expanding LLM Agent Boundaries with Strategy-Guided Exploration
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02045](https://arxiv.org/abs/2603.02045)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 强化学习, 策略引导探索, 混合温度采样, 策略反思
+**关键词**: LLM Agent, 强化学习, 策略引导探索, 混合温度采样, 策略反思  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/)  
 
 ## 一句话总结
 针对大语言模型智能体在复杂语言动作与稀疏奖励下难以探索新解的瓶颈，提出策略引导探索（SGE），通过在动作前生成高层自然语言策略，并结合混合温度采样与基于历史成败的策略反思，显著突破基座模型的能力边界。

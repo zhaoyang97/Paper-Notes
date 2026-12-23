@@ -13,17 +13,17 @@ tags:
   - "跨工况持久调节"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GeoTransolver: Learning Physics on Irregular Domains using Multi-scale Geometry Aware Physics Attention Transformer
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.20399](https://arxiv.org/abs/2512.20399)  
 **代码**: [https://github.com/NVIDIA/physicsnemo-cfd](https://github.com/NVIDIA/physicsnemo-cfd)  
 **领域**: 物理驱动与仿真  
-**关键词**: 神经算子, 几何感知注意力, 多尺度球查询, 工业CAE代理模型, 跨工况持久调节
+**关键词**: 神经算子, 几何感知注意力, 多尺度球查询, 工业CAE代理模型, 跨工况持久调节  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/)  
 
 ## 一句话总结
 针对工业CAE中几何细节沿网络深度稀释、非均匀网格尺度失配及单次工况调节漂移三大失效模式，本文提出GeoTransolver，在Transolver切片注意力基础上引入多尺度几何感知潜在嵌入（GALE）与持久上下文投影，在整车气动与碰撞动力学仿真中大幅降低流场与结构变形预测误差。

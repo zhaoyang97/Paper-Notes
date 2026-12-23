@@ -13,16 +13,16 @@ tags:
   - "鲁棒性评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AGENTQ: Quantization-Conditioned Backdoor Attacks on LLM Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1566/)  
 **领域**: LLM推理  
-**关键词**: LLM Agent, 量化条件后门, 投影梯度下降, 工具调用安全, 鲁棒性评测
+**关键词**: LLM Agent, 量化条件后门, 投影梯度下降, 工具调用安全, 鲁棒性评测  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/)  
 
 ## 一句话总结
 针对端侧与低延迟场景下大模型智能体普遍依赖量化部署的现状，AGENTQ首次揭示了智能体量化条件后门攻击（QCA），提出浅层分段LoRA注入与跨多码本量化等价类约束的部分PGD修复，使全精度模型通过良性审计而在量化后以高达100%成功率触发自动化恶意工具调用且保留正常工具执行能力。

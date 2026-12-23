@@ -13,17 +13,17 @@ tags:
   - "3D零件分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TEXTRIX: Latent Attribute Grid for Native Texture Generation and Beyond
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_TEXTRIX_Latent_Attribute_Grid_for_Native_Texture_Generation_and_Beyond_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 3D纹理生成, 原生3D表示, 稀疏体素, 扩散Transformer, 3D零件分割
+**关键词**: 3D纹理生成, 原生3D表示, 稀疏体素, 扩散Transformer, 3D零件分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/)  
 
 ## 一句话总结
 TEXTRIX 把 3D 纹理表示成一张"原生 3D 属性栅格"（稀疏体素场，每个体素存颜色/语义/PBR），用带稀疏注意力的扩散 Transformer 直接在体素空间里给模型上色，从根上绕开了多视图融合的接缝和 UV 展开的碎片化问题；同一套架构换个预测目标就能做高精度 3D 零件分割，两项任务都拿到 SOTA。

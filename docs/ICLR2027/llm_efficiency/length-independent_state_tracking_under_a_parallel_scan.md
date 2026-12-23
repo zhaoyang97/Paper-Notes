@@ -13,18 +13,18 @@ tags:
   - "线性循环神经网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Length-Independent State Tracking Under a Parallel Scan
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32447](https://arxiv.org/abs/2609.32447)  
 **OpenReview**: [https://openreview.net/forum?id=U4SXtm1SBf](https://openreview.net/forum?id=U4SXtm1SBf)  
 **代码**: [https://julienbrandoit.github.io/length-independent-state-tracking/](https://julienbrandoit.github.io/length-independent-state-tracking/)  
 **领域**: LLM 效率  
-**关键词**: 状态追踪, 并行扫描, 有限精度, 神经有限状态机, 线性循环神经网络
+**关键词**: 状态追踪, 并行扫描, 有限精度, 神经有限状态机, 线性循环神经网络  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/)  
 
 ## 一句话总结
 本文证明在有限精度扰动下，所有仿射循环网络（SSM、线性注意力、门控线性 RNN）至多只能以长度无关的方式实现定长后缀自动机，并提出基于离散转移表组合的非仿射并行扫描架构 NFSM，在代数群、幺半群和文本状态追踪任务上实现可认证的任意长度零误差追踪。

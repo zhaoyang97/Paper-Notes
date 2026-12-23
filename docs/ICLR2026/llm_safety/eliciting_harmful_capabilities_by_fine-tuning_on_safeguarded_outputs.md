@@ -14,17 +14,17 @@ tags:
   - "红队"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Eliciting Harmful Capabilities by Fine-Tuning on Safeguarded Outputs
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=viBAbg9ihM](https://openreview.net/forum?id=viBAbg9ihM)  
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 诱导攻击, 微调, 输出级安全护栏, 生态级风险, 能力评估, 红队  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/)  
 
 ## 一句话总结
 即使前沿模型用分类器牢牢守住了直接有害的输出，攻击者仍可以让它回答"表面无害"的邻近领域问题（如有机合成），再用这些问答对去微调开源模型，从而把危险能力"诱导"到不会拒答的开源模型上——本文在化学武器场景下证明这种"诱导攻击"能恢复约 40% 的能力差距，并揭示了输出级护栏在生态层面的失效。

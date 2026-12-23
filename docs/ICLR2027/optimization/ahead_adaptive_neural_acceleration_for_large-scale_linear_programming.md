@@ -13,17 +13,17 @@ tags:
   - "端到端神经加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AHEAD: Adaptive Neural Acceleration for Large-Scale Linear Programming
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.36321](https://arxiv.org/abs/2610.36321)  
 **OpenReview**: [https://openreview.net/forum?id=hRi4lYK2Y7](https://openreview.net/forum?id=hRi4lYK2Y7)  
 **领域**: 优化/理论  
-**关键词**: 大规模线性规划, 学习优化, 原始-对偶混合梯度, 自适应步长预测, 端到端神经加速
+**关键词**: 大规模线性规划, 学习优化, 原始-对偶混合梯度, 自适应步长预测, 端到端神经加速  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/)  
 
 ## 一句话总结
 AHEAD 通过一个读取 10 维求解器原生统计量的权重共享步长预测器，配合按实例与目标精度自适应决定交接时机的策略网络，在不改变 PDHG 更新方向的前提下，在百万至千万变量级线性规划上实现了相对 Gurobi GPU-PDHG 冷启动 6.5× 至 11.6× 的端到端加速。

@@ -13,17 +13,17 @@ tags:
   - "多视角生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24981](https://arxiv.org/abs/2609.24981)  
 **OpenReview**: [https://openreview.net/forum?id=jDSV8YrtWR](https://openreview.net/forum?id=jDSV8YrtWR)  
 **领域**: 3D生成与编辑  
-**关键词**: 几何原生潜在空间, 3D一致世界生成, 流匹配, 自编码器, 多视角生成
+**关键词**: 几何原生潜在空间, 3D一致世界生成, 流匹配, 自编码器, 多视角生成  
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/)  
 
 ## 一句话总结
 GAE 将冻结几何基础模型（DA3）的四层特征金字塔重参数化为一个 64/128 通道的紧凑几何原生潜在空间，支持同一状态联合解码 RGB 与 3D 几何；在相同流匹配生成器下，将 RealEstate10K 与 DL3DV 的 FVD 分别降低 12.7% 和 23.1%，并使 RealEstate10K 相机轨迹误差减半。

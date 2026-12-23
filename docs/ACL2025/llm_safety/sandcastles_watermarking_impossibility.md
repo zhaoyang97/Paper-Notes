@@ -15,18 +15,18 @@ tags:
   - "WITS"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sandcastles in the Storm: Revisiting Watermarking Impossibility
 
-**网页版**: [https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.06827](https://arxiv.org/abs/2505.06827)  
 **代码**: 无  
 **机构**: University of California, Los Angeles (UCLA)
 **领域**: 安全  
-**关键词**: watermarking, impossibility result, random walk attack, mixing time, quality oracle, robustness, WITS
+**关键词**: watermarking, impossibility result, random walk attack, mixing time, quality oracle, robustness, WITS  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/)  
 
 ## 一句话总结
 

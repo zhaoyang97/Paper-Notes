@@ -13,16 +13,16 @@ tags:
   - "CIELab直方图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ABC-Former: Auxiliary Bimodal Cross-domain Transformer with Interactive Channel Attention
 
-**网页版**: [https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/)  
 **会议**: CVPR 2025  
 **代码**: [https://github.com/ytpeng-aimlab/ABC-Former](https://github.com/ytpeng-aimlab/ABC-Former)  
 **领域**: 图像恢复  
-**关键词**: 白平衡, 双模态, 跨域Transformer, 交互通道注意力, CIELab直方图
+**关键词**: 白平衡, 双模态, 跨域Transformer, 交互通道注意力, CIELab直方图  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/)  
 
 ## 一句话总结
 提出 ABC-Former，通过引入 CIELab 色彩空间和 RGB 直方图作为辅助双模态信息，利用跨域 Transformer 和交互通道注意力（ICA）模块实现全局色彩知识的跨模态迁移，在 sRGB 白平衡矫正任务上取得 SOTA 效果；同时扩展为 ABC-FormerM 处理混合光照场景。

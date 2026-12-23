@@ -13,17 +13,17 @@ tags:
   - "证据门控自演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SkillsVote: Lifecycle Governance of Agent Skills from Collection, Recommendation to Evolution
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.281.pdf)  
 **代码**: [https://github.com/MemTensor/skills-vote](https://github.com/MemTensor/skills-vote)  
 **领域**: LLM Agent  
-**关键词**: 智能体技能治理、技能生命周期、Agentic 检索推荐、子任务因果归因、证据门控自演化
+**关键词**: 智能体技能治理、技能生命周期、Agentic 检索推荐、子任务因果归因、证据门控自演化  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/)  
 
 ## 一句话总结
 SkillsVote 提出了首个覆盖智能体技能全生命周期的治理框架，通过开源技能画像过滤、执行前基于文件系统的 Agentic 推荐、执行后子任务级多维责任归因以及仅依赖可复用成功探索的证据门控演化，化解了大规模技能库的上下文干扰与经验污染问题，在 Terminal-Bench 2.0 和 SWE-Bench Pro 上实现了稳健的在线自进化与跨任务离线迁移。

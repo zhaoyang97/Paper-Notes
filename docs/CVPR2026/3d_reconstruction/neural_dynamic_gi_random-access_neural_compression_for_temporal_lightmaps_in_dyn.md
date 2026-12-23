@@ -13,17 +13,17 @@ tags:
   - "块压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Neural Dynamic GI: Random-Access Neural Compression for Temporal Lightmaps in Dynamic Lighting Environments
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.12625](https://arxiv.org/abs/2604.12625)  
 **代码**: https://magicdawnlab.github.io/ (项目主页)  
 **领域**: 重建与渲染  
-**关键词**: 全局光照、光照贴图压缩、神经纹理压缩、三平面特征、块压缩
+**关键词**: 全局光照、光照贴图压缩、神经纹理压缩、三平面特征、块压缩  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/)  
 
 ## 一句话总结
 针对"动态光照下要存多套光照贴图(lightmap)、体积巨大"这一痛点，NDGI 用一组混合维度的特征图 + 轻量 MLP 把整个时间序列的光照贴图压成一个小模型，再配合块压缩(BC)模拟训练和虚拟纹理(VT)运行时按需解码，在 0.68 BPP 的极低码率下把光照重建 PSNR 做到 46.7 dB，远超传统 GPU 压缩(BC7/ASTC)和现有神经压缩 NTC，且解码延迟只有 NTC 的约四分之一。

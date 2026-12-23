@@ -14,17 +14,17 @@ tags:
   - "3D MNIST"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tactile MNIST: Benchmarking Active Tactile Perception
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.06361](https://arxiv.org/abs/2506.06361)  
 **代码**: [https://github.com/TimSchneider42/tactile-mnist](https://github.com/TimSchneider42/tactile-mnist)  
 **领域**: 机器人  
-**关键词**: 主动触觉感知, GelSight, 基准评测, 触觉强化学习, 3D MNIST
+**关键词**: 主动触觉感知, GelSight, 基准评测, 触觉强化学习, 3D MNIST  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/)  
 
 ## 一句话总结
 提出了首个针对主动触觉感知的开源基准测试套件（TMBS 与 ap_gym），构建了包含 13,580 个 3D 打印手写数字网格与 153,600 次真实 GelSight Mini 接触交互的大规模数据集，并确立了兼顾样本效率与探索效率的标准评估协议。

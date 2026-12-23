@@ -13,17 +13,17 @@ tags:
   - "视角增广"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Vivid4D: Improving 4D Reconstruction from Monocular Video by Video Inpainting
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.11092](https://arxiv.org/abs/2504.11092)  
 **代码**: [https://xdimlab.github.io/Vivid4D/](https://xdimlab.github.io/Vivid4D/)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 单目视频, 视频修复, 扩散模型, 视角增广
+**关键词**: 4D重建, 单目视频, 视频修复, 扩散模型, 视角增广  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/)  
 
 ## 一句话总结
 本文提出Vivid4D，将单目视频的多视角增广任务转化为视频修复（inpainting）问题——先用单目深度先验将视频warp到新视角，再用视频扩散模型修复遮挡区域，通过迭代视角扩展策略和鲁棒重建损失显著改善了单目4D动态场景的重建质量。

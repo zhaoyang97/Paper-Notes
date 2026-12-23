@@ -13,18 +13,18 @@ tags:
   - "贝叶斯滤波"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39166](https://arxiv.org/abs/2609.39166)  
 **OpenReview**: [https://openreview.net/forum?id=6P6jv40NjZ](https://openreview.net/forum?id=6P6jv40NjZ)  
 **代码**: [https://github.com/ZJU4EmbodiedAI/EvolvingNav](https://github.com/ZJU4EmbodiedAI/EvolvingNav)  
 **领域**: 机器人  
-**关键词**: 具身导航, 4D 时空记忆, 预测性信念, 演化世界, 贝叶斯滤波
+**关键词**: 具身导航, 4D 时空记忆, 预测性信念, 演化世界, 贝叶斯滤波  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/)  
 
 ## 一句话总结
 本文提出面向动态演化环境的具身导航智能体 EvolvingNav 与评测基准 EvoWorld-Bench，将基于 4D 历史观测的持久性-迁移概率信念与事件驱动的到达时刻滤波重规划相结合，在 EvoWorld-Bench 上将首次检查成功率从 45.33% 提升至 61.32%，搜索成功率提升至 86.18%，并在四足/轮足真机实验中显著缩短搜索路径与检查次数。

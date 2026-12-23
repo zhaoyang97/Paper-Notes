@@ -13,18 +13,18 @@ tags:
   - "前向-后向表示"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15833](https://arxiv.org/abs/2610.15833)  
 **OpenReview**: [https://openreview.net/forum?id=mWownvQcph](https://openreview.net/forum?id=mWownvQcph)  
 **论文**: [Project Page](https://roboparty.github.io/P-BFM/)  
 **领域**: 机器人  
-**关键词**: 人形机器人控制, 行为基础模型, 无监督强化学习, 地形自适应, 前向-后向表示
+**关键词**: 人形机器人控制, 行为基础模型, 无监督强化学习, 地形自适应, 前向-后向表示  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/)  
 
 ## 一句话总结
 P-BFM 基于前向-后向（FB）无监督强化学习将人形机器人控制解耦为地形无关的行为意图与深度感知驱动的执行策略，并引入显式根节点指令（ERI），无需地形配对示范即可用单个冻结策略在复杂地形上零样本完成动作跟踪、目标到达、奖励推理、遥操作与抗扰恢复，且已零样本部署至 Unitree G1 实体机器人。

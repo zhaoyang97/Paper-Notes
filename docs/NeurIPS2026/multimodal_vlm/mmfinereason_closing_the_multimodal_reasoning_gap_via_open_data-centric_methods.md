@@ -13,18 +13,18 @@ tags:
   - "视觉语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21821](https://arxiv.org/abs/2601.21821)  
 **OpenReview**: [https://openreview.net/forum?id=Z3ctdgrbBf](https://openreview.net/forum?id=Z3ctdgrbBf)  
 **代码**: [https://github.com/OpenDataLab/MMFineReason](https://github.com/OpenDataLab/MMFineReason)  
 **领域**: 多模态VLM  
-**关键词**: 多模态推理, 数据中心方法, 思维链蒸馏, 难度感知过滤, 视觉语言模型
+**关键词**: 多模态推理, 数据中心方法, 思维链蒸馏, 难度感知过滤, 视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/)  
 
 ## 一句话总结
 提出了大规模开源多模态推理数据集 MMFineReason（177万样本、51.5亿思维链 token），通过三阶段标准化清洗、Qwen3-VL-235B 结构化思维链蒸馏与难度感知过滤，微调 Qwen3-VL-Instruct 打造出以小博大的 MMFineReason-2B/4B/8B 模型家族，并发现仅需 7% 极具挑战性样本即可匹敌全量数据训练效果的“少即是多”规律。

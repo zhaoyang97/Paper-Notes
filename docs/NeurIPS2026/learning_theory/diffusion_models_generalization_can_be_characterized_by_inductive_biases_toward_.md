@@ -13,17 +13,17 @@ tags:
   - "随机特征神经网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diffusion Model's Generalization Can Be Characterized by Inductive Biases toward a Data-Dependent Ridge Manifold
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06021](https://arxiv.org/abs/2602.06021)  
 **OpenReview**: [https://openreview.net/forum?id=lIze4Hj7sl](https://openreview.net/forum?id=lIze4Hj7sl)  
 **领域**: 学习理论  
-**关键词**: 扩散模型泛化性, 对数密度脊流形, 归纳偏置, 到达-对齐-滑动机制, 随机特征神经网络
+**关键词**: 扩散模型泛化性, 对数密度脊流形, 归纳偏置, 到达-对齐-滑动机制, 随机特征神经网络  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/)  
 
 ## 一句话总结
 本文从有限训练数据诱导的时变对数密度脊流形（Log-Density Ridge Manifold）出发，证明扩散模型在非记忆化（泛化）状态下的反向推理遵循“到达-对齐-滑动”（Reach-Align-Slide）三阶段几何机制，并严格建立了法向/切向训练误差（含网络架构宽度偏置与梯度下降优化偏置）对生成样本空间几何分布的定量控制关系。

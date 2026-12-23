@@ -13,17 +13,17 @@ tags:
   - "foundation models"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LoRA-FAIR: Federated LoRA Fine-Tuning with Aggregation and Initialization Refinement
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.14961](https://arxiv.org/abs/2411.14961)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: federated learning, LoRA, parameter-efficient fine-tuning, aggregation bias, foundation models
+**关键词**: federated learning, LoRA, parameter-efficient fine-tuning, aggregation bias, foundation models  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/)  
 
 ## 一句话总结
 本文提出LoRA-FAIR方法，通过在服务器端引入残差校正项 $\Delta\mathbf{B}$ 来同时解决联邦学习+LoRA微调中的服务器端聚合偏差和客户端初始化滞后两大挑战，在ViT和MLP-Mixer模型上一致超越现有联邦微调方法，且不增加通信开销。

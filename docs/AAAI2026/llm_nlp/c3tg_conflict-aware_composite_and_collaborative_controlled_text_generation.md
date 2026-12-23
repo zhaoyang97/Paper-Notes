@@ -13,17 +13,17 @@ tags:
   - "conflict resolution"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # C3TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09292](https://arxiv.org/abs/2511.09292)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: controlled text generation, multi-attribute control, KL divergence, energy function, conflict resolution
+**关键词**: controlled text generation, multi-attribute control, KL divergence, energy function, conflict resolution  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/)  
 
 ## 一句话总结
 提出 C3TG 框架，通过两阶段方法实现多维度细粒度可控文本生成：生成阶段用加权 KL 散度融合属性分布调整 token 概率，优化阶段用能量函数（分类器分数 + 冲突惩罚项）结合 Feedback Agent 迭代重写，在 17 个属性子类上达到 90.4% 属性准确率且大幅降低毒性。

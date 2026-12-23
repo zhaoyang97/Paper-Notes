@@ -13,18 +13,18 @@ tags:
   - "软件工程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Automatic Textbook Formalization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/](https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.03071](https://arxiv.org/abs/2604.03071)  
 **OpenReview**: [https://openreview.net/forum?id=dIjnouVokl](https://openreview.net/forum?id=dIjnouVokl)  
 **代码**: [https://github.com/facebookresearch/repoprover](https://github.com/facebookresearch/repoprover)  
 **领域**: LLM Agent  
-**关键词**: 自动形式化, 交互式定理证明, 多智能体协同, Lean 4, 软件工程
+**关键词**: 自动形式化, 交互式定理证明, 多智能体协同, Lean 4, 软件工程  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/](https://papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/)  
 
 ## 一句话总结
 本文提出一套基于工业级软件工程协作范式的多智能体自动化形式化框架，调度约 30,000 个 Claude 4.5 Opus 智能体在 1 周内将逾 500 页的研究生级代数组合学教材完全形式化为包含 13 万行 Lean 4 代码与 5,900 个声明的独立代码库，证明了全部 340 个目标定理与定义。

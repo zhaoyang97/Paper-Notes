@@ -13,17 +13,17 @@ tags:
   - "代码生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Planner Aware Path Learning in Diffusion Language Models Training
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lAlI5FuIf7](https://openreview.net/forum?id=lAlI5FuIf7)  
 **代码**: https://github.com/pengzhangzhi/PAPL  
 **领域**: LLM 其他  
 **关键词**: 扩散语言模型、路径规划、掩码扩散、P-ELBO、代码生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/)  
 
 ## 一句话总结
 这篇论文指出掩码扩散语言模型训练时默认的“随机解掩码路径”和推理时实际使用的 planner 路径不一致，并提出 Planner-Aware Path Learning（PAPL），用 planner 置信度重加权 masked diffusion loss，让训练更贴近推理路径，在蛋白序列、文本生成和代码生成上稳定提升质量。

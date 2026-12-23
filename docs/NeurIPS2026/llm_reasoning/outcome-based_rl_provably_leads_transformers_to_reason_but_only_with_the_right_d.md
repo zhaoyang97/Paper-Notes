@@ -13,17 +13,17 @@ tags:
   - "隐式偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.15158](https://arxiv.org/abs/2601.15158)  
 **OpenReview**: [https://openreview.net/forum?id=ctcKsexBkZ](https://openreview.net/forum?id=ctcKsexBkZ)  
 **领域**: LLM 推理  
-**关键词**: 强化学习、思维链、策略梯度、图遍历、隐式偏差
+**关键词**: 强化学习、思维链、策略梯度、图遍历、隐式偏差  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/)  
 
 ## 一句话总结
 通过理论证明与跨模型实验揭示：基于稀疏最终答案奖励的强化学习仅在训练分布包含足够简单样本时，才能驱动 Transformer 学会逐步迭代的思维链推理并实现外推泛化，否则策略梯度学习将在指数时间内停滞。

@@ -13,17 +13,17 @@ tags:
   - "局部敏感哈希"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RegionMarker: A Region-Triggered Semantic Watermarking Framework for Embedding-as-a-Service
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13329](https://arxiv.org/abs/2511.13329)  
 **代码**: 未公开  
 **领域**: 安全  
-**关键词**: EaaS版权保护, 嵌入水印, 语义区域触发, 模型提取攻击防御, 局部敏感哈希
+**关键词**: EaaS版权保护, 嵌入水印, 语义区域触发, 模型提取攻击防御, 局部敏感哈希  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/)  
 
 ## 一句话总结
 

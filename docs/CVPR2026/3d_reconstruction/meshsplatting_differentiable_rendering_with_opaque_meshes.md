@@ -13,17 +13,17 @@ tags:
   - "不透明基元"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeshSplatting: Differentiable Rendering with Opaque Meshes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Held_MeshSplatting_Differentiable_Rendering_with_Opaque_Meshes_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 https://meshsplatting.github.io/）  
 **领域**: 重建与渲染  
-**关键词**: 新视图合成, 可微渲染, 三角网格, 受限 Delaunay 三角剖分, 不透明基元
+**关键词**: 新视图合成, 可微渲染, 三角网格, 受限 Delaunay 三角剖分, 不透明基元  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/)  
 
 ## 一句话总结
 MeshSplatting 把 3DGS/三角形 splatting 的"点云/三角形汤"思路改成端到端优化一张**连通、不透明、带顶点色**的三角网格——通过顶点共享 + 受限 Delaunay 三角剖分 + 不透明度/平滑度调度，直接产出可塞进 Unity 等游戏引擎免后处理的网格，在 MipNeRF360/T&T 上 PSNR 提升 +0.69 dB，训练快 2×、显存省 2×。

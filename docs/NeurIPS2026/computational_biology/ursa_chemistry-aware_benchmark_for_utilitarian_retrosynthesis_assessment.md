@@ -13,18 +13,18 @@ tags:
   - "真实药物候选集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # URSA: Chemistry-Aware Benchmark for Utilitarian Retrosynthesis Assessment
 
-**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/](https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.04688](https://arxiv.org/abs/2607.04688)  
 **OpenReview**: [https://openreview.net/forum?id=3WEHvL562O](https://openreview.net/forum?id=3WEHvL562O)  
 **代码**: [https://github.com/insilicomedicine/URSA](https://github.com/insilicomedicine/URSA)  
 **领域**: 计算生物  
-**关键词**: 逆合成路线规划, 化学合理性评测, Solv-N形式化体系, 计算机辅助合成设计, 真实药物候选集
+**关键词**: 逆合成路线规划, 化学合理性评测, Solv-N形式化体系, 计算机辅助合成设计, 真实药物候选集  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/](https://papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/)  
 
 ## 一句话总结
 针对逆合成路线评测长期受限于起始原料可达性（Stock Termination）与已知路线精确复现（Route Reproduction）两极的困境，本文提出了融合 ChemCensor 化学先例验证与标准化路线解析的 URSA 评测基准，首次在 Solv-2 化学合理性边界下系统量化了经典 CASP 求解器与前沿大语言模型的真实规划能力。

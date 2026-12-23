@@ -14,17 +14,17 @@ tags:
   - "信息几何"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SCOPED: Score–Curvature Out-of-Distribution Proximity Evaluator for Diffusion
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TMLiG9Rk2J](https://openreview.net/forum?id=TMLiG9Rk2J)  
 **代码**: https://github.com/CLeARoboticsLab/SCOPED  
 **领域**: 安全  
-**关键词**: OOD检测, 扩散模型, 分数函数, 曲率, 典型集, 信息几何
+**关键词**: OOD检测, 扩散模型, 分数函数, 曲率, 典型集, 信息几何  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/)  
 
 ## 一句话总结
 SCOPED 把扩散模型分数函数的「平方范数 / 雅可比迹（曲率）」组成一个单一统计量 $T(x)$ 来判断样本是否在分布内，靠 Hutchinson 估计器把曲率压成一次 JVP，只需 1~2 次前向评估就能逼近最强扩散类 OOD 方法的精度，比依赖完整去噪轨迹的方法少一个数量级的模型评估。

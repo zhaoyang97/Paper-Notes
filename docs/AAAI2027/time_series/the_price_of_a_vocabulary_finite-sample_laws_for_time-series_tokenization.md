@@ -13,17 +13,17 @@ tags:
   - "有限样本"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization
 
-**网页版**: [https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.05476](https://arxiv.org/abs/2612.05476)  
 **代码**: [https://github.com/Ringhu/price-of-a-vocabulary](https://github.com/Ringhu/price-of-a-vocabulary)  
 **领域**: 时间序列  
 **关键词**: 概率预测、词元化、上下文占用率、Wasserstein 距离、有限样本  
+**网页版**: [https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "测试时缩放"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Visual-ERM: Reward Modeling for Visual Equivalence
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.13224](https://arxiv.org/abs/2603.13224)  
 **OpenReview**: [https://openreview.net/forum?id=eAUzimU47c](https://openreview.net/forum?id=eAUzimU47c)  
 **代码**: [https://github.com/InternLM/Visual-ERM](https://github.com/InternLM/Visual-ERM)  
 **领域**: 对齐/RLHF  
-**关键词**: 视觉等价性、多模态奖励模型、强化学习、视觉到代码、测试时缩放
+**关键词**: 视觉等价性、多模态奖励模型、强化学习、视觉到代码、测试时缩放  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/)  
 
 ## 一句话总结
 提出了多模态生成式视觉等价奖励模型 Visual-ERM，直接在渲染图像空间提供细粒度、可解释且跨任务通用的判别与反馈，使 Qwen3-VL-8B 在图表到代码任务上提升 8.4 分，并显著增强测试时反思修正能力。

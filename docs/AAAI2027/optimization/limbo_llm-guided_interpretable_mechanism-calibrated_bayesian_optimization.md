@@ -13,17 +13,17 @@ tags:
   - "采集函数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization
 
-**网页版**: [https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.06880](https://arxiv.org/abs/2612.06880)  
 **代码**: [https://github.com/MingyuanHou/LIMBO](https://github.com/MingyuanHou/LIMBO)  
 **领域**: 优化/理论  
 **关键词**: 贝叶斯优化、高斯过程、机制基函数、后验校准、采集函数  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/)  
 
 ## 一句话总结
 

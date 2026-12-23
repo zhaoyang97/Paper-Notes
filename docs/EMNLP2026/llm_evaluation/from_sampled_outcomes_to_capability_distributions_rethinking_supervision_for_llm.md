@@ -13,17 +13,17 @@ tags:
   - "提示重写"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Sampled Outcomes to Capability Distributions: Rethinking Supervision for LLM Routing
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/](https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.333.pdf)  
 **代码**: [https://github.com/NJU-RL/DARS](https://github.com/NJU-RL/DARS)  
 **领域**: LLM 评测  
-**关键词**: 大模型路由, 路由监督信号, 分布感知评估, 风险敏感效用, 提示重写
+**关键词**: 大模型路由, 路由监督信号, 分布感知评估, 风险敏感效用, 提示重写  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/](https://papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/)  
 
 ## 一句话总结
 针对传统大语言模型路由依赖单次采样输出导致监督信号脆弱且严重误导策略的问题，本文提出分布感知路由监督框架 DARS，通过语义保持的提示重写与多次随机解码构建能力分布，结合期望质量、推理成本与性能方差构建风险敏感效用，在不改变下游路由器架构的前提下显著提升了多族路由器的决策效用与成本效益。

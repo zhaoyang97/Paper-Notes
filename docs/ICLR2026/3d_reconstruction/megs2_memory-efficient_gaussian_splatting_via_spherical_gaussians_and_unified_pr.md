@@ -13,17 +13,17 @@ tags:
   - "统一剪枝"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MEGS2: Memory-Efficient Gaussian Splatting via Spherical Gaussians and Unified Pruning
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.07021](https://arxiv.org/abs/2509.07021)  
 **代码**: 待发布  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 内存压缩, 球谐函数替代, Spherical Gaussians, 统一剪枝
+**关键词**: 3D Gaussian Splatting, 内存压缩, 球谐函数替代, Spherical Gaussians, 统一剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/)  
 
 ## 一句话总结
 提出MEGS2——从渲染VRAM角度出发压缩3DGS：用可裁剪的任意方向球面高斯(SG)完全替代球谐函数(SH)降低每个primitive的参数量 + 统一软剪枝框架将primitive数量和lobe数量的裁剪建模为单一内存约束优化问题 -> 实现8x静态VRAM压缩和6x渲染VRAM压缩，同时保持渲染质量，首次让3DGS在移动端实时运行。

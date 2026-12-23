@@ -13,17 +13,17 @@ tags:
   - "旋转位置编码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38832](https://arxiv.org/abs/2609.38832)  
 **OpenReview**: [https://openreview.net/forum?id=w3eqY0WKjo](https://openreview.net/forum?id=w3eqY0WKjo)  
 **领域**: LLM 效率  
-**关键词**: 稀疏注意力, 混合注意力头, KV 缓存优化, 长上下文推理, 旋转位置编码
+**关键词**: 稀疏注意力, 混合注意力头, KV 缓存优化, 长上下文推理, 旋转位置编码  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/)  
 
 ## 一句话总结
 本文提出架构原生的稀疏注意力机制 **NAMOH**，通过让每个 token 在投影前仅路由激活 $H$ 个头中的 $K$ 个、且每个头只存储并关注分配给自己的子序列，使注意力参数扩展直接带来 KV 访问量按 $K^2/H$ 缩放的上下文稀疏性，配合头内相对 RoPE 在通用与 32K 长上下文基准上同时超越同总参满激活 MHA 与同活跃参稠密基线。

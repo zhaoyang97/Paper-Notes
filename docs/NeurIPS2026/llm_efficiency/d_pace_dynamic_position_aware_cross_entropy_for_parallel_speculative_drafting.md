@@ -14,17 +14,17 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18810](https://arxiv.org/abs/2605.18810)  
 **代码**: [https://github.com/Lucas-TY/D-PACE](https://github.com/Lucas-TY/D-PACE)  
 **领域**: LLM效率  
-**关键词**: 投机微调, 并行起草, 动态位置感知交叉熵, 期望接受长度, 推理加速
+**关键词**: 投机微调, 并行起草, 动态位置感知交叉熵, 期望接受长度, 推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/)  
 
 ## 一句话总结
 针对基于块扩散的单前向并行投机起草模型在训练时采用固定位置衰减权重无法反映真实接受瓶颈的问题，本文通过对期望接受长度的可微代理求导推导出动态位置感知交叉熵损失 D-PACE，在仅引入 2.3% 训练开销且不改变推理架构的前提下显著提升发射长度与端到端解码加速比。

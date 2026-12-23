@@ -13,17 +13,17 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.01417](https://arxiv.org/abs/2605.01417)  
 **代码**: [https://github.com/MedARC-AI/Medmarks](https://github.com/MedARC-AI/Medmarks)  
 **领域**: 医疗 LLM  
-**关键词**: 医疗大模型评测, 开源基准测试, 临床推理, 强化学习验证环境, LLM-as-a-Judge
+**关键词**: 医疗大模型评测, 开源基准测试, 临床推理, 强化学习验证环境, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/)  
 
 ## 一句话总结
 Medmarks 提出了一个完全开源且覆盖 30 个医疗任务基准的自动化评测套件（划分可验证任务 Medmarks-V 与开放式推理任务 Medmarks-OE），系统评测了 61 个模型与 71 种配置，并将 8 个具备训练/测试集切分的环境构建为支持医疗强化学习后训练的 Medmarks-T 环境。

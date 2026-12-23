@@ -13,17 +13,17 @@ tags:
   - "自监督优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ArtPro: Self-Supervised Articulated Object Reconstruction with Adaptive Integration of Mobility Proposals
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/](https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ArtPro_Self-Supervised_Articulated_Object_Reconstruction_with_Adaptive_Integration_of_Mobility_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 铰接物体重建, 3D高斯泼溅, 数字孪生, 运动估计, 自监督优化
+**关键词**: 铰接物体重建, 3D高斯泼溅, 数字孪生, 运动估计, 自监督优化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/](https://papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/)  
 
 ## 一句话总结
 ArtPro 把"一次性猜对零件分割"换成"过度分割 → 优化中自适应合并"的 propose-verify-merge 流水线，在 3DGS 自监督重建框架下用运动一致性合并相邻零件、用碰撞感知剪枝纠偏运动参数，从而在复杂多零件铰接物体上稳定重建出几何 + 外观 + 运动结构兼备的数字孪生。

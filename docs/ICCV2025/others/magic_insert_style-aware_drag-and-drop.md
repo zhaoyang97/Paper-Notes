@@ -7,12 +7,10 @@ tags:
 
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Magic Insert: Style-Aware Drag-and-Drop
-
-**网页版**: [https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/)  
 
 ## 基本信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [MagicInsert.github.io](https://MagicInsert.github.io)
 - **领域**: 其他
 - **关键词**: 风格感知个性化, 目标插入, 拖放编辑, LoRA, Bootstrap Domain Adaptation, 扩散模型
+- **网页版**: [https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/)
 
 ## 一句话总结
 

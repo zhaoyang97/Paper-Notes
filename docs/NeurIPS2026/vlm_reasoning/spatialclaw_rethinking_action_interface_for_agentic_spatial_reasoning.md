@@ -13,18 +13,18 @@ tags:
   - "具身与3D/4D感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.13673](https://arxiv.org/abs/2606.13673)  
 **OpenReview**: [https://openreview.net/forum?id=tHCYfFr3sR](https://openreview.net/forum?id=tHCYfFr3sR)  
 **代码**: [https://github.com/NVlabs/SpatialClaw](https://github.com/NVlabs/SpatialClaw)  
 **领域**: 多模态 VLM  
-**关键词**: 空间推理, 视觉语言模型, 智能体动作接口, Python代码执行, 具身与3D/4D感知
+**关键词**: 空间推理, 视觉语言模型, 智能体动作接口, Python代码执行, 具身与3D/4D感知  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/)  
 
 ## 一句话总结
 针对工具增强型空间智能体受限于单次代码生成或刚性 JSON 工具调用接口的瓶颈，SpatialClaw 提出基于持久化 Python 内核的代码动作接口框架，使 VLM 能够在多轮交互中灵活组合几何感知原语、检查中间视觉/数值证据并动态修正推理，在 20 项空间推理基准上取得显著突破。

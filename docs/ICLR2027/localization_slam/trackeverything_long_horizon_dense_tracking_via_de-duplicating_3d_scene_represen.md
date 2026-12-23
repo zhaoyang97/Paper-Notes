@@ -13,18 +13,18 @@ tags:
   - "动态场景表示"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations
 
-**网页版**: [https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.30222](https://arxiv.org/abs/2609.30222)  
 **OpenReview**: [https://openreview.net/forum?id=DmqCKGPSvS](https://openreview.net/forum?id=DmqCKGPSvS)  
 **论文**: [Project Page](https://trackeverything.github.io/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D 点追踪, 稠密长程追踪, 体素去重, 3D WAFT, 动态场景表示
+**关键词**: 3D 点追踪, 稠密长程追踪, 体素去重, 3D WAFT, 动态场景表示  
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/)  
 
 ## 一句话总结
 TrackEverything 将视频表示为世界坐标系下持续演化的去重 3D 场景轨迹，通过滑窗边界体素去重、端点优先于轨迹的动静解耦以及 3D WAFT 特征采样，首次在单卡 40 GB 显存内实现了 1000+ 帧长视频的全帧全点 3D 稠密追踪，在 TAPVid-3D 短片段上领先所有开源全帧稠密方法超 20% APD-P，并在长视频上与稀疏 SOTA 持平。

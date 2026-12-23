@@ -13,17 +13,17 @@ tags:
   - "基于提示的检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Classifier-Agnostic Zero-Shot Adversarial Attack Detection via CLIP
 
-**网页版**: [https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/](https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30342](https://arxiv.org/abs/2606.30342)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 对抗攻击检测, CLIP, 零样本检测, 分类器无关, 基于提示的检测  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/](https://papernotes.org/ECCV2026/llm_safety/a_classifier-agnostic_zero-shot_adversarial_attack_detection_via_clip/)  
 
 ## 一句话总结
 

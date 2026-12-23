@@ -13,17 +13,17 @@ tags:
   - "实例级控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CustomTex: High-fidelity Indoor Scene Texturing via Multi-Reference Customization
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19121](https://arxiv.org/abs/2603.19121)  
 **代码**: [https://chenweilinx.github.io/CustomTex/](https://chenweilinx.github.io/CustomTex/)  
 **领域**: 3D生成与编辑  
-**关键词**: 室内场景纹理, 多参考图像定制, 双蒸馏, VSD优化, 实例级控制
+**关键词**: 室内场景纹理, 多参考图像定制, 双蒸馏, VSD优化, 实例级控制  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/)  
 
 ## 一句话总结
 提出CustomTex框架，通过实例级的多参考图像驱动和双蒸馏训练策略（语义级VSD蒸馏+像素级超分蒸馏），实现3D室内场景的高保真、实例可控纹理生成，在语义一致性、纹理清晰度和减少"烘焙阴影"方面全面超越现有方法。

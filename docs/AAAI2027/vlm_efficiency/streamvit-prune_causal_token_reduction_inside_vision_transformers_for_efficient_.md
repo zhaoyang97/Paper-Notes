@@ -12,16 +12,16 @@ tags:
   - "空间感知池化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs
 
-**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/)  
 **会议**: AAAI 2027（录用为作者在预印本中自报，未独立核验）  
 **arXiv**: [2612.05508](https://arxiv.org/abs/2612.05508)  
 **领域**: VLM Efficiency  
 **关键词**: 流式视频问答、视觉词元剪枝、时序新颖度、空间感知池化  
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/)  
 
 ## 一句话总结
 

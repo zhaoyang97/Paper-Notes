@@ -13,17 +13,17 @@ tags:
   - "递归信念归因"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26322](https://arxiv.org/abs/2605.26322)  
 **OpenReview**: [https://openreview.net/forum?id=wm4vgQFJmq](https://openreview.net/forum?id=wm4vgQFJmq)  
 **领域**: LLM评测  
-**关键词**: 心智理论, 显式信念建模, 大语言模型评测, 认知推理, 递归信念归因
+**关键词**: 心智理论, 显式信念建模, 大语言模型评测, 认知推理, 递归信念归因  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/)  
 
 ## 一句话总结
 针对传统终端问答（Endpoint QA）无法观测中间心理状态表征的问题，本文提出显式信念结构建模基准 OmniToM，包含 895 个故事与 22,343 条七维标注信念命题，揭示出当前 LLM 在将叙事事实转化为角色特定信念时的关键信息追踪瓶颈。

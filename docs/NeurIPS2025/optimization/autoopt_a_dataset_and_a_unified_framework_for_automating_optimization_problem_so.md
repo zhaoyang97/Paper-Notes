@@ -13,17 +13,17 @@ tags:
   - "手写识别"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AutoOpt: A Dataset and a Unified Framework for Automating Optimization Problem Solving
 
-**网页版**: [https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21436](https://arxiv.org/abs/2510.21436)  
 **代码**: [https://github.com/Shobhit1201/AutoOpt](https://github.com/Shobhit1201/AutoOpt)  
 **领域**: 优化自动化  
-**关键词**: 图像OCR, LaTeX转PYOMO, 双层优化求解, 数学规划, 手写识别
+**关键词**: 图像OCR, LaTeX转PYOMO, 双层优化求解, 数学规划, 手写识别  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
 
 ## 一句话总结
 AutoOpt 构建了首个优化问题图像到代码的端到端框架——11554 张优化公式图像（手写+印刷）的 AutoOpt-11k 数据集 + M1 混合编码器（ResNet+Swin→mBART）图像转 LaTeX（BLEU 96.70）+ M2 DeepSeek-Coder LaTeX 转 PYOMO + M3 双层分解求解器，框架级成功率 94.20%。

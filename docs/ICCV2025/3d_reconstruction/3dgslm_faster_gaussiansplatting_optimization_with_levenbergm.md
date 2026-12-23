@@ -13,17 +13,17 @@ tags:
   - "二阶优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3DGS-LM: Faster Gaussian-Splatting Optimization with Levenberg-Marquardt
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/)  
 **会议**: ICCV 2025  
 **arXiv**: [2409.12892](https://arxiv.org/abs/2409.12892)  
 **代码**: [GitHub](https://github.com/lukasHoel/3DGS-LM)  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, Levenberg-Marquardt, 优化加速, CUDA并行, 二阶优化  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/)  
 
 ## 一句话总结
 将3D Gaussian Splatting的ADAM优化器替换为定制化的Levenberg-Marquardt（LM）二阶优化器，通过高效CUDA并行化的PCG算法和梯度缓存结构实现Jacobian-向量积加速，在保持相同重建质量的前提下将优化时间缩短约20%。

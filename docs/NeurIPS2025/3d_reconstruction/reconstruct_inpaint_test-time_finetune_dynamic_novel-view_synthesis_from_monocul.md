@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reconstruct, Inpaint, Test-Time Finetune: Dynamic Novel-View Synthesis from Monocular Videos
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.12646](https://arxiv.org/abs/2507.12646)  
 **代码**: [https://cog-nvs.github.io/](https://cog-nvs.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 动态新视角合成, 单目视频, 视频修复, 测试时微调, 扩散模型
+**关键词**: 动态新视角合成, 单目视频, 视频修复, 测试时微调, 扩散模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/)  
 
 ## 一句话总结
 提出 CogNVS，将动态场景新视角合成分解为三阶段管线——3D 重建（获取可见像素）→ 视频扩散修复（生成遮挡区域）→ 测试时微调（适应目标视频的分布），用纯 2D 视频自监督训练修复模型，实现零样本泛化到新测试视频。

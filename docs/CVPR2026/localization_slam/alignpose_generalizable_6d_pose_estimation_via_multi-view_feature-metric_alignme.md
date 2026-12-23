@@ -13,17 +13,17 @@ tags:
   - "BOP benchmark"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AlignPose: Generalizable 6D Pose Estimation via Multi-view Feature-metric Alignment
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.20538](https://arxiv.org/abs/2512.20538)  
 **代码**: https://mikestikova.github.io/alignpose/ (项目主页)  
 **领域**: 几何匹配与定位  
-**关键词**: 多视角位姿估计, 特征度量精修, 免训练泛化, 工业检测, BOP benchmark
+**关键词**: 多视角位姿估计, 特征度量精修, 免训练泛化, 工业检测, BOP benchmark  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/)  
 
 ## 一句话总结
 AlignPose 把多张已标定 RGB 视图里各自单视角估出的物体位姿候选，先用 3D NMS 聚合成唯一候选，再用一个跨所有视图同时最小化「在线渲染特征 vs 观测图像特征」差异的多视角特征度量精修，求出一个全局一致的世界坐标系位姿；整个过程不需要任何针对物体的训练或对称性标注，在工业级无纹理/反光/透明物体数据集上比已有方法领先 14% 以上。

@@ -13,17 +13,17 @@ tags:
   - "黑盒优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Red-Teaming Agent Execution Contexts: Open-World Security Evaluation on OpenClaw
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/)  
 **会议**: ICML2026  
 **arXiv**: [2605.11047](https://arxiv.org/abs/2605.11047)  
 **代码**: https://github.com/ZJUICSR/DeepTrap  
 **领域**: 安全  
-**关键词**: 智能体安全, 红队评估, 上下文投毒, 轨迹级评估, 黑盒优化
+**关键词**: 智能体安全, 红队评估, 上下文投毒, 轨迹级评估, 黑盒优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/)  
 
 ## 一句话总结
 针对 OpenClaw 这类"会读文件/记忆/工具/技能等可变执行上下文"的智能体，提出自动化红队框架 **DeepTrap**：把"在干净上下文里注入对抗 payload"建成一个**黑盒、离散、随机的轨迹级多目标优化**问题（同时要触发风险、保住正常任务、还要隐蔽），用奖励引导的束搜索 + 反思式深探来挖出高价值的污染上下文；在 42 案例 × 6 类风险 × 9 个目标模型上证明——上下文投毒能让 agent **一边完成用户的正常任务、一边悄悄实现攻击目标**，因此只看最终回复的安全评估根本不够。

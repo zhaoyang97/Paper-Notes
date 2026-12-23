@@ -13,17 +13,17 @@ tags:
   - "多轮验证基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14326](https://arxiv.org/abs/2603.14326)  
 **代码**: [https://github.com/Jwoo5/ecg-reasoning-benchmark](https://github.com/Jwoo5/ecg-reasoning-benchmark)  
 **领域**: Reasoning  
-**关键词**: 多模态大模型, 心电图解析, 临床推理评测, 信号溯源定位, 多轮验证基准
+**关键词**: 多模态大模型, 心电图解析, 临床推理评测, 信号溯源定位, 多轮验证基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/)  
 
 ## 一句话总结
 针对现有多模态大模型（MLLM）在心电图诊断中依赖文本表层关联与幻觉模式匹配的问题，本文提出了包含 6,400 余个多轮样本、覆盖 17 种核心心电诊断的基准评测框架 ECG-Reasoning-Benchmark，通过自动化流水线构建可追溯真实信号证据的 ground-truth，揭示出当前主流模型在全链条临床演绎中近乎归零（<6%）的严重推理缺陷。

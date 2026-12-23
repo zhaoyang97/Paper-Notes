@@ -13,17 +13,17 @@ tags:
   - "元评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25052](https://arxiv.org/abs/2605.25052)  
 **代码**: [https://github.com/BonaFide](https://github.com/BonaFide)  
 **领域**: LLM评测  
-**关键词**: 思维链忠实度, 假解释评测, 真实基准, 语言模型审计, 元评测
+**关键词**: 思维链忠实度, 假解释评测, 真实基准, 语言模型审计, 元评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/)  
 
 ## 一句话总结
 本文构建了首个具备步骤级与轨迹级真实标签的思维链忠实度元评测基准 BonaFide，系统评估 8 种主流忠实度指标后发现它们大多接近随机猜测、存在严重系统偏差且计算极其昂贵。

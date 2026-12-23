@@ -13,17 +13,17 @@ tags:
   - "局部性正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MatLat: Material Latent Space for PBR Texture Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yeo_MatLat_Material_Latent_Space_for_PBR_Texture_Generation_CVPR_2026_paper.html)  
 **代码**: https://matlat-proj.github.io （项目页）  
 **领域**: 3D生成与编辑  
-**关键词**: PBR纹理生成, 材质隐空间, VAE微调, 对应感知注意力, 局部性正则化
+**关键词**: PBR纹理生成, 材质隐空间, VAE微调, 对应感知注意力, 局部性正则化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/)  
 
 ## 一句话总结
 MatLat 通过微调预训练 VAE 学出一个能容纳 albedo/roughness/metallic 五通道、又**最小化偏离原始隐分布**的「材质隐空间」（MatVAE），再配「对应感知注意力 + 局部性正则化」保证多视图一致，从而给定 3D 网格生成高质量可重光照的 PBR 纹理。

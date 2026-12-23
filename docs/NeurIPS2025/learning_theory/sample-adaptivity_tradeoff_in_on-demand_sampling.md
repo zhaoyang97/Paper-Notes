@@ -13,18 +13,18 @@ tags:
   - "Boosting"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sample-Adaptivity Tradeoff in On-Demand Sampling
 
-**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.15507](https://arxiv.org/abs/2511.15507)  
 **作者**: Nika Haghtalab (UC Berkeley), Omar Montasser (Yale), Mingda Qiao (UMass Amherst)  
 **代码**: 未公开  
 **领域**: 其他  
 **关键词**: 多分布学习, 样本复杂度, 轮次复杂度, 自适应采样, 在线优化, Boosting  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/)  
 
 ## 一句话总结
 

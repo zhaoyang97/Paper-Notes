@@ -13,17 +13,17 @@ tags:
   - "样本复杂度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Optimal VC Dimension of Contrastive Learning With Margin
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38834](https://arxiv.org/abs/2609.38834)  
 **OpenReview**: [https://openreview.net/forum?id=cRvwvthrBO](https://openreview.net/forum?id=cRvwvthrBO)  
 **领域**: 学习理论  
-**关键词**: 对比学习, VC 维, 间隔泛化, 随机投影, 样本复杂度
+**关键词**: 对比学习, VC 维, 间隔泛化, 随机投影, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/)  
 
 ## 一句话总结
 本文通过一维随机高斯投影近似与一维 Rademacher 复杂度上界的反证组合，将带间隔对比学习三元组分类概念类的 VC 维紧致刻画为 $\Theta(\max\{n/\alpha^2, n\})$，彻底消除了前人基于 Johnson-Lindenstrauss 引理遗留的 $\log n$ 因子与维度 $d$ 依赖。

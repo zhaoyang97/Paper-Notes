@@ -13,17 +13,17 @@ tags:
   - "LLaMA Guard"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ThinkGuard: Deliberative Slow Thinking Leads to Cautious Guardrails
 
-**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13458](https://arxiv.org/abs/2502.13458)  
 **代码**: [https://github.com/luka-group/ThinkGuard](https://github.com/luka-group/ThinkGuard)  
 **领域**: LLM推理/安全  
-**关键词**: 安全护栏, 慢思考, 批判增强, 知识蒸馏, LLaMA Guard
+**关键词**: 安全护栏, 慢思考, 批判增强, 知识蒸馏, LLaMA Guard  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
 
 ## 一句话总结
 通过从 GPT-4o/DeepSeek-R1 蒸馏结构化批判（安全标签+详细推理理由），微调护栏模型实现"慢思考"式安全判断，在 4 个安全 benchmark 上达到最高平均 F1（75.5%）和 AUPRC（79.5%），相比 LLaMA Guard 3 准确率提升 16.1%、宏 F1 提升 27.0%。

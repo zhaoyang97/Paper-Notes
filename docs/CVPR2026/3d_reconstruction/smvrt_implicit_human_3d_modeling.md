@@ -13,17 +13,17 @@ tags:
   - "体素网格"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SMVRT: Implicit Human 3D Modeling Using Sparse Multi-View Volumetric Reconstruction with Transformer Fusion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMVRT_Implicit_Human_3D_Modeling_Using_Sparse_Multi-View_Volumetric_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 稀疏多视图、隐式占据场、人体3D重建、Transformer特征融合、体素网格
+**关键词**: 稀疏多视图、隐式占据场、人体3D重建、Transformer特征融合、体素网格  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/)  
 
 ## 一句话总结
 SMVRT 用一个端到端、无模板的隐式占据场网络从稀疏多视图（2~8 张）重建穿衣人体，核心是在 2D 编码、2D→3D 体素构建、查询点解码三个阶段各放一个 Transformer 融合模块，让网络"挑选最该信的视角与特征"，在 THUman2.0/2.1、MultiGarment、MultiHuman 上把 Chamfer 距离做到约现有 SOTA 的一半。

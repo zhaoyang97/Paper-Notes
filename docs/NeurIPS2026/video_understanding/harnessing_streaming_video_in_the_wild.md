@@ -13,17 +13,17 @@ tags:
   - "实时推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Harnessing Streaming Video in the Wild
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/](https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.08615](https://arxiv.org/abs/2606.08615)  
 **代码**: [https://github.com/yaodingyu/StreamingHarness](https://github.com/yaodingyu/StreamingHarness)  
 **领域**: 视频理解  
-**关键词**: 流式视频理解, 视觉语言模型, 主动交互, 长程记忆, 实时推理
+**关键词**: 流式视频理解, 视觉语言模型, 主动交互, 长程记忆, 实时推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/](https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/)  
 
 ## 一句话总结
 本文提出了覆盖模型、推理框架与评测基准的全栈解决方案，构建了 248K 逐秒对齐的流式多轮数据集与非对称训练损失，打造了支持 12 小时上下文与秒级时延的三层记忆与前缀缓存推理框架 StreamingHarness，并在兼顾准确性与及时性的 Streaming-Eval 上刷新最佳表现。

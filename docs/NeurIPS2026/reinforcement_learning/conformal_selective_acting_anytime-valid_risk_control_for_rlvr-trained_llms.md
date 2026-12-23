@@ -13,17 +13,17 @@ tags:
   - "选择性执行"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Conformal Selective Acting: Anytime-Valid Risk Control for RLVR-Trained LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20270](https://arxiv.org/abs/2605.20270)  
 **代码**: [https://github.com/HamedKhosravi99/CSA-RLVR](https://github.com/HamedKhosravi99/CSA-RLVR)  
 **领域**: 强化学习  
-**关键词**: 强化学习验证奖励, 共形风险控制, 任意时刻有效性, 检验超鞅, 选择性执行
+**关键词**: 强化学习验证奖励, 共形风险控制, 任意时刻有效性, 检验超鞅, 选择性执行  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/)  
 
 ## 一句话总结
 针对基于可验证奖励强化学习（RLVR）微调的专业大模型在本地监管场景下的在线部署，提出构建于 Bonferroni 候选阈值网格上的 Ville 型检验超鞅 e-process 包装器 CSA，在自适应且分布非平稳的流上实现无须可交换性的任意时刻路径级选择性风险控制与最优认证速率。

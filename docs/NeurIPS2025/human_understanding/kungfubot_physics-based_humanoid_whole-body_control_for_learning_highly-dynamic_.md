@@ -13,17 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills
 
-**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/](https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12851](https://arxiv.org/abs/2506.12851)  
 **代码**: [项目主页](https://kungfu-bot.github.io)  
 **领域**: 视频理解  
-**关键词**: humanoid control, motion imitation, reinforcement-learning, adaptive tracking, sim-to-real
+**关键词**: humanoid control, motion imitation, reinforcement-learning, adaptive tracking, sim-to-real  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/](https://papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/)  
 
 ## 一句话总结
 

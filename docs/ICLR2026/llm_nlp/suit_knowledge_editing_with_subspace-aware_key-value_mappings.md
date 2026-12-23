@@ -12,17 +12,17 @@ tags:
   - "知识保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SUIT: Knowledge Editing with Subspace-Aware Key-Value Mappings
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/](https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qz3BkyyHWJ](https://openreview.net/forum?id=qz3BkyyHWJ)  
 **代码**: https://github.com/holi-lab/SUIT  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, locate-then-edit, 线性表示假设, 子空间约束, 知识保持
+**关键词**: 知识编辑, locate-then-edit, 线性表示假设, 子空间约束, 知识保持  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/](https://papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/)  
 
 ## 一句话总结
 SUIT 把 locate-then-edit 知识编辑里"随手算出来"的键向量 $k$ 和残差向量 $\delta$ 限制到"和这次编辑真正相关"的低维子空间里，从而在几乎不损失编辑成功率的前提下，大幅减少对无关知识的破坏——在 LLaMA3 / GPT-J / Qwen2.5 上的 Specificity 相比强基线 AlphaEdit 翻倍提升。

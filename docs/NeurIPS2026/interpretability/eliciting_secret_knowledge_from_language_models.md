@@ -13,16 +13,16 @@ tags:
   - "黑盒前缀攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Eliciting Secret Knowledge from Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/](https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.01070](https://arxiv.org/abs/2510.01070)  
 **领域**: 可解释性  
-**关键词**: 秘密知识诱导, 机制可解释性, 稀疏自编码器, 模型生物体, 黑盒前缀攻击
+**关键词**: 秘密知识诱导, 机制可解释性, 稀疏自编码器, 模型生物体, 黑盒前缀攻击  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/](https://papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/)  
 
 ## 一句话总结
 本文构建了三种隐藏特定事实或指令的模型生物体（Taboo 关键词、Base64 隐蔽侧向约束、用户潜在性别），系统评估了黑盒前缀续写与白盒机制可解释性（Logit Lens、SAE 特征稀疏检索）对小模型审计者提取大模型未言语化机密知识的有效性。

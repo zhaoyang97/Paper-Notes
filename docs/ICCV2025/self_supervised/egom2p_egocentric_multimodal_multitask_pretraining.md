@@ -16,17 +16,17 @@ tags:
   - "视频生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EgoM2P: Egocentric Multimodal Multitask Pretraining
 
-**网页版**: [https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.07886](https://arxiv.org/abs/2506.07886)  
 **代码**: [项目页](https://egom2p.github.io/)  
 **领域**: 自监督学习  
-**关键词**: 自我中心视觉, 多模态预训练, 多任务学习, 掩码建模, 注视预测, 相机追踪, 深度估计, 视频生成
+**关键词**: 自我中心视觉, 多模态预训练, 多任务学习, 掩码建模, 注视预测, 相机追踪, 深度估计, 视频生成  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/)  
 
 ## 一句话总结
 

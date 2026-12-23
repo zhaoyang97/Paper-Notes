@@ -13,17 +13,17 @@ tags:
   - "教育对话"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Codebook-Injected Dialogue Segmentation for Multi-Utterance Constructs Annotation: LLM-Assisted and Gold-Label-Free Evaluation
 
-**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.12061](https://arxiv.org/abs/2601.12061)  
 **代码**: https://github.com/National-Tutoring-Observatory/codebook-injected-segmentation (有)  
 **领域**: LLM评测  
-**关键词**: dialogue act 标注, codebook-injected 分割, LLM 标注, gold-free 评测, 教育对话
+**关键词**: dialogue act 标注, codebook-injected 分割, LLM 标注, gold-free 评测, 教育对话  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/)  
 
 ## 一句话总结
 论文把 dialogue act 标注重新定义为"先分段、再贴标签"的两步问题，提出 codebook-injected 的 LLM 分割（System 1）和 Dial-Start 的 DA-aware 检索增强（System 2）两种方案，并给出无需 gold boundary 的三类评测指标（segment 内一致性 / 相邻段差异性 / 人-AI 分布对齐），在 TalkMoves 和 CLASS-annotated 两套教学对话上证明：DA-aware 提示能让 LLM 切出更同质的 segment，但和 coherence-based baseline 各占不同评测维度，没有单一最优。

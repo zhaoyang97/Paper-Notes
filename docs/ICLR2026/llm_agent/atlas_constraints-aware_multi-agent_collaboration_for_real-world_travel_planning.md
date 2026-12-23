@@ -12,17 +12,17 @@ tags:
   - "多轮交互"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ATLAS: Constraints-Aware Multi-Agent Collaboration for Real-World Travel Planning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mIYGiBf9Pm](https://openreview.net/forum?id=mIYGiBf9Pm)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 多智能体, 约束满足, 旅行规划, 交错搜索, 多轮交互
+**关键词**: 多智能体, 约束满足, 旅行规划, 交错搜索, 多轮交互  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/)  
 
 ## 一句话总结
 ATLAS 把"带搜索的真实旅行规划"形式化成一个动态约束满足问题（CSP），用 5 个分工明确的 LLM 智能体（搜索、约束管理、规划、检查、搜索顾问）协同补全约束、迭代纠错、并在卡死时反过来指导搜索，把 TravelPlanner 最终通过率从 23.3% 提到 44.4%，并首次在带实时网络搜索的真实多轮场景里做到 84% 通过率。

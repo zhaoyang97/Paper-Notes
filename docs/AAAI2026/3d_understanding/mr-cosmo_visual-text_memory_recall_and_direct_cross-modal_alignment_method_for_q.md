@@ -13,17 +13,17 @@ tags:
   - "查询驱动分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MR-CoSMo: Visual-Text Memory Recall and Direct Cross-Modal Alignment Method for Query-Driven 3D Segmentation
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.20991](https://arxiv.org/abs/2506.20991)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D分割, 跨模态对齐, 视觉-文本记忆, 点云分割, 查询驱动分割
+**关键词**: 3D分割, 跨模态对齐, 视觉-文本记忆, 点云分割, 查询驱动分割  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/)  
 
 ## 一句话总结
 

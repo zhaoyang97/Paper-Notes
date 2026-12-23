@@ -13,18 +13,18 @@ tags:
   - "具身智能"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.10448](https://arxiv.org/abs/2603.10448)  
 **OpenReview**: [https://openreview.net/forum?id=KG3sjtKCP6](https://openreview.net/forum?id=KG3sjtKCP6)  
 **代码**: [https://dit4dit.github.io/](https://dit4dit.github.io/)  
 **领域**: 机器人  
-**关键词**: 机器人控制, 视频扩散模型, 流匹配, 逆动力学, 具身智能
+**关键词**: 机器人控制, 视频扩散模型, 流匹配, 逆动力学, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/)  
 
 ## 一句话总结
 提出端到端双扩散变换器架构 DiT4DiT，通过非对称三时间步的双流匹配目标联合优化视频动力学与动作预测，利用中间去噪隐藏特征直接驱动机械臂与人形机器人控制，在 LIBERO (98.6%) 与 RoboCasa-GR1 (50.8%) 取得前沿成功率并将样本效率提升超 10 倍。

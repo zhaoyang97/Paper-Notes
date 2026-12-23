@@ -13,17 +13,17 @@ tags:
   - "feed-forward"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FastGHA: Generalized Few-Shot 3D Gaussian Head Avatars with Real-Time Animation
 
-**网页版**: [https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/](https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.13837](https://arxiv.org/abs/2601.13837)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 3D Gaussian Splatting, head avatar, few-shot, real-time animation, feed-forward
+**关键词**: 3D Gaussian Splatting, head avatar, few-shot, real-time animation, feed-forward  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/](https://papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/)  
 
 ## 一句话总结
 提出 FastGHA，一个前馈式少样本 3D 高斯头部化身生成框架，从 4 张任意表情/视角的输入图像在 ~1 秒内重建可动画的 3D 高斯头部，支持 62 FPS 实时动画，在 Ava-256 上 PSNR 达到 22.5 dB（超越 Avat3r 的 20.7，且快 7.75 倍）。

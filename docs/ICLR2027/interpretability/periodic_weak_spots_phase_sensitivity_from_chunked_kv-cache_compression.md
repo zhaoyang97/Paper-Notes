@@ -13,17 +13,17 @@ tags:
   - "长上下文检索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36322](https://arxiv.org/abs/2609.36322)  
 **OpenReview**: [https://openreview.net/forum?id=2dhoYgHiC2](https://openreview.net/forum?id=2dhoYgHiC2)  
 **领域**: 可解释性  
-**关键词**: 相位敏感性, 分块 KV 缓存压缩, 相位特化, 因果干预, 长上下文检索
+**关键词**: 相位敏感性, 分块 KV 缓存压缩, 相位特化, 因果干预, 长上下文检索  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/)  
 
 ## 一句话总结
 本文首次揭示了采用分块 KV 缓存压缩的大语言模型存在周期性长上下文检索弱点（相位敏感性），在 DeepSeek-V4 系列模型上不同相位的检索准确率差距可达 40.2 个百分点，并通过从零预训练对照实验、KV 头因果消融与理想化归纳模型的梯度流理论，阐明了压缩门控在训练中自发形成的相位特化机制。

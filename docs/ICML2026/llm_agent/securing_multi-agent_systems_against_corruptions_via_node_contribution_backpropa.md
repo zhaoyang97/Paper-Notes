@@ -13,17 +13,17 @@ tags:
   - "PageRank"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Securing Multi-Agent Systems Against Corruptions via Node Contribution Backpropagation
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/](https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.19420](https://arxiv.org/abs/2510.19420)  
 **代码**: https://github.com/ChengcanWu/BPD  
 **领域**: LLM Agent  
-**关键词**: Multi-Agent System, 腐蚀攻击, 签名 DAG, 反向传播, PageRank
+**关键词**: Multi-Agent System, 腐蚀攻击, 签名 DAG, 反向传播, PageRank  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/](https://papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/)  
 
 ## 一句话总结
 BPD 把 LLM 多智能体系统的多轮交互重构成 "带符号有向无环图"，把每条消息打成 $\{-1, 0, 1\}$ 的同意 / 漠视 / 反对分数，再用 PageRank 式的一次反向拓扑传播算出每个 agent 对最终答案的贡献分，分数离群者直接判定为恶意 agent 并切掉其出边——免训练、单次查询即用、对动态拓扑天然鲁棒。

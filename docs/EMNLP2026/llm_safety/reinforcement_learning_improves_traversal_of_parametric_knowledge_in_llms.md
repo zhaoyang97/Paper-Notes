@@ -14,16 +14,16 @@ tags:
   - "提示工程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reinforcement Learning Improves Traversal of Parametric Knowledge in LLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1147/)  
 **领域**: 安全  
-**关键词**: 强化学习, 参数化知识检索, 层次遍历, 对齐税, 提示工程
+**关键词**: 强化学习, 参数化知识检索, 层次遍历, 对齐税, 提示工程  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/)  
 
 ## 一句话总结
 本文通过系统实验打破了"强化学习牺牲参数化记忆换取推理能力（对齐税）"的传统认知，揭示出 Instruct 模型的知识缺陷实质上是缺乏访问与层次遍历策略，而 RL 是通过迭代的策略内探索（on-policy exploration）内化了分层寻路策略，从而显著激活了模型内部潜藏的深层参数化知识。

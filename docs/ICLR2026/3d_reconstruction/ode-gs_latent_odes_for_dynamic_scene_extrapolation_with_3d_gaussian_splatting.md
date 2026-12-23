@@ -13,17 +13,17 @@ tags:
   - "序列预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ODE-GS: Latent ODEs for Dynamic Scene Extrapolation with 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XlRbpFj3lJ](https://openreview.net/forum?id=XlRbpFj3lJ)  
 **代码**: https://github.com/preacherwhite/ODE-GS (有)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 动态场景外推, 神经ODE, Latent ODE, 序列预测
+**关键词**: 3D高斯泼溅, 动态场景外推, 神经ODE, Latent ODE, 序列预测  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/)  
 
 ## 一句话总结
 ODE-GS 把动态 3D 高斯泼溅的"重建"和"未来预测"解耦：先训一个时间形变模型在观测窗口内生成高斯参数轨迹，再用 Transformer + 神经 ODE 在连续隐空间里把过去轨迹外推到未来时刻，从而摆脱"时间戳条件化"导致的分布外失效，在 D-NeRF / NVFi / HyperNeRF 上把外推指标平均提升约 19.8%。

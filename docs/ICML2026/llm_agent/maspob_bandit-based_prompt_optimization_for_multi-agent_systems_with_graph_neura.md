@@ -14,17 +14,17 @@ tags:
   - "黑盒优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MASPOB: 用 GNN 代理 + LinUCB + 坐标上升做多智能体提示优化
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.02630](https://arxiv.org/abs/2603.02630)  
 **代码**: https://github.com/HZ1008/MASPOB  
 **领域**: LLM Agent  
-**关键词**: MAS, prompt optimization, GAT, LinUCB, 坐标上升, 黑盒优化
+**关键词**: MAS, prompt optimization, GAT, LinUCB, 坐标上升, 黑盒优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/)  
 
 ## 一句话总结
 MASPOB 把多智能体系统的 prompt 优化看作预算紧缩的黑盒优化，用 GAT 代理模型捕获 workflow topology 下的 prompt 耦合、用 LinUCB 在嵌入空间算 epistemic uncertainty、用坐标上升把联合搜索拆成序贯单体问题，复杂度从 $\mathcal{O}(\prod |\mathcal{P}_i|)$ 降到 $\mathcal{O}(\sum |\mathcal{P}_i|)$；在 6 个基准（QA/Code/Math）上平均 80.58 超越 MIPRO 78.87、AFlow 78.52、IO 68.56。

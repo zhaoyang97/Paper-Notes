@@ -13,17 +13,17 @@ tags:
   - "VGGT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
 **关键词**: 对称检测, 单视图3D, 反射对称面, SfM自动标注, VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/)  
 
 ## 一句话总结
 针对"野外真实场景里检测 3D 反射对称面"这一空白，本文先用跨视角倒影匹配从 SfM 重建里自动标注出大规模地标对称数据集 ArchSym，再训练一个把对称面参数化成"相对预测几何的符号距离图"的单视图检测器，从单张 RGB 图里准确地、带尺度地定位对称面，显著超过现有 SOTA。

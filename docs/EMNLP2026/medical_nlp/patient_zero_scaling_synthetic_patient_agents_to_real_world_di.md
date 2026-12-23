@@ -13,17 +13,17 @@ tags:
   - "流行病学分布对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Patient-Zero: Scaling Synthetic Patient Agents to Real-World Distributions without Real Patient Data
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1149/)  
 **代码**: [https://github.com/thu-unicorn/Patient-Zero](https://github.com/thu-unicorn/Patient-Zero)  
 **领域**: 医疗 NLP  
-**关键词**: 虚拟患者智能体、从头合成医疗记录、双轨认知记忆、NLI 逻辑验证、流行病学分布对齐
+**关键词**: 虚拟患者智能体、从头合成医疗记录、双轨认知记忆、NLI 逻辑验证、流行病学分布对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/)  
 
 ## 一句话总结
 Patient-Zero 提出了一种无需真实病历的从头（ab initio）医疗智能体模拟框架，通过分层医学知识生成与流行病学属性分层采样打破隐私与多样性瓶颈，并构建基于语义-情景双轨认知记忆和 NLI 验证机制解决智能体在动态问诊中的稳定-可塑性困境。

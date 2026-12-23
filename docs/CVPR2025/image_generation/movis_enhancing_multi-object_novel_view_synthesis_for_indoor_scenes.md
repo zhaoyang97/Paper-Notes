@@ -13,17 +13,17 @@ tags:
   - "cross-view consistency"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MOVIS: Enhancing Multi-Object Novel View Synthesis for Indoor Scenes
 
-**网页版**: [https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11457](https://arxiv.org/abs/2412.11457)  
 **代码**: [项目页](https://jason-aplp.github.io/MOVIS/)  
 **领域**: 图像生成  
-**关键词**: novel view synthesis, multi-object, structure-aware diffusion, timestep scheduling, cross-view consistency
+**关键词**: novel view synthesis, multi-object, structure-aware diffusion, timestep scheduling, cross-view consistency  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/)  
 
 ## 一句话总结
 

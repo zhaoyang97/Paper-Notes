@@ -13,17 +13,17 @@ tags:
   - "masked rasterization"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MaskGaussian: Adaptive 3D Gaussian Representation from Probabilistic Masks
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/](https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.20522](https://arxiv.org/abs/2412.20522)  
 **代码**: [https://github.com/kaikai23/MaskGaussian](https://github.com/kaikai23/MaskGaussian)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 高斯剪枝, 概率mask, 渲染效率, masked rasterization
+**关键词**: 3D Gaussian Splatting, 高斯剪枝, 概率mask, 渲染效率, masked rasterization  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/](https://papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/)  
 
 ## 一句话总结
 

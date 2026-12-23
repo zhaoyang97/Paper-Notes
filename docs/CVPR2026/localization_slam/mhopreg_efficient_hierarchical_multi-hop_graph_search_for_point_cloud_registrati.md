@@ -13,17 +13,17 @@ tags:
   - "SE(3) 等变"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MHopReg: Efficient Hierarchical Multi-Hop Graph Search for Point Cloud Registration
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 几何匹配与定位  
-**关键词**: 点云配准, 外点剔除, 兼容性图, 多跳搜索, SE(3) 等变
+**关键词**: 点云配准, 外点剔除, 兼容性图, 多跳搜索, SE(3) 等变  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/)  
 
 ## 一句话总结
 MHopReg 把基于对应关系的点云配准外点剔除做成「分层多跳图搜索」：先用 SE(3) 等变图编码预测对应置信度，再用簇平衡种子采样保证碎片化内点也被覆盖，然后从种子出发沿兼容性图逐跳扩张内点，最后用兼顾几何一致性与空间覆盖度的分布感知排序选最优变换，在低重叠和大规模场景下兼顾精度与效率。

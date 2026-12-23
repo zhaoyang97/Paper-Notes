@@ -13,18 +13,18 @@ tags:
   - "认知启发架构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SayNext-Bench: Why Do LLMs Struggle with Next-Utterance Anticipation?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00327](https://arxiv.org/abs/2602.00327)  
 **OpenReview**: [https://openreview.net/forum?id=OOXhN5Y5Xz](https://openreview.net/forum?id=OOXhN5Y5Xz)  
 **代码**: [https://saynext.github.io/](https://saynext.github.io/)  
 **领域**: LLM 评测  
-**关键词**: 大语言模型评测, 下一句预判, 多模态对话, 启动因子, 认知启发架构
+**关键词**: 大语言模型评测, 下一句预判, 多模态对话, 启动因子, 认知启发架构  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/)  
 
 ## 一句话总结
 针对大语言模型在多模态人际对话中难以预判人类对方下一句发言的问题，本文提出了 SayNext-Bench 评测基准与多层级评测体系，并受认知心理学语义启动启发构建了融合显式启动令牌的双路径多模态模型 SayNext-Chat。

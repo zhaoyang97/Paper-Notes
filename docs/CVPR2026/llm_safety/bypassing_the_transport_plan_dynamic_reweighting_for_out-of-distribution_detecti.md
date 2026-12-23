@@ -13,17 +13,17 @@ tags:
   - "动态重加权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bypassing the Transport Plan: Dynamic Reweighting for Out-of-Distribution Detection with Optimal Transport
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/](https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Bypassing_the_Transport_Plan_Dynamic_Reweighting_for_Out-of-Distribution_Detection_with_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: OOD检测, 最优传输, 半监督学习, 开放集SSL, 动态重加权  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/](https://papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/)  
 
 ## 一句话总结
 针对开放集半监督学习中无 OOD 标签的难题，本文提出 DREW：把每个 batch 的 OOD 检测建模成半非平衡最优传输（SemiUOT），再通过"动态重加权"把它等价转换成经典 OT，直接从源分布权重里读出伪 OOD 分数——绕过求解整张传输计划 $\pi$，从而得到更准、更快、有理论误差界的伪标签来监督 OOD 检测头。

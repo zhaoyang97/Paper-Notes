@@ -13,17 +13,17 @@ tags:
   - "指代分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scenes as Tokens: Multi-Scale Normal Distributions Transform Tokenizer for General 3D Vision-Language Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Scenes_as_Tokens_Multi-Scale_Normal_Distributions_Transform_Tokenizer_for_General_CVPR_2026_paper.html)  
 **代码**: https://github.com/snldmt/NDTokenizer3D  
 **领域**: 多模态VLM  
-**关键词**: 3D VLM, 场景 tokenizer, Normal Distributions Transform, 多尺度, 指代分割
+**关键词**: 3D VLM, 场景 tokenizer, Normal Distributions Transform, 多尺度, 指代分割  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/)  
 
 ## 一句话总结
 NDTokenizer3D 用一套基于多尺度 Normal Distributions Transform（NDT）的三阶段场景 tokenizer，把高分辨率点云压成信息丰富的「场景 token」喂给 LLM，并让同一个解码器（MSDec）兼当用户交互接口和分割 mask 解码器，从而用一个统一模型同时做 3D 指代分割、视觉问答和密集描述，且在分割、QA、抗幻觉等任务上刷新通用型 3D VLM 的成绩。

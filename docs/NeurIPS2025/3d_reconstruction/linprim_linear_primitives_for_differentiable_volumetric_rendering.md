@@ -13,17 +13,17 @@ tags:
   - "3D高斯溅射"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LinPrim: Linear Primitives for Differentiable Volumetric Rendering
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.16312](https://arxiv.org/abs/2501.16312)  
 **代码**: [GitHub](https://nicolasvonluetzow.github.io/LinPrim/)  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 可微渲染, 体积渲染, 多面体基元, 3D高斯溅射
+**关键词**: 新视角合成, 可微渲染, 体积渲染, 多面体基元, 3D高斯溅射  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/)  
 
 ## 一句话总结
 

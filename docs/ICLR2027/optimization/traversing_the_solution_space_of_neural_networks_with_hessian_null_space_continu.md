@@ -13,18 +13,18 @@ tags:
   - "数值延拓"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Traversing the solution space of neural networks with Hessian Null Space Continuation
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/](https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38081](https://arxiv.org/abs/2609.38081)  
 **OpenReview**: [https://openreview.net/forum?id=zYACyuZGP5](https://openreview.net/forum?id=zYACyuZGP5)  
 **代码**: [https://ann-huang-0.github.io/Hessian-null-space-continuation](https://ann-huang-0.github.io/Hessian-null-space-continuation)  
 **领域**: 优化/理论  
-**关键词**: Hessian 零空间, 损失地形, 模式连通性, 表征多样性, 数值延拓
+**关键词**: Hessian 零空间, 损失地形, 模式连通性, 表征多样性, 数值延拓  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/](https://papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/)  
 
 ## 一句话总结
 本文提出可扩展的无矩阵方法 Hessian Null Space Continuation（HNC），利用局部二阶曲率的平坦子空间在保持输入输出功能不变的前提下连续遍历神经网络权重空间，在 RNN、ViT 与强化学习策略中揭示了远超标准梯度训练所见的多样化内部表征、动力学机制与行为策略。

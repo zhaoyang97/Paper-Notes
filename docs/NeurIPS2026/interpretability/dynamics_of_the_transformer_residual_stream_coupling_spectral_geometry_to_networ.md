@@ -13,16 +13,16 @@ tags:
   - "激活图拓扑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dynamics of the Transformer Residual Stream: Coupling Spectral Geometry to Network Topology
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14258](https://arxiv.org/abs/2605.14258)  
 **领域**: 可解释性  
-**关键词**: Transformer动力学, 雅可比谱几何, 非正规性梯度, 维度塌缩, 激活图拓扑
+**关键词**: Transformer动力学, 雅可比谱几何, 非正规性梯度, 维度塌缩, 激活图拓扑  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/)  
 
 ## 一句话总结
 通过对三类生产级大语言模型进行精确逐层雅可比特征分解与激活图社区检测，揭示了网络在训练后习得的深层非正规性旋转梯度与累积低秩瓶颈，并证实拓扑边界神经元对扰动的放大或抑制严格受局部算子类型所调控。

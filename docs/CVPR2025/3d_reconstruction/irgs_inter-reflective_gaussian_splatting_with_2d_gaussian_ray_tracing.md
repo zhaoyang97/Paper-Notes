@@ -13,17 +13,17 @@ tags:
   - "材质估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15867](https://arxiv.org/abs/2412.15867)  
 **代码**: [https://fudan-zvg.github.io/IRGS](https://fudan-zvg.github.io/IRGS)  
 **领域**: 重建与渲染  
-**关键词**: 逆渲染, 高斯泼溅, 光线追踪, 间接光照, 材质估计
+**关键词**: 逆渲染, 高斯泼溅, 光线追踪, 间接光照, 材质估计  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/)  
 
 ## 一句话总结
 本文提出IRGS框架，首次在高斯泼溅中集成完整渲染方程（无简化），通过提出的可微分2D高斯光线追踪技术实时计算入射光的可见性和间接辐射，在多个逆渲染基准上取得了显著优于先前方法的重光照和材质估计效果。

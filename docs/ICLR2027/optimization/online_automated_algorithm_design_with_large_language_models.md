@@ -13,17 +13,17 @@ tags:
   - "演化计算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Online Automated Algorithm Design with Large Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.25325](https://arxiv.org/abs/2609.25325)  
 **OpenReview**: [https://openreview.net/forum?id=mm4pTeeEST](https://openreview.net/forum?id=mm4pTeeEST)  
 **领域**: 优化/理论  
-**关键词**: 在线自动化算法设计, 黑盒优化, 大语言模型多智能体, 贝叶斯优化, 演化计算
+**关键词**: 在线自动化算法设计, 黑盒优化, 大语言模型多智能体, 贝叶斯优化, 演化计算  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/)  
 
 ## 一句话总结
 本文提出在线 LLM 自动化算法设计范式与多智能体框架 OnDesign，在黑盒优化运行过程中按当前搜索状态实时合成可执行算法（采集函数或子代生成算子）并动态演化状态分析指南，在贝叶斯优化、连续演化优化和混合变量演化优化的全部 17 个基准配置上均取得最优平均排名。

@@ -13,17 +13,17 @@ tags:
   - "分级控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Position: Embodied AI Requires a Privacy-Utility Trade-off
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05017](https://arxiv.org/abs/2605.05017)  
 **代码**: https://github.com/rminshen03/EAI_Privacy_Position  
 **领域**: 安全  
-**关键词**: embodied AI、隐私-效用 trade-off、SPINE 框架、生命周期隐私、分级控制
+**关键词**: embodied AI、隐私-效用 trade-off、SPINE 框架、生命周期隐私、分级控制  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/)  
 
 ## 一句话总结
 本文是一篇 position paper，主张具身 AI 的隐私不能用单阶段补丁解决，必须当作横跨 instruction / perception / planning / interaction 全生命周期的架构级动态控制信号，并提出 SPINE 框架，用 L1-L4 四级隐私分类矩阵在每个阶段联动调整智能体行为。

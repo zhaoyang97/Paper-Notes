@@ -12,17 +12,17 @@ tags:
   - "神经元均衡训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FedRAC: Rolling Submodel Allocation for Collaborative Fairness in Federated Learning
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/](https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FedRAC_Rolling_Submodel_Allocation_for_Collaborative_Fairness_in_Federated_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZiHuiWangpcl1/FedRAC  
 **领域**: 优化/理论  
-**关键词**: 联邦学习, 协作公平性, 子模型分配, 动态声誉, 神经元均衡训练
+**关键词**: 联邦学习, 协作公平性, 子模型分配, 动态声誉, 神经元均衡训练  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/](https://papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/)  
 
 ## 一句话总结
 FedRAC 通过"随训练进程动态拉开的声誉计算"+"按历史频率轮转构造子模型再按声誉分配"两个模块，既让贡献高的客户端拿到更好的子模型（公平），又保证全局模型每个神经元被均匀训练（不掉精度），在公平性和准确率上同时超过现有协作公平方法。

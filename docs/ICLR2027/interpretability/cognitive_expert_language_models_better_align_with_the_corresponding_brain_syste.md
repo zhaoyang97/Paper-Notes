@@ -13,17 +13,17 @@ tags:
   - "功能特异性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cognitive Expert Language Models Better Align with the Corresponding Brain Systems
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36239](https://arxiv.org/abs/2609.36239)  
 **OpenReview**: [https://openreview.net/forum?id=MpWfEs4E4v](https://openreview.net/forum?id=MpWfEs4E4v)  
 **领域**: 可解释性  
-**关键词**: 大语言模型表征, 脑对齐, 认知专家模型, fMRI 编码模型, 功能特异性
+**关键词**: 大语言模型表征, 脑对齐, 认知专家模型, fMRI 编码模型, 功能特异性  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/)  
 
 ## 一句话总结
 本文通过系统提示词和 LoRA 微调将大语言模型特化为六类认知领域专家，并在三个 fMRI 数据集与三个基座模型上证明：每类专家的内部表征都会选择性地更贴合对应功能脑区，且这种区域级对齐重塑不会改变全脑平均预测精度。

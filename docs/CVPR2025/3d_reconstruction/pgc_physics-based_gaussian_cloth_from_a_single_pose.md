@@ -13,17 +13,17 @@ tags:
   - "单帧重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PGC: Physics-Based Gaussian Cloth from a Single Pose
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20779](https://arxiv.org/abs/2503.20779)  
 **代码**: 无（项目页面: phys-gaussian-cloth.github.io）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯, 布料模拟, 物理渲染, 混合表示, 单帧重建
+**关键词**: 3D高斯, 布料模拟, 物理渲染, 混合表示, 单帧重建  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/)  
 
 ## 一句话总结
 

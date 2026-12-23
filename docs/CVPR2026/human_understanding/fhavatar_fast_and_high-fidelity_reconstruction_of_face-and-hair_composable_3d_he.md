@@ -13,17 +13,17 @@ tags:
   - "前馈重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FHAvatar: Fast and High-Fidelity Reconstruction of Face-and-Hair Composable 3D Head Avatar from Few Casual Captures
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_FHAvatar_Fast_and_High-Fidelity_Reconstruction_of_Face-and-Hair_Composable_3D_Head_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 3D 头部 avatar、3D 高斯、人脸-头发解耦、发丝高斯、前馈重建
+**关键词**: 3D 头部 avatar、3D 高斯、人脸-头发解耦、发丝高斯、前馈重建  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/)  
 
 ## 一句话总结
 FHAvatar 用一个前馈聚合 Transformer，从手机随手拍的几张照片在几分钟内重建出「人脸与头发可拆分组合」的 3D 高斯头部 avatar——人脸用 UV 平面高斯、头发用绑在头皮上的发丝高斯，两者在纹理空间显式解耦，支持实时驱动、发型迁移和贴图风格化编辑。

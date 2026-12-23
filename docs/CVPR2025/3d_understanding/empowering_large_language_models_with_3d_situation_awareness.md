@@ -13,17 +13,17 @@ tags:
   - "视角感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Empowering Large Language Models with 3D Situation Awareness
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23024](https://arxiv.org/abs/2503.23024)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D场景理解, 情境感知, LLM, 点云, 视角感知
+**关键词**: 3D场景理解, 情境感知, LLM, 点云, 视角感知  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/)  
 
 ## 一句话总结
 

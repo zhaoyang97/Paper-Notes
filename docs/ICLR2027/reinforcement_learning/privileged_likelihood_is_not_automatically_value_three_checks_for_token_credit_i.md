@@ -12,17 +12,17 @@ tags:
   - "数学推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Privileged Likelihood is not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.09263](https://arxiv.org/abs/2608.09263)  
 **OpenReview**: [https://openreview.net/forum?id=vhGIb7G58i](https://openreview.net/forum?id=vhGIb7G58i)  
 **领域**: 强化学习  
-**关键词**: 在线策略自蒸馏, 词元级信用分配, 特权似然分数, 强化学习, 数学推理
+**关键词**: 在线策略自蒸馏, 词元级信用分配, 特权似然分数, 强化学习, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/)  
 
 ## 一句话总结
 本文提出一套面向在线策略自蒸馏（OPSD）的三步诊断框架，从结果对齐、交叉拟合去自依赖以及损失到梯度传导三个维度证明并实证了「特权似然分数并不自动等价于词元动作价值」：在 AIME 2025 上该分数区分对错轨迹仅接近随机水平（AUC=0.505）且五种稠密训练配置均大幅落后于仅结果奖励的 GRPO（24.2%–33.9% vs 64.2%），而在 SciKnowEval Biology 上高区分度（AUC=0.813–0.924）则伴随 SDPO 的显著增益（+26.8–28.0 pp）。

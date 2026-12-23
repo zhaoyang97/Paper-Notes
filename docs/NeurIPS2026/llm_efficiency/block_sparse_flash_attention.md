@@ -13,17 +13,17 @@ tags:
   - "预填充加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Block Sparse Flash Attention
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2512.07011](https://arxiv.org/abs/2512.07011)  
 **代码**: [https://github.com/Danielohayon/Block-Sparse-Flash-Attention](https://github.com/Danielohayon/Block-Sparse-Flash-Attention)  
 **领域**: LLM 效率  
 **关键词**: 块稀疏注意力、精确分数门控、阈值校准、长上下文、预填充加速  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/)  
 
 ## 一句话总结
 

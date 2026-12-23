@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36535](https://arxiv.org/abs/2609.36535)  
 **OpenReview**: [https://openreview.net/forum?id=evM0uA9W71](https://openreview.net/forum?id=evM0uA9W71)  
 **领域**: Reasoning  
-**关键词**: LLM 自进化, 可学习信息增益, 自我退化, 代理语言模型, GRPO
+**关键词**: LLM 自进化, 可学习信息增益, 自我退化, 代理语言模型, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/)  
 
 ## 一句话总结
 本文提出系统级诊断指标「可学习信息增益」（$C_t$）及基于此的轻量调控框架 ATRI，通过小代理模型度量相邻轮次的新增信息，在轮内对新颖样本重加权、在轮间于信息耗尽前早停，并在 Qwen3-8B-Base 上将七项数学推理平均分提升至 58.94（超越 R-Diverse 2.45 分）。

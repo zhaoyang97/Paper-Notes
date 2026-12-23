@@ -13,16 +13,16 @@ tags:
   - "部分可观测交互"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Done, But Not Sure: Disentangling World Completion from Self-Termination in Embodied Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/](https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08747](https://arxiv.org/abs/2605.08747)  
 **领域**: 机器人  
-**关键词**: 具身智能评测, 终结承诺, 解耦评估, 语义自汇报, 部分可观测交互
+**关键词**: 具身智能评测, 终结承诺, 解耦评估, 语义自汇报, 部分可观测交互  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/](https://papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/)  
 
 ## 一句话总结
 针对传统具身基准将物理执行失败与终止决策失败混为一谈的弊端，本文提出评测框架 Vigil，在严格无环境反馈的原生第一人称交互下引入强制语义终结自汇报，将物理世界状态完成与基准成功解耦评分，系统揭示了不同具身智能体在终结承诺能力上的行为分化。

@@ -13,17 +13,17 @@ tags:
   - "物理对抗样本"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cheating Stereo Matching in Full-Scale: Physical Adversarial Attack against Binocular Depth Estimation
 
-**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14386](https://arxiv.org/abs/2511.14386)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 对抗攻击, 立体匹配, 双目深度估计, 3D纹理伪装, 物理对抗样本
+**关键词**: 对抗攻击, 立体匹配, 双目深度估计, 3D纹理伪装, 物理对抗样本  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/)  
 
 ## 一句话总结
 

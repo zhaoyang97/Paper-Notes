@@ -13,17 +13,17 @@ tags:
   - "物理感知学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Wave-Former: Through-Occlusion 3D Reconstruction via Wireless Shape Completion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dodds_Wave-Former_Through-Occlusion_3D_Reconstruction_via_Wireless_Shape_Completion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 毫米波感知, 遮挡穿透重建, 形状补全, 镜面反射, 物理感知学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/)  
 
 ## 一句话总结
 Wave-Former 用毫米波（mmWave）无线信号穿透纸箱、杂物等遮挡物，把"只能看到雷达正对面"的稀疏点云补全成隐藏物体的完整 3D 形状——靠的是一套把毫米波物理特性（镜面反射、各向异性可见性、强噪声）直接编进训练数据与损失的"物理感知形状补全"框架，从而**完全用合成点云训练**就能泛化到真实测量，在真实遮挡数据集上把召回率从 54% 提到 72%、精度保持 85%。

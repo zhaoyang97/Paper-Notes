@@ -13,18 +13,18 @@ tags:
   - "路径空间重要性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spectra: Exact Component Transport for Test-Time Prior Adaptation in Simulation-Based Inference
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08021](https://arxiv.org/abs/2610.08021)  
 **OpenReview**: [https://openreview.net/forum?id=H6BXp56mQj](https://openreview.net/forum?id=H6BXp56mQj)  
 **代码**: [https://github.com/TtoastXin/Spectra](https://github.com/TtoastXin/Spectra)  
 **领域**: 优化/理论  
-**关键词**: 基于模拟的推断, 扩散模型, 测试时先验自适应, 精确分数传输, 路径空间重要性采样
+**关键词**: 基于模拟的推断, 扩散模型, 测试时先验自适应, 精确分数传输, 路径空间重要性采样  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/)  
 
 ## 一句话总结
 本文提出 Spectra，一种针对预训练扩散式基于模拟推断（SBI）模型的测试时先验自适应方法：利用精确分数传输恒等式，无需重新模拟、微调或计算网络雅可比，仅凭单次变换后的冻结模型查询即可在闭式下获得新先验对应的后验分数，并通过正混合组合与路径空间权重估计扩展到更丰富的先验变化，在六个 SBI 基准上显著优于 PriorGuide 且在线采样提速 2.4-3.2 倍。

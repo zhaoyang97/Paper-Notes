@@ -12,17 +12,17 @@ tags:
   - "动作条件预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling
 
-**网页版**: [https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/](https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.09456](https://arxiv.org/abs/2612.09456)  
 **代码**: [https://github.com/jameszhou-gl/HiSAR](https://github.com/jameszhou-gl/HiSAR)  
 **领域**: 时间序列  
 **关键词**: 电子健康记录、世界模型、层级表示、动作条件预测、时间序列  
+**网页版**: [https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/](https://papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/)  
 
 ## 一句话总结
 

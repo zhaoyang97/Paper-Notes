@@ -13,17 +13,17 @@ tags:
   - "关键帧管理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ODGS-SLAM: Omnidirectional Gaussian Splatting SLAM
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)  
 **代码**: 待确认（作者称源码与数据集将开放，需联系作者获取链接）  
 **领域**: 几何匹配与定位  
-**关键词**: SLAM, 全向相机, 3D高斯泼溅, 等距柱状投影, 关键帧管理
+**关键词**: SLAM, 全向相机, 3D高斯泼溅, 等距柱状投影, 关键帧管理  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/)  
 
 ## 一句话总结
 ODGS-SLAM 是首个把 3D 高斯泼溅（3DGS）作为统一表示用于全向（360° 全景）相机 SLAM 的系统：它给 3DGS-SLAM 的反传管线补上等距柱状投影下对相机位姿的解析梯度、用纬度加权抵消赤道-极点畸变、再用一套基于图分析的关键帧移除策略压内存，从而在全景输入上同时完成相机跟踪与稠密建图，跟踪精度（ATE RMSE）统计显著优于现有全向及透视 3DGS-SLAM 方法。

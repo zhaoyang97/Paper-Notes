@@ -13,16 +13,16 @@ tags:
   - "向量量化码本"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Topology-aware Feature Propagation for Unsupervised Non-rigid Point Cloud Correspondence
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Topology-aware_Feature_Propagation_for_Unsupervised_Non-rigid_Point_Cloud_Correspondence_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  
-**关键词**: 非刚体点云对应, 无监督学习, 形状拓扑, 特征传播, 向量量化码本
+**关键词**: 非刚体点云对应, 无监督学习, 形状拓扑, 特征传播, 向量量化码本  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/)  
 
 ## 一句话总结
 针对无监督非刚体点云对应中"按空间邻近传播特征会把物理上不相连的部位连起来"的痛点，本文提出学习对形变鲁棒的**形状拓扑**，用拓扑置信权重 + 拓扑感知 Transformer 在"由粗到细"管线里传播特征，并辅以向量量化码本优化，在四个基准上取得 SOTA。

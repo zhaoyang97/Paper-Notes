@@ -7,17 +7,17 @@ tags:
   - "遥感"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models
 
-- **网页版**: [https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/)
 - **会议**: ICML 2025 (Spotlight)
 - **arXiv**: [2501.00316](https://arxiv.org/abs/2501.00316)
 - **代码**: [GitHub - MapEval](https://github.com/MapEval)
 - **领域**: 遥感 / 地理空间推理
 - **关键词**: Geo-Spatial Reasoning, Benchmark, Foundation Models, Map-Based QA, LLM Evaluation
+- **网页版**: [https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/)
 
 ## 一句话总结
 

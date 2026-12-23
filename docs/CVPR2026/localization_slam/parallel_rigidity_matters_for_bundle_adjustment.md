@@ -13,17 +13,17 @@ tags:
   - "视图图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Parallel Rigidity Matters for Bundle Adjustment
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/](https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Manam_Parallel_Rigidity_Matters_for_Bundle_Adjustment_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 光束法平差, 平行刚性, 结构从运动, 唯一可解性, 视图图
+**关键词**: 光束法平差, 平行刚性, 结构从运动, 唯一可解性, 视图图  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/](https://papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/)  
 
 ## 一句话总结
 本文用「平行刚性（parallel rigidity）」理论第一次系统回答了「光束法平差（BA）的解何时唯一」这个被长期忽视的基础问题——把相机平移与三维点的联合优化看成一个二部图上的方向约束问题，设计 GPRBA 算法通过相机间视图图高效提取「通用平行刚性」子图，接进全局 SfM 流水线 GLOMAP 后能干净地剔除被独立缩放而摆错位置的相机与三维点。

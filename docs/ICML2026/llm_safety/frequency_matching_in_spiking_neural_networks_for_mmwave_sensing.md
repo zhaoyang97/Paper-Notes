@@ -13,17 +13,17 @@ tags:
   - "神经动力学-数据对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Frequency Matching in Spiking Neural Networks for mmWave Sensing
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09983](https://arxiv.org/abs/2605.09983)  
 **代码**: [GitHub](https://github.com/yudi-mars/Soul)  
 **领域**: 安全  
-**关键词**: LIF 神经元、IIR 低通滤波、毫米波感知、判别频谱、神经动力学-数据对齐
+**关键词**: LIF 神经元、IIR 低通滤波、毫米波感知、判别频谱、神经动力学-数据对齐  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/)  
 
 ## 一句话总结
 本文从「机制-数据对齐」角度证明 LIF 脉冲神经元等价于一个一阶 IIR 低通滤波器，并提出根据毫米波信号的判别频谱来设定膜衰减系数 $\beta$，使 SNN 在四个常用 mmWave 数据集上平均比 ANN 提高 6.22% 精度并降低 3.64× 理论能耗。

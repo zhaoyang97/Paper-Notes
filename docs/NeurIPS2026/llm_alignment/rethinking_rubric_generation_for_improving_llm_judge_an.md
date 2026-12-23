@@ -13,17 +13,17 @@ tags:
   - "递归分解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05125](https://arxiv.org/abs/2602.05125)  
 **代码**: [https://github.com/meta-llama/llama-models](https://github.com/meta-llama/llama-models)  
 **领域**: 大模型对齐  
-**关键词**: LLM Judge, 奖励建模, Rubric生成, 强化微调 (RFT), 递归分解
+**关键词**: LLM Judge, 奖励建模, Rubric生成, 强化微调 (RFT), 递归分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/)  
 
 ## 一句话总结
 针对开放式任务中评测准则（Rubric）粗糙、维度混叠及冗余相关性强导致 LLM 裁判失准与强化微调奖励崩溃的问题，本文提出了递归细化与白化加权框架 RRD，显著提升了偏好判断准确率与下游策略对齐效果。

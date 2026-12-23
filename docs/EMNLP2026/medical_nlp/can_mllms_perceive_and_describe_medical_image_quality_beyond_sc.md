@@ -14,17 +14,17 @@ tags:
   - "低层视觉推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1129/)  
 **代码**: [https://github.com/liujiyaoFDU/MedQ-Bench](https://github.com/liujiyaoFDU/MedQ-Bench)  
 **领域**: 医疗自然语言处理  
-**关键词**: 医学图像质量评估, 多模态大语言模型, MedQ-Bench, 感知描述范式, 低层视觉推理
+**关键词**: 医学图像质量评估, 多模态大语言模型, MedQ-Bench, 感知描述范式, 低层视觉推理  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/)  
 
 ## 一句话总结
 MedQ-Bench 构建了首个涵盖 5 种成像模态、40 余种退化类型及 3,308 张图像的医学图像质量评估（IQA）多模态基准，提出解耦“低层感知辨识”与“专家级诊断描述”的全新范式，评测 23 个前沿 MLLM 揭示出当前模型在轻度退化感知与细粒度成对对比上的严重瓶颈，并尖锐指出医学专用大模型普遍存在“以诊断偏置掩盖质量缺陷”的系统性失效。

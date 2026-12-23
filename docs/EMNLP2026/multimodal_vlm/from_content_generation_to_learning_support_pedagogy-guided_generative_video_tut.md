@@ -14,16 +14,16 @@ tags:
   - "概念误区纠正"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1096/)  
 **领域**: 多模态VLM  
-**关键词**: 教学视频生成, 多模态大模型, 教学法引导, 交互式答疑辅导, 概念误区纠正
+**关键词**: 教学视频生成, 多模态大模型, 教学法引导, 交互式答疑辅导, 概念误区纠正  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/)  
 
 ## 一句话总结
 华东师范大学与新加坡国立大学提出 PIVOT 框架，将 STEM 教学视频生成从单纯的内容合成重构为以学习者为中心的教学支持系统，通过三阶段教学法规划、多模态形式化验证沙箱与错误驱动的自适应补救视频生成，显著提升了视觉教学的逻辑性与概念纠错效果。

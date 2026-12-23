@@ -13,17 +13,17 @@ tags:
   - "边缘端量化加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Long-WAM: Scaling the Context of World-Action Models
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10528](https://arxiv.org/abs/2610.10528)  
 **OpenReview**: [https://openreview.net/forum?id=woSV2K2ZBG](https://openreview.net/forum?id=woSV2K2ZBG)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界-动作模型, 长上下文扩展, 自回归视频预训练, 异步实时控制, 边缘端量化加速
+**关键词**: 世界-动作模型, 长上下文扩展, 自回归视频预训练, 异步实时控制, 边缘端量化加速  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/)  
 
 ## 一句话总结
 本文提出面向实时机器人控制的长上下文世界-动作模型框架 Long-WAM，通过先做机器人领域自回归视频预训练再保持因果结构适配动作、并协同设计流式因果 VAE 与 NVFP4 边缘端加速，在 RoboCasa GR-1 上将 0–19.2 秒上下文扩展带来 63.3%→78.7% 的成功率跃升，且在 RTX 5090 上以 107.4 ms 完成含未来视频潜变量预测的端到端动作块推理。

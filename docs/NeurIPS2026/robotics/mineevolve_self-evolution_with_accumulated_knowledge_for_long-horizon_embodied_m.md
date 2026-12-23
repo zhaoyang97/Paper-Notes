@@ -13,18 +13,18 @@ tags:
   - "局部计划修复"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MineEvolve: Self-Evolution with Accumulated Knowledge for Long-Horizon Embodied Minecraft Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.13131](https://arxiv.org/abs/2603.13131)  
 **OpenReview**: [https://openreview.net/forum?id=7Szr25wtMg](https://openreview.net/forum?id=7Szr25wtMg)  
 **代码**: [https://github.com/xzw-ustc/MC-MineEvolve](https://github.com/xzw-ustc/MC-MineEvolve)  
 **领域**: 机器人  
-**关键词**: 具身智能, Minecraft智能体, 自我演化, 行为知识库, 局部计划修复
+**关键词**: 具身智能, Minecraft智能体, 自我演化, 行为知识库, 局部计划修复  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/)  
 
 ## 一句话总结
 MineEvolve 提出了一种无需更新大模型权重的具身自演化框架，通过监控器将交互执行压缩为类型化反馈，自动诱导可复用技能与故障补救措施，并在长程依赖任务中实现前缀冻结的局部计划修复。

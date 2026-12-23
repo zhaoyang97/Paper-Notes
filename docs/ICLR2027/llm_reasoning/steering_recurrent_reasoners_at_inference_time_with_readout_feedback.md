@@ -13,17 +13,17 @@ tags:
   - "测试时计算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Steering Recurrent Reasoners at Inference Time with Readout Feedback
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24136](https://arxiv.org/abs/2608.24136)  
 **OpenReview**: [https://openreview.net/forum?id=uGG2zuJPp4](https://openreview.net/forum?id=uGG2zuJPp4)  
 **领域**: LLM 推理  
-**关键词**: 循环推理模型, 推理时控制, 读出反馈, 潜空间聚类, 测试时计算
+**关键词**: 循环推理模型, 推理时控制, 读出反馈, 潜空间聚类, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/)  
 
 ## 一句话总结
 本文提出不重训模型的闭环推理时干预方法 Readout Feedback（RoFB），将循环推理模型每步的中间读出概率转化为潜空间 token 间的排斥耦合力，在 AKOrN、ItrSA++、TRM 与 Sudoku、Maze 的 6 组模型-任务配对中于 4 组取得超越更长步数与多轨迹投票基线的显著提升。

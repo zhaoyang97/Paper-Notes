@@ -13,17 +13,17 @@ tags:
   - "视角一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HandDreamer: Zero-Shot Text to 3D Hand Model Generation using Corrective Hand Shape Guidance
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/](https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rosh_HandDreamer_Zero-Shot_Text_to_3D_Hand_Model_Generation_using_Corrective_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 人体理解  
-**关键词**: 文本到3D手部生成, Score Distillation Sampling, MANO先验, ControlNet手骨架引导, 视角一致性
+**关键词**: 文本到3D手部生成, Score Distillation Sampling, MANO先验, ControlNet手骨架引导, 视角一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/](https://papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/)  
 
 ## 一句话总结
 HandDreamer 是首个零样本「文本→3D 手模型」方法：先用 MANO 手模型做低分初始化、再用 2D 手骨架作 ControlNet 条件压缩概率分布的模式数，并新增一个 corrective hand shape (CHS) loss 在 SDS 全程纠正几何，从而在不引入 Janus 多面伪影的前提下生成视角一致、细节丰富、可绑定动画的 3D 手。

@@ -13,17 +13,17 @@ tags:
   - "梯度均衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # H²A²: Homogeneity-Aware and Heterogeneity-Aware Feature Perception for Unified Indoor 3D Object Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_H2A2_Homogeneity-Aware_and_Heterogeneity-Aware_Feature_Perception_for_Unified_Indoor_3D_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
 **关键词**: 室内3D检测, 跨场景联合训练, 同质/异质特征, 稀疏卷积核选择, 梯度均衡  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/)  
 
 ## 一句话总结
 作者发现室内 3D 检测里线/面/角这类基础几何结构会在不同场景诱发**高度一致的稀疏卷积核偏移响应**（同质特征），而场景特有结构则产生异质响应；H²A² 用一套结构感知的卷积核选择机制（SF-KS）在每个偏移位置上动态决定该用"跨场景共享核"还是"场景专属核"，再配一个梯度范数均衡算法（NGH）稳住多源联合训练，在 ScanNet/SUN RGB-D/S3DIS 上比强基线 TR3D 普遍涨 1~7.6 mAP。

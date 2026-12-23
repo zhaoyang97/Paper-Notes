@@ -13,17 +13,17 @@ tags:
   - "双系统策略"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spatially Guided Training for Vision-Language-Action Model
 
-**网页版**: [https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eKhOrQWAVJ](https://openreview.net/forum?id=eKhOrQWAVJ)  
 **代码**: https://internrobotics.github.io/internvla-m1.github.io  
 **领域**: 机器人 / VLA 训练  
 **关键词**: 视觉语言动作模型, 空间 grounding, 机器人操作, spatial prompting, 双系统策略  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/)  
 
 ## 一句话总结
 

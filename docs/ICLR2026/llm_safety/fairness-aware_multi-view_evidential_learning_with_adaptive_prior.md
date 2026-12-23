@@ -13,17 +13,17 @@ tags:
   - "自适应先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fairness-Aware Multi-view Evidential Learning with Adaptive Prior
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VaqTJ5srKa](https://openreview.net/forum?id=VaqTJ5srKa)  
 **代码**: 已作为补充材料上传（论文未给出公开 GitHub 链接）  
 **领域**: 安全  
-**关键词**: 证据深度学习, 多视图融合, 类别不平衡, 公平性, 自适应先验
+**关键词**: 证据深度学习, 多视图融合, 类别不平衡, 公平性, 自适应先验  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/)  
 
 ## 一句话总结
 针对多视图证据学习中"样本更倾向于把支持证据分给数据多的类、导致不确定性估计不公平"这一被忽视的问题，本文提出 FAML：用**基于训练轨迹的自适应先验**替代证据深度学习里固定的均匀先验、加上**公平性约束**和**视图意见对齐**，在六个真实多视图数据集上同时提升了分类精度（尤其尾部类）和不确定性可靠性。

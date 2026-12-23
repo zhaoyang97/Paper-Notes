@@ -13,17 +13,17 @@ tags:
   - "实时渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AAA-Gaussians: Anti-Aliased and Artifact-Free 3D Gaussian Rendering
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/](https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.12811](https://arxiv.org/abs/2504.12811)  
 **代码**: [https://github.com/DerThomy/AAA-Gaussians](https://github.com/DerThomy/AAA-Gaussians)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯喷溅, 抗锯齿, 伪影消除, 视锥体裁剪, 实时渲染
+**关键词**: 3D高斯喷溅, 抗锯齿, 伪影消除, 视锥体裁剪, 实时渲染  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/](https://papernotes.org/ICCV2025/3d_reconstruction/aaa-gaussians_anti-aliased_and_artifact-free_3d_gaussian_rendering/)  
 
 ## 一句话总结
 AAA-Gaussians提出了一种统一的3D高斯光栅化框架，通过自适应3D平滑滤波器、视空间透视正确边界计算和基于视锥体的3D裁剪，在单一框架内同时解决了3DGS的锯齿、投影畸变和闪烁三大顽疾，在分布外视角评估中大幅领先其他方法，同时保持实时渲染性能。

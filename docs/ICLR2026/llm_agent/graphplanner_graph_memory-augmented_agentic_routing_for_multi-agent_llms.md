@@ -13,16 +13,16 @@ tags:
   - "工作流生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GraphPlanner: Graph Memory-Augmented Agentic Routing for Multi-Agent LLMs
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/ulab-uiuc/GraphPlanner](https://github.com/ulab-uiuc/GraphPlanner)  
 **领域**: LLM Agent  
 **关键词**: LLM 路由, 多智能体协作, 异构图记忆, 强化学习, 工作流生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/)  
 
 ## 一句话总结
 GraphPlanner 把多模型 LLM 路由从"选一个模型"升级为"生成一条多智能体工作流"，用异构图记忆网络 GARNet 同时编码当前工作流与历史交互，并用 PPO 联合优化任务效果与计算开销，在 14 个任务上准确率最高提升 9.3% 而 GPU 训练开销从 186 GiB 降到 1 GiB。

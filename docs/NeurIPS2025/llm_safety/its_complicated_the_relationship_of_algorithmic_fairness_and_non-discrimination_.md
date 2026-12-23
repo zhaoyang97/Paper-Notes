@@ -13,17 +13,17 @@ tags:
   - "标准化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # It's Complicated: The Relationship of Algorithmic Fairness and Non-Discrimination Provisions for High-Risk Systems in the EU AI Act
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/](https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.12962](https://arxiv.org/abs/2501.12962)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: EU AI Act, 高风险AI系统, 算法公平性, 反歧视法, 标准化
+**关键词**: EU AI Act, 高风险AI系统, 算法公平性, 反歧视法, 标准化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/](https://papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/)  
 
 ## 一句话总结
 

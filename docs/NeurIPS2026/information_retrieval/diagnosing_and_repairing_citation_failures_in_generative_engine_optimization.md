@@ -13,17 +13,17 @@ tags:
   - "结构化基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diagnosing and Repairing Citation Failures in Generative Engine Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.09296](https://arxiv.org/abs/2603.09296)  
 **代码**: [https://github.com/zhihuat/agentgeo](https://github.com/zhihuat/agentgeo)  
 **领域**: 信息检索/RAG  
-**关键词**: 生成式引擎优化, 引用归因, 智能体系统, 失败归因分类, 结构化基准
+**关键词**: 生成式引擎优化, 引用归因, 智能体系统, 失败归因分类, 结构化基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/)  
 
 ## 一句话总结
 本文将生成式引擎优化（GEO）从通用重写转向“失败诊断与靶向修复”，提出涵盖抓取、解析与生成全链路的引用失败分类法与 AgentGEO 智能体系统，仅修改 5% 的页面内容即可实现超过 40% 的相对引用率提升。

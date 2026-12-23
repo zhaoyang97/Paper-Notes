@@ -13,17 +13,17 @@ tags:
   - "模型压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mobile-GS: Real-time Gaussian Splatting for Mobile Devices
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vRegY0pgvQ](https://openreview.net/forum?id=vRegY0pgvQ)  
 **代码**: [https://xiaobiaodu.github.io/mobile-gs-project/](https://xiaobiaodu.github.io/mobile-gs-project/)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 实时渲染, 移动端部署, 免排序渲染, 模型压缩  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
 
 ## 一句话总结
 Mobile-GS 通过"深度感知的免排序渲染 + 神经视角增强 + 一阶 SH 蒸馏 + 神经向量量化 + 贡献度剪枝"五件套，把 3DGS 压到 4.6 MB 并在桌面端跑到 1100+ FPS，首次在骁龙 8 Gen 3 手机上实现 116 FPS 的实时高斯泼溅渲染。

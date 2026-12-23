@@ -14,17 +14,17 @@ tags:
   - "随机逼近"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Computing Equilibria in Games with Stochastic Action Sets
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/](https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.16234](https://arxiv.org/abs/2602.16234)  
 **OpenReview**: [https://openreview.net/forum?id=pQ2RUGx1FY](https://openreview.net/forum?id=pQ2RUGx1FY)  
 **领域**: 学习理论  
-**关键词**: 随机动作集博弈, 纳什均衡, 紧凑策略表示, 排序遗憾, CAT-FTPL, 随机逼近
+**关键词**: 随机动作集博弈, 纳什均衡, 紧凑策略表示, 排序遗憾, CAT-FTPL, 随机逼近  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/](https://papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/)  
 
 ## 一句话总结
 本文提出随机动作集博弈（GSAS），在玩家动作可用性相互独立的假设下证明了两人零和 GSAS 的近似纳什均衡可用规模仅 $O(|A_i|)$ 的紧凑权重向量表示，并设计了基于排序遗憾最小化的 CAT-FTPL 与鲁棒随机逼近（RSA）两阶段算法，在仅需采样访问的条件下以多项式复杂度求解大规模（$350\times 350$）博弈的近似均衡。

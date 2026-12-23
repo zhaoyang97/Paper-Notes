@@ -13,16 +13,16 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CAC: Advancing Video Reward Models via Hierarchical Spatiotemporal Concentrating
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11723](https://arxiv.org/abs/2605.11723)  
 **领域**: 多模态VLM  
-**关键词**: 视频奖励模型, 稀疏时空异常定位, 层次化两轮聚焦, 强化学习, GRPO
+**关键词**: 视频奖励模型, 稀疏时空异常定位, 层次化两轮聚焦, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/)  
 
 ## 一句话总结
 针对生成视频中微弱且在时空上高度稀疏的结构、物理与运动异常，提出基于视觉语言模型的粗到细两轮聚焦奖励模型 CaC，配合三阶段渐进式训练与过程级时空 IoU 奖励，并在下游生成对齐中将视频异常率降低 11.7%。

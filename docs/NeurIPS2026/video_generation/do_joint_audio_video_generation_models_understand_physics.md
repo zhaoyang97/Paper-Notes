@@ -13,17 +13,17 @@ tags:
   - "智能体评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do Joint Audio-Video Generation Models Understand Physics?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07061](https://arxiv.org/abs/2605.07061)  
 **代码**: [https://github.com/ZijunCui02/AV-Phys-Bench](https://github.com/ZijunCui02/AV-Phys-Bench)  
 **领域**: 视频生成  
-**关键词**: 音视频联合生成, 物理常识基准, 跨模态物理一致性, 动态场景演化, 智能体评估
+**关键词**: 音视频联合生成, 物理常识基准, 跨模态物理一致性, 动态场景演化, 智能体评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/)  
 
 ## 一句话总结
 提出了首个评估音视频联合生成模型物理常识的基准 AV-Phys Bench，定义了场景演化三级分类法与跨模态物理一致性评测细则，并构建结合音频数字信号处理工具的 AV-Phys Agent，揭示出当前生成模型在动态转折与逆向物理下性能严重崩溃的本质瓶颈。

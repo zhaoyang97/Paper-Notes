@@ -13,18 +13,18 @@ tags:
   - "无光流对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MambaVF: State Space Model for Efficient Video Fusion
 
-**网页版**: [https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.06017](https://arxiv.org/abs/2602.06017)  
 **OpenReview**: [https://openreview.net/forum?id=QXTxI3zaeQ](https://openreview.net/forum?id=QXTxI3zaeQ)  
 **论文**: [Project Page](https://mambavf.github.io)  
 **领域**: 图像恢复  
-**关键词**: 视频融合, 状态空间模型, Mamba, 时空建模, 无光流对齐
+**关键词**: 视频融合, 状态空间模型, Mamba, 时空建模, 无光流对齐  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/)  
 
 ## 一句话总结
 本文提出首个基于状态空间模型（SSM）的无光流统一视频融合框架 MambaVF，通过互状态融合编码器与八向时空双向扫描替代光流估计与特征扭曲，在 VF-Bench 四大任务上达到或超越 UniVF 的融合质量，同时仅需 5.7% 参数量与 13.4% FLOPs，推理提速 2.1 倍。

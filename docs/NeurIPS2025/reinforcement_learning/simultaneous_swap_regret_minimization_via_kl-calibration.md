@@ -13,17 +13,17 @@ tags:
   - "Blum-Mansour Reduction"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Simultaneous Swap Regret Minimization via KL-Calibration
 
-**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.16387](https://arxiv.org/abs/2502.16387)  
 **代码**: 无  
 **领域**: 在线学习 / 校准理论  
-**关键词**: Swap Regret, KL-Calibration, Proper Loss, Online Forecasting, Blum-Mansour Reduction
+**关键词**: Swap Regret, KL-Calibration, Proper Loss, Online Forecasting, Blum-Mansour Reduction  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
 
 ## 一句话总结
 

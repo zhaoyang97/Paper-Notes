@@ -13,17 +13,17 @@ tags:
   - "图像损坏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo
 
-**网页版**: [https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RebPBMrMmk](https://openreview.net/forum?id=RebPBMrMmk)  
 **代码**: 集成于 [https://spring-benchmark.org/](https://spring-benchmark.org/)  
 **领域**: 几何匹配与定位  
-**关键词**: 光流, 场景流, 立体匹配, 鲁棒性基准, 图像损坏
+**关键词**: 光流, 场景流, 立体匹配, 鲁棒性基准, 图像损坏  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/)  
 
 ## 一句话总结
 本文提出 RobustSpring——首个面向光流 / 场景流 / 立体匹配（稠密匹配）的图像损坏鲁棒性基准，把 20 种损坏以时间 / 双目 / 深度一致的方式注入高分辨率 Spring 数据集，配上一个基于 Lipschitz 连续性、与精度解耦的损坏鲁棒性指标，对 17 个模型做了首轮评测，揭示出"精度高 ≠ 鲁棒"的隐藏短板。

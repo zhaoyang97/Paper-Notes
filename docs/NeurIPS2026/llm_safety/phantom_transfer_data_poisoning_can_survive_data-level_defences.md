@@ -12,18 +12,18 @@ tags:
 - 模型审计
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Phantom Transfer: Data Poisoning Can Survive Data-Level Defences
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04899](https://arxiv.org/abs/2602.04899)  
 **OpenReview**: [https://openreview.net/forum?id=uqYXmNMqRZ](https://openreview.net/forum?id=uqYXmNMqRZ)  
 **代码**: [https://github.com/tolgadur/phantom-transfer](https://github.com/tolgadur/phantom-transfer)  
 **领域**: 安全  
-**关键词**: 数据投毒, 潜意识学习, 泛化型攻击, 数据级防御, 模型审计
+**关键词**: 数据投毒, 潜意识学习, 泛化型攻击, 数据级防御, 模型审计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/)  
 
 ## 一句话总结
 提出了泛化型数据投毒攻击 Phantom Transfer，通过教师模型诱导隐藏情感并过滤显式关键词，使植入的情感或后门能够跨不同架构学生模型迁移，并彻底抵御包括改写与先知判断在内的11种数据级防御。

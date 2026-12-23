@@ -13,17 +13,17 @@ tags:
   - "重要性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A General Framework for Black-Box Attacks Under Cost Asymmetry
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G1fFulgfd8](https://openreview.net/forum?id=G1fFulgfd8)  
 **代码**: https://github.com/mahdisalmani/Asymmetric-Attacks  
 **领域**: 安全  
-**关键词**: 决策型黑盒攻击, 成本不对称, 边界搜索, 梯度估计, 重要性采样
+**关键词**: 决策型黑盒攻击, 成本不对称, 边界搜索, 梯度估计, 重要性采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/)  
 
 ## 一句话总结
 针对"不同查询代价不一样"（如向 NSFW 检测器提交违规图片会触发封号）的现实场景，本文提出一个能适配**任意成本比 $c^\star$** 的决策型黑盒攻击通用框架：用非对称搜索 AS 替换二分搜索、用非对称梯度估计 AGREST 替换标准蒙特卡洛梯度估计，在不丢弃原攻击核心组件的前提下把总查询成本压到最低，扰动范数最多再降 40%。

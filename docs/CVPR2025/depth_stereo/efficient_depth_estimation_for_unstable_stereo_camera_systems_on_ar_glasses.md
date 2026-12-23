@@ -13,17 +13,17 @@ tags:
   - "矫正位置编码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Depth Estimation for Unstable Stereo Camera Systems on AR Glasses
 
-**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/](https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10013](https://arxiv.org/abs/2411.10013)  
 **代码**: [https://github.com/UCI-ISA-Lab/MultiHeadDepth-HomoDepth](https://github.com/UCI-ISA-Lab/MultiHeadDepth-HomoDepth)  
 **领域**: 深度、法线与立体  
-**关键词**: 立体深度估计, AR眼镜, 代价体积优化, 单应性估计, 矫正位置编码
+**关键词**: 立体深度估计, AR眼镜, 代价体积优化, 单应性估计, 矫正位置编码  
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/](https://papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/)  
 
 ## 一句话总结
 

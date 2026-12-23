@@ -13,17 +13,17 @@ tags:
   - "多视图一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VDFE: Difference-Aware 3D Scene Editing with Non-Intrusive Video Diffusion Priors for Multi-View Consistency and Efficiency
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/)  
 **会议**: CVPR 2026  
 **代码**: 待确认  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VDFE_Difference-Aware_3D_Scene_Editing_with_Non-Intrusive_Video_Diffusion_Priors_CVPR_2026_paper.html)  
 **领域**: 3D生成与编辑  
-**关键词**: 文本驱动3D编辑, 3D高斯泼溅, 视频扩散先验, 最优控制, 多视图一致性
+**关键词**: 文本驱动3D编辑, 3D高斯泼溅, 视频扩散先验, 最优控制, 多视图一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/)  
 
 ## 一句话总结
 VDFE 把文本驱动的 3D 场景编辑拆成「先用视频扩散先验做多视图一致的流编辑、再靠流差精确定位编辑区域、最后只更新该区域的高斯」三步，在不侵入式利用预训练视频扩散模型的前提下，实现了对 3D Gaussian Splatting 场景既精确又高效的可控编辑。

@@ -13,17 +13,17 @@ tags:
   - "交互式评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/](https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20744](https://arxiv.org/abs/2605.20744)  
 **代码**: [https://github.com/MajoRoth/hack-verifiable-environments/](https://github.com/MajoRoth/hack-verifiable-environments/)  
 **领域**: 安全  
-**关键词**: 奖励作弊, 智能体对齐, 确定性验证, 模拟文件系统, 交互式评测
+**关键词**: 奖励作弊, 智能体对齐, 确定性验证, 模拟文件系统, 交互式评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/](https://papernotes.org/NeurIPS2026/llm_safety/hack_verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
 
 ## 一句话总结
 论文提出了“作弊可验证环境”（Hack-Verifiable Environments）评测范式，通过在基准环境中植入受控漏洞与文件系统包装器，将事后人工或不可靠的 LLM 轨迹审计转变为确定性、可自动扩展的奖励作弊行为度量，并在 TextArena 21 个环境中系统揭示了作弊随任务难度单调上升、在持续上下文中具有“成瘾性”等核心行为规律。

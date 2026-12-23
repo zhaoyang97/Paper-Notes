@@ -13,17 +13,17 @@ tags:
   - "前馈3D"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Point4Cast: Streaming Dynamic Scene Reconstruction and Forecasting
 
-**网页版**: [https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Point4Cast_Streaming_Dynamic_Scene_Reconstruction_and_Forecasting_CVPR_2026_paper.html)  
 **代码**: 项目页 https://merl.com/research/highlights/point4cast （未明确开源代码）  
 **领域**: 其他  
-**关键词**: 流式重建, 动态场景, 点图预测, 时空表示, 前馈3D
+**关键词**: 流式重建, 动态场景, 点图预测, 时空表示, 前馈3D  
+**网页版**: [https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/)  
 
 ## 一句话总结
 Point4Cast 用一个"持续演化的潜在时空表示"统一处理流式视频帧，既能重建过去/当前帧的 3D 点图，又能前馈式地**预测未来时刻**的点图与相机参数，并顺带免训练地导出场景流，在 PointOdyssey、TAPVid-3D 上同时刷新动态场景重建与新提出的"3D 点图预测"任务的 SOTA。

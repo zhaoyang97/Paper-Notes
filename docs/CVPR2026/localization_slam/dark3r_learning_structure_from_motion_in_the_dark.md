@@ -14,17 +14,17 @@ tags:
   - "NeRF"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dark3R: Learning Structure from Motion in the Dark
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.05330](https://arxiv.org/abs/2603.05330)  
 **代码**: [项目主页](https://andrewguo.com/pub/dark3r)  
 **领域**: 几何匹配与定位  
-**关键词**: 低光照3D重建, 运动恢复结构, 知识蒸馏, 特征匹配, 新视角合成, NeRF
+**关键词**: 低光照3D重建, 运动恢复结构, 知识蒸馏, 特征匹配, 新视角合成, NeRF  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/)  
 
 ## 一句话总结
 

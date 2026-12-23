@@ -13,18 +13,18 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Agent-Reflex: Teaching Language Agents to Act Reflectively
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17953](https://arxiv.org/abs/2610.17953)  
 **OpenReview**: [https://openreview.net/forum?id=pIJ0FMoWhq](https://openreview.net/forum?id=pIJ0FMoWhq)  
 **代码**: [https://github.com/RUC-NLPIR/Agent-Reflex](https://github.com/RUC-NLPIR/Agent-Reflex)  
 **领域**: LLM Agent  
-**关键词**: 智能体反思学习、噪声工具交互、环境合成、在策略蒸馏、强化学习
+**关键词**: 智能体反思学习、噪声工具交互、环境合成、在策略蒸馏、强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/)  
 
 ## 一句话总结
 本文提出三阶段反思训练框架 Agent-Reflex，通过真实错误驱动的环境反思元技能挖掘（RSD）、三类可验证反思监督微调（ReSFT）以及融合噪声交互 RL 与置信度加权在策略蒸馏的 ORPO，将环境级恢复知识内化进智能体策略，在 5 个长程工具使用基准上取得 58.6 均分并在 AgentNoiseBench 达到 29.1。

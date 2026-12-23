@@ -13,18 +13,18 @@ tags:
   - "长周期训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset
 
-**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.02595](https://arxiv.org/abs/2412.02595)  
 **代码**: [NeMo-Curator](https://github.com/NVIDIA/NeMo-Curator)  
 **机构**: NVIDIA
 **领域**: LLM Pretraining / 预训练数据  
-**关键词**: Common Crawl, 数据质量, 分类器集成, 合成数据, 长周期训练
+**关键词**: Common Crawl, 数据质量, 分类器集成, 合成数据, 长周期训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
 
 ## 一句话总结
 

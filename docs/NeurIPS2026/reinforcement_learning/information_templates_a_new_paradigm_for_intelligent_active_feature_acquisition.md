@@ -13,16 +13,16 @@ tags:
   - "可解释决策树蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Information Templates: A New Paradigm for Intelligent Active Feature Acquisition
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.18380](https://arxiv.org/abs/2508.18380)  
 **领域**: 强化学习  
 **关键词**: 主动特征获取、信息模板、子模优化、连续松弛、可解释决策树蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/)  
 
 ## 一句话总结
 本文针对主动特征获取（AFA）面临的组合爆炸与训练困难痛点，提出基于信息模板的非贪心框架 TAFA，通过遗传变异贪心搜索与 Gumbel-Softmax 连续松弛联合构建紧凑特征模板库，并将其蒸馏为显式规则的步进决策树，在大幅降低推理延迟的同时取得优于 RL 与贪心基线的信息获取效用。

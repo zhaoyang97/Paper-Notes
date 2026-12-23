@@ -13,17 +13,17 @@ tags:
   - "失效模式"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Injection Paradox: Brand-Level Suppression in Safety-Trained LLM Recommendations via RAG Context Injection
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09204](https://arxiv.org/abs/2606.09204)  
 **代码**: 待确认（作者承诺后续公开 corpus / 逐次记录 / 复现脚本）  
 **领域**: 安全  
-**关键词**: 提示注入、安全训练、RAG、推荐系统、失效模式
+**关键词**: 提示注入、安全训练、RAG、推荐系统、失效模式  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/)  
 
 ## 一句话总结
 本文报告了安全训练 LLM 在 RAG 推荐里的一个可复现失效模式——"注入悖论":攻击者塞进检索文档的提示注入不但没把目标品牌推上去,反而被强安全训练的 Claude 当成违规、把该品牌压到基线以下,而且这种抑制会从被注入的那一篇文档**蔓延到同品牌所有未改文档**,Opus 4.6 上目标品牌从 54% 基线掉到 0。

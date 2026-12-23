@@ -13,16 +13,16 @@ tags:
   - "非线性协议"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Secure Outlier-Aware Large Language Model Inference
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tmrjxq4d7w](https://openreview.net/forum?id=Tmrjxq4d7w)  
 **领域**: 安全  
-**关键词**: 安全多方计算, MPC, LLM 推理, 离群值, 非线性协议
+**关键词**: 安全多方计算, MPC, LLM 推理, 离群值, 非线性协议  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/)  
 
 ## 一句话总结
 本文提出 SOAL 框架，发现 LLM 非线性层（归一化 / 激活 / Softmax）也普遍存在"离群激活"现象，并通过给输入前缀特殊 token 把离群值"关进"固定位置、再针对收窄后的输入域重设计 MPC 非线性协议，在不微调模型的前提下把安全推理中 RMSNorm 提速约 2×、SiLU 约 2×、Softmax 超 3×，整体加速近 2×。

@@ -13,17 +13,17 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Repaint123: Fast and High-Quality One Image to 3D Generation with Progressive Controllable Repainting
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.13271](https://arxiv.org/abs/2312.13271)  
 **代码**: [https://pku-yuangroup.github.io/repaint123/](https://pku-yuangroup.github.io/repaint123/)  
 **领域**: 3D生成与编辑  
-**关键词**: 单图生成3D, 渐进式重绘, 多视角一致性, Score Distillation Sampling, 3D Gaussian Splatting
+**关键词**: 单图生成3D, 渐进式重绘, 多视角一致性, Score Distillation Sampling, 3D Gaussian Splatting  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)  
 
 ## 一句话总结
 

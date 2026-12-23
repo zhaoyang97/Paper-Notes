@@ -13,17 +13,17 @@ tags:
   - "自适应细分"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ProgressiveAvatars: Progressive Animatable 3D Gaussian Avatars
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16447](https://arxiv.org/abs/2603.16447)  
 **代码**: [GitHub](https://ustc3dv/ProgressiveAvatars)  
 **领域**: 人体理解  
-**关键词**: 渐进式3D表示, 可动画化头部Avatar, 3D高斯溅射, 流式传输, 自适应细分
+**关键词**: 渐进式3D表示, 可动画化头部Avatar, 3D高斯溅射, 流式传输, 自适应细分  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/)  
 
 ## 一句话总结
 提出 ProgressiveAvatars，一种基于模板网格自适应隐式细分构建层级3DGS的渐进式头像表示，支持在不同带宽和算力约束下渐进传输和渲染——仅传输5%数据（2.6MB）即可获得可用头像，后续增量加载平滑提升质量至与 SOTA 方法可比。

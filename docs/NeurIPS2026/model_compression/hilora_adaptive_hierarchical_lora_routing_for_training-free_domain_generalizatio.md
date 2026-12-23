@@ -13,16 +13,16 @@ tags:
   - "秩一分量 (ROC)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.12266](https://arxiv.org/abs/2510.12266)  
 **领域**: 模型压缩 / Model Compression  
-**关键词**: LoRA 路由, 领域泛化, 免训练适配, 层次化路由, 秩一分量 (ROC)
+**关键词**: LoRA 路由, 领域泛化, 免训练适配, 层次化路由, 秩一分量 (ROC)  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/)  
 
 ## 一句话总结
 HiLoRA 提出了一种基于秩一分量（ROC）解耦的免训练分层路由框架，在序列级通过高斯似然自适应确定激活 LoRA 子集与 ROC 预算，在词元级依据降投影响应动态筛选高信息量分量，实现了高效且具理论保证的领域泛化。

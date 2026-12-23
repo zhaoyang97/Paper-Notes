@@ -13,17 +13,17 @@ tags:
   - "模型归因"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # READER: Dynamic LLM Provenance from Query-Varying Interactions
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.10794](https://arxiv.org/abs/2606.10794)  
 **OpenReview**: [https://openreview.net/forum?id=qMK7FrCij9](https://openreview.net/forum?id=qMK7FrCij9)  
 **领域**: 安全  
-**关键词**: 大语言模型溯源, 黑盒指纹, 频谱轨迹编码, 贝叶斯证据累积, 模型归因
+**关键词**: 大语言模型溯源, 黑盒指纹, 频谱轨迹编码, 贝叶斯证据累积, 模型归因  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/)  
 
 ## 一句话总结
 本文提出动态黑盒大语言模型溯源框架 READER，利用冻结代理模型的响应隐藏状态构造长度归一化的 DC–AC 频谱指纹，并通过单次训练的线性探针与贝叶斯证据累积实现跨查询归因，在 100 模型基准 Agent500 上单条响应归因准确率达 50.4%，100 条响应累积达 96.2%。

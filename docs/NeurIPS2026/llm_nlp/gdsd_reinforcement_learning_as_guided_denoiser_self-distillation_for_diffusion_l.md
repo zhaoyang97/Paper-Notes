@@ -13,18 +13,18 @@ tags:
   - "训练推理不匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GDSD: Reinforcement Learning as Guided Denoiser Self-Distillation for Diffusion Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29398](https://arxiv.org/abs/2605.29398)  
 **OpenReview**: [https://openreview.net/forum?id=WxO85pTOHz](https://openreview.net/forum?id=WxO85pTOHz)  
 **代码**: [https://github.com/GaryBall/GDSD](https://github.com/GaryBall/GDSD)  
 **领域**: LLM 其他  
-**关键词**: 扩散大语言模型、强化学习、自蒸馏、无似然优化、训练推理不匹配
+**关键词**: 扩散大语言模型、强化学习、自蒸馏、无似然优化、训练推理不匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/)  
 
 ## 一句话总结
 针对扩散大语言模型策略似然不可解及现有 ELBO 替代引入训练推理不匹配（TIM）偏差的难题，本文提出引导去噪器自蒸馏（GDSD），通过逆向 KL 正则化导出能量优势引导的自教师去噪器，并结合无归一化常数与 Logit 中心化技术实现高效无似然自蒸馏优化。

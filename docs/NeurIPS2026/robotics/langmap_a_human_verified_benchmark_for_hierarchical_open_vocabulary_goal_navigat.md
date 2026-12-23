@@ -13,17 +13,17 @@ tags:
   - "有界多样性记忆"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LangMap: A Human-Verified Benchmark for Hierarchical Open-Vocabulary Goal Navigation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02220](https://arxiv.org/abs/2602.02220)  
 **代码**: [https://github.com/bo-miao/LangMap](https://github.com/bo-miao/LangMap)  
 **领域**: 机器人  
-**关键词**: 语言目标导航, 层次化语义目标, 具身基准, 对比式人工标注, 有界多样性记忆
+**关键词**: 语言目标导航, 层次化语义目标, 具身基准, 对比式人工标注, 有界多样性记忆  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/)  
 
 ## 一句话总结
 提出了覆盖场景、房间、区域与实例四级语义粒度的开放词表具身导航基准 LangMap 与 HieraNav 任务，通过严格的人工对比式标注消除 VLM 生成伪标签的语义歧义，并提出了无需深度图或 3D 地图即可实现顶尖多目标导航的纯 RGB 解耦框架 PlaNaVid。

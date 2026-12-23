@@ -13,17 +13,17 @@ tags:
   - "条件生成模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Galactification: Painting Galaxies onto Dark Matter Only Simulations Using a Transformer-Based Model
 
-**网页版**: [https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08438](https://arxiv.org/abs/2511.08438)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: 宇宙学模拟, Transformer, 暗物质, 星系生成, 条件生成模型
+**关键词**: 宇宙学模拟, Transformer, 暗物质, 星系生成, 条件生成模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/)  
 
 ## 一句话总结
 提出一个多模态 Transformer 编解码框架，以廉价的暗物质 N-body 模拟的密度场和速度场为输入，自回归生成星系目录（位置 + 物理属性），在多种统计指标上忠实再现流体动力学模拟结果，计算加速约 100 倍。

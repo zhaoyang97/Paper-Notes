@@ -5,17 +5,17 @@ tags: ["LLM Agent", "Multi-Agent Systems", "AI Safety", "Adversarial Attack", "W
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11514](https://arxiv.org/abs/2605.11514)  
 **OpenReview**: [https://openreview.net/forum?id=nJmiz6WjNX](https://openreview.net/forum?id=nJmiz6WjNX)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、规划阶段脆弱性、工作流引导、输入侧防御、顺从性框架
+**关键词**: 多智能体系统、规划阶段脆弱性、工作流引导、输入侧防御、顺从性框架  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/)  
 
 ## 一句话总结
 本文提出 FlowSteer 攻击框架，揭示了规划-执行型多智能体系统在无须访问内部工具、内存或通信的前提下，仅凭用户输入 prompt 即可操纵规划器重构工作流拓扑并定向放大恶意信号，并相应设计了基于意图分流与去污的输入侧防御方案 FlowGuard。

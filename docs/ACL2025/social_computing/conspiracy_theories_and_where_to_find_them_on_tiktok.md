@@ -14,19 +14,19 @@ tags:
   - "创作者激励计划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Conspiracy Theories and Where to Find Them on TikTok
 
-**网页版**: [https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.12545](https://arxiv.org/abs/2407.12545)  
 **代码**: [https://anonymous.4open.science/r/ct_tt-FC7E](https://anonymous.4open.science/r/ct_tt-FC7E)（脱水数据集+复现代码）  
 **作者**: Francesco Corso, Francesco Pierri, Gianmarco de Francisci Morales
 **机构**: Politecnico Di Milano, CENTAI
 **领域**: 社交媒体分析 / 内容安全  
-**关键词**: 阴谋论, TikTok, LLM内容审核, 标签富集, 远程监督, 创作者激励计划
+**关键词**: 阴谋论, TikTok, LLM内容审核, 标签富集, 远程监督, 创作者激励计划  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/)  
 
 ## 一句话总结
 

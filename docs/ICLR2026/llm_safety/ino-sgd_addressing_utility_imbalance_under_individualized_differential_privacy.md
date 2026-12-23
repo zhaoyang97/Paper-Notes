@@ -13,17 +13,17 @@ tags:
   - "顺序统计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # INO-SGD: Addressing Utility Imbalance under Individualized Differential Privacy
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HMapYMkcrl](https://openreview.net/forum?id=HMapYMkcrl)  
 **代码**: [https://github.com/snoidetx/ino-sgd](https://github.com/snoidetx/ino-sgd)  
 **领域**: 安全  
 **关键词**: Individualized DP, DP-SGD, 效用失衡, 梯度重加权, 顺序统计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/)  
 
 ## 一句话总结
 本文指出"个性化差分隐私"(IDP)会在训练集本身均衡的情况下凭空制造效用失衡——隐私要求更强的数据被严重欠表示，并提出 INO-SGD：在每个 batch 内按损失排序、对不重要梯度做"连续化"降权，从而在严格满足每位数据所有者 IDP 预算的前提下补偿更隐私群体的效用。

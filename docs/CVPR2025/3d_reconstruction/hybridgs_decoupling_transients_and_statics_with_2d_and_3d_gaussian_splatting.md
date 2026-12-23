@@ -13,17 +13,17 @@ tags:
   - "2D高斯"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HybridGS: Decoupling Transients and Statics with 2D and 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03844](https://arxiv.org/abs/2412.03844)  
 **代码**: 有（[https://gujiaqivadin.github.io/hybridgs/](https://gujiaqivadin.github.io/hybridgs/)）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 瞬态物体分离, 混合表示, 新视角合成, 2D高斯
+**关键词**: 3D高斯溅射, 瞬态物体分离, 混合表示, 新视角合成, 2D高斯  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/)  
 
 ## 一句话总结
 HybridGS首次提出混合2D+3D高斯表示，用多视角一致的3D高斯建模静态场景、用单视图独立的2D高斯建模瞬态物体，配合多视角监督和多阶段训练实现了含干扰元素场景下SOTA的新视角合成质量。

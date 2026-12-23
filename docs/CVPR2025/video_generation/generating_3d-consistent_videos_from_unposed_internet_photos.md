@@ -13,17 +13,17 @@ tags:
   - "自监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generating 3D-Consistent Videos from Unposed Internet Photos
 
-**网页版**: [https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13549](https://arxiv.org/abs/2411.13549)  
 **代码**: 无（项目网页有demo）  
 **领域**: 视频生成  
-**关键词**: 视频生成, 3D一致性, 互联网照片, 多视角学习, 自监督
+**关键词**: 视频生成, 3D一致性, 互联网照片, 多视角学习, 自监督  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/)  
 
 ## 一句话总结
 本文提出KFC-W，一种从无位姿互联网照片生成3D一致视频的自监督方法，通过在视频扩散模型上联合训练多视角修复和视角插值两个目标，无需任何3D标注（如相机参数），生成的视频在几何和外观一致性上超越商业模型Luma Dream Machine。

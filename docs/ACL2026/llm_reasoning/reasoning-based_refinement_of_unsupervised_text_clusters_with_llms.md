@@ -13,17 +13,17 @@ tags:
   - "标签接地"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reasoning-Based Refinement of Unsupervised Text Clusters with LLMs
 
-**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07562](https://arxiv.org/abs/2604.07562)  
 **代码**: [GitHub](https://github.com/tunazislam/reasoning-based-refinement-llms-vegan)  
 **领域**: Reasoning  
-**关键词**: 文本聚类精炼, LLM语义判官, 一致性验证, 冗余裁决, 标签接地
+**关键词**: 文本聚类精炼, LLM语义判官, 一致性验证, 冗余裁决, 标签接地  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/)  
 
 ## 一句话总结
 提出基于推理的聚类精炼框架，将 LLM 作为语义判官（而非嵌入生成器）验证和重构无监督聚类的输出，通过一致性验证、冗余裁决和标签接地三个推理阶段，在社交媒体语料上显著提升聚类一致性和人类对齐的标注质量。

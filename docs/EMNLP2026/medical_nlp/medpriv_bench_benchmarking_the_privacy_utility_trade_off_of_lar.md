@@ -13,17 +13,17 @@ tags:
   - "HIPAA 合规"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Healthcare
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1157/)  
 **代码**: [https://github.com/SpidermanGUAN/MedPriv-Bench](https://github.com/SpidermanGUAN/MedPriv-Bench)  
 **领域**: 医疗 NLP  
-**关键词**: 医疗大模型、语境隐私泄漏、隐私效用权衡、检索增强生成 (RAG)、自然语言推理 (NLI)
+**关键词**: 医疗大模型、语境隐私泄漏、隐私效用权衡、检索增强生成 (RAG)、自然语言推理 (NLI)  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/)  
 
 ## 一句话总结
 MedPriv-Bench 是首个专门评估医疗开放式问答中隐私保护与临床效用权衡关系的基准，通过多智能体对抗注入敏感语境并结合微调 RoBERTa-NLI 高灵敏度判定，系统揭示了现有模型普遍存在的语境隐私泄漏风险及 SFT 与长度约束的防御优势。

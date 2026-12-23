@@ -12,17 +12,17 @@ tags:
   - "低秩适配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning
 
-**网页版**: [https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/](https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.05488](https://arxiv.org/abs/2612.05488)  
 **代码**: [https://github.com/qicheng04ruoguchai/MOSAIC-CLIP](https://github.com/qicheng04ruoguchai/MOSAIC-CLIP)  
 **领域**: 模型压缩  
 **关键词**: 持续学习、CLIP、专家路由、低秩适配  
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/](https://papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "多视角几何"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Vision as Unified Multimodal Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/](https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.06560](https://arxiv.org/abs/2607.06560)  
 **OpenReview**: [https://openreview.net/forum?id=4lMpdQ0xnO](https://openreview.net/forum?id=4lMpdQ0xnO)  
 **代码**: [https://github.com/OpenSenseNova/SenseNova-Vision](https://github.com/OpenSenseNova/SenseNova-Vision)  
 **领域**: 多模态VLM  
-**关键词**: 统一多模态生成, 通用视觉模型, 视觉指令数据协议, 密集几何预测, 多视角几何
+**关键词**: 统一多模态生成, 通用视觉模型, 视觉指令数据协议, 密集几何预测, 多视角几何  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/](https://papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/)  
 
 ## 一句话总结
 本文将检测、OCR、分割、深度/法线估计以及多视角 3D 重建与相机位姿估计等异构视觉任务统一映射到统一多模态模型（UMM）原生的文本与图像生成空间中，借助构建的 SN-VC 语料（含 5000 万开源子集 SN-VC-50M）微调 Bagel-7B-MoT 得到单一无专用解码头的 SenseNova-Vision 模型，在四大视觉任务族上全面逼近或超越各领域专用模型，并涌现出跨任务组合的零样本语言定义视觉能力。

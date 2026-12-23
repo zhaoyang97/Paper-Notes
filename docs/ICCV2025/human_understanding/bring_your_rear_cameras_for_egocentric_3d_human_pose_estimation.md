@@ -13,17 +13,17 @@ tags:
   - "头戴式设备"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bring Your Rear Cameras for Egocentric 3D Human Pose Estimation
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11652](https://arxiv.org/abs/2503.11652)  
 **代码**: [https://4dqv.mpi-inf.mpg.de/EgoRear/](https://4dqv.mpi-inf.mpg.de/EgoRear/)  
 **领域**: 人体理解  
-**关键词**: 自中心视角, 3D人体姿态估计, 后置相机, 多视图融合, 头戴式设备
+**关键词**: 自中心视角, 3D人体姿态估计, 后置相机, 多视图融合, 头戴式设备  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/)  
 
 ## 一句话总结
 

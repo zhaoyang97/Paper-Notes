@@ -13,17 +13,17 @@ tags:
   - "Non-IID"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/](https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Weng_GDFA_Geometry-Driven_Federated_Unlearning_with_Directional_Task_Vector_Alignment_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 安全  
-**关键词**: 联邦遗忘、平坦极小值、任务向量、方向对齐、Non-IID
+**关键词**: 联邦遗忘、平坦极小值、任务向量、方向对齐、Non-IID  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/](https://papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/)  
 
 ## 一句话总结
 GDFA 把"联邦遗忘"重新理解成一个**损失曲面几何**问题：先用扰动把全局模型迁到平坦极小值区，再让相关客户端在遗忘数据上生成任务向量、只保留**方向一致（符号共识）**的分量做反向聚合，从而在 Non-IID 场景下精确擦除目标客户端知识，同时几乎不损失保留任务精度。

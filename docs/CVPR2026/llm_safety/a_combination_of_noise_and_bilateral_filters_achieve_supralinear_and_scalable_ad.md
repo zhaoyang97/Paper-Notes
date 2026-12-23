@@ -13,16 +13,16 @@ tags:
   - "超线性增益"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Combination of Noise and Bilateral Filters Achieve Supralinear and Scalable Adversarial Robustness in CNNs
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/)  
 **会议**: CVPR 2026  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 对抗鲁棒性, 高斯噪声, 双边滤波, 几何理论, 超线性增益
+**关键词**: 对抗鲁棒性, 高斯噪声, 双边滤波, 几何理论, 超线性增益  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/)  
 
 ## 一句话总结
 本文从决策边界几何的角度证明「高斯噪声」和「图像滤波」通过两种**互补**机制抵御对抗攻击，因而二者组合能带来**超线性（supralinear）**的鲁棒性增益；据此提出一个极简预处理器（像素级高斯噪声 + 多次双边滤波，训练和推理都用），在 RobustBench 上以约 35% 的训练 FLOPs、一半参数量就逼近甚至超过 SOTA 防御。

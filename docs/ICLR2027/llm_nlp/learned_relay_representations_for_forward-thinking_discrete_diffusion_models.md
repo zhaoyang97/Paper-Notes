@@ -13,17 +13,17 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learned Relay Representations for Forward-Thinking Discrete Diffusion Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/](https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.22967](https://arxiv.org/abs/2605.22967)  
 **OpenReview**: [https://openreview.net/forum?id=m2EFE8Uq8O](https://openreview.net/forum?id=m2EFE8Uq8O)  
 **领域**: LLM 其他  
-**关键词**: 离散扩散模型, 掩码扩散语言模型, 中继表示, 截断 BPTT, 推理加速
+**关键词**: 离散扩散模型, 掩码扩散语言模型, 中继表示, 截断 BPTT, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/](https://papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Learned Relay Representations（Relay），通过在掩码扩散模型的相邻去噪步之间引入可微的加性中继通道并用截断 BPTT 端到端训练，消除步间计算“硬重置”问题，在数独推理与 Fast-dLLM v2 代码生成上全面推进准确率-延迟帕累托前沿（最高降低 32% NFE）。

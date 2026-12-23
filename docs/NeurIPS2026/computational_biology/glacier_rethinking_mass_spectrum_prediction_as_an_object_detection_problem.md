@@ -13,17 +13,17 @@ tags:
   - "分子碎片生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem
 
-**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.29161](https://arxiv.org/abs/2606.29161)  
 **代码**: [https://github.com/coleygroup/ms-pred](https://github.com/coleygroup/ms-pred)  
 **领域**: 计算生物  
-**关键词**: 串联质谱预测、图目标检测、DETR、断点预测、分子碎片生成
+**关键词**: 串联质谱预测、图目标检测、DETR、断点预测、分子碎片生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/)  
 
 ## 一句话总结
 将分子串联质谱预测（MS/MS）类比为分子图上的单阶段目标检测任务，通过端到端可微断点预测与动态子图池化消除了两阶段候选碎片穷举的瓶颈，在 NIST'20 与 MassSpecGym 基准上大幅刷新检索精度并将推理速度提升近 8 倍。

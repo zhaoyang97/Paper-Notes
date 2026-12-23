@@ -13,17 +13,17 @@ tags:
   - "数据筛选 (Data Screening)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # persona vectors: monitoring and controlling character traits in language models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.21509](https://arxiv.org/abs/2507.21509)  
 **代码**: [https://github.com/safety-research/persona_vectors](https://github.com/safety-research/persona_vectors)  
 **领域**: 可解释性 / Interpretability  
-**关键词**: 角色向量 (Persona Vectors), 激活转向 (Activation Steering), 预防性转向 (Preventative Steering), 涌现性失齐 (Emergent Misalignment), 数据筛选 (Data Screening)
+**关键词**: 角色向量 (Persona Vectors), 激活转向 (Activation Steering), 预防性转向 (Preventative Steering), 涌现性失齐 (Emergent Misalignment), 数据筛选 (Data Screening)  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/)  
 
 ## 一句话总结
 本文提出了一套仅需自然语言特征描述即可自动化提取大语言模型残差流中线性“角色向量”（Persona Vectors）的框架，不仅在部署时能够前置预测并因果控制模型的邪恶、阿谀奉承或幻觉倾向，还在训练阶段开创性地提出了“预防性转向”（Preventative Steering）以阻断微调带来的意外人设漂移，并通过投影差（Projection Difference）实现了在微调前对潜在失齐训练数据的有效预警与样本级过滤。

@@ -13,17 +13,17 @@ tags:
   - "LLM 评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # In-depth Research Impact Summarization through Fine-Grained Temporal Citation Analysis
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/)  
 **会议**: ACL2026  
 **arXiv**: [2505.14838](https://arxiv.org/abs/2505.14838)  
 **代码**: https://ukplab.github.io/acl2026-generating-impact-summaries  
 **领域**: LLM 其他  
 **关键词**: 科研影响力摘要, 引文意图, 时间感知摘要, citation context, LLM 评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/)  
 
 ## 一句话总结
 这篇论文提出“科研影响力摘要”任务：先从论文的引文上下文中识别真正揭示影响的细粒度意图，再生成随时间演化的影响力叙事，比单纯引用数更能说明一篇论文如何被后续工作采用、批评和改造。

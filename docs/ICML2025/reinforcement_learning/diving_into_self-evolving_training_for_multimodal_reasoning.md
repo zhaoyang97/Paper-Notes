@@ -13,17 +13,17 @@ tags:
   - "温度自适应"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diving into Self-Evolving Training for Multimodal Reasoning
 
-**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.17451](https://arxiv.org/abs/2412.17451)  
 **代码**: [https://mstar-lmm.github.io](https://mstar-lmm.github.io)  
 **领域**: 强化学习  
-**关键词**: 自演化训练, 多模态推理, 过程奖励模型, 探索-利用平衡, 温度自适应
+**关键词**: 自演化训练, 多模态推理, 过程奖励模型, 探索-利用平衡, 温度自适应  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
 
 ## 一句话总结
 

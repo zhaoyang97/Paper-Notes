@@ -13,17 +13,17 @@ tags:
   - "尺度感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AeroGS: Scale-Aware Gaussian Splatting for Pose-Free Dynamic UAV Scene Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AeroGS_Scale-Aware_Gaussian_Splatting_for_Pose-Free_Dynamic_UAV_Scene_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 重建与渲染  
 **关键词**: 高斯泼溅, 无位姿重建, 动态场景, 无人机视频, 尺度感知  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/)  
 
 ## 一句话总结
 AeroGS 用一种"尺度感知时空锚点"（S2A-Anchors）从无位姿的单目无人机视频里，**同时**估计相机轨迹并重建含运动物体的动态 4D 场景，靠三套解耦机制（自我运动 vs 物体运动、外观 vs 形变、尺度 vs 复杂度）稳住联合优化，在 VisDrone/UAVDT/KITTI 上把渲染 PSNR 和轨迹精度都刷到了 SOTA。

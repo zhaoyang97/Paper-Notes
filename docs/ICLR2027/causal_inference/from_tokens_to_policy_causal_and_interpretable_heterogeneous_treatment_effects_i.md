@@ -13,18 +13,18 @@ tags:
   - "政策优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification
 
-**网页版**: [https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.17010](https://arxiv.org/abs/2606.17010)  
 **OpenReview**: [https://openreview.net/forum?id=rO8xykiPQP](https://openreview.net/forum?id=rO8xykiPQP)  
 **论文**: [Project Page](https://www.riccardocadei.com/NEXIS/)  
 **领域**: 因果推理  
-**关键词**: 异质处理效应, 因果识别, 马尔可夫毯发现, 稀疏自编码器, 政策优化
+**关键词**: 异质处理效应, 因果识别, 马尔可夫毯发现, 稀疏自编码器, 政策优化  
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/)  
 
 ## 一句话总结
 本文把因果且可解释的异质处理效应（HTE）识别形式化为稀疏表示字典上的马尔可夫毯发现问题，提出带渐近精确恢复保证的迭代检验算法 NEXIS，并在 CelebA 半合成基准与乌干达/加纳两项非洲反贫困项目卫星影像分析中成功剥离伪相关代理变量、发现环境直接效应调节因子。

@@ -13,17 +13,17 @@ tags:
   - "SAM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PD²GS: Part-Level Decoupling and Continuous Deformation of Articulated Objects via Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.09663](https://arxiv.org/abs/2506.09663)  
 **代码**: 有  
 **领域**: 3D表示与场景理解  
-**关键词**: articulated objects, 3D Gaussian Splatting, part segmentation, continuous deformation, SAM
+**关键词**: articulated objects, 3D Gaussian Splatting, part segmentation, continuous deformation, SAM  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/)  
 
 ## 一句话总结
 提出 PD²GS 框架，通过学习共享的 canonical 高斯场并将每个交互状态建模为其连续形变，实现铰接物体的部件级解耦、重建和连续控制，采用粗到细的运动轨迹聚类 + SAM 引导的边界细化，无需手动监督。

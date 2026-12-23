@@ -13,18 +13,18 @@ tags:
   - "多视角一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pano3D: Unified 3D Reconstruction and Panoptic Segmentation
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.14307](https://arxiv.org/abs/2606.14307)   
 **论文**: [项目主页 victorbbt.github.io/Pano3D](https://victorbbt.github.io/Pano3D)  
 **代码**: 项目页（Google DeepMind × École des Ponts）  
 **领域**: 3D表示与场景理解  
-**关键词**: 前馈式重建, 全景分割, 集合式掩码解码器, 联合训练, 多视角一致性
+**关键词**: 前馈式重建, 全景分割, 集合式掩码解码器, 联合训练, 多视角一致性  
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/)  
 
 ## 一句话总结
 Pano3D 在前馈式 3D 重建模型（FRM，如 MUSt3R / Pi3）后面直接接一个 Mask2Former 风格的集合式掩码解码器，用几何+语义两个损失联合微调几何解码器，第一次做到无需外部 2D 模型、无需聚类后处理就在单次前馈里同时输出稠密点云 + 3D 全景分割，在 ScanNet / ScanNet200 / ScanNet++ 上语义分割 mIoU 大幅超过 SOTA（ScanNet +16.6）。

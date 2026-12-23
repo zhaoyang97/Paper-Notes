@@ -13,16 +13,16 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ScalePRM: Training Process Reward Models by Scaling Verification Compute Without Ground Truth
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1452/)  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, 验证算力缩放, 自一致性, 元批判, 强化学习
+**关键词**: 过程奖励模型, 验证算力缩放, 自一致性, 元批判, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/)  
 
 ## 一句话总结
 ScalePRM 提出通过扩展推理时验证算力（步级自一致性与元批判）合成高质量步骤级奖励标签，彻底摆脱人工标注与真实答案依赖，所训生成式 PRM 在 ProcessBench 上达 67.5 F1 超越参考答案监督与 GPT-4o，在 GRPO 强化学习中取得 47.4% 平均准确率超越真实答案 RLVR。

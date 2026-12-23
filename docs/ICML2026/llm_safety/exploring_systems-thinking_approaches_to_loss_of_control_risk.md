@@ -14,17 +14,17 @@ tags:
   - "前沿AI内部部署"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exploring Systems-Thinking Approaches to Loss of Control Risk
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13474](https://arxiv.org/abs/2606.13474)  
 **代码**: 无（分析/立场论文）  
 **领域**: 安全  
-**关键词**: 失控风险(LoC), 系统安全, STPA, FRAM, STECA, 前沿AI内部部署
+**关键词**: 失控风险(LoC), 系统安全, STPA, FRAM, STECA, 前沿AI内部部署  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/)  
 
 ## 一句话总结
 这是一篇立场/分析论文：作者主张前沿 AI 的"失控（Loss of Control, LoC）"不该只在模型层面评估，而要当成社会技术系统的控制问题；他们把航空/核电等行业成熟的三种系统安全方法（STECA、STPA、FRAM）搬到"前沿实验室内部部署编码 agent"这一通用场景上，分别揭示出模型级评估看不到的治理空缺、控制延迟导致的失效、以及日常运营波动对安全控制的渐进侵蚀，并据此提出"模型评估 + 系统级危害分析 + 运营保障"三管齐下。

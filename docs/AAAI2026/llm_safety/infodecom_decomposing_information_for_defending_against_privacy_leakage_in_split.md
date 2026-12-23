@@ -13,17 +13,17 @@ tags:
   - "频域变换"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # InfoDecom: Decomposing Information for Defending Against Privacy Leakage in Split Inference
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13365](https://arxiv.org/abs/2511.13365)  
 **代码**: [github.com/SASA-cloud/InfoDecom](https://github.com/SASA-cloud/InfoDecom)  
 **领域**: 安全  
-**关键词**: 分割推理, 数据重构攻击, 隐私保护, 信息分解, 频域变换
+**关键词**: 分割推理, 数据重构攻击, 隐私保护, 信息分解, 频域变换  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/)  
 
 ## 一句话总结
 

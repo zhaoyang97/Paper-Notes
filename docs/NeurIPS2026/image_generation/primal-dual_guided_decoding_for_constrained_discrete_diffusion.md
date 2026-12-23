@@ -12,17 +12,17 @@ tags:
   - "解码引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Primal-Dual Guided Decoding for Constrained Discrete Diffusion
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09749](https://arxiv.org/abs/2605.09749)  
 **OpenReview**: [https://openreview.net/forum?id=RdcJpbmm7F](https://openreview.net/forum?id=RdcJpbmm7F)  
 **领域**: 图像生成  
-**关键词**: 离散扩散模型、约束生成、原始对偶优化、镜像下降、解码引导
+**关键词**: 离散扩散模型、约束生成、原始对偶优化、镜像下降、解码引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/)  
 
 ## 一句话总结
 针对离散掩码扩散模型缺乏全局属性约束机制且现有方法计算开销大或依赖额外分类器的问题，本文提出基于镜像下降的原始对偶引导解码算法（SPDD），在去噪推断时自适应调整 token logits，以极低开销实现多目标约束满足并保持极佳分布保真度。

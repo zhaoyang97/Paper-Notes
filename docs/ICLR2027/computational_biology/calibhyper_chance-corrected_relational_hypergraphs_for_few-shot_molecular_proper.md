@@ -13,17 +13,17 @@ tags:
   - "分子上下文图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33342](https://arxiv.org/abs/2609.33342)  
 **OpenReview**: [https://openreview.net/forum?id=4TdELAVM6d](https://openreview.net/forum?id=4TdELAVM6d)  
 **领域**: 计算生物  
-**关键词**: 少样本分子性质预测, 关系超图, 机会校正残差, 置换等变性, 分子上下文图
+**关键词**: 少样本分子性质预测, 关系超图, 机会校正残差, 置换等变性, 分子上下文图  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/)  
 
 ## 一句话总结
 CalibHyper 用机会校正的四态联合标签残差替代二元标签一致性监督，并由预测残差直接驱动分子条件化的有符号三元超边消息传递，在 5 个基准、13 个数据集的 1-shot 与 10-shot 共 26 个评测条件上全面超越此前最强的 ReCoG 等基线。

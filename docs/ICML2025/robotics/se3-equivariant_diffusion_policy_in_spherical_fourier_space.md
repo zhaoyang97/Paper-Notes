@@ -12,17 +12,17 @@ tags:
   - "robot manipulation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SE(3)-Equivariant Diffusion Policy in Spherical Fourier Space
 
-**网页版**: [https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/](https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.01723](https://arxiv.org/abs/2507.01723)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: SE(3)-equivariant, diffusion policy, spherical Fourier, robot manipulation
+**关键词**: SE(3)-equivariant, diffusion policy, spherical Fourier, robot manipulation  
+**网页版**: [https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/](https://papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/)  
 
 ## 一句话总结
 提出在球面 Fourier 空间中构建 SE(3) 等变扩散策略，利用球谐函数的等变性质使策略对输入场景的刚体变换保持等变，在机器人操作任务上实现更好的空间泛化。

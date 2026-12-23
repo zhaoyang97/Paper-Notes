@@ -13,17 +13,17 @@ tags:
   - 机器翻译
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # [论文解读] DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia
 
-**网页版**: [https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1/](https://aclanthology.org/2026.emnlp-main.1/)  
 **代码**: [https://github.com/google-research/deep-sea](https://github.com/google-research/deep-sea)  
 **领域**: 多语言与机器翻译  
-**关键词**: 多语言基准, 东南亚语言, 资源不均, 跨语言推理, 机器翻译
+**关键词**: 多语言基准, 东南亚语言, 资源不均, 跨语言推理, 机器翻译  
+**网页版**: [https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/)  
 
 ## 一句话总结
 Google Research 提出首个覆盖 12 种东南亚语言、跨高低资源层级的全面人工翻译评测基准 DEEPSEA，涵盖数学推理、科学推理、问答、摘要与机器翻译五大任务，揭示了前沿大模型与开源模型在低资源语言上的断崖式差距及对英语表示的深层依赖。

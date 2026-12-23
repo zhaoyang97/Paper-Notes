@@ -13,17 +13,17 @@ tags:
   - "可微正运动学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SPARK_Sim-ready_Part-level_Articulated_Reconstruction_with_VLM_Knowledge_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://heyumeng.com/SPARK-web/）  
 **领域**: 3D生成与编辑  
-**关键词**: 关节物体重建, URDF估计, 扩散Transformer, VLM先验, 可微正运动学
+**关键词**: 关节物体重建, URDF估计, 扩散Transformer, VLM先验, 可微正运动学  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/)  
 
 ## 一句话总结
 SPARK 从单张 RGB 图像出发，先用 VLM 解析出粗 URDF 参数 + 逐部件参考图 + 开态图，再用带多层注意力的扩散 Transformer 同时生成部件级与整体网格，最后用可微正运动学优化关节参数，端到端造出可直接进物理引擎的"仿真就绪"关节物体，URDF 各项误差比此前方法降低 60%+。

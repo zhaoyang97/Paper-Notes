@@ -13,17 +13,17 @@ tags:
   - "数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stereo4D: Learning How Things Move in 3D from Internet Stereo Videos
 
-**网页版**: [https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/](https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09621](https://arxiv.org/abs/2412.09621)  
 **代码**: [https://stereo4d.github.io](https://stereo4d.github.io)  
 **领域**: 其他  
-**关键词**: 4D重建, 立体视频, 3D运动估计, 动态点云, 数据集
+**关键词**: 4D重建, 立体视频, 3D运动估计, 动态点云, 数据集  
+**网页版**: [https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/](https://papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/)  
 
 ## 一句话总结
 

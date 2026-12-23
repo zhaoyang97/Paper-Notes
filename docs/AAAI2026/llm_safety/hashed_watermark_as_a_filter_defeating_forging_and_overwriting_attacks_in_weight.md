@@ -14,17 +14,17 @@ tags:
   - "白盒水印"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hashed Watermark as a Filter: A Unified Defense Against Forging and Overwriting Attacks in Neural Network Watermarking
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.11137](https://arxiv.org/abs/2507.11137)  
 **代码**: [GitHub](https://github.com/AIResearch-Group/NeuralMark)  
 **领域**: 安全  
-**关键词**: 神经网络水印, 模型知识产权保护, 伪造攻击, 覆写攻击, 哈希函数, 白盒水印
+**关键词**: 神经网络水印, 模型知识产权保护, 伪造攻击, 覆写攻击, 哈希函数, 白盒水印  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "逆辐射场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cross-Instance Gaussian Splatting Registration via Geometry-Aware Feature-Guided Alignment
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21936](https://arxiv.org/abs/2603.21936)  
 **代码**: [https://bgu-cs-vil.github.io/GSA-project](https://bgu-cs-vil.github.io/GSA-project)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D Gaussian Splatting, 跨实例配准, 相似变换, 几何感知特征, 逆辐射场
+**关键词**: 3D Gaussian Splatting, 跨实例配准, 相似变换, 几何感知特征, 逆辐射场  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/)  
 
 ## 一句话总结
 提出 GSA（Gaussian Splatting Alignment），首个实现跨实例类别级 3DGS 模型配准的方法，通过几何感知特征引导的粗配准（扩展 ICP 求解相似变换）和多视角特征一致性的精配准，在同物体和跨物体场景下均大幅超越现有方法。

@@ -13,17 +13,17 @@ tags:
   - "因果注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DetAny4D: Detect Anything 4D Temporally in a Streaming RGB Video
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_DetAny4D_Detect_Anything_4D_Temporally_in_a_Streaming_RGB_Video_CVPR_2026_paper.html)  
 **代码**: 待发布（论文称接收后开源数据与代码）  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D检测, 流式视频, 开放集3D检测, 时空一致性, 因果注意力
+**关键词**: 4D检测, 流式视频, 开放集3D检测, 时空一致性, 因果注意力  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/)  
 
 ## 一句话总结
 DetAny4D 把"流式 RGB 视频里的连续 3D 框预测"定义成 4D 检测任务，用一个端到端开放集框架（SAM+DINO+UniDepth 特征 + 因果时空解码器 + 多任务头）直接吐出跨帧全局一致的 3D 框，并配套构建了 28 万序列的 DA4D 数据集，相比单帧检测器把跨帧抖动方差降低 10–30%。

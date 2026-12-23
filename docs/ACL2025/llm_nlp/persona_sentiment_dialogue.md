@@ -7,17 +7,17 @@ tags:
   - "LLM 其他"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exploring Persona Sentiment Sensitivity in Personalized Dialogue Generation
 
-- **网页版**: [https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/)
 - **会议**: ACL 2025
 - **arXiv**: [2502.11423](https://arxiv.org/abs/2502.11423)
 - **代码**: [GitHub](https://github.com/imsongpasimin/PesonaSensitivity)
 - **领域**: NLP生成 / 对话系统 / 人物画像
 - **关键词**: Personalized Dialogue, Persona Sentiment, Polarity Sensitivity, LLM Robustness, ConvAI2
+- **网页版**: [https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/)
 
 ## 一句话总结
 

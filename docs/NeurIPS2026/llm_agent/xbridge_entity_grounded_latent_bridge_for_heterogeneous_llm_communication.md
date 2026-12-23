@@ -13,17 +13,17 @@ tags:
   - "潜在表示传输"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2608.11676](https://arxiv.org/abs/2608.11676)  
 **代码**: [https://github.com/WooseongYang/XBridge](https://github.com/WooseongYang/XBridge)  
 **领域**: LLM Agent  
 **关键词**: 异构模型通信、实体锚定、词汇锚点映射、交叉注意力、潜在表示传输  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/)  
 
 ## 一句话总结
 

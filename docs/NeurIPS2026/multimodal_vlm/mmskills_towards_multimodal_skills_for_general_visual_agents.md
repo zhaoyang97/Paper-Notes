@@ -13,18 +13,18 @@ tags:
   - "状态卡片"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MMSkills: Towards Multimodal Skills for General Visual Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13527](https://arxiv.org/abs/2605.13527)  
 **OpenReview**: [https://openreview.net/forum?id=up4CskJQ0w](https://openreview.net/forum?id=up4CskJQ0w)  
 **代码**: [https://github.com/zkangning/MMSkills_for_Visual_Agents](https://github.com/zkangning/MMSkills_for_Visual_Agents)  
 **领域**: 多模态VLM  
-**关键词**: 多模态技能, 视觉智能体, 具身与GUI决策, 分支加载, 状态卡片
+**关键词**: 多模态技能, 视觉智能体, 具身与GUI决策, 分支加载, 状态卡片  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/)  
 
 ## 一句话总结
 针对传统智能体技能库仅依赖文本而缺乏状态视觉线索的瓶颈，提出将可复用经验组织为耦合文本过程、运行时状态卡片与多视角关键帧的多模态技能包（MMSkills），并结合自动化生成管线与分支加载机制，在GUI与游戏基准上大幅提升多模态智能体的长程决策与完成效率。

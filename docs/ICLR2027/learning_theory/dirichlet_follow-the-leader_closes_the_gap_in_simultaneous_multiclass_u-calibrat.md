@@ -13,17 +13,17 @@ tags:
   - "Follow-the-Leader"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dirichlet Follow-the-Leader Closes the Gap in Simultaneous Multiclass U-Calibration
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.06656](https://arxiv.org/abs/2608.06656)  
 **OpenReview**: [https://openreview.net/forum?id=Nw2Ay81op4](https://openreview.net/forum?id=Nw2Ay81op4)  
 **领域**: 学习理论  
-**关键词**: U-校准, 在线学习, 恰当评分规则, Dirichlet 扰动, Follow-the-Leader
+**关键词**: U-校准, 在线学习, 恰当评分规则, Dirichlet 扰动, Follow-the-Leader  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/)  
 
 ## 一句话总结
 本文提出仅需一行采样规则的无参在线预测算法 Dirichlet Follow-the-Leader（每轮按历史类别计数从活跃单纯形面上的 Dirichlet 分布独立抽样），在多分类伪 U-校准中同时达到对所有有界恰当损失的最优 $4\sqrt{S_T T}\le 4\sqrt{KT}$ 遗憾与对所有 $\beta$-光滑恰当损失的最优 $\frac{5}{2}\beta(1+\log T)$ 遗憾，彻底消除了此前方法遗留的类别维度 $K$ 间隙。

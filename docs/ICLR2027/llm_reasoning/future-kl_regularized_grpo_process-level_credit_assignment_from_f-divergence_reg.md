@@ -13,17 +13,17 @@ tags:
   - "强化学习推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Future-KL Regularized GRPO: Process-Level Credit Assignment from $f$-Divergence Regularization
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/)  
 **会议**: ICLR 2027  
 **arXiv**: [2601.10201](https://arxiv.org/abs/2601.10201)  
 **OpenReview**: [https://openreview.net/forum?id=Q5xY8DQkzw](https://openreview.net/forum?id=Q5xY8DQkzw)  
 **领域**: LLM 推理  
-**关键词**: GRPO, KL 正则化, 过程级信用分配, $f$-散度, 强化学习推理
+**关键词**: GRPO, KL 正则化, 过程级信用分配, $f$-散度, 强化学习推理  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/)  
 
 ## 一句话总结
 本文从在策略（on-policy）自回归轨迹目标出发，推导出带有非线性的 GRPO 组归一化效用与逐 token $f$-散度正则化的精确策略梯度，提出在组内优势计算之后解耦叠加未来 KL 累积惩罚（FRPO），在 Qwen3-30B-A3B-Base 的数学推理基准上将 MATH500 和 AIME25 的 pass@16 分别提升至 96.07% 与 45.23%（较最优基线最高提升近 18 个百分点）。

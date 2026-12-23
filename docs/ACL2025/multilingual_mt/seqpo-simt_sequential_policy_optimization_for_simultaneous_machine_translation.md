@@ -13,17 +13,17 @@ tags:
   - "延迟-质量权衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SeqPO-SiMT: Sequential Policy Optimization for Simultaneous Machine Translation
 
-**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20622](https://arxiv.org/abs/2505.20622)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 同步机器翻译, 策略优化, GRPO, 多步决策, 延迟-质量权衡
+**关键词**: 同步机器翻译, 策略优化, GRPO, 多步决策, 延迟-质量权衡  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/)  
 
 ## 一句话总结
 

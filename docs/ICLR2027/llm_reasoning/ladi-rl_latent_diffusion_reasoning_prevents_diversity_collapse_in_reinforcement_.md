@@ -13,17 +13,17 @@ tags:
   - "LLM 推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.01705](https://arxiv.org/abs/2602.01705)  
 **OpenReview**: [https://openreview.net/forum?id=8QDrmv2Qn9](https://openreview.net/forum?id=8QDrmv2Qn9)  
 **领域**: LLM 推理  
-**关键词**: 隐空间扩散, 强化学习, 多样性坍缩, 分层采样, LLM 推理
+**关键词**: 隐空间扩散, 强化学习, 多样性坍缩, 分层采样, LLM 推理  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/)  
 
 ## 一句话总结
 本文提出 LaDi-RL，将大语言模型强化学习的探索空间从离散词元迁移至连续隐空间扩散轨迹，并结合排斥力多样性引导与分层隐变量-文本采样，在代码生成和数学推理上分别比词元级 GRPO 提升 9.4% 与 5.7% 的 pass@1，同时在大 $k$ 的 pass@k 上全面突破基座模型上限。

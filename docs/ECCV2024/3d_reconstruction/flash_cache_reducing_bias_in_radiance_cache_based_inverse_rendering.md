@@ -13,17 +13,17 @@ tags:
   - "重要性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Flash Cache: Reducing Bias in Radiance Cache Based Inverse Rendering
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.05867](https://arxiv.org/abs/2409.05867)  
 **代码**: [https://benattal.github.io/flash-cache/](https://benattal.github.io/flash-cache/) (项目页面)  
 **领域**: 重建与渲染  
-**关键词**: 逆渲染, 辐射缓存, 方差缩减, 控制变量, 重要性采样
+**关键词**: 逆渲染, 辐射缓存, 方差缩减, 控制变量, 重要性采样  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)  
 
 ## 一句话总结
 

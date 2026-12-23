@@ -13,17 +13,17 @@ tags:
   - "VAE 归一化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MotionCrafter: Dense Geometry and Motion Reconstruction with a 4D VAE
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_MotionCrafter_Dense_Geometry_and_Motion_Reconstruction_with_a_4D_VAE_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ruijiezhu94.github.io/MotionCrafter_Page/)  
 **领域**: 重建与渲染  
-**关键词**: 4D 重建, 场景流, 视频扩散先验, 点云, VAE 归一化
+**关键词**: 4D 重建, 场景流, 视频扩散先验, 点云, VAE 归一化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/)  
 
 ## 一句话总结
 MotionCrafter 把单目视频的稠密几何（点云）与稠密运动（3D 场景流）放进同一个世界坐标系，用一个专门设计的 4D VAE 把二者编码成统一潜变量，再借预训练视频扩散模型的时空先验做前馈重建；它还反直觉地证明「4D 数据不必强行对齐到 RGB VAE 的分布」，最终几何/运动重建分别比 SOTA 提升 38.64% 和 25.0%，且全程无需任何后优化。

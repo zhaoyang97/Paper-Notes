@@ -14,17 +14,17 @@ tags:
   - "训练无关"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FastVGGT: Fast Visual Geometry Transformer
 
-**网页版**: [https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=asl8NJlIMe](https://openreview.net/forum?id=asl8NJlIMe)  
 **代码**: [https://mystorm16.github.io/fastvggt/](https://mystorm16.github.io/fastvggt/)  
 **领域**: 其他  
 **关键词**: VGGT, 前馈 3D 重建, Token Merging, Global Attention, 长序列加速, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/)  
 
 ## 一句话总结
 针对前馈 3D 重建大模型 VGGT 的全局注意力瓶颈，本文发现其 token 注意力图高度同质化（"token collapse"），据此提出一套训练无关、面向 3D 多视图的三分区 token 合并策略，在 1000 张图输入下实现 4× 加速并同时抑制长序列误差累积。

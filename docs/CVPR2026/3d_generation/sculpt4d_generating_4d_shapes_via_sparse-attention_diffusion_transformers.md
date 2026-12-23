@@ -13,17 +13,17 @@ tags:
   - "Hunyuan3D"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Sculpt4D_Generating_4D_Shapes_via_Sparse-Attention_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 项目页 https://visual-ai.github.io/sculpt4d （代码未明确开源）  
 **领域**: 3D生成与编辑  
-**关键词**: 4D形状生成、稀疏注意力、扩散Transformer、时序一致性、Hunyuan3D
+**关键词**: 4D形状生成、稀疏注意力、扩散Transformer、时序一致性、Hunyuan3D  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/)  
 
 ## 一句话总结
 Sculpt4D 把一个预训练的 3D 扩散 Transformer（Hunyuan3D 2.1）原生扩展成 4D 生成模型：在 DiT 里插入时序注意力模块，并用一套「首帧锚点 + 时间衰减稀疏掩码」的 Block Sparse Attention 取代昂贵的全时空注意力，在保持几何质量和时序一致性的同时把网络总计算量砍掉 56%，从视频生成出时间连贯的 4D 网格序列。

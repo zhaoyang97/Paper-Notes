@@ -13,17 +13,17 @@ tags:
   - "课程学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21768](https://arxiv.org/abs/2605.21768)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  
 **领域**: LLM Agent  
-**关键词**: 记忆增强智能体, 强化学习, 信用分配, LoGo-GRPO, 课程学习
+**关键词**: 记忆增强智能体, 强化学习, 信用分配, LoGo-GRPO, 课程学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/)  
 
 ## 一句话总结
 针对长程多会话记忆智能体中记忆状态发散导致轨迹级强化学习信用分配不公的难题，提出 Memory-R2 框架，通过结合全局轨迹优化与共享中间状态局部重采样的 LoGo-GRPO 算法、共享参数的提取-管理双角色架构以及渐进式会话课程，实现精准、公正的记忆构建策略优化。

@@ -13,17 +13,17 @@ tags:
   - "迁移学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.21366](https://arxiv.org/abs/2607.21366)  
 **OpenReview**: [https://openreview.net/forum?id=eaiwREISSU](https://openreview.net/forum?id=eaiwREISSU)  
 **领域**: 模型压缩  
-**关键词**: 希尔伯特空间, 结构化剪枝, 神经元合并, 无数据压缩, 迁移学习
+**关键词**: 希尔伯特空间, 结构化剪枝, 神经元合并, 无数据压缩, 迁移学习  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/)  
 
 ## 一句话总结
 本文提出无数据、无超参数的渐进式编码框架 HOPE，将单个神经元建模为连续函数空间中的秩-1 Hilbert-Schmidt 算子，从而在同一失真率准则下统一结构化剪枝、神经元合并与残差块驱逐，并在 ImageNet ResNet-50 压缩与 CIFAR-100 到 SVHN 跨领域迁移（DEFT）中验证了其有效性。

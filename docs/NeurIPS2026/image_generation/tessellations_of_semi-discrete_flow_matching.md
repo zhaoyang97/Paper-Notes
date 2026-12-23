@@ -14,16 +14,16 @@ tags:
   - "拉盖尔单元"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tessellations of Semi-Discrete Flow Matching
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07513](https://arxiv.org/abs/2605.07513)  
 **领域**: 图像生成  
-**关键词**: 流匹配、半离散生成模型、最优传输、几何镶嵌、拉盖尔单元
+**关键词**: 流匹配、半离散生成模型、最优传输、几何镶嵌、拉盖尔单元  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/)  
 
 ## 一句话总结
 在标准高斯源、等权有限目标和独立耦合下，论文证明精确半离散流匹配的终端分配胞元开且单连通（若逆流中心在胞元内，则同胚于开球），并用二维四点反例揭示它与二次代价最优传输在凸性、边界、有界性和邻接上的差异，以及终端映射可能非单调。

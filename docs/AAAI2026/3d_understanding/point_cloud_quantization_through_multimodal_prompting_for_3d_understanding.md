@@ -13,17 +13,17 @@ tags:
   - "Gumbel-Softmax"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Point Cloud Quantization through Multimodal Prompting for 3D Understanding
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12079](https://arxiv.org/abs/2511.12079)  
 **代码**: [github.com/li-hongxuan/PCQ](https://github.com/li-hongxuan/PCQ)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云量化, 向量量化, 多模态对齐, 原型学习, Gumbel-Softmax
+**关键词**: 点云量化, 向量量化, 多模态对齐, 原型学习, Gumbel-Softmax  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/)  
 
 ## 一句话总结
 

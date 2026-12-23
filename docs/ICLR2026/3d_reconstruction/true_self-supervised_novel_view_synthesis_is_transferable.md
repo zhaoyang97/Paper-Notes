@@ -13,18 +13,18 @@ tags:
   - "geometry-free"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # True Self-Supervised Novel View Synthesis is Transferable
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aJJppqAm6r](https://openreview.net/forum?id=aJJppqAm6r)  
 **论文**: [Project Page](https://www.mitchel.computer/xfactor/)  
 **代码**: 无（仅项目页）  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 自监督, 可迁移性, 相机位姿, geometry-free
+**关键词**: 新视角合成, 自监督, 可迁移性, 相机位姿, geometry-free  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/)  
 
 ## 一句话总结
 本文提出用「可迁移性」作为判断一个模型是否真正会做新视角合成（NVS）的核心判据，并据此设计出 XFactor——第一个完全不依赖多视图几何、纯自监督就能学到可跨场景迁移的相机位姿表示的模型，靠「双视图单目模型 + 保位姿增强的可迁移性目标」两个简单设计大幅超越 RayZer / RUST。

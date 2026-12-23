@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SegmentDreamer: Towards High-Fidelity Text-to-3D Synthesis with Segmented Consistency Trajectory Distillation
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.05256](https://arxiv.org/abs/2507.05256)  
 **代码**: [https://zjhJOJO.github.io/segmentdreamer](https://zjhJOJO.github.io/segmentdreamer)  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D生成, 一致性蒸馏, Score Distillation, 3D高斯泼溅, 扩散模型
+**关键词**: 文本到3D生成, 一致性蒸馏, Score Distillation, 3D高斯泼溅, 扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/)  
 
 ## 一句话总结
 本文提出SegmentDreamer，通过分段一致性轨迹蒸馏（SCTD）重新表述SDS损失，解决了现有一致性蒸馏（CD）方法中自一致性和交叉一致性之间的不平衡问题，在单张A100 GPU上仅需~32分钟即可通过3DGS生成高保真3D资产。

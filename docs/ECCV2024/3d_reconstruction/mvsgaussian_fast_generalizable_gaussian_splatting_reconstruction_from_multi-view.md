@@ -13,17 +13,17 @@ tags:
   - "per-scene优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MVSGaussian: Fast Generalizable Gaussian Splatting Reconstruction from Multi-View Stereo
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.12218](https://arxiv.org/abs/2405.12218)  
 **代码**: [https://github.com/TQTQliu/MVSGaussian](https://github.com/TQTQliu/MVSGaussian)  
 **领域**: 重建与渲染  
 **关键词**: Gaussian Splatting, MVS, 泛化重建, 混合渲染, per-scene优化  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)  
 
 ## 一句话总结
 将MVS的代价体深度估计与3D高斯溅射结合，通过混合渲染(splatting+volume rendering)提升泛化性，并提出基于多视图几何一致性的点云聚合策略，使per-scene优化仅需45秒就超越3D-GS的10分钟效果。

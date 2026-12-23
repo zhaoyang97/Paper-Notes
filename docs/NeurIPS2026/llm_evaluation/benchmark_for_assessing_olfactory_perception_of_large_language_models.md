@@ -13,18 +13,18 @@ tags:
   - "跨语言集成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Benchmark for Assessing Olfactory Perception of Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.00002](https://arxiv.org/abs/2604.00002)  
 **OpenReview**: [https://openreview.net/forum?id=5N6nOIwgxj](https://openreview.net/forum?id=5N6nOIwgxj)  
 **代码**: [https://github.com/Satarifard/Olfactory-Perception-benchmark](https://github.com/Satarifard/Olfactory-Perception-benchmark)  
 **领域**: LLM评测  
-**关键词**: 嗅觉感知基准, 大语言模型评测, 分子气味预测, 异构SMILES, 跨语言集成
+**关键词**: 嗅觉感知基准, 大语言模型评测, 分子气味预测, 异构SMILES, 跨语言集成  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/)  
 
 ## 一句话总结
 提出了包含 8 大任务类别共 1,010 道客观评估题的首个大语言模型嗅觉感知基准 OP，通过化合物通用名称与异构 SMILES 的双重 Prompt 对比，揭示了当前前沿大模型主要依赖浅层词汇关联而非分子结构推理来回答气味问题。

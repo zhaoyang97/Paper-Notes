@@ -13,17 +13,17 @@ tags:
   - "特征平滑性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Registers Matter for Pixel-Space Diffusion Transformers
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.16147](https://arxiv.org/abs/2605.16147)  
 **OpenReview**: [https://openreview.net/forum?id=D4LqhTwVzh](https://openreview.net/forum?id=D4LqhTwVzh)  
 **领域**: 图像生成  
-**关键词**: 像素空间扩散模型, Diffusion Transformer, Register Token, Register Guidance, 特征平滑性
+**关键词**: 像素空间扩散模型, Diffusion Transformer, Register Token, Register Guidance, 特征平滑性  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/)  
 
 ## 一句话总结
 本文揭示了像素空间 Diffusion Transformer（DiT）虽然不像 ViT 那样存在 patch token 高范数异常点，却依然显著受益于深层注入的 register token（用于吸收范数、平滑高噪声特征并编码全局语义），并据此提出 Register Guidance（RG），在 ImageNet 256×256 和 512×512 上显著超越原有 CFG 基线（如 JiT-H/16 达到 FID 1.80，超越参数量翻倍的 2B JiT-G/16）。

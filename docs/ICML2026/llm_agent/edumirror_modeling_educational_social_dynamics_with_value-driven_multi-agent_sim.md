@@ -13,17 +13,17 @@ tags:
   - "反事实干预"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07948](https://arxiv.org/abs/2606.07948)  
 **代码**: 项目页 https://edumirror.net  
 **领域**: LLM Agent  
-**关键词**: 教育社会动态, 价值驱动智能体, 多智能体模拟, 心理需求, 反事实干预
+**关键词**: 教育社会动态, 价值驱动智能体, 多智能体模拟, 心理需求, 反事实干预  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/)  
 
 ## 一句话总结
 EduMirror 把"校园欺凌""同伴合作"这类教育社会现象搬进一个由 LLM 驱动的多智能体沙盒：用基于马斯洛需求层次和社会价值取向（SVO）的"价值驱动智能体"扮演学生/老师，再配一套"双轨测量"协议把可观测行为和潜在心理状态都量化出来，从而在伦理安全的数字环境里做"如果换一种干预会怎样"的反事实实验。

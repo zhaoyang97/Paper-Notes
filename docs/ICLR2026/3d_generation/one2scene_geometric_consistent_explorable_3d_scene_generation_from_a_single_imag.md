@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # One2Scene: Geometric Consistent Explorable 3D Scene Generation from a Single Image
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19766](https://arxiv.org/abs/2602.19766)  
 **代码**: [项目页面](https://one2scene5406.github.io/)  
 **领域**: 3D生成与编辑  
-**关键词**: 单图3D场景生成, 全景深度估计, 3D Gaussian Splatting, 几何scaffold, 新视角合成
+**关键词**: 单图3D场景生成, 全景深度估计, 3D Gaussian Splatting, 几何scaffold, 新视角合成  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/)  
 
 ## 一句话总结
 提出One2Scene——将单图到可探索3D场景的病态问题分解为三个子任务：(1)全景图生成扩展视觉覆盖 (2)前馈3DGS网络从稀疏锚点视角构建显式3D几何scaffold (3)scaffold引导的新视角合成，通过Dual-LoRA融合高质量锚点视角和几何先验，在大视角变化下实现几何一致且逼真的场景生成，显著超越SOTA。

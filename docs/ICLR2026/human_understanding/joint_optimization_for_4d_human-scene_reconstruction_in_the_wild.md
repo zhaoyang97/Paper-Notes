@@ -14,17 +14,17 @@ tags:
   - "单目视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Joint Optimization for 4D Human-Scene Reconstruction in the Wild
 
-**网页版**: [https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7eLE4mfEpz](https://openreview.net/forum?id=7eLE4mfEpz)  
 **代码**: [https://vail-ucla.github.io/JOSH/](https://vail-ucla.github.io/JOSH/)  
 **领域**: 人体理解  
 **关键词**: 4D 重建, 全局人体运动估计, 稠密场景重建, 人-场景接触约束, 联合优化, 单目视频  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/)  
 
 ## 一句话总结
 JOSH 提出用「人-场景接触」作为桥梁，把相机位姿、全局人体运动和稠密场景点云放进**单阶段联合优化**，从网络上随手拍的单目视频里同时重建出物理一致的 4D 人-场景交互；并进一步用 JOSH 给 20 小时网络视频打伪标签，训练出可实时推理的端到端模型 JOSH3R。

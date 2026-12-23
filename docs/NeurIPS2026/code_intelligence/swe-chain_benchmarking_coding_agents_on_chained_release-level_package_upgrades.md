@@ -13,18 +13,18 @@ tags:
   - "规范合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14415](https://arxiv.org/abs/2605.14415)  
 **OpenReview**: [https://openreview.net/forum?id=pQ3yrw2J9j](https://openreview.net/forum?id=pQ3yrw2J9j)  
 **代码**: [https://github.com/mh-lam/SWE-Chain](https://github.com/mh-lam/SWE-Chain)  
 **领域**: 代码智能  
-**关键词**: 编码智能体, 连续软件演化, 软件包升级, 基准评测, 规范合成
+**关键词**: 编码智能体, 连续软件演化, 软件包升级, 基准评测, 规范合成  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/)  
 
 ## 一句话总结
 提出了首个针对真实 Python 软件包连续跨版本升级的基准评测 SWE-Chain，通过分而治之的 DecompSynth 流程对齐发布说明与代码补丁合成可靠规范，揭示前沿模型在跨版本功能继承与防退化上面临的严峻瓶颈。

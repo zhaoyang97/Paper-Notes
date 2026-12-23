@@ -13,16 +13,16 @@ tags:
   - "无监督度量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JLD: Perceptual Distance through a Jacobian Lens
 
-**网页版**: [https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05967](https://arxiv.org/abs/2610.05967)  
 **领域**: 图像恢复  
-**关键词**: 感知距离, 图像质量评价, 雅可比矩阵, 视觉编码器, 无监督度量
+**关键词**: 感知距离, 图像质量评价, 雅可比矩阵, 视觉编码器, 无监督度量  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/)  
 
 ## 一句话总结
 本文提出雅可比透镜距离（JLD），仅用 100 张无标注自然图像在 35 秒内从冻结视觉编码器（DINOv2-S）的输出雅可比中提取固定敏感度投影矩阵，将深层语义敏感性回传至浅层 patch 特征，在无需人工评分标注的情况下于四大标准图像感知基准上取得 0.926 平均 SRCC 的 SOTA 表现，且在分辨率翻倍时几乎无性能衰减。

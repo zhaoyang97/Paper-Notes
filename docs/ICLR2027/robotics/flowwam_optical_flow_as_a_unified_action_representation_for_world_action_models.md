@@ -13,18 +13,18 @@ tags:
   - "机器人操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlowWAM: Optical Flow as a Unified Action Representation for World Action Models
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.13017](https://arxiv.org/abs/2607.13017)  
 **OpenReview**: [https://openreview.net/forum?id=JH9BScjevX](https://openreview.net/forum?id=JH9BScjevX)  
 **论文**: [Project Page](https://flow-wam.github.io)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界动作模型, 光流, 具身智能, 双流扩散模型, 机器人操作
+**关键词**: 世界动作模型, 光流, 具身智能, 双流扩散模型, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/)  
 
 ## 一句话总结
 FlowWAM 将 HSV 编码的稠密光流视频作为世界动作模型的统一视频原生动作表示，在共享预训练视频生成骨干的双流扩散架构中同时支持策略控制、动作条件世界建模与无动作标签人类视频预训练，在 RoboTwin 2.0 达到 92.94%/92.14% 成功率并在 WorldArena 取得 63.71 EWMScore。

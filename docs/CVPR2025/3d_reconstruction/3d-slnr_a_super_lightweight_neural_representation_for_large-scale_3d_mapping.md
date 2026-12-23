@@ -15,16 +15,16 @@ tags:
   - "Prune-and-Expand"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-SLNR: A Super Lightweight Neural Representation for Large-scale 3D Mapping
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/)  
 **会议**: CVPR 2025  
 **代码**: 未公开  
 **领域**: 重建与渲染  
-**关键词**: SDF, 超轻量, Neural Mapping, Local SDF, 支撑点, 几何变换调制, Prune-and-Expand
+**关键词**: SDF, 超轻量, Neural Mapping, Local SDF, 支撑点, 几何变换调制, Prune-and-Expand  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/)  
 
 ## 一句话总结
 提出 3D-SLNR，一种超轻量神经 3D 表示——基于锚定在点云支撑点上的带限局部 SDF 集合定义全局 SDF，每个局部 SDF 仅由一个共享的微型 MLP 参数化（无隐特征向量），通过可学习的位置/旋转/缩放几何属性调制 MLP 输出适应不同区域的复杂几何，配合并行查找算法和剪枝-扩展策略，以不到先前方法 1/5 的内存实现 SOTA 重建质量。

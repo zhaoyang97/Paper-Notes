@@ -13,17 +13,17 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HouseTour: A Virtual Real Estate A(I)gent
 
-**网页版**: [https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.18054](https://arxiv.org/abs/2510.18054)  
 **代码**: [https://house-tour.github.io/](https://house-tour.github.io/)  
 **领域**: 视频生成  
 **关键词**: Camera Trajectory Generation, Real Estate, Diffusion, VLM, 3D Gaussian Splatting  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/)  
 
 ## 一句话总结
 提出 HouseTour，给定一组已知位姿的室内图像，联合生成类人的3D相机轨迹和房地产文字描述，通过 Residual Diffuser 进行基于扩散的轨迹规划并将空间特征集成到 Qwen2-VL-3D 中生成3D-grounded文本摘要。

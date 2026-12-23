@@ -13,17 +13,17 @@ tags:
   - "Mirror Descent"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fairness-Regularized Online Optimization with Switching Costs
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.11131](https://arxiv.org/abs/2512.11131)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 长期公平正则, 切换代价, 平滑在线优化, 竞争比, Mirror Descent
+**关键词**: 长期公平正则, 切换代价, 平滑在线优化, 竞争比, Mirror Descent  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/)  
 
 ## 一句话总结
 

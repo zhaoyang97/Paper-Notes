@@ -13,18 +13,18 @@ tags:
   - "逐层新颖性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Theory of Platonic Representations in Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/](https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07168](https://arxiv.org/abs/2610.07168)  
 **OpenReview**: [https://openreview.net/forum?id=fxtLdanc2R](https://openreview.net/forum?id=fxtLdanc2R)  
 **代码**: [https://github.com/d-doshi/platonic.git](https://github.com/d-doshi/platonic.git)  
 **领域**: 可解释性  
-**关键词**: 柏拉图表示假说, 多语言大语言模型, 置信传播, 随机层级模型, 逐层新颖性
+**关键词**: 柏拉图表示假说, 多语言大语言模型, 置信传播, 随机层级模型, 逐层新颖性  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/](https://papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/)  
 
 ## 一句话总结
 本文提出多语言随机层级模型（MRHM）并用置信传播（BP）构造解析理论网络，从第一性原理统一解释了多语言语言模型中间层跨语言几何相似性、坐标对齐条件以及逐层新颖性提取等核心现象，并在预训练大模型上验证了理论预测。

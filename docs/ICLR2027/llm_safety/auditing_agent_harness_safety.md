@@ -13,17 +13,17 @@ tags:
   - "信息流约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Auditing Agent Harness Safety
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.14271](https://arxiv.org/abs/2605.14271)  
 **论文**: [Project Page](https://harnessaudit.github.io)  
 **领域**: 安全  
-**关键词**: Agent 安全审计, 执行框架, 轨迹级评测, 多智能体安全, 信息流约束
+**关键词**: Agent 安全审计, 执行框架, 轨迹级评测, 多智能体安全, 信息流约束  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/)  
 
 ## 一句话总结
 本文提出面向 LLM Agent 执行框架（Agent Harness）的全轨迹安全审计框架 HarnessAudit 与包含 210 个真实跨领域任务的基准 HarnessAudit-Bench，通过隐藏证据通道联合评测边界合规、执行保真与系统稳定性，揭示当前前沿模型与多智能体框架在任务完成与安全合规之间存在显著错位。

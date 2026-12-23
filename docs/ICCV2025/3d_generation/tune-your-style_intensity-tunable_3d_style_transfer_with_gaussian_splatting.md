@@ -7,12 +7,10 @@ tags:
   - "3D生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tune-Your-Style: Intensity-Tunable 3D Style Transfer with Gaussian Splatting
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -22,6 +20,7 @@ tags:
 - **代码**: [项目主页](https://zhao-yian.github.io/TuneStyle)
 - **领域**: 3D视觉 / 3D风格迁移
 - **关键词**: 3D Gaussian Splatting, 风格迁移, 强度可调, 扩散模型先验, 跨视图一致性
+- **网页版**: [https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/)
 
 ## 一句话总结
 提出 Tune-Your-Style，首个强度可调的 3D 风格迁移范式，通过 Gaussian 神经元显式建模风格强度并参数化可学习 style tuner，配合两阶段优化策略，实现用户自由调节风格注入的程度。

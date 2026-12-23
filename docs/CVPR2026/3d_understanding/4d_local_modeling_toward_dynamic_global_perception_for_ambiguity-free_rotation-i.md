@@ -13,17 +13,17 @@ tags:
   - "Bingham分布"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 4D Local Modeling Toward Dynamic Global Perception for Ambiguity-free Rotation-Invariant Point Cloud Analysis
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/](https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_4D_Local_Modeling_Toward_Dynamic_Global_Perception_for_Ambiguity-free_Rotation-Invariant_CVPR_2026_paper.html)  
 **代码**: https://github.com/jiaxunguo/ga4dpf （有）  
 **领域**: 3D表示与场景理解  
 **关键词**: 旋转不变, 点云分析, 等变到不变, 球面神经元, Bingham分布  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/](https://papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/)  
 
 ## 一句话总结
 针对旋转不变（RI）点云表征里"局部对称结构难以区分 + 全局位姿信息被丢弃"两大歧义，本文提出 Ga4DPF：用可学习的可操控变换把点云**等变地抬升到 4D 空间**构造稳健局部点对特征，再用 **Bingham 分布动态估计一个一致的全局旋转**给每个点挂一个全局锚点，在 ModelNet40 / ScanObjectNN / ShapeNetPart 上以更低的参数量和 FLOPs 取得 SOTA。

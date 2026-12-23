@@ -13,17 +13,17 @@ tags:
   - "3D高斯溅射"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pano3DComposer: Feed-Forward Compositional 3D Scene Generation from Single Panoramic Image
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/](https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05908](https://arxiv.org/abs/2603.05908)  
 **代码**: 有（项目页面）  
 **领域**: 3D生成与编辑  
-**关键词**: 全景图3D重建, 组合式场景生成, 前馈式变换预测, VGGT, 3D高斯溅射
+**关键词**: 全景图3D重建, 组合式场景生成, 前馈式变换预测, VGGT, 3D高斯溅射  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/](https://papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/)  
 
 ## 一句话总结
 提出 Pano3DComposer，一个从单张全景图出发的模块化前馈式组合3D场景生成框架，通过即插即用的 Object-World Transformation Predictor（基于 Alignment-VGGT）将生成的3D物体从局部坐标转换到世界坐标，约20秒即可在 RTX 4090 上生成高保真3D场景。

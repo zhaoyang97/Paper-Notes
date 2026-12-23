@@ -13,17 +13,17 @@ tags:
   - "可微渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SeHDR: Single-Exposure HDR Novel View Synthesis via 3D Gaussian Bracketing
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.20400](https://arxiv.org/abs/2509.20400)  
 **代码**: [https://github.com/yiyulics/SeHDR](https://github.com/yiyulics/SeHDR)  
 **领域**: 重建与渲染  
-**关键词**: HDR新视角合成, 3D高斯, 曝光包围, 单曝光, 可微渲染
+**关键词**: HDR新视角合成, 3D高斯, 曝光包围, 单曝光, 可微渲染  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/)  
 
 ## 一句话总结
 提出 SeHDR，首个从单曝光多视角 LDR 图像合成 HDR 新视角的框架，通过在 3D 高斯空间中生成包围曝光（Bracketed 3D Gaussians）并用可微神经曝光融合（NeEF）合并为 HDR 场景表示。

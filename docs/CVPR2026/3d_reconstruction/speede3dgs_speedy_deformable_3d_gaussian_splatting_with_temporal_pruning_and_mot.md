@@ -13,17 +13,17 @@ tags:
   - "形变场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpeeDe3DGS: Speedy Deformable 3D Gaussian Splatting with Temporal Pruning and Motion Grouping
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_SpeeDe3DGS_Speedy_Deformable_3D_Gaussian_Splatting_with_Temporal_Pruning_and_CVPR_2026_paper.html)  
 **代码**: https://speede3dgs.github.io （项目页）  
 **领域**: 重建与渲染  
-**关键词**: 动态高斯泼溅, 时序剪枝, 运动场蒸馏, 实时渲染, 形变场
+**关键词**: 动态高斯泼溅, 时序剪枝, 运动场蒸馏, 实时渲染, 形变场  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/)  
 
 ## 一句话总结
 SpeeDe3DGS 在 DeformableGS 之上叠加三个模块——时序敏感度剪枝（TSP）、时序敏感度采样（TSS）和分组刚体运动蒸馏（GroupFlow），在保持神经形变场画质的同时把动态高斯泼溅的渲染速度提升 13.71×、训练缩短 2.53×、高斯数量减到 1/10。

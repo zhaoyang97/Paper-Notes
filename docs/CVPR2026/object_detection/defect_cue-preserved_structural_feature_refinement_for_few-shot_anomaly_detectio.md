@@ -13,17 +13,17 @@ tags:
   - "边缘对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Defect Cue-Preserved Structural Feature Refinement for Few-Shot Anomaly Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Defect_Cue-Preserved_Structural_Feature_Refinement_for_Few-Shot_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 少样本异常检测, 缺陷线索衰减, 异常线索放大, 重建定位, 边缘对齐
+**关键词**: 少样本异常检测, 缺陷线索衰减, 异常线索放大, 重建定位, 边缘对齐  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/)  
 
 ## 一句话总结
 本文指出少样本异常检测（FSAD）的核心难点在于细微缺陷线索在深层特征提取流水线里被逐层"稀释"掉，提出 DCP-SFR：先用可学习提示词把早期弱信号"放大"成高对比异常线索图，再用这张图引导重建式定位，最后做结构感知的边界精修，在 MVTec AD / VisA 上拿到图像级 97.3%、像素级 98.2% 的 AUROC。

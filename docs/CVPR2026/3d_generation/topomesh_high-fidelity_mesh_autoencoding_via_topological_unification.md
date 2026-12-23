@@ -13,17 +13,17 @@ tags:
   - "锐利特征保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TopoMesh: High-Fidelity Mesh Autoencoding via Topological Unification
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24278](https://arxiv.org/abs/2603.24278)  
 **代码**: [项目页面](https://logan0601.github.io/projects/topomesh/index.html)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D VAE, 网格自编码, 拓扑统一, Dual Marching Cubes, 锐利特征保持
+**关键词**: 3D VAE, 网格自编码, 拓扑统一, Dual Marching Cubes, 锐利特征保持  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/)  
 
 ## 一句话总结
 

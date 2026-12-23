@@ -13,17 +13,17 @@ tags:
   - "实时渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Layered 4D-Rotor Gaussian Splatting: A Compressed Representation for Long Dynamic Scenes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Layered_4D-Rotor_Gaussian_Splatting_A_Compressed_Representation_for_Long_Dynamic_CVPR_2026_paper.html)  
 **代码**: [项目页](https://m1sak1mei.github.io/layered-4d-rotor/)  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 动态场景重建, 长视频, 表示压缩, 实时渲染
+**关键词**: 4D高斯泼溅, 动态场景重建, 长视频, 表示压缩, 实时渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/)  
 
 ## 一句话总结
 本文提出 Layered 4D-Rotor Gaussian Splatting（L4DRotorGS），把 4D 高斯按时间跨度组织成"层 + 桶"结构、配合三缓冲训练框架与一套面向分层结构的量化压缩（因子化协方差量化 + 分层压缩 + 残差码本量化），让分钟级长动态场景的重建在保持高保真和 500+ FPS 实时渲染的同时，把存储压到最高 22.3× 压缩比、低于 1 MB/s 码率。

@@ -13,17 +13,17 @@ tags:
   - "遮挡处理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-View 3D Point Tracking
 
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/](https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.21060](https://arxiv.org/abs/2508.21060)  
 **代码**: [ethz-vlg/mvtracker](https://ethz-vlg.github.io/mvtracker)  
 **领域**: 几何匹配与定位  
-**关键词**: 多视角3D点跟踪, 点云特征融合, kNN关联, Transformer迭代优化, 遮挡处理
+**关键词**: 多视角3D点跟踪, 点云特征融合, kNN关联, Transformer迭代优化, 遮挡处理  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/](https://papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/)  
 
 ## 一句话总结
 

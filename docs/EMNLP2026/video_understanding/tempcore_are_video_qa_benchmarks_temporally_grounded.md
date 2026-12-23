@@ -12,16 +12,16 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TempCore: Are Video QA Benchmarks Temporally Grounded?
 
-**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.125/)  
 **领域**: 视频理解  
 **关键词**: 视频问答, 时序敏感度, 关键帧选择, 评测基准, 视觉语言模型  
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/)  
 
 ## 一句话总结
 论文提出基于最相关与最不相关帧对比的帧选择敏感度（FSS）与语言独立性分数（LIS），审计发现六大主流视频问答基准中仅有 5.5%–31% 的样本真正需要时序帧选择，据此构建了无需人工重新标注的时序紧凑评测子集 TEMPCORE。

@@ -13,17 +13,17 @@ tags:
   - "率失真理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-Factored Hessians
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.14706](https://arxiv.org/abs/2609.14706)  
 **OpenReview**: [https://openreview.net/forum?id=khyAiOYkPl](https://openreview.net/forum?id=khyAiOYkPl)  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, Kronecker 因子化 Hessian, 注水速率分配, FlipFlop Hessian, 率失真理论
+**关键词**: 后训练量化, Kronecker 因子化 Hessian, 注水速率分配, FlipFlop Hessian, 率失真理论  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/)  
 
 ## 一句话总结
 本文将信息论注水精度分配推广至双侧 GPTQ（提出 WaterKron），通过刻画全 Hessian 几何下的高码率失真推导出 Kronecker-Hessian 失配因子 $\Phi$，并据此提出基于高斯协方差拟合的 FlipFlop Hessian 近似，在 2-bit LLM 后训练量化上持续优于输入侧、边缘及 Frobenius 近似方案。

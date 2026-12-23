@@ -13,17 +13,17 @@ tags:
   - "证据累积解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MC2Mark: Distortion-Free Multi-Bit Watermarking for Long Messages
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14030](https://arxiv.org/abs/2602.14030)  
 **代码**: [https://github.com/cedrus/MC2Mark](https://github.com/cedrus/MC2Mark)  
 **领域**: 安全  
 **关键词**: 大模型水印、多比特水印、无偏采样、多信道重加权、证据累积解码  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "室内场景理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D sans 3D Scans: Scalable Pre-training from Video-Generated Point Clouds
 
-**网页版**: [https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.23042](https://arxiv.org/abs/2512.23042)  
 **代码**: [https://github.com/ryosuke-yamada/lam3c](https://github.com/ryosuke-yamada/lam3c)  
 **领域**: 自监督学习  
-**关键词**: 3D自监督学习, 视频生成点云, Sinkhorn-Knopp聚类, 噪声正则化, 室内场景理解
+**关键词**: 3D自监督学习, 视频生成点云, Sinkhorn-Knopp聚类, 噪声正则化, 室内场景理解  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/)  
 
 ## 一句话总结
 提出LAM3C框架，首次证明从无标注网络视频（房产导览等）重建的视频生成点云(VGPC)可替代真实3D扫描进行3D自监督预训练，通过拉普拉斯平滑损失和噪声一致性损失稳定噪声点云上的表示学习，配合自建RoomTours数据集(49K场景)在室内语义和实例分割上匹配甚至超越使用真实扫描的方法。

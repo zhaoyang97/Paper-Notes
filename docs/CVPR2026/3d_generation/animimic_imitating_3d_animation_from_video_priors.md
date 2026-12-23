@@ -13,17 +13,17 @@ tags:
   - "自动绑定骨骼"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AniMimic: Imitating 3D Animation from Video Priors
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_AniMimic_Imitating_3D_Animation_from_Video_Priors_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xpandora.github.io/AnimaMimic/)（无开源代码）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D动画, 视频扩散先验, 可微渲染, 可微物理仿真, 自动绑定骨骼
+**关键词**: 3D动画, 视频扩散先验, 可微渲染, 可微物理仿真, 自动绑定骨骼  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/)  
 
 ## 一句话总结
 AniMimic 把视频扩散模型生成的单目动画当作运动监督，给一个静态 3D mesh 自动绑骨、用可微渲染优化关节参数把 2D 运动"抬"回 3D，再用可微 FEM 软体仿真补上惯性与弹性，产出可编辑、物理合理、可直接进动画流水线的 4D 序列。

@@ -14,17 +14,17 @@ tags:
   - "单位置回归"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Statistical Advantage of Softmax Attention: Insights from Single-Location Regression
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.21936](https://arxiv.org/abs/2509.21936)  
 **代码**: 已提供（论文附带复现代码）  
 **领域**: LLM/NLP  
 **关键词**: softmax attention, linear attention, 信息检索, 统计物理, 高维分析, Bayes最优, 单位置回归  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
 
 ## 一句话总结
 

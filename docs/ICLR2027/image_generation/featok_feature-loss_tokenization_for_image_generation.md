@@ -12,18 +12,18 @@ tags:
   - "预训练视觉特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FeaTok: Feature-Loss Tokenization for Image Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22060](https://arxiv.org/abs/2610.22060)  
 **OpenReview**: [https://openreview.net/forum?id=lDmTLLH3lz](https://openreview.net/forum?id=lDmTLLH3lz)  
 **论文**: [Project Page](https://featok.github.io/)  
 **领域**: 图像生成  
 **关键词**: 图像生成, 离散词元化, 特征重建损失, 全局增强自回归生成, 预训练视觉特征  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/)  
 
 ## 一句话总结
 本文提出仅以预训练视觉特征重建来塑造离散图像词元的 FeaTok，并将像素解码器与词元学习梯度解耦、引入离散全局词元进行层次化自回归建模，在 ImageNet 256×256 上将最强离散基线的无引导 gFDr6 降低 29%，并以 38× 更低的采样算力超越最强无引导连续基线 RAEv2。

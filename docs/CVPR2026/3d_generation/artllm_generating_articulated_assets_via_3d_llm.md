@@ -13,17 +13,17 @@ tags:
   - "Part-Aware Generation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ArtLLM: Generating Articulated Assets via 3D LLM
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/](https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01142](https://arxiv.org/abs/2603.01142)  
 **代码**: [https://authoritywang.github.io/artllm](https://authoritywang.github.io/artllm)  
 **领域**: 3D生成与编辑  
-**关键词**: Articulated Object, 3D LLM, URDF, Autoregressive, Part-Aware Generation
+**关键词**: Articulated Object, 3D LLM, URDF, Autoregressive, Part-Aware Generation  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/](https://papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/)  
 
 ## 一句话总结
 ArtLLM 将铰接物体生成建模为语言生成问题，使用 3D 多模态 LLM 从点云自回归预测部件布局和运动关节参数（离散化为 token），再结合 XPart 生成高保真部件几何，在 PartNet-Mobility 数据集上显著超越现有方法（mIoU 0.69, 推理仅需 19 秒）。

@@ -13,17 +13,17 @@ tags:
   - "注意力奖励"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Region-Constrained Group Relative Policy Optimization for Flow-Based Image Editing
 
-**网页版**: [https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2604.09386](https://arxiv.org/abs/2604.09386)  
 **代码**: [https://github.com/ouyyyyang/RC-GRPO-Editing](https://github.com/ouyyyyang/RC-GRPO-Editing)  
 **领域**: 图像生成  
 **关键词**: 指令图像编辑、流匹配、组相对策略优化、区域约束、注意力奖励  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/)  
 
 ## 一句话总结
 

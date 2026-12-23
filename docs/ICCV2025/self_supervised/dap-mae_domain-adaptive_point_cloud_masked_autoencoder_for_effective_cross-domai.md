@@ -13,17 +13,17 @@ tags:
   - "自监督学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning
 
-**网页版**: [https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/](https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.21635](https://arxiv.org/abs/2510.21635)  
 **代码**: [https://github.com/CVI-SZU/DAP-MAE](https://github.com/CVI-SZU/DAP-MAE)  
 **领域**: 自监督学习  
-**关键词**: masked autoencoder, cross-domain learning, 点云, 域适应, 自监督学习
+**关键词**: masked autoencoder, cross-domain learning, 点云, 域适应, 自监督学习  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/](https://papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/)  
 
 ## 一句话总结
 

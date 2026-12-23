@@ -13,17 +13,17 @@ tags:
   - "基础模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TOSC: Task-Oriented Shape Completion for Open-World Dexterous Grasp Generation from Partial Point Clouds
 
-**网页版**: [https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.05499](https://arxiv.org/abs/2601.05499)  
 **代码**: [github.com/SyKszzzzz/TOSC](https://github.com/SyKszzzzz/TOSC)  
 **领域**: 机器人  
-**关键词**: 任务导向形状补全, 灵巧抓取, 点云补全, 流匹配, 基础模型
+**关键词**: 任务导向形状补全, 灵巧抓取, 点云补全, 流匹配, 基础模型  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/)  
 
 ## 一句话总结
 

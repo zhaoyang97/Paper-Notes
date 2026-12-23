@@ -13,17 +13,17 @@ tags:
   - "具身智能"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24885](https://arxiv.org/abs/2608.24885)  
 **OpenReview**: [https://openreview.net/forum?id=7J91hd103b](https://openreview.net/forum?id=7J91hd103b)  
 **领域**: 机器人/具身智能  
-**关键词**: 机器人世界模型, 动作条件视频生成, 动作遵循评测, 策略后训练, 具身智能
+**关键词**: 机器人世界模型, 动作条件视频生成, 动作遵循评测, 策略后训练, 具身智能  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/)  
 
 ## 一句话总结
 本文提出面向非专家动作分布的动作遵循评测基准 WorldEcho 与动作对齐训练框架 WorldSync，系统诊断了现有机器人世界模型在非专家轨迹上的视觉崩塌与动作漂移问题，并在 RoboTwin 仿真及三类真机平台上显著提升了生成保真度与下游策略迭代成功率。

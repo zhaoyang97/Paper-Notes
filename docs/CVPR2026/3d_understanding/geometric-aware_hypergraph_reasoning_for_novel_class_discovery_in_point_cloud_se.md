@@ -13,17 +13,17 @@ tags:
   - "开放世界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometric-Aware Hypergraph Reasoning for Novel Class Discovery in Point Cloud Segmentation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Geometric-Aware_Hypergraph_Reasoning_for_Novel_Class_Discovery_in_Point_Cloud_CVPR_2026_paper.html)  
 **代码**: https://github.com/2490o/HyperNCD  
 **领域**: 3D表示与场景理解  
 **关键词**: 点云分割, 新类发现, 超图推理, 几何感知原型, 开放世界  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/)  
 
 ## 一句话总结
 用超图把"一个新类同时关联多个已知类原型"的高阶关系建模出来，再给每个原型补上几何结构特征，让模型在没见过的点云类别（如 bed）上靠已知类（chair/sofa/table）协同推理出语义，在 SemanticKITTI / SemanticPOSS 上新类 mIoU 大幅领先。

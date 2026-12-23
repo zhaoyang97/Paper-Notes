@@ -13,17 +13,17 @@ tags:
   - "端到端评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MPDocBench-Parse: Benchmarking Practical Multi-Page Document Parsing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22100](https://arxiv.org/abs/2605.22100)  
 **代码**: [https://github.com/Tongyi-Zhiwen/Qwen-Doc](https://github.com/Tongyi-Zhiwen/Qwen-Doc)  
 **领域**: 多模态VLM  
-**关键词**: 多页文档解析、跨页截断合并、标题层级树恢复、视觉内容图表抽取、端到端评测基准
+**关键词**: 多页文档解析、跨页截断合并、标题层级树恢复、视觉内容图表抽取、端到端评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/)  
 
 ## 一句话总结
 针对现有评测多局限于单页、纯文本或孤立子任务的痛点，MPDocBench-Parse 构建了首个覆盖中英双语15类真实文档、3,246页的实用级多页端到端解析基准，提出涵盖文本/表格/公式识别、跨页跨栏截断合并、细粒度视觉元素抽取、阅读顺序及标题树恢复的八维评测协议。

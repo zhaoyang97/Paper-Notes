@@ -13,17 +13,17 @@ tags:
   - "各向异性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Preconditioned Flow Matching
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02337](https://arxiv.org/abs/2603.02337)  
 **OpenReview**: [https://openreview.net/forum?id=H9J2nlJCjx](https://openreview.net/forum?id=H9J2nlJCjx)  
 **领域**: 图像生成  
-**关键词**: 流匹配、扩散模型、预条件化、优化几何、各向异性
+**关键词**: 流匹配、扩散模型、预条件化、优化几何、各向异性  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/)  
 
 ## 一句话总结
 针对流匹配中中间分布协方差病态导致低方差方向优化停滞的几何瓶颈，提出“先预条件后匹配”框架，利用可逆变换各向同性化目标分布，在不改变主网络与采样ODE的前提下显著加速收敛并提升生成质量。

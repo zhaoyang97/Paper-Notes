@@ -13,17 +13,17 @@ tags:
   - "色彩方差正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sparfels: Fast Reconstruction from Sparse Unposed Imagery
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.02178](https://arxiv.org/abs/2505.02178)  
 **代码**: [有](https://shubhendu-jena.github.io/Sparfels-web/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视图重建, 无位姿重建, 2D高斯泼溅, MASt3R, 色彩方差正则化
+**关键词**: 稀疏视图重建, 无位姿重建, 2D高斯泼溅, MASt3R, 色彩方差正则化  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/)  
 
 ## 一句话总结
 

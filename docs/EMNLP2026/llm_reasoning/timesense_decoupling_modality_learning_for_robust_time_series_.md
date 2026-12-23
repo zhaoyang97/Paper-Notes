@@ -13,17 +13,17 @@ tags:
   - "EvalTS 基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TimeSense: 解耦模态学习赋能高鲁棒性时间序列推理
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1216/)  
 **代码**: [https://github.com/NetManAIOps/TimeSense](https://github.com/NetManAIOps/TimeSense)  
 **领域**: LLM 推理  
-**关键词**: 时间序列推理, 多模态大模型, 模态解耦, 稠密时间重构, EvalTS 基准
+**关键词**: 时间序列推理, 多模态大模型, 模态解耦, 稠密时间重构, EvalTS 基准  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/)  
 
 ## 一句话总结
 针对传统时间序列多模态大语言模型由文本主导优化导致的跨模态不平衡与时序感知退化问题，本文提出基于“融合后解耦”架构的 TimeSense，结合两阶段训练与稠密时间重构显式监督，并在构建的涵盖原子、分子与组合三层难度的开放式生成基准 EvalTS 及多个外部数据集上显著刷新 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "代价敏感学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DeepfakeImpact: A Two-Stage Benchmark with Real-World Impact in Deepfake Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/explorerZH/DeepfakeImpact-Stage1 (有，Stage I)  
 **领域**: 安全  
-**关键词**: deepfake检测, 评测基准, 社会危害度, SMI指标, 代价敏感学习
+**关键词**: deepfake检测, 评测基准, 社会危害度, SMI指标, 代价敏感学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/)  
 
 ## 一句话总结
 这是一个把 deepfake 检测从"测得准不准"重新定义为"对社会有没有用"的两阶段基准：Stage I 在 12 个数据集上统一复现 33 个 SOTA 检测器，Stage II 提出 Social Misjudgment Impact（SMI）指标给每个漏检样本打"社会危害分"，构建 17,653 个高危漏检样本组成的 SMI-critical 数据集，并发现技术指标领先的模型在 SMI 评测下常常翻车。

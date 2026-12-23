@@ -13,17 +13,17 @@ tags:
   - "艺术网格"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TreeMeshGPT: Artistic Mesh Generation with Autoregressive Tree Sequencing
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.11629](https://arxiv.org/abs/2503.11629)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 网格生成, 自回归Transformer, 树结构序列化, 点云条件, 艺术网格
+**关键词**: 网格生成, 自回归Transformer, 树结构序列化, 点云条件, 艺术网格  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "4D radiance field"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HDR-NSFF: High Dynamic Range Neural Scene Flow Fields
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.08313](https://arxiv.org/abs/2603.08313)  
 **代码**: [项目主页](https://shin-dong-yeon.github.io/HDR-NSFF/)  
 **领域**: 重建与渲染  
 **关键词**: HDR reconstruction, neural scene flow fields, dynamic scene, tone-mapping, 4D radiance field  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/)  
 
 ## 一句话总结
 提出 HDR-NSFF，将 HDR 视频重建从传统的 2D 像素级融合范式转变为 4D 时空建模，从交替曝光单目视频中联合重建 HDR 辐射场、3D 场景流、几何和色调映射，实现了时空一致的动态 HDR 新视角合成。

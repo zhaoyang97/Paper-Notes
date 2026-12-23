@@ -13,17 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generative Adversarial Perturbations with Cross-paradigm Transferability on Localized Crowd Counting
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/](https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24821](https://arxiv.org/abs/2603.24821)  
 **代码**: [https://github.com/simurgh7/CrowdGen](https://github.com/simurgh7/CrowdGen)  
 **领域**: 安全  
-**关键词**: 对抗攻击, 人群计数, 跨范式可迁移性, 生成对抗扰动, 黑盒攻击
+**关键词**: 对抗攻击, 人群计数, 跨范式可迁移性, 生成对抗扰动, 黑盒攻击  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/](https://papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/)  
 
 ## 一句话总结
 提出首个跨范式（密度图 + 点回归）对抗攻击框架 CrowdGen，利用轻量级 UNet 生成器和多任务损失（logit 抑制 + 密度抑制 + GradCAM 引导 + 频域约束），在保持视觉隐蔽性（~19dB PSNR）的同时实现对七个 SOTA 人群计数模型的高迁移率（TR 最高 1.69），攻击 MAE 平均提升 7 倍。

@@ -13,17 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.26080](https://arxiv.org/abs/2606.26080)  
 **代码**: [https://github.com/changdaeoh/progress-advantage](https://github.com/changdaeoh/progress-advantage)  
 **领域**: LLM智能体  
-**关键词**: 过程奖励模型, 智能体强化学习, 进展优势函数, 测试时扩展, 不确定性量化
+**关键词**: 过程奖励模型, 智能体强化学习, 进展优势函数, 测试时扩展, 不确定性量化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/)  
 
 ## 一句话总结
 针对智能体交互场景中由于环境随机转移和长程不可逆操作导致过程奖励模型（PRM）极难构建的痛点，本文提出 Progress Advantage，直接利用标准 RL 后训练产出的策略与参考策略对数概率比，在随机 MDP 下精确恢复最优优势函数，无需额外标注或奖励模型训练即可作为免训练、跨领域的即插即用过程评估信号。

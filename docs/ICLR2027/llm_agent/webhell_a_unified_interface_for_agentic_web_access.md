@@ -13,17 +13,17 @@ tags:
   - "网页编译"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Web$hell: A Unified Interface for Agentic Web Access
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13416](https://arxiv.org/abs/2610.13416)  
 **OpenReview**: [https://openreview.net/forum?id=CByAJ2zQdl](https://openreview.net/forum?id=CByAJ2zQdl)  
 **领域**: LLM Agent  
-**关键词**: 网页智能体, 统一接口, 可寻址对象, 状态化缓存, 网页编译
+**关键词**: 网页智能体, 统一接口, 可寻址对象, 状态化缓存, 网页编译  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/)  
 
 ## 一句话总结
 本文提出统一网页访问接口 Web$hell，通过 WebContract、WebCompiler 和 WebCache 将实时网页确定性编译为带上下文关联的可寻址信息与动作对象，在网页搜索、网页导航和深度研究六大基准上全面领先基线且推理成本更低。

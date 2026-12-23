@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fast3Dcache: Training-free 3D Geometry Synthesis Acceleration
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22533](https://arxiv.org/abs/2511.22533)  
 **代码**: [https://fast3dcache-agi.github.io](https://fast3dcache-agi.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D几何生成加速, 缓存机制, 体素稳定性, 无需训练, 扩散模型
+**关键词**: 3D几何生成加速, 缓存机制, 体素稳定性, 无需训练, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/)  
 
 ## 一句话总结
 

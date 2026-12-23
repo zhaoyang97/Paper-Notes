@@ -14,18 +14,18 @@ tags:
   - "评测卡片"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.09809](https://arxiv.org/abs/2606.09809)  
 **OpenReview**: [https://openreview.net/forum?id=jGvGY7wh7Q](https://openreview.net/forum?id=jGvGY7wh7Q)  
 **代码**: [https://evalevalai.com/](https://evalevalai.com/)  
 **领域**: LLM评测  
-**关键词**: AI评测报告, 解释层, 可复现性信号, 跨来源可比性, 评测卡片
+**关键词**: AI评测报告, 解释层, 可复现性信号, 跨来源可比性, 评测卡片  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/)  
 
 ## 一句话总结
 针对 AI 评测结果碎片化且缺乏上下文的问题，本文提出了 Evaluation Cards 解释层框架与自动化管道，通过五层展开层次结构与四种可解释性信号统一跨来源评测记录，并在 5,816 个模型的大规模实证分析中揭示了严重的复现与可比性缺口。

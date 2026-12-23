@@ -13,17 +13,17 @@ tags:
   - "几何约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKMomThD6n](https://openreview.net/forum?id=oKMomThD6n)  
 **代码**: https://github.com/SCUT-MMPR/Graph-CAD  
 **领域**: 3D生成与编辑  
-**关键词**: Text-to-CAD, 几何分解图, 中间表示, 课程学习, 几何约束
+**关键词**: Text-to-CAD, 几何分解图, 中间表示, 课程学习, 几何约束  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/)  
 
 ## 一句话总结
 Graph-CAD 把"文本→CAD 代码"这个长程任务拆成三段，先让 LLM 生成一张**显式表达装配层级与几何约束的分解图**作为中间表示，再依次规划动作、生成 bpy 代码，并配一套结构感知的渐进式课程学习不断逼近模型能力边界，在 CADBench 上的几何约束满足率（GCS）从端到端的 ~0.40 拉到 0.90。

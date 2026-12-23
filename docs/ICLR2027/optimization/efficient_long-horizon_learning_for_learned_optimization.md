@@ -13,18 +13,18 @@ tags:
   - "持续进化策略"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Long-Horizon Learning for Learned Optimization
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.06772](https://arxiv.org/abs/2607.06772)  
 **OpenReview**: [https://openreview.net/forum?id=xLkfjG1wVy](https://openreview.net/forum?id=xLkfjG1wVy)  
 **代码**: [https://github.com/xiaol827/ELO](https://github.com/xiaol827/ELO)  
 **领域**: 优化/理论  
-**关键词**: 学习优化器, 长时域元训练, 恢复缓冲区, 渐进式专家监督, 持续进化策略
+**关键词**: 学习优化器, 长时域元训练, 恢复缓冲区, 渐进式专家监督, 持续进化策略  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/)  
 
 ## 一句话总结
 本文提出面向学习优化器的高效长时域元训练算法 ELO，结合按进度选点的恢复缓冲区与解耦方向和幅度的渐进式专家监督，仅需不到 7 小时单卡 H100 元训练即可让学习优化器在 ImageNet-1K 图像分类和 GPT-2 语言模型预训练上超越精心调参的 AdamW 与 Muon。

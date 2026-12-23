@@ -14,17 +14,17 @@ tags:
   - "可解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Efficient and Interpretable Multi-Agent Communication
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a3CUE06G5Y](https://openreview.net/forum?id=a3CUE06G5Y)  
 **代码**: 待确认  
 **领域**: LLM Agent  
 **关键词**: 多智能体通信, 离散通信协议, 信息瓶颈, LLM 语义对齐, 对比学习, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/)  
 
 ## 一句话总结
 GLC 把"离散自编码器压缩 + LLM 离线语义锚定 + 智能体间对比对齐"统一进信息瓶颈框架，让多智能体学到的通信协议同时做到带宽极省、任务表现强、还能被人读懂，破解了通信效率—任务效用—可解释性的"三难困境"。

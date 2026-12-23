@@ -13,17 +13,17 @@ tags:
   - "时序几何约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # REArtGS++: Generalizable Articulation Reconstruction with Temporal Geometry Constraint via Planar Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_REArtGS_Generalizable_Articulation_Reconstruction_with_Temporal_Geometry_Constraint_via_Planar_CVPR_2026_paper.html)  
 **代码**: 项目页 https://sites.google.com/view/reartgs2/home  
 **领域**: 重建与渲染  
-**关键词**: 铰接物体, 关节参数估计, 平面高斯泼溅, 螺旋运动, 时序几何约束
+**关键词**: 铰接物体, 关节参数估计, 平面高斯泼溅, 螺旋运动, 时序几何约束  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/)  
 
 ## 一句话总结
 REArtGS++ 只用任意两个状态下的多视角 RGB 图，就能在不预设关节类型、不依赖外部模型的情况下重建出未见铰接物体（抽屉、冰箱等）的部件级表面网格并估计关节参数——靠把每个关节建成可解耦的螺旋运动、用平面高斯+泰勒一阶展开把"法向-深度一致性约束"从离散两状态扩展到整个运动区间，在 PARIS 与 ArtGS-Multi 上几乎全指标 SOTA，尤其对螺旋关节和多部件物体优势巨大。

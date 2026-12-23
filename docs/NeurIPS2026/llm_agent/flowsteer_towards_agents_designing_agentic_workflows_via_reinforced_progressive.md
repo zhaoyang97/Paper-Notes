@@ -13,17 +13,17 @@ tags:
   - "多智能体系统"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01664](https://arxiv.org/abs/2602.01664)  
 **代码**: [https://anonymous.4open.science/r/FlowSteer-9B2E](https://anonymous.4open.science/r/FlowSteer-9B2E)  
 **领域**: LLM Agent  
 **关键词**: 智能体工作流、强化学习、画布编辑、GRPO、解耦设计器-执行器架构  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/)  
 
 ## 一句话总结
 

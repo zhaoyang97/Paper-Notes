@@ -13,17 +13,17 @@ tags:
   - "湍流图像复原"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Continuous Exposure-Time Modeling for Realistic Atmospheric Turbulence Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01398](https://arxiv.org/abs/2603.01398)  
 **代码**: [有](https://github.com/Jun-Wei-Zeng/ET-Turb)  
 **领域**: 物理/科学计算  
 **关键词**: 大气湍流合成, 曝光时间建模, 调制传递函数(MTF), 点扩散函数(PSF), 湍流图像复原  
+**网页版**: [https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/)  
 
 ## 一句话总结
 

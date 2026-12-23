@@ -13,17 +13,17 @@ tags:
   - "决策验证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GUI-PRA: Process Reward Agents for GUI Tasks
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1304/)  
 **代码**: [https://github.com/YuanDaoze/GUI-PRA/](https://github.com/YuanDaoze/GUI-PRA/)  
 **领域**: Reasoning  
 **关键词**: GUI Agent, 过程奖励模型, 经验注入, 自回归主动感知, 决策验证  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/)  
 
 ## 一句话总结
 GUI-PRA 将图形界面任务的过程奖励机制从被动单遍打分重塑为主动调查智能体，通过离线蒸馏与在线检索将领域评判经验注入为显式细粒度准则，并驱动多粒度视觉工具链进行自回归证据搜集与因果裁决，在 AndroidWorld 与 Mobile-MiniWoB++ 上显著超越传统 PRM。

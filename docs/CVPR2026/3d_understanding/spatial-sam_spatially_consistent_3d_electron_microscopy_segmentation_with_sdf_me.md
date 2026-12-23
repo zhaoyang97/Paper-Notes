@@ -13,17 +13,17 @@ tags:
   - "空间一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spatial-SAM: Spatially Consistent 3D Electron Microscopy Segmentation with SDF Memory and Semi-Supervised Learning
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Spatial-SAM_Spatially_Consistent_3D_Electron_Microscopy_Segmentation_with_SDF_Memory_CVPR_2026_paper.html)  
 **代码**: https://github.com/Giluir/Spatial-SAM  
 **领域**: 3D表示与场景理解  
-**关键词**: 电镜分割、SDF记忆、SAM2、半监督学习、空间一致性
+**关键词**: 电镜分割、SDF记忆、SAM2、半监督学习、空间一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/)  
 
 ## 一句话总结
 Spatial-SAM 把 SAM2 的「逐帧 2D logit 记忆」换成由轻量 3D U-Net 预计算的带符号距离场（SDF）记忆，再配一套「先用 SAM2 few-shot 自举伪标签、再交替训练 SDF 与掩码」的双轨半监督方案——只标注 1/64 的切片，就能在多个 3D 电镜数据集上逼近全监督 SOTA，同时显著改善切片间的 3D 形态一致性。

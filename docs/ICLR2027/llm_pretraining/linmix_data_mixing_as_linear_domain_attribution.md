@@ -12,17 +12,17 @@ tags:
   - "顶点采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LinMix: Data Mixing as Linear Domain Attribution
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.37390](https://arxiv.org/abs/2610.37390)  
 **OpenReview**: [https://openreview.net/forum?id=VO8iMqGA6p](https://openreview.net/forum?id=VO8iMqGA6p)  
 **领域**: 预训练  
-**关键词**: 数据配比, 预训练, 领域归因, 最优实验设计, 顶点采样
+**关键词**: 数据配比, 预训练, 领域归因, 最优实验设计, 顶点采样  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/)  
 
 ## 一句话总结
 本文把回归式预训练数据配比重新表述为线性领域归因问题，提出无超参的截断单纯形配对顶点采样方法 LinMix，仅用普通最小二乘线性模型即可高效求解最优配比，在 1B OLMo2（288 细粒度领域平均准确率提升 11%）与 4B Qwen3.5（MBPP 相对提升 46.1%、GSM8K 相对提升 14.4%）上全面超越 RegMix 与 Olmix。

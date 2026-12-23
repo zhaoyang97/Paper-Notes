@@ -13,17 +13,17 @@ tags:
   - "推理时可控性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DSO: Direct Steering Optimization for Bias Mitigation
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Paes_DSO_Direct_Steering_Optimization_for_Bias_Mitigation_CVPR_2026_paper.html)  
 **代码**: 无（未发现公开仓库）  
 **领域**: 安全  
-**关键词**: 激活转向, 偏见缓解, 强化学习, 公平性-能力权衡, 推理时可控性
+**关键词**: 激活转向, 偏见缓解, 强化学习, 公平性-能力权衡, 推理时可控性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/)  
 
 ## 一句话总结
 DSO 用强化学习去学习一组施加在激活上的线性变换（转向），把「让职业判断不再依赖性别刻板印象」直接写成可优化的公平性奖励，从而在 VLM/LLM 上以一个可调强度参数 $\omega$ 在推理时连续地权衡「降偏见」和「保能力」，在公平-能力 trade-off 上做到 SOTA，且只改动不到 0.005% 的参数。

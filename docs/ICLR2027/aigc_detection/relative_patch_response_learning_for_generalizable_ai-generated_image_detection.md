@@ -13,18 +13,18 @@ tags:
   - "跨生成器泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Relative Patch Response Learning for Generalizable AI-Generated Image Detection
 
-**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11876](https://arxiv.org/abs/2610.11876)  
 **OpenReview**: [https://openreview.net/forum?id=N1PhdtojjK](https://openreview.net/forum?id=N1PhdtojjK)  
 **代码**: [https://github.com/wittyuu/Relative-Patch-Response-Learning](https://github.com/wittyuu/Relative-Patch-Response-Learning)  
 **领域**: AIGC检测  
-**关键词**: AI生成图像检测, 相对块响应学习, 上下文偏移, 对齐图像对, 跨生成器泛化
+**关键词**: AI生成图像检测, 相对块响应学习, 上下文偏移, 对齐图像对, 跨生成器泛化  
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/)  
 
 ## 一句话总结
 本文针对 ViT 混合视图中自注意力引发的上下文偏移问题，提出相对块响应学习（PRL），通过比较同一图像块在两个对齐混合视图间的得分变化并以未变源图像块作为内部参考，在 8 个标准基准和 3 个真实野外基准上分别以 96.40% 和 93.74% 的平均平衡准确率领先此前最优方法 4.3% 和 5.9%。

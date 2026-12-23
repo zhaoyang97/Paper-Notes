@@ -13,18 +13,18 @@ tags:
   - "树状探索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Counterfactual Distillation: Internalizing Reflective Experience into LLM Agent
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.16843](https://arxiv.org/abs/2603.16843)  
 **OpenReview**: [https://openreview.net/forum?id=Eme3GC4jGU](https://openreview.net/forum?id=Eme3GC4jGU)  
 **代码**: [https://github.com/motigrez/Counterfactual-Distillation](https://github.com/motigrez/Counterfactual-Distillation)  
 **领域**: 大模型智能体  
-**关键词**: 大模型智能体, 经验蒸馏, 反事实学习, 可验证奖励强化学习, 树状探索
+**关键词**: 大模型智能体, 经验蒸馏, 反事实学习, 可验证奖励强化学习, 树状探索  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/)  
 
 ## 一句话总结
 本文提出反事实蒸馏（Counterfactual Distillation）框架，通过树状回滚探索从环境反馈中提炼反思经验并生成修正动作，再在剥离经验文本的原始上下文下监督微调策略模型，将探索经验内化为模型固有参数能力，显著打破长程交互中传统 RLVR 的分布锐化瓶颈。

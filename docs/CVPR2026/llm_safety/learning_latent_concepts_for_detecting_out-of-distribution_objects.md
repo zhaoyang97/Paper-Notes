@@ -13,17 +13,17 @@ tags:
   - "开放世界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Latent Concepts for Detecting Out-of-Distribution Objects
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/](https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Learning_Latent_Concepts_for_Detecting_Out-of-Distribution_Objects_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: OOD目标检测, 对象中心学习, 槽注意力, 概念绑定, 开放世界
+**关键词**: OOD目标检测, 对象中心学习, 槽注意力, 概念绑定, 开放世界  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/](https://papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/)  
 
 ## 一句话总结
 UNO-Adapter 把"未知"概念以即插即用的方式注入一个**完全冻结**的检测器：先用对象中心的槽（slot）无监督地把整张图抽象成稀疏概念，再在推理时把这些概念与检测器的实例特征绑定，并配一个图像级 OOD 分数，从而在不改任何检测器权重的前提下，把 BDD-100K 上的 FPR95 相比此前最佳方法最多降低 11.96%。

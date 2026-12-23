@@ -13,17 +13,17 @@ tags:
   - "注意力捷径"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Visual Latents Know More Than They Say: Unsilencing Latent Reasoning in MLLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02735](https://arxiv.org/abs/2605.02735)  
 **OpenReview**: [https://openreview.net/forum?id=RT4EGzFy8o](https://openreview.net/forum?id=RT4EGzFy8o)  
 **领域**: 多模态推理  
-**关键词**: 多模态大模型、潜空间推理、视觉思维链、测试时优化、注意力捷径
+**关键词**: 多模态大模型、潜空间推理、视觉思维链、测试时优化、注意力捷径  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/)  
 
 ## 一句话总结
 针对多模态大语言模型在潜空间推理中自回归目标对输入视觉特征产生捷径依赖、致使高质量视觉潜变量被边缘化（Silenced Visual Latents）的病理现象，本文提出一种完全冻结基座权重、在测试时对视觉潜变量执行对比热身与置信度渐进奖励优化的两阶段免训练推理增强框架。

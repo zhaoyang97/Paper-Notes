@@ -13,17 +13,17 @@ tags:
   - "日语NLP"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors
 
-**网页版**: [https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01357](https://arxiv.org/abs/2506.01357)  
 **代码**: [https://github.com/UEC-InabaLab/KokoroChat](https://github.com/UEC-InabaLab/KokoroChat)  
 **领域**: 医疗 LLM  
-**关键词**: 心理咨询对话, 数据集构建, 角色扮演, 对话评估, 日语NLP
+**关键词**: 心理咨询对话, 数据集构建, 角色扮演, 对话评估, 日语NLP  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/)  
 
 ## 一句话总结
 

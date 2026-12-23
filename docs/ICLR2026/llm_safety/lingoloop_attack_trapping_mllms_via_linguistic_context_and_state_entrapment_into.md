@@ -14,17 +14,17 @@ tags:
   - "DoS"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LingoLoop Attack: Trapping MLLMs via Linguistic Context and State Entrapment into Endless Loops
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kxEM2vc7ne](https://openreview.net/forum?id=kxEM2vc7ne)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: energy-latency attack, sponge attack, MLLM, EOS suppression, repetitive generation, DoS  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/)  
 
 ## 一句话总结
 LingoLoop 通过给输入图像加微小对抗扰动，利用「词性先验压制 EOS」和「收缩隐藏状态诱导循环」两步，把多模态大模型逼进无穷重复输出，在放开生成上限时可产生比正常多 367× 的 token，造成算力/能耗耗尽式的拒绝服务。

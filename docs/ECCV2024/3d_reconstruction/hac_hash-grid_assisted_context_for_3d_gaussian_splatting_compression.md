@@ -13,17 +13,17 @@ tags:
   - "哈希网格"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HAC: Hash-grid Assisted Context for 3D Gaussian Splatting Compression
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14530](https://arxiv.org/abs/2403.14530)  
 **代码**: [https://github.com/YihangChen-ee/HAC](https://github.com/YihangChen-ee/HAC)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 模型压缩, 上下文建模, 熵编码, 哈希网格
+**关键词**: 3D Gaussian Splatting, 模型压缩, 上下文建模, 熵编码, 哈希网格  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)  
 
 ## 一句话总结
 

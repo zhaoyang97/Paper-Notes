@@ -13,17 +13,17 @@ tags:
   - "单次推理 OOD"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GEM-FI: Gated Evidential Mixtures with Fisher Modulation
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03750](https://arxiv.org/abs/2605.03750)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: Evidential Deep Learning, Energy-based gating, Fisher Information, Mixture of Beliefs, 单次推理 OOD
+**关键词**: Evidential Deep Learning, Energy-based gating, Fisher Information, Mixture of Beliefs, 单次推理 OOD  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/)  
 
 ## 一句话总结
 本文针对证据深度学习 (EDL) 在分布外样本上过自信、且单头难以表达多模态认知不确定性的问题，提出三件套 GEM-Core/MIX/FI：用学到的特征能量门控证据、用混合证据头单次推理近似 ensemble、用 Fisher 信息正则稳定混合分配，在 CIFAR-10→SVHN/CIFAR-100 等 OOD 检测上比 DAEDL 强且保持 single-pass。

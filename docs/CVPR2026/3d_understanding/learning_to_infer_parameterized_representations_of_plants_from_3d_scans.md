@@ -13,17 +13,17 @@ tags:
   - "点云"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Infer Parameterized Representations of Plants from 3D Scans
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghrer_Learning_to_Infer_Parameterized_Representations_of_Plants_from_3D_Scans_CVPR_2026_paper.html)  
 **代码**: https://gitlab.inria.fr/sghrer/3d-L-plants  
 **领域**: 3D表示与场景理解  
-**关键词**: 植物表型, L-System, 递归神经网络, 参数化重建, 点云
+**关键词**: 植物表型, L-System, 递归神经网络, 参数化重建, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/)  
 
 ## 一句话总结
 本文用递归神经网络学一个植物的"形状空间"，把无序 3D 点云直接推断成一棵参数化的 L-String（二叉轴树），从而一次性输出植物的分枝拓扑 + 每个器官的几何参数，且纯靠程序化模型生成的合成数据训练就能泛化到真实扫描，统一支撑 3D 重建、骨架提取、器官分割三大表型任务。

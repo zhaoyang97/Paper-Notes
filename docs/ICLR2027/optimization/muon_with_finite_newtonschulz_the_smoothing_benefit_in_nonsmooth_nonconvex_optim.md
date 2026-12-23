@@ -13,17 +13,17 @@ tags:
   - "FTRL 正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.26288](https://arxiv.org/abs/2608.26288)  
 **OpenReview**: [https://openreview.net/forum?id=afc0DiW11W](https://openreview.net/forum?id=afc0DiW11W)  
 **领域**: 优化/理论  
-**关键词**: Muon 优化器, Newton–Schulz 迭代, 非光滑非凸优化, 在线到非凸归约, FTRL 正则化
+**关键词**: Muon 优化器, Newton–Schulz 迭代, 非光滑非凸优化, 在线到非凸归约, FTRL 正则化  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/)  
 
 ## 一句话总结
 本文通过折扣在线到非凸归约框架证明，Muon 优化器中原本仅用于廉价近似极分解的有限步 Newton–Schulz 迭代实际上起到了平滑奇异值映射的关键作用，使带阻尼动量的 Muon 仅需 $O(\log(1/\varepsilon))$ 步迭代即可在非光滑非凸优化中达到 $O(\rho^{-1}\varepsilon^{-3}+\varepsilon^{-2})$ 的最优阶样本复杂度，而在该设定下精确极分解版 Muon 反而可能不收敛。

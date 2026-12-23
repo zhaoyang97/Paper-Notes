@@ -13,18 +13,18 @@ tags:
   - "自我进化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/](https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.09996](https://arxiv.org/abs/2607.09996)  
 **OpenReview**: [https://openreview.net/forum?id=ot6saieu5V](https://openreview.net/forum?id=ot6saieu5V)  
 **代码**: [https://whowhenpro.github.io](https://whowhenpro.github.io)  
 **领域**: LLM Agent  
-**关键词**: 智能体故障归因, 错误注入, 多模态智能体, 基准评测, 自我进化
+**关键词**: 智能体故障归因, 错误注入, 多模态智能体, 基准评测, 自我进化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/](https://papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/)  
 
 ## 一句话总结
 提出了基于前缀热启动注入的大规模智能体故障归因基准 Who&When Pro，包含跨文本/图像/视频与单/多智能体的 12,326 条黄金故障轨迹，并系统揭示了前沿大模型在定位决定性步骤与根因诊断上的能力瓶颈与协议权衡。

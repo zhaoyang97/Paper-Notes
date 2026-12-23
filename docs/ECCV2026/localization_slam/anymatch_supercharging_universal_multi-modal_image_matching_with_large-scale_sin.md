@@ -13,17 +13,17 @@ tags:
   - "模态变换"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AnyMatch: Supercharging Universal Multi-Modal Image Matching with Large-Scale Single-View Images
 
-**网页版**: [https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31077](https://arxiv.org/abs/2606.31077)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 多模态图像匹配, 合成数据生成, 3D几何一致性, 视角变换, 模态变换
+**关键词**: 多模态图像匹配, 合成数据生成, 3D几何一致性, 视角变换, 模态变换  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/)  
 
 ## 一句话总结
 AnyMatch 提出一种从海量单视图图像零成本合成多模态多视角匹配数据的框架，通过单目深度估计+3D重投影+扩散补全实现几何一致的视角变换，结合跨模态图像翻译实现红外/深度/法向/事件四种模态生成，并用样本级几何一致性验证（SGCV）过滤生成瑕疵；在 Any-syn 合成数据集上微调 LoFTR/EDM/RoMa 后，跨模态匹配性能大幅超越 MINIMA 等现有合成方法，且在未见医学/遥感模态上展现出强零样本泛化能力。

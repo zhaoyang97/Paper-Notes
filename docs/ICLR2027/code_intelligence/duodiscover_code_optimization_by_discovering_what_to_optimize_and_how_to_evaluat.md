@@ -13,17 +13,17 @@ tags:
   - "多智能体编排"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate
 
-**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17184](https://arxiv.org/abs/2610.17184)  
 **OpenReview**: [https://openreview.net/forum?id=8ToDSnOfqT](https://openreview.net/forum?id=8ToDSnOfqT)  
 **领域**: 代码智能  
-**关键词**: 代码优化, 自主发现, 代理评测器, 保真度检验, 多智能体编排
+**关键词**: 代码优化, 自主发现, 代理评测器, 保真度检验, 多智能体编排  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/)  
 
 ## 一句话总结
 针对真实工程代码优化中单次完整评测耗时极长的瓶颈，DuoDiscover 让多智能体车队联合发现优化目标与廉价代理评测器（yardstick），并通过持续的秩相关保真度检验与自底向上编排，在代码库、GPU/TPU 算子、生产引擎及芯片微架构任务上全面超越人类专家与现有基线。

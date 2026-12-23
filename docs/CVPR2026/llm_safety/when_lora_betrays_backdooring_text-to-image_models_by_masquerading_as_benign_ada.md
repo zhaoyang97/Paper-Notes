@@ -13,17 +13,17 @@ tags:
   - "语义冲突"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21977](https://arxiv.org/abs/2602.21977)  
 **代码**: https://github.com/spectre-init/MasqLora (待发布)  
 **领域**: 安全  
-**关键词**: LoRA后门, 供应链攻击, 文生图扩散, 对比学习, 语义冲突
+**关键词**: LoRA后门, 供应链攻击, 文生图扩散, 对比学习, 语义冲突  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/)  
 
 ## 一句话总结
 把恶意后门单独打包进一个看似良性的 LoRA 适配器里（冻结底模、只训低秩权重），用对比损失做"语义手术"把触发词嵌入对齐到攻击目标，从而在不破坏正常功能的前提下让"cool car"这类语义相近的触发短语稳定生成攻击者指定内容，ASR 高达 99.8%。

@@ -13,18 +13,18 @@ tags:
   - "依赖感知评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17526](https://arxiv.org/abs/2605.17526)  
 **OpenReview**: [https://openreview.net/forum?id=kL0sdKjzQO](https://openreview.net/forum?id=kL0sdKjzQO)  
 **代码**: [https://github.com/ShadeCloak/SaaSbench](https://github.com/ShadeCloak/SaaSbench)  
 **领域**: 代码智能  
-**关键词**: 代码智能体, 软件工程基准, SaaS系统生成, 长程交互, 依赖感知评测
+**关键词**: 代码智能体, 软件工程基准, SaaS系统生成, 长程交互, 依赖感知评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/)  
 
 ## 一句话总结
 针对现有代码智能体评测局限于单体小项目且缺乏真实企业级系统约束的痛点，本文提出了首个覆盖30个真实市场级SaaS系统、支持从零构建与全栈部署的基准平台SaaSBench，并基于DAG依赖感知混合评测揭示出代码智能体在端到端工程集成阶段的关键失效瓶颈。

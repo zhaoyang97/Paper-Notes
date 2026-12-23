@@ -13,17 +13,17 @@ tags:
   - "NPR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cross-modal Representation Learning for Diffusion-generated Image Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/](https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Cross-modal_Representation_Learning_for_Diffusion-generated_Image_Detection_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 扩散生成图像检测, 跨模态表示学习, 对比学习, 互蒸馏, NPR  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/](https://papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/)  
 
 ## 一句话总结
 用 RGB 与 NPR（邻域像素关系）两种模态做表示学习——跨模态对比学习（CMCL）拉开真假类间距、跨模态互蒸馏（CMMD）压紧类内结构——共同学一个「面向伪造检测」的嵌入空间，在 GenImage / DRCT-2M / Co-Spy-Bench 三个基准上刷到 SOTA。

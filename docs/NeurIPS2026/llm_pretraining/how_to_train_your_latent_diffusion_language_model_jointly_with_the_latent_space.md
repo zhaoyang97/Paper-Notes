@@ -14,16 +14,16 @@ tags:
 
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How to Train Your Latent Diffusion Language Model Jointly with the Latent Space
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07933](https://arxiv.org/abs/2605.07933)  
 **领域**: 预训练  
-**关键词**: 连续扩散模型、潜在扩散语言模型、联合训练、文本生成、自适应时间步采样
+**关键词**: 连续扩散模型、潜在扩散语言模型、联合训练、文本生成、自适应时间步采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/)  
 
 ## 一句话总结
 针对现有连续文本扩散模型潜在空间固定或与去噪解耦的问题，本文提出 LDLM 框架，通过两阶段编解码与四重训练配方（隐藏状态 MSE 重构、扩散到编码器渐进预热、自适应时间步采样和解码器输入噪声注入），实现了潜在编码器与连续扩散模型的端到端联合训练，在生成质量优于主流离散与连续扩散模型的同时实现了 2 至 13 倍的采样加速。

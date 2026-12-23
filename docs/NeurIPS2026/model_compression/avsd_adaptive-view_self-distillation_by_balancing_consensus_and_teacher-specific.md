@@ -13,18 +13,18 @@ tags:
   - "数学推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20643](https://arxiv.org/abs/2605.20643)  
 **OpenReview**: [https://openreview.net/forum?id=fRtcETLCZ2](https://openreview.net/forum?id=fRtcETLCZ2)  
 **代码**: [https://github.com/duykhuongnguyen/AVSD](https://github.com/duykhuongnguyen/AVSD)  
 **领域**: 模型压缩  
-**关键词**: 自蒸馏, 特权信息, 在线策略学习, 几何共识, 数学推理
+**关键词**: 自蒸馏, 特权信息, 在线策略学习, 几何共识, 数学推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/)  
 
 ## 一句话总结
 针对自蒸馏中单一特权视角易引入分布偏移与不可泛化伪元的问题，AVSD 通过几何共识目标锁定跨视角一致的更新方向，并结合对齐度与幅度自适应门控动态融合算术边缘残差信号，显著提升大语言模型在数学与代码推理任务上的在线自蒸馏表现。

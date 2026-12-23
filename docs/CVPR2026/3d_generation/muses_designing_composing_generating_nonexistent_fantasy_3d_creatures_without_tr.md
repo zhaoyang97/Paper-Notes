@@ -13,17 +13,17 @@ tags:
   - "概念组合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Muses_Designing_Composing_Generating_Nonexistent_Fantasy_3D_Creatures_without_Training_CVPR_2026_paper.html)  
 **代码**: 项目页 https://luhexiao.github.io/Muses.github.io/  
 **领域**: 3D生成与编辑  
-**关键词**: 免训练3D生成、奇幻生物、3D骨架、结构化隐空间、概念组合
+**关键词**: 免训练3D生成、奇幻生物、3D骨架、结构化隐空间、概念组合  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/)  
 
 ## 一句话总结
 Muses 是首个**免训练、前馈式**的奇幻 3D 生物生成框架：它把"一个由老虎身体、龙翅膀、机器人腿、九条狐狸尾巴拼成的不存在生物"这种高度组合的文本，先解析成各部件的 3D 骨架，用图分类 + LLM 推理拼出一副合理的整体骨架，再在 Trellis 的结构化隐空间（SLAT）里按骨架做体素级几何/纹理插值组装，最后用风格一致的纹理编辑收尾，在视觉保真度和文本对齐上大幅超过 DreamBeast、OmniPart 等方法（VQAScore 0.93 vs 0.82）。

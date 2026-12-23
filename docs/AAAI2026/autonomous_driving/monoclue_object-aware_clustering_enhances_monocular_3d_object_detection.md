@@ -13,17 +13,17 @@ tags:
   - "DETR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MonoCLUE: Object-Aware Clustering Enhances Monocular 3D Object Detection
 
-**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07862](https://arxiv.org/abs/2511.07862)  
 **代码**: [github](https://github.com/SungHunYang/MonoCLUE)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D目标检测, K-means聚类, 场景记忆, 视觉线索, DETR
+**关键词**: 单目3D目标检测, K-means聚类, 场景记忆, 视觉线索, DETR  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/)  
 
 ## 一句话总结
 

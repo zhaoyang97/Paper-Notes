@@ -13,17 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MD2E: Modeling Depth-to-Edge Cues for Monocular Metric Depth Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_MD2E_Modeling_Depth-to-Edge_Cues_for_Monocular_Metric_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://2j472no.github.io/MD2E/ （代码是否开源未明确 ⚠️）  
 **领域**: 深度、法线与立体  
-**关键词**: 单目度量深度、无相机内参、边缘谱线索、频域校准、零样本泛化
+**关键词**: 单目度量深度、无相机内参、边缘谱线索、频域校准、零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/)  
 
 ## 一句话总结
 针对"训练/推理都不给相机内参时单目度量深度尺度不可恢复"的难题，本文发现焦距与场景深度耦合变化时 RGB 几乎不变、但**边缘的频谱统计会系统性漂移**，于是提出谱分位估计器 SQE 从预测边缘图的傅里叶谱里抽一个标量分数当尺度代理来校准深度，整套 MD2E 在 6 个未见基准的零样本和微调设置下都取得 MMDE 的 SOTA（如 iBIMS-1 上 A.Rel 降 53.0%、RMS 降 41.9%）。

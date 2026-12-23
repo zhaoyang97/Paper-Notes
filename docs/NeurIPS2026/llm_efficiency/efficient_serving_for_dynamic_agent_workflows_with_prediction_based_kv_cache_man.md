@@ -13,16 +13,16 @@ tags:
   - "预取机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06472](https://arxiv.org/abs/2605.06472)  
 **领域**: LLM效率  
-**关键词**: KV-Cache 管理, 多智能体工作流, 预测式驱逐, 动态工作流推理, 预取机制
+**关键词**: KV-Cache 管理, 多智能体工作流, 预测式驱逐, 动态工作流推理, 预取机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/)  
 
 ## 一句话总结
 针对动态多智能体工作流中请求序列不确定导致传统 LRU 与静态图缓存策略失效的问题，本文提出了预测式 KV-Cache 管理系统 PBKV，通过融合全局调用拓扑、工作流执行历史与 Prefill 语义向量联合预测多步智能体调用概率，并配合分层驱逐与保守预取策略，在动态工作流上实现了最高 1.85× 的端到端加速与 2.55× 的缓存命中率提升。

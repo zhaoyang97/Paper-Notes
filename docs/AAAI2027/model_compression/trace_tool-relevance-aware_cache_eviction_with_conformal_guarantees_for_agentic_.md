@@ -12,16 +12,16 @@ tags:
   - "共形风险控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference
 
-**网页版**: [https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2611.34954](https://arxiv.org/abs/2611.34954)  
 **领域**: 模型压缩  
 **关键词**: KV 缓存、缓存驱逐、工具模式、共形风险控制  
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/)  
 
 ## 一句话总结
 

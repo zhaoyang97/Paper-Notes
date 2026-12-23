@@ -10,16 +10,16 @@ tags:
 date: "2026-10-30"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21996](https://arxiv.org/abs/2605.21996)  
 **领域**: 代码智能  
-**关键词**: 软件工程智能体, 过程监督, 特权信息, 轨迹构建, 双目标优化
+**关键词**: 软件工程智能体, 过程监督, 特权信息, 轨迹构建, 双目标优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/)  
 
 ## 一句话总结
 P2T (Patches-to-Trajectories) 将真实仓库修复补丁作为特权信息提炼为无泄漏前置过程图，并结合后退地平线双目标选择机制，构建兼顾有效性与极简长度的高质量过程监督轨迹，显著提升代码智能体表现并降低推理成本。

@@ -13,17 +13,17 @@ tags:
   - "强化学习冷启动"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Supervised Fine-Tuning for Reasoning Large Language Models: A Survey
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1189/)  
 **代码**: [https://github.com/yuyongcan/Awesome-SFT-for-LRMs](https://github.com/yuyongcan/Awesome-SFT-for-LRMs)  
 **领域**: LLM推理  
 **关键词**: 推理大模型, 监督微调, 长思维链, 优化动力学, 强化学习冷启动  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/)  
 
 ## 一句话总结
 本文系统梳理了大语言模型推理监督微调（Reasoning SFT）的前沿图景，首次提出涵盖“数据中心治理”与“多粒度算法梯度调制”的双轴方法分类法，构建了融汇数据特性、优化动力学与深层机制机理的三维分析框架，并建立了实证发现反哺算法设计的因果闭环。

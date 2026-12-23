@@ -13,17 +13,17 @@ tags:
   - "心智理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-Term Dialogue
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1014/)  
 **代码**: [https://github.com/Silent-Rain02/CogMem](https://github.com/Silent-Rain02/CogMem)  
 **领域**: LLM Agent  
-**关键词**: 认知记忆架构, 长期对话, 意图驱动检索, 记忆巩固, 心智理论
+**关键词**: 认知记忆架构, 长期对话, 意图驱动检索, 记忆巩固, 心智理论  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/)  
 
 ## 一句话总结
 针对传统检索增强生成中主观观点与客观事实混淆（语义坍缩）及静态检索缺乏意图自适应的瓶颈，提出基于 PEC2F 图模式的免训练认知记忆架构 CogMem，通过主客观解耦、离线记忆巩固和 ReAct 驱动的主动重构，在 LoCoMo 与 LongMemEval 上显著刷新长程多跳与时间推理基准。

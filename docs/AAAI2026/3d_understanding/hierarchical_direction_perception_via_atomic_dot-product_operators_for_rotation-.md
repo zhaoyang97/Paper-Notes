@@ -13,17 +13,17 @@ tags:
   - "等变性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical Direction Perception via Atomic Dot-Product Operators for Rotation-Invariant Point Clouds Learning
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.08240](https://arxiv.org/abs/2511.08240)  
 **代码**: [DiPVNet](https://github.com/wxszreal0/DiPVNet)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云, 旋转不变性, dot-product operator, spherical Fourier transform, 等变性
+**关键词**: 点云, 旋转不变性, dot-product operator, spherical Fourier transform, 等变性  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/)  
 
 ## 一句话总结
 提出 DiPVNet，基于 atomic dot-product operator 的双重属性（方向选择性 + 旋转不变性），构建局部 L2DP 算子和全局 DASFT 模块，实现层次化方向感知的旋转不变点云学习。

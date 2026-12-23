@@ -15,17 +15,17 @@ tags:
   - "canary"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Membership: Limitations of Add/Remove Adjacency in Differential Privacy
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C4jAhm8L1V](https://openreview.net/forum?id=C4jAhm8L1V)  
 **代码**: 随论文补充材料提供（prv-accountant for substitute adjacency）  
 **领域**: 安全  
 **关键词**: 差分隐私, add/remove 邻接, substitute 邻接, 属性推断, DP-SGD, 隐私审计, canary  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/)  
 
 ## 一句话总结
 论文指出主流 DP 库默认的 **add/remove 邻接**只保护"成员是否在训练集里"，对"已知在训练集里、想推断其属性/标签"的攻击其实只能提供 **substitute 邻接**下弱得多的保护；作者设计了一套面向 substitute 邻接的 canary 审计工具，实证出经验隐私泄漏可以**突破 add/remove 报出的 $\varepsilon_{AR}$ 上界**，却紧贴 substitute 账本预测的 $\varepsilon_S$。

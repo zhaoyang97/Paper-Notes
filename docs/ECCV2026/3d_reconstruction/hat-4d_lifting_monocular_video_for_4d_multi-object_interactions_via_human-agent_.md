@@ -13,17 +13,17 @@ tags:
   - "物体交互"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HAT-4D: Lifting Monocular Video for 4D Multi-Object Interactions via Human-Agent Collaboration
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28215](https://arxiv.org/abs/2606.28215)  
 **代码**: 有 (见项目主页)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 人机协同, 多智能体, 单目视频, 物体交互
+**关键词**: 4D重建, 人机协同, 多智能体, 单目视频, 物体交互  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/)  
 
 ## 一句话总结
 HAT-4D 提出首个面向单目视频 4D 多物体交互重建的 agentic 框架：以交互知识图谱（IKG）为因果引擎驱动 3D 生成、空间组合和记忆增强 4D 传播，并通过多层级人在回路（HITL）协同解决深度歧义和遮挡难题，在 MVOIK-4D 基准上全面超越现有单目 4D 基线，且少量人工反馈即可显著提升交互重建质量。

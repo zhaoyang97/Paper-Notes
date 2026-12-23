@@ -14,17 +14,17 @@ tags:
   - "策略对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MENTOR: Reinforcement Learning via Flexible Teacher-Optimized Rewards for Tool-Use Distillation
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/](https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1286/)  
 **代码**: [https://github.com/choics2623/MENTOR-RL](https://github.com/choics2623/MENTOR-RL)  
 **领域**: 大语言模型推理  
-**关键词**: 工具集成推理, 知识蒸馏, 强化学习, 柔性过程奖励, 策略对齐
+**关键词**: 工具集成推理, 知识蒸馏, 强化学习, 柔性过程奖励, 策略对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/](https://papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/)  
 
 ## 一句话总结
 MENTOR 针对小语言模型在工具集成推理蒸馏中面临的探索困境，设计了包含最终正确性、无序集合级教师对齐与工具执行有效性的柔性过程奖励结构，在 GRPO 优化下摆脱了传统 SFT 与严格序列匹配的刚性束缚，显著提升了跨任务和未见工具的分布外泛化能力。

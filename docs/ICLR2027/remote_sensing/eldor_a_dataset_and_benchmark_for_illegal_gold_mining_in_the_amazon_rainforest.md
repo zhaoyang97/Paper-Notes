@@ -13,18 +13,18 @@ tags:
   - "遥感基准数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest
 
-**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.15397](https://arxiv.org/abs/2605.15397)  
 **OpenReview**: [https://openreview.net/forum?id=5PY8CijJHO](https://openreview.net/forum?id=5PY8CijJHO)  
 **代码**: [https://github.com/ckn3/GoldMiningMDD](https://github.com/ckn3/GoldMiningMDD)  
 **领域**: 遥感  
-**关键词**: 无人机遥感、非法金矿监测、语义分割、多标签分类、遥感基准数据集
+**关键词**: 无人机遥感、非法金矿监测、语义分割、多标签分类、遥感基准数据集  
+**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/)  
 
 ## 一句话总结
 本文构建了首个面向亚马孙雨林非法金矿扰动监测的大规模厘米级无人机遥感基准数据集 ELDOR（覆盖超 2,500 公顷、14 个细粒度语义类别、逾 81 亿标注像素），围绕统一标注源定义了四类互补的评测任务并开发了面向生态学家的交互式地理空间探索系统，系统揭示了现有分割模型、多标签分类器与零样本 VLM 在稀有小目标采矿设施和细粒度生态恢复类别上的显著瓶颈。

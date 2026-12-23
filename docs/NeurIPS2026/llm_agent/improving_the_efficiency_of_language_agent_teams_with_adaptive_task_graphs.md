@@ -13,18 +13,18 @@ tags:
   - "容错机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Improving the Efficiency of Language Agent Teams with Adaptive Task Graphs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06320](https://arxiv.org/abs/2605.06320)  
 **OpenReview**: [https://openreview.net/forum?id=sjSjyEGmnu](https://openreview.net/forum?id=sjSjyEGmnu)  
 **代码**: [https://github.com/emieczkowski/latte](https://github.com/emieczkowski/latte)  
 **领域**: LLM Agent  
-**关键词**: 语言智能体团队, 自适应任务图, 多智能体协同, 动态调度, 容错机制
+**关键词**: 语言智能体团队, 自适应任务图, 多智能体协同, 动态调度, 容错机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/)  
 
 ## 一句话总结
 针对现有多智能体团队在预设静态结构下僵化死板、在无结构去中心化下冲突频发的两极困境，本文提出受分布式系统启发的新框架 LATTE，通过团队共同构建维护一个具备形式化变异算子的自适应任务图，在大幅降低 Token 开销与时延的同时提升了协作准确率与系统可解释性。

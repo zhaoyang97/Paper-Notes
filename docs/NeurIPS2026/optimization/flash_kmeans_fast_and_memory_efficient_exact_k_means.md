@@ -11,17 +11,17 @@ tags:
   - Out-of-Core
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Flash-KMeans: Fast and Memory-Efficient Exact K-Means
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/](https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.09229](https://arxiv.org/abs/2603.09229)  
 **代码**: [https://github.com/svg-project/flash-kmeans](https://github.com/svg-project/flash-kmeans)  
 **领域**: 优化/理论  
-**关键词**: k-means, GPU加速, 硬件感知, 在线聚类, 外存流式处理
+**关键词**: k-means, GPU加速, 硬件感知, 在线聚类, 外存流式处理  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/](https://papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/)  
 
 ## 一句话总结
 针对现代 GPU 上 Lloyd k-means 赋值阶段显存 IO 爆炸与质心更新阶段原子冲突两大系统瓶颈，Flash-KMeans 在不引入任何数学近似的前提下，通过融合在线 argmin 的 FlashAssign 与基于逆向排序的 Sort-Inverse Update，实现最高 17.9 倍端到端加速与十亿级点集的外存扩展。

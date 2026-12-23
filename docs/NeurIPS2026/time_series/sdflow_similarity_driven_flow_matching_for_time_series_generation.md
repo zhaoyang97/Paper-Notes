@@ -13,18 +13,18 @@ tags:
   - "曝光偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SDFlow: Similarity-Driven Flow Matching for Time Series Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05736](https://arxiv.org/abs/2605.05736)  
 **OpenReview**: [https://openreview.net/forum?id=kVQQScjr8o](https://openreview.net/forum?id=kVQQScjr8o)  
 **代码**: [https://github.com/William-Liwei/SDFlow](https://github.com/William-Liwei/SDFlow)  
 **领域**: 时间序列  
-**关键词**: 时间序列生成, 流匹配 (Flow Matching), 矢量量化 (VQ-VAE), 非自回归生成, 曝光偏差
+**关键词**: 时间序列生成, 流匹配 (Flow Matching), 矢量量化 (VQ-VAE), 非自回归生成, 曝光偏差  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/)  
 
 ## 一句话总结
 针对自回归离散时间序列生成中曝光偏差导致的误差级联累积与高维隐空间传输难题，SDFlow 在冻结的 VQ-VAE 空间中提出非自回归流匹配框架，通过端到端低秩流形分解构建锚点先验，并结合分类后验交叉熵实现连续传输下的离散监督，在长序列生成中取得 SOTA 质量与 3–10 倍推理加速。

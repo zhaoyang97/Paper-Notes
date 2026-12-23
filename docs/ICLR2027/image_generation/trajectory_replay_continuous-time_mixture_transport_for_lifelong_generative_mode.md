@@ -13,18 +13,18 @@ tags:
   - "平均速度蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/](https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26749](https://arxiv.org/abs/2610.26749)  
 **OpenReview**: [https://openreview.net/forum?id=q3ecauFvlI](https://openreview.net/forum?id=q3ecauFvlI)  
 **代码**: [https://github.com/valence-labs/trajectory_replay](https://github.com/valence-labs/trajectory_replay)  
 **领域**: 图像生成  
-**关键词**: 持续学习, 流匹配, 轨迹回放, 概率路径混合, 平均速度蒸馏
+**关键词**: 持续学习, 流匹配, 轨迹回放, 概率路径混合, 平均速度蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/](https://papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/)  
 
 ## 一句话总结
 本文提出面向连续时间生成模型（流匹配/扩散模型）的轨迹回放框架，通过在历史生成轨迹的中间时刻直接回归冻结的历史速度场而非生成完整样本，在理论上精确恢复历史与新任务概率路径的密度加权混合，并在类增量图像生成与单细胞/显微扰动建模中显著优于生成回放与扩散蒸馏基线。

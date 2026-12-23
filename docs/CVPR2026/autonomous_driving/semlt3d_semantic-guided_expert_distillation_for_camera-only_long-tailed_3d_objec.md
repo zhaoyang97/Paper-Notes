@@ -13,17 +13,17 @@ tags:
   - "nuScenes"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SemLT3D: Semantic-Guided Expert Distillation for Camera-only Long-Tailed 3D Object Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.18476](https://arxiv.org/abs/2604.18476)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 纯相机3D检测, 长尾分布, 语言引导MoE, CLIP蒸馏, nuScenes
+**关键词**: 纯相机3D检测, 长尾分布, 语言引导MoE, CLIP蒸馏, nuScenes  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/)  
 
 ## 一句话总结
 针对纯相机多视图 3D 检测里"罕见但安全攸关"类别（儿童、急救车、婴儿车）样本极少、还伴随类内多样和类间混淆的问题，SemLT3D 用 CLIP 的语言/视觉先验做两件事——按语义相似度把 3D query 路由到专家（语言引导 MoE）+ 把 CLIP 的 2D 语义蒸馏进 3D token（语义投影蒸馏），作为即插即用模块挂到 StreamPETR/Far3D 上，在 nuScenes 18 类设定下尾类 mAP 明显提升、整体 mAP/NDS 也涨。

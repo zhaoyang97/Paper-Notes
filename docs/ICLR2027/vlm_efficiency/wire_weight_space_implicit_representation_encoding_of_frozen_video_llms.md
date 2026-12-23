@@ -13,17 +13,17 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WIRE: Weight Space Implicit Representation Encoding of Frozen Video LLMs
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17355](https://arxiv.org/abs/2610.17355)  
 **OpenReview**: [https://openreview.net/forum?id=rf7VAHwOvJ](https://openreview.net/forum?id=rf7VAHwOvJ)  
 **领域**: VLM Efficiency  
-**关键词**: 视频大语言模型, 视觉 Token 压缩, 超网络, 动态 LoRA, 推理加速
+**关键词**: 视频大语言模型, 视觉 Token 压缩, 超网络, 动态 LoRA, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/)  
 
 ## 一句话总结
 WIRE 在冻结的视频大语言模型前物理收缩视觉 token 序列，并利用超网络将丢弃的高分辨率视觉证据编码为临时低秩权重更新（LoRA）在 prefill 后合并回主干，以 $3.5\times$ 视觉压缩实现最高 $4.14\times$ prefill 加速，并在 9 个 256 帧视频问答评测设置上取得高效视频模型最高均分。

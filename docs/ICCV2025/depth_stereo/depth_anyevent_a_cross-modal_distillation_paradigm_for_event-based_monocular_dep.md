@@ -7,12 +7,10 @@ tags:
   - "深度、法线与立体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Depth AnyEvent: A Cross-Modal Distillation Paradigm for Event-Based Monocular Depth Estimation
-
-**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/)  
 
 ## 元信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [bartn8/depthanyevent](https://bartn8.github.io/depthanyevent)
 - **领域**: 3D Vision / 事件相机深度估计
 - **关键词**: Event Camera, Monocular Depth Estimation, Cross-Modal Distillation, Vision Foundation Model, Recurrent Architecture
+- **网页版**: [https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/)
 
 ## 一句话总结
 

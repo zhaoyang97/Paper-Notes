@@ -13,17 +13,17 @@ tags:
   - "长上下文 LLM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient DP-SGD for LLMs with Randomized Clipping
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/](https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24879](https://arxiv.org/abs/2605.24879)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: DP-SGD、随机裁剪、随机迹估计、Hutchinson、长上下文 LLM
+**关键词**: DP-SGD、随机裁剪、随机迹估计、Hutchinson、长上下文 LLM  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/](https://papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/)  
 
 ## 一句话总结
 本文提出 DP-SGD-RC，用 Hutchinson / Hutch++ 随机迹估计代替 DP-SGD 中的精确逐样本梯度范数计算，把长上下文 LLM 训练的裁剪内存开销从 $O(B\min\{T^2,d^2\})$ 降到 $O(BkT+kp)$，配套给出基于卡方混合 envelope CDF 的紧 $f$-DP 分析，在 Llama-3.2-1B 长上下文微调上保持精度、最大线性层峰值显存降低约 40%、FLOPs 节省约 2×。

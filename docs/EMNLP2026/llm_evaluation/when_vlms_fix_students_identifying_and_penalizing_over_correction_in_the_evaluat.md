@@ -14,17 +14,17 @@ tags:
   - "PINK评分"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When VLMs 'Fix' Students: Identifying and Penalizing Over-Correction in the Evaluation of Multi-line Handwritten Math OCR
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.476/)  
 **代码**: [https://github.com/9115jin/PINK](https://github.com/9115jin/PINK)  
 **领域**: LLM评估  
-**关键词**: 多模态大模型、手写数学OCR、过度修正、过程性评估、PINK评分
+**关键词**: 多模态大模型、手写数学OCR、过度修正、过程性评估、PINK评分  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/)  
 
 ## 一句话总结
 本文首次系统揭示了多模态大模型在多行手写数学OCR中普遍存在的“过度修正”致命缺陷（模型自行动作“修补”学生错误解题步骤导致教学诊断失效），并提出了基于大模型教育量规与阶梯惩罚机制的保真度评估指标 PINK，使得模型排序发生根本性逆转并获得 55.0% 的专家偏好。

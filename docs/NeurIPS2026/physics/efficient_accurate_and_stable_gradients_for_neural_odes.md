@@ -13,17 +13,17 @@ tags:
   - "数值稳定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient, Accurate and Stable Gradients for Neural ODEs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2410.11648](https://arxiv.org/abs/2410.11648)  
 **代码**: [https://github.com/sammccallum/reversible-solvers](https://github.com/sammccallum/reversible-solvers)  
 **领域**: 物理与科学计算 / Physics & Scientific Computing  
-**关键词**: 神经微分方程, 代数可逆求解器, 反向传播, 伴随敏感度, 数值稳定性
+**关键词**: 神经微分方程, 代数可逆求解器, 反向传播, 伴随敏感度, 数值稳定性  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/)  
 
 ## 一句话总结
 提出一种通用的代数可逆单步数值ODE求解器架构，在反向传播中实现精确梯度、高阶收敛性与非零线性数值稳定性，以 $\mathcal{O}(n)$ 时间和 $\mathcal{O}(1)$ 显存大幅超越递归检查点机制。

@@ -13,19 +13,19 @@ tags:
   - "bootstrapping"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Kernel Conditional Tests from Learning-Theoretic Bounds
 
-**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/](https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03898](https://arxiv.org/abs/2506.03898)  
 **代码**: 暂无  
 **领域**: 统计检验 / 核方法 / 学习理论  
 **关键词**: 条件假设检验, 核岭回归, 置信界, 条件分布泛函, bootstrapping  
 **作者**: Pierre-François Massiani, Christian Fiedler, Lukas Haverbeck, Friedrich Solowjow, Sebastian Trimpe  
-**机构**: RWTH Aachen University, TU Munich
+**机构**: RWTH Aachen University, TU Munich  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/](https://papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/)  
 
 ## 一句话总结
 

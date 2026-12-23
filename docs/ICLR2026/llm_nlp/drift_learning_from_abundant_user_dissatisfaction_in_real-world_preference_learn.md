@@ -13,17 +13,17 @@ tags:
   - "梯度坍缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DRIFT: Learning from Abundant User Dissatisfaction in Real-World Preference Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/](https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sAzwmLa1Lw](https://openreview.net/forum?id=sAzwmLa1Lw)  
 **代码**: https://github.com/cacayaya/DRIFT  
 **领域**: LLM 其他  
-**关键词**: 偏好学习, DPO, 隐式用户反馈, 自我改进, 梯度坍缩
+**关键词**: 偏好学习, DPO, 隐式用户反馈, 自我改进, 梯度坍缩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/](https://papernotes.org/ICLR2026/llm_nlp/drift_learning_from_abundant_user_dissatisfaction_in_real-world_preference_learn/)  
 
 ## 一句话总结
 DRIFT 把真实部署里大量但隐式的"用户不满"（DSAT）当作高质量负样本锚点，正样本则从当前策略动态采样，用标准 DPO 迭代训练，无需人工标注/奖励模型/更强模型生成的正例，就让 14B 模型在 WildBench 上超过 GPT-4o-mini。

@@ -13,18 +13,18 @@ tags:
   - "技能演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Continually Evolving Skill Knowledge in Vision Language Action Model
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.18085](https://arxiv.org/abs/2511.18085)  
 **论文**: [https://arxiv.org/abs/2511.18085](https://arxiv.org/abs/2511.18085)  
 **代码**: [https://stellarvla.github.io/](https://stellarvla.github.io/)  
 **领域**: 机器人  
-**关键词**: 视觉语言动作模型, 持续模仿学习, 狄利克雷过程, 专家混合架构, 技能演化
+**关键词**: 视觉语言动作模型, 持续模仿学习, 狄利克雷过程, 专家混合架构, 技能演化  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/)  
 
 ## 一句话总结
 提出了无需参数增长的持续模仿学习框架 Stellar VLA，通过狄利克雷过程构建自演化任务/技能知识空间，并利用知识后验引导的 MoE 专家路由，在仅 1% 数据回放下实现了卓越的跨任务持续具身操作能力。

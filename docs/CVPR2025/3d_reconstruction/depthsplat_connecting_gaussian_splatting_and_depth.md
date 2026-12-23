@@ -13,17 +13,17 @@ tags:
   - "单目深度先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DepthSplat: Connecting Gaussian Splatting and Depth
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.13862](https://arxiv.org/abs/2410.13862)  
 **代码**: [https://github.com/cvg/depthsplat](https://github.com/cvg/depthsplat)  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅、深度估计、多视角重建、前馈3D重建、单目深度先验
+**关键词**: 高斯泼溅、深度估计、多视角重建、前馈3D重建、单目深度先验  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/)  
 
 ## 一句话总结
 

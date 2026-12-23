@@ -13,18 +13,18 @@ tags:
   - "策略优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Robust Policy Optimization to Prevent Catastrophic Forgetting
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/](https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08813](https://arxiv.org/abs/2602.08813)  
 **OpenReview**: [https://openreview.net/forum?id=fg8I6pwObp](https://openreview.net/forum?id=fg8I6pwObp)  
 **代码**: [https://github.com/Helloworld10011/FRPO](https://github.com/Helloworld10011/FRPO)  
 **领域**: LLM 安全  
-**关键词**: 大模型对齐、灾难性遗忘、KL散度邻域、分布鲁棒优化、策略优化
+**关键词**: 大模型对齐、灾难性遗忘、KL散度邻域、分布鲁棒优化、策略优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/](https://papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/)  
 
 ## 一句话总结
 针对下游微调破坏大模型已有安全护栏与特定能力的灾难性遗忘难题，提出微调鲁棒策略优化（FRPO），通过在策略空间以KL球建立最恶最坏奖励极大极小化目标，推导得出无额外计算开销的熵风险等价闭式解与Jackknife偏差校正梯度，在不损害下游适配的前提下显著抑制护栏崩溃。

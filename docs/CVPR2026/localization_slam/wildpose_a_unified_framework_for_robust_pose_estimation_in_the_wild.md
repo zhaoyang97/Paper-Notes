@@ -13,17 +13,17 @@ tags:
   - "运动掩码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WildPose: A Unified Framework for Robust Pose Estimation in the Wild
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_WildPose_A_Unified_Framework_for_Robust_Pose_Estimation_in_the_CVPR_2026_paper.html)  
 **代码**: https://wildpose.github.io （项目页，代码链接见项目页）  
 **领域**: 几何匹配与定位  
-**关键词**: 单目SLAM, 可微BA, 动态场景, MASt3R特征, 运动掩码
+**关键词**: 单目SLAM, 可微BA, 动态场景, MASt3R特征, 运动掩码  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/)  
 
 ## 一句话总结
 WildPose 把前馈式 3D 重建模型 MASt3R 的强感知前端嫁接进 DROID-SLAM 的可微分束调整（BA）优化后端，再配一个高容量的"逐边"运动掩码检测器剔除动态干扰，做出一个在动态、静态、低位移短序列上都稳的统一单目相机位姿估计框架。

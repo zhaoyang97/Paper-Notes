@@ -14,17 +14,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ICaRus: Identical Cache Reuse for Efficient Multi-Model Inference
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/](https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qrMo6R7lOS](https://openreview.net/forum?id=qrMo6R7lOS)  
 **代码**: 待确认  
 **领域**: LLM 高效推理 / KV Cache 优化 / 多模型服务  
 **关键词**: KV Cache 共享, 多模型推理, Agentic AI, Prefix Caching, LoRA, 解码器 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/](https://papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/)  
 
 ## 一句话总结
 ICaRus 把 decoder-only Transformer 概念上拆成"逻辑编码器（造 KV cache）+ 逻辑解码器（预测 token）"，只微调逻辑解码器、冻结逻辑编码器，让一组任务专精模型共用同一份 KV cache，从而消除多模型服务里的缓存爆炸与重复 prefill，在 8 模型 agentic 工作流下把 P95 延迟降低 11.1×、吞吐提升 3.8×。

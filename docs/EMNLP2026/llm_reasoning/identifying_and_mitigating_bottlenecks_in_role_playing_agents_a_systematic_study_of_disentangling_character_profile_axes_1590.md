@@ -14,17 +14,17 @@ tags:
   - "字段感知对比解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Identifying and Mitigating Bottlenecks in Role-Playing Agents: A Systematic Study of Disentangling Character Profile Axes
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1590/)  
 **代码**: [https://github.com/yonghyun010102/RPA_Bottleneck.git](https://github.com/yonghyun010102/RPA_Bottleneck.git)  
 **领域**: 大模型推理 / 角色扮演智能体 / 对齐瓶颈  
-**关键词**: 角色扮演智能体, 角色画像解耦, 道德倾向瓶颈, 对齐偏差, 字段感知对比解码
+**关键词**: 角色扮演智能体, 角色画像解耦, 道德倾向瓶颈, 对齐偏差, 字段感知对比解码  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/)  
 
 ## 一句话总结
 本文首次从熟悉度（已知/未知）、结构化（结构化/非结构化）和道德倾向（道德/不道德）三轴系统解耦角色画像对大模型角色扮演智能体的影响，揭示后微调对齐所造成的道德倾向性能断崖是核心瓶颈，并提出免微调的字段感知对比解码（FACD）在不牺牲道德角色表现的前提下显著弥合不道德角色的保真度鸿沟。

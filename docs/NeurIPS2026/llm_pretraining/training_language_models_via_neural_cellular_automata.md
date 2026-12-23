@@ -13,18 +13,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Training Language Models via Neural Cellular Automata
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.10055](https://arxiv.org/abs/2603.10055)  
 **OpenReview**: [https://openreview.net/forum?id=3ryTlHkGEr](https://openreview.net/forum?id=3ryTlHkGEr)  
 **代码**: [https://github.com/danihyunlee/nca-pre-pretraining](https://github.com/danihyunlee/nca-pre-pretraining)  
 **领域**: LLM 其他  
 **关键词**: 神经元胞自动机、预预训练、合成数据、上下文学习、规则推断  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/)  
 
 ## 一句话总结
 提出以离散神经元胞自动机（NCA）动力学轨迹作为纯算法生成的非语言合成数据基底，对大语言模型开展预预训练（pre-pre-training），仅用 164M token 即可实现超越 1.6B 自然语言 token 的下游语言建模困惑度下降（最高达 6%）与 1.6 倍收敛加速，并揭示注意力层是通用计算原语的核心载体。

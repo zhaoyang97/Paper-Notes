@@ -13,16 +13,16 @@ tags:
   - "潜空间轨迹引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VR-JEPA: Learning Contrastive-State Latent Guidance for Generation-based Video Reasoning
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40129](https://arxiv.org/abs/2609.40129)  
 **领域**: 视频生成  
-**关键词**: 视频生成推理, V-JEPA, 局部对比状态学习, 技能路由混合专家, 潜空间轨迹引导
+**关键词**: 视频生成推理, V-JEPA, 局部对比状态学习, 技能路由混合专家, 潜空间轨迹引导  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/)  
 
 ## 一句话总结
 本文提出 VR-JEPA，通过局部对比状态学习（LCL）与技能路由混合专家（SR-MoE）将 V-JEPA 潜空间预测器对齐到视觉推理逻辑，并用其自回归预测的潜轨迹引导 Wan2.2 视频生成模型，在 VBVR-Pro-Bench 上将任务成功率从 50.3% 提升至 56.0%（相对提升 11.33%）。

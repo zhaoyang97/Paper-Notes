@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SfM-Free 3D Gaussian Splatting via Hierarchical Training
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01553](https://arxiv.org/abs/2412.01553)  
 **代码**: [GitHub](https://github.com/jibo27/3DGS_Hierarchical_Training)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 无SfM重建, 层次化训练, 视频帧插值, 新视角合成
+**关键词**: 3D高斯溅射, 无SfM重建, 层次化训练, 视频帧插值, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/)  
 
 ## 一句话总结
 

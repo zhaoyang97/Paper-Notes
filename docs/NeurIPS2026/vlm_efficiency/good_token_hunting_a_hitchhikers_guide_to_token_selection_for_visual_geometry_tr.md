@@ -13,18 +13,18 @@ tags:
   - "多视角 3D 重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Good Token Hunting: A Hitchhiker's Guide to Token Selection for Visual Geometry Transformers
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23892](https://arxiv.org/abs/2605.23892)  
 **OpenReview**: [https://openreview.net/forum?id=qCNsCfsxKh](https://openreview.net/forum?id=qCNsCfsxKh)  
 **代码**: [https://github.com/zsh2000/good-token-hunting](https://zsh2000/good-token-hunting)  
 **领域**: VLM Efficiency  
-**关键词**: 视觉几何 Transformer、Token 选择、全局注意力稀疏化、免训练加速、多视角 3D 重建
+**关键词**: 视觉几何 Transformer、Token 选择、全局注意力稀疏化、免训练加速、多视角 3D 重建  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/)  
 
 ## 一句话总结
 针对多视角视觉几何 Transformer（VGGT、$\pi^3$ 等）跨帧全局注意力计算带来的二次方计算瓶颈，提出免训练的分层 Token 选择框架 GoToHunt，通过帧间多样性最远点采样与基于注意力熵的层自适应帧内稀疏化，在 500 帧场景下实现超过 85% 的推理加速且性能超越原始基线。

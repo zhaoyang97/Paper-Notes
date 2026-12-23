@@ -13,17 +13,17 @@ tags:
   - "评测对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.473/)  
 **代码**: [https://github.com/cjj826/LongJudgeBench](https://github.com/cjj826/LongJudgeBench)  
 **领域**: 大模型评测  
-**关键词**: 大模型裁判, 长文本生成评测, 元评测基准, LongJudgeBench, 评测对齐
+**关键词**: 大模型裁判, 长文本生成评测, 元评测基准, LongJudgeBench, 评测对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/)  
 
 ## 一句话总结
 清华大学等团队提出首个针对长文本输出评测的大模型裁判元评测基准 LongJudgeBench，涵盖五大真实场景、候选文本平均达 9,249.7 tokens，揭示了现有裁判模型在长文档下面对结构组织、篇章一致性与专业洞察时的显著可靠性差距与位置偏置缺陷。

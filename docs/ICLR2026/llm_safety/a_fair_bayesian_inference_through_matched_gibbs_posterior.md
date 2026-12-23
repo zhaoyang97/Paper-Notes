@@ -13,17 +13,17 @@ tags:
   - "匹配偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Fair Bayesian Inference through Matched Gibbs Posterior
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/](https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sIjFXzEOOH](https://openreview.net/forum?id=sIjFXzEOOH)  
 **代码**: https://github.com/JihuLee/MatchedGibbs  
 **领域**: 安全  
-**关键词**: 群公平、贝叶斯推断、Gibbs 后验、不确定性量化、匹配偏差
+**关键词**: 群公平、贝叶斯推断、Gibbs 后验、不确定性量化、匹配偏差  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/](https://papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/)  
 
 ## 一句话总结
 针对"公平模型只给一个点估计、不会量化预测不确定性"的痛点，本文把群公平约束塞进贝叶斯框架，提出以**匹配偏差（matched deviation）**为惩罚项的 **matched Gibbs 后验**，把匹配函数 $T$ 也当成可学习参数来回避对抗训练，从而用一个每步 $O(n)$ 的 Gibbs 采样器同时拿到"满足人口学平价约束"和"校准良好"的后验分布。

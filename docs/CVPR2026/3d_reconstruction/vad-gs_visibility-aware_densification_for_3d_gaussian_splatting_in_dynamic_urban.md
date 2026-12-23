@@ -13,17 +13,17 @@ tags:
   - "致密化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VAD-GS: Visibility-Aware Densification for 3D Gaussian Splatting in Dynamic Urban Scenes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VAD-GS_Visibility-Aware_Densification_for_3D_Gaussian_Splatting_in_Dynamic_Urban_CVPR_2026_paper.html)  
 **代码**: 项目页 mias.group/VAD-GS/（代码待确认）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅、动态城市场景、可见性推理、多视图立体、致密化
+**关键词**: 3D高斯泼溅、动态城市场景、可见性推理、多视图立体、致密化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/)  
 
 ## 一句话总结
 VAD-GS 针对自动驾驶城市场景里点云稀疏、相机视野几乎不重叠的问题，用体素可见性推理主动找出几何缺失/失真的实例，再挑选跨相机跨时刻的支撑视图做多视图立体（MVS）重建，把缺失结构补成可靠的几何先验来初始化新高斯，并首次把这套 MVS 致密化扩展到运动物体上，在 Waymo 和 nuScenes 上同时刷新了渲染质量和几何一致性。

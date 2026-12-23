@@ -13,17 +13,17 @@ tags:
   - "随机特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08713](https://arxiv.org/abs/2612.08713)  
 **代码**: [https://github.com/nguyenngocbaocmt02/QUILL](https://github.com/nguyenngocbaocmt02/QUILL)  
 **领域**: LLM效率  
 **关键词**: KV 缓存、长上下文、缓存淘汰、岭杠杆分数、随机特征  
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/)  
 
 ## 一句话总结
 

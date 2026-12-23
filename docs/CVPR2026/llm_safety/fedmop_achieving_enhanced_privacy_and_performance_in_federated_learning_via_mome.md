@@ -13,17 +13,17 @@ tags:
   - "隐私-性能权衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html)  
 **代码**: https://github.com/zyl123456aB/FedMOP  
 **领域**: 安全  
-**关键词**: 梯度泄露攻击, 联邦学习, 正交投影, 动量隐藏, 隐私-性能权衡
+**关键词**: 梯度泄露攻击, 联邦学习, 正交投影, 动量隐藏, 隐私-性能权衡  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/)  
 
 ## 一句话总结
 FedMOP 在每个客户端本地训练**开始前**给初始模型加一个"动量演化的正交偏移"——正交分量抵消 non-IID 漂移提升性能，动量演化让偏移向量在攻击者眼里变成 $(d+t)$ 维不可解的逆问题来保护隐私，从而第一次让"更强隐私"和"更高精度"同时成立，而非互相牺牲。

@@ -13,17 +13,17 @@ tags:
   - "子AGI风险"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generative Models Erode Human Temporal Learning Through Market Selection
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06572](https://arxiv.org/abs/2606.06572)  
 **代码**: 无（理论 / 立场论文）  
 **领域**: 安全  
-**关键词**: 生成模型风险, 逆向选择, 验证成本, 价值崩塌, 子AGI风险
+**关键词**: 生成模型风险, 逆向选择, 验证成本, 价值崩塌, 子AGI风险  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/)  
 
 ## 一句话总结
 这篇立场论文提出：在还没到 AGI 的当下，生成模型就已经通过"市场逆向选择"对知识与文化生产造成结构性风险——当 AI 产出在表面特征上越来越像需要长期人类学习才能完成的工作，评估者核验"这到底是不是真人长期积累的产物"的成本就高过了收益，于是奖励变得对生产方式"盲视"，投入多年学习的人被迫和几乎零成本的 AI 产出比价，最终被挤出市场。

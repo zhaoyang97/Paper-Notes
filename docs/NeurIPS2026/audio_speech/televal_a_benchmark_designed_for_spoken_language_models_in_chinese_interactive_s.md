@@ -13,16 +13,16 @@ tags:
   - "字幕陷阱 (Caption Trap)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TELEVAL: A Benchmark Designed for Spoken Language Models in Chinese Interactive Scenarios
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.18061](https://arxiv.org/abs/2507.18061)  
 **领域**: 语音与音频处理  
-**关键词**: 语音大语言模型 (SLM)、中文交互评测、基准测试 (Benchmark)、副语言线索 (Paralinguistics)、字幕陷阱 (Caption Trap)
+**关键词**: 语音大语言模型 (SLM)、中文交互评测、基准测试 (Benchmark)、副语言线索 (Paralinguistics)、字幕陷阱 (Caption Trap)  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/)  
 
 ## 一句话总结
 TELEVAL 针对口语大模型在中文交互中脱离真实声学语境的痛点，构建了涵盖 40,000+ 样本的无指令声学交互基准，全面解耦评估语义可靠履行与交互适切性，揭示了模型由声学感知失稳到交互决策错位的问题及显著的“字幕陷阱”。

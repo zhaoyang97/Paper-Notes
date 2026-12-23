@@ -13,17 +13,17 @@ tags:
   - "级联上下文挖掘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LD-RSVIS: A Large-Scale and Diverse Benchmark for Referring Surgical Video Instrument Segmentation
 
-**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.23067](https://arxiv.org/abs/2609.23067)  
 **OpenReview**: [https://openreview.net/forum?id=KCPl6bitBT](https://openreview.net/forum?id=KCPl6bitBT)  
 **领域**: 医学图像  
-**关键词**: 指代手术视频器械分割, 手术视频基准数据集, 多目标与无目标指代, SAM 2, 级联上下文挖掘
+**关键词**: 指代手术视频器械分割, 手术视频基准数据集, 多目标与无目标指代, SAM 2, 级联上下文挖掘  
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/)  
 
 ## 一句话总结
 针对现有指代手术视频器械分割（RSVIS）基准规模小且仅支持单目标指代的问题，本文构建了包含 3,536 段视频、109 万帧并覆盖无目标/单目标/多目标三种指代场景的大规模基准 LD-RSVIS，并提出基于 SAM 2 的两阶段基线 Cascade-RSVIS，在 LD-RSVIS 测试集上取得 37.4% 的 $\mathcal{J}\&\mathcal{F}$，领先次优方法 FlowRVS 4.3 个百分点。

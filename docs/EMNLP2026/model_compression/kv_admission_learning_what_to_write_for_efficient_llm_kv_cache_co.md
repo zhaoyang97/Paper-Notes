@@ -13,17 +13,17 @@ tags:
   - "注意力机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KV Admission: Learning What to Write for Efficient LLM KV Cache Compression
 
-**网页版**: [https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1063/)  
 **代码**: [https://github.com/EMCLab-Sinica/WG-KV](https://github.com/EMCLab-Sinica/WG-KV)  
 **领域**: 模型压缩  
-**关键词**: KV Cache 压缩、KV 准入机制、稀疏注意力、长上下文推理、PagedAttention
+**关键词**: KV Cache 压缩、KV 准入机制、稀疏注意力、长上下文推理、PagedAttention  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/)  
 
 ## 一句话总结
 提出 Write-Gated KV (WG-KV) 准入机制，在写入 KV Cache 前通过轻量门控网络预测 token 长期效用，结合滑窗局部缓存与分页全局缓存，在极高稀疏度下实现长上下文无损推理并带来数倍墙钟加速。

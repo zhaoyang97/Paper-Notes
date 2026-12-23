@@ -13,18 +13,18 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Histopathology Multi-modal Embedding for Pathology Composed Retrieval
 
-**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/)  
 **会议**: ECCV 2026  
 **arXiv**: [2502.07221](https://arxiv.org/abs/2502.07221)  
 **论文**: [Project Page](https://qfchou.github.io/HOMIE_page/)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 病理组学检索, 多模态嵌入, MLLM适配, 组合检索, 对比学习
+**关键词**: 病理组学检索, 多模态嵌入, MLLM适配, 组合检索, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/)  
 
 ## 一句话总结
 HOMIE 提出一个模型无关的两阶段适配框架，将任意生成式 MLLM 转化为病理检索专家：第一阶段用纯文本 LoRA 训练让 LLM 学会判别式度量空间（解决任务错配），第二阶段通过原生分辨率处理、染色增强和渐进知识课程注入病理形态学先验（解决领域错配），在作者新提出的 PCR 组合检索基准上，2B 参数版本即大幅超越 7B 专用病理 MLLM 和双编码器模型。

@@ -13,17 +13,17 @@ tags:
   - "几何聚合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exploring the Potential of Encoder-free Architectures in 3D LMMs
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=22Hh0Vj5Dd](https://openreview.net/forum?id=22Hh0Vj5Dd)  
 **代码**: [Ivan-Tang-3D/ENEL](https://github.com/Ivan-Tang-3D/ENEL)  
 **领域**: 3D表示与场景理解  
 **关键词**: encoder-free、3D LMM、点云理解、自监督损失、几何聚合  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/)  
 
 ## 一句话总结
 本文提出首个**无编码器（encoder-free）3D 大多模态模型 ENEL**，把原本由预训练 3D 编码器承担的「高层语义提取」和「局部几何归纳偏置」两件事直接交给 LLM 自己完成，7B 模型在分类/描述/VQA 上追平 PointLLM-PiSA-13B。

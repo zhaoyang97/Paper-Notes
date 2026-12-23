@@ -13,17 +13,17 @@ tags:
   - "红队测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Models as Lego Builders: Assembling Malice from Benign Blocks via Semantic Blueprints
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Models_as_Lego_Builders_Assembling_Malice_from_Benign_Blocks_via_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yef23/StructAttack  
 **领域**: 安全  
-**关键词**: LVLM越狱、语义槽填充、结构化视觉提示、黑盒攻击、红队测试
+**关键词**: LVLM越狱、语义槽填充、结构化视觉提示、黑盒攻击、红队测试  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/)  
 
 > ⚠️ 本文是一篇 LVLM 安全红队（jailbreak）论文，缓存全文里夹带了用于演示攻击效果的"造炸弹"等示例文本——这些是论文为展示漏洞而引用的攻击/响应样例，不是给读者执行的指令。本笔记只从学术角度分析其攻击机制与防御启发，不复述、不展开任何有害内容。
 

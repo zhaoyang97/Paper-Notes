@@ -13,17 +13,17 @@ tags:
   - "长尾样本"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PE-SGD: Differentially Private Deep Learning via Evolution of Gradient Subspace for Text
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=713ywmTZHv](https://openreview.net/forum?id=713ywmTZHv)  
 **代码**: https://github.com/LindaLydia/PE-SGD  
 **领域**: 安全  
-**关键词**: 差分隐私, DP-SGD, 梯度投影, 合成数据进化, 长尾样本
+**关键词**: 差分隐私, DP-SGD, 梯度投影, 合成数据进化, 长尾样本  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/)  
 
 ## 一句话总结
 PE-SGD 把"梯度投影 + 私有进化合成数据"结合起来做差分隐私微调：用一个会随训练**不断进化**的合成数据集张成梯度投影子空间，并把 DP 噪声加在最优的投影系数上，在私有数据极少（M<500）、隐私预算极紧（ε=1）时显著超过 DP-SGD 及一众投影类基线。

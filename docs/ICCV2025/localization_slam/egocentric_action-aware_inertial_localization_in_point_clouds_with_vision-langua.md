@@ -7,12 +7,10 @@ tags:
   - "几何匹配与定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Egocentric Action-aware Inertial Localization in Point Clouds with Vision-Language Guidance
-
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/)  
 
 ## 元信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/mf-zhang/Ego-Inertial-Localization)
 - **领域**: 3D 视觉 / 惯性定位
 - **关键词**: 惯性定位, IMU, 点云, 第一人称视角, 多模态对齐, 动作识别
+- **网页版**: [https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/)
 
 ## 一句话总结
 

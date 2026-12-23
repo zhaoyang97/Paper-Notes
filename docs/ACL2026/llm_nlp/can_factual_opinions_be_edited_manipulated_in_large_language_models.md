@@ -12,17 +12,17 @@ tags:
   - "误信息注入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can Factual Opinions Be Edited (Manipulated) in Large Language Models?
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.03096](https://arxiv.org/abs/2606.03096)  
 **代码**: 待确认  
 **领域**: LLM 其他  
-**关键词**: 事实性观点编辑, 知识编辑, ROME, 观点-证据对齐, 误信息注入
+**关键词**: 事实性观点编辑, 知识编辑, ROME, 观点-证据对齐, 误信息注入  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/)  
 
 ## 一句话总结
 本文指出现有知识编辑技术不仅能改原子事实、还能被用来篡改"公众人物的记录立场"（factual opinion），为此构建了带证据的 FOE 基准，并发现现有方法只能做到"表面改观点、证据却前后矛盾"，进而提出一个两阶段的 Self-Generated Evidence-Aligned 方法，让编辑后的模型在不依赖显式指令的情况下也能自圆其说地给出与篡改观点一致的证据。

@@ -13,17 +13,17 @@ tags:
   - "评测盲区"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # One Token Away from Collapse: The Fragility of Instruction-Tuned Helpfulness
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.13006](https://arxiv.org/abs/2604.13006)  
 **OpenReview**: [https://openreview.net/forum?id=Yw4tyBzytd](https://openreview.net/forum?id=Yw4tyBzytd)  
 **领域**: 对齐/RLHF  
-**关键词**: 指令微调, 约束诱发坍塌, 模板依赖, 规划失败, 评测盲区
+**关键词**: 指令微调, 约束诱发坍塌, 模板依赖, 规划失败, 评测盲区  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/)  
 
 ## 一句话总结
 本文揭示了指令微调大语言模型在面对极其琐碎的词法或部署约束时会出现严重的「约束诱发回答坍塌」（完整度暴跌 14%–48%），并证明这并非能力缺失而是指令微调将任务能力与狭窄表层模板深度耦合所致的规划失败，同时指出当前主流独立 LLM-as-a-Judge 评测对此存在 6.7 倍的盲区。

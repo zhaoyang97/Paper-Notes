@@ -13,17 +13,17 @@ tags:
   - "弱纹理重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPE-MVS: Spatial Position Encoding Enhanced Multi-View Stereo with Monocular Depth Priors
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/](https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SPE-MVS_Spatial_Position_Encoding_Enhanced_Multi-View_Stereo_with_Monocular_Depth_CVPR_2026_paper.html)  
 **代码**: https://github.com/bdwsq1996/SPE-MVS  
 **领域**: 深度、法线与立体  
-**关键词**: 多视图立体, 空间位置编码, 单目深度先验, 代价体, 弱纹理重建
+**关键词**: 多视图立体, 空间位置编码, 单目深度先验, 代价体, 弱纹理重建  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/](https://papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/)  
 
 ## 一句话总结
 SPE-MVS 用度量单目深度先验为每个视角的每个像素构造统一坐标系下的"空间位置编码（SPE）"，把它和图像一起喂进特征提取与代价体构建，再用单目深度引导的两阶段细化模块打磨概率图，从而在弱纹理、非朗伯面这些光度匹配失效的区域显著提升 MVS 重建质量。

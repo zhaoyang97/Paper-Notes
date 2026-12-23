@@ -13,17 +13,17 @@ tags:
   - "自动驾驶感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens
 
-**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01905](https://arxiv.org/abs/2610.01905)  
 **OpenReview**: [https://openreview.net/forum?id=Arz3pUTRwB](https://openreview.net/forum?id=Arz3pUTRwB)  
 **领域**: 自动驾驶  
-**关键词**: 在线矢量化高精地图构建, 1D 地图 Token, 自注意力映射器, 无 BEV 表示, 自动驾驶感知
+**关键词**: 在线矢量化高精地图构建, 1D 地图 Token, 自注意力映射器, 无 BEV 表示, 自动驾驶感知  
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/)  
 
 ## 一句话总结
 MapLightning 用一组紧凑的可学习 1D 地图 Token 替代传统稠密 2D BEV 网格，通过自注意力映射器联合聚合多视角时序图像特征并在解码器中启用全交叉注意力，在不依赖相机内外参和深度估计的前提下，于 nuScenes 和 Argoverse 2 上同时实现了更优精度、1.73 倍实时推理加速和 53% 显存下降。

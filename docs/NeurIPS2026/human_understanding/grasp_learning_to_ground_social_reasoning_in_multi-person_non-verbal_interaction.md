@@ -13,18 +13,18 @@ tags:
   - "社交定位奖励"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions
 
-**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15764](https://arxiv.org/abs/2605.15764)  
 **OpenReview**: [https://openreview.net/forum?id=OCToX2DQjz](https://openreview.net/forum?id=OCToX2DQjz)  
 **论文**: [https://arxiv.org/abs/2605.15764](https://arxiv.org/abs/2605.15764)  
 **领域**: 其他  
-**关键词**: 社交多模态推理, 视线追踪, 指示手势, 强化学习后训练, 社交定位奖励
+**关键词**: 社交多模态推理, 视线追踪, 指示手势, 强化学习后训练, 社交定位奖励  
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/)  
 
 ## 一句话总结
 论文提出了首个将高层社交问答与细粒度注视-手势事件联合建模的大规模视频社交推理数据集 GRASP（29 万问答对、4.6 万视频），并提出社交定位奖励（SGR）引导 MLLM 在强化学习思考链中精确对齐交互参与者，显著超越专有模型并消除无依据的思维幻觉。

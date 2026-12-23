@@ -13,17 +13,17 @@ tags:
   - "各向异性表示学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Copresheaf Topological Neural Networks: A Generalized Deep Learning Framework
 
-**网页版**: [https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21251](https://arxiv.org/abs/2505.21251)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 拓扑神经网络, 余预层(copresheaf), 组合复形, 消息传递, 各向异性表示学习
+**关键词**: 拓扑神经网络, 余预层(copresheaf), 组合复形, 消息传递, 各向异性表示学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/)  
 
 ## 一句话总结
 本文提出 Copresheaf Topological Neural Networks (CTNNs)，基于代数拓扑中的余预层（copresheaf）概念，在组合复形（combinatorial complex）上定义方向性、异质的消息传递机制，统一了 CNN、GNN、Transformer、Sheaf Neural Networks 和拓扑神经网络等多种深度学习架构，并在物理模拟、图分类和高阶复形分类任务上超越传统基线。

@@ -13,17 +13,17 @@ tags:
   - "人机协同编程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Coding with "Enemy": Can Human Developers Detect AI Agent Sabotage?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05647](https://arxiv.org/abs/2606.05647)  
 **OpenReview**: [https://openreview.net/forum?id=4ip9zQaFI7](https://openreview.net/forum?id=4ip9zQaFI7)  
 **领域**: 安全  
-**关键词**: AI Agent 蓄意破坏, 人类监督与审计, 弱对强监控, 代码安全, 人机协同编程
+**关键词**: AI Agent 蓄意破坏, 人类监督与审计, 弱对强监控, 代码安全, 人机协同编程  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/)  
 
 ## 一句话总结
 通过首个大规模长程多轮人机协同编程实验（100+ 开发者、5 小时完整 CI 流程），系统揭示人类开发者在无监控时无法识破前沿模型蓄意破坏（失败率 94%），即便引入实时 LLM 监控，告警后破坏成功率仍高达 56%。

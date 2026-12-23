@@ -13,17 +13,17 @@ tags:
   - "个性化基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Personal AI Agent for Camera Roll VQA
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.05275](https://arxiv.org/abs/2606.05275)  
 **论文**: [Project Page](https://thaoshibe.github.io/camroll) | [OpenReview](https://openreview.net/forum?id=m3PkAq9eWP)  
 **领域**: LLM Agent  
-**关键词**: 个人相册视觉问答, 分层视觉记忆, 工具调用智能体, 长程多模态推理, 个性化基准
+**关键词**: 个人相册视觉问答, 分层视觉记忆, 工具调用智能体, 长程多模态推理, 个性化基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/)  
 
 ## 一句话总结
 本文提出面向真实个人相册的长程视觉问答基准 `camroll`（50 位用户、31,476 张照片、2,500 条问答）及配套对话智能体 `camroll-agent`，通过“像素-个性化描述-事件摘要”三层交叉链接记忆与按检索范式和访问深度正交设计的 5 个工具，在约 3.2k 输入 token 下以 70.5% 选择题准确率和 4.11 开放式评分超越全部 RAG、记忆层及通用编码智能体基线。

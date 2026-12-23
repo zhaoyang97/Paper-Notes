@@ -13,17 +13,17 @@ tags:
   - "长期记忆"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18421](https://arxiv.org/abs/2605.18421)  
 **代码**: [https://github.com/DSAIL-Memory/EvoMemBench](https://github.com/DSAIL-Memory/EvoMemBench)  
 **领域**: LLM Agent  
-**关键词**: 大语言模型智能体, 自进化记忆, 基准评测, 工具调用, 长期记忆
+**关键词**: 大语言模型智能体, 自进化记忆, 基准评测, 工具调用, 长期记忆  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/)  
 
 ## 一句话总结
 提出了首个从自进化视角系统评测智能体记忆的开源基准 EvoMemBench，从记忆范畴（单回合内与跨回合）和记忆内容（知识型与执行型）两个正交维度解耦评测 15 种代表性记忆方法，系统揭示了现有记忆机制在记忆修正、长上下文竞争以及跨环境迁移中的关键瓶颈与适用边界。

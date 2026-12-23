@@ -13,18 +13,18 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # World Action Modeling with Progressive Visual Planning
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02508](https://arxiv.org/abs/2610.02508)  
 **OpenReview**: [https://openreview.net/forum?id=HdtDzNLZoY](https://openreview.net/forum?id=HdtDzNLZoY)  
 **论文**: [Project Page](https://sii-ferenas.github.io/ProWAM-page)  
 **领域**: 机器人  
-**关键词**: 世界动作模型, 渐进式视觉规划, 视觉子目标, 长程机器人操作, 混合 Transformer
+**关键词**: 世界动作模型, 渐进式视觉规划, 视觉子目标, 长程机器人操作, 混合 Transformer  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/)  
 
 ## 一句话总结
 本文提出渐进式世界动作模型 ProWAM，在视频生成主干中原生预测按相对任务进度索引的稀疏视觉子目标序列，并通过非对称注意力与单步 KV 缓存高效引导低层动作块去噪，在 LIBERO-Plus（85.8%）、随机化 RoboTwin（75.7%）以及真实世界零样本操作（70.0%）上取得显著的分布外泛化提升。

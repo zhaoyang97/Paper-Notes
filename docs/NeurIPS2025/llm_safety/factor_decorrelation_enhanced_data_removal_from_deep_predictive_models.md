@@ -13,17 +13,17 @@ tags:
   - "random Fourier features"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Factor Decorrelation Enhanced Data Removal from Deep Predictive Models
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/](https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23443](https://arxiv.org/abs/2509.23443)  
 **代码**: [GitHub](https://anonymous.4open.science/r/DecoRemoval-770220/)  
 **领域**: 安全  
-**关键词**: machine unlearning, certified removal, factor decorrelation, OOD robustness, random Fourier features
+**关键词**: machine unlearning, certified removal, factor decorrelation, OOD robustness, random Fourier features  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/](https://papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/)  
 
 ## 一句话总结
 提出 DecoRemoval 框架，通过判别性保持的因子去相关（基于随机傅里叶特征的空间映射+自适应权重）和平滑损失扰动两大模块，在不重训的前提下实现数据移除，尤其在分布外（OOD）场景下显著优于现有方法。

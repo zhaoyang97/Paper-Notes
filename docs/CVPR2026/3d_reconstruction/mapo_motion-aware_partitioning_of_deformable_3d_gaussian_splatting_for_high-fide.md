@@ -13,17 +13,17 @@ tags:
   - "跨帧一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MAPo: Motion-Aware Partitioning of Deformable 3D Gaussian Splatting for High-Fidelity Dynamic Scene Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_MAPo_Motion-Aware_Partitioning_of_Deformable_3D_Gaussian_Splatting_for_High-Fidelity_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 动态场景重建, 可变形高斯泼溅, 动态分数, 时间分区, 跨帧一致性
+**关键词**: 动态场景重建, 可变形高斯泼溅, 动态分数, 时间分区, 跨帧一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/)  
 
 ## 一句话总结
 MAPo 给每个 3D 高斯算一个"动态分数"，据此把高动态高斯沿时间轴**递归二分**并为每段复制一份独立形变网络（专门拟合各时段运动），把低动态高斯直接固化为静态省算力，再用跨帧一致性损失缝合分区边界，在 N3DV 上把 PSNR 从 E-D3DGS 的 30.79 提到 31.33，且算力开销基本持平。

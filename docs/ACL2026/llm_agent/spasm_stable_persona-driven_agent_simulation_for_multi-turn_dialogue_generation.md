@@ -13,17 +13,17 @@ tags:
   - "数据生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPASM: Stable Persona-driven Agent Simulation for Multi-turn Dialogue Generation
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.09212](https://arxiv.org/abs/2604.09212)  
 **代码**: [GitHub](https://github.com/lhannnn/SPASM)  
 **领域**: LLM Agent  
-**关键词**: 人设对话, 多轮模拟, 角色漂移, 自我中心投影, 数据生成
+**关键词**: 人设对话, 多轮模拟, 角色漂移, 自我中心投影, 数据生成  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/)  
 
 ## 一句话总结
 

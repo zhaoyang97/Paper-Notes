@@ -13,16 +13,16 @@ tags:
   - "Hopfield 检索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking
 
-**网页版**: [https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/)  
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2606.26455](https://arxiv.org/abs/2606.26455)  
 **领域**: 视频理解  
 **关键词**: 单目标跟踪、RGB–事件视觉、模态缺失、联想记忆、Hopfield 检索  
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/)  
 
 ## 一句话总结
 

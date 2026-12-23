@@ -13,18 +13,18 @@ tags:
   - "真实性更新"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Information Discernment in Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/](https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.19355](https://arxiv.org/abs/2607.19355)  
 **OpenReview**: [https://openreview.net/forum?id=FQemc5OlfD](https://openreview.net/forum?id=FQemc5OlfD)  
 **代码**: [https://github.com/josh-ashkinaze/l2d-public](https://github.com/josh-ashkinaze/l2d-public)  
 **领域**: 安全  
-**关键词**: 信息辨别, 检索增强生成, 知识冲突, 来源可信度, 真实性更新
+**关键词**: 信息辨别, 检索增强生成, 知识冲突, 来源可信度, 真实性更新  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/](https://papernotes.org/NeurIPS2026/llm_safety/information_discernment_in_large_language_models/)  
 
 ## 一句话总结
 提出了信息辨别评估基准 Learn2Discern (L2D)，形式化了来源辨别、真实性辨别和正确防守三项规范性公理，并在 13 个主流 LLM 上通过近 67 万次试验揭示了模型普遍仅凭随机概率辨别信息、且受来源知名度驱动远甚于可靠性的系统性缺陷。

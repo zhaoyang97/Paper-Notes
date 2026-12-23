@@ -13,16 +13,16 @@ tags:
   - "privacy-preserving"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ask and Remember: A Questions-Only Replay Strategy for Continual Visual Question Answering
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/)  
 **会议**: ICCV 2025  
 **代码**: [GitHub](https://github.com/IemProg/QUAD)  
 **领域**: 安全  
-**关键词**: continual learning, VQA, question-only replay, attention distillation, privacy-preserving
+**关键词**: continual learning, VQA, question-only replay, attention distillation, privacy-preserving  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions_only_replay_strategy_for_continual_visual_question_answering/)  
 
 ## 一句话总结
 

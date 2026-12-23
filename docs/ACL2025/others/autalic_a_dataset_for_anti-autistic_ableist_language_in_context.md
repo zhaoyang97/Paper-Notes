@@ -13,19 +13,19 @@ tags:
   - "LLM偏见"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Autalic: A Dataset for Anti-Autistic Ableist Language In Context
 
-**网页版**: [https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16520](https://arxiv.org/abs/2410.16520)  
 **代码**: [https://nrizvi.github.io/AUTALIC.html](https://nrizvi.github.io/AUTALIC.html)  
 **作者**: Naba Rizvi, Harper Strickland, Daniel Gitelman, Tristan Cooper, Alexis Morales-Flores, Michael Golden, Aekta Kallepalli, Akshat Alurkar, Haaset Owens, Saleha Ahmedi, Isha Khirwadkar, Imani Munyaka, Nedjma Ousidhoum
 **机构**: UC San Diego, Cardiff University
 **领域**: 社会偏见与公平性 / 仇恨言论检测  
-**关键词**: 反自闭症歧视, 残障歧视语言, 上下文标注, 神经多样性, Reddit数据集, LLM偏见
+**关键词**: 反自闭症歧视, 残障歧视语言, 上下文标注, 神经多样性, Reddit数据集, LLM偏见  
+**网页版**: [https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/)  
 
 ## 一句话总结
 

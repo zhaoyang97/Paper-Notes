@@ -13,17 +13,17 @@ tags:
   - "工具检索智能体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.894/)  
 **代码**: [https://github.com/KhanCold/spader](https://github.com/KhanCold/spader)  
 **领域**: LLM 其他  
 **关键词**: Multi-Answer QA, 强化学习, 动作级信用分配, 探索奖励, 工具检索智能体  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/)  
 
 ## 一句话总结
 针对多答案问答（Multi-Answer QA）中智能体过早停止在头部实体、长链检索信用分配困难的痛点，SPADER提出免Critic的步级同行优势估计（SPA）与结合水平信息增益和垂直新颖性溢价的双轴探索奖励，显著促进对长尾知识实体的持续探索与召回。

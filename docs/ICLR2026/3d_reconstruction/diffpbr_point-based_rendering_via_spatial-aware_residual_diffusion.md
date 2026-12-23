@@ -13,17 +13,17 @@ tags:
   - "自适应光栅化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffPBR: Point-Based Rendering via Spatial-Aware Residual Diffusion
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tqOBZbW6j8](https://openreview.net/forum?id=tqOBZbW6j8)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 点云渲染, 新视角合成, 残差扩散, 几何一致噪声, 自适应光栅化
+**关键词**: 点云渲染, 新视角合成, 残差扩散, 几何一致噪声, 自适应光栅化  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/)  
 
 ## 一句话总结
 DiffPBR 把彩色点云直接渲染成照片级、跨视角一致的图像：先用自适应 CoNo-Splatting 把稀疏点云光栅化成"恰到好处"的初始彩色图与几何感知噪声图，再用空间感知残差扩散（RDDM）只补缺失的高频细节，在三个数据集上 PSNR 比 SOTA 高 3∼5 dB，训练从 41 降到 8 GPU 小时、渲染从 3.6 提到 10 FPS。

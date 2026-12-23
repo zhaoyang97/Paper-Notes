@@ -13,18 +13,18 @@ tags:
   - "蒙特卡洛估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AsyncOPD: How Stale Can On-Policy Distillation Be?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.24143](https://arxiv.org/abs/2606.24143)  
 **论文**: [https://arxiv.org/abs/2606.24143](https://arxiv.org/abs/2606.24143)  
 **代码**: [https://github.com/furiosa-ai/async-opd](https://github.com/furiosa-ai/async-opd)  
 **领域**: 模型压缩  
-**关键词**: 在线策略蒸馏, 异步强化学习, 策略陈旧度, 重要性采样, 蒙特卡洛估计
+**关键词**: 在线策略蒸馏, 异步强化学习, 策略陈旧度, 重要性采样, 蒙特卡洛估计  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/)  
 
 ## 一句话总结
 针对长思维链推理任务中在线策略蒸馏（OPD）受制于串行生成等待的系统瓶颈，本文揭示了有限教师分数缓存下逆向 KL 对陈旧策略极度脆弱的机制，提出基于当前策略无截断优势与多样本蒙特卡洛（Multi-Sample MC）的异步 OPD 估计器，在保持推理准确率无损的前提下实现 1.6× 至 3.8× 的训练吞吐加速。

@@ -13,17 +13,17 @@ tags:
   - "图像编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ctrl&Shift: High-Quality Geometry-Aware Object Manipulation in Visual Generation
 
-**网页版**: [https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11440](https://arxiv.org/abs/2602.11440)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 物体操纵, 扩散模型, 几何一致性, 相机位姿控制, 图像编辑
+**关键词**: 物体操纵, 扩散模型, 几何一致性, 相机位姿控制, 图像编辑  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/)  
 
 ## 一句话总结
 提出Ctrl&Shift，一个端到端扩散框架，通过将物体操纵分解为物体移除+参考引导修复，并注入相对相机位姿控制，首次在不依赖显式3D重建的情况下实现几何一致的细粒度物体操纵。

@@ -13,17 +13,17 @@ tags:
   - "MAD"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Context Learning for Multi-Agent Discussion
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EUu8TILWpR](https://openreview.net/forum?id=EUu8TILWpR)  
 **代码**: https://github.com/HansenHua/M2CL-ICLR26  
 **领域**: LLM Agent  
-**关键词**: 多智能体讨论, 上下文学习, 共识对齐, 自适应平衡, MAD
+**关键词**: 多智能体讨论, 上下文学习, 共识对齐, 自适应平衡, MAD  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/)  
 
 ## 一句话总结
 M2CL 为多智能体讨论（MAD）中的每个 LLM 学一个"上下文生成器"，让每轮的指令上下文能根据讨论进展自动组织与精炼，从而在避免"多数噪声"过早收敛的同时把多个 LLM 逐步拉向正确共识，在 9 个基准上比已有方法高出 20%–50%。

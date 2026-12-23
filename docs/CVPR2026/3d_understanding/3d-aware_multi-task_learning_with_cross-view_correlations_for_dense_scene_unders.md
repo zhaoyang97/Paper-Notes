@@ -13,16 +13,16 @@ tags:
   - "稠密预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-Aware Multi-Task Learning with Cross-View Correlations for Dense Scene Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/)  
 **会议**: CVPR 2026  
 **代码**: https://github.com/WeiHongLee/CrossView3DMTL  
 **领域**: 3D表示与场景理解  
-**关键词**: 多任务学习, 跨视角相关, 代价体, 几何一致性, 稠密预测
+**关键词**: 多任务学习, 跨视角相关, 代价体, 几何一致性, 稠密预测  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/)  
 
 ## 一句话总结
 给标准多任务学习（MTL）网络挂一条轻量、与任务无关的"几何旁路"——跨视角模块 CvM（空间感知编码器 + 多视角 Transformer + 代价体），把相邻视角之间的几何对应作为几何一致性注入共享特征，让单网络同时预测深度/分割/法向/边界时更"懂 3D"，在 NYUv2、PASCAL-Context 上即插即用地涨点（∆MTL 最高 +3.09）。

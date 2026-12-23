@@ -13,17 +13,17 @@ tags:
   - "BERTScore目标"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Graph of Records: Boosting Retrieval Augmented Generation for Long-context Summarization with Graphs
 
-**网页版**: [https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.11001](https://arxiv.org/abs/2410.11001)  
 **代码**: [https://github.com/ulab-uiuc/GoR](https://github.com/ulab-uiuc/GoR)  
 **领域**: 信息检索  
 **关键词**: RAG, 图神经网络, 长文本摘要, 历史响应利用, BERTScore目标  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/)  
 
 ## 一句话总结
 

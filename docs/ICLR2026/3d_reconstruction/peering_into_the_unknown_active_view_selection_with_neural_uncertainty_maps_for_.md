@@ -13,17 +13,17 @@ tags:
   - "3DGS"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Peering into the Unknown: Active View Selection with Neural Uncertainty Maps for 3D Reconstruction
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.14856](https://arxiv.org/abs/2506.14856)  
 **代码**: [https://github.com/ZhangLab-DeepNeuroCogLab/PUN](https://github.com/ZhangLab-DeepNeuroCogLab/PUN)  
 **领域**: 重建与渲染  
-**关键词**: active view selection, neural uncertainty map, 3D reconstruction, NeRF, 3DGS
+**关键词**: active view selection, neural uncertainty map, 3D reconstruction, NeRF, 3DGS  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/)  
 
 ## 一句话总结
 

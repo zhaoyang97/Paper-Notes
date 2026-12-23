@@ -12,17 +12,17 @@ tags:
   - "LoRA域适应"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AerialMetric: Benchmarking and Adapting UAV Monocular Metric Depth Estimation in the Real World
 
-**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29716](https://arxiv.org/abs/2606.29716)  
 **代码**: [https://kuieless.github.io/AerialMetric-ECCV2026-page/](https://kuieless.github.io/AerialMetric-ECCV2026-page/) (有)  
 **领域**: 深度、法线与立体  
-**关键词**: 单目度量深度估计, 无人机航拍, 空域基准数据集, LoRA域适应
+**关键词**: 单目度量深度估计, 无人机航拍, 空域基准数据集, LoRA域适应  
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/)  
 
 ## 一句话总结
 本文构建了包含四个互补子集的大规模无人机航拍单目度量深度基准 AerialMetric（52K 真实 + 16K 合成图像-深度对），系统性揭示了现有 SOTA 模型在空域视角下 δ1 接近 0 的严重域差距，并通过 LoRA 参数高效微调 MoGe2 在几乎不损失地面泛化能力的前提下将空域 δ1 提升至 84% 以上。

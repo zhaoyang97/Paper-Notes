@@ -13,17 +13,17 @@ tags:
   - "快速渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GaussianImage: 1000 FPS Image Representation and Compression by 2D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/](https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.08551](https://arxiv.org/abs/2403.08551)  
 **代码**: [https://github.com/Xinjie-Q/GaussianImage](https://github.com/Xinjie-Q/GaussianImage)  
 **领域**: 图像恢复  
-**关键词**: 2D Gaussian Splatting, 图像表示, 图像压缩, 向量量化, 快速渲染
+**关键词**: 2D Gaussian Splatting, 图像表示, 图像压缩, 向量量化, 快速渲染  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/](https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)  
 
 ## 一句话总结
 

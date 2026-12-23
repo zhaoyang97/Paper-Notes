@@ -13,17 +13,17 @@ tags:
   - "子网络坍缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Routing the Lottery: Adaptive Subnetworks for Heterogeneous Data
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/](https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/)  
 **会议**: ICLR 2027  
 **arXiv**: [2601.22141](https://arxiv.org/abs/2601.22141)  
 **OpenReview**: [https://openreview.net/forum?id=L4heLJVter](https://openreview.net/forum?id=L4heLJVter)  
 **领域**: 模型压缩  
-**关键词**: 自适应剪枝, 彩票假说, 异质数据, 上下文路由, 子网络坍缩
+**关键词**: 自适应剪枝, 彩票假说, 异质数据, 上下文路由, 子网络坍缩  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/](https://papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/)  
 
 ## 一句话总结
 本文提出自适应剪枝框架 Routing the Lottery (RTL)，从同一随机初始化权重中为不同类别、语义簇或声学环境分别提取并联合重训练多个专用稀疏子网络，在图像分类、隐式神经表示和语音增强任务上全面超越单模型及多模型 IMP 基线，且参数量较独立多模型减少近 10 倍。

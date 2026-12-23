@@ -13,17 +13,17 @@ tags:
   - "策略反思"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Expanding LLM Agent Boundaries with Strategy-Guided Exploration
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02045](https://arxiv.org/abs/2603.02045)  
 **论文**: [https://arxiv.org/abs/2603.02045](https://arxiv.org/abs/2603.02045)  
 **领域**: LLM Agent  
-**关键词**: 智能体强化学习, 策略引导探索, 混合温度采样, 策略反思, 探索与利用
+**关键词**: 智能体强化学习, 策略引导探索, 混合温度采样, 策略反思, 探索与利用  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/)  
 
 ## 一句话总结
 针对智能体强化学习中稀疏奖励与低级动作空间探索受限导致无法突破基座模型能力边界的问题，SGE 将探索空间从低级动作转移至高级自然语言策略空间，通过混合温度采样与基于历史正负反馈的双向策略反思，显著提升训练探索效率与多域泛化性能。

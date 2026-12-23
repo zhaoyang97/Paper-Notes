@@ -13,17 +13,17 @@ tags:
   - "策略梯度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03641](https://arxiv.org/abs/2610.03641)  
 **OpenReview**: [https://openreview.net/forum?id=SfJkTpXA6p](https://openreview.net/forum?id=SfJkTpXA6p)  
 **领域**: 强化学习  
-**关键词**: 掩码离散扩散模型, 奖励微调, 逆向蒸馏, 少步采样, 策略梯度
+**关键词**: 掩码离散扩散模型, 奖励微调, 逆向蒸馏, 少步采样, 策略梯度  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/)  
 
 ## 一句话总结
 针对掩码离散扩散模型（MDM）序列似然不可计算、少步采样下奖励微调易发生 reward hacking 的难题，本文提出 IDRF 框架，用逆向蒸馏（inverse distillation）替代不可计算的序列级 KL 散度正则项，并与少步 MDP 轨迹策略梯度联合优化，在 DNA 设计、图像生成和文本情感控制三大任务上用最高 $32\times$ 更少的采样步数获得高奖励并显著抑制生成退化。

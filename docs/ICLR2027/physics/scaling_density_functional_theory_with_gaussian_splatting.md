@@ -13,18 +13,18 @@ tags:
   - "可微量子化学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling Density Functional Theory with Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/](https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.31483](https://arxiv.org/abs/2609.31483)  
 **OpenReview**: [https://openreview.net/forum?id=WJmxx7weU2](https://openreview.net/forum?id=WJmxx7weU2)  
 **代码**: [https://github.com/andresguzco/gs-dft](https://github.com/andresguzco/gs-dft)  
 **领域**: 物理/科学计算  
-**关键词**: 密度泛函理论, 3D 高斯泼溅, 浮动高斯基组, 自适应密度拟合, 可微量子化学
+**关键词**: 密度泛函理论, 3D 高斯泼溅, 浮动高斯基组, 自适应密度拟合, 可微量子化学  
+**网页版**: [https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/](https://papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出 GS-DFT，用一组位置、形状与混合系数均可微优化的浮动各向异性 3D 高斯基元（splats）替代传统固定原子中心基组，并结合自适应密度拟合与正则化正交化，在无需训练数据的变分能量优化下实现 2.3 倍更陡峭的精度缩放律与 $\mathcal{O}(M^2)$ 峰值显存，在单台四卡 H100 节点上即可求解高达 2,742 个原子（10,406 个电子）的蛋白质级体系。

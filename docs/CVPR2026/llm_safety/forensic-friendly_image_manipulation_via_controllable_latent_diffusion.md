@@ -13,17 +13,17 @@ tags:
   - "第三方取证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Forensic-Friendly Image Manipulation via Controllable Latent Diffusion
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/](https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Forensic-Friendly_Image_Manipulation_via_Controllable_Latent_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/chloeadrian12/FFIM  
 **领域**: 安全  
-**关键词**: 取证友好编辑, 可控去噪, 正交投影, 对抗梯度引导, 第三方取证
+**关键词**: 取证友好编辑, 可控去噪, 正交投影, 对抗梯度引导, 第三方取证  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/](https://papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/)  
 
 ## 一句话总结
 FFIM 是一个即插即用的可控去噪框架，在扩散编辑的采样过程中"顺手"把编辑区与未编辑区的内生特征差异放大，让没有任何先验密钥的第三方取证模型能高精度定位和检测篡改，且不损害编辑画质（像素级定位 F1 最高 +6.6%、图像级检测 AUC 最高 +27.3%）。

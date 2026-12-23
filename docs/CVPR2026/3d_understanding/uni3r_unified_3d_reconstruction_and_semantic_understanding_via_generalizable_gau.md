@@ -13,17 +13,17 @@ tags:
   - "VGGT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Uni3R: Unified 3D Reconstruction and Semantic Understanding via Generalizable Gaussian Splatting from Unposed Multi-View Images
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uni3R_Unified_3D_Reconstruction_and_Semantic_Understanding_via_Generalizable_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://horizonrobotics.github.io/robot_lab/uni3R/ （项目页）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯泼溅, 前馈重建, 开放词汇语义, 无位姿多视图, VGGT
+**关键词**: 3D高斯泼溅, 前馈重建, 开放词汇语义, 无位姿多视图, VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/)  
 
 ## 一句话总结
 Uni3R 用一个 VGGT 风格的 Cross-View Transformer，从任意数量、无相机位姿的多视图图像里一次前馈预测出带语义特征的 3D 高斯，让新视图合成、开放词汇 3D 分割、深度估计在单次 0.15 秒的前向里同时完成，并在 RE10K/ScanNet 等多个 benchmark 上刷新 SOTA。

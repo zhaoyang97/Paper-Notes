@@ -12,18 +12,18 @@ tags:
   - "跨域迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment
 
-**网页版**: [https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03726](https://arxiv.org/abs/2603.03726)  
 **作者**: Guohua Zhang, Jian Jin, Meiqin Liu, Chao Yao, Weisi Lin (北京交大, NTU, 北科大)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 点云质量评估, 无监督域适应, 质量感知特征对齐, 跨域迁移
+**关键词**: 点云质量评估, 无监督域适应, 质量感知特征对齐, 跨域迁移  
+**网页版**: [https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/)  
 
 ## 一句话总结
 

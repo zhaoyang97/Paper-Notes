@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HAD: Hallucination-Aware Diffusion Priors for 3D Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.16873](https://arxiv.org/abs/2605.16873)  
 **代码**: 项目主页（论文称已公开，未给出具体仓库链接）  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角重建、3D高斯泼溅、扩散先验、幻觉抑制、新视角合成
+**关键词**: 稀疏视角重建、3D高斯泼溅、扩散先验、幻觉抑制、新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/)  
 
 ## 一句话总结
 针对扩散先验在稀疏视角 3D 重建中"画质变好但会编造出输入里不存在的内容（幻觉）"这一痛点，HAD 用一个预训练前馈 NVS 网络（LVSM）作多视角编码器、配一个轻量分支逐像素预测"幻觉分数图"，在 3DGS 训练时把高分（不可靠）像素 mask 掉，再用多采样融合进一步压低幻觉比例，最终在 DL3DV 上 PSNR 提升 0.78dB、MipNeRF360 上提升 0.69dB，达到 SOTA。

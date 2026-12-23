@@ -14,17 +14,17 @@ tags:
   - "scale equivariance"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bridging Symmetry and Robustness: On the Role of Equivariance in Enhancing Adversarial Robustness
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16171](https://arxiv.org/abs/2510.16171)  
 **代码**: [ifratmitul/Role-of-Equivariance](https://github.com/ifratmitul/Role-of-Equivariance)  
 **领域**: 安全  
-**关键词**: adversarial robustness, equivariance, group-equivariant CNN, CLEVER bound, rotation equivariance, scale equivariance
+**关键词**: adversarial robustness, equivariance, group-equivariant CNN, CLEVER bound, rotation equivariance, scale equivariance  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/)  
 
 ## 一句话总结
 

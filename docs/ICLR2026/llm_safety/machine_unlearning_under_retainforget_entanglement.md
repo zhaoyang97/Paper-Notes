@@ -13,17 +13,17 @@ tags:
   - "Wasserstein-2 distance"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Machine Unlearning under Retain–Forget Entanglement
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4WMBSHHJEr](https://openreview.net/forum?id=4WMBSHHJEr)  
 **代码**: 已开源（论文中提供链接）  
 **领域**: 安全  
 **关键词**: machine unlearning, retain-forget entanglement, augmented Lagrangian, gradient projection, Wasserstein-2 distance  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/)  
 
 ## 一句话总结
 针对"遗忘集和保留集语义纠缠"导致的相关样本误伤问题，提出两阶段优化框架：第一阶段用增广拉格朗日法激进遗忘并锁住无关保留样本，第二阶段用 Wasserstein-2 距离正则化的梯度投影修复语义相邻保留样本的精度，同时保住遗忘效果。

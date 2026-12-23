@@ -13,17 +13,17 @@ tags:
   - "光束法平差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery
 
-**网页版**: [https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06978](https://arxiv.org/abs/2610.06978)  
 **OpenReview**: [https://openreview.net/forum?id=GgWqVp2apn](https://openreview.net/forum?id=GgWqVp2apn)  
 **领域**: 几何匹配与定位  
-**关键词**: 高斯置信传播, 因子图推理, 多层抽象与恢复, 位姿图优化, 光束法平差
+**关键词**: 高斯置信传播, 因子图推理, 多层抽象与恢复, 位姿图优化, 光束法平差  
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/)  
 
 ## 一句话总结
 提出两层迭代框架 Hierarchy-GBP（H-GBP），将局部低秩粗空间全局误差校正与细粒度同步高斯置信传播（GBP）交替结合，并建立精确矩阵算子与谱半径收敛理论，在大规模位姿图优化（最高 126.6× 加速）和全部光束法平差基准（相对 PowerBA 提速 2.0×–4.7× 且成本更低）上实现显著加速。

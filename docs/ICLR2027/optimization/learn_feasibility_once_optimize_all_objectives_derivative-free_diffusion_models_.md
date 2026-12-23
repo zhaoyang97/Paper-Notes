@@ -13,17 +13,17 @@ tags:
   - "目标迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learn Feasibility Once, Optimize All Objectives: Derivative-Free Diffusion Models for Chance-Constrained Programming
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03071](https://arxiv.org/abs/2610.03071)  
 **OpenReview**: [https://openreview.net/forum?id=lWpHQ7sBfm](https://openreview.net/forum?id=lWpHQ7sBfm)  
 **领域**: 优化/理论  
-**关键词**: 机会约束规划, 扩散模型, 无导数优化, Feynman-Kac 校正, 目标迁移
+**关键词**: 机会约束规划, 扩散模型, 无导数优化, Feynman-Kac 校正, 目标迁移  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/)  
 
 ## 一句话总结
 本文提出无导数扩散优化框架 D3Opt，将机会约束建模与目标函数优化彻底解耦：仅用约束筛选后的可行决策训练并冻结一个风险条件扩散先验，在推理阶段通过退火粒子 Feynman-Kac 校正仅凭目标函数值评估即可优化任意后置非凸、非光滑目标，在线性高斯机会约束、目标迁移与含阀点效应的经济调度等任务上显著优于现有扩散优化基线。

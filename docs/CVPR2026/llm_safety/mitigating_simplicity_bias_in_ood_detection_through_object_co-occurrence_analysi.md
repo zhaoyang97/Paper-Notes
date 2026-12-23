@@ -13,17 +13,17 @@ tags:
   - "分而治之打分"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mitigating Simplicity Bias in OOD Detection through Object Co-occurrence Analysis
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Mitigating_Simplicity_Bias_in_OOD_Detection_through_Object_Co-occurrence_Analysis_CVPR_2026_paper.html)  
 **代码**: https://github.com/MichaelMcQueen/OCO  
 **领域**: 安全  
-**关键词**: 分布外检测, 简单性偏置, 物体共现, 槽注意力, 分而治之打分
+**关键词**: 分布外检测, 简单性偏置, 物体共现, 槽注意力, 分而治之打分  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/)  
 
 ## 一句话总结
 本文指出现有 OOD 检测因"简单性偏置"只盯着图像里最易学的局部线索、对近 OOD 力不从心，于是用 Slot Attention 把图像拆成物体级槽、显式建模"物体共现模式"，再把测试样本按共现是否符合训练分布划成单一/典型/非典型三种场景、各设专用打分分而治之，在 OpenOOD 与全谱 OOD 基准上对近 OOD 和协变量漂移都更鲁棒。

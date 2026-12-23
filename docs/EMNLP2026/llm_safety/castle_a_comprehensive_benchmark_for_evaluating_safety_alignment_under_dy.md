@@ -14,17 +14,17 @@ tags:
   - "多属性画像"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CASTLE: A Comprehensive Benchmark for Evaluating Safety Alignment Under Dynamic Conversational Contexts
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/](https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1008/)  
 **代码**: [https://github.com/ECNU-RAIL/CASTLE-EMNLP2026](https://github.com/ECNU-RAIL/CASTLE-EMNLP2026)  
 **领域**: LLM安全  
-**关键词**: 个性化安全基准, 教育心理学对齐, 动态上下文风险, 大语言模型安全评估, 多属性画像
+**关键词**: 个性化安全基准, 教育心理学对齐, 动态上下文风险, 大语言模型安全评估, 多属性画像  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/](https://papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/)  
 
 ## 一句话总结
 华东师范大学等提出首个基于教育心理学理论的大规模个性化安全基准 CASTLE，涵盖 15 个教育安全风险领域与 14 项多维度学生画像属性，构建了 92,908 个中英双语交互场景，揭示了主流大模型在通用无画像设置下个性化安全得分全线低于 2.5/5 分的严重缺陷，并证实强化学习与显式画像引导能显著弥补该安全鸿沟。

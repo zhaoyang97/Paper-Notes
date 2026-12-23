@@ -13,17 +13,17 @@ tags:
   - "无监督标注"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Majority Voting: LLM Aggregation by Leveraging Higher-Order Information
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.01499](https://arxiv.org/abs/2510.01499)  
 **代码**: 无  
 **领域**: LLM Agent  
 **关键词**: LLM聚合, 多智能体推理, 信息聚合, 贝叶斯最优, 无监督标注  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/)  
 
 ## 一句话总结
 

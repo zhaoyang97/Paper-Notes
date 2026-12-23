@@ -13,17 +13,17 @@ tags:
   - "滑动窗口消融"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Attention Closes: How LLMs Lose the Thread in Multi-Turn Interaction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12922](https://arxiv.org/abs/2605.12922)  
 **OpenReview**: [https://openreview.net/forum?id=apVR4ALp2m](https://openreview.net/forum?id=apVR4ALp2m)  
 **领域**: LLM 其他  
-**关键词**: 多轮交互、注意力衰减、目标可达比 (GAR)、残差流探测、滑动窗口消融
+**关键词**: 多轮交互、注意力衰减、目标可达比 (GAR)、残差流探测、滑动窗口消融  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/)  
 
 ## 一句话总结
 揭示大语言模型在长多轮交互中遗忘系统指令的双通道转移机制：生成位置对初始目标词元的注意力衰减关闭直接通道，模型行为转由残差流表征被动维持，导致与架构深度和目标复杂度高度相关的差异化退化。

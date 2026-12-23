@@ -13,17 +13,17 @@ tags:
   - "视觉叙事"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BookAgent: Orchestrating Safety-Aware Visual Narratives via Multi-Agent Cognitive Calibration
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/](https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16541](https://arxiv.org/abs/2604.16541)  
 **代码**: [https://github.com/bogao-code/BookAgent](https://github.com/bogao-code/BookAgent)  
 **领域**: LLM Agent  
-**关键词**: 绘本生成、多智能体协作、安全对齐、跨帧一致性、视觉叙事
+**关键词**: 绘本生成、多智能体协作、安全对齐、跨帧一致性、视觉叙事  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/](https://papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/)  
 
 ## 一句话总结
 BookAgent 是一个安全感知的多智能体框架，通过**价值对齐故事板（VAS）+ 迭代跨模态精炼（ICR）+ 时序认知校准（TCC）**三阶段闭环架构，从用户草稿端到端生成高质量、角色一致、内容安全的绘本故事。

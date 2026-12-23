@@ -13,17 +13,17 @@ tags:
   - "梯度稳定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08847](https://arxiv.org/abs/2602.08847)  
 **代码**: [https://langfengq.github.io/DrMAS](https://langfengq.github.io/DrMAS)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 强化学习后训练, 群组相对策略优化, 优势归一化, 梯度稳定性
+**关键词**: 多智能体系统, 强化学习后训练, 群组相对策略优化, 优势归一化, 梯度稳定性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems/)  
 
 ## 一句话总结
 针对协同多智能体 LLM 系统在 GRPO 优化下因全局基准与异构智能体奖励分布失配导致的梯度范数爆炸问题，提出按智能体独立归一化优势的 Dr. MAS，并配套生命周期感知的统一 GPU 资源池，实现稳定且硬件高效的协同后训练。

@@ -14,18 +14,18 @@ tags:
   - "逆向风险校准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Expected Harm: Rethinking Safety Evaluation of (Mis)Aligned LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/](https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01600](https://arxiv.org/abs/2602.01600)  
 **OpenReview**: [https://openreview.net/forum?id=6SIPt7cfSm](https://openreview.net/forum?id=6SIPt7cfSm)  
 **代码**: [https://github.com/chenyenshan/Expected-Harm](https://github.com/chenyenshan/Expected-Harm)  
 **领域**: 安全  
-**关键词**: 大语言模型安全, 越狱攻击, 执行成本, 期望危害, 逆向风险校准
+**关键词**: 大语言模型安全, 越狱攻击, 执行成本, 期望危害, 逆向风险校准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/](https://papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/)  
 
 ## 一句话总结
 本文提出将越狱严重程度与执行概率（建模为执行成本的递减函数）相乘的“期望危害”（Expected Harm）评估框架，揭示了当前大模型在安全防御上存在严重的“逆向风险校准”，并利用该漏洞通过成本导向分解攻击使现有越狱成功率翻倍。

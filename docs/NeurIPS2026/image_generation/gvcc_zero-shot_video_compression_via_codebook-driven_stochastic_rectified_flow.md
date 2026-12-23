@@ -13,18 +13,18 @@ tags:
   - "零样本生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GVCC: Zero-Shot Video Compression via Codebook-Driven Stochastic Rectified Flow
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.26571](https://arxiv.org/abs/2603.26571)  
 **OpenReview**: [https://openreview.net/forum?id=uATPoYzBvE](https://openreview.net/forum?id=uATPoYzBvE)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 视频压缩、Rectified Flow、码本驱动、随机微分方程 (SDE)、零样本生成
+**关键词**: 视频压缩、Rectified Flow、码本驱动、随机微分方程 (SDE)、零样本生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/)  
 
 ## 一句话总结
 将预训练整流流视频生成模型转化为边际保持的随机微分方程，通过传输每步码本选取的噪声原子索引与符号直接驱动解码端生成轨迹，实现无需重训的端到端超低码率零样本视频压缩。

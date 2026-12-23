@@ -13,17 +13,17 @@ tags:
   - "网格配准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exploring 6D Object Pose Estimation with Deformation
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.06720](https://arxiv.org/abs/2604.06720)  
 **代码**: https://desope-6d.github.io/ (项目主页)  
 **领域**: 几何匹配与定位  
-**关键词**: 6DoF位姿, 形变物体, 数据集, RGB-D, 网格配准
+**关键词**: 6DoF位姿, 形变物体, 数据集, RGB-D, 网格配准  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/)  
 
 ## 一句话总结
 针对现有 6D 位姿估计普遍假设物体"刚性、与标准 CAD 完全一致"这一在现实中常常失效的前提，本文构建了首个显式刻画形变的数据集 **DeSOPE**——对 26 类日用品各扫描 1 个标准件 + 3 个递增形变件（轻/中/重），用 flow 驱动配准把形变网格对齐到标准网格，并通过半自动管线在 133K RGB-D 帧上产出 665K 条位姿标注；实验证明形变越严重，主流方法掉点越狠，揭示"刚性假设"是当前位姿管线一个被严重低估的短板。

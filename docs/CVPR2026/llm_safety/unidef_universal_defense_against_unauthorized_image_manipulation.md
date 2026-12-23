@@ -13,16 +13,16 @@ tags:
   - "可迁移保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniDef: Universal Defense Against Unauthorized Image Manipulation
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html)  
 **领域**: 安全  
-**关键词**: 未授权篡改防御、扩散模型、分布偏移、雅可比估计、可迁移保护
+**关键词**: 未授权篡改防御、扩散模型、分布偏移、雅可比估计、可迁移保护  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/)  
 
 ## 一句话总结
 UniDef 给图像加上一层不可见的对抗扰动，让任何基于扩散模型的编辑/生成（SD、InstructPix2Pix、超分、图生视频、图生 3D）都生成语义崩坏的结果；它不再只扰动单步去噪方向，而是沿**整条去噪轨迹**把输出分布推离原图，并用**有限差分雅可比估计**做到无需特定模型梯度即可跨模型迁移。

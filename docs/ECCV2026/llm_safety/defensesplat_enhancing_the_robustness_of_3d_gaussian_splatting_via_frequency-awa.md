@@ -13,17 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DefenseSplat: Enhancing the Robustness of 3D Gaussian Splatting via Frequency-Aware Filtering
 
-**网页版**: [https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/](https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.19323](https://arxiv.org/abs/2602.19323)  
 **代码**: [https://github.com/yrqiao/DefenseSplat](https://github.com/yrqiao/DefenseSplat)  
 **领域**: 安全  
 **关键词**: 3D 高斯泼溅, 对抗防御, 小波变换, 频域分析, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/](https://papernotes.org/ECCV2026/llm_safety/defensesplat_enhancing_the_robustness_of_3d_gaussian_splatting_via_frequency-awa/)  
 
 ## 一句话总结
 DefenseSplat 通过小波变换分解输入图像、滤除高频子带来抑制对抗扰动，并引入 ReLU 形式的尺度正则化损失限制拉长高斯体的生成，在没有干净真值监督的条件下显著提升 3DGS 对对抗攻击的鲁棒性。

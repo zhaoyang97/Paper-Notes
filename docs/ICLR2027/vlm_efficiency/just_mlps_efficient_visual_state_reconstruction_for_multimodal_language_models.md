@@ -13,17 +13,17 @@ tags:
   - "视觉记忆预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34972](https://arxiv.org/abs/2609.34972)  
 **OpenReview**: [https://openreview.net/forum?id=WctDNkSMuc](https://openreview.net/forum?id=WctDNkSMuc)  
 **领域**: VLM Efficiency  
-**关键词**: 视觉状态重建, 多模态大语言模型, 推理加速, 低秩适配器, 视觉记忆预测
+**关键词**: 视觉状态重建, 多模态大语言模型, 推理加速, 低秩适配器, 视觉记忆预测  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/)  
 
 ## 一句话总结
 本文提出 $\delta$-Vision，用轻量级低秩残差 MLP 适配器直接预测每层视觉记忆并作为只读 KV 上下文供文本检索，在不丢弃任何视觉 token 的前提下将视频推理 FLOPs 降至原模型的 17.90%，在同等计算预算下大幅超越主流视觉 token 剪枝方法。

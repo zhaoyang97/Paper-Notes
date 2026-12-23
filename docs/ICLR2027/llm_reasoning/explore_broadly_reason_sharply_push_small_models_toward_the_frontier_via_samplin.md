@@ -13,17 +13,17 @@ tags:
   - "马尔可夫链蒙特卡洛"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Explore Broadly, Reason Sharply: Push Small Models Toward the Frontier via Sampling
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38104](https://arxiv.org/abs/2609.38104)  
 **OpenReview**: [https://openreview.net/forum?id=SkFyGhpyIr](https://openreview.net/forum?id=SkFyGhpyIr)  
 **领域**: Reasoning  
-**关键词**: 幂次锐化采样, 并行回火, 测试时计算, 推理时推理增强, 马尔可夫链蒙特卡洛
+**关键词**: 幂次锐化采样, 并行回火, 测试时计算, 推理时推理增强, 马尔可夫链蒙特卡洛  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/)  
 
 ## 一句话总结
 本文提出 Parallel Power Tempering（PPT），通过在不同幂次锐化层级上并行运行多个交互副本、消除既有幂次采样器的截断偏差并借助零前向开销的邻近副本交换实现跨温度传输，使冻结的小参数模型在不做强化学习微调、不依赖外部奖励的情况下，在数学、科学与代码推理任务上超越 GRPO，并在 Qwen3.5-9B 上逼近甚至匹敌前沿大模型。

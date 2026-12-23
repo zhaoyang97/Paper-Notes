@@ -13,17 +13,17 @@ tags:
   - "相机可控视频生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling
 
-**网页版**: [https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1y1YFKb9pp](https://openreview.net/forum?id=1y1YFKb9pp)  
 **代码**: https://yangzhou24.github.io/OmniWorld/ （项目主页）  
 **领域**: 其他  
-**关键词**: 4D世界建模, 多域数据集, 多模态标注, 几何基础模型, 相机可控视频生成
+**关键词**: 4D世界建模, 多域数据集, 多模态标注, 几何基础模型, 相机可控视频生成  
+**网页版**: [https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/)  
 
 ## 一句话总结
 作者用游戏引擎自采 + 整合 12 个公开数据集，构建了一个横跨模拟器/机器人/人类/互联网四大域、带深度/相机位姿/文本/光流/前景掩码五种模态、规模超 3 亿帧的 4D 世界建模数据集 OmniWorld，并配套一套自动标注流水线与基准，实测把现有 SOTA 在它上面微调后能在 3D 几何重建和相机可控视频生成上明显涨点。

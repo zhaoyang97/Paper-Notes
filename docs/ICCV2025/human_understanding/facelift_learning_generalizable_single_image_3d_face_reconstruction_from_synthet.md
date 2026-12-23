@@ -14,17 +14,17 @@ tags:
   - "身份保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FaceLift: Learning Generalizable Single Image 3D Face Reconstruction from Synthetic Heads
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.17812](https://arxiv.org/abs/2412.17812)  
 **代码**: [weijielyu.github.io/FaceLift](https://weijielyu.github.io/FaceLift)  
 **领域**: 人体理解  
-**关键词**: 3D人脸重建, 3D高斯溅射, 合成数据, 多视图扩散, 单图重建, 身份保持
+**关键词**: 3D人脸重建, 3D高斯溅射, 合成数据, 多视图扩散, 单图重建, 身份保持  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/)  
 
 ## 一句话总结
 

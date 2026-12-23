@@ -13,17 +13,17 @@ tags:
   - "特征匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EV-CGNet: Co-visible Focused 3D-guided 2D Event Keypoint Detection Network
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_EV-CGNet_Co-visible_Focused_3D-guided_2D_Event_Keypoint_Detection_Network_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
 **关键词**: 事件相机, 关键点检测, 共视区域, 3D引导2D, 特征匹配  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/)  
 
 ## 一句话总结
 EV-CGNet 用事件点的细粒度时空线索去引导事件帧特征原型学习（G2PL），再用跨帧自注意力把关键点检测约束在两帧共视区域上（CDDL），在 6 个事件相机基准上的重投影误差、位姿估计和 SLAM 轨迹误差全面超越 SuperEvent 等 SOTA。

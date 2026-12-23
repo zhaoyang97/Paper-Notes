@@ -13,17 +13,17 @@ tags:
   - "Laplace机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Faster Rates for Private Adversarial Bandits
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.21790](https://arxiv.org/abs/2505.21790)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 差分隐私, 对抗性bandits, 专家建议bandits, 在线学习, Laplace机制
+**关键词**: 差分隐私, 对抗性bandits, 专家建议bandits, 在线学习, Laplace机制  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "优化动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Breaking the Correlation Plateau: On the Optimization and Capacity Limits of Attention-Based Regressors
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17898](https://arxiv.org/abs/2602.17898)  
 **代码**: 暂无  
 **领域**: LLM评测  
-**关键词**: Pearson相关系数, 注意力回归, PCC plateau, 凸聚合, 优化动力学
+**关键词**: Pearson相关系数, 注意力回归, PCC plateau, 凸聚合, 优化动力学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
 
 ## 一句话总结
 本文首次从理论上分析了注意力回归模型在联合 MSE+PCC 训练时出现的"PCC平台期"现象——发现其根源在于 MSE 优化与 PCC 梯度之间的冲突以及 softmax 凸聚合的表达力上界——并提出 ECA（Extrapolative Correlation Attention）框架，通过缩放残差聚合、色散感知温度 softmax 和色散归一化 PCC 损失三个组件突破该限制。

@@ -13,17 +13,17 @@ tags:
   - "球谐函数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Uncertainty-driven 3D Gaussian Splatting Active Mapping via Anisotropic Visibility Field
 
-**网页版**: [https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30342](https://arxiv.org/abs/2605.30342)  
 **代码**: 有项目主页（论文标注 Project page，URL 见原文）  
 **领域**: 机器人  
-**关键词**: 3D高斯泼溅, 不确定性量化, 各向异性可见性场, 主动建图, 球谐函数
+**关键词**: 3D高斯泼溅, 不确定性量化, 各向异性可见性场, 主动建图, 球谐函数  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/)  
 
 ## 一句话总结
 提出 GAVIS——把 3DGS 中每个高斯粒子相对训练视角的「可见性」建模成一个随观察方向变化的**各向异性可见性场**，用球谐函数解析地（免训练、1 秒内）构造与查询，再接入贝叶斯网络式的不确定性感知光栅化，从而为机器人主动建图提供可靠且 200 FPS 实时的不确定性估计，在精度和效率上全面超越 FisherRF / VIMC / NVF。

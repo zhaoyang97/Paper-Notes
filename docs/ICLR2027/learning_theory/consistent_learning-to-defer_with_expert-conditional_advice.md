@@ -13,17 +13,17 @@ tags:
   - "逆概率加权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Consistent Learning-to-Defer with Expert-Conditional Advice
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.14324](https://arxiv.org/abs/2603.14324)  
 **OpenReview**: [https://openreview.net/forum?id=4URcCTVNZQ](https://openreview.net/forum?id=4URcCTVNZQ)  
 **领域**: 学习理论  
-**关键词**: 延迟决策学习, 替代损失一致性, 方差缩减, 信息获取, 逆概率加权
+**关键词**: 延迟决策学习, 替代损失一致性, 方差缩减, 信息获取, 逆概率加权  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/)  
 
 ## 一句话总结
 本文提出「带专家条件建议的延迟决策学习」问题及参考条件分类（Reference-Conditional Classification）替代损失，通过以常观测的无建议参考专家为条件联合建模各动作误差，在避免乘积替代损失不一致性的同时显著降低有限建议训练下的估计方差，并在 FEVER 与 Sensitive 两个基准上全费用领先。

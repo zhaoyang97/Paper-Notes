@@ -13,17 +13,17 @@ tags:
   - "相机成像建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PPISP: Physically-Plausible Compensation and Control of Photometric Variations in Radiance Field Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deutsch_PPISP_Physically-Plausible_Compensation_and_Control_of_Photometric_Variations_in_Radiance_CVPR_2026_paper.html)  
 **代码**: https://github.com/nv-tlabs/pisp  
 **领域**: 重建与渲染  
-**关键词**: 辐射场重建, 光度一致性, 可微 ISP, 新视角合成, 相机成像建模
+**关键词**: 辐射场重建, 光度一致性, 可微 ISP, 新视角合成, 相机成像建模  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/)  
 
 ## 一句话总结
 PPISP 在辐射场重建后接一条**物理可微的 ISP 后处理流水线**（曝光偏移→晕影→色彩校正→相机响应函数），把多视角间的光度不一致拆成"传感器固有"和"逐帧可变"两类显式建模，并训练一个**控制器**像真实相机的自动曝光/自动白平衡那样为新视角预测逐帧参数，从而在没有 GT 目标图的情况下也能公平评测，在多个基准上达到 SOTA。

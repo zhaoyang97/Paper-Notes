@@ -13,16 +13,16 @@ tags:
   - "经济一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Embedding Foundation Model Predictions in Discrete-Choice Models with Structural Guarantees
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.26432](https://arxiv.org/abs/2606.26432)  
 **领域**: 学习理论  
-**关键词**: 表格基座模型, 离散选择模型, 结构保证, 边际替代率, 经济一致性
+**关键词**: 表格基座模型, 离散选择模型, 结构保证, 边际替代率, 经济一致性  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/)  
 
 ## 一句话总结
 针对表格基座模型在离散选择预测中破坏经济学一致性（如成本单调性违背、时间价值为负）的问题，本文提出两阶段适配器架构，将冻结的基座模型离线预测概率嵌入多项 Logit 效用函数，通过理论证明在数学上严格保全结构边际替代率，兼获基座模型高精度与经典计量经济学的严谨结构保证。

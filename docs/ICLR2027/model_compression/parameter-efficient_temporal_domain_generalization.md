@@ -13,17 +13,17 @@ tags:
   - "低秩分解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Parameter-Efficient Temporal Domain Generalization
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.11965](https://arxiv.org/abs/2602.11965)  
 **OpenReview**: [https://openreview.net/forum?id=kByjN4RT5F](https://openreview.net/forum?id=kByjN4RT5F)  
 **领域**: 域适应  
-**关键词**: 时序域泛化, 参数高效微调, LoRA, 参数动力学, 低秩分解
+**关键词**: 时序域泛化, 参数高效微调, LoRA, 参数动力学, 低秩分解  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/)  
 
 ## 一句话总结
 本文提出低秩时变核方法 LoTiC，将时序域更新分解为跨时间共享的低秩基底与随时间演化的 $r \times r$ 紧凑核矩阵，在仅增加 0.13%–0.51% 可训练参数的情况下将参数动力学从全适配器维度解耦，在 66M 至 8B 骨干模型的 15 项评测中取得 14 项第一，且训练速度比现有参数动力学基线快 1.8–7.1 倍。

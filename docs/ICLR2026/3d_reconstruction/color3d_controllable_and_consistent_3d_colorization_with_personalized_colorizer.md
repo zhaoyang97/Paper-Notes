@@ -13,17 +13,17 @@ tags:
   - "视觉一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Color3D: Controllable and Consistent 3D Colorization with Personalized Colorizer
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.10152](https://arxiv.org/abs/2510.10152)  
 **代码**: [https://yecongwan.github.io/Color3D/](https://yecongwan.github.io/Color3D/) (Project Page)  
 **领域**: 重建与渲染  
-**关键词**: 3D上色, 高斯溅射, 个性化微调, Lab颜色空间, 视觉一致性
+**关键词**: 3D上色, 高斯溅射, 个性化微调, Lab颜色空间, 视觉一致性  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/)  
 
 ## 一句话总结
 Color3D 提出"只上色一张关键视角→微调个性化 colorizer→传播颜色到所有视角和时间步"的范式，将复杂的 3D 上色问题转化为单图上色+颜色传播问题，在静态和动态 3D 场景上都实现了丰富色彩、跨视角一致性和用户可控性的统一。

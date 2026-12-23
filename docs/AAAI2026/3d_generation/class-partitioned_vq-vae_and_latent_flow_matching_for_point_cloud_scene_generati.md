@@ -13,17 +13,17 @@ tags:
   - "codebook partitioning"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Class-Partitioned VQ-VAE and Latent Flow Matching for Point Cloud Scene Generation
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/](https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.12391](https://arxiv.org/abs/2601.12391)  
 **代码**: [ddsediri/CPVQ-VAE-LFMM](https://github.com/ddsediri/CPVQ-VAE-LFMM)  
 **领域**: 3D生成与编辑  
-**关键词**: point cloud generation, scene generation, VQ-VAE, flow matching, codebook partitioning
+**关键词**: point cloud generation, scene generation, VQ-VAE, flow matching, codebook partitioning  
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/](https://papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/)  
 
 ## 一句话总结
 

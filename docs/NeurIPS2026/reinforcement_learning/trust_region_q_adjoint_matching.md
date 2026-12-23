@@ -12,18 +12,18 @@ tags:
   - "信任域优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Trust Region Q Adjoint Matching
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27079](https://arxiv.org/abs/2605.27079)  
 **OpenReview**: [https://openreview.net/forum?id=o0QcqHlW1x](https://openreview.net/forum?id=o0QcqHlW1x)  
 **代码**: [https://github.com/yonghdong/trqam](https://github.com/yonghdong/trqam)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 流匹配策略, 随机最优控制, 伴随匹配, 信任域优化
+**关键词**: 强化学习, 流匹配策略, 随机最优控制, 伴随匹配, 信任域优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/)  
 
 ## 一句话总结
 针对流匹配策略在离线强化学习微调中由 Critic 误差放大引发的崩溃问题，本文提出了信赖域 Q 伴随匹配（TRQAM），通过在随机最优控制采样过程中内化自适应参数 $\lambda$ 并执行对偶投影下降，实现了对路径空间 KL 散度的精确控制与高稳定性策略改进。

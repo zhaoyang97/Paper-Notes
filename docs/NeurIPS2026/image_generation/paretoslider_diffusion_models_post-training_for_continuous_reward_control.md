@@ -14,17 +14,17 @@ tags:
   - "连续偏好控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.20816](https://arxiv.org/abs/2604.20816)  
 **论文**: [https://arxiv.org/abs/2604.20816](https://arxiv.org/abs/2604.20816)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 强化学习后训练, 多目标对齐, 帕累托前沿, 连续偏好控制
+**关键词**: 扩散模型, 强化学习后训练, 多目标对齐, 帕累托前沿, 连续偏好控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/)  
 
 ## 一句话总结
 ParetoSlider 用连续偏好向量和逐奖励优势标准化对流匹配模型做多目标后训练，使单个模型无需重训就能在推理时沿学到的近似帕累托前沿调节奖励折中。

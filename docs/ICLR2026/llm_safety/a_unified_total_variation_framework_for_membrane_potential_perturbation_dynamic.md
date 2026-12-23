@@ -13,17 +13,17 @@ tags:
   - "Coarea Formula"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Unified Total Variation Framework for Membrane Potential Perturbation Dynamic
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LDo9numrx6](https://openreview.net/forum?id=LDo9numrx6)  
 **代码**: [https://github.com/laizhr/MPPD-TV](https://github.com/laizhr/MPPD-TV)  
 **领域**: 安全  
 **关键词**: Spiking Neural Network, Membrane Potential, Total Variation, Adversarial Robustness, Coarea Formula  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/)  
 
 ## 一句话总结
 本文证明了脉冲神经网络（SNN）中用于刻画对抗扰动的「膜电位扰动动态（MPPD）」本质上就是一个全变分（TV）算子，进而把现有的均方 MPPD 正则等价为 TV-ℓ2 框架，并提出更强的 **TV-ℓ1 框架**——借助 coarea 公式获得对尖锐对抗噪声更好的抑制能力，在高斯/对抗训练下都把 SNN 的鲁棒精度刷到新高。

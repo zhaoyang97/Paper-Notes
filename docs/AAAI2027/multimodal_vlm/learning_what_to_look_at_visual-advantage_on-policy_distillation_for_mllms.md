@@ -13,16 +13,16 @@ tags:
   - "细粒度感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs
 
-**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/)  
 **会议**: AAAI 2027（录用仅作者自报，未获官方确认）  
 **arXiv**: [2612.08163](https://arxiv.org/abs/2612.08163)  
 **领域**: 多模态VLM  
 **关键词**: 同策略蒸馏、视觉优势、视觉扎根、语言先验、细粒度感知  
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "多任务"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MICAS: Multi-grained In-Context Adaptive Sampling for 3D Point Cloud Processing
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16773](https://arxiv.org/abs/2411.16773)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云处理, 上下文学习, 自适应采样, Gumbel-softmax, 多任务
+**关键词**: 点云处理, 上下文学习, 自适应采样, Gumbel-softmax, 多任务  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/)  
 
 ## 一句话总结
 MICAS 针对 3D 点云 in-context learning 中的任务间（inter-task）和任务内（intra-task）采样敏感性问题，提出了多粒度自适应采样机制——包含任务自适应点采样（Gumbel-softmax 可微采样）和查询特定 prompt 采样（基于概率排序选择最优 prompt），在 ShapeNet 基准上将 part segmentation 提升了 4.1%。

@@ -16,17 +16,17 @@ tags:
   - "FLAME"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GUAVA: Generalizable Upper Body 3D Gaussian Avatar
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.03351](https://arxiv.org/abs/2505.03351)  
 **代码**: 无（见项目页面）  
 **领域**: 人体理解  
-**关键词**: 3D高斯, 上半身虚拟人, 泛化型重建, 单图重建, 表情驱动, 实时渲染, SMPLX, FLAME
+**关键词**: 3D高斯, 上半身虚拟人, 泛化型重建, 单图重建, 表情驱动, 实时渲染, SMPLX, FLAME  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/)  
 
 ## 一句话总结
 

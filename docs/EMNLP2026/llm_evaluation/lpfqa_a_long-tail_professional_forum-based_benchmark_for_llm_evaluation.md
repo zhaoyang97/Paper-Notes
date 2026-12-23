@@ -13,17 +13,17 @@ tags:
   - "LLM Judge"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LPFQA: A Long-Tail Professional Forum-based Benchmark for LLM Evaluation
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1741/)  
 **代码**: [https://huggingface.co/datasets/m-a-p/LPFQA](https://huggingface.co/datasets/m-a-p/LPFQA)  
 **领域**: 其他  
-**关键词**: 长尾专业问答, 基准评测, 专业论坛, 外部工具增强, LLM Judge
+**关键词**: 长尾专业问答, 基准评测, 专业论坛, 外部工具增强, LLM Judge  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/)  
 
 ## 一句话总结
 针对现有评测多依赖教材高频概念或合成数据而无法评估低曝光专业知识的缺陷，本文构建了源自 50 多个专业垂直论坛、包含 430 道经专家校核真实难题的基准 LPFQA，评估揭示主流前沿大模型准确率均低于及格线（最高仅 54.42%），且代码解释器与网络检索等工具增强反而引入普遍负向收益。

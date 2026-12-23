@@ -13,17 +13,17 @@ tags:
   - "Light Stage"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ICTPolarReal: A Polarized Reflection and Material Dataset of Real World Objects
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24912](https://arxiv.org/abs/2603.24912)  
 **代码**: [https://jingyangcarl.github.io/ICTPolarReal](https://jingyangcarl.github.io/ICTPolarReal) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 偏振成像, 材质数据集, 逆渲染, 反射分离, Light Stage
+**关键词**: 偏振成像, 材质数据集, 逆渲染, 反射分离, Light Stage  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/)  
 
 ## 一句话总结
 

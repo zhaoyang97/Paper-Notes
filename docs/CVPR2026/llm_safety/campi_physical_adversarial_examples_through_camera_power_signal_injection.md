@@ -13,17 +13,17 @@ tags:
   - "黑盒优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CamPI: Physical Adversarial Examples through Camera Power Signal Injection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/](https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_CamPI_Physical_Adversarial_Examples_through_Camera_Power_Signal_Injection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 物理对抗样本, 相机电源注入, 信号调制, 可微仿真, 黑盒优化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/](https://papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/)  
 
 ## 一句话总结
 通过向相机的供电线注入一段经过调制的信号，利用 ADC 采样混叠在成像中诱导出可控的条纹/掩码扰动，从而生成肉眼不可见、无需贴片或打光、也无需正对目标的物理对抗样本；作者建了一个可微仿真模型，把这套物理机制端到端优化成攻击参数，在白盒/黑盒下分别达到 92%/82% 的物理攻击成功率。

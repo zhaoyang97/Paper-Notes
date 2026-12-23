@@ -13,16 +13,16 @@ tags:
   - "知识保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stabilizing Knowledge, Promoting Reasoning: Dual-Token Constraints for RLVR
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.15778](https://arxiv.org/abs/2507.15778)  
 **领域**: reinforcement_learning  
-**关键词**: RLVR, GRPO, 熵感知优化, 双锚点置信区间, 知识保持
+**关键词**: RLVR, GRPO, 熵感知优化, 双锚点置信区间, 知识保持  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/)  
 
 ## 一句话总结
 针对传统强化学习可验证奖励（RLVR）对所有 token 施加均一约束以及现有过滤策略破坏自回归序列依赖的问题，本文提出了熵感知双锚点框架 Archer，在保留端到端联合优化的同时，通过响应级分位数自适应调控近端裁剪区间与全局参考策略 KL 惩罚，实现了推理探索强化与基础事实知识稳定的统一。

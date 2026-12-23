@@ -13,17 +13,17 @@ tags:
   - "α-blending"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PICS: Pairwise Image Compositing with Spatial Interactions
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06873](https://arxiv.org/abs/2603.06873)  
 **代码**: [github.com/RyanHangZhou/PICS](https://github.com/RyanHangZhou/PICS)  
 **领域**: LLM 其他  
-**关键词**: image compositing, diffusion model, Mixture-of-Experts, spatial interaction, α-blending
+**关键词**: image compositing, diffusion model, Mixture-of-Experts, spatial interaction, α-blending  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/)  
 
 ## 一句话总结
 

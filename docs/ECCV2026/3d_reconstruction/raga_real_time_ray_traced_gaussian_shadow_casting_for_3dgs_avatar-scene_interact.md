@@ -13,18 +13,18 @@ tags:
   - "时序稳定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RAGA: Real Time Ray Traced Gaussian Shadow Casting for 3DGS Avatar-Scene Interaction
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29329](https://arxiv.org/abs/2606.29329)  
 **代码**: 无  
 **项目页**: [https://miraymen.github.io/raga/](https://miraymen.github.io/raga/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 阴影投射, 光线追踪, 化身-场景交互, 时序稳定性
+**关键词**: 3D高斯泼溅, 阴影投射, 光线追踪, 化身-场景交互, 时序稳定性  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/)  
 
 ## 一句话总结
 RAGA 提出了一种完全在高斯空间中计算阴影的射线追踪方法——对每条阴影射线做精确的高斯线积分并归一化，得到描述光线"穿过多少"遮挡体的厚度因子，以此驱动阴影透射率；同时引入化身代理（avatar proxy）消除动画中的时序抖动，在 NVIDIA OptiX 上实现约 50 FPS 的交互式阴影投射。

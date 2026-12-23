@@ -13,17 +13,17 @@ tags:
   - "安全对齐防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Voices Across Registers: Corpus-Conditioned Vernacular Jailbreaks against Aligned LLMs via Fanfiction Subgenres
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/](https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1148/)  
 **代码**: [https://github.com/T-Lab-CUHKSZ/VAR](https://github.com/T-Lab-CUHKSZ/VAR)  
 **领域**: 大模型安全  
-**关键词**: 大语言模型越狱, 语体迁移, 同人小说子流派, 语料条件化, 安全对齐防御
+**关键词**: 大语言模型越狱, 语体迁移, 同人小说子流派, 语料条件化, 安全对齐防御  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/](https://papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/)  
 
 ## 一句话总结
 本文提出首个基于真实同人创作语料的大模型越狱攻击家族 VAR，利用来自 AO3 的 12 类典型写作语体作为通用载体包裹恶意意图，在无需对抗攻击模型与优化的前提下使 8 款前沿与开源对齐模型的平均越狱成功率从 0.278 跃升至 0.731，且多轮静态扩展 VAR-A4 达成 0.924 的极高突破率。

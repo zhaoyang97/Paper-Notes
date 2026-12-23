@@ -13,17 +13,17 @@ tags:
   - "结构感知序列化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20739](https://arxiv.org/abs/2603.20739)  
 **代码**: [https://github.com/Jinec98/SADG](https://github.com/Jinec98/SADG)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云理解, 域泛化, Mamba, 上下文学习, 结构感知序列化
+**关键词**: 点云理解, 域泛化, Mamba, 上下文学习, 结构感知序列化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/)  
 
 ## 一句话总结
 

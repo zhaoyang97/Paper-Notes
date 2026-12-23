@@ -13,17 +13,17 @@ tags:
   - "alpha合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DeSplat: Decomposed Gaussian Splatting for Distractor-Free Rendering
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19756](https://arxiv.org/abs/2411.19756)  
 **代码**: [https://github.com/AaltoML/desplat/](https://github.com/AaltoML/desplat/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 干扰物去除, 场景分解, 新视角合成, alpha合成
+**关键词**: 3D高斯泼溅, 干扰物去除, 场景分解, 新视角合成, alpha合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/)  
 
 ## 一句话总结
 

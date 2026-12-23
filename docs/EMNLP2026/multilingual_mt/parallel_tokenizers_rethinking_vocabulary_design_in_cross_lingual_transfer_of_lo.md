@@ -13,17 +13,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Parallel Tokenizers: Rethinking Vocabulary Design in Cross-Lingual Transfer of Low-Resource Languages
 
-**网页版**: [https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.117/)  
 **代码**: [https://github.com/](https://github.com/)  
 **领域**: 多语言/翻译  
-**关键词**: 并行分词器, 低资源语言, 词表对齐, 跨语言迁移, 生育率平衡
+**关键词**: 并行分词器, 低资源语言, 词表对齐, 跨语言迁移, 生育率平衡  
+**网页版**: [https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/)  
 
 ## 一句话总结
 针对传统多语言分词器割裂跨语言同义词索引与生育率失衡的问题，本文提出并行分词器（Parallel Tokenizers），先构建单语基准分词器并通过机器翻译精确对齐各语言词级词表索引，配合全局广播的语言身份嵌入，在13种低资源语言的预训练编码器评测中全面超越常规共享分词基线。

@@ -13,17 +13,17 @@ tags:
   - "REINFORCE++"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoMAS: Co-Evolving Multi-Agent Systems via Interaction Rewards
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ihwAzktmWc](https://openreview.net/forum?id=ihwAzktmWc)  
 **代码**: https://github.com/xxyQwQ/CoMAS  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 自进化, 交互奖励, LLM-as-a-judge, REINFORCE++
+**关键词**: 多智能体系统, 自进化, 交互奖励, LLM-as-a-judge, REINFORCE++  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/)  
 
 ## 一句话总结
 CoMAS 让多个 LLM 智能体在一个类似论坛的讨论环境里互相出解、互相批判、互相打分，把这些讨论动态用 LLM-as-a-judge 转成内在奖励信号，再用 RL 各自更新策略，从而在完全不依赖外部验证器或奖励模型的情况下实现去中心化、可扩展的协同自进化。

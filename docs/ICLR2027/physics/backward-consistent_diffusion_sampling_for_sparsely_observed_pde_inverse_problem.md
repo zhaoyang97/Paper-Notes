@@ -13,17 +13,17 @@ tags:
   - "步数调度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04624](https://arxiv.org/abs/2610.04624)  
 **OpenReview**: [https://openreview.net/forum?id=L6tx0YqWOk](https://openreview.net/forum?id=L6tx0YqWOk)  
 **领域**: 物理/科学计算  
-**关键词**: PDE 逆问题, 函数空间扩散模型, 输入空间优化, 后向一致采样, 步数调度
+**关键词**: PDE 逆问题, 函数空间扩散模型, 输入空间优化, 后向一致采样, 步数调度  
+**网页版**: [https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/)  
 
 ## 一句话总结
 针对稀疏观测 PDE 逆问题中输出空间扩散求解器无法修正观测零空间误差的缺陷，本文提出函数空间后向一致采样方法 FunBCS，将观测一致性优化前移至去噪器输入空间并配以基于选择窗口的步数调度器，在四个 PDE 基准上将重建误差降低 27%–69% 同时实现 1.4–2.1 倍加速。

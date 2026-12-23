@@ -13,17 +13,17 @@ tags:
   - "VQ-VAE"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Synthetic Prior for Few-Shot Drivable Head Avatar Inversion
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06903](https://arxiv.org/abs/2501.06903)  
 **代码**: [项目页面](https://zielon.github.io/synshot/)  
 **领域**: 人体理解  
-**关键词**: 头部虚拟人, 少样本反演, 合成数据先验, 3DGS, VQ-VAE
+**关键词**: 头部虚拟人, 少样本反演, 合成数据先验, 3DGS, VQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/)  
 
 ## 一句话总结
 

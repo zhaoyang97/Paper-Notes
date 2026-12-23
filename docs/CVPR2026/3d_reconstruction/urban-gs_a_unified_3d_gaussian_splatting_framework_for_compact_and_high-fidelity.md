@@ -13,17 +13,17 @@ tags:
   - "锚点剪枝"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Urban-GS: A Unified 3D Gaussian Splatting Framework for Compact and High-Fidelity Aerial-to-Street Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Urban-GS_A_Unified_3D_Gaussian_Splatting_Framework_for_Compact_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 城市重建, 空地联合, 自适应密集化, 锚点剪枝
+**关键词**: 3D高斯泼溅, 城市重建, 空地联合, 自适应密集化, 锚点剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/)  
 
 ## 一句话总结
 Urban-GS 把无人机俯拍（aerial）和街景平拍（street）两类视角统一进一套 3D 高斯泼溅框架，用「投影面积加权的密集化 + 贡献度加权的锚点剪枝 + 全局到局部的二阶段优化」三招同时解决跨视角尺度冲突、显存爆炸和欠优化区域问题，在多个城市场景上渲染质量超越 SOTA 的 Horizon-GS，同时把锚点存储平均降低 41%。

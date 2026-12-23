@@ -13,17 +13,17 @@ tags:
   - "视频-深度对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IDOL: Unified Dual-Modal Latent Diffusion for Human-Centric Joint Video-Depth Generation
 
-**网页版**: [https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10937](https://arxiv.org/abs/2407.10937)  
 **代码**: [https://yhzhai.github.io/idol/](https://yhzhai.github.io/idol/) (有项目页)  
 **领域**: 人体理解  
-**关键词**: 视频生成, 深度估计, 双模态扩散, 人体动画, 视频-深度对齐
+**关键词**: 视频生成, 深度估计, 双模态扩散, 人体动画, 视频-深度对齐  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "基准测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HumanoidArena: Benchmarking Egocentric Hierarchical Whole-Body Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.17833](https://arxiv.org/abs/2606.17833)  
 **代码**: [https://humanoidarena.github.io](https://humanoidarena.github.io)  
 **领域**: 机器人  
-**关键词**: 人形机器人, 分层全身控制, 自我中心感知, 通用运动追踪器, 基准测试
+**关键词**: 人形机器人, 分层全身控制, 自我中心感知, 通用运动追踪器, 基准测试  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/)  
 
 ## 一句话总结
 提出了首个面向自我中心分层全身控制的人形机器人仿真基准 HumanoidArena，通过 40 维规范化全身中间动作解耦高层视觉决策与底层通用运动追踪器（GMT），设计了 7 项必须依赖下肢协同的交互任务，并揭示了现有策略跨追踪器迁移时的脆弱性与不对称性。

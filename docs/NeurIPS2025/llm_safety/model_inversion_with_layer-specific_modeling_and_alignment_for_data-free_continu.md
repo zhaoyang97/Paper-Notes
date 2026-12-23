@@ -13,17 +13,17 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26311](https://arxiv.org/abs/2510.26311)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 模型反演, 无数据持续学习, 逐层优化, 特征对齐, 隐私保护
+**关键词**: 模型反演, 无数据持续学习, 逐层优化, 特征对齐, 隐私保护  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/)  
 
 ## 一句话总结
 

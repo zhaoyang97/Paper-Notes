@@ -13,17 +13,17 @@ tags:
   - "净化防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AdvFM: Lookahead Flow-Matching Velocity-Field Attacks for Imperceptible and Transferable Adversarial Examples
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/](https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_AdvFM_Lookahead_Flow-Matching_Velocity-Field_Attacks_for_Imperceptible_and_Transferable_Adversarial_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 对抗样本, flow matching, 速度场攻击, 黑盒迁移, 净化防御  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/](https://papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/)  
 
 ## 一句话总结
 把无限制对抗攻击搬到 flow-matching 的连续时间速度场里做：不直接扰动像素、也不走扩散式的"去噪—再加噪"，而是把对重建图的 PGD 扰动转译成速度场的扰动并沿概率流 ODE 确定性地传播，再配一个"前瞻两点目标"修正时间错配，从而在 ImageNet 上同时拿到更强的黑盒迁移性和更高的抗净化/抗对抗训练成功率。

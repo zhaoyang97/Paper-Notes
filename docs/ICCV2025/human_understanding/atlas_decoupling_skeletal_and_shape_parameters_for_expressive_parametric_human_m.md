@@ -13,17 +13,17 @@ tags:
   - "Human Mesh"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ATLAS: Decoupling Skeletal and Shape Parameters for Expressive Parametric Human Modeling
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.15767](https://arxiv.org/abs/2508.15767)  
 **代码**: [https://jindapark.github.io/projects/atlas](https://jindapark.github.io/projects/atlas)  
 **领域**: 人体理解  
-**关键词**: Parametric Body Model, Skeleton Decoupling, Pose Correctives, SMPL, Human Mesh
+**关键词**: Parametric Body Model, Skeleton Decoupling, Pose Correctives, SMPL, Human Mesh  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/)  
 
 ## 一句话总结
 

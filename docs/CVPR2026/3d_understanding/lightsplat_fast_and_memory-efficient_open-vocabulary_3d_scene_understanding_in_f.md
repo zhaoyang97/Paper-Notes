@@ -13,17 +13,17 @@ tags:
   - "聚类推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LightSplat: Fast and Memory-Efficient Open-Vocabulary 3D Scene Understanding in Five Seconds
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24146](https://arxiv.org/abs/2603.24146)  
 **代码**: [项目页面](https://vision3d-lab.github.io/lightsplat/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词汇3D场景理解, 3D高斯溅射, 语义索引注入, 无训练框架, 聚类推理
+**关键词**: 开放词汇3D场景理解, 3D高斯溅射, 语义索引注入, 无训练框架, 聚类推理  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/)  
 
 ## 一句话总结
 

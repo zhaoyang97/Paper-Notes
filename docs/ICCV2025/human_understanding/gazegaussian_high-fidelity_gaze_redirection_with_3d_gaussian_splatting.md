@@ -13,17 +13,17 @@ tags:
   - "眼球旋转表示"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GazeGaussian: High-Fidelity Gaze Redirection with 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.12981](https://arxiv.org/abs/2411.12981)  
 **代码**: [GitHub](https://ucwxb.github.io/GazeGaussian)  
 **领域**: 人体理解  
-**关键词**: 视线重定向, 3D高斯溅射, 头部头像合成, 双流模型, 眼球旋转表示
+**关键词**: 视线重定向, 3D高斯溅射, 头部头像合成, 双流模型, 眼球旋转表示  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

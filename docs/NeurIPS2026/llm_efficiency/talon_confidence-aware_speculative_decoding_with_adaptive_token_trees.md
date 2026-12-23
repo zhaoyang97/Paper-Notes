@@ -12,17 +12,17 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TALON: Confidence-Aware Speculative Decoding with Adaptive Token Trees
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.07353](https://arxiv.org/abs/2601.07353)  
 **OpenReview**: [https://openreview.net/forum?id=bvEN7uoqUE](https://openreview.net/forum?id=bvEN7uoqUE)  
 **领域**: LLM 效率  
 **关键词**: 投机解码、树状解码、自适应扩展、置信度门控、推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/)  
 
 ## 一句话总结
 

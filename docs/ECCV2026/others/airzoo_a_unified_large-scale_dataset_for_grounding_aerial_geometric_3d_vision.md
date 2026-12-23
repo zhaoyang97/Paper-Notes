@@ -13,17 +13,17 @@ tags:
   - "无人机定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AirZoo: A Unified Large-Scale Dataset for Grounding Aerial Geometric 3D Vision
 
-**网页版**: [https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.26567](https://arxiv.org/abs/2604.26567)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 航空3D视觉, 合成数据集, 跨视角匹配, 多视图重建, 无人机定位
+**关键词**: 航空3D视觉, 合成数据集, 跨视角匹配, 多视图重建, 无人机定位  
+**网页版**: [https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/)  
 
 ## 一句话总结
 AirZoo 构建了一个百万级航空合成数据集，通过 AirSim-Cesium-Unreal 三位一体仿真管线从 Google 3D Tiles 自动渲染出带像素级深度和 6-DoF 地理参考位姿的无人机航拍序列，覆盖 22 个国家 377 条多天气轨迹，在航空图像检索、跨视角匹配和多视图三维重建三个任务上微调现有 SOTA 模型均取得显著提升，尤其是真实场景零样本泛化能力大幅增强。

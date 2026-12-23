@@ -13,17 +13,17 @@ tags:
   - "flow matching"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DynaTok: Token-Based 4D Reconstruction from Partial Point Clouds
 
-**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12189](https://arxiv.org/abs/2606.12189)  
 **代码**: 项目页 https://wrchen530.github.io/dynatok/（代码计划录用后开源）  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 部分点云, 时序聚合, 潜在token, flow matching
+**关键词**: 4D重建, 部分点云, 时序聚合, 潜在token, flow matching  
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/)  
 
 ## 一句话总结
 DynaTok 把每帧不完整、无序、无对应关系的部分点云编码成一组紧凑潜在 token，用时空 Transformer 跨帧聚合互补观测，再用「参考帧几何 + 残差运动」的统一潜空间解耦形变，最后接一个 flow-matching 解码器重建出时序一致的完整 4D 点云序列。

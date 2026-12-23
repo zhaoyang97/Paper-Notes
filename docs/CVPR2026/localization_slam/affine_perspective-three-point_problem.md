@@ -13,17 +13,17 @@ tags:
   - "准透视"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Affine Perspective-Three-Point Problem
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nakano_Affine_Perspective-Three-Point_Problem_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
 **关键词**: P3P, 相机位姿, 仿射相机, 弱透视, 准透视  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/)  
 
 ## 一句话总结
 把经典 P3P（三点位姿求解）放到弱透视/准透视这两种仿射相机模型下，推导出只需解一个**双二次方程**的闭式最小求解器，再用一个轻量的迭代升级把仿射解"修"成精确透视解，两步迭代就能在精度上追平 SOTA 的精确 P3P 求解器，且更快。

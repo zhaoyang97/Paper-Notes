@@ -13,16 +13,16 @@ tags:
   - "神经元控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding and Mitigating Cross-lingual Privacy Leakage via Language-specific and Universal Privacy Neurons
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/](https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.560/)  
 **领域**: LLM 安全  
 **关键词**: 跨语言隐私泄露, 隐私神经元, 机械可解释性, 个人身份信息 (PII), 神经元控制  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/](https://papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/)  
 
 ## 一句话总结
 论文揭示了大语言模型在单语微调下仍会发生跨语言个人隐私（PII）泄露的机理，发现隐私在共享表征的中层处理并在语言特异的后层释放，据此提出 MPNC 方法联合抑制跨语言通用隐私神经元与特定语言隐私神经元，在显著降低跨语言泄露风险（下降 23.3%–31.6%）的同时保持生成效用。

@@ -12,18 +12,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09850](https://arxiv.org/abs/2602.09850)  
 **OpenReview**: [https://openreview.net/forum?id=aMYVuzvH3g](https://openreview.net/forum?id=aMYVuzvH3g)  
 **代码**: [https://github.com/chenpeng052/Reason-IAD](https://github.com/chenpeng052/Reason-IAD)  
 **领域**: 目标检测  
-**关键词**: 工业异常检测, 隐空间推理, 知识检索增强, 熵引导奖励, 多模态大模型
+**关键词**: 工业异常检测, 隐空间推理, 知识检索增强, 熵引导奖励, 多模态大模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/)  
 
 ## 一句话总结
 针对通用多模态大模型缺乏工业缺陷领域知识且显式思维链推理低效的问题，提出首个完全免微调的测试时隐空间推理框架 Reason-IAD，通过检索增强知识集成注入品类先验，并利用预测熵作为内在奖励通过策略梯度优化隐式思考标记与动态视觉证据注入，在 MMAD 七项任务上全面超越现有方案与专有模型。

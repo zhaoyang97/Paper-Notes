@@ -13,17 +13,17 @@ tags:
   - "子空间伪装防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reverse-Engineering Model Editing on Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10134](https://arxiv.org/abs/2602.10134)  
 **代码**: https://github.com/reanatom/EditingAttack  
 **领域**: LLM 其他  
-**关键词**: locate-then-edit、逆向工程攻击、子空间重构、熵下降、子空间伪装防御
+**关键词**: locate-then-edit、逆向工程攻击、子空间重构、熵下降、子空间伪装防御  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/)  
 
 ## 一句话总结
 论文揭示 locate-then-edit 类知识编辑方法（ROME/MEMIT/AlphaEdit）的参数更新矩阵会通过其行空间泄露"被编辑主语"的指纹，并提出两阶段攻击 KSTER（先用 SVD 恢复主语，再用前后模型的熵差恢复 prompt），同时给出基于"语义诱饵"注入的子空间伪装防御方案。

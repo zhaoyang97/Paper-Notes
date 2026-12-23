@@ -13,18 +13,18 @@ tags:
   - "测试时训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SIMIT: Self-Improving Vision-Language Models via Imagination at Test-Time
 
-**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.00053](https://arxiv.org/abs/2611.00053)  
 **OpenReview**: [https://openreview.net/forum?id=m4ccvE2AMl](https://openreview.net/forum?id=m4ccvE2AMl)  
 **论文**: [Project Page](https://monurcan.github.io/simit)  
 **领域**: 多模态 VLM  
-**关键词**: 测试时自改进, 统一多模态模型, 合成数据, 上下文学习, 测试时训练
+**关键词**: 测试时自改进, 统一多模态模型, 合成数据, 上下文学习, 测试时训练  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/)  
 
 ## 一句话总结
 SIMIT 提出一种不依赖标注或外部模型的测试时自改进框架，让统一多模态模型先为目标测试查询想象相似问题并预先敲定答案，再通过原生图像生成与结构化渲染技能库合成并校验配对图像，进而以 ICL 或微调方式提升自身表现，在 17 个多模态基准上相对 BAGEL-7B 取得最高 +7.20% 的平均相对增益。

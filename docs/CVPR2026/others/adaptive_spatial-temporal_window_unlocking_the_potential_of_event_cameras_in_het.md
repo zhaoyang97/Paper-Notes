@@ -13,17 +13,17 @@ tags:
   - "目标检测与跟踪"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Adaptive Spatial-Temporal Window: Unlocking the Potential of Event Cameras in Heterogeneous Velocity Scenarios
 
-**网页版**: [https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开链接）  
 **领域**: 其他  
-**关键词**: 事件相机, 事件切分, 最大熵, 异速场景, 目标检测与跟踪
+**关键词**: 事件相机, 事件切分, 最大熵, 异速场景, 目标检测与跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/)  
 
 ## 一句话总结
 针对一个画面里既有快物体又有慢物体的"异速场景"，本文提出 ASTW 事件切分策略：把像素平面切成小 patch，基于最大熵原理推导出"每个 patch 的最优时间窗 $\Delta t = \gamma / D$"的解析公式（$D$ 是事件密度），再用向量化 $O(N)$ 实现，让每个空间区域自适应选窗，目标检测最高 +2.6 mAP、跟踪最高 +2.2 SR。

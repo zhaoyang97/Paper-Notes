@@ -13,17 +13,17 @@ tags:
   - "长程任务"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle
 
-**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bP48r4dt7Z](https://openreview.net/forum?id=bP48r4dt7Z)  
 **代码**: 待确认（论文承诺开源，含评测框架与 baseline 实现）  
 **领域**: 代码智能 / AI Agent / 软件工程评测  
-**关键词**: DevOps、AI Agent、软件工程 benchmark、工具调用、长程任务
+**关键词**: DevOps、AI Agent、软件工程 benchmark、工具调用、长程任务  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/)  
 
 ## 一句话总结
 DevOps-Gym 是首个覆盖软件 DevOps 全周期（构建配置、运行监控、问题修复、测试生成）的端到端 agent 评测基准，用半自动方式从 30+ 个 Java/Go 真实项目收集 700+ 个任务，并提供带工具调用接口的动态执行环境；评测发现即便是最强的 Claude Code + Claude-4-Sonnet，在监控、构建配置等运维任务上也只有 20%~50% 成功率，端到端流水线任务则是全军覆没的 0%。

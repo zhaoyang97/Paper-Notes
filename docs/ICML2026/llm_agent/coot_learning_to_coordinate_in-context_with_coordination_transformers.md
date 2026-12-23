@@ -13,17 +13,17 @@ tags:
   - "零样本协调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoOT: Learning to Coordinate In-Context with Coordination Transformers
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.23549](https://arxiv.org/abs/2506.23549)  
 **代码**: https://coot-project.github.io/coot/ (有 demo)  
 **领域**: LLM Agent  
 **关键词**: 即兴协作, 上下文学习, Decision Transformer, 隐效用马可夫博弈, 零样本协调  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/)  
 
 ## 一句话总结
 把"如何与陌生伙伴协作"从 task-generalization 改写成 partner-generalization 的 in-context 学习问题：训练一个 Decision Transformer 在跨 episode 的交互轨迹上预测最佳响应动作，让模型不更新参数就能在几局之内适应任何未见过的伙伴。

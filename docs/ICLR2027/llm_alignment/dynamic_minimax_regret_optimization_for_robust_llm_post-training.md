@@ -13,17 +13,17 @@ tags:
   - "自适应数据采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dynamic Minimax Regret Optimization for Robust LLM Post-Training
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06329](https://arxiv.org/abs/2610.06329)  
 **OpenReview**: [https://openreview.net/forum?id=7T9SUoz1TF](https://openreview.net/forum?id=7T9SUoz1TF)  
 **领域**: LLM对齐  
-**关键词**: LLM 后训练, 群体分布鲁棒优化, 动态极小极大遗憾, 折扣 UCB, 自适应数据采样
+**关键词**: LLM 后训练, 群体分布鲁棒优化, 动态极小极大遗憾, 折扣 UCB, 自适应数据采样  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/)  
 
 ## 一句话总结
 本文针对多数据源 LLM 后训练中最差数据源随训练动态切换的问题，提出仅依赖当前 mini-batch 反馈的无回放算法 DUCB-OGD，在理论上证明了无折扣场景下的最优动态极小极大遗憾 $\tilde{O}(K^{1/4}T^{3/4})$，并在 SFT、DPO 与 GRPO 任务上以近乎零额外开销显著提升最差组准确率。

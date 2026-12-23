@@ -13,17 +13,17 @@ tags:
   - "AdamW"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DualOptim+: Bridging Shared and Decoupled Optimizer States for Better Machine Unlearning in Large Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21539](https://arxiv.org/abs/2605.21539)  
 **代码**: https://github.com/CityU-MLO/DualOptimPlus  
 **领域**: 安全  
-**关键词**: 机器遗忘, 优化器状态, 梯度冲突, 8-bit 量化, AdamW
+**关键词**: 机器遗忘, 优化器状态, 梯度冲突, 8-bit 量化, AdamW  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/)  
 
 ## 一句话总结
 DualOptim+ 把 Adam 优化器状态拆成"共享 base 态 + 解耦 delta 态"，让 LLM 机器遗忘在 forget/retain 梯度时而冲突时而协同的情况下自适应地在共享和解耦优化器之间过渡，理论上同时退化为 Alternate（正相关）和 DualOptim（负相关），并通过 8-bit 量化变体把额外显存开销压回基线。

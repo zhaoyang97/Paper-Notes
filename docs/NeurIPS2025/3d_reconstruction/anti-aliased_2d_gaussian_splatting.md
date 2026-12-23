@@ -13,18 +13,18 @@ tags:
   - "Mip 滤波"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Anti-Aliased 2D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.11252](https://arxiv.org/abs/2506.11252)  
 **作者**: Mae Younes, Adnane Boukhayma (INRIA France, University of Rennes, CNRS, IRISA)  
 **代码**: [AA-2DGS](https://github.com/maeyounes/AA-2DGS)  
 **领域**: 重建与渲染  
 **关键词**: 2D Gaussian Splatting, 抗锯齿, 新视角合成, 表面重建, Mip 滤波  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "部件先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CaliTex: Geometry-Calibrated Attention for View-Coherent 3D Texture Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CaliTex_Geometry-Calibrated_Attention_for_View-Coherent_3D_Texture_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 <https://calitex-project.github.io>（未见开源 repo）  
 **领域**: 重建与渲染  
-**关键词**: 3D纹理生成, 多视图扩散, 注意力机制, 几何一致性, 部件先验
+**关键词**: 3D纹理生成, 多视图扩散, 注意力机制, 几何一致性, 部件先验  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/)  
 
 ## 一句话总结
 CaliTex 把"跨视图纹理不一致"的根因诊断为多视图扩散里**无差别全注意力造成的注意力歧义**，提出两种几何校准的注意力——Part-Aligned Attention（按 3D 语义部件分组算跨视图注意力）和 Condition-Routed Attention（让参考图外观先经几何条件中转再注入噪声），在两阶段 DiT 上把几何一致性变成网络的内在行为，纹理保真度与跨视图一致性全面超过开源和商业基线。

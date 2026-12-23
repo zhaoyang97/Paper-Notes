@@ -13,17 +13,17 @@ tags:
   - "多模态条件生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CMT: A Cascade MAR with Topology Predictor for Multimodal Conditional CAD Generation
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.20830](https://arxiv.org/abs/2504.20830)  
 **代码**: 无（数据集 mmABC 开放）  
 **领域**: 3D生成与编辑  
-**关键词**: CAD 生成, B-Rep, 级联自回归, 拓扑预测, 多模态条件生成
+**关键词**: CAD 生成, B-Rep, 级联自回归, 拓扑预测, 多模态条件生成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/)  
 
 ## 一句话总结
 

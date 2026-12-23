@@ -13,17 +13,17 @@ tags:
   - "免训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Emergent Outlier View Rejection in Visual Geometry Grounded Transformers
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Emergent_Outlier_View_Rejection_in_Visual_Geometry_Grounded_Transformers_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/RobustVGGT （项目页）  
 **领域**: 几何匹配与定位  
 **关键词**: 前馈式三维重建、离群视图剔除、涌现特性、VGGT、免训练  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/)  
 
 ## 一句话总结
 作者发现前馈式三维重建模型 VGGT 在没有任何离群监督的情况下，其**末层的注意力/特征表示天然会压低无关的干扰视图**，于是直接用这些内部信号给每张视图打分、单一全局阈值过滤掉干扰图再重建，得到一套零参数、免训练的 RobustVGGT，在含噪的真实图像集合上稳定优于各种检索式预过滤基线。

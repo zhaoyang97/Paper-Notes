@@ -13,17 +13,17 @@ tags:
   - "Blinn-Phong模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MetaGS: A Meta-Learned Gaussian-Phong Model for Out-of-Distribution 3D Scene Relighting
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2405.20791](https://arxiv.org/abs/2405.20791)  
 **代码**: 暂无  
 **领域**: 重建与渲染  
-**关键词**: 3D重光照, 分布外泛化, 元学习, 3D高斯splatting, Blinn-Phong模型
+**关键词**: 3D重光照, 分布外泛化, 元学习, 3D高斯splatting, Blinn-Phong模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/)  
 
 ## 一句话总结
 

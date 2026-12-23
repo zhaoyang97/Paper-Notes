@@ -13,17 +13,17 @@ tags:
   - "多模态生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TriDi: Trilateral Diffusion of 3D Humans, Objects, and Interactions
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.06334](https://arxiv.org/abs/2412.06334)  
 **代码**: [https://virtualhumans.mpi-inf.mpg.de/tridi/](https://virtualhumans.mpi-inf.mpg.de/tridi/)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D人体-物体交互, 联合概率建模, 三路扩散, 接触图, 多模态生成
+**关键词**: 3D人体-物体交互, 联合概率建模, 三路扩散, 接触图, 多模态生成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/)  
 
 ## 一句话总结
 

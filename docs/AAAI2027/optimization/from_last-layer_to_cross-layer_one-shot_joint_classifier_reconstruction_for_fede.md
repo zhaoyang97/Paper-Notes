@@ -11,16 +11,16 @@ tags:
   - "隐私评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning
 
-**网页版**: [https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/)  
 **会议**: AAAI 2027（录用仅据作者稿，未经独立核验）  
 **arXiv**: [2610.26953](https://arxiv.org/abs/2610.26953)  
 **领域**: 优化/理论  
 **关键词**: 联邦学习，分类器校准，安全聚合，隐私评估  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/)  
 
 ## 一句话总结
 

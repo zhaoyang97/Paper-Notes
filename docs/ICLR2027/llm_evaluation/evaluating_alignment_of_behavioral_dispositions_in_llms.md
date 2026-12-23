@@ -13,18 +13,18 @@ tags:
   - "心理测量评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evaluating Alignment of Behavioral Dispositions in LLMs
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.11328](https://arxiv.org/abs/2602.11328)  
 **OpenReview**: [https://openreview.net/forum?id=NuVpQ65fHJ](https://openreview.net/forum?id=NuVpQ65fHJ)  
 **代码**: [https://kaggle.com/datasets/conferencerelease/alignment-of-behavioral-dispositions-in-llms](https://kaggle.com/datasets/conferencerelease/alignment-of-behavioral-dispositions-in-llms)  
 **领域**: LLM评测  
-**关键词**: 行为倾向对齐, 情境判断测验, 分布式对齐, 方向性对齐, 心理测量评估
+**关键词**: 行为倾向对齐, 情境判断测验, 分布式对齐, 方向性对齐, 心理测量评估  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/)  
 
 ## 一句话总结
 本文提出 Star 评测框架，将心理测量问卷改编为 2,262 道经人工验证并附带 23k 条人类偏好标注的情境判断测验（SJT），评测 25 个大语言模型后发现：高共识场景下前沿模型仍有 15–20% 与人类共识相悖，低共识场景下模型建议高度趋同（跨模型一致性仍超 83%），且模型自报问卷结果无法预测其真实建议行为。

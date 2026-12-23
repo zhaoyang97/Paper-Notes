@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bridging Privacy and Provenance: Traceable Virtual Identity Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/](https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Bridging_Privacy_and_Provenance_Traceable_Virtual_Identity_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 虚拟身份, 人脸匿名化, 数字水印, 可溯源, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/](https://papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/)  
 
 ## 一句话总结
 这篇论文用一个扩散框架给每个用户生成"稳定、可复现、又看不出本人长相"的虚拟人脸，同时在生成过程中嵌入一个 128 位不可见水印当身份指纹，让用户日后能在不暴露真脸的前提下凭密钥验证"这张虚拟脸是我的"，实现匿名与可溯源同时兼得。

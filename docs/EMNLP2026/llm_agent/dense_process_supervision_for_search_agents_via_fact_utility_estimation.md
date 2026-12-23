@@ -13,16 +13,16 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dense Process Supervision for Search Agents via Fact Utility Estimation
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/)  
 **会议**: EMNLP 2026  
 **论文**: https://aclanthology.org/2026.emnlp-main.1050/  
 **领域**: LLM Agent  
-**关键词**: Search Agent, Process Supervision, Fact Utility Estimation, GRPO, Reinforcement Learning
+**关键词**: Search Agent, Process Supervision, Fact Utility Estimation, GRPO, Reinforcement Learning  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/)  
 
 ## 一句话总结
 针对搜索智能体在强化学习训练中结果奖励稀疏且难以进行中间步骤信用分配的问题，FactAgent 将交互历史抽象为显式事实库，通过群体采样中事实聚类后验效用的贝叶斯估计构建密集过程奖励，显著提升了单跳与多跳复杂问答推理能力。

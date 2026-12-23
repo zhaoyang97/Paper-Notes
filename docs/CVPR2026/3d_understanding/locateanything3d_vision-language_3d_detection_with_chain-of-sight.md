@@ -13,17 +13,17 @@ tags:
   - "开放词表"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Man_LocateAnything3D_Vision-Language_3D_Detection_with_Chain-of-Sight_CVPR_2026_paper.html)  
 **代码**: 无（⚠️ 论文正文未给出地址）  
 **领域**: 3D表示与场景理解  
-**关键词**: 单目 3D 检测、视觉语言模型、Chain-of-Sight、自回归解码、开放词表
+**关键词**: 单目 3D 检测、视觉语言模型、Chain-of-Sight、自回归解码、开放词表  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/)  
 
 ## 一句话总结
 LocateAnything3D 把单目多物体 3D 检测改写成 VLM 的 next-token 预测——先让解码器吐 2D 框当「视觉思维链」，再按近→远、center→size→rotation 的课程解 3D 框，无需任何专用 3D 头就在 Omni3D 上把 AP3D 从 24.92 拉到 38.90。

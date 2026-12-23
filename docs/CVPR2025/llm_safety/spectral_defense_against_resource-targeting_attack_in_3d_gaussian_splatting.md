@@ -13,17 +13,17 @@ tags:
   - "资源耗尽攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spectral Defense Against Resource-Targeting Attack in 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12796](https://arxiv.org/abs/2603.12796)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 3D Gaussian Splatting, 对抗防御, 资源攻击, 频域分析, 频率感知剪枝
+**关键词**: 3D Gaussian Splatting, 对抗防御, 资源攻击, 频域分析, 频率感知剪枝  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/)  
 
 ## 一句话总结
 针对 3DGS 的资源瞄准攻击（通过投毒训练图像触发高斯过度增长导致资源耗尽），提出频域防御：3D 频率滤波器通过将高斯协方差与频谱响应关联实现频率感知剪枝，2D 频谱正则化通过熵惩罚渲染图像的角向能量各向异性来抑制攻击噪声，实现高斯数量压缩 5.92×、内存减少 3.66×、速度提升 4.34×。

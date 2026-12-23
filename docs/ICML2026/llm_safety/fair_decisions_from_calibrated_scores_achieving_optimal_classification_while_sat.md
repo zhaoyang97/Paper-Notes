@@ -13,17 +13,17 @@ tags:
   - "后处理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fair Decisions from Calibrated Scores: Achieving Optimal Classification While Satisfying Sufficiency
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/](https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07285](https://arxiv.org/abs/2602.07285)  
 **代码**: https://github.com/etambenger/fair-decisions-from-calibrated-scores (论文承诺将公开)  
 **领域**: 安全  
-**关键词**: 算法公平、Sufficiency、Predictive Parity、Calibrated Scores、后处理
+**关键词**: 算法公平、Sufficiency、Predictive Parity、Calibrated Scores、后处理  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/](https://papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/)  
 
 ## 一句话总结
 本文针对"即使分数在各群体上完全 group-calibrated，对其取单一阈值也会违反 sufficiency（predictive parity）"这一长期被忽视的痛点，给出有限离散分数下 sufficiency 约束最优二元分类器的**精确解**：通过对 $(\mathrm{PPV}, \mathrm{FOR})$ 可行域的几何刻画，得到一个只依赖分数和群体标签的后处理算法，并证明该算法同时可解"损失最小化"和"在 sufficiency 下最小化与 separation 的偏差"两类目标。

@@ -14,17 +14,17 @@ tags:
   - "Compact"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D Gaussian Head Avatars with Expressive Dynamic Appearances by Compact Tensorial Representations
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.14967](https://arxiv.org/abs/2504.14967)  
 **代码**: 未公开  
 **领域**: 人体理解  
 **关键词**: Head Avatar, Tensorial, Tri-plane, Feature Lines, Dynamic Texture, Compact  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/)  
 
 ## 一句话总结
 提出一种紧凑张量表示的3D高斯头部头像方法——用三平面存储中性表情的静态外观，用轻量1D特征线存储每个blendshape的动态纹理（不透明度偏移），仅需**10MB存储**即可实现300FPS实时渲染和准确的动态面部细节捕捉，在Nersemble数据集上PSNR和存储效率全面超越GA、GBS和GHA。

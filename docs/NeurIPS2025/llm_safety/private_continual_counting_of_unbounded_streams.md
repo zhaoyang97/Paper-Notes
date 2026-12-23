@@ -13,17 +13,17 @@ tags:
   - "无界输入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Private Continual Counting of Unbounded Streams
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/](https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15018](https://arxiv.org/abs/2506.15018)  
 **代码**: [GitHub](https://github.com/ben-jacobsen/central-dpolo/)  
 **领域**: 安全  
-**关键词**: 差分隐私, 持续观测, 矩阵分解, 流式计算, 无界输入
+**关键词**: 差分隐私, 持续观测, 矩阵分解, 流式计算, 无界输入  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/](https://papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/)  
 
 ## 一句话总结
 

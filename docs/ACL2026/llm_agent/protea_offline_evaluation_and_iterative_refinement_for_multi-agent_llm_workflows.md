@@ -13,17 +13,17 @@ tags:
   - "LLM-as-a-judge"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PROTEA: Offline Evaluation and Iterative Refinement for Multi-Agent LLM Workflows
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/)  
 **会议**: ACL2026  
 **arXiv**: [2605.18032](https://arxiv.org/abs/2605.18032)  
 **代码**: 未公开  
 **领域**: LLM Agent  
-**关键词**: 多智能体工作流, 离线评测, 节点评估, Prompt迭代, LLM-as-a-judge
+**关键词**: 多智能体工作流, 离线评测, 节点评估, Prompt迭代, LLM-as-a-judge  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/)  
 
 ## 一句话总结
 PROTEA 是一个面向多智能体 LLM 工作流的离线调试平台，通过节点级评估、反向生成中间期望和可编辑 prompt 修订，把“最终答案变差了”定位到具体节点并闭环验证修改效果。

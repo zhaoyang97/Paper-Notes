@@ -12,17 +12,17 @@ tags:
   - "块坐标下降"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts LLMs
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BV4oHxGBx7](https://openreview.net/forum?id=BV4oHxGBx7)  
 **代码**: [https://github.com/Terence-Gu/MoEEdit](https://github.com/Terence-Gu/MoEEdit)  
 **领域**: LLM 其他  
 **关键词**: 知识编辑, MoE, 路由稳定性, 零空间投影, 块坐标下降  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/)  
 
 ## 一句话总结
 MoEEdit 是首个面向 MoE 大模型的「路由稳定」参数修改式知识编辑框架，用「逐专家零空间投影」保证编辑不扰动下游路由器输入，再用随机块坐标下降（BCD）求解器把代价从专家总数解耦到专家隐藏维度，从而在稀疏架构上同时拿下高编辑成功率、强泛化与路由稳定性。

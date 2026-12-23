@@ -13,17 +13,17 @@ tags:
   - "对抗解锁"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VisiLock: Authorizing Instruction-based Image editing with Dual Score Distillation
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/](https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Le_VisiLock_Authorizing_Instruction-based_Image_editing_with_Dual_Score_Distillation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Luvata/VisiLock  
 **领域**: 安全  
-**关键词**: 模型上锁, 访问控制, 分数蒸馏, 视觉钥匙, 对抗解锁
+**关键词**: 模型上锁, 访问控制, 分数蒸馏, 视觉钥匙, 对抗解锁  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/](https://papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/)  
 
 ## 一句话总结
 VisiLock 把"访问控制"直接焊进指令式图像编辑模型的权重里——只有当输入图里出现指定的可见钥匙（visual key）时模型才会高质量编辑，否则退化成一张"请授权"的固定图；它用**双教师分数蒸馏**避开多任务梯度冲突，并用**退化初始化**让公开 checkpoint 默认上锁、抵抗对抗微调解锁。

@@ -13,17 +13,17 @@ tags:
   - "数据稀疏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Doubly-Regressing Approach for Subgroup Fairness
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/](https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=17UDRTRLmp](https://openreview.net/forum?id=17UDRTRLmp)  
 **代码**: https://github.com/subgroup-fair/draf  
 **领域**: 安全  
-**关键词**: 子群公平, 分布公平, 对抗学习, IPM, 数据稀疏
+**关键词**: 子群公平, 分布公平, 对抗学习, IPM, 数据稀疏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/](https://papernotes.org/ICLR2026/llm_safety/doubly-regressing_approach_for_subgroup_fairness/)  
 
 ## 一句话总结
 当敏感属性很多导致子群数量爆炸、很多子群样本极少时，本文提出"子群子集公平"概念并用 supIPM 度量，再通过一个把权重向量和判别器同时回归的"双重回归 $R^2$（DR²）"代理目标，只用**单个判别器**就能同时保证所有大子群和边际属性的分布公平，在子群极度稀疏的数据集上显著优于现有方法。

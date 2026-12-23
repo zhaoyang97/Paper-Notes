@@ -13,17 +13,17 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Jasper-Flash: Elastic Token Compression and Progressive Distillation for Inference-Scalable Text Embedding Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1125/)  
 **代码**: [https://huggingface.co/infgrad/Jasper-Token-Compression-600M](https://huggingface.co/infgrad/Jasper-Token-Compression-600M)  
 **领域**: LLM/NLP  
-**关键词**: 文本嵌入模型, 弹性Token压缩, 渐进式知识蒸馏, 多教师蒸馏, 推理加速
+**关键词**: 文本嵌入模型, 弹性Token压缩, 渐进式知识蒸馏, 多教师蒸馏, 推理加速  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
 
 ## 一句话总结
 Jasper-Flash 提出了包含弹性 Token 压缩（ETC）与压缩自适应渐进式蒸馏（CAPD）的文本嵌入框架，在单模型内支持动态压缩率调节，使 600M 模型在 1024 长度下延迟降低至 4.48 ms（加速 5.4 倍），且在 MTEB 上达到超越 4B 模型的 74.75 分。

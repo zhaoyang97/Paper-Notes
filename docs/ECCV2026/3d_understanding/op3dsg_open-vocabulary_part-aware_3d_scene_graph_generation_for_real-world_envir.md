@@ -13,17 +13,17 @@ tags:
   - "多视图融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OP3DSG: Open-Vocabulary Part-Aware 3D Scene Graph Generation for Real-World Environments
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29786](https://arxiv.org/abs/2606.29786)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D场景图, 开放词汇, 部件级感知, 具身智能, 多视图融合
+**关键词**: 3D场景图, 开放词汇, 部件级感知, 具身智能, 多视图融合  
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/)  
 
 ## 一句话总结
 OP3DSG 提出统一 3D 场景图生成框架，通过知识引导的部件检测、部件感知多视图融合和几何初始化先验图+验证门控 LLM 推理，联合建模物体、交互部件、空间关系、功能关系和 affordance，在自建 UniGraph3D 基准上部件节点召回以绝对优势领先此前方法 31+ 点，并可直接作为机器人问答、导航和任务规划的感知后端。

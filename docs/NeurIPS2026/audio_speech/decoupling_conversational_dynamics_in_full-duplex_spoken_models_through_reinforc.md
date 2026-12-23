@@ -13,17 +13,17 @@ tags:
   - "轮次控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Decoupling Conversational Dynamics in Full-Duplex Spoken Models through Reinforcement Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.07148](https://arxiv.org/abs/2607.07148)  
 **OpenReview**: [https://openreview.net/forum?id=Xv1Cz6907L](https://openreview.net/forum?id=Xv1Cz6907L)  
 **领域**: 音频/语音  
-**关键词**: 全双工语音对话、强化学习、对话动态性解耦、GRPO、轮次控制
+**关键词**: 全双工语音对话、强化学习、对话动态性解耦、GRPO、轮次控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/)  
 
 ## 一句话总结
 针对全双工语音模型中交互动态性与复杂推理能力之间的退化矛盾，本文提出强化学习框架 DuplexPO，将“何时说话/让步”的实时边界决策与“说什么”的语义内容解耦，在保留通用推理与指令遵循能力的同时显著提升了打断让步、轮次转换与反馈应答质量。

@@ -13,17 +13,17 @@ tags:
   - "学术写作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # XtraGPT: Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/](https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.11336](https://arxiv.org/abs/2505.11336)  
 **代码**: [GitHub](https://github.com/Xtra-Computing/XtraGPT)  
 **领域**: LLM 其他  
-**关键词**: 论文修改, 人机协作, 上下文感知, 可控生成, 学术写作
+**关键词**: 论文修改, 人机协作, 上下文感知, 可控生成, 学术写作  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/](https://papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/)  
 
 ## 一句话总结
 

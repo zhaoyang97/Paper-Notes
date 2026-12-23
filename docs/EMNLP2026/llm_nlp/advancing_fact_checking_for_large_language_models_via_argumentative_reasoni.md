@@ -13,17 +13,17 @@ tags:
   - "MAVEN 基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Advancing Fact-Checking for Large Language Models via Argumentative Reasoning
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/](https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1207/)  
 **代码**: [https://github.com/ZyraChen/ArgCheck](https://github.com/ZyraChen/ArgCheck)  
 **领域**: LLM 其他  
 **关键词**: 大模型事实核查, 论辩推理, 形式化论辩框架, 对抗式检索, MAVEN 基准  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/](https://papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/)  
 
 ## 一句话总结
 针对开放网络多源证据冲突与模型检索确认偏差难题，本文提出神经符号事实核查框架 ArgCheck，通过正反双智能体多轮对抗检索均衡证据池，并引入 Dung 抽象论辩框架与基底语义实现公理化冲突消解，在自建多源冲突基准 MAVEN 与公开基准 AVeriTeC 上将 Macro-F1 分别提升 5.39 和 11.10 个百分点。

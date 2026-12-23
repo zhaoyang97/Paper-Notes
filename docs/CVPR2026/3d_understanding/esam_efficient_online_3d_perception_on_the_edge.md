@@ -13,17 +13,17 @@ tags:
   - "稀疏卷积"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ESAM++: Efficient Online 3D Perception on the Edge
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ESAM_Efficient_Online_3D_Perception_on_the_Edge_CVPR_2026_paper.html)  
 **代码**: https://github.com/qinliuliuqin/esamplusplus  
 **领域**: 3D表示与场景理解  
 **关键词**: 在线3D感知, 3D实例分割, 稀疏特征金字塔, 边缘部署, 稀疏卷积  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/)  
 
 ## 一句话总结
 ESAM++ 把在线 3D 感知 SOTA 方法 ESAM 里最慢的 3D 稀疏 UNet 主干换成一个轻量的「3D 稀疏特征金字塔网络（SFPN）」，靠多尺度特征聚合 + 通道重平衡，在 4 个室内分割基准上把 CPU 推理提速最高 3×、模型缩小 2×，同时保住甚至超过 ESAM 的精度，使无 GPU 的边缘设备（手机 CPU）也能跑实时在线 3D 实例分割。

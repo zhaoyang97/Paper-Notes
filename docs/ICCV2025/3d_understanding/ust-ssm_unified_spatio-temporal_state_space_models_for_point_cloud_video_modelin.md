@@ -13,17 +13,17 @@ tags:
   - "Mamba"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UST-SSM: Unified Spatio-Temporal State Space Models for Point Cloud Video Modeling
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14604](https://arxiv.org/abs/2508.14604)  
 **代码**: [GitHub](https://github.com/wangzy01/UST-SSM)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云视频, 状态空间模型, 时空建模, 动作识别, Mamba
+**关键词**: 点云视频, 状态空间模型, 时空建模, 动作识别, Mamba  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/)  
 
 ## 一句话总结
 

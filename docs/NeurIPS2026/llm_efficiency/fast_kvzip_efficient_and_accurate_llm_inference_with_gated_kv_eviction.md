@@ -13,17 +13,17 @@ tags:
   - "线性注意力门控"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.17668](https://arxiv.org/abs/2601.17668)  
 **OpenReview**: [https://openreview.net/forum?id=hbemMJsy3u](https://openreview.net/forum?id=hbemMJsy3u)  
 **领域**: LLM效率  
-**关键词**: KV Cache 压缩, 门控逐出机制, 注意力汇聚点, 长上下文推理, 线性注意力门控
+**关键词**: KV Cache 压缩, 门控逐出机制, 注意力汇聚点, 长上下文推理, 线性注意力门控  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/)  
 
 ## 一句话总结
 针对长上下文大模型推理中 KV cache 显存暴涨与现有逐出算法在压缩开销与性能保真度间的两难权衡，本文提出 Fast KVzip，通过冻结模型权重并训练轻量级 Sink-Attention 门控模块直接预测 KV 特征重要性，以极低计算与显存开销在 Prefill 与 Decoding 阶段实现驱逐高达 70% 的 KV cache 且保持近乎无损性能。

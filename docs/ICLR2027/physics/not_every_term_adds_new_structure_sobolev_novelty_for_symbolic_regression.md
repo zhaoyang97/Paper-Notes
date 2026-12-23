@@ -13,17 +13,17 @@ tags:
   - "湍流建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32597](https://arxiv.org/abs/2609.32597)  
 **OpenReview**: [https://openreview.net/forum?id=ZHTY2bR0ee](https://openreview.net/forum?id=ZHTY2bR0ee)  
 **领域**: 物理/科学计算  
-**关键词**: 符号回归, Sobolev 空间, 结构独立性, 科学发现, 湍流建模
+**关键词**: 符号回归, Sobolev 空间, 结构独立性, 科学发现, 湍流建模  
+**网页版**: [https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/)  
 
 ## 一句话总结
 本文提出面向符号回归的项级结构独立性度量 **Sobolev Novelty**，通过联合函数值与一阶解析导数的留一重构残差量化每个加性项贡献的新行为，并推导出免调参理论阈值 $\tau_{\mathrm{id}}=1/\sqrt{10}$，作为轻量插件接入遗传规划、蒙特卡洛树搜索、LLM 引导搜索与生成式预训练后，在 SRBench 基准及周期山湍流封闭建模中均取得显著提升。

@@ -13,17 +13,17 @@ tags:
   - "自演化CoT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniVL-Guard: Towards Unified Vision-Language Forgery Detection and Grounding via Balanced RL
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10687](https://arxiv.org/abs/2602.10687)  
 **代码**: https://github.com/shen8424/OmniVL-Guard (有)  
 **领域**: 安全  
-**关键词**: 伪造检测、Grounding、多任务RL、奖励整形、自演化CoT
+**关键词**: 伪造检测、Grounding、多任务RL、奖励整形、自演化CoT  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/)  
 
 ## 一句话总结
 本文针对"图/文/视频混合伪造同时检测+定位"这一统一任务，提出 OmniVL-Guard，用 Self-Evolving CoT 合成高质量冷启动数据 + ARSPO（非线性奖励映射 + 动态任务权重）解决多任务 RL 中"简单的真假分类抢走梯度、细粒度定位学不动"的难度偏置问题，在 In-Domain 上视频时序定位 tIoU +37.8、文本定位 F1 +22.9，并在四个 OOD benchmark 上做到零样本 SOTA。

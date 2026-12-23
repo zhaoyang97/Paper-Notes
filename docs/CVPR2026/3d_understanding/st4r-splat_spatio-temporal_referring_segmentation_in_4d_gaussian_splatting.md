@@ -13,17 +13,17 @@ tags:
   - "MLLM监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ST4R-Splat: Spatio-Temporal Referring Segmentation in 4D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_ST4R-Splat_Spatio-Temporal_Referring_Segmentation_in_4D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D高斯泼溅, 指代分割, 时空定位, 语言场, MLLM监督
+**关键词**: 4D高斯泼溅, 指代分割, 时空定位, 语言场, MLLM监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/)  
 
 ## 一句话总结
 提出了「4D 高斯泼溅中的时空指代分割（STRS-4DGS）」这一新任务，并设计 ST4R-Splat 框架：用**时不变的实例指代嵌入**解决「在哪（where）」、用**特征空间里的实例级时序状态映射**解决「何时（when）」，再配一条 MLLM 自动生成时空监督的字幕流水线，在自建 benchmark 上把改造过的 SOTA baseline 大幅甩开（time-agnostic mIoU 77.67% vs 43.40%）。

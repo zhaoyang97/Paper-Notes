@@ -14,17 +14,17 @@ tags:
   - "Synthetic Data"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows
 
-**网页版**: [https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QhqJ1DCp1X](https://openreview.net/forum?id=QhqJ1DCp1X)  
 **代码**: 待确认  
 **领域**: 人体理解  
 **关键词**: 3D Affordance, Human-Object Interaction, Dense Diffused Flow, Diffusion Transformer, Point Cloud, Synthetic Data  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/)  
 
 ## 一句话总结
 H2OFlow 用 3D 生成模型造合成 HOI 数据、再以点云上的"稠密扩散流"（dense diffused flow）建模人体到目标姿态的逐点位移分布，**完全不用人工标注**就同时学出接触、朝向、空间占据三种 3D 可供性，并能泛化到真实点云。

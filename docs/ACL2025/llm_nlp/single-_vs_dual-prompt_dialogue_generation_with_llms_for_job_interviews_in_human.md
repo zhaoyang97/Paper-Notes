@@ -13,17 +13,17 @@ tags:
   - "人力资源"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Single- vs. Dual-Prompt Dialogue Generation with LLMs for Job Interviews in Human Resources
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/)  
 **会议**: ACL 2025 (GEM² Workshop)  
 **arXiv**: [2502.18650](https://arxiv.org/abs/2502.18650)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 对话生成、LLM评估、单提示vs双提示、合成数据、人力资源
+**关键词**: 对话生成、LLM评估、单提示vs双提示、合成数据、人力资源  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/)  
 
 ## 一句话总结
 

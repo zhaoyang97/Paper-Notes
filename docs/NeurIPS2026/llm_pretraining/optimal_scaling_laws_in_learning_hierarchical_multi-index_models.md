@@ -13,17 +13,17 @@ tags:
   - "谱估计器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Optimal Scaling Laws in Learning Hierarchical Multi-Index Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05846](https://arxiv.org/abs/2602.05846)  
 **OpenReview**: [https://openreview.net/forum?id=odXDV3exT8](https://openreview.net/forum?id=odXDV3exT8)  
 **领域**: 预训练  
-**关键词**: 神经缩放法则, 层次多指标模型, 特征学习, 贝叶斯最优界, 谱估计器
+**关键词**: 神经缩放法则, 层次多指标模型, 特征学习, 贝叶斯最优界, 谱估计器  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/)  
 
 ## 一句话总结
 针对受限于表征学习的层次多指标目标，本文严格推导出子空间恢复与泛化超额风险的贝叶斯最优 Scaling Laws，证明简单的目标无关谱估计器及两层神经网络能够达到信息论最优率并解释特征序贯涌现与误差平台现象。

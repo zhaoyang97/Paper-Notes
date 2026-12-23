@@ -12,17 +12,17 @@ tags:
   - "复合退化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OPERA: An Agent for Image Restoration with End-to-End Joint Planning–Execution Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/](https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22104](https://arxiv.org/abs/2605.22104)  
 **代码**: [https://github.com/xsyshuishui/Opera](https://github.com/xsyshuishui/Opera)  
 **领域**: 图像恢复  
 **关键词**: 图像恢复, 智能体系统, 联合规划与执行优化, 强化学习, 复合退化  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/](https://papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/)  
 
 ## 一句话总结
 OPERA 突破了现有图像恢复智能体依赖启发式局部贪心规划与冻结工具的范式，通过强化学习（GRPO）全局端到端优化完整工具调用序列，并引入智能体引导的工具级联端到端协同微调，在复杂多退化场景下显著超越现有 All-in-One 模型与各类智能体系统。

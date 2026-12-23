@@ -13,17 +13,17 @@ tags:
   - "数据合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BokehDiff: Neural Lens Blur with One-Step Diffusion
 
-**网页版**: [https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/](https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18060](https://arxiv.org/abs/2507.18060)  
 **代码**: [https://github.com/FreeButUselessSoul/bokehdiff](https://github.com/FreeButUselessSoul/bokehdiff)  
 **领域**: 图像生成  
-**关键词**: 散景渲染, 扩散模型, 单步推理, 物理启发注意力, 数据合成
+**关键词**: 散景渲染, 扩散模型, 单步推理, 物理启发注意力, 数据合成  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/](https://papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/)  
 
 ## 一句话总结
 BokehDiff提出基于预训练扩散模型的单步推理散景渲染方法，通过物理启发的自注意力模块（PISA）融入能量守恒、弥散圆约束和自遮挡效果，配合合成前景数据训练，在深度不连续区域显著优于传统方法。

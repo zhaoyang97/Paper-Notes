@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.19425](https://arxiv.org/abs/2605.19425)  
 **OpenReview**: [https://openreview.net/forum?id=KuoHhKvV9P](https://openreview.net/forum?id=KuoHhKvV9P)  
 **领域**: 强化学习  
-**关键词**: 可验证奖励强化学习, 样本复用, 动态梯度门控, 策略偏移, GRPO
+**关键词**: 可验证奖励强化学习, 样本复用, 动态梯度门控, 策略偏移, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/)  
 
 ## 一句话总结
 本文揭示了 RLVR 样本复用导致训练崩溃时的「非对称权重发散（DWD）」现象，从理论上证明 `lm_head` 梯度能量是灾难性策略偏移的下界信号，并提出轻量级动态梯度门控（DGG）在优化器更新前实时拦截异常梯度、终止复用，在数学推理与多类智能体任务上实现最高 2.93 倍样本效率与 2.14 倍端到端时间加速。

@@ -13,17 +13,17 @@ tags:
   - "后处理精修"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Natural Human Motion Recovery by Aligning High-Order Temporal Dynamics from Monocular Videos
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.26879](https://arxiv.org/abs/2605.26879)  
 **代码**: https://zju3dv.github.io/htd-refine/ (project page)  
 **领域**: 人体理解  
-**关键词**: 单目运动恢复, 高阶时序动力学, 速度加速度场, 全局轨迹优化, 后处理精修
+**关键词**: 单目运动恢复, 高阶时序动力学, 速度加速度场, 全局轨迹优化, 后处理精修  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/)  
 
 ## 一句话总结
 针对单目人体运动恢复"关节位置准但动起来要么抖要么过平滑"的痛点，本文提出 HTD-Refine——用一个轻量时序网络 PVA-Net 直接从视频显式预测每个关节的 3D 速度和加速度，再把这些高阶动力学当成软约束去优化全局轨迹，能即插即用地给 TRAM / GVHMR / Human3R 等现有方法降抖动、抑过平滑，并提升全局精度。

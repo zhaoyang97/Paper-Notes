@@ -13,18 +13,18 @@ tags:
   - "状态-语言对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Left Is Right? Camera-Motion Understanding beyond Screen
 
-**网页版**: [https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17242](https://arxiv.org/abs/2610.17242)  
 **OpenReview**: [https://openreview.net/forum?id=X3rhwUJdfD](https://openreview.net/forum?id=X3rhwUJdfD)  
 **论文**: [https://3dagentworld.github.io/CameraVLM/](https://3dagentworld.github.io/CameraVLM/)  
 **领域**: 视频理解  
-**关键词**: 相机运动理解, 视频视觉语言模型, 相机位姿, 点轨迹追踪, 状态-语言对齐
+**关键词**: 相机运动理解, 视频视觉语言模型, 相机位姿, 点轨迹追踪, 状态-语言对齐  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/)  
 
 ## 一句话总结
 本文提出 **CameraVLM**，在 9B 视频视觉语言模型中引入受位姿监督的相机 token（表征屏外相机运动）与受轨迹监督的光流 token（表征屏内主体/背景运动），并通过两阶段状态-语言对齐训练，在三大相机运动理解基准上大幅超越全部开源与专用模型并追平甚至超越 GPT-6 Astra 与人类平均水平。

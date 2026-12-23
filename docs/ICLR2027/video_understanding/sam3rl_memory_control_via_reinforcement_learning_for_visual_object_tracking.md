@@ -13,17 +13,17 @@ tags:
   - "视频目标分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking
 
-**网页版**: [https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19931](https://arxiv.org/abs/2610.19931)  
 **OpenReview**: [https://openreview.net/forum?id=cImYuw3mTU](https://openreview.net/forum?id=cImYuw3mTU)  
 **领域**: 视频理解  
-**关键词**: 视觉目标跟踪, 强化学习, 记忆库控制, SAM 3, 视频目标分割
+**关键词**: 视觉目标跟踪, 强化学习, 记忆库控制, SAM 3, 视频目标分割  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/)  
 
 ## 一句话总结
 本文提出 SAM3RL，将 SAM 3 跟踪器的固定容量记忆库更新建模为马尔可夫决策过程，并用 PPO 训练轻量级 MLP 控制器决策帧淘汰，在不增加推理开销的前提下在 12 个视觉目标跟踪与视频目标分割基准中的 10 个上刷新 SOTA（VOTS2026 +3.6、VOT-LT2022 +5.5、MOSEv2 +1.1）。

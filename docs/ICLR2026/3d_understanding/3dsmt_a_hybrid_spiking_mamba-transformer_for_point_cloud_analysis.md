@@ -13,17 +13,17 @@ tags:
   - "能效"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3DSMT: A Hybrid Spiking Mamba-Transformer for Point Cloud Analysis
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KkoS6y0pHP](https://openreview.net/forum?id=KkoS6y0pHP)  
 **代码**: 待确认（原文称已开源）  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云分析、脉冲神经网络、Mamba、局部偏移注意力、能效
+**关键词**: 点云分析、脉冲神经网络、Mamba、局部偏移注意力、能效  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/)  
 
 ## 一句话总结
 3DSMT 把脉冲神经网络（SNN）的事件驱动低功耗特性，与 Transformer 的局部建模、Mamba 的线性复杂度全局建模拧成一个混合架构，用「脉冲局部偏移注意力 + 脉冲 Mamba 块」在分类、少样本、分割任务上拿下 SNN 方法的 SOTA，能耗只有 ANN 同行的几十分之一，还反超了不少 ANN 模型。

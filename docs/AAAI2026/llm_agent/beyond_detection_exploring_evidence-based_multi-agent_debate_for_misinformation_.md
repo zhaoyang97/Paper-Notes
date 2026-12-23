@@ -13,17 +13,17 @@ tags:
   - "LLM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Detection: Exploring Evidence-based Multi-Agent Debate for Misinformation Intervention and Persuasion
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07267](https://arxiv.org/abs/2511.07267)  
 **代码**: [https://github.com/hanshenmesen/Debate-to-Detect](https://github.com/hanshenmesen/Debate-to-Detect)  
 **领域**: LLM Agent  
-**关键词**: 多智能体辩论, 虚假信息检测, 证据检索, 说服力评估, LLM
+**关键词**: 多智能体辩论, 虚假信息检测, 证据检索, 说服力评估, LLM  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/)  
 
 ## 一句话总结
 本文提出ED2D框架，在多智能体辩论（MAD）系统中引入证据检索模块来增强虚假信息检测准确率，并通过受控人类实验首次对比了AI生成的辩论稿与专家人工fact-check在说服力和信念纠正方面的效果，揭示了AI辩论系统在正确时具有专家级说服力、但在错误时可能加剧误导的双刃剑效应。

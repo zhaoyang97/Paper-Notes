@@ -13,17 +13,17 @@ tags:
   - "非均匀生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Characterizing the Effect of Noise in Language Generation in the Limit
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21237](https://arxiv.org/abs/2601.21237)  
 **代码**: 无  
 **领域**: LLM 其他  
 **关键词**: 语言生成极限理论, 噪声鲁棒性, 闭包维度, 均匀生成, 非均匀生成  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/)  
 
 ## 一句话总结
 

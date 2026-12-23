@@ -13,17 +13,17 @@ tags:
   - "即插即用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SuP: Sub-cloud Driven Point Cloud Registration
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/](https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fung_SuP_Sub-cloud_Driven_Point_Cloud_Registration_CVPR_2026_paper.html)  
 **代码**: https://github.com/SheldonFung98/SuP  
 **领域**: 几何匹配与定位  
-**关键词**: 点云配准, 低重叠, 子云锚对挖掘, 特征一致性, 即插即用
+**关键词**: 点云配准, 低重叠, 子云锚对挖掘, 特征一致性, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/](https://papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/)  
 
 ## 一句话总结
 针对低重叠点云配准里"非重叠区域几何/语义相似导致错配"的老大难，SuP 把问题重构成"在子云对里挖出高重叠锚对"，用双阶段（先验加权筛候选 + 后验网络验一致性）锚对挖掘 + 合并匹配，在 Color3DMatch/3DLoMatch 上刷新 SOTA，还能当插件涨别的方法的点。

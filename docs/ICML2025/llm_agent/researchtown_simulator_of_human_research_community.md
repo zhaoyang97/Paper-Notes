@@ -13,17 +13,17 @@ tags:
   - "自动化科研"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ResearchTown: Simulator of Human Research Community
 
-**网页版**: [https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/](https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.17767](https://arxiv.org/abs/2412.17767)  
 **代码**: [ulab-uiuc/research-town](https://github.com/ulab-uiuc/research-town)  
 **领域**: LLM Agent  
-**关键词**: 多智能体模拟, 图神经网络, 科研社区仿真, 文本消息传递, 自动化科研
+**关键词**: 多智能体模拟, 图神经网络, 科研社区仿真, 文本消息传递, 自动化科研  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/](https://papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/)  
 
 ## 一句话总结
 

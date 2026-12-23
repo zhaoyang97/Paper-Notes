@@ -13,17 +13,17 @@ tags:
   - "recommendation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GoalRank: Group-Relative Optimization for a Large Ranking Model
 
-**网页版**: [https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22046](https://arxiv.org/abs/2509.22046)  
 **代码**: 无  
 **领域**: LLM对齐 / 推荐排序  
 **关键词**: ranking, generator-only, group-relative optimization, scaling law, recommendation  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/)  
 
 ## 一句话总结
 理论证明任意 Multi-Generator-Evaluator 排序系统都存在一个更大的 generator-only 模型以更小的误差逼近最优策略且满足 scaling law，据此提出 GoalRank——用 reward model 构建 group-relative 参考策略来训练大型 generator-only 排序模型，在线 A/B 测试中显著优于 SOTA。

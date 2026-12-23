@@ -13,17 +13,17 @@ tags:
   - "神经形态计算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Advancing Spatiotemporal Representations in Spiking Neural Networks via Parametric Invertible Transformation
 
-**网页版**: [https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3JwNXQzxll](https://openreview.net/forum?id=3JwNXQzxll)  
 **代码**: https://github.com/YinsongYan/ICLR26  
 **领域**: 图像恢复  
-**关键词**: 脉冲神经网络、参数化可逆变换、多比特脉冲、替代梯度、神经形态计算
+**关键词**: 脉冲神经网络、参数化可逆变换、多比特脉冲、替代梯度、神经形态计算  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）二值脉冲表示能力受限、替代梯度失配两大顽疾，本文提出参数化可逆变换 PIT——在神经元发放（firing）前后以共轭方式各做一次可逆线性变换，发放前把膜电位分布"重排"成易量化的形态、发放后把整数脉冲"增广"成跨时空的实值输出，同时配一个把输入推离量化决策边界的修正替代梯度，并用线性代数刻画了 SNN 时空表示容量；在 CIFAR、ImageNet、DVS 等数据集上多种架构均刷新 SOTA（如 SEW ResNet34 涨 5.62%）。

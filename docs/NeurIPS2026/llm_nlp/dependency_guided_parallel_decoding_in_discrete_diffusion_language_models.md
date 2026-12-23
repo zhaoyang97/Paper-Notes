@@ -13,17 +13,17 @@ tags:
   - "总变差距离界限"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dependency-Guided Parallel Decoding in Discrete Diffusion Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.02560](https://arxiv.org/abs/2604.02560)  
 **代码**: [https://github.com/liranringel/DEMASK](https://github.com/liranringel/DEMASK)  
 **领域**: LLM 其他  
-**关键词**: 离散扩散语言模型, 并行解码, 依赖关系预测, 非自回归生成, 总变差距离界限
+**关键词**: 离散扩散语言模型, 并行解码, 依赖关系预测, 非自回归生成, 总变差距离界限  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/)  
 
 ## 一句话总结
 针对离散扩散模型并行反掩码时因强耦合 token 引发的边际-联合分布失配问题，本文提出轻量级依赖预测器 DEMASK，仅需单次前向传播即可预估掩码位置间的条件依赖矩阵，并通过贪心选择在全变差距离理论保证下实现 1.7–2.2× 加速且维持甚至提升精度。

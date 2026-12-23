@@ -14,17 +14,17 @@ tags:
   - "数据合成管线"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffusionHarmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer
 
-**网页版**: [https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DiffusionHarmonizer_Bridging_Neural_Reconstruction_and_Photorealistic_Simulation_with_Online_Diffusion_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 视频生成  
-**关键词**: 神经重建, 在线仿真, 单步扩散, 时序一致性, 阴影合成, 数据合成管线
+**关键词**: 神经重建, 在线仿真, 单步扩散, 时序一致性, 阴影合成, 数据合成管线  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/)  
 
 ## 一句话总结
 把一个预训练的多步图像扩散模型改造成「单步、确定性、带时序条件」的增强器，配上一条专门合成「带伪影渲染↔真实照片」配对的五路数据管线，在线把 NeRF / 3DGS 重建出来的、满是伪影和光影失配的仿真帧，实时修成时序连贯、真实感高的画面——用户研究里 84.28% 的人更偏好它。

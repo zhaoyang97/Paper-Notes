@@ -14,17 +14,17 @@ tags:
   - "可追溯性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Distilling the Thought, Watermarking the Answer: A Principle Semantic Guided Watermark for Reasoning Large Language Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T6NVogsXCZ](https://openreview.net/forum?id=T6NVogsXCZ)  
 **代码**: 论文称已开源（"source code is available here"），仓库链接见原文  
 **领域**: LLM 安全 / 文本水印 / 推理大模型  
 **关键词**: 文本水印, 推理大模型, 思维链, 语义引导, KGW, 可追溯性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/)  
 
 ## 一句话总结
 ReasonMark 把推理大模型的生成拆成「不加扰的思考阶段」和「打水印的回答阶段」，从思考阶段蒸馏出一个主语义向量（PSV）来动态调节绿表 token 的水印强度，从而在几乎不损伤推理准确率的前提下嵌入可检测、抗攻击的水印。

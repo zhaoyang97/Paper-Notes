@@ -13,17 +13,17 @@ tags:
   - "实时全局光照"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GHPT: Real-Time Relightable Gaussian Splatting using Hybrid Path Tracing
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_GHPT_Real-Time_Relightable_Gaussian_Splatting_using_Hybrid_Path_Tracing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 可重光照高斯泼溅, 混合路径追踪, 逆向渲染, G-buffer延迟着色, 实时全局光照  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/)  
 
 ## 一句话总结
 GHPT 用"高斯泼溅出 G-buffer、底层网格上做硬件加速光线追踪"的混合路径追踪范式，配合三阶段逆向渲染（先重建几何、再分解材质与环境光、最后在高斯上做分解式逆向路径追踪），第一次让 3DGS 模型既能高质量可重光照、又能在 RTX 4080 上 1920×1080 实时（113 fps）做带软阴影/间接光的场景合成。

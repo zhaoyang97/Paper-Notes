@@ -13,17 +13,17 @@ tags:
   - "结构化CoT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Think-Then-Generate: Structural Chain-of-Thought Reasoning for Consistent 3D Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Think-Then-Generate_Structural_Chain-of-Thought_Reasoning_for_Consistent_3D_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D, SDS, 多视图一致性, Janus问题, 结构化CoT
+**关键词**: 文本到3D, SDS, 多视图一致性, Janus问题, 结构化CoT  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/)  
 
 ## 一句话总结
 Thoughtful3D 把 Chain-of-Thought（CoT）推理引入 SDS 式 3D 生成，用「先想后画」的双阶段结构化推理——生成前用 3DBlueprint-CoT 解析语义并把复杂提示拆成分阶段子目标，生成中用 3DRefine-CoT 多轮反思-纠正渲染瑕疵，再配一条跨视图语义外观对齐损失——显著缓解多视图不一致与 Janus 多面/引导坍塌问题，在 text-to-3D 和 image-to-3D 上质量与一致性全面提升。

@@ -13,17 +13,17 @@ tags:
   - "强化学习微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the Faithfulness of Visual Thinking: Measurement and Enhancement
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.23482](https://arxiv.org/abs/2510.23482)  
 **代码**: [https://github.com/EugeneLiu01/Faithful_Thinking_with_Image](https://github.com/EugeneLiu01/Faithful_Thinking_with_Image)  
 **领域**: VLM推理  
-**关键词**: 多模态思维链, 视觉思维忠实度, 因果干预分析, 充分原因模型, 强化学习微调
+**关键词**: 多模态思维链, 视觉思维忠实度, 因果干预分析, 充分原因模型, 强化学习微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/)  
 
 ## 一句话总结
 针对现有交织视觉工具调用的多模态思维链（MCoT）中视觉证据被模型严重漠视、存在“虚假视觉思考”的非忠实性问题，本文提出基于因果干预与外部大模型裁决的双维度忠实度度量准则，并设计了无需人工标注的充分组件原因模型（SCCM）强化微调策略，通过“充分性门控+紧致性乘性奖励”迫使模型生成真正承载因果推断的最小视觉证据。

@@ -13,17 +13,17 @@ tags:
   - "cF1"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DimABSA: Building Multilingual and Multidomain Datasets for Dimensional Aspect-Based Sentiment Analysis
 
-**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.23022](https://arxiv.org/abs/2601.23022)  
 **代码**: https://github.com/DimABSA/DimABSA2026 (有)  
 **领域**: 多语言/翻译  
-**关键词**: ABSA、维度情感、Valence-Arousal、多语言、cF1
+**关键词**: ABSA、维度情感、Valence-Arousal、多语言、cF1  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/)  
 
 ## 一句话总结
 作者构建了首个多语言（6 种语言）多领域（4 个领域）的维度型方面级情感分析数据集 DimABSA（76,958 个 aspect 实例 / 42,590 句），用连续的 valence–arousal 分数取代传统的「正/负/中」三分类，并设计 3 个新子任务和统一指标 cF1，对 6 个开/闭源 LLM 进行了系统评测。

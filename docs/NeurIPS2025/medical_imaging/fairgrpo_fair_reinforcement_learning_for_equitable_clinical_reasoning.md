@@ -14,17 +14,17 @@ tags:
   - "人口统计偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FairGRPO: Fair Reinforcement Learning for Equitable Clinical Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19893](https://arxiv.org/abs/2510.19893)  
 **代码**: 有（匿名链接，含模型权重 FairMedGemma-4B）  
 **领域**: 医学公平性 / 临床推理  
-**关键词**: 公平性, 强化学习, GRPO, 临床推理, 视觉语言模型, 人口统计偏差
+**关键词**: 公平性, 强化学习, GRPO, 临床推理, 视觉语言模型, 人口统计偏差  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
 
 ## 一句话总结
 

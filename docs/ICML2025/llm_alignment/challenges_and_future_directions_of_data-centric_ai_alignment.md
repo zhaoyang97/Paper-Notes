@@ -13,17 +13,17 @@ tags:
   - "feedback reliability"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Challenges and Future Directions of Data-Centric AI Alignment
 
-**网页版**: [https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.01957](https://arxiv.org/abs/2410.01957)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: data-centric alignment, human feedback, RLHF, preference data, feedback reliability
+**关键词**: data-centric alignment, human feedback, RLHF, preference data, feedback reliability  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/)  
 
 ## 一句话总结
 

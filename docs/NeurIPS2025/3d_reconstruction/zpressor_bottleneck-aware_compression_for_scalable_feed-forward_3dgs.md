@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ZPressor: Bottleneck-Aware Compression for Scalable Feed-Forward 3DGS
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23734](https://arxiv.org/abs/2505.23734)  
 **代码**: [项目主页](https://lhmd.top/zpressor)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 前馈式3DGS, 信息瓶颈, 多视角压缩, 新视角合成
+**关键词**: 3D Gaussian Splatting, 前馈式3DGS, 信息瓶颈, 多视角压缩, 新视角合成  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/)  
 
 ## 一句话总结
 从信息瓶颈（Information Bottleneck）原理出发分析前馈式3DGS的容量瓶颈，提出轻量级、与架构无关的ZPressor模块，通过将多视角输入压缩为紧凑的锚点视角表示，使现有模型能扩展到100+输入视角（480P，80GB GPU），在DL3DV-10K和RealEstate10K上持续提升性能。

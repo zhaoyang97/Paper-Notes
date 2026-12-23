@@ -13,17 +13,17 @@ tags:
   - "3D高斯"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Velox: Learning Representations of 4D Geometry and Appearance
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.04527](https://arxiv.org/abs/2605.04527)  
 **代码**: https://apple.github.io/ml-velox (项目主页)  
 **领域**: 重建与渲染  
-**关键词**: 4D表示学习, 动态点云, 动态token, 流匹配, 3D高斯
+**关键词**: 4D表示学习, 动态点云, 动态token, 流匹配, 3D高斯  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/)  
 
 ## 一句话总结
 Velox 用一个 Perceiver 编码器把无结构的时空彩色点云压成一小组"动态token"（>30× 压缩），再用两个互补解码器（流匹配 4D 表面解码器学几何 + 3D 高斯解码器学外观）联合监督，得到一个无需时间对应关系、同时刻画 4D 几何与外观的通用潜在表示，可直接复用到 video-to-4D 生成、3D 跟踪、布料模拟三个下游任务并取得 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "核岭回归"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Benchmarking Is Just Feature Selection and Multiple Regression
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25773](https://arxiv.org/abs/2605.25773)  
 **代码**: [https://github.com/sambowyer/mrmr_eval](https://github.com/sambowyer/mrmr_eval)  
 **领域**: LLM评测  
-**关键词**: 高效评测、子集选择、特征选择、mRMR、核岭回归
+**关键词**: 高效评测、子集选择、特征选择、mRMR、核岭回归  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/)  
 
 ## 一句话总结
 本文将大模型高效基准评测（Efficient Benchmarking）重构为经典的统计学特征选择与多元回归两阶段问题，通过引入基于互信息的最小冗余最大相关算法（mRMR）筛选代表性题目子集，并采用二阶多项式核岭回归拟合子集与全量得分的非线性交互，在二元评测与连续指标上均显著降低预测误差并提升模型排序相关度。

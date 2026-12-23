@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22675](https://arxiv.org/abs/2602.22675)  
 **OpenReview**: [https://openreview.net/forum?id=K5rru6CDQC](https://openreview.net/forum?id=K5rru6CDQC)  
 **领域**: LLM Agent  
-**关键词**: 长程智能体搜索, 并行证据获取, 动态重规划, 上下文管理, 强化学习
+**关键词**: 长程智能体搜索, 并行证据获取, 动态重规划, 上下文管理, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/)  
 
 ## 一句话总结
 针对长程深度搜索智能体依赖串行深度推理导致的显存与延迟瓶颈，SMTL 提出以并行子任务执行与动态重规划替代传统单步链式搜索，结合跨任务合成数据与 RLOO 强化学习，在 BrowseComp 等基准上以减少 70.7% 的交互步数实现了 SOTA 性能。

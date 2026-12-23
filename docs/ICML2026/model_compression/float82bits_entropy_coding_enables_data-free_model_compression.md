@@ -13,17 +13,17 @@ tags:
   - "极限低比特"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Float8@2bits: Entropy Coding Enables Data-Free Model Compression
 
-**网页版**: [https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22787](https://arxiv.org/abs/2601.22787)  
 **代码**: https://github.com/merantix-momentum/entquant  
 **领域**: 模型压缩  
 **关键词**: 后训练量化、熵编码、ANS、数据无关压缩、极限低比特  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/)  
 
 ## 一句话总结
 EntQuant 把权重以 Float8/Int8 精度保留，但在量化阶段额外加一个 $\ell_1$ 正则把权重往低熵方向"对齐"，再用 GPU 上并行的 ANS 熵编码无损压到 2 bit 左右，从而在完全不需要校准数据、10 分钟以内、不做恢复训练的前提下，把 70B LLM 压缩到 8× 以上且推理只慢 1.5–2 倍。

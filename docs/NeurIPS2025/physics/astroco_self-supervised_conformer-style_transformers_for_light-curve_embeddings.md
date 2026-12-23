@@ -14,17 +14,17 @@ tags:
   - "少样本分类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AstroCo: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings
 
-**网页版**: [https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
 **arXiv**: [2509.24134](https://arxiv.org/abs/2509.24134)  
 **代码**: 待公开  
 **领域**: 物理学  
 **关键词**: 自监督学习, Conformer, 光变曲线, 天文时间序列, 掩码重建, 少样本分类  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
 
 ---
 

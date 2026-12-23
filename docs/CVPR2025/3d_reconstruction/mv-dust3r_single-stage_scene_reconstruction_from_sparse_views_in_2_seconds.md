@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MV-DUSt3R(+): Single-Stage Scene Reconstruction from Sparse Views In 2 Seconds
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06974](https://arxiv.org/abs/2412.06974)  
 **代码**: [https://mv-dust3rp.github.io/](https://mv-dust3rp.github.io/) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 多视图重建, 无位姿重建, 前馈网络, 高斯溅射, 新视角合成
+**关键词**: 多视图重建, 无位姿重建, 前馈网络, 高斯溅射, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/)  
 
 ## 一句话总结
 MV-DUSt3R 提出单阶段前馈网络，通过多视图解码器块联合处理任意数量的无位姿输入视图，完全省去 DUSt3R 所需的全局优化，实现比 DUSt3R 快 48~78 倍的场景重建，同时 Chamfer Distance 降低 1.6~3.2 倍；进一步的 MV-DUSt3R+ 引入跨参考视图注意力块，在大场景上进一步提升重建质量。

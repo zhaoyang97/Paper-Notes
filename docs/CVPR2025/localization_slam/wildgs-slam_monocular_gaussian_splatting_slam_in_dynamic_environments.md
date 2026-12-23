@@ -13,17 +13,17 @@ tags:
   - "单目视觉"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WildGS-SLAM: Monocular Gaussian Splatting SLAM in Dynamic Environments
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.03886](https://arxiv.org/abs/2504.03886)  
 **代码**: [https://wildgs-slam.github.io](https://wildgs-slam.github.io)  
 **领域**: 几何匹配与定位  
-**关键词**: SLAM, 3D Gaussian Splatting, 动态环境, 不确定性估计, 单目视觉
+**关键词**: SLAM, 3D Gaussian Splatting, 动态环境, 不确定性估计, 单目视觉  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/)  
 
 ## 一句话总结
 

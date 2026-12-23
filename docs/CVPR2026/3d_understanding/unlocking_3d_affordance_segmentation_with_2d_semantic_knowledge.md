@@ -13,17 +13,17 @@ tags:
   - "DINOv3"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unlocking 3D Affordance Segmentation with 2D Semantic Knowledge
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unlocking_3D_Affordance_Segmentation_with_2D_Semantic_Knowledge_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D可供性分割, 跨模态知识迁移, 2D视觉基础模型, 亲和矩阵对齐, DINOv3
+**关键词**: 3D可供性分割, 跨模态知识迁移, 2D视觉基础模型, 亲和矩阵对齐, DINOv3  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/)  
 
 ## 一句话总结
 针对稀疏点云几何线索不足、3D 编码器缺乏功能语义的问题，本文用 DINOv3 这类 2D 视觉基础模型的语义知识，通过"跨模态亲和迁移"(CMAT) 预训练让 3D 编码器对齐 2D 的 patch 间关系结构，再配一个轻量级提示分割器，在 PIAD/PIADv2/LASO 上以远小于 MLLM 方案的参数量取得 SOTA。

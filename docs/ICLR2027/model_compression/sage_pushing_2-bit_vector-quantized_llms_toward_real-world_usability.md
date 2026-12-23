@@ -14,18 +14,18 @@ tags:
   - "CUDA 内核"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14745](https://arxiv.org/abs/2610.14745)  
 **OpenReview**: [https://openreview.net/forum?id=K6mOMIOghl](https://openreview.net/forum?id=K6mOMIOghl)  
 **代码**: [https://github.com/Zincwolf/sage](https://github.com/Zincwolf/sage)  
 **领域**: 模型压缩  
-**关键词**: 2-bit 量化, 向量量化, 后训练量化, 通道分组, 自适应比特分配, CUDA 内核
+**关键词**: 2-bit 量化, 向量量化, 后训练量化, 通道分组, 自适应比特分配, CUDA 内核  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/)  
 
 ## 一句话总结
 SAGE 提出面向球面 2-bit 向量量化的能量分层分组（ESG）与逐矩阵自适应比特分配（ABS），配合融合 CUDA 推理内核，在 5 个主流 LLM 的 6 项真实生成基准上刷新 2-bit VQ 的 SOTA（Qwen3-30B-A3B 保留 95.3% 的 BF16 均分），并在 RTX 4090 上实现相对 FP16 最高 2.55× 的非流式端到端加速。

@@ -13,17 +13,17 @@ tags:
   - "策略初始化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Aligning LLMs with Biomedical Knowledge using Balanced Fine-Tuning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/](https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.21075](https://arxiv.org/abs/2511.21075)  
 **代码**: [https://github.com/TencentAILabHealthcare/BFT](https://github.com/TencentAILabHealthcare/BFT)  
 **领域**: 医学图像  
-**关键词**: 生物医学大模型、平衡微调、认知不确定性、局部组归一化、策略初始化
+**关键词**: 生物医学大模型、平衡微调、认知不确定性、局部组归一化、策略初始化  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/](https://papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/)  
 
 ## 一句话总结
 针对生物医学文本中密集低置信度区间富集关键实体与因果链的特有不确定性结构，本文提出双尺度平衡微调（BFT），通过局部组归一化 token 重加权与序列级极值困难样本调度，在保持训练稳定性的同时充分保留领域知识，为下游稀疏奖励强化学习与生物表征构建提供了强鲁棒初始化。

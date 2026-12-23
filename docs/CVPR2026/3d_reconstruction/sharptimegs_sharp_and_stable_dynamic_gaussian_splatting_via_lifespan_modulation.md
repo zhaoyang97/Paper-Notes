@@ -13,17 +13,17 @@ tags:
   - "静动平衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SharpTimeGS: Sharp and Stable Dynamic Gaussian Splatting via Lifespan Modulation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_SharpTimeGS_Sharp_and_Stable_Dynamic_Gaussian_Splatting_via_Lifespan_Modulation_CVPR_2026_paper.html)  
 **代码**: https://liaozhanfeng.github.io/SharpTimeGS（项目页）  
 **领域**: 重建与渲染  
-**关键词**: 动态高斯泼溅, 4D重建, 生命期建模, 新视角合成, 静动平衡
+**关键词**: 动态高斯泼溅, 4D重建, 生命期建模, 新视角合成, 静动平衡  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/)  
 
 ## 一句话总结
 SharpTimeGS 给每个 4D 高斯基元加一个可学习的"生命期"（lifespan）参数，用它把时间可见性从钟形高斯衰减改成"平顶"轮廓、并调制运动幅度，让长寿命静态点几乎不漂移、短寿命动态点保留充分运动，再配合生命期-速度感知的稠密化与速度感知初始化，在统一表示下同时拍清静态背景和快速动态，达到 SOTA 且 4K@100FPS 实时渲染。

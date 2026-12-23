@@ -14,17 +14,17 @@ tags:
   - "Mean Teacher"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Healthcare Insurance Fraud Detection via Continual Fiedler Vector Graph Model
 
-**网页版**: [https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/](https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZWDvIKMkMG](https://openreview.net/forum?id=ZWDvIKMkMG)  
 **代码**: [https://github.com/yhzhang1309/ConFVG](https://github.com/yhzhang1309/ConFVG)  
 **领域**: 图学习  
 **关键词**: 欺诈检测, 谱图理论, Fiedler 向量, 图自编码器, 在线持续学习, Mean Teacher  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/](https://papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/)  
 
 ## 一句话总结
 ConFVG 用图拉普拉斯的第二小特征向量（Fiedler 向量）指导图自编码器的掩码策略来在标签稀缺时学结构感知表征，再用子图注意力融合 + Mean Teacher 在无标签的在线流里持续适应不断变化的欺诈模式，实现医保欺诈的实时检测。

@@ -13,17 +13,17 @@ tags:
   - "图神经网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAG-GNN: Semantic-Aware Guided GNN for Descriptor-Free 2D-3D Matching
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SAG-GNN_Semantic-Aware_Guided_GNN_for_Descriptor-Free_2D-3D_Matching_CVPR_2026_paper.html)  
 **代码**: https://github.com/tinxu0203/SAG-GNN  
 **领域**: 几何匹配与定位  
-**关键词**: 2D-3D匹配, 视觉定位, 描述子无关匹配, 语义先验, 图神经网络
+**关键词**: 2D-3D匹配, 视觉定位, 描述子无关匹配, 语义先验, 图神经网络  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/)  
 
 ## 一句话总结
 SAG-GNN 把开放词表语义分割得到的「低维语义概率分布」作为额外先验注入到 descriptor-free 的 2D-3D 匹配中，用一个双向对齐融合块把语义与几何特征互相校准、再用语义相似度调制跨模态注意力，在几乎不增加存储的前提下把 MegaDepth / Cambridge 上的匹配与定位精度大幅提升（位姿误差较 A2-GNN 约降 50%）。

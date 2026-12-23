@@ -13,17 +13,17 @@ tags:
   - "注册引导注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Feed-forward Gaussian Registration for Head Avatar Creation and Editing
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Prinzler_Feed-forward_Gaussian_Registration_for_Head_Avatar_Creation_and_Editing_CVPR_2026_paper.html)  
 **代码**: 有（项目主页发布代码与模型权重）  
 **领域**: 人体理解  
 **关键词**: 高斯泼溅, 头部化身, 稠密语义对应, 前馈注册, 注册引导注意力  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/)  
 
 ## 一句话总结
 MATCH 用一个 transformer 在 0.5 秒内从标定多视角图像直接前馈预测出"处于稠密语义对应下的高斯泼溅纹理"，绕开了传统头部化身流程里耗时数小时到一天的网格跟踪与逐主体优化，并把这种跨主体/跨表情的对应直接用于头像创建、插值、语义编辑和表情迁移。

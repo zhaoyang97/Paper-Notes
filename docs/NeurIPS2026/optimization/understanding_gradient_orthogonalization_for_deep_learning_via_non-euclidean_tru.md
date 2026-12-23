@@ -13,16 +13,16 @@ tags:
   - "权重衰减"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding Gradient Orthogonalization for Deep Learning via Non-Euclidean Trust-Region Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2503.12645](https://arxiv.org/abs/2503.12645)  
 **领域**: 优化算法 / Optimization  
-**关键词**: 梯度正交化, Muon优化器, 非欧几里得置信域, 谱范数, 权重衰减
+**关键词**: 梯度正交化, Muon优化器, 非欧几里得置信域, 谱范数, 权重衰减  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/)  
 
 ## 一句话总结
 本文首次建立了梯度正交化方法（如Muon）与非欧几里得谱范数置信域优化之间的理论等价性，提出了带动量、权重衰减及外推的统一随机算法框架，并给出了非凸、星凸与二阶光滑设定下的收敛率分析。

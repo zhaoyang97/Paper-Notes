@@ -14,16 +14,16 @@ tags:
   - "无监督学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unsupervised 3D Motion Estimation Using Event Camera
 
-**网页版**: [https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Unsupervised_3d_Motion_Estimation_Using_Event_Camera_CVPR_2026_paper.html)  
 **领域**: 其他  
-**关键词**: 事件相机, 3D运动估计, 光流, 深度运动, 对比度最大化, 无监督学习
+**关键词**: 事件相机, 3D运动估计, 光流, 深度运动, 对比度最大化, 无监督学习  
+**网页版**: [https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/)  
 
 ## 一句话总结
 利用事件相机在不同投影轴上呈现的膨胀/收缩条纹隐含深度变化这一线索，本文推导出光流散度与"深度运动"（motion in depth）之间的解析关系做初值、再用一个方向膨胀调制模块（DEM）细化，最后把深度运动写进事件级 warping 并用对比度最大化联合优化，从而完全无监督地同时估计 2D 光流与沿视线方向的运动，在 CarlaEvent3D 上取得了远超无监督基线的精度。

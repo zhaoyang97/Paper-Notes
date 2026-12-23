@@ -12,17 +12,17 @@ tags:
   - "低损失路径"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Connecting Independently Trained Modes via Layer-Wise Connectivity
 
-**网页版**: [https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/](https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/)  
 **会议**: ICML2026  
 **arXiv**: [2505.02604](https://arxiv.org/abs/2505.02604)  
 **代码**: https://github.com/twoentartian/DFL_torch  
 **领域**: 优化理论  
 **关键词**: 模态连通性, 损失景观, 方差球, 逐层连接, 低损失路径  
+**网页版**: [https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/](https://papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/)  
 
 ## 一句话总结
 

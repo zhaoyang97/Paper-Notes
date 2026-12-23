@@ -13,16 +13,16 @@ tags:
   - "Post 对应问题"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TranSMT: Joint Semantic Reasoning for String Transformation Constraints
 
-**网页版**: [https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/](https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.09621](https://arxiv.org/abs/2612.09621)  
 **领域**: 优化/理论  
 **关键词**: SMT 字符串求解、全局替换、带守卫语义契约、因子流、Post 对应问题  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/](https://papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/)  
 
 ## 一句话总结
 

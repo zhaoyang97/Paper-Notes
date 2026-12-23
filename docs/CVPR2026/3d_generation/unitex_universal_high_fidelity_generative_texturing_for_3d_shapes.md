@@ -13,17 +13,17 @@ tags:
   - "LoRA微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniTEX: Universal High Fidelity Generative Texturing for 3D Shapes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_UniTEX_Universal_High_Fidelity_Generative_Texturing_for_3D_Shapes_CVPR_2026_paper.html)  
 **代码**: https://github.com/HKUST-SAIL/UniTEX  
 **领域**: 3D生成与编辑  
-**关键词**: 3D纹理生成, 纹理函数, UV无关, 扩散Transformer, LoRA微调
+**关键词**: 3D纹理生成, 纹理函数, UV无关, 扩散Transformer, LoRA微调  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/)  
 
 ## 一句话总结
 UniTEX 用一个两阶段框架给任意 3D 网格"上色"：第一阶段用 LoRA 高效微调大规模 2D 扩散 Transformer（Flux）生成六视角无光照贴图，第二阶段抛弃传统 UV 贴图、改用一个直接在 3D 空间回归纹理的 Large Texturing Model（LTM），配合把表面颜色外扩成体积场的"纹理函数（Texture Function）"作监督，从而在艺术家网格和 AI 生成网格上都拿到更完整、更高保真的纹理。

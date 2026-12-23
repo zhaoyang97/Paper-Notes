@@ -13,17 +13,17 @@ tags:
   - "supply chain attack"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beware Untrusted Simulators -- Reward-Free Backdoor Attacks in Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05089](https://arxiv.org/abs/2602.05089)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: backdoor attack, reinforcement-learning, simulator security, reward-free, supply chain attack
+**关键词**: backdoor attack, reinforcement-learning, simulator security, reward-free, supply chain attack  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/)  
 
 ## 一句话总结
 提出 Daze 攻击——恶意模拟器开发者无需访问或修改智能体的奖励函数，仅通过操控状态转移来植入后门：智能体在触发状态下不执行目标动作时被迫执行随机动作（"眩晕"），从而在理论上保证攻击成功且隐蔽，并首次在真实机器人硬件上演示了 RL 后门攻击。

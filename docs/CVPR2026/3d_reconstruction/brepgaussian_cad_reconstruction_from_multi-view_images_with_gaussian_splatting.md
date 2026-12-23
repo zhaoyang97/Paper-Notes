@@ -13,17 +13,17 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BRepGaussian: CAD Reconstruction from Multi-View Images with Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21105](https://arxiv.org/abs/2602.21105)  
 **代码**: 即将开源 (待接收后发布)  
 **领域**: 重建与渲染  
-**关键词**: CAD重建, B-rep, 高斯泼溅, 参数化表面拟合, 对比学习
+**关键词**: CAD重建, B-rep, 高斯泼溅, 参数化表面拟合, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "提示学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UPP: Unified Point-Level Prompting for Robust Point Cloud Analysis
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/](https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18997](https://arxiv.org/abs/2507.18997)  
 **代码**: [GitHub](https://github.com/zhoujiahuan1991/ICCV2025-UPP)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云分析, 参数高效微调, 去噪, 补全, 提示学习
+**关键词**: 点云分析, 参数高效微调, 去噪, 补全, 提示学习  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/](https://papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/)  
 
 ## 一句话总结
 

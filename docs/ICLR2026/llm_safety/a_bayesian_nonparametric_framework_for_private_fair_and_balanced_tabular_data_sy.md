@@ -15,17 +15,17 @@ tags:
   - "互信息正则"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Bayesian Nonparametric Framework for Private, Fair, and Balanced Tabular Data Synthesis
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j0czDrEnFc](https://openreview.net/forum?id=j0czDrEnFc)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 差分隐私, 公平性, 类别平衡, 贝叶斯非参数, Dirichlet 过程, VAE-GAN, 互信息正则  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/)  
 
 ## 一句话总结
 本文把条件式 VAE-GAN 生成器嵌入贝叶斯非参数学习（BNPL）框架，用 Dirichlet 过程做全局隐私、用 copula 基测度做逐列局部隐私、用 BNP 互信息正则做公平、用 KL 散度做类别平衡，**首次在一个有理论保证的统一框架里同时处理隐私、公平、类别不平衡三个约束，并支持非二值敏感属性**。

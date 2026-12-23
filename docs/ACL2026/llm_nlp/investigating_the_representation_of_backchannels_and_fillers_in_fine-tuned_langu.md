@@ -13,17 +13,17 @@ tags:
   - "对话语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Investigating the Representation of Backchannels and Fillers in Fine-tuned Language Models
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/](https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.20237](https://arxiv.org/abs/2509.20237)  
 **代码**: https://github.com/colalao/discourse_markers (有)  
 **领域**: LLM 其他  
-**关键词**: backchannel, filler, 微调, silhouette 聚类, 对话语言模型
+**关键词**: backchannel, filler, 微调, silhouette 聚类, 对话语言模型  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/](https://papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/)  
 
 ## 一句话总结
 论文在英日双语口语对话语料上用 MASK / NTP / TTP 三种微调任务训练 BERT / GPT-2 / TurnGPT / LLaMA-3 8B / Qwen-3 8B，再用 t-SNE 可视化和 silhouette 聚类量化"哼哈词"（backchannel 如 *uh-huh*）和"语气词"（filler 如 *um*）的表征质量；发现微调能让这些被视为"语义漂白"的功能词在嵌入空间里被显著区分开，并让模型在 NLG 生成时自然地说出多种 backchannel/filler，向"像人一样对话的 LM"迈出可量化的第一步。

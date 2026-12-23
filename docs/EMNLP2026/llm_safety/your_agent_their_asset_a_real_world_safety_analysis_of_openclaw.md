@@ -13,16 +13,16 @@ tags:
   - "演化与安全权衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.938/)  
 **领域**: 安全  
-**关键词**: 个人AI智能体安全, 状态投毒攻击, CIK分类体系, 真实环境评测, 演化与安全权衡
+**关键词**: 个人AI智能体安全, 状态投毒攻击, CIK分类体系, 真实环境评测, 演化与安全权衡  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/)  
 
 ## 一句话总结
 本文针对前沿个人智能体 OpenClaw 构建了首个真实部署环境下的安全评测基准 CIK-Bench，将智能体持久化状态解构为能力、身份与知识（CIK）三维体系，揭示了状态投毒可将攻击成功率由 24.6% 推高至 64%–74%，并指明当前架构中演化机制与安全防御之间的核心权衡冲突。

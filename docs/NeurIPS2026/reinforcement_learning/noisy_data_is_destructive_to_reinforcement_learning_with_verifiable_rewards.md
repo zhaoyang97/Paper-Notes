@@ -13,19 +13,19 @@ tags:
   - "数学推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Noisy Data is Destructive to Reinforcement Learning with Verifiable Rewards
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.16140](https://arxiv.org/abs/2603.16140)  
 **OpenReview**: [https://openreview.net/forum?id=UY4F6bcSSP](https://openreview.net/forum?id=UY4F6bcSSP)  
 **论文**: [https://arxiv.org/abs/2603.16140](https://arxiv.org/abs/2603.16140)  
 **代码**: [https://github.com/uiuc-kang-lab/noisy-rlvr](https://github.com/uiuc-kang-lab/noisy-rlvr)  
 **领域**: 强化学习  
-**关键词**: 强化学习验证奖励, 标注噪声, 数据质量, GRPO, 确认偏差循环
+**关键词**: 强化学习验证奖励, 标注噪声, 数据质量, GRPO, 确认偏差循环  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/)  
 
 ## 一句话总结
 针对近期学术界认为可验证奖励强化学习（RLVR）对标注噪声具有强鲁棒性的结论，本文通过严谨的多阶段数据重验证流水线指出前序研究所用“100% 噪声数据”存在严重的真实正确标签污染（污染率达 16.4%）；在剔除污染构建真正无污染的噪声数据集后，系统实证表明噪声数据对 RLVR 具有破坏性影响，现有算法改进无法弥补真实噪声带来的性能崩塌，且真实世界标注错误会导致 5–12% 的严重性能损失。

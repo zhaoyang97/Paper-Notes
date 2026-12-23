@@ -13,18 +13,18 @@ tags:
   - "线性极小化预言机"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Muon Dynamics as a Spectral Wasserstein Flow
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.04891](https://arxiv.org/abs/2604.04891)  
 **OpenReview**: [https://openreview.net/forum?id=sqPfZgXVES](https://openreview.net/forum?id=sqPfZgXVES)  
 **代码**: [https://github.com/gpeyre/muon-dynamics](https://github.com/gpeyre/muon-dynamics)  
 **领域**: 优化/理论  
-**关键词**: Muon优化器, 谱Wasserstein距离, 均值场动力学, 梯度流, 线性极小化预言机
+**关键词**: Muon优化器, 谱Wasserstein距离, 均值场动力学, 梯度流, 线性极小化预言机  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/)  
 
 ## 一句话总结
 本文为以 Muon 为代表的谱归一化优化器构建了严格的无限宽均值场数学框架，通过在正半定锥上引入单调谱度规建立谱 Wasserstein 距离，证明了归一化均值场 PDE 本质上正是该传输度规下的最大斜率梯度流。

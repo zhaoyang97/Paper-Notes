@@ -13,17 +13,17 @@ tags:
   - "大模型家族"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/](https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.03893](https://arxiv.org/abs/2608.03893)  
 **论文**: [arXiv:2608.03893](https://arxiv.org/abs/2608.03893)  
 **领域**: LLM 效率  
-**关键词**: KV Cache 跨模型复用, Prefill 加速, 岭回归闭式解, 内容空间解耦, 大模型家族
+**关键词**: KV Cache 跨模型复用, Prefill 加速, 岭回归闭式解, 内容空间解耦, 大模型家族  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/](https://papernotes.org/NeurIPS2026/llm_efficiency/cross-model_kv_cache_transfer_in_llm_families_a_closed-form_linear_mapping_for_p/)  
 
 ## 一句话总结
 针对同家族多尺度大模型在级联路由或会话切换时接收端重新计算 Prefill 的高昂延迟，本文提出一种基于逐头闭式岭回归的跨模型 KV 缓存传输方法，通过跨层贪心筛选与 RoPE 解耦，无需梯度训练即可复用源模型 KV 缓存，在保持 73%–98% 准确率的同时实现 2.7–25 倍 Prefill 加速。

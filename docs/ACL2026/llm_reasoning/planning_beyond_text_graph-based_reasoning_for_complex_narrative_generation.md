@@ -13,17 +13,17 @@ tags:
   - "多agent迭代优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Planning Beyond Text: Graph-based Reasoning for Complex Narrative Generation
 
-**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/](https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.21253](https://arxiv.org/abs/2604.21253)  
 **代码**: 无  
 **领域**: Reasoning  
-**关键词**: 叙事生成, 图结构推理, 事件图, 角色图, 多agent迭代优化
+**关键词**: 叙事生成, 图结构推理, 事件图, 角色图, 多agent迭代优化  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/](https://papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/)  
 
 ## 一句话总结
 本文提出 PLOTTER 框架，首次将叙事规划从文本表示转移到图结构表示（事件图+角色图），通过多 agent 的 Evaluate-Plan-Revise 迭代循环在图拓扑上诊断和修复叙事缺陷，在叙事性、角色塑造、戏剧张力等维度上显著优于现有方法。

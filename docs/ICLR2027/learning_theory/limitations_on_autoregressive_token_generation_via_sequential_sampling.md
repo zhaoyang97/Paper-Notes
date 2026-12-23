@@ -13,17 +13,17 @@ tags:
   - "密码学下界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Limitations on Autoregressive Token Generation via Sequential Sampling
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14615](https://arxiv.org/abs/2610.14615)  
 **OpenReview**: [https://openreview.net/forum?id=uMSfj7qk4w](https://openreview.net/forum?id=uMSfj7qk4w)  
 **领域**: 学习理论  
-**关键词**: 自回归生成, 顺序采样器, 插入式采样, 伪熵, 密码学下界
+**关键词**: 自回归生成, 顺序采样器, 插入式采样, 伪熵, 密码学下界  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/)  
 
 ## 一句话总结
 本文用随机布尔电路刻画自回归与插入式 token 生成的计算能力边界，证明了 $k$ 位私有状态可在 $O(2^k)$ 规模开销下消除、插入式采样在表达力上严格强于任意固定顺序的顺序采样（甚至能无状态采样 PRG），并由此推出小状态自回归模型无法完成伪随机生成、公钥加密与公钥隐写等密码学任务。

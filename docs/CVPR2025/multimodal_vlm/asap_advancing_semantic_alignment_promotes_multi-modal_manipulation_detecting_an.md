@@ -9,15 +9,15 @@ tags:
   - 对比学习
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ASAP: Advancing Semantic Alignment for Multi-Modal Manipulation Detection
 
-**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/)  
 **会议**: CVPR 2025  
 **机构**: 合肥工业大学  
 **关键词**: 多模态篡改检测、语义对齐、大模型辅助、交叉注意力  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/)  
 
 ## 一句话总结
 

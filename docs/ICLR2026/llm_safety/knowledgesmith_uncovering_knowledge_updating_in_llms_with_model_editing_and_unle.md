@@ -13,17 +13,17 @@ tags:
   - "评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KnowledgeSmith: Uncovering Knowledge Updating in LLMs with Model Editing and Unlearning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/](https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=znnA2Opw6v](https://openreview.net/forum?id=znnA2Opw6v)  
 **代码**: [https://github.com/AIFrontierLab/KnowledgeSmith](https://github.com/AIFrontierLab/KnowledgeSmith)  
 **领域**: 安全  
 **关键词**: 知识编辑, 机器遗忘, 知识图谱, 一致性-容量权衡, 传播不对称, 评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/](https://papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/)  
 
 ## 一句话总结
 本文提出 KnowledgeSmith，把"知识编辑"和"机器遗忘"统一为同一个约束优化问题，并用知识图谱自动生成跨层级（根/中间/叶）、跨数据规模的大规模评测基准，系统揭示了 LLM 知识更新中的传播不对称、一致性-容量权衡、学科依赖等一系列反直觉现象。

@@ -7,16 +7,16 @@ tags:
   - "人体理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MemoryTalker: Personalized Speech-Driven 3D Facial Animation via Audio-Guided Stylization
 
-- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/](https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/)
 - **会议**: ICCV 2025
 - **arXiv**: [2507.20562](https://arxiv.org/abs/2507.20562)
 - **领域**: 3D视觉
 - **关键词**: Speech-Driven 3D Facial Animation, Memory Network, Speaking Style, Personalization, Key-Value Memory
+- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/](https://papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/)
 
 ## 一句话总结
 

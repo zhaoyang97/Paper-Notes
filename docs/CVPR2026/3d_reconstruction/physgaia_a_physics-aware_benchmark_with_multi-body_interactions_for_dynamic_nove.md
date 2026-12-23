@@ -13,17 +13,17 @@ tags:
   - "物理参数评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhysGaia: A Physics-Aware Benchmark with Multi-Body Interactions for Dynamic Novel View Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.02794](https://arxiv.org/abs/2506.02794)  
 **代码**: [https://cv.snu.ac.kr/research/PhysGaia/](https://cv.snu.ac.kr/research/PhysGaia/)  
 **领域**: 重建与渲染  
-**关键词**: 物理感知基准、动态新视角合成、多体交互、4D高斯溅射、物理参数评估
+**关键词**: 物理感知基准、动态新视角合成、多体交互、4D高斯溅射、物理参数评估  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/)  
 
 ## 一句话总结
 PhysGaia 构建了一个包含 17 个场景的物理感知基准数据集，涵盖液体/气体/织物/流变物质等多种材料的多体交互，提供 3D 粒子轨迹和物理参数（如粘度）的 ground truth，并提出 Trajectory Distance (TD) 和 AUOP 两个新指标来量化 4DGS 方法的物理真实性，揭示了现有 DyNVS 方法在物理推理上的严重不足。

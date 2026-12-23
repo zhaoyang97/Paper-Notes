@@ -13,17 +13,17 @@ tags:
   - "外部随机数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gacha Decoding: Eliciting Diverse Generations Through Instruction Following
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/](https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01382](https://arxiv.org/abs/2610.01382)  
 **OpenReview**: [https://openreview.net/forum?id=MALCeMr8iJ](https://openreview.net/forum?id=MALCeMr8iJ)  
 **领域**: LLM 其他  
-**关键词**: 多样性解码, 指令遵循, 推理时规划, 语义空间采样, 外部随机数
+**关键词**: 多样性解码, 指令遵循, 推理时规划, 语义空间采样, 外部随机数  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/](https://papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/)  
 
 ## 一句话总结
 本文提出推理时解码框架 Gacha Decoding，将大语言模型的生成多样性重构为指令遵循问题，通过在语义思路空间内自回归地“模型枚举候选 + 外部随机数均匀抽取”来规划回复，在同等质量下实现最高 2.4 倍于次优基线的 Vendi 多样性提升，并逆转了模型能力越强多样性越低的传统权衡。

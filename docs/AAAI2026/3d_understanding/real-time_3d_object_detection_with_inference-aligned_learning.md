@@ -15,17 +15,17 @@ tags:
   - "实时"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Real-Time 3D Object Detection with Inference-Aligned Learning
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.16140](https://arxiv.org/abs/2511.16140)  
 **代码**: [GitHub](https://github.com/zhaocy-ai/sr3d)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D 目标检测, 点云, indoor scene, 最优传输, label assignment, 自蒸馏, 实时
+**关键词**: 3D 目标检测, 点云, indoor scene, 最优传输, label assignment, 自蒸馏, 实时  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/)  
 
 ## 一句话总结
 

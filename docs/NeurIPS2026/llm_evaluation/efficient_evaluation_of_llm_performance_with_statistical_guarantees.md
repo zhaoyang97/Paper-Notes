@@ -12,17 +12,17 @@ tags:
   - "方差缩减"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Evaluation of LLM Performance with Statistical Guarantees
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.20251](https://arxiv.org/abs/2601.20251)  
 **代码**: [https://github.com/skbwu/efficiently-evaluating-llms](https://github.com/skbwu/efficiently-evaluating-llms)  
 **领域**: LLM评测  
-**关键词**: LLM评测, 有限总体推断, 主动推断, 贝叶斯因子模型, 方差缩减
+**关键词**: LLM评测, 有限总体推断, 主动推断, 贝叶斯因子模型, 方差缩减  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/)  
 
 ## 一句话总结
 本文提出因子化主动查询（FAQ）与主动式推断（PAI）框架，通过历史性能贝叶斯因子分解与方差缩减-主动学习混合采样，在保证频率学派严谨置信区间覆盖率的前提下，仅用多达 5 倍更少的评测查询量即可达到全量评测的置信区间精度。

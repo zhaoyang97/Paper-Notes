@@ -13,17 +13,17 @@ tags:
   - "免解码通信"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.11676](https://arxiv.org/abs/2608.11676)  
 **代码**: [https://github.com/WooseongYang/XBridge](https://github.com/WooseongYang/XBridge)  
 **领域**: 其他  
-**关键词**: 异构大模型通信, 多智能体系统, 隐空间桥接, 实体绑定, 免解码通信
+**关键词**: 异构大模型通信, 多智能体系统, 隐空间桥接, 实体绑定, 免解码通信  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/](https://papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/)  
 
 ## 一句话总结
 提出了首个面向异构 LLM 多智能体协作的免解码双通道通信协议 XBridge，通过词汇锚点映射确定性对齐实体身份并借助门控交叉注意力桥接隐层上下文富化，在三大模型族和七大基准上超越自然语言通信 14.3~21.4 个百分点并取得 11 倍推理加速。

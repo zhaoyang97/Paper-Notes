@@ -13,17 +13,17 @@ tags:
   - "robust backdoor injection"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Angel or Demon: Investigating the Plasticity Interventions' Impact on Backdoor Threats in Deep Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/](https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14587](https://arxiv.org/abs/2605.14587)  
 **代码**: <https://github.com/maoubo/Plasticity>  
 **领域**: 安全  
-**关键词**: DRL backdoor, plasticity intervention, SAM, loss landscape sharpness, robust backdoor injection
+**关键词**: DRL backdoor, plasticity intervention, SAM, loss landscape sharpness, robust backdoor injection  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/](https://papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/)  
 
 ## 一句话总结
 作者首次系统评估 7 种主流可塑性干预 (SAM/Shrink&Perturb/Weight Clip/SN/WD/LN/ReDo) 对深度强化学习 (DRL) 后门攻击的影响 (14,664 个实验)，发现只有 SAM 是"恶魔"——能显著加剧后门威胁；据此提出"Sweeper-Converter-Connector" 鲁棒后门注入框架并给出基于 loss landscape 锐度的检测信号。

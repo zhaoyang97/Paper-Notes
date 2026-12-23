@@ -14,18 +14,18 @@ tags:
   - "Muon 优化器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When and Why SignSGD Outperforms SGD: A Theoretical Study Based on $\ell_1$-norm Lower Bounds
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06615](https://arxiv.org/abs/2605.06615)  
 **OpenReview**: [https://openreview.net/forum?id=Up1I1hhYE6](https://openreview.net/forum?id=Up1I1hhYE6)  
 **代码**: [https://github.com/Dingzhen230/SignSGD_Outperforms_SGD](https://github.com/Dingzhen230/SignSGD_Outperforms_SGD)  
 **领域**: 优化/理论  
 **关键词**: SignSGD, 随机优化, 复杂度下界, $\ell_1$ 范数平稳性, 稀疏噪声, Muon 优化器  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/)  
 
 ## 一句话总结
 论文打破了传统 $\ell_2$ 欧氏几何下 SGD 极小化极大最优的理论壁垒，建立了契合符号更新特性的 $\ell_\infty$ 平滑与可分噪声理论框架，首次从理论上证明 SignSGD 相比 SGD 能在稀疏噪声下取得高达 $d$ 倍的维度复杂度加速，并将该框架通过 SVD 动态同构完美推广至矩阵优化器 Muon。

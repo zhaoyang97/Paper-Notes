@@ -13,17 +13,17 @@ tags:
   - "4D生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DynamicTree: Interactive Real Tree Animation via Sparse Voxel Spectrum
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DynamicTree_Interactive_Real_Tree_Animation_via_Sparse_Voxel_Spectrum_CVPR_2026_paper.html)  
 **代码**: 项目主页 https://dynamictree-dev.github.io/DynamicTree.github.io/ （代码待确认）  
 **领域**: 3D生成与编辑  
 **关键词**: 树木动画, 3D高斯泼溅, 稀疏体素谱, 模态分析, 4D生成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/)  
 
 ## 一句话总结
 把真实扫描的 3DGS 树的运动压缩成一组"稀疏体素 + 频域谱"，用前馈扩散一次性生成长时网格运动再驱动高斯，既避免了 4D 生成方法的时空不一致、又比 MPM 物理仿真快百倍，还能用这套谱当模态基做约 18ms/帧的实时拖拽交互。

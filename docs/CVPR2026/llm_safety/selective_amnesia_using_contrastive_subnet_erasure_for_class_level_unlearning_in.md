@@ -13,17 +13,17 @@ tags:
   - "跨数据集评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Selective Amnesia using Contrastive Subnet Erasure for Class Level Unlearning in Vision Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/](https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pramanik_Selective_Amnesia_using_Contrastive_Subnet_Erasure_for_Class_Level_Unlearning_CVPR_2026_paper.html)  
 **代码**: https://github.com/VishalPramanik/CSE  
 **领域**: 安全  
-**关键词**: 概念遗忘, 类级 unlearning, 通道编辑, 广义特征分析, 跨数据集评估
+**关键词**: 概念遗忘, 类级 unlearning, 通道编辑, 广义特征分析, 跨数据集评估  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/](https://papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/)  
 
 ## 一句话总结
 CSE 针对预训练视觉模型的"类级概念遗忘"——让模型彻底认不出某一整个语义类别（而非只忘掉具体训练样本），它不训练、不改任务头，而是用对比子网发现找出对目标类最负责的一小撮通道、做校准衰减并代数折叠进下一层，实现零推理开销、稳定且更少误伤非目标类的遗忘。

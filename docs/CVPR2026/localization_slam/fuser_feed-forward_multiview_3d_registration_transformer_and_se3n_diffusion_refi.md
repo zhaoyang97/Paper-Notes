@@ -13,17 +13,17 @@ tags:
   - "2D先验迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09373](https://arxiv.org/abs/2512.09373)  
 **代码**: https://github.com/Jiang-HB/FUSER （有）  
 **领域**: 几何匹配与定位  
-**关键词**: 多视角配准, 前馈Transformer, 位姿同步, SE(3) 扩散, 2D先验迁移
+**关键词**: 多视角配准, 前馈Transformer, 位姿同步, SE(3) 扩散, 2D先验迁移  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/)  
 
 ## 一句话总结
 FUSER 把"多视角点云配准"从传统的"逐对匹配 + 位姿图同步"两段式流水线，改造成一次前馈推理：把所有扫描一起塞进一个紧凑潜空间联合推理、直接回归每个扫描的全局位姿，再用一个在联合 SE(3)$^N$ 空间上的扩散模型 FUSER-DF 做精修；在 ScanNet/3DMatch/ArkitScenes 上精度大幅领先，且把单序列耗时从几百上千秒降到秒级。

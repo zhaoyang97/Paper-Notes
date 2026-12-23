@@ -13,17 +13,17 @@ tags:
   - "基础模型探针"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Eval3D: Interpretable and Fine-grained Evaluation for 3D Generation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.18509](https://arxiv.org/abs/2504.18509)  
 **代码**: [https://eval3d.github.io/](https://eval3d.github.io/)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成评估, 可解释性指标, 语义一致性, 几何一致性, 基础模型探针
+**关键词**: 3D生成评估, 可解释性指标, 语义一致性, 几何一致性, 基础模型探针  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "编码器-解码器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffusionFF: A Diffusion-based Framework for Joint Face Forgery Detection and Fine-Grained Artifact Localization
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/](https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_DiffusionFF_A_Diffusion-based_Framework_for_Joint_Face_Forgery_Detection_and_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 安全  
 **关键词**: 人脸伪造检测, 伪迹定位, 扩散模型, DSSIM图, 编码器-解码器  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/](https://papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/)  
 
 ## 一句话总结
 DiffusionFF 把一个预训练的伪造检测器当"伪迹编码器"、把去噪扩散模型当"伪迹解码器"，以多尺度伪造特征为条件，逐步生成细粒度的 DSSIM 伪迹定位图，再把这张图融回检测器做分类，同时拿下检测与定位两个任务的 SOTA。

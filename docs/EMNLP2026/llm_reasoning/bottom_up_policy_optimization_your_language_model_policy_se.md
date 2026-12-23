@@ -14,17 +14,17 @@ tags:
   - "数学推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1173/)  
 **代码**: [https://github.com/Trae1ounG](https://github.com/Trae1ounG)  
 **领域**: LLM 推理  
 **关键词**: 强化学习、内部策略分解、残差流、自底向上优化、数学推理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/)  
 
 ## 一句话总结
 

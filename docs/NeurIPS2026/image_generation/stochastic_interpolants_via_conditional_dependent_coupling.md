@@ -13,16 +13,16 @@ tags:
   - "像素空间生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stochastic Interpolants via Conditional Dependent Coupling
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.23122](https://arxiv.org/abs/2509.23122)  
 **领域**: 图像生成  
-**关键词**: 随机插值, 条件相关耦合, 多阶段流匹配, 扩散Transformer, 像素空间生成
+**关键词**: 随机插值, 条件相关耦合, 多阶段流匹配, 扩散Transformer, 像素空间生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/)  
 
 ## 一句话总结
 本文提出基于条件相关耦合（Conditional Dependent Coupling, CDC）的多阶段流匹配框架 CDC-FM，以单一统一的 Diffusion Transformer 在像素空间实现从粗到细的高保真生成与端到端优化，显著降低传输代价与推理时间并在 ImageNet-256 上取得 1.81 FID。

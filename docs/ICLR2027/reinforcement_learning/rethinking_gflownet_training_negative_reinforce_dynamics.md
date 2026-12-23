@@ -13,17 +13,17 @@ tags:
   - "负残差强化动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking GFlowNet Training: Negative Reinforce Dynamics
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.38994](https://arxiv.org/abs/2610.38994)  
 **OpenReview**: [https://openreview.net/forum?id=srUgGtPvXf](https://openreview.net/forum?id=srUgGtPvXf)  
 **领域**: 强化学习  
-**关键词**: GFlowNet, 轨迹平衡, 自适应探索, 对抗博弈, 负残差强化动力学
+**关键词**: GFlowNet, 轨迹平衡, 自适应探索, 对抗博弈, 负残差强化动力学  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/)  
 
 ## 一句话总结
 本文揭示了 GFlowNet 期望轨迹平衡损失全梯度中的 score 项具有反探索的「避错」效应，并通过将「GFlowNet-采样器」对抗博弈绑定为单策略更新，提出仅强化负残差（欠分配）轨迹的 Negative Reinforce Dynamics (NRD)，在不引入任何辅助网络或新超参数的前提下显著提升了分布拟合速度与稀疏奖励下的高回报发现能力。

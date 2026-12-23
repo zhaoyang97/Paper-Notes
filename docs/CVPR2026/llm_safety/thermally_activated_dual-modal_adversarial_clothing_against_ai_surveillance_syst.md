@@ -13,17 +13,17 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Thermally Activated Dual-Modal Adversarial Clothing against AI Surveillance Systems
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.09829](https://arxiv.org/abs/2511.09829)  
 **代码**: 无（仅补充材料含视频 demo）  
 **领域**: 安全  
-**关键词**: 对抗补丁, 物理对抗攻击, 可见光-红外双模态, 热致变色, 隐私保护
+**关键词**: 对抗补丁, 物理对抗攻击, 可见光-红外双模态, 热致变色, 隐私保护  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/)  
 
 ## 一句话总结
 本文做了一件"平时是普通黑 T 恤、加热 50 秒后浮现对抗花纹"的衣服——用热致变色染料 + 柔性加热片把一块算法优化出来的多边形对抗补丁藏在布料里，加热时颜色变化骗可见光检测器、热分布变化骗红外检测器，在真实监控场景里对行人检测的攻击成功率（ASR）稳定保持在 80% 以上。

@@ -13,17 +13,17 @@ tags:
   - "ControlNet"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PrivateEyes: Gaze-Preserving Anonymization for Data Sharing
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/](https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gupta_PrivateEyes_Gaze-Preserving_Anonymization_for_Data_Sharing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 眼图匿名化, 注视保持, 虹膜隐私, 条件扩散, ControlNet
+**关键词**: 眼图匿名化, 注视保持, 虹膜隐私, 条件扩散, ControlNet  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/](https://papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/)  
 
 ## 一句话总结
 PrivateEyes 用「分割 + 3D 眼姿态估计 + ControlNet 条件扩散」的三段式 pipeline 重新合成眼部图像，在抹掉可识别虹膜生物特征（虹膜识别率降约 50%）的同时保住注视方向（注视估计精度反而比 SOTA 匿名方法高 10%+），让眼动数据集可以合规共享。

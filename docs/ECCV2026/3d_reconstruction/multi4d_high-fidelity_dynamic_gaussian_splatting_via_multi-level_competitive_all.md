@@ -13,17 +13,17 @@ tags:
   - "4D 分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi4D: High-Fidelity Dynamic Gaussian Splatting via Multi-Level Competitive Allocation
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/](https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22197](https://arxiv.org/abs/2606.22197)  
 **代码**: [https://batfacewayne.github.io/Multi4D.io/](https://batfacewayne.github.io/Multi4D.io/) （项目页）  
 **领域**: 重建与渲染  
-**关键词**: 动态高斯泼溅, 4D 重建, 竞争性分配, 静态-动态分解, 4D 分割
+**关键词**: 动态高斯泼溅, 4D 重建, 竞争性分配, 静态-动态分解, 4D 分割  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/](https://papernotes.org/ECCV2026/3d_reconstruction/multi4d_high-fidelity_dynamic_gaussian_splatting_via_multi-level_competitive_all/)  
 
 ## 一句话总结
 Multi4D 把动态场景显式拆成「静态结构 + 持久动态几何 + 瞬态外观」三套高斯子集，让它们在共享光栅化下**竞争性地**去解释光度残差，从而同时保住长时运动一致性和高频外观细节，用比 4DGS 少 25× 的动态高斯就拿到 SOTA 渲染质量、实时帧率，还能顺带做到 10× 提速的 4D 分割。

@@ -13,17 +13,17 @@ tags:
   - "VGGT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Block-Sparse Global Attention for Efficient Multi-View Geometry Transformers
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Block-Sparse_Global_Attention_for_Efficient_Multi-View_Geometry_Transformers_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vision.rwth-aachen.de/sparse-vggt （未见公开代码仓库）  
 **领域**: 几何匹配与定位  
 **关键词**: 多视图几何, 块稀疏注意力, 前馈重建, 推理加速, VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/)  
 
 ## 一句话总结
 针对 VGGT / π³ / MapAnything 这类前馈多视图几何 Transformer，作者发现其全局注意力矩阵高度稀疏（概率质量集中在少数对应跨视图几何匹配的 patch 对上），于是用一个**免训练**的块稀疏注意力直接替换稠密全局注意力，推理加速 3×（长序列上更多），而重建/位姿精度基本不掉。

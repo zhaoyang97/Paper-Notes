@@ -13,17 +13,17 @@ tags:
   - "无多视角监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-view Consistent 3D Gaussian Head Avatars 'without' Multi-view Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.25220](https://arxiv.org/abs/2605.25220)  
 **代码**: https://humansensinglab.github.io/MVCHead/ (有，项目页+代码)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D高斯头部头像、多视角一致性、状态空间模型、Mamba、无多视角监督
+**关键词**: 3D高斯头部头像、多视角一致性、状态空间模型、Mamba、无多视角监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/)  
 
 ## 一句话总结
 MVCHead 只用随机采样的 2D 人脸图像（不要多视角数据、不要 3D 监督、也不生成中间视角），用一个单次前向的状态空间模型直接回归 24 万个 3D 高斯，靠「按多视角漂移主轴对齐的双向扫描」加「SE(3) 多视角评判器」把多视角一致性写进结构本身，在感知质量和纹理/几何一致性上达到 SOTA。

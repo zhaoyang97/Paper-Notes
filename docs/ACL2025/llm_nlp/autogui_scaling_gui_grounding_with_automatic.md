@@ -13,17 +13,17 @@ tags:
   - "UI理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AutoGUI: Scaling GUI Grounding with Automatic Functionality Annotations from LLMs
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/](https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.01977](https://arxiv.org/abs/2502.01977)  
 **代码**: [项目页面](https://autogui-project.github.io/)  
 **领域**: GUI理解 / VLM  
-**关键词**: GUI grounding, 功能标注, VLM, 自动管线, UI理解
+**关键词**: GUI grounding, 功能标注, VLM, 自动管线, UI理解  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/](https://papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/)  
 
 ## 一句话总结
 

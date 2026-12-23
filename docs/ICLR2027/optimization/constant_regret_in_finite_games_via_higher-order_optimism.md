@@ -13,17 +13,17 @@ tags:
   - "OFTRL"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Constant Regret in Finite Games via Higher-Order Optimism
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.04113](https://arxiv.org/abs/2609.04113)  
 **OpenReview**: [https://openreview.net/forum?id=3LkAAAp6uA](https://openreview.net/forum?id=3LkAAAp6uA)  
 **领域**: 优化/理论  
-**关键词**: 博弈学习, 高阶乐观预测, 常数遗憾, 提升单形正则化, OFTRL
+**关键词**: 博弈学习, 高阶乐观预测, 常数遗憾, 提升单形正则化, OFTRL  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/)  
 
 ## 一句话总结
 本文提出了一种非耦合、无需预知轮数的全信息博弈学习算法 HOOD，通过将 $(N+1)$ 阶几何折扣乐观预测器与定制的提升单形熵正则化相结合，首次在任意 $N$ 人 $K$ 动作有限一般和博弈中实现了与时间范围 $T$ 无关的 $\mathcal{O}(N^3\log^2 K)$ 个体常数遗憾，并将粗相关均衡（CCE）的收敛速率推进至 $\mathcal{O}(1/T)$。

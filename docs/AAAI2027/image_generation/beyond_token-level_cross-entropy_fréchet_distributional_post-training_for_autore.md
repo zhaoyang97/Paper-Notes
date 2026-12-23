@@ -13,17 +13,17 @@ tags:
   - "后训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation
 
-**网页版**: [https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/)  
 **会议**: AAAI2027（作者自报录用）  
 **arXiv**: [2608.00562](https://arxiv.org/abs/2608.00562)  
 **代码**: [https://github.com/CVL-UESTC/FDPT-AR](https://github.com/CVL-UESTC/FDPT-AR)  
 **领域**: 图像生成  
 **关键词**: 自回归图像生成、分布匹配、Fréchet 距离、直通估计器、后训练  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/)  
 
 ## 一句话总结
 

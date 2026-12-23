@@ -13,18 +13,18 @@ tags:
   - "机制恢复"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists
 
-**网页版**: [https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.26029](https://arxiv.org/abs/2605.26029)  
 **OpenReview**: [https://openreview.net/forum?id=9IGzOUlbcS](https://openreview.net/forum?id=9IGzOUlbcS)  
 **代码**: [https://github.com/DylanZSZ/CausaLab](https://github.com/DylanZSZ/CausaLab)  
 **领域**: 因果推理  
-**关键词**: 交互式因果发现, 结构因果模型, 偏移干预, LLM Agent, 机制恢复
+**关键词**: 交互式因果发现, 结构因果模型, 偏移干预, LLM Agent, 机制恢复  
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/)  
 
 ## 一句话总结
 CausaLab 构建了一个基于随机采样隐藏结构因果模型（SCM）与轨迹级 DSL 解析的可扩展合成实验环境，系统性地揭示了当前 LLM Agent 在交互式因果发现中“能预测结果却未真正还原因果机制”的显著鸿沟。

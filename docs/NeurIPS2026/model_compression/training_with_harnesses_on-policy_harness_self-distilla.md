@@ -16,17 +16,17 @@ description: '[NeurIPS 2026][模型压缩][在策略蒸馏] 提出了在策略�
   KL 散度内化到模型自身权重中，摆脱了推理期对昂贵外挂系统的依赖并实现更优独立推理性能。 在复杂数学推导、专业法律分类以及长程决策等任务中…'
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08741](https://arxiv.org/abs/2605.08741)  
 **代码**: [https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation](https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation)  
 **领域**: 模型压缩  
 **关键词**: 在策略蒸馏, 自蒸馏, 推理脚手架, 复杂推理, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/)  
 
 ## 一句话总结
 提出了在策略脚手架自蒸馏（OPHSD），将外部推理脚手架（如检索比对、规划求解）产生的程序化监督信号通过反向 KL 散度内化到模型自身权重中，摆脱了推理期对昂贵外挂系统的依赖并实现更优独立推理性能。

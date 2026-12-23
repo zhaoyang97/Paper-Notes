@@ -13,17 +13,17 @@ tags:
   - "可识别性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks
 
-**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mA78uXqcnl](https://openreview.net/forum?id=mA78uXqcnl)  
 **代码**: 待确认  
 **领域**: 因果推断 / 因果发现  
-**关键词**: Hawkes 过程, 因果结构学习, 潜在混杂, 秩约束, 可识别性
+**关键词**: Hawkes 过程, 因果结构学习, 潜在混杂, 秩约束, 可识别性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/)  
 
 ## 一句话总结
 当多元 Hawkes 过程里存在数量未知、位置未知的潜在子过程（latent subprocess）时，本文先证明：把连续时间事件序列按极小窗口离散化后，Hawkes 过程等价于一个离散时间线性自回归因果模型；再利用观测计数的**互协方差矩阵秩约束**给出识别潜在混杂子过程与全部因果边的充要条件，并据此设计一个两阶段迭代算法，无需事先知道潜变量是否存在、有几个、连在哪。

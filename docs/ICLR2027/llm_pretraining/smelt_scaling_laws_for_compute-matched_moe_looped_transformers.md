@@ -13,17 +13,17 @@ tags:
   - "注意力汇"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.01343](https://arxiv.org/abs/2609.01343)  
 **OpenReview**: [https://openreview.net/forum?id=RFvMxqnGL9](https://openreview.net/forum?id=RFvMxqnGL9)  
 **领域**: 预训练  
-**关键词**: 循环 Transformer, 混合专家模型, 缩放律, 计算预算对齐, 注意力汇
+**关键词**: 循环 Transformer, 混合专家模型, 缩放律, 计算预算对齐, 注意力汇  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/)  
 
 ## 一句话总结
 本文在同时对齐单 token FLOPs、总非嵌入参数量与 KV 缓存三项预算的条件下，提出将 MoE Transformer 中间半数层循环执行两次的 SMELT 配方，并在 0.1B–54B 参数规模上拟合分离式缩放律，证明其在计算最优前沿可节省 6.8–18.0% 的训练 FLOPs，且下游收益超出验证损失本身的预测。

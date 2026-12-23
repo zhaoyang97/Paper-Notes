@@ -13,17 +13,17 @@ tags:
   - "模型纠正"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Attribution-Guided Model Rectification of Unreliable Neural Network Behaviors
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/](https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15656](https://arxiv.org/abs/2603.15656)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: rank-one model editing, 归因分析, 后门防御, 虚假相关, 模型纠正
+**关键词**: rank-one model editing, 归因分析, 后门防御, 虚假相关, 模型纠正  
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/](https://papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/)  
 
 ## 一句话总结
 提出归因引导的动态模型纠正框架，将rank-one model editing从领域适配重定位为行为纠正，通过Integrated Gradients量化各层可编辑性自动定位嫌疑层，仅需1个清洁样本即可修复后门攻击、虚假相关和特征泄漏三类不可靠行为。

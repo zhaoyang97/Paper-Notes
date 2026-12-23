@@ -13,17 +13,17 @@ tags:
   - "对象属性描述"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OAD-Promoter: Enhancing Zero-shot VQA using Large Language Models with Object Attribute Description
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12131](https://arxiv.org/abs/2511.12131)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 视觉问答, 零样本VQA, 语言偏差, 领域迁移, 对象属性描述
+**关键词**: 视觉问答, 零样本VQA, 语言偏差, 领域迁移, 对象属性描述  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/)  
 
 ## 一句话总结
 本文提出OAD-Promoter，通过对象集中样例生成（OEG）、记忆知识辅助（MKA）和OAD Prompt三个模块协同工作，在零样本设置下缓解LLM继承的语言偏差并提升领域迁移能力，在VQAv2等多个基准上取得SOTA。

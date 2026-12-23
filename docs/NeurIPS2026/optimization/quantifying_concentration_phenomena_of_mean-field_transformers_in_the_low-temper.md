@@ -12,17 +12,17 @@ tags:
   - "Laplace Principle"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Quantifying Concentration Phenomena of Mean-Field Transformers in the Low-Temperature Regime
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10931](https://arxiv.org/abs/2605.10931)  
 **OpenReview**: [https://openreview.net/forum?id=tLcRuEazgY](https://openreview.net/forum?id=tLcRuEazgY)  
 **领域**: 优化/理论  
-**关键词**: 平均场极限、自注意力动力学、Wasserstein距离、低温度机制、Laplace原理
+**关键词**: 平均场极限、自注意力动力学、Wasserstein距离、低温度机制、Laplace原理  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/)  
 
 ## 一句话总结
 本文通过连续时间平均场连续性方程严谨刻画了深层 Transformer 的低温度推理演化，给出了 token 分布在 $W_2$ 距离下向 $VB^\top$ 主特征子空间投影前推分布聚集的非渐近误差界，并揭示了由 $V$ 主特征子空间主导的终态动力学。

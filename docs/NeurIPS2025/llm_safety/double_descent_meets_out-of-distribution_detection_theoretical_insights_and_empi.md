@@ -13,17 +13,17 @@ tags:
   - "Neural Collapse"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Double Descent Meets Out-of-Distribution Detection: Theoretical Insights and Empirical Analysis
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.02184](https://arxiv.org/abs/2411.02184)  
 **代码**: 有（论文中提供链接）  
 **领域**: 安全  
-**关键词**: double descent, OOD检测, 模型复杂度, 随机矩阵理论, Neural Collapse
+**关键词**: double descent, OOD检测, 模型复杂度, 随机矩阵理论, Neural Collapse  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/)  
 
 ## 一句话总结
 本文首次揭示 post-hoc OOD 检测中存在 double descent 现象——OOD 检测性能随模型宽度在插值阈值附近出现谷值后再次上升，通过随机矩阵理论提供理论解释，并提出基于 Neural Collapse 的 NC1 判据来识别最佳模型复杂度区间。

@@ -13,17 +13,17 @@ tags:
   - "无视觉感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IMU4D: 4D Human-Object Understanding from Wearable IMUs
 
-**网页版**: [https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.21926](https://arxiv.org/abs/2604.21926)  
 **OpenReview**: [https://openreview.net/forum?id=FEqJ91D8ql](https://openreview.net/forum?id=FEqJ91D8ql)  
 **领域**: 人体理解  
-**关键词**: 可穿戴 IMU, 4D 人-物交互, 人体运动估计, 多模态大语言模型, 无视觉感知
+**关键词**: 可穿戴 IMU, 4D 人-物交互, 人体运动估计, 多模态大语言模型, 无视觉感知  
+**网页版**: [https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/)  
 
 ## 一句话总结
 IMU4D 将预训练大语言模型（Phi-1.5 / Show-o）改造为无视觉时空推理器，仅凭耳机、手表、手机等日常穿戴设备上的 3 至 5 个稀疏 IMU 信号，在统一序列预测框架下联合恢复 4D SMPL-X 人体运动、活动文本描述及交互 3D 物体的类别与逐帧 6-DoF 轨迹，在人体运动、文本描述与动静态物体预测上全面超越级联 SOTA 管线。

@@ -13,16 +13,16 @@ tags:
   - "上下文学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FashionChameleon: Towards Real-Time and Interactive Human-Garment Video Customization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/](https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15824](https://arxiv.org/abs/2605.15824)  
 **领域**: 视频生成  
-**关键词**: 自回归视频生成, 人物服装定制, 流式扩散蒸馏, KV 缓存重调度, 上下文学习
+**关键词**: 自回归视频生成, 人物服装定制, 流式扩散蒸馏, KV 缓存重调度, 上下文学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/](https://papernotes.org/NeurIPS2026/video_generation/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customiza/)  
 
 ## 一句话总结
 本文提出首个面向实时交互式人物服装定制的自回归流式视频生成框架 FashionChameleon，通过上下文学习教师模型、梯度重加权分布匹配流式蒸馏以及免训练 KV 缓存重调度机制，在单张 H200 GPU 上以 23.8 FPS 实现 720p 实时生成与生成过程中的无缝动态换装。

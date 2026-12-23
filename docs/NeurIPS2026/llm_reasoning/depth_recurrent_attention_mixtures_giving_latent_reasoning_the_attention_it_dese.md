@@ -13,16 +13,16 @@ tags:
   - "架构扩展"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Depth-Recurrent Attention Mixtures: Giving Latent Reasoning the Attention it Deserves
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21582](https://arxiv.org/abs/2601.21582)  
 **领域**: Reasoning  
-**关键词**: 深度循环; 隐式推理; 深度注意力; 专家混合; 架构扩展
+**关键词**: 深度循环; 隐式推理; 深度注意力; 专家混合; 架构扩展  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/)  
 
 ## 一句话总结
 针对深度循环架构中层规模受限与隐状态表征瓶颈两大缺陷，本文提出模块化深度循环注意力混合体（Dreamer），通过将序列、深度与稀疏专家统一建模为三维注意力混合机制，在严格资源对齐下实现了 2–8 倍的数据效率提升。

@@ -13,17 +13,17 @@ tags:
   - "事件间隔轮廓"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PS-EIP: Robust Photometric Stereo Based on Event Interval Profile
 
-**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18341](https://arxiv.org/abs/2503.18341)  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 光度立体, 事件相机, 表面法线估计, 异常值检测, 事件间隔轮廓
+**关键词**: 光度立体, 事件相机, 表面法线估计, 异常值检测, 事件间隔轮廓  
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/)  
 
 ## 一句话总结
 

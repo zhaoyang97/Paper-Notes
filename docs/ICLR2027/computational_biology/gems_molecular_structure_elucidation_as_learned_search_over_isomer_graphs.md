@@ -13,17 +13,17 @@ tags:
   - "键重连编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GEMS: MOLECULAR STRUCTURE ELUCIDATION AS LEARNED SEARCH OVER ISOMER GRAPHS
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/](https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23617](https://arxiv.org/abs/2610.23617)  
 **OpenReview**: [https://openreview.net/forum?id=BnxBls3w8x](https://openreview.net/forum?id=BnxBls3w8x)  
 **领域**: 计算生物  
-**关键词**: 分子结构解析, 串联质谱, 同分异构体图搜索, 分子指纹, 键重连编辑
+**关键词**: 分子结构解析, 串联质谱, 同分异构体图搜索, 分子指纹, 键重连编辑  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/](https://papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/)  
 
 ## 一句话总结
 本文提出 GEMS，将已知分子式的小分子串联质谱（MS/MS）结构解析建模为同分异构体图上的学习式搜索：利用冻结的 MIST 指纹预测与候选分子局部原子环境的显式对齐，通过一次前向传播对所有保分子式、保化合价的 2-switch 键编辑打分并执行多起点束搜索，在 NPLIB1 和 MassSpecGym 上均取得领先的 Hit@1（29.64% / 30.22%）与 Hit@10（50.81% / 41.33%），且 NPLIB1 端到端推理仅需约 3.3 分钟（相较 FRIGID 的 26.2 小时提速数百倍）。

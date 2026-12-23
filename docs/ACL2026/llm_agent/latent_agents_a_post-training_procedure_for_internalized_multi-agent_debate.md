@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24881](https://arxiv.org/abs/2604.24881)  
 **代码**: https://github.com/johnsk95/latent_agents  
 **领域**: LLM Agent  
-**关键词**: 多智能体辩论, 知识蒸馏, 激活引导, 智能体子空间, GRPO
+**关键词**: 多智能体辩论, 知识蒸馏, 激活引导, 智能体子空间, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/)  
 
 ## 一句话总结
 提出 IMAD（Internalized Multi-Agent Debate）框架，用 SFT + GRPO 两阶段后训练把多智能体辩论"内化"进单个 LLM，token 消耗最多减少 93%，并通过激活引导证明内化后的模型在隐空间中保留了可分离、可控的"智能体子空间"。

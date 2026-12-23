@@ -13,18 +13,18 @@ tags:
   - "标量对数KDE损失"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Drifting Fields are not Conservative
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06333](https://arxiv.org/abs/2604.06333)  
 **OpenReview**: [https://openreview.net/forum?id=8pC5fd3IzY](https://openreview.net/forum?id=8pC5fd3IzY)  
 **代码**: [https://github.com/lambertae/drifting](https://github.com/lambertae/drifting)  
 **领域**: 学习理论  
-**关键词**: 漂移模型, 连续流生成, 保守向量场, 尖锐核估计, 标量对数KDE损失
+**关键词**: 漂移模型, 连续流生成, 保守向量场, 尖锐核估计, 标量对数KDE损失  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/)  
 
 ## 一句话总结
 论文揭示了单步扩散新范式 Drifting 模型所使用的漂移场通常不具备保守性（旋度非零），指出其根源在于基于未升阶核的局部密度归一化失配，并通过引入对应逆导数性质的尖锐核（sharp kernel）构造出完全保守的漂移场与等价的标量 log-KDE 目标函数。

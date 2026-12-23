@@ -13,17 +13,17 @@ tags:
   - "点云到网格"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PartDiffuser: Part-wise 3D Mesh Generation via Discrete Diffusion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_PartDiffuser_Part-wise_3D_Mesh_Generation_via_Discrete_Diffusion_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
 **关键词**: 艺术家网格生成, 离散扩散, 半自回归, 部件级生成, 点云到网格  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/)  
 
 ## 一句话总结
 PartDiffuser 把"逐 token 自回归生成网格"换成"部件间自回归、部件内并行离散扩散"的半自回归框架，用部件感知交叉注意力注入分层几何条件，从而在保证全局拓扑的同时精修局部高频细节，在 Objaverse 上 Chamfer Distance 比次优方法降低约 27%。

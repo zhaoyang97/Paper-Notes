@@ -13,17 +13,17 @@ tags:
   - "协作创作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiscoverLLM: From Executing Intents to Discovering Them
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03429](https://arxiv.org/abs/2602.03429)  
 **代码**: https://taesookim.com/discoverllm  
 **领域**: LLM 其他  
-**关键词**: 意图发现, 多轮对话, 用户模拟器, RLHF, 协作创作
+**关键词**: 意图发现, 多轮对话, 用户模拟器, RLHF, 协作创作  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/)  
 
 ## 一句话总结
 DiscoverLLM 把 "用户没想清楚自己要什么" 形式化为意图层级树的渐进发现过程，用可奖励的层级化用户模拟器训练模型在不清晰时主动发散探索、在清晰时收敛执行，在创意写作 / 技术写作 / SVG 三任务上比 CollabLLM 等 baseline 满意度 +10%、对话长度 -40%。

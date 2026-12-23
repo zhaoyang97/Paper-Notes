@@ -13,17 +13,17 @@ tags:
   - "大语言模型预训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Delta-Matching: Closing the Final Gap of Native 8-bit Training for LLMs
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/](https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37852](https://arxiv.org/abs/2609.37852)  
 **OpenReview**: [https://openreview.net/forum?id=P5WG3ugXiS](https://openreview.net/forum?id=P5WG3ugXiS)  
 **领域**: 预训练  
-**关键词**: FP8 训练, 低精度注意力, Softmax 反向传播, 数值一致性, 大语言模型预训练
+**关键词**: FP8 训练, 低精度注意力, Softmax 反向传播, 数值一致性, 大语言模型预训练  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/](https://papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/)  
 
 ## 一句话总结
 本文揭示了原生 FP8 注意力训练失败的根因——FlashAttention 复用前向保存输出的反向行修正快捷方式在量化下产生「陈旧 $\delta$（Stale Delta）」并破坏 Softmax 梯度的零行和不变式，进而提出 Delta-Matching，利用未量化概率与 FP8 反向操作数的 FP32 乘积直接重构行修正项，在全部七个注意力核心矩阵乘法均采用原生分块缩放 FP8 的条件下，跨架构、跨规模与长上下文扩展阶段全面追平 BF16/FP32 混合精度训练。

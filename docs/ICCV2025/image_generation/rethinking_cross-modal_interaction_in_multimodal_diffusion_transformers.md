@@ -14,17 +14,17 @@ tags:
   - "Text-Image Alignment"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Cross-Modal Interaction in Multimodal Diffusion Transformers
 
-**网页版**: [https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.07986](https://arxiv.org/abs/2506.07986)  
 **代码**: [https://github.com/Vchitect/TACA](https://github.com/Vchitect/TACA)  
 **领域**: 图像生成 / 扩散Transformer / 文图对齐  
-**关键词**: MM-DiT, Cross-Attention Suppression, Temperature Scaling, FLUX, SD3.5, Text-Image Alignment
+**关键词**: MM-DiT, Cross-Attention Suppression, Temperature Scaling, FLUX, SD3.5, Text-Image Alignment  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
 
 ## 一句话总结
 分析发现 MM-DiT 架构（FLUX、SD3.5）中视觉与文本 token 数量不对称导致交叉注意力被抑制、且注意力权重对时间步不敏感，提出 TACA（Temperature-Adjusted Cross-modal Attention）通过温度缩放和时间步自适应调整重新平衡多模态交互，结合 LoRA 微调在 T2I-CompBench 上显著提升文图对齐（空间关系+16.4%、形状+5.9%），且几乎无额外计算开销。

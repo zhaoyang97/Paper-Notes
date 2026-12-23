@@ -12,17 +12,17 @@ tags:
   - "共演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-Agent Evolve: LLM Self-Improve through Co-evolution
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1734/)  
 **代码**: [https://github.com/chenyixing/Multi-Agent-Evolve](https://github.com/chenyixing/Multi-Agent-Evolve)  
 **领域**: LLM推理  
-**关键词**: 自博弈, 强化学习, 多智能体协同, 共演化, 可验证奖励替代
+**关键词**: 自博弈, 强化学习, 多智能体协同, 共演化, 可验证奖励替代  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/)  
 
 ## 一句话总结
 Multi-Agent Evolve (MAE) 摆脱了传统大模型强化学习对人工数据与外部确定性验证器（如代码编译器、数学求解器）的刚性依赖，从单一参数共享骨干模型中动态实例化提问者（Proposer）、求解者（Solver）与评判者（Judge）三重角色，构建起非对称对抗与质量约束并存的闭环自博弈系统，在 Qwen2.5-3B-Instruct 上实现通用基准 4.86% 的平均准确率提升。

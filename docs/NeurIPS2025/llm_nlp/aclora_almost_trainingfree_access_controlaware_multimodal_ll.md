@@ -13,17 +13,17 @@ tags:
   - "多模态"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AC-LoRA: (Almost) Training-Free Access Control-Aware Multi-Modal LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11557](https://arxiv.org/abs/2505.11557)  
 **代码**: [huawei-csl/AC-LoRA](https://github.com/huawei-csl/AC-LoRA)  
 **领域**: LLM 其他  
-**关键词**: 访问控制, LoRA适配器, 信息隔离, 企业LLM, 多模态
+**关键词**: 访问控制, LoRA适配器, 信息隔离, 企业LLM, 多模态  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/)  
 
 ## 一句话总结
 

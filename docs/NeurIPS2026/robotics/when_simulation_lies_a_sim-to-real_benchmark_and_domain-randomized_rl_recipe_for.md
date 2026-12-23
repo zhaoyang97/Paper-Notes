@@ -13,18 +13,18 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Simulation Lies: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11928](https://arxiv.org/abs/2605.11928)  
 **OpenReview**: [https://openreview.net/forum?id=gsyvQACB3x](https://openreview.net/forum?id=gsyvQACB3x)  
 **代码**: [https://github.com/WillChow66/robustbench-tc-release.git](https://github.com/WillChow66/robustbench-tc-release.git)  
 **领域**: 机器人  
-**关键词**: 仿真到真实迁移, 领域随机化, 工具调用智能体, 部分可观测马尔可夫决策过程, 强化学习
+**关键词**: 仿真到真实迁移, 领域随机化, 工具调用智能体, 部分可观测马尔可夫决策过程, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/)  
 
 ## 一句话总结
 将工具调用智能体的实际部署脆弱性形式化为 POMDP 的仿真到真实（Sim-to-Real）差距，提出包含 22 种真实生产故障扰动的评测基准 RobustBench-TC，并通过在静态扰动轨迹上进行领域随机化强化学习训练（ToolRL-DR），在不接触运行时动态错误的前提下零样本迁移并缩减了约 27% 的运行时状态转移崩溃差距。

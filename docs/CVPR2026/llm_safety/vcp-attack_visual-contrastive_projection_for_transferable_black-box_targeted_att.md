@@ -13,17 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VCP-Attack: Visual-Contrastive Projection for Transferable Black-Box Targeted Attacks on Large Vision-Language Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/)  
 **会议**: CVPR 2026  
 **代码**: 待确认  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_VCP-Attack_Visual-Contrastive_Projection_for_Transferable_Black-Box_Targeted_Attacks_on_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **领域**: 安全  
-**关键词**: 黑盒定向攻击, 可迁移对抗样本, PCA子空间投影, 对比监督, 视觉语言模型
+**关键词**: 黑盒定向攻击, 可迁移对抗样本, PCA子空间投影, 对比监督, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/)  
 
 ## 一句话总结
 VCP-Attack 把对抗扰动约束在动态 PCA 求出的低维语义子空间内、再用多样本对比损失把对抗特征拉向目标语义、推离源语义，从而在黑盒定向攻击大型视觉语言模型（LVLM）上达到 SOTA——开源模型平均攻击成功率 94.2%、闭源 83.1%、对 GPT-4o 高达 95.6%。

@@ -13,17 +13,17 @@ tags:
   - "微调理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On Minimax Estimation of Parameters in Softmax-Contaminated Mixture of Experts
 
-**网页版**: [https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/](https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18455](https://arxiv.org/abs/2505.18455)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 混合专家模型, Softmax门控, 参数估计, 极小极大最优, 可微调性
+**关键词**: 混合专家模型, Softmax门控, 参数估计, 极小极大最优, 可微调性  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/](https://papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/)  
 
 ## 一句话总结
 

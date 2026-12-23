@@ -13,17 +13,17 @@ tags:
   - "无监督表示学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Template-assisted Contrastive Learning of Task-oriented Dialogue Sentence Embeddings
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/](https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/)  
 **会议**: ACL 2026  
 **arXiv**: [2305.14299](https://arxiv.org/abs/2305.14299)  
 **代码**: [GitHub](https://github.com/minsik-ai/Template-Contrastive-Embedding)  
 **领域**: LLM 其他  
-**关键词**: 对话句嵌入, 对比学习, 模板增强, 意图分类, 无监督表示学习
+**关键词**: 对话句嵌入, 对比学习, 模板增强, 意图分类, 无监督表示学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/](https://papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/)  
 
 ## 一句话总结
 提出 TaDSE 框架，利用对话中现有的模板（template）信息作为辅助锚点，通过模板感知的数据增强、配对对比训练和语义压缩推理三个阶段，在无监督设置下显著提升任务型对话的句子嵌入质量，在五个基准上超越此前 SOTA 甚至优于有监督的商业嵌入模型。

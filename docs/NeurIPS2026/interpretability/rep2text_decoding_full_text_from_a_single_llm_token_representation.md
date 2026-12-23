@@ -13,17 +13,17 @@ tags:
   - "隐私泄露风险"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rep2Text: Decoding Full Text from a Single LLM Token Representation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.06571](https://arxiv.org/abs/2511.06571)  
 **代码**: [https://github.com/hy-zhao23/Rep2Text](https://github.com/hy-zhao23/Rep2Text)  
 **领域**: 可解释性  
-**关键词**: 词元表示逆向, 信息瓶颈, 大语言模型可解释性, 跨模型隐空间对齐, 隐私泄露风险
+**关键词**: 词元表示逆向, 信息瓶颈, 大语言模型可解释性, 跨模型隐空间对齐, 隐私泄露风险  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/)  
 
 ## 一句话总结
 Rep2Text 提出了一种通过轻量门控残差适配器将大语言模型单一边界末尾词元（last-token）隐状态投影到解码 LLM 嵌入空间的端到端文本逆向重构框架，证明了单 token 压缩表示不仅保留了宏观语义，还能以非迭代方式精确恢复原始序列中约半数的词元。

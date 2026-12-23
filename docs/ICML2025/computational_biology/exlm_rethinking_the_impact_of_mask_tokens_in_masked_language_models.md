@@ -13,17 +13,17 @@ tags:
   - "DAG对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ExLM: Rethinking the Impact of [MASK] Tokens in Masked Language Models
 
-**网页版**: [https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/](https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.13397](https://arxiv.org/abs/2501.13397)  
 **代码**: 无（基于 Fairseq 实现）  
 **领域**: 计算生物  
-**关键词**: 掩码语言模型, 语义损坏, 多模态性, 状态扩展, DAG对齐
+**关键词**: 掩码语言模型, 语义损坏, 多模态性, 状态扩展, DAG对齐  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/](https://papernotes.org/ICML2025/computational_biology/exlm_rethinking_the_impact_of_mask_tokens_in_masked_language_models/)  
 
 ## 一句话总结
 

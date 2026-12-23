@@ -13,19 +13,19 @@ tags:
   - "场景理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bi-directional Contextual Attention for 3D Dense Captioning
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)  
 **会议**: ECCV2024 (Oral)  
 **arXiv**: [2408.06662](https://arxiv.org/abs/2408.06662)  
 **作者**: Minjung Kim, Hyung Suk Lim, Soonyoung Lee, Bumsoo Kim, Gunhee Kim  
 **机构**: Princeton University, LG AI Research, Seoul National University  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D Dense Captioning, Transformer, Contextual Attention, Point Cloud, Scene Understanding
+**关键词**: 3D Dense Captioning, Transformer, Contextual Attention, Point Cloud, Scene Understanding  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)  
 
 ## 一句话总结
 

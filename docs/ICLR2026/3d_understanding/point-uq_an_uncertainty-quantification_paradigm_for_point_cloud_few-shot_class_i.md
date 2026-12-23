@@ -13,16 +13,16 @@ tags:
   - "免训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Point-UQ：面向点云小样本类增量学习的不确定性量化范式
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fhVfyiiAqt](https://openreview.net/forum?id=fhVfyiiAqt)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云、小样本类增量学习、不确定性量化、决策解耦、免训练
+**关键词**: 点云、小样本类增量学习、不确定性量化、决策解耦、免训练  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/)  
 
 ## 一句话总结
 Point-UQ 把 3D 小样本类增量学习的重心从"反复微调特征"挪到"动态优化决策"，用预测熵衡量每个样本的认知不确定性，在语义分类器和几何原型之间自适应仲裁，从而在不重训的前提下同时守住旧类知识、认对新类样本。

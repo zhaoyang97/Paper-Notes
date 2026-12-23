@@ -13,18 +13,18 @@ tags:
   - "可靠性评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Agentic Abstention: Do Agents Know When to Stop Instead of Act?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.28733](https://arxiv.org/abs/2606.28733)  
 **论文**: [https://arxiv.org/abs/2606.28733](https://arxiv.org/abs/2606.28733)  
 **代码**: [https://lhannnn.github.io/agentic-abstention](https://lhannnn.github.io/agentic-abstention)  
 **领域**: LLM Agent  
-**关键词**: 智能体弃权, 序列决策, 上下文工程, 工具调用, 可靠性评测
+**关键词**: 智能体弃权, 序列决策, 上下文工程, 工具调用, 可靠性评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/)  
 
 ## 一句话总结
 本文形式化定义了智能体弃权（Agentic Abstention）序列决策问题，构建了跨网页购物、终端与问答的 2.8 万道基准，揭示当前智能体普遍难以实现“适时弃权”，并提出无需微调参数的轨迹提炼上下文工程方法 convolve 显著提升及时止损能力。

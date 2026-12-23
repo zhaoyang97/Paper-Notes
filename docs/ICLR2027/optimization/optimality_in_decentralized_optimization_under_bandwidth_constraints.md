@@ -13,17 +13,17 @@ tags:
   - "Steiner 树打包"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Optimality in Decentralized Optimization under Bandwidth Constraints
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.20735](https://arxiv.org/abs/2603.20735)  
 **OpenReview**: [https://openreview.net/forum?id=BiaD9zBnSY](https://openreview.net/forum?id=BiaD9zBnSY)  
 **领域**: 优化/理论  
-**关键词**: 去中心化优化, 带宽受限通信, 时间复杂度最优性, Gomory-Hu 树, Steiner 树打包
+**关键词**: 去中心化优化, 带宽受限通信, 时间复杂度最优性, Gomory-Hu 树, Steiner 树打包  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/)  
 
 ## 一句话总结
 针对带真实链路带宽约束的任意图去中心化非凸随机优化，本文借助 Gomory–Hu 树与 Steiner 树打包分别提出同质场景的 Grace SGD 与异质场景的 Leon SGD，并证明其时间复杂度在零保持算法族下达到对数因子意义上的极小极大最优。

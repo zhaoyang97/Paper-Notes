@@ -13,17 +13,17 @@ tags:
   - "价值人格模拟"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Toward Culturally Aligned LLMs through Ontology-Guided Multi-Agent Reasoning
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21700](https://arxiv.org/abs/2601.21700)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 文化对齐, 本体引导, 多智能体推理, 世界价值观调查, 价值人格模拟
+**关键词**: 文化对齐, 本体引导, 多智能体推理, 世界价值观调查, 价值人格模拟  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/)  
 
 ## 一句话总结
 OG-MAR 把世界价值观调查（WVS）的原始问卷整理成「带结构关系的文化本体 + 个体价值画像」，推理时检索出与目标人群相关的本体三元组和人口学相似的真实受访者，实例化多个「价值人格智能体」各自作答，再由一个判决智能体按「证据优先、本体一致」的协议综合出最终答案，从而在六个地区社会调查基准上提升文化对齐度并给出可解释的推理轨迹。

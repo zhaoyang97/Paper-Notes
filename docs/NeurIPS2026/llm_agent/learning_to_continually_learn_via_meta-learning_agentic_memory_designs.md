@@ -13,17 +13,17 @@ tags:
   - "自动化架构设计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Continually Learn via Meta-learning Agentic Memory Designs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07755](https://arxiv.org/abs/2602.07755)  
 **代码**: [https://github.com/zksha/alma](https://github.com/zksha/alma)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆, 终身学习, 元学习, 开正向探索, 自动化架构设计
+**关键词**: 智能体记忆, 终身学习, 元学习, 开正向探索, 自动化架构设计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/)  
 
 ## 一句话总结
 提出 ALMA 框架，通过以可执行 Python 代码为搜索空间的元智能体与基于性能-访问平衡的开正向探索机制，全自动演化出超越人工精心设计的领域专精智能体记忆系统。

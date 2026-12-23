@@ -13,17 +13,17 @@ tags:
   - "气象预报加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # diffusion fine-tuning with rewarded moment matching distillation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.30414](https://arxiv.org/abs/2606.30414)  
 **代码**: [https://github.com/google-deepmind/graphcast](https://github.com/google-deepmind/graphcast)  
 **领域**: 模型压缩  
 **关键词**: 扩散模型蒸馏, 强化学习微调, 矩匹配蒸馏, 在策略对齐, 气象预报加速  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/)  
 
 ## 一句话总结
 提出 Rewarded Moment Matching Distillation (RMMD)，通过将中间去噪分布的矩匹配损失转化为对齐正则项并在策略生成轨迹上做单步反传，在保留多步蒸馏生成质量的同时高效最大化任意可微下游奖励，将气象预报大模型 GenCast 加速 7.5 倍并在 93% 变量上超越教师。

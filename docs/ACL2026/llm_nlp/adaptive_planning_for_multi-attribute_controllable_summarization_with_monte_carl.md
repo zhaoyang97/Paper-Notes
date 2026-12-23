@@ -13,17 +13,17 @@ tags:
   - "顺序规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Adaptive Planning for Multi-Attribute Controllable Summarization with Monte Carlo Tree Search
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.26435](https://arxiv.org/abs/2509.26435)  
 **代码**: 暂无公开  
 **领域**: LLM 其他  
-**关键词**: 可控摘要, 多属性控制, MCTS, 免训练, 顺序规划
+**关键词**: 可控摘要, 多属性控制, MCTS, 免训练, 顺序规划  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/)  
 
 ## 一句话总结
 本文提出 PACO，把"多属性可控摘要"重新表述为一个寻找"属性控制顺序"的规划问题，并用一个定制的 Monte Carlo Tree Search（节点是完整摘要、动作是单属性调整）在 prompt 阶段就找到最优调整路径，无需任何属性专用训练，用 Llama-3.2-1B 即可达到 Llama-3.3-70B baseline 的可控性，70B+PACO 全面超越所有现有方法。

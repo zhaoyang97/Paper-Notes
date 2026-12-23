@@ -13,17 +13,17 @@ tags:
   - "智能体基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.00155](https://arxiv.org/abs/2608.00155)  
 **OpenReview**: [https://openreview.net/forum?id=GGUmZybpbd](https://openreview.net/forum?id=GGUmZybpbd)  
 **领域**: LLM Agent  
-**关键词**: 自演化智能体, 流式任务评测, 测试时学习, 跨领域迁移, 智能体基准
+**关键词**: 自演化智能体, 流式任务评测, 测试时学习, 跨领域迁移, 智能体基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/)  
 
 ## 一句话总结
 本文提出统一流式评测框架 AgentStream，在 Isolated、Sequential 和 Interleaved 三种测试时任务流场景下，对 5 类自演化方法与 3 个前沿模型在 6 个智能体基准上做组合评测，揭示了自演化收益受模型能力门控且非单调、场景与方法架构强交互的核心规律。

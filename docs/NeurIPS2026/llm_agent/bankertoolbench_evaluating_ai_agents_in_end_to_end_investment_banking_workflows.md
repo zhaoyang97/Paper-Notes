@@ -12,18 +12,18 @@ tags:
   - "Agent-as-a-Judge"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11304](https://arxiv.org/abs/2604.11304)  
 **OpenReview**: [https://openreview.net/forum?id=lPjj0sxRGD](https://openreview.net/forum?id=lPjj0sxRGD)  
 **代码**: [https://github.com/Handshake-AI-Research/bankertoolbench](https://github.com/Handshake-AI-Research/bankertoolbench)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 金融评测, 投资银行工作流, 多文件交付物, Agent-as-a-Judge
+**关键词**: LLM Agent, 金融评测, 投资银行工作流, 多文件交付物, Agent-as-a-Judge  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/)  
 
 ## 一句话总结
 提出了首个涵盖初级投资银行分析师全流程工作的基准 BankerToolBench，联合 502 位资深银行家构建包含 100 道真实多文件复杂任务与细粒度评分量表，并提出多模态可执行评判智能体 Gandalf，揭示出顶尖大模型在实际交付物上客户就绪率仍为 0% 的严峻现实。

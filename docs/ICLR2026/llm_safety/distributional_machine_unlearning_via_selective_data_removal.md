@@ -13,16 +13,16 @@ tags:
   - "sample efficiency"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Distributional Machine Unlearning via Selective Data Removal
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/ysfalh/unlearning-distribution](https://github.com/ysfalh/unlearning-distribution)  
 **领域**: 安全  
 **关键词**: distributional unlearning, selective data removal, KL divergence, Pareto frontier, sample efficiency  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/)  
 
 ## 一句话总结
 把"遗忘一整个不想要的子分布"形式化为信息论问题，证明只删掉离保留分布最远的一小撮高影响样本，就能在低散度场景下比随机删除获得二次方的样本效率提升，实测可比"全删"少删 15–82% 的数据。

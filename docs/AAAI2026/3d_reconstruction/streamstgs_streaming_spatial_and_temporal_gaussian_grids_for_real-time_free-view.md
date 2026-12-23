@@ -13,17 +13,17 @@ tags:
   - "自适应码率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StreamSTGS: Streaming Spatial and Temporal Gaussian Grids for Real-Time Free-Viewpoint Video
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06046](https://arxiv.org/abs/2511.06046)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 自由视角视频, 3D高斯溅射, 实时流媒体, 动态场景重建, 自适应码率
+**关键词**: 自由视角视频, 3D高斯溅射, 实时流媒体, 动态场景重建, 自适应码率  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/)  
 
 ## 一句话总结
 

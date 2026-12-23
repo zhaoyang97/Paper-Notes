@@ -13,18 +13,18 @@ tags:
   - "实时生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.40614](https://arxiv.org/abs/2610.40614)  
 **OpenReview**: [https://openreview.net/forum?id=Rf3L7Jkvg7](https://openreview.net/forum?id=Rf3L7Jkvg7)  
 **论文**: [Project Page](https://cvlab-kaist.github.io/L3G-World/)  
 **领域**: 视频生成  
-**关键词**: 交互式世界模型, 潜空间 3D 高斯记忆, 自回归视频扩散, 长程空间一致性, 实时生成
+**关键词**: 交互式世界模型, 潜空间 3D 高斯记忆, 自回归视频扩散, 长程空间一致性, 实时生成  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/)  
 
 ## 一句话总结
 本文提出潜空间 3D 高斯记忆（L3G）与自回归世界生成框架 L3G-World，通过自适应新增与残差精炼让记忆规模仅随场景范围增长，并在每个高斯中直接存储 VAE 潜特征以跳过 RGB 重编码，结合少步蒸馏在单张 H100 上实现了 9.02 FPS 实时、长程空间一致的世界视频生成。

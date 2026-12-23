@@ -13,17 +13,17 @@ tags:
   - "多轮交互任务"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18098](https://arxiv.org/abs/2505.18098)  
 **代码**: [项目页面](https://jxihong.github.io/pnlc_website/)  
 **领域**: LLM 其他  
-**关键词**: 离线强化学习, 目标条件价值函数, LLM智能体规划, 自然语言评论家, 多轮交互任务
+**关键词**: 离线强化学习, 目标条件价值函数, LLM智能体规划, 自然语言评论家, 多轮交互任务  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/)  
 
 ## 一句话总结
 提出PNLC方法，通过训练轻量级目标条件价值函数作为"自然语言评论家"，在推理步骤层面引导LLM智能体进行多轮规划和自我精化，无需直接微调或推理时搜索，在Web导航、社交推理、劝服等复杂交互任务上显著超越现有方法且推理速度快8-10倍。

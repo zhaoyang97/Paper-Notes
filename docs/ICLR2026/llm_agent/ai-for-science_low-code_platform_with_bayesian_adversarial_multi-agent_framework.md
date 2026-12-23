@@ -13,17 +13,17 @@ tags:
   - "幻觉抑制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cug26Y0RlT](https://openreview.net/forum?id=Cug26Y0RlT)  
 **代码**: 待确认  
 **领域**: LLM Agent  
 **关键词**: 多智能体, 对抗协同进化, 贝叶斯优化, 科学代码生成, 低代码平台, 幻觉抑制  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/)  
 
 ## 一句话总结
 把"出题—解题—评分"三个 agent 组成对抗循环，并用一个**非 LLM 的贝叶斯更新规则**同时进化代码、测试用例和提示词，让 32B 开源模型在科学代码生成基准上打过 235B 模型，把系统可靠性从"赌单个 LLM 够强"转成"靠贝叶斯收敛降不确定性"。

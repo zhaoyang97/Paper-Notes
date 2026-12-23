@@ -13,17 +13,17 @@ tags:
   - "多任务学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoRE: 3D Visual Geometry Reconstruction Meets Mixture-of-Experts
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_MoRE_3D_Visual_Geometry_Reconstruction_Meets_Mixture-of-Experts_CVPR_2026_paper.html)  
 **代码**: 项目页 https://g-1nonly.github.io/MoRE_Website/ （代码待确认）  
 **领域**: 重建与渲染  
-**关键词**: 前馈3D重建, 混合专家(MoE), 视觉几何基础模型, 深度精炼, 多任务学习
+**关键词**: 前馈3D重建, 混合专家(MoE), 视觉几何基础模型, 深度精炼, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/)  
 
 ## 一句话总结
 MoRE 在 VGGT 这类前馈式稠密 3D 几何基础模型上引入混合专家（MoE）路由，让不同专家专精于室内/室外/物体/人体/动态等异质场景，再配上置信度引导的深度精炼和稠密语义特征融合，在点图、深度、相机位姿、法向四类任务上同时刷到 SOTA。

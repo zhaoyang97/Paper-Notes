@@ -13,17 +13,17 @@ tags:
   - "运动分组"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GenMatter: Perceiving Physical Objects with Generative Matter Models
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22160](https://arxiv.org/abs/2604.22160)  
 **代码**: 项目页 esli999.github.io/genmatter（未明确开源仓库）  
 **领域**: 3D表示与场景理解  
-**关键词**: 生成式物质模型, 层次贝叶斯, 块吉布斯采样, Spelke 物体, 运动分组
+**关键词**: 生成式物质模型, 层次贝叶斯, 块吉布斯采样, Spelke 物体, 运动分组  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/)  
 
 ## 一句话总结
 GenMatter 把"从运动中分割可独立移动的物体"重新建模成一个两级层次生成模型（cluster→particle→3D 点）下的在线概率推断，用并行块 Gibbs 采样反演该模型，从而在随机点动图、伪装旋转物体、自然 RGB 视频三类生物视觉能搞定但现有 CV 系统各自失灵的设定上，用同一套不需任务特定训练的引擎复现人类感知并匹配监督式追踪器。

@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # End-to-End Implicit Neural Representations for Classification
 
-**网页版**: [https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/](https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18123](https://arxiv.org/abs/2503.18123)  
 **代码**: [https://github.com/SanderGielisse/MWT](https://github.com/SanderGielisse/MWT)  
 **领域**: 其他  
-**关键词**: 隐式神经表示, SIREN分类, 元学习, 权重空间, Transformer
+**关键词**: 隐式神经表示, SIREN分类, 元学习, 权重空间, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/](https://papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/)  
 
 ## 一句话总结
 提出 Meta Weight Transformer (MWT)，通过端到端元学习 SIREN 初始化参数和学习率调度，让 INR 的权重结构同时优化重建质量和分类性能，使用简单标准 Transformer 在 SIREN 权重上分类即可超越所有等变架构方法，首次在高分辨率 ImageNet-1K 上实现 INR 分类。

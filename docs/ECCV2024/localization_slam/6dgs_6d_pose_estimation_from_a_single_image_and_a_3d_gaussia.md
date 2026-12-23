@@ -13,17 +13,17 @@ tags:
   - "无需初始化位姿"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 6DGS: 6D Pose Estimation from a Single Image and a 3D Gaussian Splatting Model
 
-**网页版**: [https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15484](https://arxiv.org/abs/2407.15484)  
 **代码**: [https://github.com/mbortolon97/6dgs](https://github.com/mbortolon97/6dgs)  
 **领域**: 几何匹配与定位  
 **关键词**: 6D位姿估计, 3D高斯泼溅, Ellicell光线投射, 闭式求解, 无需初始化位姿  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)  
 
 ## 一句话总结
 提出6DGS，通过反转3DGS渲染流程——从椭球体表面均匀发射光线（Ellicell），利用注意力机制将光线与目标图像像素绑定，再用加权最小二乘闭式求解相机位姿，无需迭代和初始位姿，在真实场景上旋转精度提升12%、平移精度提升22%，达到15fps近实时性能。

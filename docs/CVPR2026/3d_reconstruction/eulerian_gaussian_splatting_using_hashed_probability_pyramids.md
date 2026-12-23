@@ -13,17 +13,17 @@ tags:
   - "控制变量梯度估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Eulerian Gaussian Splatting using Hashed Probability Pyramids
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.29136](https://arxiv.org/abs/2605.29136)  
 **代码**: 无（论文未提供）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅、概率密度优化、欧拉视角、哈希概率金字塔、控制变量梯度估计
+**关键词**: 3D高斯泼溅、概率密度优化、欧拉视角、哈希概率金字塔、控制变量梯度估计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/)  
 
 ## 一句话总结
 把 3DGS 里"靠手工启发式（ADC）增删高斯"换成"优化一个可学习的体素概率密度场、每步从中采样高斯来渲染"——用哈希概率金字塔让高分辨率密度可负担、用控制变量梯度估计把采样方差压下去，在 mip-NeRF 360 上随机初始化即达 SOTA 重建质量，同时保持 3DGS 级渲染速度。

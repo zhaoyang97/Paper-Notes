@@ -13,17 +13,17 @@ tags:
   - "到达方向(DOA)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Audio-Visual Camera Pose Estimation with Passive Scene Sounds and In-the-Wild Video
 
-**网页版**: [https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/](https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.12165](https://arxiv.org/abs/2512.12165)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
 **关键词**: 被动场景声音, 相机位姿估计, 空间音频, 多模态融合, 到达方向(DOA)  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/](https://papernotes.org/ECCV2026/localization_slam/audio-visual_camera_pose_estimation_with_passive_scene_sounds_and_in-the-wild_vi/)  
 
 ## 一句话总结
 

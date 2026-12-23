@@ -12,16 +12,16 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11182](https://arxiv.org/abs/2605.11182)  
 **领域**: 模型压缩  
-**关键词**: 在策略蒸馏, 在策略自蒸馏, 逆向KL散度, 特权信息内化, 强化学习验证器
+**关键词**: 在策略蒸馏, 在策略自蒸馏, 逆向KL散度, 特权信息内化, 强化学习验证器  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/)  
 
 ## 一句话总结
 系统揭示在策略蒸馏（OPD）与自蒸馏（OPSD）在数学推理中因前缀失真、有偏 TopK 逆向 KL 梯度及特权信息边缘化导致的崩溃机理，提出 Stop-gradient TopK 目标、RLVR 适配教师与 SFT 预热的联合稳定化方案。

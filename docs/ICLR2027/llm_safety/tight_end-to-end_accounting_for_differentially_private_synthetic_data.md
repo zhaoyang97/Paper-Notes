@@ -13,18 +13,18 @@ tags:
   - "合成数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tight End-to-End Accounting for Differentially Private Synthetic Data
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17249](https://arxiv.org/abs/2610.17249)  
 **OpenReview**: [https://openreview.net/forum?id=XDED9vSNBq](https://openreview.net/forum?id=XDED9vSNBq)  
 **代码**: [https://github.com/google/dpsynth](https://github.com/google/dpsynth)  
 **领域**: 安全  
-**关键词**: 差分隐私, 隐私核算, 高斯差分隐私, 隐私损失分布, 合成数据
+**关键词**: 差分隐私, 隐私核算, 高斯差分隐私, 隐私损失分布, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/)  
 
 ## 一句话总结
 本文为有界范围（Bounded Range）等异构差分隐私原语推导了紧致的 $f$-DP、GDP 与 PLD 隐私核算理论，并据此提出原生 GDP 合成数据算法 AIM-GDP 与异构组合校准算法 MixCal，在离散表格、端到端混合表格和多模态文本合成管线中均实现了更紧的隐私界与更高的合成效用。

@@ -13,17 +13,17 @@ tags:
   - "早期截断与引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1252/)  
 **代码**: [https://github.com/qj-zhang/capability_boundary](https://github.com/qj-zhang/capability_boundary)  
 **领域**: LLM 推理  
-**关键词**: 大推理模型, 操作能力边界, 表达密度轨迹, 隐状态线性可分, 早期截断与引导
+**关键词**: 大推理模型, 操作能力边界, 表达密度轨迹, 隐状态线性可分, 早期截断与引导  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/)  
 
 ## 一句话总结
 针对大推理模型在超能力难题上面临的无效死循环与错误累积问题，本文提出了黑盒思维表达轨迹监控与白盒首输入末Token隐状态探测两套测试期监控机制，在几乎不损失求解准确率的前提下削减 62.7%~93.6% 的无效推理 Token 消耗。

@@ -13,16 +13,16 @@ tags:
   - "样本复杂度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs
 
-**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/)  
 **会议**: AAAI 2027（录用为作者声明）  
 **arXiv**: [2612.09261](https://arxiv.org/abs/2612.09261)  
 **领域**: 强化学习  
 **关键词**: 约束强化学习、分解式 CMDP、严格可行性、Slater 裕量、样本复杂度  
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/)  
 
 ## 一句话总结
 

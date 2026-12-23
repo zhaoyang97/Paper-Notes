@@ -13,17 +13,17 @@ tags:
   - "LLM基准测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniCompliance-100K: A Multi-Domain Rule-Grounded Real-World Safety Compliance Dataset
 
-**网页版**: [https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.13933](https://arxiv.org/abs/2603.13933)  
 **代码**: [GitHub](https://github.com/HKUST-KnowComp/OmniCompliance-100K)  
 **领域**: 安全  
-**关键词**: 安全合规, 真实案例数据集, 多领域法规, Web搜索智能体, LLM基准测试
+**关键词**: 安全合规, 真实案例数据集, 多领域法规, Web搜索智能体, LLM基准测试  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/)  
 
 ## 一句话总结
 

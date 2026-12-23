@@ -13,17 +13,17 @@ tags:
   - "UnFine基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FABLE: Fine-grained Fact Anchoring for Unstructured Model Editing
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/](https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12559](https://arxiv.org/abs/2604.12559)  
 **代码**: [https://github.com/caskcsg/FABLE](https://github.com/caskcsg/FABLE)  
 **领域**: LLM 其他  
-**关键词**: 模型编辑、非结构化知识、细粒度事实注入、层次化键值存储、UnFine基准
+**关键词**: 模型编辑、非结构化知识、细粒度事实注入、层次化键值存储、UnFine基准  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/](https://papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/)  
 
 ## 一句话总结
 本文发现现有非结构化模型编辑方法虽能整体性回忆编辑文本但无法进行细粒度事实访问，提出FABLE框架通过两阶段层次化策略将细粒度事实锚定到浅层、整体性叙事整合到深层，并构建UnFine诊断基准进行系统评估。

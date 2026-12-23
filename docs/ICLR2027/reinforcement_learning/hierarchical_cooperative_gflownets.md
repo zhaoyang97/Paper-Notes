@@ -13,17 +13,17 @@ tags:
   - "组合优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical Cooperative GFlowNets
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.33968](https://arxiv.org/abs/2610.33968)  
 **OpenReview**: [https://openreview.net/forum?id=fLySmX5HRI](https://openreview.net/forum?id=fLySmX5HRI)  
 **领域**: 强化学习  
-**关键词**: 生成流网络, 分层协同探索, 所有权分类器, 轨迹平衡, 组合优化
+**关键词**: 生成流网络, 分层协同探索, 所有权分类器, 轨迹平衡, 组合优化  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/)  
 
 ## 一句话总结
 本文提出分层协同生成流网络（HCG），通过优先级排序、共享质量加权所有权分类器和禁区排斥型轨迹平衡损失，在无需手工划分搜索空间或串行训练的前提下并行协调多个 GFlowNet 开展互补探索，在多峰分布采样、组合优化与抗菌肽设计任务上显著提升了模态覆盖率与目标分布逼近精度。

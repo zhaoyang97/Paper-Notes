@@ -13,17 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Information Principle Guided Structure Refinement for Robust Signed Graph Learning
 
-**网页版**: [https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07320](https://arxiv.org/abs/2612.07320)  
 **代码**: [https://github.com/Wu-Junran/RobSign](https://github.com/Wu-Junran/RobSign)  
 **领域**: 图学习  
 **关键词**: 有符号图、结构熵、图结构学习、边符号预测、鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/)  
 
 ## 一句话总结
 

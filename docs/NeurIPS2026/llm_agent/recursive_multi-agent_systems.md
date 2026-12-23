@@ -13,18 +13,18 @@ tags:
   - "跨模型表征传递"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Recursive Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.25917](https://arxiv.org/abs/2604.25917)  
 **论文**: [https://arxiv.org/abs/2604.25917](https://arxiv.org/abs/2604.25917)  
 **代码**: [https://recursivemas.github.io](https://recursivemas.github.io)  
 **领域**: 大模型智能体  
-**关键词**: 多智能体系统, 递归语言模型, 隐空间协作, 递归优化, 跨模型表征传递
+**关键词**: 多智能体系统, 递归语言模型, 隐空间协作, 递归优化, 跨模型表征传递  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/)  
 
 ## 一句话总结
 提出 RecursiveMAS 框架，将多智能体协作形式化为统一的隐空间递归计算流，通过轻量级双层残差投影模块 RecursiveLink 和内外双循环学习算法，实现系统级端到端联合协同演化，显著降低推理时延与 Token 开销。

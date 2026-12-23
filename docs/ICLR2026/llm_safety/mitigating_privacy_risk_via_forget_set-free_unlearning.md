@@ -13,17 +13,17 @@ tags:
   - "RELOAD"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mitigating Privacy Risk via Forget Set-Free Unlearning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d3R0TF7w5f](https://openreview.net/forum?id=d3R0TF7w5f)  
 **代码**: 有（论文称项目页提供实现，缓存中未给出具体 URL）  
 **领域**: 安全  
-**关键词**: 机器遗忘, 部分盲遗忘, forget set-free unlearning, 隐私风险, RELOAD
+**关键词**: 机器遗忘, 部分盲遗忘, forget set-free unlearning, 隐私风险, RELOAD  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/)  
 
 ## 一句话总结
 本文提出部分盲机器遗忘（partially-blind unlearning）设定和 RELOAD 方法，用训练末尾缓存的全数据梯度代替原始 forget set，通过一次反向遗忘梯度、选择性权重重初始化和 retain set 微调，在不保留待删除样本的情况下逼近从头重训模型，并在普通样本遗忘、LLM 实体遗忘和纠错遗忘上取得强结果。

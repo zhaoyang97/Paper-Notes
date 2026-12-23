@@ -13,17 +13,17 @@ tags:
   - "恶意软件家族"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Shadows in the Code: Exploring the Risks and Defenses of LLM-based Multi-Agent Software Development Systems
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18467](https://arxiv.org/abs/2511.18467)  
 **代码**: [https://github.com/wxqkk0808/IMBIA](https://github.com/wxqkk0808/IMBIA)  
 **领域**: LLM Agent  
 **关键词**: 多Agent安全, 恶意代码注入, 软件开发Agent, 对抗性防御, 恶意软件家族  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/)  
 
 ## 一句话总结
 首次系统分析 LLM 多 Agent 软件开发系统（ChatDev/MetaGPT/AgentVerse）的安全风险：提出 IMBIA 攻击框架覆盖两种威胁场景（恶意用户+良性Agent / 良性用户+恶意Agent）和 12 种恶意行为（5 大恶意软件家族），攻击成功率高达 93%（ChatDev），并设计 Adv-IMBIA 对抗性防御将 ASR 降低 40-73%。

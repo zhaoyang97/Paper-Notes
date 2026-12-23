@@ -13,17 +13,17 @@ tags:
   - "值多样性坍缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13333](https://arxiv.org/abs/2610.13333)  
 **OpenReview**: [https://openreview.net/forum?id=Lp8CoFiT2L](https://openreview.net/forum?id=Lp8CoFiT2L)  
 **领域**: 安全  
-**关键词**: 图像到视频生成, 保护性扰动, 对抗防御, 注意力机制, 值多样性坍缩
+**关键词**: 图像到视频生成, 保护性扰动, 对抗防御, 注意力机制, 值多样性坍缩  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/)  
 
 ## 一句话总结
 本文从凸几何视角揭示了现代 DiT 架构图像到视频（I2V）扩散模型中参考帧值向量分布范围决定后续帧读取多样性的机理，提出结合值坍缩损失与注意力吸引损失的保护性扰动方法 LETHE，在 Wan2.1 与 CogVideoX 上全面大幅领先现有防御基线。

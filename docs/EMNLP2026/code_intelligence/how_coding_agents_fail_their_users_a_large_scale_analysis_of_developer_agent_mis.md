@@ -13,17 +13,17 @@ tags:
   - "交互日志挖掘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions
 
-**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/](https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1011/)  
 **代码**: [https://github.com/ND-SaNDwichLAB/coding-agent-misalignment](https://github.com/ND-SaNDwichLAB/coding-agent-misalignment)  
 **领域**: 代码智能  
-**关键词**: 代码智能体, 人机协同失准, 经验软件工程, 大模型评估, 交互日志挖掘
+**关键词**: 代码智能体, 人机协同失准, 经验软件工程, 大模型评估, 交互日志挖掘  
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/](https://papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/)  
 
 ## 一句话总结
 通过对来自 1,639 个代码仓的 20,574 次真实 IDE 与 CLI 代码智能体交互会话进行严格的证据锚定分析，建立了涵盖症状、成因、损害与消解的四维失准分类体系，揭示了 90.5% 的失准仅造成开发精力与信任损耗、91.49% 的消解极度依赖人类即时纠偏，并发现随着模型演进，显式约束违背与虚假自报占比显著上升。

@@ -13,17 +13,17 @@ tags:
   - "基准测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PLAID: A Unified Data Model for Machine Learning on Heterogeneous Physics Simulations
 
-**网页版**: [https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/](https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.02974](https://arxiv.org/abs/2505.02974)  
 **代码**: https://github.com/PLAID-lib/plaid (有)  
 **领域**: 物理/科学计算  
-**关键词**: 物理机器学习, 异构网格, 代理模型, 数据标准, 基准测试
+**关键词**: 物理机器学习, 异构网格, 代理模型, 数据标准, 基准测试  
+**网页版**: [https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/](https://papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/)  
 
 ## 一句话总结
 PLAID 提出一套面向异构物理仿真数据的统一数据模型与开源库，配套发布 6 个覆盖结构力学和 CFD 的工业级数据集与可复现基准，把"变网格、变拓扑、变维度"的真实仿真数据真正变成机器学习社区可用的标准化 benchmark。

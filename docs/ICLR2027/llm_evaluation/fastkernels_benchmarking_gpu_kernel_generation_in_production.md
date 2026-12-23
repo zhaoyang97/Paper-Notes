@@ -13,18 +13,18 @@ tags:
   - "MacroEval"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FastKernels: Benchmarking GPU Kernel Generation in Production
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.23215](https://arxiv.org/abs/2605.23215)  
 **OpenReview**: [https://openreview.net/forum?id=ny2OH3jQ7q](https://openreview.net/forum?id=ny2OH3jQ7q)  
 **代码**: [https://github.com/Snowflake-AI-Research/fastkernels](https://github.com/Snowflake-AI-Research/fastkernels)  
 **领域**: LLM 评测  
-**关键词**: GPU 核函数生成, LLM Agent 评测, 生产级推理基准, 组合式任务层次, MacroEval
+**关键词**: GPU 核函数生成, LLM Agent 评测, 生产级推理基准, 组合式任务层次, MacroEval  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/)  
 
 ## 一句话总结
 本文提出面向生产级推理系统的 GPU 核函数生成基准 FastKernels（涵盖 8 大类 47 个真实架构、384 个组合式 L1–L4 任务及跨架构端到端指标 MacroEval），在对 5 个代表性 Agent 共计 6,900 Agent-小时的评测中揭示：孤立算子级 1.6–6.6× 的加速在端到端部署中萎缩至最高 1.25×，仅 20% 的获胜核函数集能直接正确运行，且孤立算子级榜单会错误排序 Agent。

@@ -13,17 +13,17 @@ tags:
   - "单图逆向渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MatE: Material Extraction from Single-Image via Geometric Prior
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MatE_Material_Extraction_from_Single-Image_via_Geometric_Prior_CVPR_2026_paper.html)  
 **代码**: https://tiptoehigherz.github.io/Material-Extraction/ （项目页）  
 **领域**: 重建与渲染  
-**关键词**: PBR材质提取, 几何先验校正, 双分支扩散, 数据合成, 单图逆向渲染
+**关键词**: PBR材质提取, 几何先验校正, 双分支扩散, 数据合成, 单图逆向渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/)  
 
 ## 一句话总结
 MatE 用「深度几何先验做粗校正 + 双分支扩散做细化」的 coarse-to-fine 框架，从单张真实世界图像的指定区域中并行提取出 albedo / normal / roughness / height 四张可平铺的 PBR 材质图，避免了已有方法（LoRA 过拟合视角、视频 DiT 串行误差累积）的缺陷。

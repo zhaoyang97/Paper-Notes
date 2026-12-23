@@ -13,17 +13,17 @@ tags:
   - "风格泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffPortrait360: Consistent Portrait Diffusion for 360° View Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/](https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15667](https://arxiv.org/abs/2503.15667)  
 **代码**: [https://freedomgu.github.io/DiffPortrait360](https://freedomgu.github.io/DiffPortrait360)  
 **领域**: 人体理解  
-**关键词**: 360度头部生成、扩散模型、新视角合成、人像重建、风格泛化
+**关键词**: 360度头部生成、扩散模型、新视角合成、人像重建、风格泛化  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/](https://papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/)  
 
 ## 一句话总结
 

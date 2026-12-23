@@ -13,17 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GAS: Generative Avatar Synthesis from a Single Image
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/](https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.06957](https://arxiv.org/abs/2502.06957)  
 **代码**: [项目页面](https://humansensinglab.github.io/GAS/)  
 **领域**: 人体理解  
-**关键词**: 人体Avatar生成, 单图像, 视频扩散, NeRF, 多视角一致性
+**关键词**: 人体Avatar生成, 单图像, 视频扩散, NeRF, 多视角一致性  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/](https://papernotes.org/ICCV2025/human_understanding/gas_generative_avatar_synthesis_from_a_single_image/)  
 
 ## 一句话总结
 

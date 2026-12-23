@@ -16,17 +16,17 @@ tags:
   - "RT-DETR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic
 
-**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21260](https://arxiv.org/abs/2506.21260)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: 增量目标检测, 类别增量, 域增量, 任务算术, 模型合并, 灾难性遗忘, YOLO11, RT-DETR
+**关键词**: 增量目标检测, 类别增量, 域增量, 任务算术, 模型合并, 灾难性遗忘, YOLO11, RT-DETR  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/)  
 
 ## 一句话总结
 

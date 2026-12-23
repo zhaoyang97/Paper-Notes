@@ -13,17 +13,17 @@ tags:
   - "元语言推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ConlangCrafter: Constructing Languages with a Multi-Hop LLM Pipeline
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.06094](https://arxiv.org/abs/2508.06094)  
 **代码**: [项目页面](https://conlangcrafter.github.io)  
 **领域**: LLM 其他  
-**关键词**: 构造语言, 多跳推理, 类型学多样性, 自精炼, 元语言推理
+**关键词**: 构造语言, 多跳推理, 类型学多样性, 自精炼, 元语言推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/)  
 
 ## 一句话总结
 

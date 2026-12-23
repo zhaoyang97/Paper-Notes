@@ -13,18 +13,18 @@ tags:
   - "4-bit 量化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12444](https://arxiv.org/abs/2610.12444)  
 **OpenReview**: [https://openreview.net/forum?id=Cb794G8ZzP](https://openreview.net/forum?id=Cb794G8ZzP)  
 **代码**: [https://github.com/nubank/adamw4bit](https://github.com/nubank/adamw4bit)  
 **领域**: 优化/理论  
-**关键词**: AdamW, 优化器状态量化, 预条件器空间舍入, 随机舍入, 4-bit 量化
+**关键词**: AdamW, 优化器状态量化, 预条件器空间舍入, 随机舍入, 4-bit 量化  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/)  
 
 ## 一句话总结
 本文从「舍入空间」视角重新设计 4-bit AdamW 优化器状态量化，提出在预条件器空间做随机舍入的 ZIP-SR 与基于非零码本块校准的 ZE-EDEN，并结合 NF4 一阶矩量化与训练末期 LM-head 定向随机舍入，在 130M–2.7B 预训练中将相对 32-bit AdamW 的验证损失差距较 TorchAO 最多缩小 70.1%。

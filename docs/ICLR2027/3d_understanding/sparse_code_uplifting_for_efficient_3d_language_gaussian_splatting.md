@@ -13,17 +13,17 @@ tags:
   - "码本学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.13600](https://arxiv.org/abs/2605.13600)  
 **OpenReview**: [https://openreview.net/forum?id=JdWL12Zoib](https://openreview.net/forum?id=JdWL12Zoib)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D语言高斯泼溅, 稀疏编码, 特征提升, 开放词汇3D场景理解, 码本学习
+**关键词**: 3D语言高斯泼溅, 稀疏编码, 特征提升, 开放词汇3D场景理解, 码本学习  
+**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出 SCOUP，将 3D 语言高斯泼溅中的码本与稀疏系数学习前移到 2D SAM 区域空间，再借助预训练 3DGS 的渲染权重将稀疏码无训练地提升到 3D 高斯并做 Top-K 滤波去噪，在 LERF-OVS 上以超过 400 倍的语义重建加速、1/3 的训练显存实现与 LangSplatV2 同等的渲染速度与存储开销，并将 mIoU 提升 4.5 个百分点。

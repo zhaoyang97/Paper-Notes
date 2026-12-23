@@ -13,18 +13,18 @@ tags:
 date: 2026-10-31
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OPERA: An Agent for Image Restoration with End-to-End Joint Planning–Execution Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22104](https://arxiv.org/abs/2605.22104)  
 **论文**: [https://arxiv.org/abs/2605.22104](https://arxiv.org/abs/2605.22104)  
 **代码**: [https://github.com/xsyshuishui/Opera](https://github.com/xsyshuishui/Opera)  
 **领域**: LLM Agent  
-**关键词**: 图像恢复、智能体、规划优化、联合微调、强化学习
+**关键词**: 图像恢复、智能体、规划优化、联合微调、强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/)  
 
 ## 一句话总结
 针对复合退化图像恢复中规划受限与多工具级联失调的瓶颈，OPERA 提出联合优化规划与执行的智能体框架，利用 GRPO 强化学习端到端搜索组合规划空间，并通过智能体引导的多工具端到端微调实现协同恢复。

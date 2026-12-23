@@ -13,17 +13,17 @@ tags:
   - "自适应终止"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/](https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19005](https://arxiv.org/abs/2604.19005)  
 **代码**: [https://github.com/tangyixuan/RADAR](https://github.com/tangyixuan/RADAR)  
 **领域**: LLM Agent  
-**关键词**: 半真半假检测, 多智能体辩论, 遗漏推理, 角色锚定, 自适应终止
+**关键词**: 半真半假检测, 多智能体辩论, 遗漏推理, 角色锚定, 自适应终止  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/](https://papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/)  
 
 ## 一句话总结
 

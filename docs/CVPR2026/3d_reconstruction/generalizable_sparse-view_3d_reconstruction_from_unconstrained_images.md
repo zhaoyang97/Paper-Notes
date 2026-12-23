@@ -13,17 +13,17 @@ tags:
   - "课程学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalizable Sparse-View 3D Reconstruction from Unconstrained Images
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gupta_Generalizable_Sparse-View_3D_Reconstruction_from_Unconstrained_Images_CVPR_2026_paper.html)  
 **代码**: https://genwildsplat.github.io/ （项目页）  
 **领域**: 重建与渲染  
 **关键词**: 稀疏视图重建, 前馈3D高斯, 外观解耦, 遮挡处理, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/)  
 
 ## 一句话总结
 GenWildSplat 把"互联网野外照片重建"从逐场景优化变成单次前馈：给 2–6 张无位姿、光照各异、带行人车辆遮挡的稀疏照片，3 秒内预测出可控外观的 3D 高斯，靠外观适配器在 3D 空间调色、靠分割掩码屏蔽瞬态物体、靠三阶段课程学习稳定训练，在 MegaScenes 上 PSNR 反超耗时数小时的优化方法。

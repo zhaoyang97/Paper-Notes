@@ -13,17 +13,17 @@ tags:
   - "理性约束成功率 (RCSR)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stop Training Against Soft Users: Mentalized Adversarial Self-Play for Proactive Dialogue
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1516/)  
 **代码**: [https://github.com/Tecitomous/MASP-Proactive-Dialogue](https://github.com/Tecitomous/MASP-Proactive-Dialogue)  
 **领域**: LLM 安全  
-**关键词**: 主动对话系统, 心理化对抗自博弈, 软用户偏差, 信念欲望意图 (BDI), 理性约束成功率 (RCSR)
+**关键词**: 主动对话系统, 心理化对抗自博弈, 软用户偏差, 信念欲望意图 (BDI), 理性约束成功率 (RCSR)  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/)  
 
 ## 一句话总结
 提出 MASP 框架，将主动对话形式化为基于 BDI 潜在心理状态的部分可观测博弈，通过冻结教师奖励与学生心理推断解耦、用户理性抵抗奖励及交替 GRPO 自博弈，解决软用户偏见并显著提升对抗强阻力用户时的理性任务成功率。

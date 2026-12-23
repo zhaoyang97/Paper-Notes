@@ -13,16 +13,16 @@ tags:
   - "MathLens"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # What MLLMs Learn about When they Learn about Multimodal Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.01719](https://arxiv.org/abs/2510.01719)  
 **领域**: VLM 推理  
-**关键词**: 多模态推理, 几何问题求解, 强化学习, 感知与推理分解, MathLens
+**关键词**: 多模态推理, 几何问题求解, 强化学习, 感知与推理分解, MathLens  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/)  
 
 ## 一句话总结
 提出了基于形式化几何的解耦评测基准 MathLens，将多模态大模型的推理能力严格拆解为感知提取、纯文本推理与多模态特异性协同三个正交维度，揭示了强化学习与文本 SFT 等训练范式在各能力维度上的结构性演进差异。

@@ -13,17 +13,17 @@ tags:
   - "梯度结构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Not How Many, But Which: Parameter Placement in Low-Rank Adaptation
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.12207](https://arxiv.org/abs/2605.12207)  
 **OpenReview**: [https://openreview.net/forum?id=v9o0A0YbXt](https://openreview.net/forum?id=v9o0A0YbXt)  
 **领域**: 模型压缩  
-**关键词**: 参数高效微调, LoRA 稀疏化, 参数放置, GRPO 强化学习, 梯度结构
+**关键词**: 参数高效微调, LoRA 稀疏化, 参数放置, GRPO 强化学习, 梯度结构  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/)  
 
 ## 一句话总结
 本文揭示了极稀疏 LoRA 中「训练哪些参数」在 SFT 与 RL 下的根本分化：通过初始化阶段仅 50 次前向反向传播计算梯度幅度或对角 Fisher 得分，挑选不到 0.05% 的 $\mathbf{B}$ 矩阵元素即可在基座模型的 GRPO 强化学习中完全恢复全量 LoRA 性能，而随机选参则彻底失效。

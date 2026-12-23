@@ -13,17 +13,17 @@ tags:
   - "LoRA微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MVBoost: Boost 3D Reconstruction with Multi-View Refinement
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17772](https://arxiv.org/abs/2411.17772)  
 **代码**: [https://github.com/Piggy-ch/MVBoost](https://github.com/Piggy-ch/MVBoost)  
 **领域**: 重建与渲染  
-**关键词**: 单图3D重建, 多视图精炼, 伪真值生成, 高斯溅射, LoRA微调
+**关键词**: 单图3D重建, 多视图精炼, 伪真值生成, 高斯溅射, LoRA微调  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/)  
 
 ## 一句话总结
 MVBoost 提出了一种通过多视图精炼策略生成伪真值数据来增强 3D 重建的框架，巧妙结合多视图生成模型的高精度和 3D 重建模型的一致性优势，在 GSO 数据集上实现了 SOTA 的单图到 3D 重建效果（PSNR 18.561, CD 0.101）。

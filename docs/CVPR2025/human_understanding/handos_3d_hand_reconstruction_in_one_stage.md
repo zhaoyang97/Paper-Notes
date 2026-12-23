@@ -13,17 +13,17 @@ tags:
   - "DETR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HandOS: 3D Hand Reconstruction in One Stage
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01537](https://arxiv.org/abs/2412.01537)  
 **代码**: [https://github.com/idea-research/HandOS](https://github.com/idea-research/HandOS)  
 **领域**: 人体理解  
-**关键词**: 手部重建, 单阶段检测, 2D-3D交互解码, 端到端姿态估计, DETR
+**关键词**: 手部重建, 单阶段检测, 2D-3D交互解码, 端到端姿态估计, DETR  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/)  
 
 ## 一句话总结
 HandOS 提出了一个端到端的单阶段3D手部重建框架，通过冻结预训练检测器并引入交互式2D-3D解码器，将手部检测、2D姿态估计和3D mesh重建统一到一个pipeline中，消除了传统多阶段方法的冗余计算和累积误差，在 FreiHand 上达到 5.0 PA-MPJPE 的 SOTA 性能。

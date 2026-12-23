@@ -13,17 +13,17 @@ tags:
   - "LLM规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Plan then Act: Bi-level CAD Command Sequence Generation
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LhE03r8X8z](https://openreview.net/forum?id=LhE03r8X8z)  
 **代码**: [https://github.com/QiferG/Plan-then-Act](https://github.com/QiferG/Plan-then-Act)  
 **领域**: 3D生成与编辑  
-**关键词**: CAD命令序列、文本到CAD、双层生成、需求感知机制、LLM规划
+**关键词**: CAD命令序列、文本到CAD、双层生成、需求感知机制、LLM规划  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/)  
 
 ## 一句话总结
 针对"LLM 直接生成 CAD 命令序列质量很差"的问题，本文提出 PTA：先用一个微调过的 Planner（Qwen3-8B）把用户文字指令解析成"链式高层操作计划"，再用一个带需求感知机制（RAM）的 Actioner 把计划落实成可执行的低层 CAD 命令序列，在 Text2CAD 数据集上把无效率压到 0.85%、各项几何指标全面领先。

@@ -13,17 +13,17 @@ tags:
   - "OOD 姿态泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tavatar: Topology-Aware Gaussian Attribute Derivation for Animatable Human Avatars
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Tavatar_Topology-Aware_Gaussian_Attribute_Derivation_for_Animatable_Human_Avatars_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://hailin545.github.io/tavatar/）  
 **领域**: 人体理解  
-**关键词**: 高斯泼溅, 可动画数字人, 拓扑一致性, 网格绑定, OOD 姿态泛化
+**关键词**: 高斯泼溅, 可动画数字人, 拓扑一致性, 网格绑定, OOD 姿态泛化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/)  
 
 ## 一句话总结
 Tavatar 不再把每个 3D 高斯的旋转和尺度当作自由优化的参数，而是从底层可形变网格的三角形几何中**解析地推导**出来，让高斯天然锚定在网格拓扑上，从而在没见过的复杂姿态（OOD）下也不会脱落或穿洞——在 X-Avatar 上法向误差比最优 baseline 降低 13.8%，PeopleSnapshot 上降低 17.9%，同时渲染质量保持竞争力。

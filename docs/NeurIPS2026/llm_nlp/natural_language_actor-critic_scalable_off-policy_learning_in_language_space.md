@@ -13,16 +13,16 @@ tags:
   - "语言值函数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Natural Language Actor-Critic: Scalable Off-Policy Learning in Language Space
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.04601](https://arxiv.org/abs/2512.04601)  
 **领域**: LLM / NLP  
-**关键词**: 强化学习、Actor-Critic、大语言模型智能体、离策略学习、语言值函数
+**关键词**: 强化学习、Actor-Critic、大语言模型智能体、离策略学习、语言值函数  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/)  
 
 ## 一句话总结
 提出自然语言 Actor-Critic（NLAC）算法，利用生成式语言模型构建自然语言 Critic，通过单步语言贝尔曼备份实现紧凑未来摘要的离策略值函数学习，并通过动作自反思与蒸馏实现策略提升，显著提高了多轮复杂交互智能体的样本效率与稳定性。

@@ -13,17 +13,17 @@ tags:
   - "Level-of-Detail"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GaussianZoom: Progressive Zoom-in Generative 3D Gaussian Splatting with Geometric and Semantic Guidance
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_GaussianZoom_Progressive_Zoom-in_Generative_3D_Gaussian_Splatting_with_Geometric_and_CVPR_2026_paper.html)  
 **代码**: 项目页 https://zju3dv.github.io/GaussianZoom/ （代码未明确开源）  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 超分辨率, 极端放大, VLM语义引导, Level-of-Detail  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/)  
 
 ## 一句话总结
 GaussianZoom 把"从低清输入做 3D 场景极端放大"重新定义为渐进式生成问题，用深度引导的多视图一致超分 + VLM 推断的语义细节合成迭代优化 3DGS，并用可扩展的连续 Level-of-Detail 层级在 1× 到 64× 之间做无锯齿平滑渲染，在 Mip-NeRF360 / Tanks&Temples 上取得更好的感知质量和跨视图一致性。

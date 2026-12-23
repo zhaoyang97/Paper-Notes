@@ -14,19 +14,19 @@ tags:
   - "知识类型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memorizing is Not Enough: Deep Knowledge Injection Through Reasoning
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.00472](https://arxiv.org/abs/2504.00472)  
 **代码**: 未公开  
 **作者**: Ruoxi Xu, Yunjie Ji, Boxi Cao, Yaojie Lu, Hongyu Lin, Xianpei Han, Ben He, Yingfei Sun, Xiangang Li, Le Sun  
 **机构**: 中国科学院软件研究所, 中国科学院大学, a-m-team  
 **领域**: LLM 其他  
-**关键词**: 知识注入, 四层框架, 记忆-检索-推理-关联, 持续预训练, DeepKnowledge, 知识类型
+**关键词**: 知识注入, 四层框架, 记忆-检索-推理-关联, 持续预训练, DeepKnowledge, 知识类型  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/)  
 
 ## 一句话总结
 

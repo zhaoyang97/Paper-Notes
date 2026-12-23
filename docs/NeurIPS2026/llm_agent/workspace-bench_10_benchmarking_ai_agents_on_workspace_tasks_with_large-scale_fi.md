@@ -12,18 +12,18 @@ tags:
   - "版本血缘追踪"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03596](https://arxiv.org/abs/2605.03596)  
 **OpenReview**: [https://openreview.net/forum?id=j6N0WCi7o1](https://openreview.net/forum?id=j6N0WCi7o1)  
 **代码**: [https://github.com/OpenDataBox/Workspace-Bench](https://github.com/OpenDataBox/Workspace-Bench)  
 **领域**: LLM Agent  
-**关键词**: 智能体评测, 工作空间学习, 大规模文件依赖, 跨文件推理, 版本血缘追踪
+**关键词**: 智能体评测, 工作空间学习, 大规模文件依赖, 跨文件推理, 版本血缘追踪  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/)  
 
 ## 一句话总结
 针对真实办公环境中异构文件依赖与版本迭代痛点，本文提出了首个面向工作空间学习的大规模基准 Workspace-Bench，包含 5 种角色环境、74 种文件格式、388 项任务与 7,399 条细粒度规则，揭示了当前顶尖智能体在跨文件血缘与异构推理中的显著性能瓶颈。

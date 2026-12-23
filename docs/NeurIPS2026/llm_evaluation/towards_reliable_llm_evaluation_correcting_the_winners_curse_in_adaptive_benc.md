@@ -12,17 +12,17 @@ tags:
   - "高斯乘子Bootstrap"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Reliable LLM Evaluation: Correcting the Winner’s Curse in Adaptive Benchmarking
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05973](https://arxiv.org/abs/2605.05973)  
 **代码**: [https://github.com/jznmsl/siren](https://github.com/jznmsl/siren)  
 **领域**: LLM评测  
-**关键词**: LLM评测, 自适应基准测试, 胜者诅咒, 选择感知推断, 高斯乘子Bootstrap
+**关键词**: LLM评测, 自适应基准测试, 胜者诅咒, 选择感知推断, 高斯乘子Bootstrap  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/)  
 
 ## 一句话总结
 针对自适应提示与程序搜索导致的“胜者诅咒”乐观偏差，提出基于冻结候选集、重复划分打分与留出评估及高斯乘子Bootstrap的选择感知推断协议SIREN，首次实现对完整“微调-部署”流程真实表现的无偏联合统计推断。

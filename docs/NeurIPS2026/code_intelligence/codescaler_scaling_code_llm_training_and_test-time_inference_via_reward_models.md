@@ -13,16 +13,16 @@ tags:
   - "测试时计算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CodeScaler: Scaling Code LLM Training and Test-Time Inference via Reward Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2602.17684](https://arxiv.org/abs/2602.17684)  
 **领域**: 代码智能  
 **关键词**: 代码奖励模型、可验证奖励、偏好数据、奖励塑形、测试时计算  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/)  
 
 ## 一句话总结
 

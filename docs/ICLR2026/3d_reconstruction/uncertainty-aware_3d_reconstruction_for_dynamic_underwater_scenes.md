@@ -13,17 +13,17 @@ tags:
   - "异方差不确定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Uncertainty-Aware 3D Reconstruction for Dynamic Underwater Scenes
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96DTvuYq4h](https://openreview.net/forum?id=96DTvuYq4h)  
 **项目主页**: [https://underwater-dynamic-field.github.io/UDF](https://underwater-dynamic-field.github.io/UDF)  
 **领域**: 重建与渲染  
-**关键词**: 水下三维重建, 动态场景, 3D Gaussian Splatting, 介质建模, 异方差不确定性
+**关键词**: 水下三维重建, 动态场景, 3D Gaussian Splatting, 介质建模, 异方差不确定性  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/)  
 
 ## 一句话总结
 本文提出 UDF（Uncertainty-aware Dynamic Field），在一个统一的 4D 场里同时建模水下动态几何与随时间变化的参与介质，并用「表面观测模糊 + 帧间光流不一致」推出的逐像素不确定性去加权渲染损失，从而在受控和野外水下视频上同时拿到高质量重建与新视角合成。

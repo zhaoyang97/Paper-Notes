@@ -14,16 +14,16 @@ tags:
   - "高保真几何"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hi3DGen: High-fidelity 3D Geometry Generation from Images via Normal Bridging
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.22236](https://arxiv.org/abs/2503.22236)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 法线图桥接, 噪声注入回归, 双流架构, 潜在扩散正则化, 高保真几何
+**关键词**: 3D生成, 法线图桥接, 噪声注入回归, 双流架构, 潜在扩散正则化, 高保真几何  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/)  
 
 ## 一句话总结
 

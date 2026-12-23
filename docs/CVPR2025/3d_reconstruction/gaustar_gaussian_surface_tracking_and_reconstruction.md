@@ -13,17 +13,17 @@ tags:
   - "场景流"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GauSTAR: Gaussian Surface Tracking and Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.10283](https://arxiv.org/abs/2501.10283)  
 **代码**: [https://eth-ait.github.io/GauSTAR/](https://eth-ait.github.io/GauSTAR/)  
 **领域**: 重建与渲染  
-**关键词**: 动态曲面重建, 3D高斯溅射, 拓扑变化, 表面跟踪, 场景流
+**关键词**: 动态曲面重建, 3D高斯溅射, 拓扑变化, 表面跟踪, 场景流  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/)  
 
 ## 一句话总结
 GauSTAR 提出一种将高斯原语绑定到网格面上的"高斯曲面"表示，通过自适应解绑和重网格化机制处理拓扑变化，配合基于曲面的场景流初始化，首次实现了动态场景中同时兼顾照片级渲染、精确曲面重建和可靠三维跟踪的统一框架。

@@ -13,18 +13,18 @@ tags:
   - "real-time inference"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Spatial-Aware Manipulation Ordering
 
-**网页版**: [https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25138](https://arxiv.org/abs/2510.25138)  
 **作者**: Yuxiang Yan, Zhiyuan Zhou, Xin Gao, Guanghao Li, Shenglin Li, Jiaqi Chen, Qunyan Pu, Jian Pu (Fudan University, Stanford University)
 **代码**: 未公开  
 **领域**: 机器人操作 / 杂乱场景抓取 / 空间推理  
-**关键词**: manipulation ordering, spatial graph, cluttered environment, VLM distillation, real-time inference
+**关键词**: manipulation ordering, spatial graph, cluttered environment, VLM distillation, real-time inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/)  
 
 ## 一句话总结
 

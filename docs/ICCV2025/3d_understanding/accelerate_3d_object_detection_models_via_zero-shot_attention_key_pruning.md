@@ -13,17 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Accelerate 3D Object Detection Models via Zero-Shot Attention Key Pruning
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08101](https://arxiv.org/abs/2503.08101)  
 **代码**: [https://github.com/iseri27/tg_gbc](https://github.com/iseri27/tg_gbc)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D目标检测, Transformer剪枝, 注意力键剪枝, 零样本加速, 自动驾驶
+**关键词**: 3D目标检测, Transformer剪枝, 注意力键剪枝, 零样本加速, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/)  
 
 ## 一句话总结
 提出 tgGBC（trim keys gradually Guided By Classification scores），一种零样本运行时剪枝方法，利用分类分数与注意力图的乘积计算键重要性，逐层剪除不重要的键，在多个3D检测器上实现Transformer解码器近2×加速且性能损失<1%。

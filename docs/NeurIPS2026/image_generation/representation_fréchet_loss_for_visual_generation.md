@@ -14,18 +14,18 @@ tags:
   - "后训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Representation Fréchet Loss for Visual Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.28190](https://arxiv.org/abs/2604.28190)  
 **OpenReview**: [https://openreview.net/forum?id=9OK87o8Wkf](https://openreview.net/forum?id=9OK87o8Wkf)  
 **代码**: [https://github.com/Jiawei-Yang/FD-loss](https://github.com/Jiawei-Yang/FD-loss)  
 **领域**: 图像生成  
-**关键词**: 视觉生成, Fréchet 距离, 单步生成器, 特征表示学习, 后训练
+**关键词**: 视觉生成, Fréchet 距离, 单步生成器, 特征表示学习, 后训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/)  
 
 ## 一句话总结
 通过解耦 Fréchet 距离统计估计所需的大样本群体与单步反向传播的梯度计算批次，提出无需对抗训练与教师蒸馏的特征空间 FD-loss，不仅大幅提升单步图像生成质量，还能直接将多步去噪模型重塑为高保真度单步生成器。

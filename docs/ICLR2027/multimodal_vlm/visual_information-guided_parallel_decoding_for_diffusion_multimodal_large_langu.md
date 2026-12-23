@@ -13,17 +13,17 @@ tags:
   - "信息增益"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.26580](https://arxiv.org/abs/2608.26580)  
 **OpenReview**: [https://openreview.net/forum?id=xWeKOH2FKS](https://openreview.net/forum?id=xWeKOH2FKS)  
 **领域**: 多模态 VLM  
-**关键词**: 扩散多模态大语言模型, 并行解码, 图像注意力, 视觉锚定, 信息增益
+**关键词**: 扩散多模态大语言模型, 并行解码, 图像注意力, 视觉锚定, 信息增益  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/)  
 
 ## 一句话总结
 本文提出免训练的扩散多模态大语言模型并行解码采样器 VIG-Sampler，利用最后一层自注意力中的图像注意力质量对候选 token 置信度重加权，并通过去中心化的图像注意力相似度惩罚抑制并行提交集合内的信息冗余，在 7 个图文描述与 VQA 基准及 3 个开源 dMLLM 上持续超越现有采样器，在大步长并行解码下优势尤为显著。

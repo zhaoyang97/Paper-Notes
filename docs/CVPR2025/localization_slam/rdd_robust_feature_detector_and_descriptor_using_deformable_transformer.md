@@ -13,17 +13,17 @@ tags:
   - "跨视角匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RDD: Robust Feature Detector and Descriptor Using Deformable Transformer
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/](https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.08013](https://arxiv.org/abs/2505.08013)  
 **代码**: [https://xtcpete.github.io/rdd/](https://xtcpete.github.io/rdd/)  
 **领域**: 几何匹配与定位  
-**关键词**: 特征检测与描述, 可变形Transformer, 稀疏匹配, 半稠密匹配, 跨视角匹配
+**关键词**: 特征检测与描述, 可变形Transformer, 稀疏匹配, 半稠密匹配, 跨视角匹配  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/](https://papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/)  
 
 ## 一句话总结
 

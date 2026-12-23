@@ -13,18 +13,18 @@ tags:
   - "生成式数据增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.01565](https://arxiv.org/abs/2611.01565)  
 **OpenReview**: [https://openreview.net/forum?id=XQ4fu2Go1z](https://openreview.net/forum?id=XQ4fu2Go1z)  
 **代码**: [https://zhanyisun.github.io/robot-policy-learning-dynamics/](https://zhanyisun.github.io/robot-policy-learning-dynamics/)  
 **领域**: 机器人/具身智能  
-**关键词**: 机器人策略预训练, 扩散策略, 覆盖与可靠性权衡, 离线检查点选择, 生成式数据增强
+**关键词**: 机器人策略预训练, 扩散策略, 覆盖与可靠性权衡, 离线检查点选择, 生成式数据增强  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/)  
 
 ## 一句话总结
 本文通过固定初始状态闭环 `pass@k` 揭示了生成式机器人策略监督预训练中普遍存在的「覆盖-可靠性」演进权衡（后期拟合有限示教数据会牺牲高 $k$ 覆盖度并损害后训练），进而提出了无需闭环评测的动作误差分位数离线选点准则以及联合观测-动作生成式增强方法 JointAug，在仿真与真机上同步提升了直接部署与下游 RL/SFT/世界模型学习效果。

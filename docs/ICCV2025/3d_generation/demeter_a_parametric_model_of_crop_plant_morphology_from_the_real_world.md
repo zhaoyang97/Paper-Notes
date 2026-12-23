@@ -7,12 +7,10 @@ tags:
   - "3D生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Demeter: A Parametric Model of Crop Plant Morphology from the Real World
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/)  
 
 ## 基本信息
 
@@ -21,6 +19,7 @@ tags:
 - **代码**: 项目将开源（见论文）
 - **领域**: 3D 视觉 (3D Vision)
 - **关键词**: 参数化形状模型, 植物形态学, 3D 重建, PCA, 生物物理仿真
+- **网页版**: [https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/)
 
 ## 一句话总结
 

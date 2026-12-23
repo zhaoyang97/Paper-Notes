@@ -13,17 +13,17 @@ tags:
   - "3D基础模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EPO: Boosting 3D Foundation Models with Edge-based Pose Optimization
 
-**网页版**: [https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00579](https://arxiv.org/abs/2607.00579)  
 **代码**: [https://github.com/mattiadurso/EPO](https://github.com/mattiadurso/EPO)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D重建, 运动恢复结构, 位姿优化, 边缘对齐, 3D基础模型
+**关键词**: 3D重建, 运动恢复结构, 位姿优化, 边缘对齐, 3D基础模型  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/)  
 
 ## 一句话总结
 

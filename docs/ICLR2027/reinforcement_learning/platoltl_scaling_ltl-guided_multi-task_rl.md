@@ -13,17 +13,17 @@ tags:
   - "机器人控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PlatoLTL: Scaling LTL-Guided Multi-Task RL
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/)  
 **会议**: ICLR 2027  
 **arXiv**: [2601.22891](https://arxiv.org/abs/2601.22891)  
 **OpenReview**: [https://openreview.net/forum?id=9TMSyfAu2T](https://openreview.net/forum?id=9TMSyfAu2T)  
 **领域**: 强化学习  
-**关键词**: 线性时序逻辑, 多任务强化学习, 基于势能的奖励塑形, 参数化谓词, 机器人控制
+**关键词**: 线性时序逻辑, 多任务强化学习, 基于势能的奖励塑形, 参数化谓词, 机器人控制  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/)  
 
 ## 一句话总结
 本文提出与骨干网络无关的框架 PlatoLTL，通过按原子谓词注入任务参数的 Plato 嵌入模块与带自适应校准和持久性门控的基于势能奖励塑形（P2BRS），将 LTL 引导的多任务强化学习扩展到高维参数化机器人环境中，在最难的 Franka 机械臂抓取放置任务上将成功率从接近 0% 提升至 75.7%–97.1%。

@@ -13,17 +13,17 @@ tags:
   - "聚类检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MARS: A Malignity-Aware Backdoor Defense in Federated Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20383](https://arxiv.org/abs/2509.20383)  
 **代码**: [GitHub](https://github.com/yunming181920/MARS)  
 **领域**: 安全  
-**关键词**: 后门攻击防御, 联邦学习, Wasserstein距离, 后门能量, 聚类检测
+**关键词**: 后门攻击防御, 联邦学习, Wasserstein距离, 后门能量, 聚类检测  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/)  
 
 ## 一句话总结
 

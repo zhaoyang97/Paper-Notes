@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SceneTok: A Compressed, Diffusable Token Space for 3D Scenes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Asim_SceneTok_A_Compressed_Diffusable_Token_Space_for_3D_Scenes_CVPR_2026_paper.html)  
 **代码**: geometric-rl.mpi-inf.mpg.de/scenetok/（项目页）  
 **领域**: 3D生成与编辑  
-**关键词**: 场景分词器, 非结构化token, 整流流解码, 隐空间扩散, 新视角合成
+**关键词**: 场景分词器, 非结构化token, 整流流解码, 隐空间扩散, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/)  
 
 ## 一句话总结
 SceneTok 把一组多视角图像压缩成一小撮（约 1024 个、32-bit float 仅几万）与空间网格解耦的**非结构化场景 token**，再用轻量整流流解码器从任意新轨迹采样渲染，并在这个高度压缩的隐空间上训练扩散 transformer，5 秒内完成 3D 场景生成，把渲染与生成两件事彻底解耦。

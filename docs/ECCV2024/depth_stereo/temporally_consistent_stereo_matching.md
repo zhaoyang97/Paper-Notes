@@ -13,17 +13,17 @@ tags:
   - "视频立体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TC-Stereo: Temporally Consistent Stereo Matching
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11950](https://arxiv.org/abs/2407.11950)  
 **代码**: [GitHub](https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching)  
 **领域**: 深度、法线与立体  
-**关键词**: 立体匹配, 时间一致性, 视差补全, 双空间优化, 视频立体
+**关键词**: 立体匹配, 时间一致性, 视差补全, 双空间优化, 视频立体  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)  
 
 ## 一句话总结
 

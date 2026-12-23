@@ -13,17 +13,17 @@ tags:
   - "序列细化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CaesarNeRF: Calibrated Semantic Representation for Few-Shot Generalizable Neural Rendering
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)  
 **会议**: ECCV2024  
 **arXiv**: [2311.15510](https://arxiv.org/abs/2311.15510)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 少样本新视图合成, 可泛化NeRF, 语义表征校准, Transformer, 序列细化
+**关键词**: 少样本新视图合成, 可泛化NeRF, 语义表征校准, Transformer, 序列细化  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)  
 
 ## 一句话总结
 提出 CaesarNeRF，在可泛化 NeRF（GNT）基础上引入场景级语义表征，通过相机位姿校准（特征旋转对齐到目标视角）和序列细化（跨 Transformer 层逐步更新全局特征），在 1-view 设置下 PSNR 比 GNT 提升 1.74dB（LLFF），且可即插即用地增强 IBRNet、MatchNeRF 等其他基线。

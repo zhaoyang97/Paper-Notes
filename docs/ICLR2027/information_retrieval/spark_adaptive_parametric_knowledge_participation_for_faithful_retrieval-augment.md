@@ -13,18 +13,18 @@ tags:
   - "忠实生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.27786](https://arxiv.org/abs/2606.27786)  
 **OpenReview**: [https://openreview.net/forum?id=NDlFU2MnU9](https://openreview.net/forum?id=NDlFU2MnU9)  
 **代码**: [https://github.com/OpenBMB/SPARK](https://github.com/OpenBMB/SPARK)  
 **领域**: 信息检索/RAG  
-**关键词**: 检索增强生成, 知识冲突, 参数化知识控制, 强化学习, 忠实生成
+**关键词**: 检索增强生成, 知识冲突, 参数化知识控制, 强化学习, 忠实生成  
+**网页版**: [https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/)  
 
 ## 一句话总结
 SPARK 冻结大语言模型骨干参数，仅引入不到 0.01% 的逐层前馈网络（FFN）参与度门控参数，并通过基于忠实度奖励的 GRPO 强化学习动态衰减或放大参数化知识贡献，在 MRQA 基准上相对最强基线最高提升 3.49% F1，同时几乎不损失 MMLU 通用能力。

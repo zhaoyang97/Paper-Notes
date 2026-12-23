@@ -13,17 +13,17 @@ tags:
   - "实时渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LagerNVS: Latent Geometry for Fully Neural Real-time Novel View Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Szymanowicz_LagerNVS_Latent_Geometry_for_Fully_Neural_Real-time_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://szymanowiczs.github.io/lagernvs （项目页，含代码/模型）  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 前馈渲染, 隐式几何, VGGT, 实时渲染
+**关键词**: 新视角合成, 前馈渲染, 隐式几何, VGGT, 实时渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/)  
 
 ## 一句话总结
 LagerNVS 不做显式三维重建，而是把一个为三维重建预训练好的网络（VGGT）当编码器、提取「3D-aware」的潜在特征，再配一个轻量解码器端到端微调，直接用神经网络渲染新视角——在 RealEstate10k 上做到 31.4 PSNR（比前 SoTA LVSM 高 +1.7dB），512×512 分辨率下单卡 H100 实时（30FPS+），且无论是否提供相机位姿都能用，还能换上扩散解码器做生成式外推。

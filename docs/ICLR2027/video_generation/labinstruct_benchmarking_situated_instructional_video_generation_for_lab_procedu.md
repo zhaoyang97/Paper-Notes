@@ -13,17 +13,17 @@ tags:
   - "图生视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LabInstruct: Benchmarking Situated Instructional Video Generation for Lab Procedures
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14020](https://arxiv.org/abs/2610.14020)  
 **OpenReview**: [https://openreview.net/forum?id=mMigl82L9y](https://openreview.net/forum?id=mMigl82L9y)  
 **领域**: 视频生成  
-**关键词**: 视频生成基准, 实验室操作, 情境化教学视频, 过程正确性评测, 图生视频
+**关键词**: 视频生成基准, 实验室操作, 情境化教学视频, 过程正确性评测, 图生视频  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/)  
 
 ## 一句话总结
 本文提出面向真实实验室操作的情境化教学视频生成基准 LabInstruct（含 5 学科 204 个双层级任务及 3,229 条专家核验检查项），并用三层解耦过程感知协议评测了 8 个主流图生视频模型，揭示出当前模型“视觉逼真但过程完成度低”的核心短板（全量人类评测最高综合分仅 44.3）。

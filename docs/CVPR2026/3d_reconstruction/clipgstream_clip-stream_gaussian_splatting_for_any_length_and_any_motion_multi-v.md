@@ -13,17 +13,17 @@ tags:
   - "时序一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ClipGStream: Clip-Stream Gaussian Splatting for Any Length and Any Motion Multi-View Dynamic Scene Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.13746](https://arxiv.org/abs/2604.13746)  
 **代码**: 项目主页 https://liangjie1999.github.io/ClipGStreamWeb/ (有)  
 **领域**: 重建与渲染  
-**关键词**: 动态场景重建, 高斯泼溅, 长序列, 大幅运动, 时序一致性
+**关键词**: 动态场景重建, 高斯泼溅, 长序列, 大幅运动, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/)  
 
 ## 一句话总结
 ClipGStream 把动态视频切成若干片段，用「参考片段建底座、源片段在底座上增量训练」的 Clip-Stream 混合范式，既保留 Clip 方法的片内时序稳定，又借鉴 Frame-Stream 的可扩展性，在 1400 帧大幅运动场景上做到无闪烁、低显存、SOTA 的动态高斯重建。

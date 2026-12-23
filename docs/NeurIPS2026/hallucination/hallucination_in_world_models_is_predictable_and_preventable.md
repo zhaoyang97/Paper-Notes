@@ -13,17 +13,17 @@ tags:
   - "流匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hallucination in World Models is Predictable and Preventable
 
-**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.27326](https://arxiv.org/abs/2606.27326)  
 **代码**: [https://nicklashansen.com/mmbench2](https://nicklashansen.com/mmbench2)  
 **领域**: 幻觉  
-**关键词**: 世界模型, 幻觉预测, 数据覆盖度, 目标导向数据采集, 流匹配
+**关键词**: 世界模型, 幻觉预测, 数据覆盖度, 目标导向数据采集, 流匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/)  
 
 ## 一句话总结
 论文揭示了生成式世界模型中的幻觉本质上是数据覆盖度缺失问题，系统剖析了感知、动作边缘化和场景发散三种幻觉模式，并提出基于内部表征的无监督预测指标与覆盖感知重采样及好奇心驱动的主动数据采集防御策略。

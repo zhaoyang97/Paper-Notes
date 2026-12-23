@@ -12,17 +12,17 @@ tags:
   - "注意力分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Context-Robust Knowledge Editing for Language Models
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/](https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23026](https://arxiv.org/abs/2505.23026)  
 **代码**: [https://github.com/holi-lab/CoRE](https://github.com/holi-lab/CoRE)  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, 上下文鲁棒性, MEMIT, 方差正则化, 注意力分析
+**关键词**: 知识编辑, 上下文鲁棒性, MEMIT, 方差正则化, 注意力分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/](https://papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/)  
 
 ## 一句话总结
 发现现有知识编辑方法在前缀上下文存在时大幅失败（编辑成功率从 90.9% 降至 69.1%），提出 CHED 基准评估上下文鲁棒性，并设计 CoRE 方法通过多样化前缀上下文 + 跨前缀隐藏状态方差正则化来增强编辑的上下文鲁棒性，在保持模型通用能力的同时显著缩小有/无上下文的性能差距。

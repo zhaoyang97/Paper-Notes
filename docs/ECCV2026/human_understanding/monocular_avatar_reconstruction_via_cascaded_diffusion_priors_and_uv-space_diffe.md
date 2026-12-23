@@ -13,17 +13,17 @@ tags:
   - "级联 LoRA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Monocular Avatar Reconstruction via Cascaded Diffusion Priors and UV-Space Differentiable Shading
 
-**网页版**: [https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28144](https://arxiv.org/abs/2606.28144)  
 **代码**: [https://marcus-avatar.github.io](https://marcus-avatar.github.io) (项目页，代码承诺录用后放出)  
 **领域**: 人体理解  
-**关键词**: 3D 数字人重建、PBR 材质估计、扩散先验、UV 空间可微渲染、级联 LoRA
+**关键词**: 3D 数字人重建、PBR 材质估计、扩散先验、UV 空间可微渲染、级联 LoRA  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/)  
 
 ## 一句话总结
 用一个统一的预训练扩散骨干串联「纹理补全 → 光照均质化 → 材质分解」三个子任务、每个子任务只挂一个 LoRA，再配合 UV 空间可微 BRDF 渲染损失，仅用不到 100 个真实 3D 扫描就从单张野外照片重建出 4K 分辨率、可重打光的高保真人脸 PBR 数字人。

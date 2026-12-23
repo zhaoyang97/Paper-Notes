@@ -13,17 +13,17 @@ tags:
   - "大语言模型推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36173](https://arxiv.org/abs/2609.36173)  
 **OpenReview**: [https://openreview.net/forum?id=FYP80cTIdc](https://openreview.net/forum?id=FYP80cTIdc)  
 **领域**: LLM效率  
-**关键词**: 推测解码, 并行草稿生成, 因果条件注入, 转移缓存, 大语言模型推理加速
+**关键词**: 推测解码, 并行草稿生成, 因果条件注入, 转移缓存, 大语言模型推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/)  
 
 ## 一句话总结
 本文提出并行推测解码草稿器 DSpine，通过在主干网络每一层执行门控相邻因果注入，并利用目标模型输出嵌入构建统一传递空间与并行转移缓存，在不增加串行草稿步数的前提下沿网络深度建立词元因果依赖，在 Qwen3-8B 上将七基准平均接受长度从 DFlash 的 3.77 提升至 4.82（+27.8%），SGLang 服务吞吐平均提升 23.3%。

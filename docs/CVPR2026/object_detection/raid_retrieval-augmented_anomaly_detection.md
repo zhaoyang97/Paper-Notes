@@ -13,17 +13,17 @@ tags:
   - "代价体滤波"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RAID: Retrieval-Augmented Anomaly Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_RAID_Retrieval-Augmented_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mingxiu-Cai/RAID  
 **领域**: 目标检测  
-**关键词**: 无监督异常检测, 检索增强生成, 层次化向量库, 引导式MoE, 代价体滤波
+**关键词**: 无监督异常检测, 检索增强生成, 层次化向量库, 引导式MoE, 代价体滤波  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/)  
 
 ## 一句话总结
 RAID 把无监督异常检测（UAD）重新解读为检索增强生成（RAG）流程：先用一个三层向量库（类原型→语义原型→实例 token）做由粗到细的检索，再用一个"引导式 MoE 滤波器"对检索得到的匹配代价体去噪，从而抑制匹配噪声、画出边界清晰的异常图，在 MVTec/VisA/MPDD/BTAD 的全样本、少样本、多数据集设定下都拿到 SOTA。

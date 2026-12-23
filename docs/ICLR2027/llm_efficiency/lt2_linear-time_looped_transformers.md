@@ -13,17 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LT2: Linear-Time Looped Transformers
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20670](https://arxiv.org/abs/2605.20670)  
 **代码**: [https://github.com/chili-lab/LT2](https://github.com/chili-lab/LT2)  
 **领域**: LLM 效率  
-**关键词**: 循环 Transformer, 线性注意力, 稀疏注意力, 混合架构, 长上下文推理
+**关键词**: 循环 Transformer, 线性注意力, 稀疏注意力, 混合架构, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/)  
 
 ## 一句话总结
 本文提出线性时间循环 Transformer（LT2），用线性、稀疏及混合次二次注意力替换循环 Transformer 中的二次全注意力，并配套跨循环残差门控、SDPA 输出门控与三阶段后验蒸馏方案，在 1.3B 规模下不仅以纯线性复杂度匹配或超越标准循环 Transformer 的语言建模与长上下文检索质量，还将长上下文解码吞吐提升 3–5.7 倍。

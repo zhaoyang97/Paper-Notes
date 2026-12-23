@@ -13,17 +13,17 @@ tags:
   - "BehaviorBench"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Model Editing as a Double-Edged Sword: Steering Agent Ethical Behavior
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.20606](https://arxiv.org/abs/2506.20606)  
 **代码**: [GitHub](https://github.com/baixianghuang/behavior-edit)  
 **领域**: LLM 其他  
-**关键词**: 模型编辑, 伦理行为, Agent安全, 道德对齐, BehaviorBench
+**关键词**: 模型编辑, 伦理行为, Agent安全, 道德对齐, BehaviorBench  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/)  
 
 ## 一句话总结
 将 Agent 伦理行为引导建模为模型编辑任务（Behavior Editing），提出基于心理学道德理论的三层 BehaviorBench 基准，在 9 个开源模型和 20 个闭源模型上验证了模型编辑可以精确地将 Agent 引导向善意或恶意方向，且单次编辑可导致全局道德对齐偏移。

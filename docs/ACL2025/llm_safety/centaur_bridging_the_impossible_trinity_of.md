@@ -13,17 +13,17 @@ tags:
   - "impossible trinity"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CENTAUR: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference
 
-**网页版**: [https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.10652](https://arxiv.org/abs/2412.10652)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: privacy-preserving inference, SMPC, permutation matrix, Transformer, impossible trinity
+**关键词**: privacy-preserving inference, SMPC, permutation matrix, Transformer, impossible trinity  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/)  
 
 ## 一句话总结
 提出 Centaur 框架，融合随机置换矩阵和安全多方计算（SMPC）来打破隐私保护 Transformer 推理（PPTI）中的"不可能三角"——同时实现强隐私保护、5-30x 加速和明文级别推理精度。

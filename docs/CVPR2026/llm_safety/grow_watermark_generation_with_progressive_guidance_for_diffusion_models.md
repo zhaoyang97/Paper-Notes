@@ -13,17 +13,17 @@ tags:
   - "免逆向提取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GROW: Watermark Generation with Progressive Guidance for Diffusion Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 无（作者承诺开源，截稿时未放出）  
 **领域**: 安全  
-**关键词**: 数字水印, 扩散模型, 免训练, 频域引导, 免逆向提取
+**关键词**: 数字水印, 扩散模型, 免训练, 频域引导, 免逆向提取  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/)  
 
 ## 一句话总结
 GROW 把扩散模型水印从"在初始噪声里一次性埋入、提取时要做昂贵 DDIM 逆向"重构成"在去噪过程中用频域梯度逐步引导生成"，让水印自然长进图像纹理里，从而提取时**无需逆向**——鲁棒性和不可见性都超过现有方法，提取速度快了近 100 倍。

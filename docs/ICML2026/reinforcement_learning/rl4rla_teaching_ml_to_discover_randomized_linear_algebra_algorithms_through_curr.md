@@ -13,17 +13,17 @@ tags:
   - "预条件子"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RL4RLA: Teaching ML to Discover Randomized Linear Algebra Algorithms Through Curriculum Design and Graph-Based Search
 
-**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18004](https://arxiv.org/abs/2605.18004)  
 **代码**: https://github.com/Tim-Xiong/RL4RLA  
 **领域**: 强化学习 / 算法发现 / 随机数值线性代数  
 **关键词**: 课程学习, 蒙特卡洛图搜索, 符号程序合成, 草图算法, 预条件子  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
 
 ## 一句话总结
 RL4RLA 用"难度递增的数值课程 + 蒙特卡洛图搜索 (MCGS)"驱动一个 RL agent 从线性代数原语里组合出可解释的随机数值线性代数 (RLA) 算法，成功重现了 Sketch-and-Precondition、Randomized Kaczmarz、Newton Sketch 等经典方法。

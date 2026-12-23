@@ -14,17 +14,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ECHO: Terminal Agents Learn World Models for Free
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.24517](https://arxiv.org/abs/2605.24517)  
 **OpenReview**: [https://openreview.net/forum?id=9rkAbf5ICO](https://openreview.net/forum?id=9rkAbf5ICO)  
 **领域**: LLM Agent  
-**关键词**: 终端智能体, 强化学习, 世界模型, 辅助预测目标, GRPO
+**关键词**: 终端智能体, 强化学习, 世界模型, 辅助预测目标, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/)  
 
 ## 一句话总结
 ECHO 在 GRPO 的动作损失之外，直接预测已有轨迹中的终端输出，无需额外采样或第二次策略前向传播；与匹配的 GRPO 相比，两个 Qwen3 基础模型的 TerminalBench-2.0 pass@1 约翻倍。

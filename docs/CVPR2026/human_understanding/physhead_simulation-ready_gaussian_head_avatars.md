@@ -13,17 +13,17 @@ tags:
   - "VLM辅助"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhysHead: Simulation-Ready Gaussian Head Avatars
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.06467](https://arxiv.org/abs/2604.06467)  
 **代码**: [https://phys-head.github.io](https://phys-head.github.io)  
 **领域**: 人体理解  
-**关键词**: 头部Avatar重建, 3D高斯溅射, 发丝物理模拟, 分层表示, VLM辅助
+**关键词**: 头部Avatar重建, 3D高斯溅射, 发丝物理模拟, 分层表示, VLM辅助  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/)  
 
 ## 一句话总结
 提出PhysHead——首个将物理驱动头发动力学与可动画3DGS头部Avatar结合的方法：用FLAME网格+3DGS建模可表达面部、用发丝(strand)+3DGS建模头发外观、用物理引擎驱动头发动画，并通过VLM生成秃头图像实现头发与面部的分层优化。

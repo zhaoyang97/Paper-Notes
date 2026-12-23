@@ -13,17 +13,17 @@ tags:
   - "零样本导航"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical 3D Scene Graph Construction and Belief-based Planning for Semantic Navigation
 
-**网页版**: [https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31071](https://arxiv.org/abs/2606.31071)  
 **代码**: 待确认  
 **领域**: 机器人  
-**关键词**: 语义导航, 分层场景图, 信念规划, POUCT, 零样本导航
+**关键词**: 语义导航, 分层场景图, 信念规划, POUCT, 零样本导航  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/)  
 
 ## 一句话总结
 

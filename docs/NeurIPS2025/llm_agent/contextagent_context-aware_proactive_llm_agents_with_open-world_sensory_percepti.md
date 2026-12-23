@@ -13,17 +13,17 @@ tags:
   - "benchmark"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ContextAgent: Context-Aware Proactive LLM Agents with Open-World Sensory Perceptions
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/](https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14668](https://arxiv.org/abs/2505.14668)  
 **代码**: [https://github.com/openaiotlab/ContextAgent](https://github.com/openaiotlab/ContextAgent)  
 **领域**: Agent  
-**关键词**: 主动式Agent, 情境感知, 可穿戴传感器, 工具调用, benchmark
+**关键词**: 主动式Agent, 情境感知, 可穿戴传感器, 工具调用, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/](https://papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/)  
 
 ## 一句话总结
 提出 ContextAgent，首个利用可穿戴设备多模态感知（视频+音频+通知）来理解用户意图并主动提供工具增强服务的 LLM Agent 框架，同时构建了包含 1000 个样本的 ContextAgentBench 基准，在主动预测准确率和工具调用上分别提升 8.5% 和 6.0%。

@@ -13,17 +13,17 @@ tags:
   - "在线SLAM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10181](https://arxiv.org/abs/2610.10181)  
 **OpenReview**: [https://openreview.net/forum?id=TOJUj2GbtX](https://openreview.net/forum?id=TOJUj2GbtX)  
 **领域**: 3D表示与场景理解  
-**关键词**: 场景变化检测, 几何基础模型, 4D建图, 共视感知, 在线SLAM
+**关键词**: 场景变化检测, 几何基础模型, 4D建图, 共视感知, 在线SLAM  
+**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/)  
 
 ## 一句话总结
 本文提出 Argos，通过冻结几何基础模型 VGGT-$\Omega$ 并接入共视感知时空比较器，仅从两次无位姿 RGB 图像序列即可前馈联合预测变化掩码与三维场景几何，进一步集成出实时在线 4D 建图系统 Argos-SLAM，在多基准上实现最高 42.01% 的变化 IoU 提升与 27.91% 的 F1 提升。

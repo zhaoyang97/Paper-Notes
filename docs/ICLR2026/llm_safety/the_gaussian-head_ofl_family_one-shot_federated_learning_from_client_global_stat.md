@@ -13,17 +13,17 @@ tags:
   - "数据无关合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Gaussian-Head OFL Family: One-Shot Federated Learning from Client Global Statistics
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qqoQKCulZt](https://openreview.net/forum?id=qqoQKCulZt)  
 **代码**: 见论文附录 E（GH-OFL 实现仓库链接）  
 **领域**: 安全  
-**关键词**: 单轮联邦学习, 高斯判别头, 充分统计量, Fisher 子空间, 数据无关合成
+**关键词**: 单轮联邦学习, 高斯判别头, 充分统计量, Fisher 子空间, 数据无关合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/)  
 
 ## 一句话总结
 GH-OFL 让客户端只上传一次"类条件充分统计量"（计数、一阶/二阶矩），服务器据此直接拼出闭式高斯判别头（NB/LDA/QDA）并在 Fisher 子空间里合成无关数据训练两个轻量头（FisherMix、Proto-Hyper），在强非 IID 下用单轮通信就达到 OFL SOTA 精度，且全程不碰原始数据。

@@ -12,16 +12,16 @@ tags:
   - "数据溯源"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/)  
 **会议**: AAAI 2027（录用仅据作者稿，未经独立核验）  
 **arXiv**: [2612.11681](https://arxiv.org/abs/2612.11681)  
 **领域**: 安全  
 **关键词**: 图神经网络，模型完整性，防御评估，数据溯源  
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/)  
 
 ## 一句话总结
 

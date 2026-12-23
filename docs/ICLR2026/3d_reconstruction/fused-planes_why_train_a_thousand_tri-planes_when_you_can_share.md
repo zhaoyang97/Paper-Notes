@@ -13,17 +13,17 @@ tags:
   - "latent space"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fused-Planes: Why Train a Thousand Tri-Planes When You Can Share?
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.23742](https://arxiv.org/abs/2410.23742)  
 **代码**: [https://fused-planes.github.io](https://fused-planes.github.io)  
 **领域**: 重建与渲染  
-**关键词**: tri-plane, NeRF, shared representation, large-scale 3D, latent space
+**关键词**: tri-plane, NeRF, shared representation, large-scale 3D, latent space  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/)  
 
 ## 一句话总结
 提出 Fused-Planes，通过宏观-微观分解将 Tri-Plane 表示分为共享的类级基平面（macro）和对象特有的细节平面（micro），结合潜空间渲染，实现 7× 训练加速、3× 内存压缩，同时保持甚至超越独立 Tri-Plane 的重建质量。

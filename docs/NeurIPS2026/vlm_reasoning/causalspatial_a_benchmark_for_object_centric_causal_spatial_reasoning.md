@@ -13,17 +13,17 @@ tags:
   - "物体中心化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CausalSpatial: A Benchmark for Object-Centric Causal Spatial Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.13304](https://arxiv.org/abs/2601.13304)  
 **代码**: [https://github.com/CausalSpatial/CausalSpatial](https://github.com/CausalSpatial/CausalSpatial)  
 **领域**: VLM Reasoning  
-**关键词**: 空间因果推理、多模态基准、因果世界模型、4D轨迹控制、物体中心化
+**关键词**: 空间因果推理、多模态基准、因果世界模型、4D轨迹控制、物体中心化  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/)  
 
 ## 一句话总结
 本文构建了首个物体中心化因果空间推理诊断基准 CausalSpatial，揭示了多模态大模型过度依赖虚幻文本思维链而脱离物理实景的缺陷，并提出了基于4D轨迹控制视频生成的外化因果世界模型 COW。

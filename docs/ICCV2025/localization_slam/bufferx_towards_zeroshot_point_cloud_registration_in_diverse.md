@@ -13,17 +13,17 @@ tags:
   - "跨域鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BUFFER-X: Towards Zero-Shot Point Cloud Registration in Diverse Scenes
 
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2503.07940](https://arxiv.org/abs/2503.07940)  
 **代码**: [https://github.com/MIT-SPARK/BUFFER-X](https://github.com/MIT-SPARK/BUFFER-X)  
 **领域**: 几何匹配与定位  
 **关键词**: 点云配准, 零样本泛化, 多尺度描述子, 自适应参数, 跨域鲁棒性  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/)  
 
 ## 一句话总结
 通过几何自适应bootstrapping确定体素大小/搜索半径、用FPS替代学习型关键点检测器、以及patch级坐标归一化，构建了一个无需人工调参即可在11个跨域数据集上实现零样本点云配准的pipeline BUFFER-X，在室内外多传感器多场景下取得了平均排名第一的成功率。

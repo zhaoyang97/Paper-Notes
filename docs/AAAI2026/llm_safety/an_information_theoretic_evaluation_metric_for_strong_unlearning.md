@@ -13,17 +13,17 @@ tags:
   - "COLA方法"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # An Information Theoretic Evaluation Metric for Strong Unlearning
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2405.17878](https://arxiv.org/abs/2405.17878)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 机器遗忘, 互信息, 白盒评估, IDI指标, COLA方法
+**关键词**: 机器遗忘, 互信息, 白盒评估, IDI指标, COLA方法  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/)  
 
 ## 一句话总结
 

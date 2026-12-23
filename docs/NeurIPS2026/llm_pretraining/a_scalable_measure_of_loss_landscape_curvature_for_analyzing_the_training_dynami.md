@@ -13,18 +13,18 @@ tags:
   - "灾难性遗忘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.16979](https://arxiv.org/abs/2601.16979)  
 **OpenReview**: [https://openreview.net/forum?id=5l3JqAoTnr](https://openreview.net/forum?id=5l3JqAoTnr)  
 **代码**: [https://github.com/facebookresearch/scalable-curvature](https://github.com/facebookresearch/scalable-curvature)  
 **领域**: 预训练  
-**关键词**: 损失曲面曲率, 临界锐度, 训练动力学, 稳定性边缘, 灾难性遗忘
+**关键词**: 损失曲面曲率, 临界锐度, 训练动力学, 稳定性边缘, 灾难性遗忘  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/)  
 
 ## 一句话总结
 本文提出仅需数次前向传播的临界锐度与相对临界锐度指标，首次在 7B 参数规模下实证大语言模型的渐进锐化与稳定性边缘现象，并为退火与微调中的数据混合比提供免网格搜索的曲率判定依据。

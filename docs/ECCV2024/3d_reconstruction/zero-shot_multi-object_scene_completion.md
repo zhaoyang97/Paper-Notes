@@ -8,16 +8,16 @@ tags:
   - "重建与渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Zero-Shot Multi-Object Scene Completion
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14628](https://arxiv.org/abs/2403.14628)  
 **代码**: [项目页](https://sh8.io/#/oct_mae)  
 **领域**: 重建与渲染  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)  
 
 ## 一句话总结
 

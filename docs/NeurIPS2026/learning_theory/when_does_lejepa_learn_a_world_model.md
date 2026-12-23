@@ -12,17 +12,17 @@ tags:
   - "施图姆-刘维尔理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Does LeJEPA Learn a World Model?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26379](https://arxiv.org/abs/2605.26379)  
 **OpenReview**: [https://openreview.net/forum?id=UmYyYHEj9P](https://openreview.net/forum?id=UmYyYHEj9P)  
 **领域**: 学习理论  
-**关键词**: 联合嵌入预测架构 (JEPA), 世界模型, 线性可辨识性, 厄米特多项式, 施图姆-刘维尔理论
+**关键词**: 联合嵌入预测架构 (JEPA), 世界模型, 线性可辨识性, 厄米特多项式, 施图姆-刘维尔理论  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/)  
 
 ## 一句话总结
 本文首次在理论上证明了基于高斯正则化的联合嵌入预测架构（LeJEPA）能够在线性可辨识意义下从非线性观测中精确恢复真实隐变量，并严格确立了高斯分布是保证该线性恢复性质成立的唯一隐变量分布。

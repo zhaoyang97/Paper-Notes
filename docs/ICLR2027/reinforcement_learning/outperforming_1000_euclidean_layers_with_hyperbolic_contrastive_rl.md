@@ -13,18 +13,18 @@ tags:
   - "几何归纳偏置"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Outperforming 1000 Euclidean Layers With Hyperbolic Contrastive RL
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20009](https://arxiv.org/abs/2610.20009)  
 **OpenReview**: [https://openreview.net/forum?id=ldn229Iy07](https://openreview.net/forum?id=ldn229Iy07)  
 **代码**: [https://github.com/Probabilistic-and-Interactive-ML/HypGCRL](https://github.com/Probabilistic-and-Interactive-ML/HypGCRL)  
 **领域**: 强化学习  
-**关键词**: 目标条件强化学习, 对比强化学习, 双曲表示学习, 导航与轨迹拼接, 几何归纳偏置
+**关键词**: 目标条件强化学习, 对比强化学习, 双曲表示学习, 导航与轨迹拼接, 几何归纳偏置  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/)  
 
 ## 一句话总结
 本文提出双曲对比强化学习（Hyperbolic CRL），仅用极小计算开销将对比强化学习评论家中的欧氏距离替换为双曲测地距离，在困难人形迷宫导航任务上以 64 层网络超越 1024 层欧氏网络，训练速度提升超 12 倍且参数量减少约 13 倍。

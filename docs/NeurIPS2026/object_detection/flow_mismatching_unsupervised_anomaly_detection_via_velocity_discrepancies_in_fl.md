@@ -13,18 +13,18 @@ tags:
   - "无重构范式"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Flow Mismatching: Unsupervised Anomaly Detection via Velocity Discrepancies in Flow Matching Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23070](https://arxiv.org/abs/2605.23070)  
 **OpenReview**: [https://openreview.net/forum?id=uo8TtP3G5g](https://openreview.net/forum?id=uo8TtP3G5g)  
 **代码**: [https://github.com/chen-shengzhe/FlowMismatching](https://github.com/chen-shengzhe/FlowMismatching)  
 **领域**: 目标检测  
 **关键词**: 异常检测、流匹配、速度差异、无监督学习、无重构范式  
+**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/)  
 
 ## 一句话总结
 

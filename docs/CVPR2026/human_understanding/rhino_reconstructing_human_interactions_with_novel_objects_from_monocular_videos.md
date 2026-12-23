@@ -13,17 +13,17 @@ tags:
   - "接触先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RHINO: Reconstructing Human Interactions with Novel Objects from Monocular Videos
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.17014](https://arxiv.org/abs/2605.17014)  
 **代码**: https://lxxue.github.io/RHINO (有)  
 **领域**: 人体理解  
-**关键词**: 人-物交互重建, 单目视频, 神经SDF, 相机-物体运动解耦, 接触先验
+**关键词**: 人-物交互重建, 单目视频, 神经SDF, 相机-物体运动解耦, 接触先验  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/)  
 
 ## 一句话总结
 从一段移动视角的单目 RGB 视频里，在同一个世界坐标系下把"人 + 被操纵的未知物体 + 静态场景"全部重建成 4D 几何——靠 3D 基础模型稳住低纹理物体的运动估计、靠相机运动减法把物体真实运动从"表观运动"里抠出来、再用逐组件神经 SDF 联合优化并施加可微接触先验，在新视角合成和 4D 重建上都超过现有最强基线。

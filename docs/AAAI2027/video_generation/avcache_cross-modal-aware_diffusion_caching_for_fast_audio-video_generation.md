@@ -13,16 +13,16 @@ tags:
   - "词元选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation
 
-**网页版**: [https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/)  
 **会议**: AAAI2027（仅作者声明录用，未经官方名单核验）  
 **arXiv**: [2612.11383](https://arxiv.org/abs/2612.11383)  
 **领域**: 视频生成  
 **关键词**: 音视频联合生成、扩散缓存、跨模态注意力、卡尔曼滤波、词元选择  
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/)  
 
 ## 一句话总结
 

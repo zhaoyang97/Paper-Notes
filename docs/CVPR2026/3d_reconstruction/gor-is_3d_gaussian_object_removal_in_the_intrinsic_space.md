@@ -13,17 +13,17 @@ tags:
   - "非朗伯表面"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GOR-IS: 3D Gaussian Object Removal In the Intrinsic Space
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_GOR-IS_3D_Gaussian_Object_Removal_In_the_Intrinsic_Space_CVPR_2026_paper.html)  
 **代码**: https://applezyh.github.io/GOR-IS-project-page/  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 物体移除, 内蕴分解, 全局光照, 非朗伯表面
+**关键词**: 3D高斯泼溅, 物体移除, 内蕴分解, 全局光照, 非朗伯表面  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/)  
 
 ## 一句话总结
 GOR-IS 把场景从 RGB 空间拆解到「材质 + 光照」的内蕴空间里做 3D 物体移除，先用 PBR 扩展的 3DGS + 显式光线传输把物体在玻璃/金属面上投下的反射一并算出来，再在视角无关的材质域里做补全并用「光照感知掩码」抹掉残留反射，从而第一个把"移除物体时要连它的反射一起移除"做对，在感知相似度 LPIPS 上比现有方法高 13%、PSNR 高 2dB。

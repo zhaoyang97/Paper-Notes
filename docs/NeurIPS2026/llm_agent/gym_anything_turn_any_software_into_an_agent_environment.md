@@ -13,17 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gym-Anything: Turn Any Software into an Agent Environment
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06126](https://arxiv.org/abs/2604.06126)  
 **代码**: [https://cmu-l3.github.io/gym-anything](https://cmu-l3.github.io/gym-anything)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体, 环境构建, 多智能体系统, 长程任务基准, 视觉语言模型
+**关键词**: 计算机使用智能体, 环境构建, 多智能体系统, 长程任务基准, 视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/)  
 
 ## 一句话总结
 提出 Gym-Anything 自动化环境构建框架与“创建-审计”多智能体反馈闭环，基于真实 GDP 经济数据自动化将 200 款跨领域软件转化为计算机交互环境，构建了包含万余项长程任务的 CUA-World 与高难基准 CUA-World-Long。

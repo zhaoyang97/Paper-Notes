@@ -13,17 +13,17 @@ tags:
   - "维度压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # H-SPLID: HSIC-based Saliency Preserving Latent Information Decomposition
 
-**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/](https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20627](https://arxiv.org/abs/2510.20627)  
 **代码**: [GitHub](https://github.com/neu-spiral/H-SPLID)  
 **领域**: 表示学习 / 鲁棒性  
-**关键词**: 显著性特征学习, 潜空间分解, HSIC, 对抗鲁棒性, 维度压缩
+**关键词**: 显著性特征学习, 潜空间分解, HSIC, 对抗鲁棒性, 维度压缩  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/](https://papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/)  
 
 ## 一句话总结
 

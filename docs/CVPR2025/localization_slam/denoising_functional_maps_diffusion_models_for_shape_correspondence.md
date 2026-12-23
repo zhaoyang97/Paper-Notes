@@ -13,17 +13,17 @@ tags:
   - "模板匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Denoising Functional Maps: Diffusion Models for Shape Correspondence
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/](https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01845](https://arxiv.org/abs/2503.01845)  
 **代码**: [https://github.com/alekseizhuravlev/denoising-functional-maps/](https://github.com/alekseizhuravlev/denoising-functional-maps/)  
 **领域**: 几何匹配与定位  
-**关键词**: 功能图、去噪扩散模型、形状对应、拉普拉斯特征向量符号歧义、模板匹配
+**关键词**: 功能图、去噪扩散模型、形状对应、拉普拉斯特征向量符号歧义、模板匹配  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/](https://papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/)  
 
 ## 一句话总结
 本文提出 DenoisFM，首次用去噪扩散模型直接预测形状间的功能图（functional map），通过模板匹配降低学习复杂度，并提出无监督方法解决拉普拉斯特征向量符号歧义问题，在人体和动物形状匹配上取得有竞争力的性能。

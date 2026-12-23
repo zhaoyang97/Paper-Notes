@@ -14,17 +14,17 @@ tags:
   - "前馈 3D 生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # High-fidelity 3D Object Generation from Single Image with RGBN-Volume Gaussian Reconstruction Model
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01512](https://arxiv.org/abs/2504.01512)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 单图 3D 重建, 2D 高斯溅射, 体素-高斯混合, 法线融合, 跨体积注意力, 前馈 3D 生成
+**关键词**: 单图 3D 重建, 2D 高斯溅射, 体素-高斯混合, 法线融合, 跨体积注意力, 前馈 3D 生成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/)  
 
 ## 一句话总结
 

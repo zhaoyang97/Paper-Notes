@@ -13,17 +13,17 @@ tags:
   - "深度水印"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Yours or Mine? Overwriting Attacks Against Neural Audio Watermarking
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/](https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.05835](https://arxiv.org/abs/2509.05835)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 音频水印, 覆写攻击, 版权保护, 对抗安全, 深度水印
+**关键词**: 音频水印, 覆写攻击, 版权保护, 对抗安全, 深度水印  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/](https://papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/)  
 
 ## 一句话总结
 

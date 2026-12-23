@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hash3D: Training-free Acceleration for 3D Generation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2404.06091](https://arxiv.org/abs/2404.06091)  
 **代码**: [https://github.com/Adamdad/hash3D](https://github.com/Adamdad/hash3D)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成加速, Score Distillation, 特征复用, 哈希表, 扩散模型
+**关键词**: 3D生成加速, Score Distillation, 特征复用, 哈希表, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/)  
 
 ## 一句话总结
 Hash3D 发现 SDS 优化过程中扩散模型对相邻相机位姿和时间步的特征高度冗余，通过自适应网格哈希表缓存和复用中间特征，在无需训练的情况下将多种text-to-3D和image-to-3D方法加速1.3~4倍，同时还提升了多视角一致性。

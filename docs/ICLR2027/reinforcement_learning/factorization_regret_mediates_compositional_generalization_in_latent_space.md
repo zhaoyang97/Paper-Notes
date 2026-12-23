@@ -13,18 +13,18 @@ tags:
   - "零样本控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Factorization Regret mediates compositional generalization in latent space
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/](https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.27134](https://arxiv.org/abs/2603.27134)  
 **OpenReview**: [https://openreview.net/forum?id=FrPuUCsKog](https://openreview.net/forum?id=FrPuUCsKog)  
 **代码**: [https://github.com/johnschwarcz/CognitiveGridworld](https://github.com/johnschwarcz/CognitiveGridworld)  
 **领域**: 强化学习  
-**关键词**: 组合泛化, 分解遗憾, 部分可观测马尔可夫决策过程, 表征学习, 零样本控制
+**关键词**: 组合泛化, 分解遗憾, 部分可观测马尔可夫决策过程, 表征学习, 零样本控制  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/](https://papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/)  
 
 ## 一句话总结
 本文提出可控的平稳 POMDP 环境「认知网格世界」和信息论指标「分解遗憾（Factorization Regret）」，证明潜变量交互决定了循环网络推理成败与幻觉模式，并提出表征-分类链（RCC）从稀疏二元奖励中学习可组合交互嵌入，最终在想象潜空间中实现 99.3% 最优奖励的零样本控制。

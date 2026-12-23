@@ -13,17 +13,17 @@ tags:
   - "轨迹组合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tropical Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02478](https://arxiv.org/abs/2610.02478)  
 **OpenReview**: [https://openreview.net/forum?id=edIoUy5lh2](https://openreview.net/forum?id=edIoUy5lh2)  
 **领域**: 强化学习  
-**关键词**: 热带强化学习, 组合推理, Max-Plus 半环, 策略优化, 轨迹组合
+**关键词**: 热带强化学习, 组合推理, Max-Plus 半环, 策略优化, 轨迹组合  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出热带强化学习（Tropical RL）及其实用算法 Tropic，将强化学习中对备选轨迹概率的求和替换为取最大值（max-plus 半环），使模型能在不完整采样的情况下将不同轨迹的片段在共享状态处拼接为已验证解，在四个智能体任务上最高超越最强在线策略基线 16.2 个百分点。

@@ -14,17 +14,17 @@ tags:
   - "prior-free"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Joint Optimization of Neural Radiance Fields and Continuous Camera Motion from a Monocular Video
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.19819](https://arxiv.org/abs/2504.19819)  
 **代码**: [HoangChuongNguyen/cope-nerf](https://github.com/HoangChuongNguyen/cope-nerf)  
 **领域**: 重建与渲染  
-**关键词**: NeRF, camera pose estimation, continuous motion, SDF, velocity integration, prior-free
+**关键词**: NeRF, camera pose estimation, continuous motion, SDF, velocity integration, prior-free  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "监督优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2505.11765](https://arxiv.org/abs/2505.11765)  
 **代码**: https://github.com/xiwenchao/OMAC  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、协同优化、对比推理、提示进化、监督优化
+**关键词**: 多智能体系统、协同优化、对比推理、提示进化、监督优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/)  
 
 ## 一句话总结
 本文把多智能体系统的优化空间形式化为五个维度（两个功能维度 + 三个结构维度），用"Semantic Initializer 生成 + Contrastive Comparator 对比改进"的双 actor 算法在每个维度上做监督式优化，再迭代联合优化多个维度，在 HumanEval / MMLU / MATH 上稳定打败 DyLAN、ADAS、AFlow 等基线。

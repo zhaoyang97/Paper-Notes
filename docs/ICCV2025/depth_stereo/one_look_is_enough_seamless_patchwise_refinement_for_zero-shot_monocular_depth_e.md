@@ -7,12 +7,10 @@ tags:
   - "深度、法线与立体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # One Look is Enough: Seamless Patchwise Refinement for Zero-Shot Monocular Depth Estimation on High-Resolution Images
-
-**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [https://kaist-viclab.github.io/One-Look-is-Enough_site](https://kaist-viclab.github.io/One-Look-is-Enough_site)
 - **领域**: 3D视觉 / 深度估计
 - **关键词**: High-Resolution Depth Estimation, Zero-Shot, Patch-Based Refinement, Depth Consistency, DepthAnything
+- **网页版**: [https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/)
 
 ## 一句话总结
 提出 PRO（Patch Refine Once），通过分组块一致性训练（GPCT）和无偏遮罩（BFM）策略，在高分辨率图像上实现无缝的逐块深度精炼，仅需每块单次精炼即可消除边界伪影，推理速度比 PatchRefiner 快12倍。

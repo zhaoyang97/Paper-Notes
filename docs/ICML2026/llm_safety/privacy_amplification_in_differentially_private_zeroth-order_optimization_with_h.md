@@ -13,17 +13,17 @@ tags:
   - "耦合分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Privacy Amplification in Differentially Private Zeroth-Order Optimization with Hidden States
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/](https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.00158](https://arxiv.org/abs/2506.00158)  
 **代码**: 无（理论论文）  
 **领域**: 安全  
-**关键词**: 差分隐私、零阶优化、PABI、hidden-state 分析、耦合分析
+**关键词**: 差分隐私、零阶优化、PABI、hidden-state 分析、耦合分析  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/](https://papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/)  
 
 ## 一句话总结
 作者给"差分隐私零阶优化（DP-ZOGD）"首次证出了**收敛的 hidden-state DP 上界**——通过设计一个"定向 + 各向同性"混合噪声机制并构造一个介于两条相邻轨迹之间的辅助过程，绕开了零阶更新缺乏全局 Lipschitz 性这一技术障碍，揭示出"扩大每步采样方向数 $K$ 反而能降隐私损失"这一前所未知的 DP 算法设计准则。

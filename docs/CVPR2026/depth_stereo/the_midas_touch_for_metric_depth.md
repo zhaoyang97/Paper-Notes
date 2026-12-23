@@ -13,17 +13,17 @@ tags:
   - "测地线"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Midas Touch for Metric Depth
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_The_Midas_Touch_for_Metric_Depth_CVPR_2026_paper.html)  
 **代码**: https://mias.group/MTD （项目页）  
 **领域**: 深度、法线与立体  
-**关键词**: 度量深度, 相对深度, 深度补全, 稀疏点云, 测地线
+**关键词**: 度量深度, 相对深度, 深度补全, 稀疏点云, 测地线  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/)  
 
 ## 一句话总结
 MTD（Midas Touch for Depth）用一套无需训练、数学可解释的"由粗到细"算法，借助极稀疏的 3D 点（LiDAR / 立体匹配等）把深度基础模型输出的相对深度转换成度量深度：先做分段图优化把局部尺度对齐，再用"不连续感知测地线代价 + 动态规划"做像素级细化，在零样本深度补全与深度估计上全面超过 BP-Net / DMD3C / Marigold-DC 等 SOTA，且后端只占 1.9 ms。

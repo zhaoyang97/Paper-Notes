@@ -12,17 +12,17 @@ tags:
   - "完备性证明"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # An Epistemic Perspective on Agent Awareness
 
-**网页版**: [https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/](https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05977v1](https://arxiv.org/abs/2511.05977v1)  
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 认知逻辑, agent awareness, de re/de dicto, 2D语义学, 完备性证明  
+**网页版**: [https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/](https://papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/)  
 
 ## 一句话总结
 

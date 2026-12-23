@@ -13,16 +13,16 @@ tags:
   - "轨迹级强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents
 
-**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2609.27869](https://arxiv.org/abs/2609.27869)  
 **领域**: 强化学习  
 **关键词**: 多模态智能体、组合能力分配、条件偏好、同策略蒸馏、轨迹级强化学习  
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "信用分配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VISD: Enhancing Video Reasoning via Structured Self-Distillation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06094](https://arxiv.org/abs/2605.06094)  
 **OpenReview**: [https://openreview.net/forum?id=DjpDYAkt81](https://openreview.net/forum?id=DjpDYAkt81)  
 **代码**: [https://github.com/Koreyoshi01/VISD](https://github.com/Koreyoshi01/VISD)  
 **领域**: VLM 推理  
-**关键词**: 视频推理、结构化自蒸馏、强化学习、时空定位、信用分配
+**关键词**: 视频推理、结构化自蒸馏、强化学习、时空定位、信用分配  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/)  
 
 ## 一句话总结
 针对长程视频推理中序列级奖励稀疏且缺乏精细信用分配的瓶颈，VISD 提出结合视频感知裁判的结构化自蒸馏框架，通过方向-幅度解耦机制让真实奖励优势引导更新方向、结构化特权差异调制 token 级梯度幅度，在长程视频基准上实现更高精度、更强时空对齐与近 2 倍收敛加速。

@@ -13,17 +13,17 @@ tags:
   - "安全与效用平衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1073/)  
 **代码**: [https://zheng977.github.io/StepGuard/](https://zheng977.github.io/StepGuard/)  
 **领域**: LLM推理/智能体安全  
-**关键词**: 智能体护栏, 步骤级安全监控, 数据引擎, 强化学习校准, 安全与效用平衡
+**关键词**: 智能体护栏, 步骤级安全监控, 数据引擎, 强化学习校准, 安全与效用平衡  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/)  
 
 ## 一句话总结
 针对大语言模型智能体执行工具时的安全漏洞与防御偏差，StepGuard 提出了前缀对齐的对比数据引擎 StepGen 与自适应平衡策略 Balance-GRPO，构建了具备动作前拦截与轨迹级审计能力的 4B 步骤级护栏模型，在降低 77.3% 攻击成功率的同时仅损失 2.8 点任务效用。

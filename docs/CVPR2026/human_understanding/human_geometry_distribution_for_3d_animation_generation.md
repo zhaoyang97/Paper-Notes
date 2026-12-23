@@ -13,17 +13,17 @@ tags:
   - "服装动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Human Geometry Distribution for 3D Animation Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Human_Geometry_Distribution_for_3D_Animation_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 3D人体动画生成、几何分布、流匹配、自回归扩散、服装动力学
+**关键词**: 3D人体动画生成、几何分布、流匹配、自回归扩散、服装动力学  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/)  
 
 ## 一句话总结
 本文提出一个两阶段生成框架，先用改进的「人体几何分布（HuGeoDis）」把每帧 3D 人体压成紧凑 latent、再在 latent 空间里用自回归条件扩散生成短时过渡，从而在极少的 3D 动画数据下合成出带细粒度服装褶皱、动态自然且身份一致的 3D 人体几何序列（重建 Chamfer 距离降低约 90%，用户研究分数提升 2.2 倍）。

@@ -13,17 +13,17 @@ tags:
   - "点云补全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EvObj: Learning Evolving Object-centric Representations for 3D Instance Segmentation without Scene Supervision
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.13152](https://arxiv.org/abs/2605.13152)  
 **代码**: https://github.com/vLAR-group/EvObj (有)  
 **领域**: 3D表示与场景理解  
-**关键词**: 无监督3D实例分割, 物体中心先验, 域间隙, 候选演化, 点云补全
+**关键词**: 无监督3D实例分割, 物体中心先验, 域间隙, 候选演化, 点云补全  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/)  
 
 ## 一句话总结
 针对无监督 3D 实例分割中"合成物体先验迁不到真实扫描"的痛点，EvObj 在 GrabS 的 RL 发现框架里串入两个模块——一个能随发现过程自我演化的候选辨别网络、一个把残缺候选补全的点云补全网络——把合成域学到的物体先验逐步适配到真实点云，在 ScanNet、S3DIS 和多类合成数据集上全面超过所有无监督基线，且在 ScanNet 隐藏测试集上逼近监督方法 3D-BoNet。

@@ -13,18 +13,18 @@ tags:
   - "基础模型预训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ANCRe: Adaptive Neural Connection Reassignment for Efficient Depth Scaling
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09009](https://arxiv.org/abs/2602.09009)  
 **OpenReview**: [https://openreview.net/forum?id=PDLcIMayHD](https://openreview.net/forum?id=PDLcIMayHD)  
 **代码**: [https://github.com/zhangyilang/ANCRe](https://github.com/zhangyilang/ANCRe)  
 **领域**: 模型压缩  
-**关键词**: 残差连接, 深度缩放, 神经网络优化, 自适应拓扑, 基础模型预训练
+**关键词**: 残差连接, 深度缩放, 神经网络优化, 自适应拓扑, 基础模型预训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/)  
 
 ## 一句话总结
 针对深层神经网络中后层常退化为恒等映射且未被充分利用的问题，提出自适应神经连接重分配（ANCRe），从理论上证明残差拓扑可导致指数级收敛差距，并通过极低开销的数据驱动入度归一化动态重构跨层残差连接，显著加速大模型预训练与深层表示利用。

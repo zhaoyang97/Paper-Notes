@@ -13,17 +13,17 @@ tags:
   - "低秩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the Interaction of Compressibility and Adversarial Robustness
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zSsNzxjWP4](https://openreview.net/forum?id=zSsNzxjWP4)  
 **代码**: https://github.com/mbarsbey/advcomp  
 **领域**: 安全  
-**关键词**: 结构化压缩、对抗鲁棒性、Lipschitz 常数、算子范数、低秩
+**关键词**: 结构化压缩、对抗鲁棒性、Lipschitz 常数、算子范数、低秩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/)  
 
 ## 一句话总结
 本文给出一套统一的理论框架，证明神经元级与谱级两种「结构化压缩」会把参数能量集中到少数主导方向上，从而抬高网络的算子范数与 Lipschitz 常数、在表示空间制造出少量「高敏感方向」供对抗攻击放大，最终系统性地损害对抗鲁棒性；并在多种架构、数据集和训练范式上验证了这一鲁棒性上界的预测。

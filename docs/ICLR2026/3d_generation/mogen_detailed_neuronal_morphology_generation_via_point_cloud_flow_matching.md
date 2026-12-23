@@ -13,17 +13,17 @@ tags:
   - "合成数据增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoGen: Detailed Neuronal Morphology Generation via Point Cloud Flow Matching
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HpIxllcNtb](https://openreview.net/forum?id=HpIxllcNtb)  
 **代码**: [https://mogen-release.web.app/](https://mogen-release.web.app/)  
 **领域**: 3D生成与编辑  
 **关键词**: 流匹配, 点云生成, 神经元形态, 连接组学, 合成数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/)  
 
 ## 一句话总结
 MoGen 用流匹配在高分辨率 3D 点云上生成逼真的小鼠皮层轴突/树突片段形态，并把上百万合成样本喂给生产级连接组重建管线里的形状可信度分类器，把残余重建错误降了 4.4%，相当于全脑重建省下约 157 人年的人工校对。

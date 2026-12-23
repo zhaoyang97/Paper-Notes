@@ -14,17 +14,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Representational Complementarity to Dual Systems: Synergizing VLM and Vision-Only Backbones for End-to-End Driving
 
-**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.10719](https://arxiv.org/abs/2602.10719)  
 **代码**: [https://github.com/WilliamXuanYu/HybridDriveVLA](https://github.com/WilliamXuanYu/HybridDriveVLA)  
 **领域**: 自动驾驶  
 **关键词**: 端到端自动驾驶、视觉语言模型、纯视觉骨干、表征互补性、快慢双系统  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/)  
 
 ## 一句话总结
 

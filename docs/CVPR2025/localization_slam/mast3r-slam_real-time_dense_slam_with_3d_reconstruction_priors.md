@@ -14,17 +14,17 @@ tags:
   - "无标定SLAM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/](https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12392](https://arxiv.org/abs/2412.12392)  
 **代码**: 未开源  
 **领域**: 几何匹配与定位  
-**关键词**: 单目SLAM, 稠密重建, 3D先验, MASt3R, Sim(3)优化, 无标定SLAM
+**关键词**: 单目SLAM, 稠密重建, 3D先验, MASt3R, Sim(3)优化, 无标定SLAM  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/](https://papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/)  
 
 ## 一句话总结
 

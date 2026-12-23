@@ -13,18 +13,18 @@ tags:
   - "预训练数据配比"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39827](https://arxiv.org/abs/2609.39827)  
 **OpenReview**: [https://openreview.net/forum?id=P8cMuhbbfz](https://openreview.net/forum?id=P8cMuhbbfz)  
 **代码**: [https://github.com/gucci-j/verify-ppt-at-scale](https://github.com/gucci-j/verify-ppt-at-scale)  
 **领域**: 预训练  
-**关键词**: 合成预预训练, 大模型规模化, 长程检索, 语法先验, 预训练数据配比
+**关键词**: 合成预预训练, 大模型规模化, 长程检索, 语法先验, 预训练数据配比  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/)  
 
 ## 一句话总结
 本文首次在 500M–7B 参数量、最高 100B 预训练 token、4 种真实多领域数据配比和 5 类合成任务上系统评估了合成预预训练（PPT），证明其下游收益和 token 效率提升在规模化后依然稳健（3B 规模至少节省 21B token），但收益机制并非此前认为的“语法先验”，而是由长程位置检索能力驱动。

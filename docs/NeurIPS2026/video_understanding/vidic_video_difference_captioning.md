@@ -12,16 +12,16 @@ tags:
   - "视频编辑评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ViDiC: Video Difference Captioning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/](https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.03405](https://arxiv.org/abs/2512.03405)  
 **领域**: 视频理解  
 **关键词**: 视频差异描述, 细粒度多视频对比, 双清单评估基准, 多模态大模型, 视频编辑评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/](https://papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/)  
 
 ## 一句话总结
 针对传统图像差异描述无法建模时间动态及多视频比较缺乏客观基准的瓶颈，本文提出视频差异描述任务 ViDiC，构建包含 1,000 对视频与 3,720 项双清单问答的高质量评测基准 ViDiC-1K、60k 规模训练集以及大模型裁判评估协议，大幅揭示并改善了现有多模态大模型在时序变化与镜头运镜感知上的缺陷。

@@ -12,17 +12,17 @@ tags:
   - "自适应计算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reasoning with Neural Cellular Automata
 
-**网页版**: [https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36126](https://arxiv.org/abs/2609.36126)  
 **OpenReview**: [https://openreview.net/forum?id=WW3DRigdv3](https://openreview.net/forum?id=WW3DRigdv3)  
 **领域**: 其他  
-**关键词**: 神经细胞自动机, 视觉推理, 测试时扩展, 自组织计算, 自适应计算
+**关键词**: 神经细胞自动机, 视觉推理, 测试时扩展, 自组织计算, 自适应计算  
+**网页版**: [https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/)  
 
 ## 一句话总结
 本文系统验证了仅依赖 3×3 局部感知与异步更新的神经细胞自动机（NCA）无需全局注意力即可完成迷宫寻路、困难数独、ARC-AGI-1 及纯像素视觉数独等复杂多步推理，并通过样本回放、随机扰动与三维测试时扩展实现显著的分布外泛化与自修复能力。

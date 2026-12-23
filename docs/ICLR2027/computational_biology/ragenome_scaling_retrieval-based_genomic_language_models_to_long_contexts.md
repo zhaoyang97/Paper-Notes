@@ -13,18 +13,18 @@ tags:
   - "变异效应预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RAGenome: Scaling Retrieval-Based Genomic Language Models to Long Contexts
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11761](https://arxiv.org/abs/2610.11761)  
 **OpenReview**: [https://openreview.net/forum?id=jIYf5Wz8b4](https://openreview.net/forum?id=jIYf5Wz8b4)  
 **代码**: [https://github.com/PanosAntoniadis/RAGenome](https://github.com/PanosAntoniadis/RAGenome)  
 **领域**: 计算生物  
-**关键词**: 基因组语言模型, 检索增强, 长上下文, 全基因组比对, 变异效应预测
+**关键词**: 基因组语言模型, 检索增强, 长上下文, 全基因组比对, 变异效应预测  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/)  
 
 ## 一句话总结
 本文提出首个检索式基因组语言模型 RAGenome，通过丢弃全基因组比对中的空位（gap）并结合 RoPE 列位置对齐、系统发育预算采样与局部/跨物种交替注意力，将显式进化建模的上下文窗口扩展至 13,312 nt（约为现有 MSA 基因组模型的 100 倍），在仅用 168M 参数和 16,032 GPU 小时的条件下，将基因发现 MCC 从 GPN-Star 的 0.45 提升至 0.60，同时在 ClinVar 致病变异预测上保持 0.87 AUROC。

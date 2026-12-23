@@ -13,16 +13,16 @@ tags:
   - "异步指导生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17077](https://arxiv.org/abs/2605.17077)  
 **领域**: 机器人  
-**关键词**: 机器人策略学习, 密集语言标注, 视觉-语言-动作模型, 多维度标注, 异步指导生成
+**关键词**: 机器人策略学习, 密集语言标注, 视觉-语言-动作模型, 多维度标注, 异步指导生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/)  
 
 ## 一句话总结
 提出 DeMiAn 框架，利用冻结的 VLM 自动为现有离线演示数据扩展物理动作、场景构成、机械臂姿态与逐步推理四个维度的密集语言标注，并训练轻量级异步 Instructor 模型根据初始场景自适应选择最适配任务的密集指令，以极低计算成本大幅提升 VLA 与世界动作模型（WAM）的成功率。

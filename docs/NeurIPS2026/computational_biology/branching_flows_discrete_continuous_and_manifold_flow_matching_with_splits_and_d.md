@@ -13,17 +13,17 @@ tags:
   - "小分子生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Branching Flows: Discrete, Continuous, and Manifold Flow Matching with Splits and Deletions
 
-**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.09465](https://arxiv.org/abs/2511.09465)  
 **代码**: [https://github.com/MurrellGroup/Onion.jl](https://github.com/MurrellGroup/Onion.jl)  
 **领域**: 计算生物学  
-**关键词**: 流匹配, 变长生成, 分支过程, 蛋白质骨架设计, 小分子生成
+**关键词**: 流匹配, 变长生成, 分支过程, 蛋白质骨架设计, 小分子生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/)  
 
 ## 一句话总结
 提出 Branching Flows 框架，通过引入森林先验与分裂/删除随机速率，将流匹配扩展至离散、连续及流形混合的变长序列生成任务，有效解决抗体 CDR3 及蛋白质结构中的未知长度中缀生成难题。

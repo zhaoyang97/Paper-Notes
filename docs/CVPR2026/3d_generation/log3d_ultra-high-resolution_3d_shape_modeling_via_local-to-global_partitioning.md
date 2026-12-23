@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LoG3D: Ultra-High-Resolution 3D Shape Modeling via Local-to-Global Partitioning
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_LoG3D_Ultra-High-Resolution_3D_Shape_Modeling_via_Local-to-Global_Partitioning_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 无符号距离场UDF、3D VAE、局部到全局、超高分辨率重建、稀疏Transformer
+**关键词**: 无符号距离场UDF、3D VAE、局部到全局、超高分辨率重建、稀疏Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/)  
 
 ## 一句话总结
 LoG3D 把高分辨率无符号距离场（UDF）切成统一的子体素块 UBlock，用"局部 3D 卷积 + 全局稀疏 Transformer"的混合 VAE 分块编解码，再用 Pad-Average 策略消除块边界缝隙，从而把 3D VAE 的可重建分辨率首次推到 $2048^3$，在重建精度和生成质量上都达到 SOTA。

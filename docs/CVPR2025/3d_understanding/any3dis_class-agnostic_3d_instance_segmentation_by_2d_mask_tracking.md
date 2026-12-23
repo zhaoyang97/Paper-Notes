@@ -13,17 +13,17 @@ tags:
   - "动态规划优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Any3DIS: Class-Agnostic 3D Instance Segmentation by 2D Mask Tracking
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16183](https://arxiv.org/abs/2411.16183)  
 **代码**: [https://any3dis.github.io/](https://any3dis.github.io/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D实例分割, 2D掩码跟踪, SAM-2, 类别无关, 动态规划优化
+**关键词**: 3D实例分割, 2D掩码跟踪, SAM-2, 类别无关, 动态规划优化  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/)  
 
 ## 一句话总结
 提出Any3DIS，通过3D感知的2D掩码跟踪（利用SAM-2追踪每个超点在多帧中的2D分割）替代传统的无监督合并策略，并用动态规划优化3D Proposal，在ScanNet200和ScanNet++上的类别无关、开放词汇、开放式3D实例分割任务中均取得SOTA。

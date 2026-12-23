@@ -13,17 +13,17 @@ tags:
   - "对象中心表示"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Masking Matters: Unlocking the Spatial Reasoning Capabilities of LLMs for 3D Scene-Language Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02487](https://arxiv.org/abs/2512.02487)  
 **代码**: [https://github.com/Jyerim/3D-SLIM](https://github.com/Jyerim/3D-SLIM)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D场景理解、注意力掩码、空间推理、LLM解码器、对象中心表示
+**关键词**: 3D场景理解、注意力掩码、空间推理、LLM解码器、对象中心表示  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/)  
 
 ## 一句话总结
 发现 LLM 解码器中的 causal mask 与 3D 场景理解存在两个根本冲突（顺序偏置和指令隔离），提出 3D-SLIM 掩码策略（Geometry-adaptive Mask + Instruction-aware Mask）替换 causal mask，无需架构修改和额外参数即可在多个 3D 场景语言任务上获得显著提升。

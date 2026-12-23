@@ -13,17 +13,17 @@ tags:
   - "协同感知数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Griffin: Aerial-Ground Cooperative Detection and Tracking Dataset and Benchmark
 
-**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.06983](https://arxiv.org/abs/2503.06983)  
 **代码**: [https://github.com/wang-jh18-SVM/Griffin](https://github.com/wang-jh18-SVM/Griffin)  
 **领域**: 自动驾驶  
-**关键词**: 空地协同感知, 无人机-车辆协作, 3D目标检测, 多目标跟踪, 协同感知数据集
+**关键词**: 空地协同感知, 无人机-车辆协作, 3D目标检测, 多目标跟踪, 协同感知数据集  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/)  
 
 ## 一句话总结
 

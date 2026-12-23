@@ -13,17 +13,17 @@ tags:
   - "防御接种"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # In-Training Defenses Against Emergent Misalignment in Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.06249](https://arxiv.org/abs/2508.06249)  
 **代码**: https://github.com/davidkaczer/emergent-misalignment/  
 **领域**: 安全  
-**关键词**: 涌现失配, 微调安全, 正则化, 困惑度选数据, 防御接种
+**关键词**: 涌现失配, 微调安全, 正则化, 困惑度选数据, 防御接种  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/)  
 
 ## 一句话总结
 针对「只在窄领域微调就让模型全局变坏」的涌现失配（Emergent Misalignment, EM）现象，本文第一次系统地比较了五类**训练期**防御手段，并提出用「对齐模型 vs 失配模型的困惑度差」自动挑选交错安全数据的 Interleaving++，在「防 EM、保留窄域学习、学得会良性任务、回答连贯」四条标准上同时达标。

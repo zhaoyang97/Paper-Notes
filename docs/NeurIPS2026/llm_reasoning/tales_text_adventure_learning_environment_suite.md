@@ -13,17 +13,17 @@ tags:
   - "零样本基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TALES: Text Adventure Learning Environment Suite
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2504.14128](https://arxiv.org/abs/2504.14128)  
 **代码**: [https://microsoft.github.io/tale-suite](https://microsoft.github.io/tale-suite)  
 **领域**: 大模型推理  
-**关键词**: 文本冒险游戏, 复合推理能力, 序贯决策, 智能体评估, 零样本基准
+**关键词**: 文本冒险游戏, 复合推理能力, 序贯决策, 智能体评估, 零样本基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/)  
 
 ## 一句话总结
 提出了统一 5 个主流文本冒险环境、涵盖 122 款游戏的评测基准 TALES，并在最小脚手架设定下全面评估了 34 个主流 LLM 的空间、演绎、归纳与具身接地复合推理能力。

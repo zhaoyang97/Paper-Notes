@@ -13,17 +13,17 @@ tags:
   - "时空切片"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Implicit 4D Gaussian Splatting for Fast Motion with Large Inter-Frame Displacements
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MWtXs60n38](https://openreview.net/forum?id=MWtXs60n38)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅、动态场景重建、大位移快速运动、隐式神经网络、时空切片
+**关键词**: 4D高斯泼溅、动态场景重建、大位移快速运动、隐式神经网络、时空切片  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/)  
 
 ## 一句话总结
 SPIN-4DGS 把快速运动下"高斯属性学不好导致动态物体糊掉/消失"的问题，重构成"先按 $(x,y,z,t)$ 显式切片拿到可靠的时空位置、再用一个轻量前馈网络从位置直接解码出尺度/旋转/颜色/透明度"，在 CMU Panoptic Sports 六个体育场景上平均 PSNR 比最强基线高 1.4–1.7 dB，篮球场景超 D3DGS +1.83 dB。

@@ -13,17 +13,17 @@ tags:
   - "免训练加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01077](https://arxiv.org/abs/2602.01077)  
 **代码**: [https://github.com/xie-lab-ml/piecewise-sparse-attention](https://github.com/xie-lab-ml/piecewise-sparse-attention)  
 **领域**: 图像生成  
 **关键词**: 扩散Transformer, 稀疏注意力, 分段近似, 泰勒展开, 免训练加速  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/)  
 
 ## 一句话总结
 针对传统块稀疏注意力在高稀疏度下直接截断非关键块导致生成质量骤降的问题，PISA 提出一种免训练的分段稀疏注意力机制，对关键块精确计算、对海量非关键块通过混合阶泰勒展开进行高效近似，并在统一的在线 Softmax 框架内无缝融合，在 Wan2.1、Hunyuan-Video 与 FLUX 上实现 1.2×–2.57× 的端到端无损加速。

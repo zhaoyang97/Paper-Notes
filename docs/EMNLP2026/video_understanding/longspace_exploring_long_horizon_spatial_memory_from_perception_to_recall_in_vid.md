@@ -12,16 +12,16 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LongSpace: Exploring Long-Horizon Spatial Memory from Perception to Recall in Video
 
-**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.227/)  
 **领域**: 视频理解  
-**关键词**: 空间记忆、长视频理解、3D几何先验、分层KV记忆、空间推理
+**关键词**: 空间记忆、长视频理解、3D几何先验、分层KV记忆、空间推理  
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/)  
 
 ## 一句话总结
 针对长视频中 3D 空间线索跨时程分散且易被冗余视觉 token 稀释的痛点，本文提出了融合 3D 空间结构感知（SSP）与分层 KV 记忆（HKM）的统一架构 LongSpace，并构建了涵盖秒级至小时级室内漫游的长时程空间记忆评测基准 LongSpace-Bench，在空间记忆回溯与多项基准上取得显著突破。

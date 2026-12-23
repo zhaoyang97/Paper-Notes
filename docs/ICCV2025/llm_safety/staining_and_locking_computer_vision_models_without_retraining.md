@@ -13,17 +13,17 @@ tags:
   - "计算机视觉"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Staining and Locking Computer Vision Models without Retraining
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22000](https://arxiv.org/abs/2507.22000)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 模型水印, 模型锁定, 知识产权保护, 免训练, 计算机视觉
+**关键词**: 模型水印, 模型锁定, 知识产权保护, 免训练, 计算机视觉  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/)  
 
 ## 一句话总结
 本文提出了无需重训练或微调即可对预训练视觉模型进行"染色"（水印嵌入）和"锁定"（使用保护）的新算法，通过直接修改少量权重植入高选择性检测神经元，并提供了可计算的误报率理论保证，在图像分类和目标检测模型上验证了有效性。

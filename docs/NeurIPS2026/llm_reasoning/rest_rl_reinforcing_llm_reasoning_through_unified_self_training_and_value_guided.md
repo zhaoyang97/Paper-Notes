@@ -13,17 +13,17 @@ tags:
   - "代码推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReST-RL: Reinforcing LLM Reasoning through Unified Self-Training and Value-Guided Search
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.19576](https://arxiv.org/abs/2508.19576)  
 **代码**: [https://github.com/THUDM/ReST-RL](https://github.com/THUDM/ReST-RL)  
 **领域**: LLM推理  
-**关键词**: 强化自训练, GRPO, 过程价值模型, 蒙特卡洛树搜索, 代码推理
+**关键词**: 强化自训练, GRPO, 过程价值模型, 蒙特卡洛树搜索, 代码推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/)  
 
 ## 一句话总结
 ReST-RL 提出了一个统一的策略-价值强化自训练框架，通过 ReST-GRPO 利用高奖励前缀局部重启重塑策略轨迹分布以克服组相对优势稀疏信号问题，并串联基于自收集 MCTS 目标训练的行级价值模型 VM-MCTS 实现高效测试期搜索与验证。

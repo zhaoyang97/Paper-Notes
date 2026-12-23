@@ -13,17 +13,17 @@ tags:
   - "变分编码器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Flowing from Words to Pixels: A Noise-Free Framework for Cross-Modality Evolution
 
-**网页版**: [https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15213](https://arxiv.org/abs/2412.15213)  
 **代码**: [https://cross-flow.github.io/](https://cross-flow.github.io/)  
 **领域**: 图像生成  
-**关键词**: 跨模态生成, Flow Matching, 文本到图像, 无噪声源分布, 变分编码器
+**关键词**: 跨模态生成, Flow Matching, 文本到图像, 无噪声源分布, 变分编码器  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/)  
 
 ## 一句话总结
 提出 CrossFlow，一个通用的跨模态 Flow Matching 框架，直接从一种模态的数据分布演化到另一种模态的分布（而非从噪声出发），无需交叉注意力条件机制，在文本到图像生成上略优于标准 Flow Matching 基线，并展现出更好的模型规模和训练步数的缩放特性。

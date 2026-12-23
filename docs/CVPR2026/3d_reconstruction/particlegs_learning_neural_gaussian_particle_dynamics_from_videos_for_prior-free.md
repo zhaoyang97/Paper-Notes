@@ -13,17 +13,17 @@ tags:
   - "粒子动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ParticleGS: Learning Neural Gaussian Particle Dynamics from Videos for Prior-free Physical Motion Extrapolation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Quan_ParticleGS_Learning_Neural_Gaussian_Particle_Dynamics_from_Videos_for_Prior-free_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 动态3DGS, 运动外推, Neural ODE, 物理建模, 粒子动力学
+**关键词**: 动态3DGS, 运动外推, Neural ODE, 物理建模, 粒子动力学  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/)  
 
 ## 一句话总结
 ParticleGS 把每个 3D 高斯当作一个受物理规律驱动的"粒子"，用一组共享的潜在动态场 + Neural ODE 学习其连续时间演化规律，从而在观测时间窗之外做出物理一致的运动外推，在 4 个动态场景数据集上的外推 PSNR 比时间条件方法高 5 dB 以上、比速度场方法高约 2.5 dB。

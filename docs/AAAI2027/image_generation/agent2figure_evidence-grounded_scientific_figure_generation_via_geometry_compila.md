@@ -12,18 +12,18 @@ tags:
   - "可编辑矢量图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
 
-**网页版**: [https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/](https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.02439](https://arxiv.org/abs/2612.02439)  
 **论文**: [项目页](https://enderfga.cn/Agent2Figure)  
 **代码**: [https://github.com/Enderfga/Agent2Figure](https://github.com/Enderfga/Agent2Figure)  
 **领域**: 图像生成  
 **关键词**: 科学方法图、证据溯源、几何编译、可编辑矢量图  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/](https://papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/)  
 
 ## 一句话总结
 

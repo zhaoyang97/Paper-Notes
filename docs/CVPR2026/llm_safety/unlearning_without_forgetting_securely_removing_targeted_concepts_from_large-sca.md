@@ -13,16 +13,16 @@ tags:
   - "隐私合规"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unlearning without Forgetting: Securely Removing Targeted Concepts from Large-Scale Vision-Language Open-Vocabulary Detectors
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlearning_without_Forgetting_Securely_Removing_Targeted_Concepts_from_Large-Scale_Vision-Language_CVPR_2026_paper.html)  
 **领域**: 安全  
-**关键词**: 机器遗忘, 开放词表检测, 零空间投影, 跨模态解耦, 隐私合规
+**关键词**: 机器遗忘, 开放词表检测, 零空间投影, 跨模态解耦, 隐私合规  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/)  
 
 ## 一句话总结
 SafeDetect 把开放词表检测器（GroundingDINO、LLM-Det）的概念遗忘约束在"保留概念子空间的零空间"里更新参数，配合一步式 mean-flow 遗忘目标和跨模态解耦损失，在删除目标概念（如人脸、特定人物）的同时几乎不损伤保留概念与零样本泛化，遗忘效力比 NPO 提升 64.75%，收敛快 1.5×。

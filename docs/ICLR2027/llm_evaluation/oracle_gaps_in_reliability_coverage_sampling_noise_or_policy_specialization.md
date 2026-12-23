@@ -13,18 +13,18 @@ tags:
   - "视觉语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Oracle Gaps in Reliability Coverage: Sampling Noise or Policy Specialization?
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32996](https://arxiv.org/abs/2609.32996)  
 **OpenReview**: [https://openreview.net/forum?id=CX1Xxj5mJ8](https://openreview.net/forum?id=CX1Xxj5mJ8)  
 **代码**: [https://github.com/KurbanIntelligenceLab/oracle-gaps](https://github.com/KurbanIntelligenceLab/oracle-gaps)  
 **领域**: LLM评测  
-**关键词**: 可靠性覆盖率, Oracle 差距, 模型路由, 随机评测, 视觉语言模型
+**关键词**: 可靠性覆盖率, Oracle 差距, 模型路由, 随机评测, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/)  
 
 ## 一句话总结
 本文提出基于已有采样响应的双零假设重分配检验与路由/混合理论界，证明在轻量后训练的视觉语言模型策略池中，看似可观的可靠性覆盖率 Oracle 差距绝大部分源自有限采样的“赢家诅咒”，只有在更强跨数据集训练产生真实特化且处于专家分化的高阈值区间时，路由器才能稳定回收增益。

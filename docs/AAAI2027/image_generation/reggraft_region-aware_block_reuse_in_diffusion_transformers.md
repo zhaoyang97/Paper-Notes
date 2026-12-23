@@ -13,16 +13,16 @@ tags:
   - "跨域迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RegGraft: Region-Aware Block Reuse in Diffusion Transformers
 
-**网页版**: [https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.10774](https://arxiv.org/abs/2612.10774)  
 **领域**: 图像生成  
 **关键词**: 扩散 Transformer、块复用、中心化核对齐、参数初始化、跨域迁移  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/)  
 
 ## 一句话总结
 RegGraft 用供体内部的表征相似性挑出连续中段，再以整块复制或张量重叠复制初始化目标扩散 Transformer，使 ImageNet 上 SiT-XL/2 在目标训练 80 轮时的 FID 从 17.97 降至 10.47（不计供体预训练）。

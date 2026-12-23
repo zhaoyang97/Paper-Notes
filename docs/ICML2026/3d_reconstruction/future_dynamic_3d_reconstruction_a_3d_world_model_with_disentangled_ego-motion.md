@@ -13,17 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Future Dynamic 3D Reconstruction: A 3D World Model with Disentangled Ego-Motion
 
-**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18250](https://arxiv.org/abs/2606.18250)  
 **代码**: [项目页 fr3d-wm.github.io](https://fr3d-wm.github.io)  
 **领域**: 重建与渲染  
-**关键词**: 世界模型, 动态3D重建, 自我运动解耦, 教师学生蒸馏, 零样本泛化
+**关键词**: 世界模型, 动态3D重建, 自我运动解耦, 教师学生蒸馏, 零样本泛化  
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/)  
 
 ## 一句话总结
 这篇论文提出 FR3D——第一个为"未来动态 3D 重建"做的世界模型，它在预训练 3D 重建模型（CUT3R）的潜空间里**把相机自我运动和场景自身运动解耦**，用两个掩码 Transformer 分别外推位姿和几何，并靠教师-学生蒸馏拿到几乎免训练成本的零样本泛化，单目输入也能预测 2 秒后的 3D 场景。

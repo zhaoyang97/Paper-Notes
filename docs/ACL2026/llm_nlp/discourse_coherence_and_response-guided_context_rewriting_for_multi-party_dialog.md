@@ -13,17 +13,17 @@ tags:
   - "动态自演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Discourse Coherence and Response-Guided Context Rewriting for Multi-Party Dialogue Generation
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06784](https://arxiv.org/abs/2604.06784)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 多方对话, 上下文改写, 话语连贯性, 偏好学习, 动态自演化
+**关键词**: 多方对话, 上下文改写, 话语连贯性, 偏好学习, 动态自演化  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/)  
 
 ## 一句话总结
 

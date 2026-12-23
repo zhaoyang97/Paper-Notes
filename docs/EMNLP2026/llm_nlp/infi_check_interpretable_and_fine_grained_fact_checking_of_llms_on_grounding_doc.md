@@ -13,17 +13,17 @@ tags:
   - "合成数据管线"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # InFi-Check: Interpretable and Fine-Grained Fact-Checking of LLMs on Grounding Documents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1136/)  
 **代码**: [https://github.com/Phosphor-Bai/InFi-Check](https://github.com/Phosphor-Bai/InFi-Check)  
 **领域**: LLM 其他  
-**关键词**: 事实核查、大语言模型幻觉、细粒度错误分类、可解释性诊断、合成数据管线
+**关键词**: 事实核查、大语言模型幻觉、细粒度错误分类、可解释性诊断、合成数据管线  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/)  
 
 ## 一句话总结
 提出了首个面向依据文档的大模型细粒度与可解释事实核查框架 InFi-Check，通过受控合成管线构建 15.6k 训练集与 519 篇人工精筛基准 InFi-Check-FG，并训练出联合输出支持证据、6类细粒度错误标签、诊断理由与针对性修正的 InFi-Checker 模型，在细粒度平衡准确率上超越闭源 SOTA 大模型 27.65%。

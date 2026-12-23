@@ -13,18 +13,18 @@ tags:
   - "机制可解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08718](https://arxiv.org/abs/2610.08718)  
 **OpenReview**: [https://openreview.net/forum?id=wuZff77mFn](https://openreview.net/forum?id=wuZff77mFn)  
 **代码**: [https://github.com/vedantpalit/spurious-forgetting-mechanics](https://github.com/vedantpalit/spurious-forgetting-mechanics)  
 **领域**: 可解释性  
-**关键词**: 虚假遗忘, 灾难性遗忘, 联想记忆, 归一化动力学, 机制可解释性
+**关键词**: 虚假遗忘, 灾难性遗忘, 联想记忆, 归一化动力学, 机制可解释性  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/)  
 
 ## 一句话总结
 本文通过极简联想记忆理论模型与 Transformer 因果干预实验揭示了「虚假遗忘」的动力学机制：微调产生的共享表征偏移会将旧事实整体隐藏而不破坏其相对几何结构，网络中的归一化层会在新事实学会后自动撤回该偏移，而真正不可逆的灾难性遗忘仅来源于缓慢累积的个体特异性漂移。

@@ -13,17 +13,17 @@ tags:
   - "时序分组剪枝"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniSelect: Dynamic Modality-Aware Token Compression for Efficient Omni-modal Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/](https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18041](https://arxiv.org/abs/2605.18041)  
 **代码**: [https://github.com/Yangmrl-nlp/OmniSelect](https://github.com/Yangmrl-nlp/OmniSelect)  
 **领域**: VLM Efficiency  
-**关键词**: 全模态大语言模型, 免训练Token剪枝, 动态模态感知, 跨模态相关性, 时序分组剪枝
+**关键词**: 全模态大语言模型, 免训练Token剪枝, 动态模态感知, 跨模态相关性, 时序分组剪枝  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/](https://papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/)  
 
 ## 一句话总结
 针对全模态大模型长序列音视频Token爆炸与固定模态引导失效的问题，OmniSelect利用轻量AudioCLIP动态评估问题相关性并切换剪枝策略，配合时序分组细粒度剪枝，在免训练下实现1.19×至1.33×推理加速并保留94%~99%全量性能。

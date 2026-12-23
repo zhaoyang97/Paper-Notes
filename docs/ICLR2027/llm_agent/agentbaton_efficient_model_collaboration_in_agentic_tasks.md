@@ -13,17 +13,17 @@ tags:
   - "帕累托前沿"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentBaton: Efficient Model Collaboration in Agentic Tasks
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35959](https://arxiv.org/abs/2610.35959)  
 **OpenReview**: [https://openreview.net/forum?id=ka5dWKsjwi](https://openreview.net/forum?id=ka5dWKsjwi)  
 **领域**: LLM Agent  
 **关键词**: 模型协作、智能体交接、推理降本、在线检测器、帕累托前沿  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/)  
 
 ## 一句话总结
 本文系统剖析了长程智能体任务中强弱模型单次交接的方向与上下文传递规律，并提出基于 2B 轻量检测器的在线强到弱交接框架 AgentBaton，在 DeepSWE v1.1 与 Terminal-Bench 2.1 的 11 组模型对上平均降低 65.9% 的 API 成本，同时基本保持甚至最高提升 8.8 个百分点的任务准确率。

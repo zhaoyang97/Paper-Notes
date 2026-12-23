@@ -14,17 +14,17 @@ tags:
   - "Gradient-based Detection"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GradPCA: Leveraging NTK Alignment for Reliable Out-of-Distribution Detection
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7rvMexIZA1](https://openreview.net/forum?id=7rvMexIZA1)  
 **代码**: 已开源（论文 GitHub 仓库，JAX 实现）  
 **领域**: 安全  
 **关键词**: Out-of-Distribution Detection, Neural Tangent Kernel, NTK Alignment, Spectral Methods, PCA, Gradient-based Detection  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/)  
 
 ## 一句话总结
 GradPCA 利用 NTK alignment 导致的网络梯度低秩结构，对「类均值梯度」做 PCA 来刻画 ID 子空间，把梯度落在子空间外的输入判为 OOD，在多个图像分类基准上取得了比现有方法更**一致**（而非偶尔最优）的检测性能，并配上一套谱方法 OOD 检测的理论框架。

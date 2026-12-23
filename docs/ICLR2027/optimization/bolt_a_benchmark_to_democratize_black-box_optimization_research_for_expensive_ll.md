@@ -13,18 +13,18 @@ tags:
   - "代理模型仿真器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.17000](https://arxiv.org/abs/2605.17000)  
 **OpenReview**: [https://openreview.net/forum?id=jRLlZdU76s](https://openreview.net/forum?id=jRLlZdU76s)  
 **代码**: [https://github.com/chewwt/bolt](https://github.com/chewwt/bolt)  
 **领域**: 优化/理论  
-**关键词**: 黑盒优化, 贝叶斯优化, 大语言模型基准, 多保真度优化, 代理模型仿真器
+**关键词**: 黑盒优化, 贝叶斯优化, 大语言模型基准, 多保真度优化, 代理模型仿真器  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/)  
 
 ## 一句话总结
 本文提出面向现代大语言模型（LLM）流水线优化的黑盒优化基准 BoLT，基于 2.2 万余次真实 LLM 训练与评测构建了涵盖 LoRA 超参优化、数据配比、提示词优化与多卡并行配置的四大任务族（共 13 个问题实例），通过轻量级代理仿真器与查表数据集让研究者在几乎零算力成本下复现并评估贝叶斯优化等黑盒优化方法。

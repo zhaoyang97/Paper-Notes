@@ -13,17 +13,17 @@ tags:
   - "角色链接"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BookCoref: Coreference Resolution at Book Scale
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/](https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.12075](https://arxiv.org/abs/2507.12075)  
 **代码**: [GitHub](https://github.com/sapienzanlp/bookcoref)  
 **领域**: LLM 其他  
-**关键词**: 共指消解, 长文档, 书级别, 自动标注管线, 角色链接
+**关键词**: 共指消解, 长文档, 书级别, 自动标注管线, 角色链接  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/](https://papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "3D Gaussian"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # D-Prism: Differentiable Primitives for Structured Dynamic Modeling
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17082](https://arxiv.org/abs/2604.17082)  
 **代码**: https://zju3dv.github.io/d-prism/ (项目主页)  
 **领域**: 重建与渲染  
-**关键词**: 几何基元, 动态重建, 单目视频, 结构化建模, 3D Gaussian
+**关键词**: 几何基元, 动态重建, 单目视频, 结构化建模, 3D Gaussian  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/)  
 
 ## 一句话总结
 D-Prism 把可微几何基元（superquadric）从静态场景拓展到动态域，用形变网络驱动基元做刚性运动、并给每个基元绑定 3D Gaussian 补外观，再配一套"克隆/合并/剪枝"的动态自适应控制，从单目视频里同时重建出**带部件分解**的结构化几何和精确的部件运动。

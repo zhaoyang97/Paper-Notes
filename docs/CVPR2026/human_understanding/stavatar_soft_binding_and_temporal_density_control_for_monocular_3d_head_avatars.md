@@ -13,17 +13,17 @@ tags:
   - "Monocular Reconstruction"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STAvatar: Soft Binding and Temporal Density Control for Monocular 3D Head Avatars Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.19854](https://arxiv.org/abs/2511.19854)  
 **代码**: [项目主页](https://jiankuozhao.github.io/STAvatar/)  
 **领域**: 人体理解  
-**关键词**: 3D Head Avatar, 3D Gaussian Splatting, Soft Binding, Adaptive Density Control, Monocular Reconstruction
+**关键词**: 3D Head Avatar, 3D Gaussian Splatting, Soft Binding, Adaptive Density Control, Monocular Reconstruction  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/)  
 
 ## 一句话总结
 

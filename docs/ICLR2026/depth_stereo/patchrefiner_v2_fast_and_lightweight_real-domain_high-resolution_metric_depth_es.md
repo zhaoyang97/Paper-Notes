@@ -13,17 +13,17 @@ tags:
   - "合成到真实迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation
 
-**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AAqeYdGdn2](https://openreview.net/forum?id=AAqeYdGdn2)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 高分辨率深度估计, 度量深度, 轻量化, 特征去噪, 合成到真实迁移
+**关键词**: 高分辨率深度估计, 度量深度, 轻量化, 特征去噪, 合成到真实迁移  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/)  
 
 ## 一句话总结
 PatchRefiner V2 把 tile-based 高分辨率度量深度框架里"又大又慢"的精修分支换成轻量编码器，再用一个 Coarse-to-Fine 去噪模块 + Noisy 预训练救回掉的精度，并在合成到真实迁移阶段用局部窗口梯度匹配损失提升边界质量——在 UnrealStereo4K 上做到比前代 SOTA 更准、参数少 9.2 倍、推理快 10.7 倍。

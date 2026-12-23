@@ -13,17 +13,17 @@ tags:
   - "ARC基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Distinguishing Performance From Competence in Evaluations of Humanlike Abstract Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.02125](https://arxiv.org/abs/2510.02125)  
 **代码**: [https://github.com/claasbeger/performance-competence-gap](https://github.com/claasbeger/performance-competence-gap)  
 **领域**: 视觉语言模型推理  
-**关键词**: 抽象推理, 表现与能力, 概念理解, 归纳偏置, ARC基准
+**关键词**: 抽象推理, 表现与能力, 概念理解, 归纳偏置, ARC基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/)  
 
 ## 一句话总结
 通过在简化且面向核心概念的 ConceptARC 基准上解耦输出准确率与自然语言规则抽象性，本文揭示了前沿推理大模型（如 o3）在文本网格模式下存在依赖局部捷径虚高表现的问题，而在视觉多模态下虽输出准确率暴跌，却具备超出表现的潜在抽象归纳能力。

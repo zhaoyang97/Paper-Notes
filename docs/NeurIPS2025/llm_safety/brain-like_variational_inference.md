@@ -13,17 +13,17 @@ tags:
   - "Poisson VAE"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Brain-like Variational Inference
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.19315](https://arxiv.org/abs/2410.19315)  
 **代码**: [hadivafaii/IterativeVAE](https://github.com/hadivafaii/IterativeVAE)  
 **领域**: 安全  
-**关键词**: variational inference, spiking neural network, predictive coding, free energy, Poisson VAE
+**关键词**: variational inference, spiking neural network, predictive coding, free energy, Poisson VAE  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/)  
 
 ## 一句话总结
 提出 FOND 框架（Free energy Online Natural-gradient Dynamics），从自由能最小化的第一原理推导出脉冲神经网络推断动力学，并实现 iPVAE（迭代泊松 VAE），在重建-稀疏性权衡、生物合理性和 OOD 泛化上优于标准 VAE 和预测编码模型。

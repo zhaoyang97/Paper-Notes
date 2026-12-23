@@ -13,17 +13,17 @@ tags:
   - "软硬连续谱"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniPixie: Unified and Probabilistic 3D Physics Learning via Flow Matching
 
-**网页版**: [https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.05399](https://arxiv.org/abs/2606.05399)  
 **代码**: https://unipixie.github.io/ (项目主页)  
 **领域**: 物理/科学计算  
-**关键词**: 物理属性预测, 流匹配, 可控生成, 多求解器, 软硬连续谱
+**关键词**: 物理属性预测, 流匹配, 可控生成, 多求解器, 软硬连续谱  
+**网页版**: [https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/)  
 
 ## 一句话总结
 UniPixie 把"从视觉推断物体物理属性"从确定性点估计改写成可控的概率分布建模——用一个共享 Perceiver-IO 编码器 + 条件流匹配解码器，从单张视觉输入沿"最软到最硬"连续谱生成物理参数，并首次用统一架构同时产出 MPM / LBS / Spring-Mass 三种求解器即插即用的参数，杨氏模量误差比最强确定性 baseline 降低 50% 以上。

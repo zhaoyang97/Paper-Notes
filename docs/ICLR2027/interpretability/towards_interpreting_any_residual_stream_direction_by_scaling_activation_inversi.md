@@ -12,18 +12,18 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards interpreting any residual stream direction by scaling activation inversion
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.08465](https://arxiv.org/abs/2611.08465)  
 **OpenReview**: [https://openreview.net/forum?id=zYteQwPojW](https://openreview.net/forum?id=zYteQwPojW)  
 **代码**: [https://github.com/ceselder/maem](https://github.com/ceselder/maem)  
 **领域**: 可解释性  
-**关键词**: 可解释性, 残差流方向, 激活反演, 元模型, 强化学习
+**关键词**: 可解释性, 残差流方向, 激活反演, 元模型, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/)  
 
 ## 一句话总结
 本文提出最大激活样本元模型（MAEM），以冻结主体模型自身的余弦相似度为免标注可验证奖励，通过 SFT 加 RL 将任意残差流方向直接反演为高激活、流畅的自然文本示例，在留出激活反演（best-of-8 中心化余弦 0.822 vs 千万 token 语料检索 0.572）以及操控向量解释、rank-1 LoRA 后门载荷还原、工作空间读出与 SAE 特征激活等任务上实现跨方向族泛化。

@@ -13,17 +13,17 @@ tags:
   - "对话响应生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation
 
-**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)  
 **会议**: ECCV2024  
 **arXiv**: [2408.05926](https://arxiv.org/abs/2408.05926)  
 **代码**: [hee-suk-yoon/BI-MDRG](https://github.com/hee-suk-yoon/BI-MDRG)  
 **领域**: LLM 其他  
-**关键词**: 多模态对话, 图像一致性, 视觉语言模型, 文本到图像生成, 对话响应生成
+**关键词**: 多模态对话, 图像一致性, 视觉语言模型, 文本到图像生成, 对话响应生成  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)  
 
 ## 一句话总结
 

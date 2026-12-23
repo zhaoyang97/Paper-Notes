@@ -13,17 +13,17 @@ tags:
   - "异步双流流水线"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14209](https://arxiv.org/abs/2602.14209)  
 **论文**: [https://arxiv.org/abs/2602.14209](https://arxiv.org/abs/2602.14209)  
 **领域**: LLM 其他  
-**关键词**: 块扩散模型, 稀疏注意力, 长文本推理, KV Cache, 异步双流流水线
+**关键词**: 块扩散模型, 稀疏注意力, 长文本推理, KV Cache, 异步双流流水线  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/)  
 
 ## 一句话总结
 针对块扩散大语言模型（Block dLLM）长文本推理受限于块内多 token 强行共享稀疏 KV 子集而导致传统动态估计器召回率严重下跌的难题，MAGE 利用块扩散训练赋予全掩码块的 Query 锚定特性，在去噪第 1 步执行单次精确注意力并异步提取 Top-$k$ 索引供全轨迹复用，实现近乎无损精度的同时取得高达 6.82 倍的端到端推理加速。

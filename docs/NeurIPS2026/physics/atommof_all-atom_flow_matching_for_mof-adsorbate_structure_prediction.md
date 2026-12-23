@@ -13,17 +13,17 @@ tags:
   - "Feynman-Kac 引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AtomMOF: All-Atom Flow Matching for MOF-Adsorbate Structure Prediction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07351](https://arxiv.org/abs/2602.07351)  
 **代码**: [https://github.com/nayoung10/AtomMOF](https://github.com/nayoung10/AtomMOF)  
 **领域**: 物理/科学计算  
-**关键词**: 金属有机框架（MOF）、全原子流匹配、晶体结构预测、主客体吸附复合物、Feynman-Kac 引导
+**关键词**: 金属有机框架（MOF）、全原子流匹配、晶体结构预测、主客体吸附复合物、Feynman-Kac 引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/)  
 
 ## 一句话总结
 本文提出首个面向金属有机框架（MOF）及主客体吸附复合物的全原子变分流匹配生成模型 AtomMOF，直接从构建单元与吸附物的 2D 分子图无约束预测全原子 3D 晶体坐标与晶胞参数，结合机器学习原子间势（MLIP）驱动的 Feynman-Kac 采样引导，在 BW 基准上将结构匹配率提升 35.00%、RMSD 降低 32.68%，并在 ODAC25 吸附构型采样中比传统巨正则蒙特卡洛（GCMC）快数个数量级。

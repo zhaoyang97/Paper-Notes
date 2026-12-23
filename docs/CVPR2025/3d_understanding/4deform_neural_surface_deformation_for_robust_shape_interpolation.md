@@ -13,17 +13,17 @@ tags:
   - "deformation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 4Deform: Neural Surface Deformation for Robust Shape Interpolation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20208](https://arxiv.org/abs/2502.20208)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: neural implicit representation, shape interpolation, velocity field, level-set equation, deformation
+**关键词**: neural implicit representation, shape interpolation, velocity field, level-set equation, deformation  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/)  
 
 ## 一句话总结
 提出 4Deform 框架，基于神经隐式表示和连续速度场学习实现鲁棒形状插值，通过修改的 level-set 方程链接隐式场与速度场，首次在噪声、部分、拓扑变化和非等距变形场景中均取得 SOTA，并支持真实世界 Kinect 点云序列的时间超分辨率。

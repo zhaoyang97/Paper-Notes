@@ -13,17 +13,17 @@ tags:
   - "机器人抓取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Breaking the 3D Dataset Bottleneck: Fast Scalable Generation of Aligned 3D Assets from Scratch for Category 6D Pose Estimation and Robotic Grasping
 
-**网页版**: [https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guillaume_Breaking_the_3D_Dataset_Bottleneck_Fast_Scalable_Generation_of_Aligned_CVPR_2026_paper.html)  
 **代码**: https://genomni3d.github.io/  
 **领域**: 机器人  
 **关键词**: 3D资产生成, 6D位姿估计, 规范对齐, 深度条件生成, 机器人抓取  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/)  
 
 ## 一句话总结
 只给一个类别名，就能用「文本→图像→3D」的全自动流水线在 3 分钟内造出一个规范对齐的纹理网格，并配套生成 6D 位姿与抓取数据集——核心靠深度条件生成把姿态一致率从 57% 拉到 96%，让生成的 153K 网格直接可用于零样本 sim2real 位姿估计和真机抓取。

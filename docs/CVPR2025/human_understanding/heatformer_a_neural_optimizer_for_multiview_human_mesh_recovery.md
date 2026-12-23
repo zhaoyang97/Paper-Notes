@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HeatFormer: A Neural Optimizer for Multiview Human Mesh Recovery
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04456](https://arxiv.org/abs/2412.04456)  
 **代码**: [https://vision.ist.i.kyoto-u.ac.jp/research/heatformer/](https://vision.ist.i.kyoto-u.ac.jp/research/heatformer/) (项目页面)  
 **领域**: 人体理解  
-**关键词**: 人体网格恢复, 多视角, 神经优化器, 热力图, Transformer
+**关键词**: 人体网格恢复, 多视角, 神经优化器, 热力图, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/)  
 
 ## 一句话总结
 

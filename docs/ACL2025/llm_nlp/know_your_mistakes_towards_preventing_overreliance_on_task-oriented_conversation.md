@@ -13,17 +13,17 @@ tags:
   - "摩擦轮次"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/](https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.10316](https://arxiv.org/abs/2501.10316)  
 **代码**: [有](https://github.com/uiuc-conversational-ai-lab/Accountable-DST)  
 **领域**: LLM 其他  
-**关键词**: 对话状态追踪, 可解释性, 用户过度依赖, 自校正, 摩擦轮次
+**关键词**: 对话状态追踪, 可解释性, 用户过度依赖, 自校正, 摩擦轮次  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/](https://papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/)  
 
 ## 一句话总结
 

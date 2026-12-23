@@ -13,16 +13,16 @@ tags:
   - "风格迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 域自适应, 扩散模型, 结构提取, 风格迁移
+**关键词**: 单目深度估计, 域自适应, 扩散模型, 结构提取, 风格迁移  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)  
 
 ## 一句话总结
 提出 SEDiff，首次利用扩散模型提取域不变的结构信息，通过结构一致的风格迁移消除合成数据与真实数据之间的域差距，实现了高性能的域自适应单目深度估计。

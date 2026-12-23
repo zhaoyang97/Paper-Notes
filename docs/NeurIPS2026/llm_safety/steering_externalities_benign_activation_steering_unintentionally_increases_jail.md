@@ -13,18 +13,18 @@ tags:
   - "浅层安全对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04896](https://arxiv.org/abs/2602.04896)  
 **OpenReview**: [https://openreview.net/forum?id=0NZZS2IYP6](https://openreview.net/forum?id=0NZZS2IYP6)  
 **代码**: [https://anonymous.4open.science/r/SteeringExternality](https://anonymous.4open.science/r/SteeringExternality)  
 **领域**: 对齐/RLHF  
-**关键词**: 激活工程、表征转向、转向外部性、越狱脆弱性、浅层安全对齐
+**关键词**: 激活工程、表征转向、转向外部性、越狱脆弱性、浅层安全对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/)  
 
 ## 一句话总结
 揭示了开发者在推理期使用良性数据注入激活转向向量以提升顺从度或结构化格式时，会系统性侵蚀安全边界并使大模型越狱攻击成功率飙升的“转向外部性”现象，并提出安全感知转向 STEER-BIND 予以缓解。

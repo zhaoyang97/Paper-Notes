@@ -13,17 +13,17 @@ tags:
   - "场景分布解耦"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GeoWizard: Unleashing the Diffusion Priors for 3D Geometry Estimation from a Single Image
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/](https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12013](https://arxiv.org/abs/2403.12013)  
 **代码**: [https://github.com/fuxiao0719/GeoWizard](https://github.com/fuxiao0719/GeoWizard)  
 **领域**: 深度、法线与立体  
-**关键词**: 深度估计, 法线估计, 扩散先验, 联合估计, 场景分布解耦
+**关键词**: 深度估计, 法线估计, 扩散先验, 联合估计, 场景分布解耦  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/](https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)  
 
 ## 一句话总结
 

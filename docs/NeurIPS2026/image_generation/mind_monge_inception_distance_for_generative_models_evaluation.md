@@ -13,18 +13,18 @@ tags:
   - "样本效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MIND: Monge Inception Distance for Generative Models Evaluation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/](https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06797](https://arxiv.org/abs/2605.06797)  
 **OpenReview**: [https://openreview.net/forum?id=dkjQz0fwDs](https://openreview.net/forum?id=dkjQz0fwDs)  
 **论文**: [https://arxiv.org/abs/2605.06797](https://arxiv.org/abs/2605.06797)  
 **领域**: 图像生成  
-**关键词**: 生成模型评估, 最佳传输, 切片瓦瑟斯坦距离, FID替代, 样本效率
+**关键词**: 生成模型评估, 最佳传输, 切片瓦瑟斯坦距离, FID替代, 样本效率  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/](https://papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/)  
 
 ## 一句话总结
 针对传统 FID 依赖高维协方差估计导致的样本效率低下与易受矩匹配攻击缺陷，本文提出基于切片瓦瑟斯坦距离的 Monge Inception Distance (MIND)，仅需 5k 样本即可达到 FID-50k 的判别精度，且计算速度提升两个数量级。

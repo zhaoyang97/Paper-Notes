@@ -13,17 +13,17 @@ tags:
   - "超参数调优"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On Optimal Hyperparameters for Differentially Private Deep Transfer Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V3fEo612nE](https://openreview.net/forum?id=V3fEo612nE)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 差分隐私、迁移学习、梯度裁剪、批量大小、超参数调优
+**关键词**: 差分隐私、迁移学习、梯度裁剪、批量大小、超参数调优  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/)  
 
 ## 一句话总结
 本文系统研究了差分隐私（DP）迁移学习中裁剪界 $C$ 和批量大小 $B$ 这两个关键超参数，指出"强隐私就该用小 $C$、固定步数下用大 batch"这类主流经验法则是错的，并用一套基于 MSE 分解的最优裁剪理论和累积 DP 噪声分析，解释了为什么应该随"学习问题难度"联合调 $(C, B, \eta)$。

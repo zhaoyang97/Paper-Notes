@@ -13,17 +13,17 @@ tags:
   - "代价体过滤"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FoundationStereo: Zero-Shot Stereo Matching
 
-**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09898](https://arxiv.org/abs/2501.09898)  
 **代码**: [https://nvlabs.github.io/FoundationStereo/](https://nvlabs.github.io/FoundationStereo/)  
 **领域**: 深度、法线与立体  
-**关键词**: 零样本立体匹配, 基础模型, 单目深度先验, 合成数据, 代价体过滤
+**关键词**: 零样本立体匹配, 基础模型, 单目深度先验, 合成数据, 代价体过滤  
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/)  
 
 ## 一句话总结
 提出 FoundationStereo，一个大规模立体深度估计基础模型，通过百万级高保真合成数据集、Side-Tuning Adapter 融合单目深度先验、以及混合代价体过滤（含 Axial-Planar Convolution 和 Disparity Transformer），实现了无需目标域微调的强零样本泛化性能。

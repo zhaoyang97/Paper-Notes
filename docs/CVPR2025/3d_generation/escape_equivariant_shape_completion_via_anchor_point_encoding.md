@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ESCAPE: Equivariant Shape Completion via Anchor Point Encoding
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00952](https://arxiv.org/abs/2412.00952)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 点云补全, 旋转等变, 锚点编码, 形状重建, Transformer
+**关键词**: 点云补全, 旋转等变, 锚点编码, 形状重建, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/)  
 
 ## 一句话总结
 ESCAPE 提出了一种基于锚点距离编码的旋转等变点云补全方法，通过将点云表示为到高曲率锚点的距离矩阵，使 Transformer 在旋转不变的距离空间中预测完整形状，再通过优化恢复 3D 坐标，在任意旋转输入下大幅超越现有方法（PCN 数据集 CD-L1 从 26.65 降至 10.58）。

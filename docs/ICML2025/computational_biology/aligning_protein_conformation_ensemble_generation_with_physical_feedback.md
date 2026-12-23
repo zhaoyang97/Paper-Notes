@@ -13,17 +13,17 @@ tags:
   - "偏好优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Aligning Protein Conformation Ensemble Generation with Physical Feedback
 
-**网页版**: [https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.24203](https://arxiv.org/abs/2505.24203)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 蛋白质构象生成, 扩散模型, 物理对齐, Boltzmann分布, 偏好优化
+**关键词**: 蛋白质构象生成, 扩散模型, 物理对齐, Boltzmann分布, 偏好优化  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/)  
 
 ## 一句话总结
 

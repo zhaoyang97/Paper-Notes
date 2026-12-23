@@ -13,17 +13,17 @@ tags:
   - "安全治理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Machine Unlearning Doesn't Do What You Think: Lessons for Generative AI Policy and Research
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2412.06966](https://arxiv.org/abs/2412.06966)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 机器遗忘, 生成式AI政策, 隐私合规, 版权保护, 安全治理
+**关键词**: 机器遗忘, 生成式AI政策, 隐私合规, 版权保护, 安全治理  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/)  
 
 ## 一句话总结
 

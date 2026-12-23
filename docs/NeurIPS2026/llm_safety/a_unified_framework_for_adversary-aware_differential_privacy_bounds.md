@@ -12,17 +12,17 @@ tags:
 - 数据重构
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Unified Framework for Adversary-Aware Differential Privacy Bounds
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.08158](https://arxiv.org/abs/2507.08158)  
 **论文**: [arXiv PDF](https://arxiv.org/pdf/2507.08158)  
 **领域**: 安全  
-**关键词**: 差分隐私, 隐私上界, 敌手感知, 成员推理, 数据重构
+**关键词**: 差分隐私, 隐私上界, 敌手感知, 成员推理, 数据重构  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/)  
 
 ## 一句话总结
 提出了首个统一的敌手感知差分隐私（DP）上界分析框架，仅依赖隐私参数与敌手先验基线成功率，即可同时涵盖多目标、非均匀先验分布与近似重构指标。

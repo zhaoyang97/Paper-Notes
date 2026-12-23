@@ -13,16 +13,16 @@ tags:
   - "3D 高斯泼溅"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction
 
-**网页版**: [https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/)  
 **会议**: AAAI 2027（作者自报录用，未独立核实）  
 **arXiv**: [2612.07278](https://arxiv.org/abs/2612.07278)  
 **领域**: 自动驾驶  
 **关键词**: 驾驶场景重建、LiDAR、流匹配、令牌路由、3D 高斯泼溅  
+**网页版**: [https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/)  
 
 ## 一句话总结
 

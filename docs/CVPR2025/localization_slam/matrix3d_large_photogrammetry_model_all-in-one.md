@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Matrix3D: Large Photogrammetry Model All-in-One
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.07685](https://arxiv.org/abs/2502.07685)  
 **代码**: [https://nju-3dv.github.io/projects/matrix3d](https://nju-3dv.github.io/projects/matrix3d) (项目页)  
 **领域**: 几何匹配与定位  
-**关键词**: 摄影测量, 多模态扩散, 位姿估计, 深度预测, 新视角合成
+**关键词**: 摄影测量, 多模态扩散, 位姿估计, 深度预测, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/)  
 
 ## 一句话总结
 Matrix3D 提出一个基于多模态扩散 Transformer 的统一摄影测量模型，通过掩码学习策略在单一模型中同时完成位姿估计、深度预测和新视角合成三大任务，在 CO3D 上位姿估计旋转精度达 96.5%，显著超越所有专用方法。

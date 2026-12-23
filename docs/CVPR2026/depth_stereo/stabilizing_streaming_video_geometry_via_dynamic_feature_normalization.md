@@ -13,17 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stabilizing Streaming Video Geometry via Dynamic Feature Normalization
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Stabilizing_Streaming_Video_Geometry_via_Dynamic_Feature_Normalization_CVPR_2026_paper.html)  
 **代码**: https://shawlyu.github.io/DyFN (项目页)  
 **领域**: 深度、法线与立体  
-**关键词**: 流式视频深度, 单目几何估计, 尺度-偏移漂移, 特征归一化, 参数高效微调
+**关键词**: 流式视频深度, 单目几何估计, 尺度-偏移漂移, 特征归一化, 参数高效微调  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/)  
 
 ## 一句话总结
 作者发现单目几何基础模型（如 MoGe）在视频流上抖动的根因不是几何错误、而是逐帧"尺度-偏移"漂移，而这种漂移又由潜在特征的均值/方差波动直接决定；于是提出一个只占 2% 参数、冻结主干只训它的轻量循环模块 **DyFN（Dynamic Feature Normalization）**，用 ConvGRU 记忆动态预测并替换特征统计量，在四个基准上取得 SOTA 时序稳定性，同时完全不损失单帧精度。

@@ -13,17 +13,17 @@ tags:
   - "表征缺陷"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Unlearnability Phenomenon in RLVR for Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/](https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16787](https://arxiv.org/abs/2605.16787)  
 **代码**: https://github.com/yulinchen99/unlearnability-rlvr  
 **领域**: 安全  
-**关键词**: RLVR, GRPO, 不可学习样本, 梯度相似度, 表征缺陷
+**关键词**: RLVR, GRPO, 不可学习样本, 梯度相似度, 表征缺陷  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/](https://papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/)  
 
 ## 一句话总结
 作者发现在 RLVR（GRPO）训练中存在一类「不可学习样本」：即便采样到正确 rollout、奖励信号非零，模型在整个训练过程中也始终学不会，根因不是优化端的正样本稀缺或裁剪/KL 正则，而是这些样本在初始策略下就是「梯度离群点」，背后是模型表征缺陷，需要靠 mid-training 而非 RL 后训练来修复。

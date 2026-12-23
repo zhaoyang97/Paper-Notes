@@ -13,18 +13,18 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Co-folding with a Soup of Representations
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.15552](https://arxiv.org/abs/2609.15552)  
 **OpenReview**: [https://openreview.net/forum?id=Jn7WiQ9LtS](https://openreview.net/forum?id=Jn7WiQ9LtS)  
 **代码**: [https://github.com/hsjang0/soupfold](https://github.com/hsjang0/soupfold)  
 **领域**: 计算生物  
-**关键词**: 生物分子共折叠, 表示集成, 配对表示, 蛋白质复合物结构预测, 扩散模型
+**关键词**: 生物分子共折叠, 表示集成, 配对表示, 蛋白质复合物结构预测, 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/)  
 
 ## 一句话总结
 本文提出 SOUPFOLD，无需重新训练任何基础模型，仅通过轻量级单层 MLP 将多个现成共折叠模型（AlphaFold3、Protenix、ESMFold2、OpenDDE）的配对表示映射到同一锚点表示空间进行加权融合，在抗体-抗原、蛋白-配体、分子胶、GPCR 和寡聚体等基准上一致超越单模型与样本级集成。

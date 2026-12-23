@@ -13,17 +13,17 @@ tags:
   - "上下文反思"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # h1: A Taste of the Bitter Lesson in Automated Theorem Proving
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35962](https://arxiv.org/abs/2610.35962)  
 **OpenReview**: [https://openreview.net/forum?id=XPRucpRJls](https://openreview.net/forum?id=XPRucpRJls)  
 **领域**: Reasoning  
-**关键词**: 形式化定理证明, Lean 4, 测试时扩展, 智能体脚手架, 上下文反思
+**关键词**: 形式化定理证明, Lean 4, 测试时扩展, 智能体脚手架, 上下文反思  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/)  
 
 ## 一句话总结
 本文提出不预设证明分解与搜索流程的极简 Lean 4 智能体脚手架 `h1`，仅凭高效工具接口、强制验证与反思压缩即可通过扩展测试时计算在 PutnamBench、FATE-X、FC100-solved 等基准上达到 SOTA 并攻克 8 道开放猜想，在同模型同等预算下追平乃至帕累托超越复杂专用工作流。

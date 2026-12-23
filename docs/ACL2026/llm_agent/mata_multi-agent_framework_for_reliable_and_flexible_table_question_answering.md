@@ -13,17 +13,17 @@ tags:
   - "LLM效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.09642](https://arxiv.org/abs/2602.09642)  
 **代码**: [GitHub](https://github.com/AIDASLab/MATA)  
 **领域**: LLM Agent  
-**关键词**: 表格问答, 多Agent框架, 多推理路径, 模型无关, LLM效率
+**关键词**: 表格问答, 多Agent框架, 多推理路径, 模型无关, LLM效率  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/)  
 
 ## 一句话总结
 提出 MATA 多Agent表格问答框架，通过调度器优先选择推理路径（CoT/PoT/text2SQL）、置信度检查器筛选答案、法官Agent仲裁，实现模型无关的高效准确表格QA，在10个LLM上平均EM提升40.1%。

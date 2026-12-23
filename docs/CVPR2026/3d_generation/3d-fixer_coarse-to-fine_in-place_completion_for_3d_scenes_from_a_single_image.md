@@ -13,17 +13,17 @@ tags:
   - "大规模场景数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04406](https://arxiv.org/abs/2604.04406)  
 **代码**: [项目页](https://zx-yin.github.io/3dfixer) (即将公开)  
 **领域**: 3D生成与编辑  
-**关键词**: 单图3D场景生成, 就地补全, 粗到细补全, 遮挡鲁棒, 大规模场景数据集
+**关键词**: 单图3D场景生成, 就地补全, 粗到细补全, 遮挡鲁棒, 大规模场景数据集  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/)  
 
 ## 一句话总结
 提出"就地补全"（in-place completion）新范式，将预训练物体级生成先验扩展到场景级，直接在原始位置对碎片化几何进行补全，无需显式位姿对齐，同时构建110K规模场景级数据集 ARSG-110K，大幅超越 MIDI 和 Gen3DSR 等基线。

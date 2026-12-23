@@ -13,17 +13,17 @@ tags:
   - "多物体场景"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # REPARO: Compositional 3D Assets Generation with Differentiable 3D Layout Alignment
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.18525](https://arxiv.org/abs/2405.18525)  
 **代码**: [项目页](https://reparo-3d.github.io/)  
 **领域**: 3D生成与编辑  
-**关键词**: 组合式3D生成, 可微渲染, 最优传输, 布局对齐, 多物体场景
+**关键词**: 组合式3D生成, 可微渲染, 最优传输, 布局对齐, 多物体场景  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/)  
 
 ## 一句话总结
 

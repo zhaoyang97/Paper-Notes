@@ -13,17 +13,17 @@ tags:
   - "点云引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # S2D: Sparse to Dense Lifting for 3D Reconstruction with Minimal Inputs
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_S2D_Sparse_to_Dense_Lifting_for_3D_Reconstruction_with_Minimal_CVPR_2026_paper.html)  
 **代码**: https://george-attano.github.io/S2D （项目页）  
 **领域**: 重建与渲染  
-**关键词**: 3DGS, 稀疏视角重建, 单步扩散, 伪影修复, 点云引导
+**关键词**: 3DGS, 稀疏视角重建, 单步扩散, 伪影修复, 点云引导  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/)  
 
 ## 一句话总结
 S2D 把"稀疏点云"和"3D 高斯泼溅（3DGS）"两种表示桥接起来：用一个点云引导的单步扩散修复器把稀疏输入下渲染出的新视角伪影修干净，再配一套带随机样本丢弃和加权梯度的重建策略稳住优化，从而用极少输入（甚至 1 张图看 30°、<10 张图看 180°+）就能重建出高质量、3D 一致的 3DGS 场景。

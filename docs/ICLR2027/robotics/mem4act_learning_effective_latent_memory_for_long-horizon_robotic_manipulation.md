@@ -13,18 +13,18 @@ tags:
   - "两阶段训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mem4Act: Learning Effective Latent Memory for Long-Horizon Robotic Manipulation
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22323](https://arxiv.org/abs/2610.22323)  
 **OpenReview**: [https://openreview.net/forum?id=0pOYfKBTmN](https://openreview.net/forum?id=0pOYfKBTmN)  
 **论文**: [Project Page](https://handsomeyun.github.io/Mem4Act/)  
 **领域**: 机器人/具身智能  
-**关键词**: 潜空间记忆, 长视野机器人操作, 视觉-语言-动作模型, 多粒度时序聚合, 两阶段训练
+**关键词**: 潜空间记忆, 长视野机器人操作, 视觉-语言-动作模型, 多粒度时序聚合, 两阶段训练  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/)  
 
 ## 一句话总结
 Mem4Act 提出了一套面向长视野机器人操作的固定容量潜空间记忆框架，通过多粒度时序聚合、语义问答与关键帧 DINO 特征联合监督以及记忆优先两阶段训练，在保持 512-token 有界记忆接口的同时，在 RoboMME、RMBench 和四项真实世界双臂操作任务上分别达到 49.88%、61.0% 和 81.50% 的成功率。

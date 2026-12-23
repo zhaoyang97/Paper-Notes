@@ -13,17 +13,17 @@ tags:
   - "防御边界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hiding in Plain Floats: Steganographic Carriers for Indirect Prompt and Content Injection
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08403](https://arxiv.org/abs/2606.08403)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 间接提示注入, 隐写, 结构化数据, 浮点载体, 防御边界
+**关键词**: 间接提示注入, 隐写, 结构化数据, 浮点载体, 防御边界  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/)  
 
 ## 一句话总结
 把恶意指令藏进"过程化生成"用的浮点参数数组里（用迭代函数系统 IFS 把字节编码成轨迹坐标），让纯文本的提示注入检测器在原始配置层和重建报告层都看不到任何可疑文字，结果在三个商用 LLM、14,400 次真实攻击实验里对最强的双层文本分类器防御仍保持 94.3% 的泄漏攻击成功率。

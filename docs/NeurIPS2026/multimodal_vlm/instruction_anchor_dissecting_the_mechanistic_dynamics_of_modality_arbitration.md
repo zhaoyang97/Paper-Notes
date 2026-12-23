@@ -13,17 +13,17 @@ tags:
   - "指令锚点"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Instruction Anchor: Dissecting the Mechanistic Dynamics of Modality Arbitration
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.03677](https://arxiv.org/abs/2602.03677)  
 **OpenReview**: [https://openreview.net/forum?id=i55gKixTsv](https://openreview.net/forum?id=i55gKixTsv)  
 **领域**: 多模态VLM  
-**关键词**: 多模态指令遵循, 机械可解释性, 模态仲裁, 注意力敲除分析, 指令锚点
+**关键词**: 多模态指令遵循, 机械可解释性, 模态仲裁, 注意力敲除分析, 指令锚点  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/)  
 
 ## 一句话总结
 本文从信息流视角解构多模态大模型在模态冲突下的仲裁机制，发现指令标记扮演了信息聚合与决策裁决的“结构锚点”，揭示了浅层注意力作为隐式缓冲、深层注意力由极稀疏注意力头主导模态仲裁的分层动态。

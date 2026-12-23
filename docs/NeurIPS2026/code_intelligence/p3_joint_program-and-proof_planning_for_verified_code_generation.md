@@ -13,18 +13,18 @@ tags:
   - "证明引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # P$^{3}$: Joint Program-and-Proof Planning for Verified Code Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.09277](https://arxiv.org/abs/2608.09277)  
 **OpenReview**: [https://openreview.net/forum?id=hIC9ua4c4q](https://openreview.net/forum?id=hIC9ua4c4q)  
 **代码**: [https://figshare.com/s/2ab7020cacaffcf0d258](https://figshare.com/s/2ab7020cacaffcf0d258)  
 **领域**: 代码智能  
-**关键词**: 形式化验证, 代码生成, 联合规划, Lean 4, 证明引导
+**关键词**: 形式化验证, 代码生成, 联合规划, Lean 4, 证明引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/)  
 
 ## 一句话总结
 针对传统“先写程序后补证明”导致代码与归纳结构脱节的瓶颈，提出程序与证明联合规划框架 $P^3$，先共谋计算分解与桥接谓词再执行精化，并在新提出的真实软件库级基准 Lean4Commit0 上取得显著超越 baseline 的求解率与效率。

@@ -14,18 +14,18 @@ tags:
   - "Lost-in-Conversation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLMs Get Lost In Multi-Turn Conversation
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.06120](https://arxiv.org/abs/2505.06120)  
 **论文**: [OpenReview 原文](https://openreview.net/forum?id=VKGTGGcwl6)  
 **代码**: [https://github.com/Microsoft/lost_in_conversation](https://github.com/Microsoft/lost_in_conversation)  
 **领域**: LLM 评测  
 **关键词**: 多轮对话、欠定指令、可靠性、指令分片、Lost-in-Conversation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)  
 
 ## 一句话总结
 本文提出"指令分片 + 受控模拟"的多轮评测框架，并在 15 个主流 LLM、6 大生成任务、20 万+ 模拟对话上证明：LLM 在多轮欠定对话中相比单轮完整指令平均掉点 39%，而退化主因并非能力上限下滑（仅降 16%），而是不可靠性暴增 112%——模型一旦在早期轮次走偏便会"迷失"且无法恢复。

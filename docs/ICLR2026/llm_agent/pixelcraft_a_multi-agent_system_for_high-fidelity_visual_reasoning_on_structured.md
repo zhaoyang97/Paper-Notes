@@ -12,17 +12,17 @@ tags:
   - "自我批判"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PixelCraft: A Multi-Agent System for High-Fidelity Visual Reasoning on Structured Images
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/](https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HtpjSCs3g5](https://openreview.net/forum?id=HtpjSCs3g5)  
 **代码**: https://github.com/microsoft/PixelCraft  
 **领域**: LLM Agent  
-**关键词**: 结构化图像、多智能体、高保真定位、图像记忆、自我批判
+**关键词**: 结构化图像、多智能体、高保真定位、图像记忆、自我批判  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/](https://papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/)  
 
 ## 一句话总结
 PixelCraft 用一套「调度器 + 规划器 + 推理器 + 双批判器 + 视觉工具智能体」的多智能体系统，把微调出来的像素级定位模型当「眼睛」、传统 CV 算子当「手」，再配上可回溯分支的图像记忆，让 GPT-4o / Claude 等 MLLM 在图表和几何这类结构化图像上的推理准确率显著提升（CharXiv 上 +5.6~9.5 个点）。

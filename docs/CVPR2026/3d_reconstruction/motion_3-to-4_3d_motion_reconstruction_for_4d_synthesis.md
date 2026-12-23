@@ -13,16 +13,16 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Motion 3-to-4: 3D Motion Reconstruction for 4D Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Motion_3-to-4_3D_Motion_Reconstruction_for_4D_Synthesis_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
-**关键词**: 4D合成, 运动重建, 前馈框架, 场景流, Transformer
+**关键词**: 4D合成, 运动重建, 前馈框架, 场景流, Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/)  
 
 ## 一句话总结
 Motion 3-to-4 把"从单目视频生成 4D 动态物体"这个病态问题拆成**静态 3D 形状生成 + 动态运动重建**两步：用一个（可生成的）静态参考网格做锚，前馈预测每帧顶点相对参考帧的运动流，借助 DINOv2 视频特征做"表面点-像素"对齐，在保证完整几何与时序一致的同时把推理压到秒级，并在自建的带真值几何的 Motion-80 基准上大幅超越 L4GM / GVFD / V2M4。

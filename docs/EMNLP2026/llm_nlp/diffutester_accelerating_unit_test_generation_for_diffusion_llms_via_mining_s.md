@@ -13,17 +13,17 @@ tags:
 date: 2026-11-10
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiffuTester: Accelerating Unit Test Generation for Diffusion LLMs via Mining Structural Pattern
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/](https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1046/)  
 **代码**: [https://github.com/THU-Agent/DiffuTester](https://github.com/THU-Agent/DiffuTester)  
 **领域**: LLM 其他  
-**关键词**: 扩散语言模型, 单元测试生成, 结构模式挖掘, 抽象语法树, 推理加速
+**关键词**: 扩散语言模型, 单元测试生成, 结构模式挖掘, 抽象语法树, 推理加速  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/](https://papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/)  
 
 ## 一句话总结
 针对扩散大语言模型（dLLM）在单元测试生成时激进多Token解码易引发质量退化的瓶颈，DiffuTester通过行级抽象语法树跨候选测试动态提取共享语法骨架并额外解码对应Token，在完全保持甚至提升测试覆盖率的前提下取得2×–3×推理加速。

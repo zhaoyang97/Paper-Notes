@@ -13,17 +13,17 @@ tags:
   - "词元化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31439](https://arxiv.org/abs/2610.31439)  
 **OpenReview**: [https://openreview.net/forum?id=Ty1kT3NAss](https://openreview.net/forum?id=Ty1kT3NAss)  
 **领域**: Reasoning  
 **关键词**: 多 Token 预测, 潜在多跳推理, 图搜索, 结构化标注, 词元化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/)  
 
 ## 一句话总结
 本文系统剖析了语言模型在未见图上学习潜在多跳最短路搜索时遭遇约 50 节点扩展瓶颈的两大独立根因——下一 Token 预测（NTP）的监督退化与序列化词元化缺陷，并联合提出基于 Plackett-Luce 排序损失的多 Token 预测（PL-RITF）、节点列表后缀（+N）与结构化标注（STAN），在无需扩大模型规模或引入显式草稿本的前提下，将可稳定学习的图规模扩展至 125 节点（2.5 倍）且训练步数缩减至约 1/3。

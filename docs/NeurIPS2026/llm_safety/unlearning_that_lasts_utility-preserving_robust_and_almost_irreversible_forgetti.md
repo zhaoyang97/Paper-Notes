@@ -14,18 +14,18 @@ tags:
   - "语义评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unlearning That Lasts: Utility-Preserving, Robust, and Almost Irreversible Forgetting in LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.02820](https://arxiv.org/abs/2509.02820)  
 **论文**: [https://arxiv.org/abs/2509.02820](https://arxiv.org/abs/2509.02820)  
 **代码**: [https://github.com/nmndeep/JensUn-Unlearning](https://github.com/nmndeep/JensUn-Unlearning)  
 **领域**: LLM 安全 / LLM Safety  
-**关键词**: 大模型遗忘学习, Jensen-Shannon散度, 事实遗忘评估, 良性重学习鲁棒性, 语义评测基准
+**关键词**: 大模型遗忘学习, Jensen-Shannon散度, 事实遗忘评估, 良性重学习鲁棒性, 语义评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/)  
 
 ## 一句话总结
 JensUn 用有界散度降低模型答出指定事实的概率，同时尽量保留原有能力；在 LKF 的一项设置中，最坏情况遗忘集准确率为 0%，但后续良性微调仍能恢复部分答案。

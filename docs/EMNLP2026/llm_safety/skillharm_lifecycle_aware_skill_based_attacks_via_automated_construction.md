@@ -14,17 +14,17 @@ tags:
   - "Security Benchmark"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SkillHarm: Lifecycle-Aware Skill-Based Attacks via Automated Construction
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/](https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.948/)  
 **代码**: [https://github.com/OSU-NLP-Group/SkillHarm](https://github.com/OSU-NLP-Group/SkillHarm)  
 **领域**: 安全  
-**关键词**: Agent Skills, Prompt Injection, Lifecycle Attacks, Automated Red-Teaming, Security Benchmark
+**关键词**: Agent Skills, Prompt Injection, Lifecycle Attacks, Automated Red-Teaming, Security Benchmark  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/](https://papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/)  
 
 ## 一句话总结
 针对智能体 Skill 拥有特权调用却缺乏生命周期安全评测的盲区，本文提出首个覆盖单会话固定载荷与跨会话自变异中毒的生命周期攻击基准 SKILLHARM，并借助自然语言 Harness 驱动的自动化 Coding Agent 构建了 879 个高质量攻击样本与确定性评估器。

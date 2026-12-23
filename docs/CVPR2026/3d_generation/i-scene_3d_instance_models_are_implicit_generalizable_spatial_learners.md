@@ -13,17 +13,17 @@ tags:
   - "前馈生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # I-Scene: 3D Instance Models are Implicit Generalizable Spatial Learners
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/](https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ling_I-Scene_3D_Instance_Models_are_Implicit_Generalizable_Spatial_Learners_CVPR_2026_paper.html)  
 **代码**: 项目页公开（论文称 "code is accessible at the project page"，具体地址未在缓存正文给出 ⚠️）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D 场景生成, 实例先验, 重编程, 视图中心空间, 前馈生成
+**关键词**: 3D 场景生成, 实例先验, 重编程, 视图中心空间, 前馈生成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/](https://papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/)  
 
 ## 一句话总结
 I-Scene 不再用标注好的场景数据集去教模型"东西该摆哪"，而是把一个预训练的图像到 3D 实例生成器（TRELLIS）"重编程"成场景级空间学习器——靠场景上下文注意力 + 视图中心空间，让它在前馈一遍里学会推断邻接、支撑、对称等空间关系，甚至只用随机拼出来的无语义场景训练就能泛化到未见布局，全面超过在 3D-FRONT 上训练的 SOTA。

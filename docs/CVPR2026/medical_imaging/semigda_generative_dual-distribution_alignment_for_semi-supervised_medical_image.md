@@ -13,17 +13,17 @@ tags:
   - "一致性学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SemiGDA: Generative Dual-distribution Alignment for Semi-Supervised Medical Image Segmentation
 
-**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.23274](https://arxiv.org/abs/2604.23274)  
 **代码**: https://github.com/taozh2017/SemiGDA (有)  
 **领域**: 医学图像 / 半监督分割 / 生成式分割  
-**关键词**: 半监督医学分割、生成式分割、隐空间分布对齐、Stable Diffusion VAE、一致性学习
+**关键词**: 半监督医学分割、生成式分割、隐空间分布对齐、Stable Diffusion VAE、一致性学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/)  
 
 ## 一句话总结
 SemiGDA 把半监督医学图像分割从"逐像素判别"换成"生成式范式"：用两个结构不同的编码器分别建模图像和掩码的隐空间先验分布并强制对齐，再借冻结的 Stable Diffusion VAE 解码器配合轻量 skip adapter 直接"生成"分割掩码，在结肠镜、皮肤镜、病理、超声四类数据集的 10%/30% 标注设定下全面超过 11 个 SOTA 半监督方法（如 BUSI 10% 标注下 Dice 比次优高 10 个点）。

@@ -13,16 +13,16 @@ tags:
   - "隐状态探测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1252/)  
 **领域**: LLM推理  
-**关键词**: 大推理模型, 能力边界, 无效推理, 拒绝应答, 隐状态探测
+**关键词**: 大推理模型, 能力边界, 无效推理, 拒绝应答, 隐状态探测  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/)  
 
 ## 一句话总结
 本文从黑盒推理表达（置信与不确定词汇轨迹）与白盒预填充隐状态（输入末 token 隐向量）两个维度，首次系统揭示了大推理模型（LRM）在求解超出自身操作能力边界难题时的早期失败信号，并设计了测试期表达监控与隐状态监控策略，在几乎不损失可解题准确率的前提下削减 62.7%–93.6% 的无效推理 Token。

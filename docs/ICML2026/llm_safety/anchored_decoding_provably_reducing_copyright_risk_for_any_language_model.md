@@ -13,17 +13,17 @@ tags:
   - "ByteSampler"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Anchored Decoding: Provably Reducing Copyright Risk for Any Language Model
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/)  
 **会议**: ICML2026  
 **arXiv**: [2602.07120](https://arxiv.org/abs/2602.07120)  
 **代码**: 无公开代码链接（本地缓存未包含代码仓库）  
 **领域**: 安全  
 **关键词**: 版权记忆, 推理解码, 安全参考模型, KL约束, ByteSampler  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/)  
 
 ## 一句话总结
 本文提出 Anchored Decoding：在推理时把高性能但可能复现训练数据的 risky LM 锚定到只用开放许可数据训练的 safe LM 附近，用可调的信息预算在版权复制风险和生成质量之间给出有形式保证的折中。

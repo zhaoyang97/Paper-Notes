@@ -13,17 +13,17 @@ tags:
   - "隐私受限场景"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/](https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Reinforcement-Guided_Synthetic_Data_Generation_for_Privacy-Sensitive_Identity_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 合成数据生成, 强化学习微调, 扩散模型, 行人重识别, 隐私受限场景
+**关键词**: 合成数据生成, 强化学习微调, 扩散模型, 行人重识别, 隐私受限场景  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/](https://papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/)  
 
 ## 一句话总结
 针对隐私受限场景下"真实数据稀缺 → 生成模型差 → 合成数据无用"的恶性循环，本文把扩散模型的合成过程建模成一个强化学习问题：用通用域预训练的 DiT 做冷启动对齐，再用"语义一致 + 分布覆盖 + 表达多样"三重奖励做策略微调，最后用前瞻式动态采样挑选高效用样本，在行人重识别与人脸识别两类身份任务上同时提升生成保真度和下游分类精度。

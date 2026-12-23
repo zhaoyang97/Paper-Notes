@@ -13,17 +13,17 @@ tags:
   - "谱横断面"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalization Error Analysis for Selective State-Space Models Through the Lens of Attention
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/](https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01473](https://arxiv.org/abs/2502.01473)  
 **代码**: [https://github.com/Arya-Honarpisheh/gen_err_sel_ssm](https://github.com/Arya-Honarpisheh/gen_err_sel_ssm)  
 **领域**: LLM 其他  
 **关键词**: Mamba, 状态空间模型, 泛化界, 覆盖数, 谱横断面  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/](https://papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/)  
 
 ## 一句话总结
 将选择性SSM（Mamba）展开为注意力形式，利用覆盖数技术推导出受连续时间状态矩阵谱横断面$s_{\mathbf{A}}$控制的泛化界——$s_{\mathbf{A}}<0$时泛化界与序列长度无关，$s_{\mathbf{A}}\geq0$时指数增长，并证明这种依赖不可消除。

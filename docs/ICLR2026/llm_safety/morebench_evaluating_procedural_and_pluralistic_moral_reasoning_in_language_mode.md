@@ -14,18 +14,18 @@ tags:
   - "推理模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoReBench: Evaluating Procedural and Pluralistic Moral Reasoning in Language Models, More than Outcomes
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/](https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RMwJXp5Kb1](https://openreview.net/forum?id=RMwJXp5Kb1)  
 **代码**: [https://github.com/morebench/morebench](https://github.com/morebench/morebench)  
 **数据**: [https://hf.co/datasets/morebench/morebench](https://hf.co/datasets/morebench/morebench)  
 **领域**: 安全  
 **关键词**: 道德推理, 过程评测, rubric 评分, 多元价值, 规范伦理学, 推理模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/](https://papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/)  
 
 ## 一句话总结
 MoReBench 提出用专家手写的 23,018 条 rubric 准则去评测推理模型在 1,000 个道德困境上**思考过程的结构质量**（而非最终结论对错），并发现 scaling laws 与数学/代码基准都无法预测模型的道德推理能力。

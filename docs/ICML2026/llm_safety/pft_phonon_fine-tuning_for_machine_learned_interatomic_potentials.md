@@ -13,17 +13,17 @@ tags:
   - "微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PFT: Phonon Fine-tuning for Machine Learned Interatomic Potentials
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.07742](https://arxiv.org/abs/2601.07742)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: MLIP, 声子, Hessian, 力常数, 微调
+**关键词**: MLIP, 声子, Hessian, 力常数, 微调  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/)  
 
 ## 一句话总结
 本文提出 PFT (Phonon Fine-tuning)，通过 Hessian-vector product 随机采样力常数列、并在 MLIP 微调时直接监督能量 Hessian 与 DFT 力常数对齐，配合 co-training 缓解灾难性遗忘，将 Nequix MP 在 MDR Phonon 基准上的声子热力学误差平均降低 55%，并将热导率 $\kappa_{\text{SRME}}$ 从 0.446 降到 0.307，在 MPtrj 训练的模型中达到 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "3D打印"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mirror Illusion Art
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Mirror_Illusion_Art_CVPR_2026_paper.html)  
 **代码**: https://github.com/zxp555/AutoMIA  
 **领域**: 重建与渲染  
-**关键词**: 镜面错觉、逆向设计、3D体素优化、形色联合优化、3D打印
+**关键词**: 镜面错觉、逆向设计、3D体素优化、形色联合优化、3D打印  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/)  
 
 ## 一句话总结
 本文提出 AutoMIA：给定"镜前正视图"和"镜中倒影"两张 2D 目标图，自动优化出一个同时满足形状与颜色约束、可 3D 打印的体素模型，让同一个物体在镜子前后呈现两个看似完全不同的图案，单卡 RTX 3090 平均约 76 秒、2.6 GB 显存即可完成设计。

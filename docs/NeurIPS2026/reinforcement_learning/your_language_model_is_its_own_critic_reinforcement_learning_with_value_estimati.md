@@ -9,18 +9,18 @@ tags:
   - "强化学习 / RLVR / 基线估计 / 内部状态探针 / 策略优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor’s Internal States
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07579](https://arxiv.org/abs/2605.07579)  
 **论文**: [https://arxiv.org/abs/2605.07579](https://arxiv.org/abs/2605.07579)  
 **代码**: [https://github.com/holi-lab/poise](https://github.com/holi-lab/poise)  
 **领域**: 强化学习  
-**关键词**: 强化学习 / RLVR / 基线估计 / 内部状态探针 / 策略优化
+**关键词**: 强化学习 / RLVR / 基线估计 / 内部状态探针 / 策略优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/)  
 
 ## 一句话总结
 针对多领域强化学习中 GRPO 依赖同 prompt 组采样损害批次多样性、以及 PPO 引入独立 Critic 模型计算开销翻倍的问题，本文提出 POISE 算法，直接从 Actor 前向传播的内部隐状态与 token 熵训练轻量线性探针预测基线值，并通过独立的跨轨迹（cross-rollout）构建消除策略梯度偏差，在仅需单 prompt 采样 2 条轨迹的极低预算下实现了更低的梯度方差与更优的跨领域推理表现。

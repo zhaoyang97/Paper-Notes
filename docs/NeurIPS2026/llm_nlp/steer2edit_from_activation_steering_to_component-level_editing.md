@@ -13,18 +13,18 @@ tags:
   - "弹性网络正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Steer2Edit: From Activation Steering to Component-Level Editing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09870](https://arxiv.org/abs/2602.09870)  
 **论文**: [https://arxiv.org/abs/2602.09870](https://arxiv.org/abs/2602.09870)  
 **代码**: [https://github.com/Trustworthy-ML-Lab/Steer2Edit](https://github.com/Trustworthy-ML-Lab/Steer2Edit)  
 **领域**: LLM 其他  
-**关键词**: 激活引导, 权重编辑, 大语言模型行为控制, 秩一更新, 弹性网络正则化
+**关键词**: 激活引导, 权重编辑, 大语言模型行为控制, 秩一更新, 弹性网络正则化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/)  
 
 ## 一句话总结
 Steer2Edit 提出了一个无需训练且具备闭式解的权重编辑框架，将激活空间中的表征引导向量转化为模型内部组件的诊断信号，通过闭式秩一更新将行为控制内化到注意力头和 MLP 神经元中，在安全对齐、真实性提升与推理效率控制上均取得了超越激活引导的属性-通用能力权衡。

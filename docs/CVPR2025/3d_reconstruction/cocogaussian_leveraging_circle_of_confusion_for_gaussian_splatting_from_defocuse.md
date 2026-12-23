@@ -13,17 +13,17 @@ tags:
   - "深度估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoCoGaussian: Leveraging Circle of Confusion for Gaussian Splatting from Defocused Images
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.16028](https://arxiv.org/abs/2412.16028)  
 **代码**: [https://Jho-Yonsei.github.io/CoCoGaussian](https://Jho-Yonsei.github.io/CoCoGaussian)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 散焦模糊, 弥散圆, 新视角合成, 深度估计
+**关键词**: 3D高斯溅射, 散焦模糊, 弥散圆, 新视角合成, 深度估计  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/)  
 
 ## 一句话总结
 

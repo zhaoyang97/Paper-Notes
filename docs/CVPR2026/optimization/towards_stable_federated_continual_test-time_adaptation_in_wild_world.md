@@ -13,17 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Stable Federated Continual Test-Time Adaptation in Wild World
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Stable_Federated_Continual_Test-Time_Adaptation_in_Wild_World_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiwenWang919/BPFedCTTA  
 **领域**: 优化/理论  
-**关键词**: 联邦持续测试时适应, 贝叶斯先验, MAP 估计, 不确定性门控, 灾难性遗忘
+**关键词**: 联邦持续测试时适应, 贝叶斯先验, MAP 估计, 不确定性门控, 灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/)  
 
 ## 一句话总结
 本文提出 **BPFedCTTA**，用贝叶斯视角统一处理「联邦持续测试时适应（FedCTTA）」：把全局模型当作高斯先验、用 MAP 估计稳住每个无标注客户端的本地适应（BPA），再用输出熵算出的不确定性门控来选择性地融合客户端更新（UGSA），从而在客户端顺序到来、分布完全无关的极端异构场景下既能适应新域、又不破坏全局模型、缓解灾难性遗忘。

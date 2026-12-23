@@ -13,17 +13,17 @@ tags:
   - "可见性优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MAGEO: From Experience to Skill — Multi-Agent Generative Engine Optimization via Reusable Strategy Learning
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/](https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19516](https://arxiv.org/abs/2604.19516)  
 **代码**: [https://github.com/Wu-beining/MAGEO](https://github.com/Wu-beining/MAGEO)  
 **领域**: LLM Agent  
-**关键词**: 生成引擎优化, 多智能体框架, 策略复用, 引文忠实度, 可见性优化
+**关键词**: 生成引擎优化, 多智能体框架, 策略复用, 引文忠实度, 可见性优化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/](https://papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/)  
 
 ## 一句话总结
 

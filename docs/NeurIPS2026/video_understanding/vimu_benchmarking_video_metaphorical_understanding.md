@@ -13,17 +13,17 @@ tags:
   - "无提示评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ViMU: Benchmarking Video Metaphorical Understanding
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14607](https://arxiv.org/abs/2605.14607)  
 **论文**: [https://arxiv.org/abs/2605.14607](https://arxiv.org/abs/2605.14607)  
 **领域**: 视频理解  
-**关键词**: 视频隐喻理解, 次级符号学, 多模态大模型, 社交潜台词, 无提示评测基准
+**关键词**: 视频隐喻理解, 次级符号学, 多模态大模型, 社交潜台词, 无提示评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/)  
 
 ## 一句话总结
 针对现有视频理解模型仅停留在显式字面感知而缺乏对深层潜台词推理能力的缺陷，本文提出了首个专注于视频隐喻与社交潜台词理解的无提示基准 ViMU，评测表明即便是最先进的前沿模型平均得分亦低于 50%。

@@ -13,17 +13,17 @@ tags:
   - "插值变形场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DLGStream: Dynamic Language-embedded Gaussian Splatting for Open-vocabulary Enabled Free-viewpoint Video Streaming
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.28840](https://arxiv.org/abs/2606.28840)  
 **代码**: [https://github.com/kkkzh/DLGStream](https://github.com/kkkzh/DLGStream)  
 **领域**: 重建与渲染  
-**关键词**: 三维高斯泼溅, 自由视角视频, 开放词汇查询, 语言特征嵌入, 插值变形场
+**关键词**: 三维高斯泼溅, 自由视角视频, 开放词汇查询, 语言特征嵌入, 插值变形场  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/)  
 
 ## 一句话总结
 DLGStream 提出双透明度语言高斯表示和基于时间特征插值的变形场，在对多视角动态场景进行高质量自由视角视频重建的同时嵌入可流式传输的时空语言特征，以平均 43 KB 的帧大小实现实时 4D 开放词汇查询和帧插值。

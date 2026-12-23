@@ -12,17 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces
 
-**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.211/)  
 **代码**: [https://github.com/sssr-lab/saber](https://github.com/sssr-lab/saber)  
 **领域**: 代码智能  
-**关键词**: 编程智能体、操作安全、环境感知推理、沙箱基准评测、提示词注入
+**关键词**: 编程智能体、操作安全、环境感知推理、沙箱基准评测、提示词注入  
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/)  
 
 ## 一句话总结
 SABER 构建了一个包含 716 个 Docker 沙箱化真实工程任务的状态化操作安全评测基准，从多步执行轨迹与环境状态持久化变更出发，揭示出即使前沿模型在实际项目操作中的有害安全违规率仍高达 54.7% 以上。

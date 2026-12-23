@@ -13,17 +13,17 @@ tags:
   - "monocular depth"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Joint Shadow Generation and Relighting via Light-Geometry Interaction Maps
 
-**网页版**: [https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.21820](https://arxiv.org/abs/2602.21820)  
 **代码**: 待确认  
 **领域**: 图像生成  
 **关键词**: shadow generation, relighting, light-geometry interaction, bridge matching, monocular depth  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/)  
 
 ## 一句话总结
 

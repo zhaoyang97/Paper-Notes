@@ -13,18 +13,18 @@ tags:
   - "流模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rectified-CFG++ for Flow Based Models
 
-**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07631](https://arxiv.org/abs/2510.07631)  
 **作者**: Shreshth Saini, Shashank Gupta, Alan C. Bovik (UT Austin)  
 **代码**: [rectified-cfgpp.github.io](https://rectified-cfgpp.github.io/)  
 **领域**: 图像生成  
 **关键词**: Classifier-Free Guidance, Rectified Flow, 文本到图像生成, 预测-校正采样, 流模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/)  
 
 ## 一句话总结
 

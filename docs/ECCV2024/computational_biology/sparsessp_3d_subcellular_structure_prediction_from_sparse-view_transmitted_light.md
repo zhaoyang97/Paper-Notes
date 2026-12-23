@@ -13,17 +13,17 @@ tags:
   - "深度到通道变换"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SparseSSP: 3D Subcellular Structure Prediction from Sparse-View Transmitted Light Images
 
-**网页版**: [https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02159](https://arxiv.org/abs/2407.02159)  
 **代码**: [https://github.com/JintuZheng/SparseSSP](https://github.com/JintuZheng/SparseSSP)  
 **领域**: 计算生物  
-**关键词**: 亚细胞结构预测, 稀疏视图, 混合维度网络, 荧光预测, 深度到通道变换
+**关键词**: 亚细胞结构预测, 稀疏视图, 混合维度网络, 荧光预测, 深度到通道变换  
+**网页版**: [https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)  
 
 ## 一句话总结
 提出 SparseSSP，一种混合维度拓扑的高效框架，通过 Z 轴深度到通道变换将 3D 亚细胞结构预测转化为 2D 网络任务，最多减少 87.5% 的成像频次同时保持领先精度。

@@ -13,17 +13,17 @@ tags:
   - "UV 解耦"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ExMesh: EXplicit Mesh Reconstruction with Topology Adaptation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.07288](https://arxiv.org/abs/2606.07288)  
 **代码**: 无（论文未公开）  
 **领域**: 重建与渲染  
-**关键词**: 显式网格重建, 拓扑自适应, 顶点分裂/合并, 可微渲染, UV 解耦
+**关键词**: 显式网格重建, 拓扑自适应, 顶点分裂/合并, 可微渲染, UV 解耦  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/)  
 
 ## 一句话总结
 ExMesh 把"离散拓扑操作（顶点分裂/合并）"直接塞进"连续可微优化"管线，从多视图图像端到端地优化一张显式三角网格——无需 Marching Cubes / TSDF 这类中间表示和后处理，并配套实时 UV 维护，在精度、效率、网格简洁度三者间取得很好的平衡（DTU 上 13 分钟、约 196K 面达到与 SOTA 相当的 Chamfer 距离）。

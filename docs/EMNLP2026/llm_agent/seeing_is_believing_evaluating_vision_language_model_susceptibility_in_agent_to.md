@@ -13,16 +13,16 @@ tags:
   - "MMPERSUADE"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Seeing is Believing? Evaluating Vision-Language Model Susceptibility in Agent-to-Agent Multimodal Persuasion
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1064/)  
 **领域**: 大语言模型智能体  
-**关键词**: 智能体间多模态说服, 视觉语言模型易感性, 函数调用置信度, 对齐悖论, MMPERSUADE
+**关键词**: 智能体间多模态说服, 视觉语言模型易感性, 函数调用置信度, 对齐悖论, MMPERSUADE  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/)  
 
 ## 一句话总结
 针对多模态智能体协作中受恶意同行操纵的隐蔽安全风险，本文提出 MMPERSUADE 评测基准与时序折扣累积增益指标（PDCG），利用结构化函数调用概率解耦语义与视觉影响，揭示出“能力越强的模型反而在对抗性多模态输入下更易被说服”的对齐悖论。

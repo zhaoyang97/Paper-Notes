@@ -14,17 +14,17 @@ tags:
   - "移动机器人"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeshA*: Efficient Path Planning With Motion Primitives
 
-**网页版**: [https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.10320](https://arxiv.org/abs/2412.10320)  
 **代码**: [https://github.com/PathPlanning/MeshAStar](https://github.com/PathPlanning/MeshAStar)  
 **领域**: 机器人  
-**关键词**: 运动基元, lattice-based planning, A*, 扩展网格, 分支因子缩减, 移动机器人
+**关键词**: 运动基元, lattice-based planning, A*, 扩展网格, 分支因子缩减, 移动机器人  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "结构光"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Binomial Self-compensation for Motion Error in Dynamic 3D Scanning
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.06693](https://arxiv.org/abs/2404.06693)  
 **代码**: [有](https://github.com/GeyouZhang/BSC)  
 **领域**: 深度、法线与立体  
-**关键词**: 相位移轮廓术, 动态3D扫描, 运动误差补偿, 二项式自补偿, 结构光
+**关键词**: 相位移轮廓术, 动态3D扫描, 运动误差补偿, 二项式自补偿, 结构光  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)  
 
 ## 一句话总结
 

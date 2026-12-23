@@ -13,17 +13,17 @@ tags:
   - "身体部位分类器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AJAHR: Amputated Joint Aware 3D Human Mesh Recovery
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.19939](https://arxiv.org/abs/2509.19939)  
 **代码**: [chojinie/AJAHR_official](https://github.com/chojinie/AJAHR_official)  
 **领域**: 人体理解  
 **关键词**: 人体网格恢复, 截肢者, SMPL, 合成数据集, 身体部位分类器  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/)  
 
 ## 一句话总结
 首个面向截肢者的3D人体网格恢复框架——通过合成100万+截肢者图像(A3D)、设计BPAC-Net截肢分类器区分截肢与遮挡、以及双Tokenizer切换策略分别编码截肢/正常位姿先验，在截肢者数据上大幅领先(ITW-amputee上MVE比TokenHMR低16.87)，非截肢者数据上也保持竞争力。

@@ -13,16 +13,16 @@ tags:
   - "视觉语言模型决策"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ManiTaskGen: A Comprehensive Task Generator for Benchmarking and Improving Vision-Language Agents on Embodied Decision-Making
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.20726](https://arxiv.org/abs/2505.20726)  
 **领域**: 机器人  
 **关键词**: 具身智能、移动操作、任务生成、3D场景图、视觉语言模型决策  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/)  
 
 ## 一句话总结
 针对具身智能在有限场景与手工任务标注下的评估与泛化瓶颈，ManiTaskGen 基于环境交互循环与容器感知3D场景图，在任意场景中自动化生成海量过程型与结果型移动操作任务，不仅构建了高难度分级基准，还通过基于自省的推理期强化微调显著提升了 VLM 具身智能体的决策能力。

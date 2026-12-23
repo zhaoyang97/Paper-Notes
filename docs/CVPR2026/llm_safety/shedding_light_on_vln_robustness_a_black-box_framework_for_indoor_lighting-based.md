@@ -13,17 +13,17 @@ tags:
   - "轨迹偏移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Shedding Light on VLN Robustness: A Black-box Framework for Indoor Lighting-based Adversarial Attack
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Shedding_Light_on_VLN_Robustness_A_Black-box_Framework_for_Indoor_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiChenyang0820/ILA4VLN  
 **领域**: 安全  
-**关键词**: VLN鲁棒性, 黑盒对抗攻击, 室内光照, 具身智能, 轨迹偏移
+**关键词**: VLN鲁棒性, 黑盒对抗攻击, 室内光照, 具身智能, 轨迹偏移  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/)  
 
 ## 一句话总结
 这篇论文指出视觉语言导航（VLN）智能体的鲁棒性评测一直用"现实里几乎不会出现的怪异纹理"，转而提出一个只操控全局室内光照强度的黑盒攻击框架 ILA——静态模式 SILA 搜出一个全程恒定、最能搅乱导航的亮度，动态模式 DILA 在关键时刻突然开/关灯——在两个 SOTA VLN 模型、三个任务上把失败率大幅推高、轨迹效率显著拉低，揭示了 VLN 对"日常光照变化"这种自然扰动的隐藏脆弱性。

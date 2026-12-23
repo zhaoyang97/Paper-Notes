@@ -13,18 +13,18 @@ tags:
   - "基准测试压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can We Trust Item Response Theory for AI Evaluation?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.15190](https://arxiv.org/abs/2607.15190)  
 **OpenReview**: [https://openreview.net/forum?id=ZKNcOHJwjy](https://openreview.net/forum?id=ZKNcOHJwjy)  
 **代码**: [https://github.com/Salomeeeee/IRT-Simulation](https://github.com/Salomeeeee/IRT-Simulation)  
 **领域**: LLM评测  
-**关键词**: 项目反应理论, 大语言模型评测, 模拟研究, 估计器可靠性, 基准测试压缩
+**关键词**: 项目反应理论, 大语言模型评测, 模拟研究, 估计器可靠性, 基准测试压缩  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/)  
 
 ## 一句话总结
 本文系统剖析了将心理测量学项目反应理论（IRT）迁移至大模型评测时面临的“模型少、题目多、能力分布非正态”范式失配，通过六大基准上 18,000 次模拟揭示了经典与现代估计器的失真边界及评测排序、题目分析的置信条件。

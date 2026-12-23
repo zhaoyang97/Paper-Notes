@@ -13,17 +13,17 @@ tags:
   - "VQ-VAE"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ClusterMark: Towards Robust Watermarking for Autoregressive Image Generators with Visual Token Clustering
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.06656](https://arxiv.org/abs/2508.06656)  
 **代码**: [https://github.com/lukovnikov/ClusterMark](https://github.com/lukovnikov/ClusterMark)  
 **领域**: 安全  
-**关键词**: 自回归图像生成, 水印检测, 视觉token聚类, 鲁棒水印, VQ-VAE
+**关键词**: 自回归图像生成, 水印检测, 视觉token聚类, 鲁棒水印, VQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/)  
 
 ## 一句话总结
 

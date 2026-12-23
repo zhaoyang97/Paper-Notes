@@ -13,17 +13,17 @@ tags:
   - "Mixture-of-Experts"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DFD-HR: Generalizable Deepfake Detection via Hierarchical Routing Learning
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.html)  
 **代码**: https://dfd-hr.github.io/ (项目页)  
 **领域**: 安全  
-**关键词**: Deepfake检测, 参数高效微调, 层级路由, 早停剪枝, Mixture-of-Experts
+**关键词**: Deepfake检测, 参数高效微调, 层级路由, 早停剪枝, Mixture-of-Experts  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/)  
 
 ## 一句话总结
 DFD-HR 在把 CLIP 这类视觉基座迁移到深度伪造检测时，不再笼统地"少调几个参数"，而是同时在**层级**（按样本自适应决定走几层网络）和 **token 级**（用 Spearman 秩损失筛掉无关 token + MoE 专家路由）上做"层级路由"，让模型只把算力花在真正含伪造线索的表示上，在跨数据集 / 跨伪造方法两个设定下分别比 SOTA 提升 +2.3% / +3.8% 的 Video-level AUC。

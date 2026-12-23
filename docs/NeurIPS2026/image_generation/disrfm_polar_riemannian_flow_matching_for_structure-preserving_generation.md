@@ -13,16 +13,16 @@ tags:
   - "极坐标解耦"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00656](https://arxiv.org/abs/2602.00656)  
 **领域**: 图像生成  
-**关键词**: 图域适应、黎曼流匹配、测地极坐标、结构保持、极坐标解耦
+**关键词**: 图域适应、黎曼流匹配、测地极坐标、结构保持、极坐标解耦  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/)  
 
 ## 一句话总结
 针对图域适应中无条件对抗混淆导致的拓扑结构退化与极大极小优化不稳定性，本文提出 DisRFM，在常曲率黎曼流形上构建测地极坐标分解，通过径向一维 Wasserstein 标定与置信度过滤的角度对齐实现极坐标端点正则化，并结合类条件极坐标流匹配在相容流形测地线上实现稳定的保结构几何传输。

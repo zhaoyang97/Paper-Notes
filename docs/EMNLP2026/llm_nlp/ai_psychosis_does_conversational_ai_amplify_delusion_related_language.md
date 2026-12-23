@@ -13,16 +13,16 @@ tags:
 date: 2026-11-05
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AI Psychosis: Does Conversational AI Amplify Delusion-Related Language?
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/](https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.20/)  
 **领域**: LLM 其他  
-**关键词**: 对话系统, 妄想语言放大, 用户模拟器, 状态感知干预, 多轮交互
+**关键词**: 对话系统, 妄想语言放大, 用户模拟器, 状态感知干预, 多轮交互  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/](https://papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/)  
 
 ## 一句话总结
 

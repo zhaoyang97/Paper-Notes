@@ -13,18 +13,18 @@ tags:
   - "Lean 4 形式化验证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32995](https://arxiv.org/abs/2609.32995)  
 **OpenReview**: [https://openreview.net/forum?id=GCJ61TFZDZ](https://openreview.net/forum?id=GCJ61TFZDZ)  
 **代码**: [https://github.com/Shuvomoy/AltGDA-code](https://github.com/Shuvomoy/AltGDA-code)  
 **领域**: 优化/理论  
-**关键词**: 交替梯度下降上升, 矩阵博弈, 遍历收敛, 性能估计规划, Lean 4 形式化验证
+**关键词**: 交替梯度下降上升, 矩阵博弈, 遍历收敛, 性能估计规划, Lean 4 形式化验证  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/)  
 
 ## 一句话总结
 本文首次证明了交替梯度下降-上升（AltGDA）在任意有限二人零和矩阵博弈中，无需内部纳什均衡或局部初始化假设即可实现全局 $O(1/T)$ 遍历对偶间隙收敛，并用 Lean 4 完成机器验证，同时给出反例证明其末次迭代对偶间隙无法收敛到零。

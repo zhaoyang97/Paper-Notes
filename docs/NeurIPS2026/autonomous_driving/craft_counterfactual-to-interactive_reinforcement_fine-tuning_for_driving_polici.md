@@ -12,18 +12,18 @@ tags:
   - "残差校正"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies
 
-**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.04470](https://arxiv.org/abs/2605.04470)  
 **OpenReview**: [https://openreview.net/forum?id=jvYypWtfPg](https://openreview.net/forum?id=jvYypWtfPg)  
 **代码**: [https://currychen77.github.io/CRAFT](https://currychen77.github.io/CRAFT)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶、强化学习微调、闭环评估、反事实代理、残差校正
+**关键词**: 自动驾驶、强化学习微调、闭环评估、反事实代理、残差校正  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/)  
 
 ## 一句话总结
 针对开环端到端自动驾驶策略在闭环部署中的分布偏移难题，CRAFT 提出代理-残差（Proxy-Residual）强化微调框架，利用群体归一化的密集反事实优势作为代理信号，并结合真实闭环交互中稀疏致命事件的对偶截断残差校正与不对称 KL 自蒸馏，在 Bench2Drive 闭环评测中全面超越主流 RL 微调方法。

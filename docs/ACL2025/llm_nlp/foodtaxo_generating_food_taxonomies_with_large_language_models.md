@@ -15,17 +15,17 @@ tags:
   - "bottom-up construction"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FoodTaxo: Generating Food Taxonomies with Large Language Models
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19838](https://arxiv.org/abs/2505.19838)  
 **代码**: [github.com/wullli/foodtaxo](https://github.com/wullli/foodtaxo)  
 **领域**: NLP应用 / 知识图谱 / 分类体系构建  
-**关键词**: taxonomy generation, taxonomy completion, food domain, LLM prompting, chain-of-thought, NLI verification, bottom-up construction
+**关键词**: taxonomy generation, taxonomy completion, food domain, LLM prompting, chain-of-thought, NLI verification, bottom-up construction  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/)  
 
 ## 一句话总结
 

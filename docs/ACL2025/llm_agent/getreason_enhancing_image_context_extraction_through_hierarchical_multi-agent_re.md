@@ -13,17 +13,17 @@ tags:
   - "图像上下文提取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GETReason: Enhancing Image Context Extraction through Hierarchical Multi-Agent Reasoning
 
-**网页版**: [https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21863](https://arxiv.org/abs/2505.21863)  
 **代码**: [github](https://coral-lab-asu.github.io/getreason/)  
 **领域**: LLM Agent  
-**关键词**: 多智能体推理, 事件理解, 视觉语言模型, 时空推理, 图像上下文提取
+**关键词**: 多智能体推理, 事件理解, 视觉语言模型, 时空推理, 图像上下文提取  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/)  
 
 ## 一句话总结
 

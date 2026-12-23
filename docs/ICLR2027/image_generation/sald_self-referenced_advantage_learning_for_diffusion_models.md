@@ -13,18 +13,18 @@ tags:
   - "频谱偏置"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SALD: Self-Referenced Advantage Learning for Diffusion Models
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01496](https://arxiv.org/abs/2610.01496)  
 **OpenReview**: [https://openreview.net/forum?id=gIL85FnRcA](https://openreview.net/forum?id=gIL85FnRcA)  
 **代码**: [https://github.com/arya-domain/SALD](https://github.com/arya-domain/SALD)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 流匹配, 自参考学习, 课程学习, 频谱偏置
+**关键词**: 扩散模型, 流匹配, 自参考学习, 课程学习, 频谱偏置  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/)  
 
 ## 一句话总结
 SALD 在不引入外部教师模型或额外可训练参数的前提下，让同一扩散模型在低噪声与高噪声两条路径上评估同一个图文对，通过样本级相对优势加权（AGD）、跨训练步的噪声间隔记忆（TAM）和频谱残差门控加权（SAD），在 SANA、PixArt-$\Sigma$ 和 FLUX.2 Klein 四个架构及七个基准上稳定降低 FID 并提升图文对齐质量。

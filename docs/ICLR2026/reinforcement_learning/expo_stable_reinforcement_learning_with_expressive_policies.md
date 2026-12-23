@@ -14,17 +14,17 @@ tags:
   - "动作编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EXPO: Stable Reinforcement Learning with Expressive Policies
 
-**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aFjSjkB6CV](https://openreview.net/forum?id=aFjSjkB6CV)  
 **代码**: [github.com/pd-perry/EXPO](https://github.com/pd-perry/EXPO)  
 **领域**: reinforcement learning  
 **关键词**: 表达性策略, 扩散策略, 在线 RL 微调, Offline-to-Online, 价值最大化, 动作编辑  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/)  
 
 ## 一句话总结
 给定离线数据和可选的预训练表达性策略，EXPO 用模仿学习训练基础策略，另用轻量高斯策略编辑动作以最大化 Q 值，并在运行时挑出候选中价值最高的动作；这样无需沿扩散或流匹配策略的去噪链反传价值梯度，在线强化学习微调的样本效率提高到原来的 2–3 倍。

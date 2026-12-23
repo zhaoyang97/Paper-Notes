@@ -13,17 +13,17 @@ tags:
   - "条件复用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Temporal Backtracking Search for Test-time Generative Video Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.13861](https://arxiv.org/abs/2606.13861)  
 **代码**: [https://sejoonjun.github.io/TBS/](https://sejoonjun.github.io/TBS/)  
 **领域**: VLM 推理  
-**关键词**: 视频生成推理, 测试时计算缩放, 时序回溯搜索, 过程验证, 条件复用
+**关键词**: 视频生成推理, 测试时计算缩放, 时序回溯搜索, 过程验证, 条件复用  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/)  
 
 ## 一句话总结
 针对传统视频生成推理在去噪步搜索无效以及根节点采样盲目丢弃上游正确进度的困境，本文提出时序回溯搜索（TBS），通过可变前缀条件生成、时序过程验证与前缀优先级搜索，将视频推理重构为“生成-验证-回溯”循环，在长程与分布外视频推理任务中显著优于 Best-of-N。

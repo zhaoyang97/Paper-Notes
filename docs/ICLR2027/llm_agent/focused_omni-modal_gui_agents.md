@@ -13,17 +13,17 @@ tags:
   - "参数高效适配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Focused Omni-Modal GUI Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26203](https://arxiv.org/abs/2610.26203)  
 **OpenReview**: [https://openreview.net/forum?id=LaOUMzqRa7](https://openreview.net/forum?id=LaOUMzqRa7)  
 **领域**: LLM Agent  
-**关键词**: GUI 智能体, 全模态感知, 步级注意力引导, 顺序干扰, 参数高效适配
+**关键词**: GUI 智能体, 全模态感知, 步级注意力引导, 顺序干扰, 参数高效适配  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/)  
 
 ## 一句话总结
 针对多步全模态 GUI 交互中因信息相关性瞬变和稀疏引发的轨迹漂移，本文提出轻量级零初始化残差适配器 FocusGUI，在不修改冻结基座权重与完整输入的前提下动态重排多模态通道优先级，在四个全模态基座上平均将 Type Match 提升 33.2 个百分点、Exact Match 提升至 3.0 倍。

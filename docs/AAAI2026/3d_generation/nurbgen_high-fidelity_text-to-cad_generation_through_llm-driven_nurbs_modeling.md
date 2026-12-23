@@ -13,17 +13,17 @@ tags:
   - "3D生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NURBGen: High-Fidelity Text-to-CAD Generation through LLM-Driven NURBS Modeling
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06194](https://arxiv.org/abs/2511.06194)  
 **代码**: 即将公开  
 **领域**: 3D生成与编辑  
-**关键词**: Text-to-CAD, NURBS, LLM, BRep, 3D生成
+**关键词**: Text-to-CAD, NURBS, LLM, BRep, 3D生成  
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/)  
 
 ## 一句话总结
 

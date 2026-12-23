@@ -14,17 +14,17 @@ tags:
   - "强化学习对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SciLENS: RL-Driven Autonomous Agents for Scientific Localized Evidence Navigation and Synthesis
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.589/)  
 **代码**: [https://github.com/LQgdwind/SciLENS](https://github.com/LQgdwind/SciLENS)  
 **领域**: LLM Agent  
-**关键词**: 科学文献合成, 离线智能体, 结构化可视化, 逆向分解奖励细则, 强化学习对齐
+**关键词**: 科学文献合成, 离线智能体, 结构化可视化, 逆向分解奖励细则, 强化学习对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/)  
 
 ## 一句话总结
 提出完全离线的科学文献导航与宏观合成智能体 SciLENS，构建索引 1200 万篇论文的双层本地存储架构，首创将数据驱动图表可视化作为推理工具以压缩拓扑拓宽上下文瓶颈，并通过基于 20 个前沿模型共识筛选的合成多跳子图与逆向分解细则强化学习（IcePop）实现对齐。

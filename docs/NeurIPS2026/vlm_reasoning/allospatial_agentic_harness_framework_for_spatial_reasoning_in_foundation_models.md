@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AlloSpatial: Agentic Harness Framework for Spatial Reasoning in Foundation Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.08952](https://arxiv.org/abs/2606.08952)  
 **代码**: [https://github.com/Heathcliff-saku/AlloSpatial](https://github.com/Heathcliff-saku/AlloSpatial)  
 **领域**: VLM Reasoning  
-**关键词**: 空间推理、具身认知、外中心认知地图、智能体装具、强化学习
+**关键词**: 空间推理、具身认知、外中心认知地图、智能体装具、强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/)  
 
 ## 一句话总结
 提出 AlloSpatial 智能体装具框架，通过 World2Mind 沙盒将第一人称观测转化为结构化外中心空间树（AST）与路径地图，并借助装具引导的强化学习（HGTR）内化多模态仲裁与主动工具调用，显著提升基础模型的 3D 空间推理能力。

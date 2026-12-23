@@ -13,18 +13,18 @@ tags:
   - "跨模态迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Better Together: Leveraging Unpaired Multimodal Data for Stronger Unimodal Models
 
-**网页版**: [https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5OIgg5YkC3](https://openreview.net/forum?id=5OIgg5YkC3)  
 **论文**: [Project Page](https://unpaired-multimodal.github.io/)  
 **代码**: 未公开  
 **领域**: 自监督 / 表示学习  
 **关键词**: 未配对多模态学习, 单模态增强, 权重共享, 自监督表征, 跨模态迁移  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/)  
 
 ## 一句话总结
 

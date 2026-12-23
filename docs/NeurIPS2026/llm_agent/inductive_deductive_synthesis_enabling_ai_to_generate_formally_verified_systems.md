@@ -13,18 +13,18 @@ tags:
   - "神经符号系统"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Inductive Deductive Synthesis: Enabling AI to Generate Formally Verified Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23109](https://arxiv.org/abs/2605.23109)  
 **OpenReview**: [https://openreview.net/forum?id=jp8UqwXlAw](https://openreview.net/forum?id=jp8UqwXlAw)  
 **代码**: [https://github.com/skydiscover-ai/skydiscover](https://github.com/skydiscover-ai/skydiscover)  
 **领域**: LLM Agent  
-**关键词**: 形式化验证, 归纳演绎综合, 分布式系统, 神经符号系统, LLM Agent
+**关键词**: 形式化验证, 归纳演绎综合, 分布式系统, 神经符号系统, LLM Agent  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/)  
 
 ## 一句话总结
 归纳演绎综合（IDS）用证明检查反馈同步生成实现与证明，并用基准测试选择高效候选：分布式键值存储评测中通过 7/7 项一致性规约，两种通用编程智能体各通过 2/7 项。

@@ -13,17 +13,17 @@ tags:
   - "大规模训练数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Zero-Shot Monocular Scene Flow Estimation in the Wild
 
-**网页版**: [https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.10357](https://arxiv.org/abs/2501.10357)  
 **代码**: [项目页面](https://research.nvidia.com/labs/lpr/zero_msf/)  
 **领域**: 其他  
-**关键词**: 场景流, 零样本泛化, 单目估计, 点图, 大规模训练数据
+**关键词**: 场景流, 零样本泛化, 单目估计, 点图, 大规模训练数据  
+**网页版**: [https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/)  
 
 ## 一句话总结
 

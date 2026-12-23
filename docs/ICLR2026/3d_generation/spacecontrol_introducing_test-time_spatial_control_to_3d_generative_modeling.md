@@ -13,18 +13,18 @@ tags:
   - "超二次曲面"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mEqsCVI5sN](https://openreview.net/forum?id=mEqsCVI5sN)  
 **论文**: [Project Page](https://spacecontrol3d.github.io/)  
 **代码**: https://spacecontrol3d.github.io/ (项目页公开)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D 生成, 空间控制, 训练无关引导, rectified flow, 超二次曲面
+**关键词**: 3D 生成, 空间控制, 训练无关引导, rectified flow, 超二次曲面  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/)  
 
 ## 一句话总结
 SpaceControl 提出一种**训练无关**的测试时方法，把用户给定的 3D 几何（从粗糙的超二次曲面到精细网格）体素化后编码进预训练 3D 生成模型（Trellis）的潜空间，再用 SDEdit 式"加噪到 $t_0$ 再去噪"的机制注入空间引导，并用单一参数 $\tau_0$ 平滑调节"几何忠实度↔生成真实感"，在不微调任何参数的前提下，几何对齐度（Chamfer 距离）大幅超过训练式与优化式 baseline。

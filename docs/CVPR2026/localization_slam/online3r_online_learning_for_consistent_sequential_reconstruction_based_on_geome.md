@@ -13,17 +13,17 @@ tags:
   - "一致性约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Online3R_Online_Learning_for_Consistent_Sequential_Reconstruction_Based_on_Geometry_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://shunkaizhou.github.io/online3r-1.0/)  
 **领域**: 几何匹配与定位  
-**关键词**: 序列重建, 几何基础模型, 视觉提示微调, 测试时自监督, 一致性约束
+**关键词**: 序列重建, 几何基础模型, 视觉提示微调, 测试时自监督, 一致性约束  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/)  
 
 ## 一句话总结
 Online3R 给冻结的几何基础模型（MASt3R-SLAM）插一组轻量可学习视觉提示，在测试时用「局部融合伪真值 + 全局参考帧不变性」两个自监督约束在线更新提示，让前馈重建网络边重建边适应新场景，从而消除序列重建的不一致与长程漂移，并在多个位姿/几何基准上超过此前 SOTA。

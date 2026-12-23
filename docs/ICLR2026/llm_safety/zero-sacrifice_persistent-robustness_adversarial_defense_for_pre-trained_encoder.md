@@ -13,17 +13,17 @@ tags:
   - "双分支"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AYFUmgCpkB](https://openreview.net/forum?id=AYFUmgCpkB)  
 **代码**: https://github.com/Lawliet0o/ZePAD  
 **领域**: 安全  
-**关键词**: 对抗防御, 下游无关对抗样本(DAE), 预训练编码器, 置信度, 双分支
+**关键词**: 对抗防御, 下游无关对抗样本(DAE), 预训练编码器, 置信度, 双分支  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/)  
 
 ## 一句话总结
 ZePAD 用两条互补分支（对抗微调的多编码器分支 + 只在干净数据上训练的良性分支）加一套基于置信度的联合决策机制，让预训练编码器**只微调一次**就能在多个下游任务上同时抵御"下游无关对抗样本"且不掉甚至提升干净精度，顺带还能免费检测对抗样本。

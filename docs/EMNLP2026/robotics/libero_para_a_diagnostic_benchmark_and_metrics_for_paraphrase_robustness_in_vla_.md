@@ -14,17 +14,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.101/)  
 **代码**: [https://github.com/cau-hai-lab/LIBERO-Para](https://github.com/cau-hai-lab/LIBERO-Para)  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉-语言-动作模型, 复述鲁棒性, 具身基准, PRIDE指标, 任务识别
+**关键词**: 视觉-语言-动作模型, 复述鲁棒性, 具身基准, PRIDE指标, 任务识别  
+**网页版**: [https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/)  
 
 ## 一句话总结
 本文提出了首个细粒度解耦动作与物体维度的 VLA 复述鲁棒性诊断基准 LIBERO-Para 与难度感知综合指标 PRIDE，系统揭示了 VLA 模型在下游微调下面临 22–52 百分点的普遍性能骤降，证实物体视觉接地缺陷是核心瓶颈，且 80–96% 的失败源于高层任务识别引起的规划发散。

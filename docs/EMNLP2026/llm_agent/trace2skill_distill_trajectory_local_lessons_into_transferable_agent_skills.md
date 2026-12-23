@@ -14,17 +14,17 @@ tags:
   - "标准作业程序 (SoP)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.758.pdf)  
 **代码**: [https://github.com/Qwen-Applications/Trace2Skill](https://github.com/Qwen-Applications/Trace2Skill)  
 **领域**: LLM Agent  
-**关键词**: 智能体技能, 轨迹提炼, 归纳推理, 跨模型迁移, 标准作业程序 (SoP)
+**关键词**: 智能体技能, 轨迹提炼, 归纳推理, 跨模型迁移, 标准作业程序 (SoP)  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/)  
 
 ## 一句话总结
 Trace2Skill 通过冻结 Agent 收集成功与失败轨迹、非对称分析师并行提取轨迹级补丁、多层级合并归纳共性标准作业程序（SoP），将局部轨迹教训提炼为无需测试期检索、跨模型尺度与家族可迁移的便携技能目录。

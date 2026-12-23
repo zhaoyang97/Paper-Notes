@@ -13,17 +13,17 @@ tags:
   - "分布偏移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy
 
-**网页版**: [https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/](https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.11204](https://arxiv.org/abs/2612.11204)  
 **代码**: [https://github.com/ZyhNoPanic/Wander](https://github.com/ZyhNoPanic/Wander)  
 **领域**: 自动驾驶  
 **关键词**: 闭环驾驶、世界模型、策略蒸馏、混合专家、分布偏移  
+**网页版**: [https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/](https://papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/)  
 
 ## 一句话总结
 

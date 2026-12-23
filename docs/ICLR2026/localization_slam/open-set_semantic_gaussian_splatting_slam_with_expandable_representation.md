@@ -13,17 +13,17 @@ tags:
   - "跨视图一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Open-Set Semantic Gaussian Splatting SLAM with Expandable Representation
 
-**网页版**: [https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/](https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E68dgQUzrC](https://openreview.net/forum?id=E68dgQUzrC)  
 **代码**: 待确认（作者称将在 Project Page 释出）  
 **领域**: 几何匹配与定位  
-**关键词**: 高斯泼溅、SLAM、开放集语义、可扩展特征池、跨视图一致性
+**关键词**: 高斯泼溅、SLAM、开放集语义、可扩展特征池、跨视图一致性  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/](https://papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/)  
 
 ## 一句话总结
 本文给 3DGS-SLAM 接上一个**可动态扩容的语义特征池**，让每个 3D 高斯只存一个低维索引键、按需从共享池里软聚合出语义，从而以极小内存在线重建带开放词表语义的三维场景，并用一致性目标 + 语义稳定引导解决跨视图语义不一致，在 Replica 与手机实拍场景上同时提升渲染、轨迹与分割质量。

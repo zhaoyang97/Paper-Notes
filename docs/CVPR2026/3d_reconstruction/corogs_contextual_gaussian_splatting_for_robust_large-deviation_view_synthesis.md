@@ -13,17 +13,17 @@ tags:
   - "自动驾驶场景"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoRoGS: Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_CoRoGS_Contextual_Gaussian_Splatting_for_Robust_Large-Deviation_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 新视角合成, 大偏移视角, 图神经网络, 自动驾驶场景
+**关键词**: 3D高斯泼溅, 新视角合成, 大偏移视角, 图神经网络, 自动驾驶场景  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/)  
 
 ## 一句话总结
 针对城市驾驶场景中"训练视角覆盖窄、外推到大偏移视角就崩"的痛点，CoRoGS 把每个 3D 高斯从"独立基元"改造成"图节点"，用一张 Delaunay 高斯图 + 图神经网络让相邻高斯互相传递几何与语义信息，再配上语义加权的上下文平滑损失和梯度驱动的图扩展，在 KITTI / Waymo 的大偏移视角下大幅压低 FID/KID、PSNR 比次优提升 2.25 dB。

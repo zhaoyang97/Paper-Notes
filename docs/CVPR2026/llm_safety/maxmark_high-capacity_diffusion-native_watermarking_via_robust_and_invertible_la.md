@@ -13,17 +13,17 @@ tags:
   - "纠错码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MaxMark: High-Capacity Diffusion-Native Watermarking via Robust and Invertible Latent Embedding
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.html)  
 **代码**: https://github.com/SeRAlab/MaxMark  
 **领域**: 安全  
-**关键词**: 扩散模型水印, 高容量水印, 可逆神经网络, 符号位嵌入, 纠错码
+**关键词**: 扩散模型水印, 高容量水印, 可逆神经网络, 符号位嵌入, 纠错码  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/)  
 
 ## 一句话总结
 MaxMark 把水印写进 latent 噪声里"最可靠的符号位"、再用可逆神经网络（INN）把含水印 latent 拉回标准高斯分布，从而在 latent 扩散模型上做到「高容量 + 高鲁棒 + 不掉画质」的潜空间水印，在 16,384 bit 满容量下把提取准确率比最强基线提升约 46%。

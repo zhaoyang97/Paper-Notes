@@ -12,16 +12,16 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Training a Predictive Coding Network on ImageNet using Equilibrium Propagation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.03584](https://arxiv.org/abs/2606.03584)  
 **领域**: 优化/理论  
 **关键词**: 平衡传播, 预测编码网络, 物理学习算法, 能量基模型, 生物可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/)  
 
 ## 一句话总结
 本文将平衡传播（EP）的能量微扰机制与预测编码网络（PCN）相结合，提出了针对连续状态松弛的改进型投影梯度下降（mod-PGD）与异步层更新策略，首次在全尺寸 ImageNet 上成功训练 10 层卷积预测编码网络并取得 13.23% Top-5 错误率（逼近反向传播基线的 12.20%）。

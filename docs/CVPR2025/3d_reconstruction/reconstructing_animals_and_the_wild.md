@@ -13,17 +13,17 @@ tags:
   - "合成数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reconstructing Animals and the Wild
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18807](https://arxiv.org/abs/2411.18807)  
 **代码**: [https://raw.is.tue.mpg.de/](https://raw.is.tue.mpg.de/)  
 **领域**: 重建与渲染  
-**关键词**: 单图3D重建, 动物姿态, 自然场景, LLM逆图形学, 合成数据
+**关键词**: 单图3D重建, 动物姿态, 自然场景, LLM逆图形学, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/)  
 
 ## 一句话总结
 本文提出RAW方法，用LLM自回归解码CLIP图像嵌入为结构化的组合式3D场景表示（动物+自然环境），创新性地引入CLIP投影头替代离散的资产名称预测，使模型能在更大规模的资产集合上泛化，首次实现了从单张自然图像同时重建动物和环境。

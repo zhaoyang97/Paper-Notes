@@ -13,17 +13,17 @@ tags:
   - "VGGT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GOT-Edit: Geometry-Aware Generic Object Tracking via Online Model Editing
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08550](https://arxiv.org/abs/2602.08550)  
 **代码**: [https://github.com/chenshihfang/GOT](https://github.com/chenshihfang/GOT)  
 **领域**: LLM 其他  
-**关键词**: 目标跟踪, 3D几何, 零空间编辑, 在线模型更新, VGGT
+**关键词**: 目标跟踪, 3D几何, 零空间编辑, 在线模型更新, VGGT  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/)  
 
 ## 一句话总结
 通过零空间约束的在线模型编辑，将 VGGT 提供的 3D 几何信息融入 2D 通用目标跟踪器中，在保持语义判别力的同时增强几何感知能力，在遮挡和背景杂乱场景中显著提升跟踪性能。

@@ -13,17 +13,17 @@ tags:
   - "帧索引缓存"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VEDJE: Video-Efficient Discriminative Joint Encoder for Scalable Video-Text Retrieval
 
-**网页版**: [https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11850](https://arxiv.org/abs/2610.11850)  
 **OpenReview**: [https://openreview.net/forum?id=1OW8KrZY8s](https://openreview.net/forum?id=1OW8KrZY8s)  
 **领域**: 视频理解  
-**关键词**: 视频-文本检索, 缓存重排序, 联合编码器, 特征变化监督, 帧索引缓存
+**关键词**: 视频-文本检索, 缓存重排序, 联合编码器, 特征变化监督, 帧索引缓存  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/)  
 
 ## 一句话总结
 本文提出 VEDJE，通过离线按帧压缩并保留时序分组的紧凑视频缓存、训练期未来特征变化预测监督与轻量级 33M 联合重排序器，在避免查询时视觉编码的前提下显著提升视频-文本双向检索精度，在 MSR-VTT 上将微调 VideoCLIP-XL 的 T2V R@1 从 56.2 提升至 59.8，且 12 KiB 超小缓存即可基本保住召回率。

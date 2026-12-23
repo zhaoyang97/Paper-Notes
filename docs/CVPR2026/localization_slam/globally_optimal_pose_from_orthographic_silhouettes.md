@@ -13,17 +13,17 @@ tags:
   - "形状签名"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Globally Optimal Pose from Orthographic Silhouettes
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sengupta_Globally_Optimal_Pose_from_Orthographic_Silhouettes_CVPR_2026_paper.html)  
 **代码**: https://agnivsen.github.io/pose-from-silhouette/  
 **领域**: 几何匹配与定位  
 **关键词**: 位姿估计, 物体轮廓, 全局最优, 正交投影, 形状签名  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/)  
 
 ## 一句话总结
 给定一个已知 3D 模板和它在图像里的一条无遮挡轮廓线，本文把"从轮廓求位姿（Pose-from-Silhouette, PfS）"建模为在 $\mathbb{SO}(3)$ 上最小化两条轮廓的 Hausdorff 距离，利用"轮廓面积随旋转连续变化"这一被忽视的性质把搜索空间强分支，得到**第一个对任意形状（不限凸性与亏格）、无需对应点的全局最优 PfS 解法**，在合成与真实数据上的朝向误差比最接近的基线低 ~86%–90%。

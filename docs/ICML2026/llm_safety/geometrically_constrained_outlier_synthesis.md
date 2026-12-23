@@ -13,17 +13,17 @@ tags:
   - "近域OOD"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometrically Constrained Outlier Synthesis
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.08413](https://arxiv.org/abs/2603.08413)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 虚拟离群点合成, 共形预测, 特征流形, 对比正则, 近域OOD
+**关键词**: 虚拟离群点合成, 共形预测, 特征流形, 对比正则, 近域OOD  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/)  
 
 ## 一句话总结
 GCOS 在 ID 特征 PCA 的"小方差子空间"上沿几何 off-manifold 方向合成虚拟离群点，并用从校准集 Mahalanobis 分位数导出的"共形壳层" $[\alpha_\text{inner},\alpha_\text{outer}]$ 控制合成强度，配合自适应 margin 的对比正则损失训练，在 4 个 near-OOD 数据集上把平均 AUROC 从 VOS 的 86.21 提到 93.47。

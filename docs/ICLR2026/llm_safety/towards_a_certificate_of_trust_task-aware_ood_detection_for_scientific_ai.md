@@ -13,16 +13,16 @@ tags:
   - "科学计算回归"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards a Certificate of Trust: Task-Aware OOD Detection for Scientific AI
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2RuSWLQK82](https://openreview.net/forum?id=2RuSWLQK82)  
 **领域**: 安全  
-**关键词**: OOD 检测, 扩散模型, 联合似然, 可信度证书, 科学计算回归
+**关键词**: OOD 检测, 扩散模型, 联合似然, 可信度证书, 科学计算回归  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/)  
 
 ## 一句话总结
 针对科学计算里大量的回归任务，本文用一个在「输入+预测」联合分布 $p(x, y_{\text{pred}})$ 上训练的 score-based 扩散模型，把联合对数似然当作模型预测的「可信度证书」，证明它与真实预测误差强相关，从而无需任何测试集真值就能判断一个 AI 预测是否可信（ID/OOD），并在 PDE、卫星遥感、脑肿瘤分割等多种科学数据上验证有效。

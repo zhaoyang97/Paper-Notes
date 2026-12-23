@@ -13,19 +13,19 @@ tags:
   - "反向传播"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Attention Sinks Induce Gradient Sinks: Massive Activations as Gradient Regulators in Transformers
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/](https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17771](https://arxiv.org/abs/2603.17771)  
 **OpenReview**: [https://openreview.net/forum?id=c49EUKrp1G](https://openreview.net/forum?id=c49EUKrp1G)  
 **论文**: [https://arxiv.org/abs/2603.17771](https://arxiv.org/abs/2603.17771)  
 **代码**: [https://github.com/LARS-research/GradientSink](https://github.com/LARS-research/GradientSink)  
 **领域**: 学习理论  
-**关键词**: 梯度汇, 注意力汇, 巨量激活, 预归一化, 反向传播
+**关键词**: 梯度汇, 注意力汇, 巨量激活, 预归一化, 反向传播  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/](https://papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/)  
 
 ## 一句话总结
 本文从反向传播视角揭示因果注意力汇在反向求导时会引发严重的梯度向首 Token 聚集（梯度汇），而 RMSNorm 的雅可比压缩性质使得网络自发涌现巨量激活作为梯度调节器以稳定残差流传输；据此设计的 V-scale 梯度阀干预成功解耦了双汇现象。

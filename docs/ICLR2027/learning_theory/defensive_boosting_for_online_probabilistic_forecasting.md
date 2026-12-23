@@ -13,18 +13,18 @@ tags:
   - "强自适应在线学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Defensive Boosting for Online Probabilistic Forecasting
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.13554](https://arxiv.org/abs/2608.13554)  
 **OpenReview**: [https://openreview.net/forum?id=vBwRAh5nc2](https://openreview.net/forum?id=vBwRAh5nc2)  
 **代码**: [https://github.com/aaroth/defensive-boosting](https://github.com/aaroth/defensive-boosting)  
 **领域**: 学习理论  
-**关键词**: 在线提升, 防御性预测, 多重准确性, 概率预测, 强自适应在线学习
+**关键词**: 在线提升, 防御性预测, 多重准确性, 概率预测, 强自适应在线学习  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/)  
 
 ## 一句话总结
 本文提出仅维护单个弱学习器的防御性提升算法 Defensive Booster，通过对偶视角同时达成在线梯度提升的张成空间 Brier 遗憾界与在线弱到强提升的最优分类收敛率，并在真实与合成数据流上实现 20–66 倍的逐轮加速。

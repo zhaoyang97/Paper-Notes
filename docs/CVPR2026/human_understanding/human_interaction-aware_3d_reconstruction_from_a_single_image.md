@@ -13,17 +13,17 @@ tags:
   - "遮挡补全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Human Interaction-Aware 3D Reconstruction from a Single Image
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05436](https://arxiv.org/abs/2604.05436)  
 **代码**: 无 (项目页: jongheean11.github.io/HUG3D_project)  
 **领域**: 人体理解  
-**关键词**: 多人3D重建, 人体交互, 多视图扩散, 物理约束, 遮挡补全
+**关键词**: 多人3D重建, 人体交互, 多视图扩散, 物理约束, 遮挡补全  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/)  
 
 ## 一句话总结
 提出HUG3D框架，通过透视-正交视图变换、群体-个体多视图扩散模型和物理感知几何重建，从单张图片实现交互多人的高保真纹理3D重建，在CD/P2S/NC等指标上全面超越现有方法。

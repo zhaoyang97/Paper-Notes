@@ -13,17 +13,17 @@ tags:
   - "收敛速率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fine-Tuning on Self-Generated and Reward-Weighted Data: Learning Dynamics, Convergence Rates, and Benefits of Off-Policyness
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/](https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36945](https://arxiv.org/abs/2609.36945)  
 **OpenReview**: [https://openreview.net/forum?id=9jX7SBDfMl](https://openreview.net/forum?id=9jX7SBDfMl)  
 **领域**: 强化学习  
 **关键词**: 奖励加权自训练, 离线策略学习, REINFORCE, Softmax 策略梯度, 收敛速率  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/](https://papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/)  
 
 ## 一句话总结
 本文对每 $S \ge 1$ 步梯度更新才同步一次采样策略的广义 REINFORCE 算法 RE($S$) 建立了统一收敛理论，证明在多臂赌博机与 Softmax 参数化下它对任意固定 $S$ 均全局收敛且渐近速率同为 $\Theta(1/T)$，并在弱初始化下可通过适度离线更新将收敛步数从 $\Omega(x^{-(K-1)})$ 加速至 $O(x^{-1}\log(1/x))$。

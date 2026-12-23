@@ -13,18 +13,18 @@ tags:
   - "Blackwell架构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AVO: Agentic Variation Operators for Autonomous Evolutionary Search
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.24517](https://arxiv.org/abs/2603.24517)  
 **OpenReview**: [https://openreview.net/forum?id=MFTuhhh6v1](https://openreview.net/forum?id=MFTuhhh6v1)  
 **代码**: [https://github.com/Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention)  
 **领域**: LLM Agent  
-**关键词**: 进化算法、智能体变异算子、GPU算子优化、注意力机制、Blackwell架构
+**关键词**: 进化算法、智能体变异算子、GPU算子优化、注意力机制、Blackwell架构  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/)  
 
 ## 一句话总结
 将大模型从被动的候选解生成器跃升为具备自主长程规划与调试能力的进化变异算子（AVO），在 NVIDIA Blackwell B200 上经过 7 天自主迭代进化出吞吐超越 cuDNN（最高 3.5%）与 FlashAttention-4（最高 10.5%）的极致注意力算子。

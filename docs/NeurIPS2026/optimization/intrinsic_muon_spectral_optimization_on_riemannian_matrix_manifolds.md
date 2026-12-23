@@ -13,17 +13,17 @@ tags:
   - "线性最大化预言机 (LMO)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Intrinsic Muon: Spectral Optimization on Riemannian Matrix Manifolds
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09238](https://arxiv.org/abs/2605.09238)  
 **代码**: [https://github.com/1bang118/manifold-intrinsic-muon](https://github.com/1bang118/manifold-intrinsic-muon)  
 **领域**: 优化/理论  
-**关键词**: 黎曼流形优化, 谱范数优化, Muon, 低秩适配 (LoRA), 线性最大化预言机 (LMO)
+**关键词**: 黎曼流形优化, 谱范数优化, Muon, 低秩适配 (LoRA), 线性最大化预言机 (LMO)  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/)  
 
 ## 一句话总结
 针对 Muon 等谱范数优化器难以直接推广到流形约束的问题，本文提出内在 Muon（iMuon），通过黎曼度量将酉不变范数典则提升至切空间，彻底消除了商流形对称性破坏与切空间范数耦合难题，并在固定秩、SPD、Stiefel 与 Grassmann 等多种矩阵流形上实现了精确闭式更新与与条件数无关的收敛保证。

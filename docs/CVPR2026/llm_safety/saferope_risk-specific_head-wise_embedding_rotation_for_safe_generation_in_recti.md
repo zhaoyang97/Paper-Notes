@@ -14,17 +14,17 @@ tags:
   - "旋转流"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SafeRoPE: Risk-specific Head-wise Embedding Rotation for Safe Generation in Rectified Flow Transformers
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SafeRoPE_Risk-specific_Head-wise_Embedding_Rotation_for_Safe_Generation_in_Rectified_CVPR_2026_paper.html)  
 **代码**: https://github.com/deng12yx/SafeRoPE  
 **领域**: 安全  
-**关键词**: 安全生成, 概念擦除, RoPE, MMDiT, 注意力头, 旋转流
+**关键词**: 安全生成, 概念擦除, RoPE, MMDiT, 注意力头, 旋转流  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/)  
 
 ## 一句话总结
 SafeRoPE 发现 MMDiT（如 FLUX）里只有少数「安全关键注意力头」承载不安全语义、且这些语义集中在低维子空间，于是只对这些头学一个低秩正交旋转矩阵、按每个 token 的「潜在风险分数」自适应旋转其不安全分量，从而在几乎不动 100 亿参数主干、不损害正常生成质量的前提下精准压制裸露/暴力/版权等不安全内容。

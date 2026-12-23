@@ -13,17 +13,17 @@ tags:
   - "多模态融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PV-Ground: Text-Guided Point-Voxel Interaction for 3D Visual Grounding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shang_PV-Ground_Text-Guided_Point-Voxel_Interaction_for_3D_Visual_Grounding_CVPR_2026_paper.html)  
 **代码**: https://github.com/AaNnWwTt/PV-Ground  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D视觉定位, 体素卷积, 关键点采样, 文本引导, 多模态融合
+**关键词**: 3D视觉定位, 体素卷积, 关键点采样, 文本引导, 多模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/)  
 
 ## 一句话总结
 PV-Ground 指出现有 3D 视觉定位（3D VG）普遍用点云骨干、需把 5 万点暴力降采样到 2048 点造成细节瓶颈，于是改用稀疏体素卷积保留高分辨率特征、再用紧凑关键点把体素特征金字塔聚合下来与文本交互，并提出文本引导的可微软采样把关键点自适应集中到文本相关物体上，在 ScanRefer/ReferIt3D 上把定位精度提升约 5%。

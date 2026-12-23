@@ -13,17 +13,17 @@ tags:
   - "偏移优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OffsetOPT: Explicit Surface Reconstruction without Normals
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/](https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15763](https://arxiv.org/abs/2503.15763)  
 **代码**: [GitHub](https://github.com/EnyaHermite/OffsetOPT)  
 **领域**: 重建与渲染  
-**关键词**: 曲面重建, 点云处理, 显式曲面, 三角网格, 偏移优化
+**关键词**: 曲面重建, 点云处理, 显式曲面, 三角网格, 偏移优化  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/](https://papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/)  
 
 ## 一句话总结
 

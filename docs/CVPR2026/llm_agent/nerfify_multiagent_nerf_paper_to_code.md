@@ -13,17 +13,17 @@ tags:
   - "context-free grammar"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Nerfify: A Multi-Agent Framework for Turning NeRF Papers into Code
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00805](https://arxiv.org/abs/2603.00805)  
 **代码**: 即将公开  
 **领域**: LLM Agent  
-**关键词**: NeRF, paper-to-code, multi-agent, code synthesis, context-free grammar
+**关键词**: NeRF, paper-to-code, multi-agent, code synthesis, context-free grammar  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/)  
 
 ## 一句话总结
 提出 Nerfify，一个多智能体框架，通过上下文无关文法约束、图思维代码合成和组合式引用恢复，将 NeRF 论文自动转换为可训练的 Nerfstudio 插件代码，在 30 篇论文基准上实现 100% 可执行率，视觉质量与专家实现差距仅 ±0.5 dB PSNR。

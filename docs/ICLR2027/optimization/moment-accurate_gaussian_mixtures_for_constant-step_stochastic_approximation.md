@@ -13,17 +13,17 @@ tags:
   - "Wasserstein 距离"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/](https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05595](https://arxiv.org/abs/2610.05595)  
 **OpenReview**: [https://openreview.net/forum?id=FYYlblOF3l](https://openreview.net/forum?id=FYYlblOF3l)  
 **领域**: 优化/理论  
-**关键词**: 随机逼近, 恒定步长 SGD, 高斯混合近似, 矩精确性, Wasserstein 距离
+**关键词**: 随机逼近, 恒定步长 SGD, 高斯混合近似, 矩精确性, Wasserstein 距离  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/](https://papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/)  
 
 ## 一句话总结
 本文通过将离散不变分布的平稳能量耗散与局部 Ornstein–Uhlenbeck（OU）极限相匹配，在多平衡点、仅需二阶噪声矩条件下证明了恒定步长随机逼近的各根矩精确高斯混合近似（对任意不变分布一致达到 $o(\sqrt{a})$ 的 $W_2$ 误差），并导出输出协方差、期望损失间隙与一阶均值偏移公式。

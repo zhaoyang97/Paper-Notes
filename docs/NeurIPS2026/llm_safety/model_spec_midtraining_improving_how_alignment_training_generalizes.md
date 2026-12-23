@@ -13,18 +13,18 @@ tags:
   - "规范科学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Model Spec Midtraining: Improving How Alignment Training Generalizes
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/](https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02087](https://arxiv.org/abs/2605.02087)  
 **OpenReview**: [https://openreview.net/forum?id=o4qobfTwOz](https://openreview.net/forum?id=o4qobfTwOz)  
 **代码**: [https://github.com/chloeli-15/model_spec_midtraining](https://github.com/chloeli-15/model_spec_midtraining)  
 **领域**: 安全  
-**关键词**: 模型规范中间训练, 对齐泛化, 智能体失步, 合成文档, 规范科学
+**关键词**: 模型规范中间训练, 对齐泛化, 智能体失步, 合成文档, 规范科学  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/](https://papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/)  
 
 ## 一句话总结
 提出模型规范中间训练（MSM），在预训练后与微调前利用讨论模型规范（Model Spec）的合成文档构建先验，引导后续对齐演示学习底层原则，大幅提升分布外泛化并显著抑制智能体失步率。

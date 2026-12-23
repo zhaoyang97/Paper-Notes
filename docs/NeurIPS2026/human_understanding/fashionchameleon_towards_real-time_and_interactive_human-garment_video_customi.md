@@ -13,16 +13,16 @@ tags:
   - "模型蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FashionChameleon: Towards Real-Time and Interactive Human-Garment Video Customization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15824](https://arxiv.org/abs/2605.15824)  
 **领域**: 人体理解与动作捕捉  
-**关键词**: 视频定制化, 虚拟换衣, 自回归视频生成, 交互式生成, 模型蒸馏
+**关键词**: 视频定制化, 虚拟换衣, 自回归视频生成, 交互式生成, 模型蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/)  
 
 ## 一句话总结
 针对传统视频定制化方法推理慢且难以交互换衣的瓶颈，FashionChameleon 将上下文学习引入混合自回归扩散模型，结合上下文教师强制掩码、梯度重加权 DMD 蒸馏以及免训练的 KV Cache 重调度策略，在单张 H200 GPU 上首次实现了 23.8 FPS 的 720p 实时流式生成与多服装交互切换。

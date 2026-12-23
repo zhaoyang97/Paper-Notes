@@ -13,16 +13,16 @@ tags:
   - "轨迹对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
 
-**网页版**: [https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2612.05977](https://arxiv.org/abs/2612.05977)  
 **领域**: 机器人  
 **关键词**: 世界动作模型、具身导航、视觉–动作一致性、扩散模型、轨迹对齐  
+**网页版**: [https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/)  
 
 ## 一句话总结
 

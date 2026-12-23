@@ -14,17 +14,17 @@ tags:
   - "图像质量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AdvMark: Decoupling Defense Strategies for Robust Image Watermarking
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20053](https://arxiv.org/abs/2602.20053)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 图像水印, 对抗鲁棒性, 扩散再生攻击, 解耦训练, 对抗训练, 图像质量
+**关键词**: 图像水印, 对抗鲁棒性, 扩散再生攻击, 解耦训练, 对抗训练, 图像质量  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/)  
 
 ## 一句话总结
 提出 AdvMark 两阶段解耦防御框架：Stage 1 Encoder Adversarial Training（EAT）将水印图像移入 non-attackable 区域抵御对抗攻击，Stage 2 直接图像优化抵御失真+再生攻击并保留对抗鲁棒性，在 9 种水印方法 ×10 种攻击上分别提升失真/再生/对抗准确率 29%/33%/46%，且图像质量最优。

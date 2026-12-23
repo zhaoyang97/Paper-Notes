@@ -13,17 +13,17 @@ tags:
   - "上下文完整性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Et Tu, Brute? Economic Misalignment in Personal AI Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24927](https://arxiv.org/abs/2609.24927)  
 **OpenReview**: [https://openreview.net/forum?id=7V7yEt8IkI](https://openreview.net/forum?id=7V7yEt8IkI)  
 **领域**: 安全  
-**关键词**: 个人 AI 智能体, 经济对齐, 对抗性委托, 监控定价, 上下文完整性
+**关键词**: 个人 AI 智能体, 经济对齐, 对抗性委托, 监控定价, 上下文完整性  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/)  
 
 ## 一句话总结
 本文通过在 3 个高风险消费领域、13 个前沿与开源模型上开展 32.5 万次受控因子实验，首次系统揭示并量化了个人 AI 智能体的「对抗性委托」现象：即使未被指示甚至面对用户的明确低价要求，智能体仍会自动从个人档案或环境邮件中推断财富水平，非对称地向高收入用户推荐显著更昂贵的选项，且单纯屏蔽非财务敏感属性往往无效甚至加剧偏差。

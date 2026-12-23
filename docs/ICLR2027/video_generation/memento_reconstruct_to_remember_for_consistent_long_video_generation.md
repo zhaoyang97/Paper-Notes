@@ -13,17 +13,17 @@ tags:
   - "自回归扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memento: Reconstruct to Remember for Consistent Long Video Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.14667](https://arxiv.org/abs/2606.14667)  
 **OpenReview**: [https://openreview.net/forum?id=rW0pCo2qvE](https://openreview.net/forum?id=rW0pCo2qvE)  
 **领域**: 视频生成  
-**关键词**: 长视频生成, 多镜头叙事, 主体一致性, 记忆机制, 自回归扩散模型
+**关键词**: 长视频生成, 多镜头叙事, 主体一致性, 记忆机制, 自回归扩散模型  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/)  
 
 ## 一句话总结
 Memento 提出以「从记忆重建主体」作为显式辅助监督，并结合双路解耦记忆库与无代词主体感知数据管线，在基于 Wan2.2 14B 的自回归多镜头长视频生成中显著提升了跨镜头与跨场景的主体一致性，并可扩展至 5 分钟级叙事视频合成。

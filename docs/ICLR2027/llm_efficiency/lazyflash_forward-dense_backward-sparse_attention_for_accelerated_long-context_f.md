@@ -13,17 +13,17 @@ tags:
   - "重要性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LazyFlash: Forward-Dense, Backward-Sparse Attention for Accelerated Long-Context Fine-Tuning
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31911](https://arxiv.org/abs/2610.31911)  
 **OpenReview**: [https://openreview.net/forum?id=ZITt6ZPPu0](https://openreview.net/forum?id=ZITt6ZPPu0)  
 **领域**: LLM 效率  
-**关键词**: 稀疏注意力, 长上下文微调, FlashAttention, 反向传播加速, 重要性采样
+**关键词**: 稀疏注意力, 长上下文微调, FlashAttention, 反向传播加速, 重要性采样  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/)  
 
 ## 一句话总结
 本文提出前向稠密、反向稀疏的注意力机制 LazyFlash，在不改动标准稠密前向计算和推理部署的前提下，依据输出梯度范数与自适应梯度能量预算对反向传播中的 Query 分块进行无偏重要性采样并跳过零权分块加载，在长文本与长语音 LLM 微调中保持甚至略超稠密训练精度，同时实现最高 5.72× 的注意力反向加速和 1.66× 的端到端训练加速。

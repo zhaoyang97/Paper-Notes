@@ -13,17 +13,17 @@ tags:
   - "梯度收缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Robustify Spiking Neural Networks via Dominant Singular Deflation under Heterogeneous Training Vulnerability
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EIYltBaUzL](https://openreview.net/forum?id=EIYltBaUzL)  
 **代码**: https://github.com/Apple26419/SNN_DSD  
 **领域**: 安全  
-**关键词**: 脉冲神经网络, 对抗鲁棒性, 异构训练, Hessian 谱半径, 梯度收缩
+**关键词**: 脉冲神经网络, 对抗鲁棒性, 异构训练, Hessian 谱半径, 梯度收缩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/)  
 
 ## 一句话总结
 作者发现脉冲神经网络（SNN）在"直接编码 + BPTT"主流训练范式下存在**异构训练脆弱性**——只要训练中混进一个分布略有差异的 batch 就会导致整网崩溃，并从理论上把根因归结为 Hessian 谱半径随时间步线性增长；据此提出无超参的 **Dominant Singular Deflation（DSD）**，在每步反传时正交剔除梯度的主奇异分量来压低谱半径，在同构与异构训练下都显著提升了 SNN 的对抗鲁棒性。

@@ -13,17 +13,17 @@ tags:
   - "潜在扩散"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mesh4D: 4D Mesh Reconstruction and Tracking from Monocular Video
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/](https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Mesh4D_4D_Mesh_Reconstruction_and_Tracking_from_Monocular_Video_CVPR_2026_paper.html)  
 **代码**: mesh-4d.github.io（项目页，论文称代码/模型/benchmark 已开源）  
 **领域**: 重建与渲染  
-**关键词**: 单目4D重建, 网格形变场, 时空注意力, 骨架先验, 潜在扩散
+**关键词**: 单目4D重建, 网格形变场, 时空注意力, 骨架先验, 潜在扩散  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/](https://papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/)  
 
 ## 一句话总结
 Mesh4D 是一个前馈式单目 4D 网格重建模型：把动态物体表示为「首帧静态网格 + 一段贯穿整个视频的形变场」，用一个由骨架信息监督、带时空注意力的 VAE 把整段形变压进紧凑 latent，再训练一个以视频和首帧网格为条件的潜在扩散模型一次性预测这段 latent，从而恢复出完整 3D 形状、运动和稠密跟踪，在 Objaverse 重建与新视角合成 benchmark 上超过此前 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "隐状态动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unsatz: Evaluating Scientific Discovery Without a Given Ansatz
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.03713](https://arxiv.org/abs/2611.03713)  
 **OpenReview**: [https://openreview.net/forum?id=9dnx1Dixlv](https://openreview.net/forum?id=9dnx1Dixlv)  
 **领域**: LLM评测  
-**关键词**: 科学发现评测, 模型结构辨识, 实验设计, LLM 智能体, 隐状态动力学
+**关键词**: 科学发现评测, 模型结构辨识, 实验设计, LLM 智能体, 隐状态动力学  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/)  
 
 ## 一句话总结
 本文提出面向 LLM 智能体的交互式科学发现基准 `unsatz`，要求智能体在预算约束下自主购买实验、在无给定试探形式（ansatz）的前提下用可执行建模语言构造含隐状态与噪声通道的系统模型，并仅以域外、干预与长时程隐藏测试的预测表现打分；评测 9 个前沿模型覆盖 20 个领域共 80 个系统后发现，最强模型也仅解出 60%，且多数失败源于模型结构与方程形式缺陷而非实验数据不足。

@@ -13,17 +13,17 @@ tags:
   - "相机位姿估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TokenSplat: Token-aligned 3D Gaussian Splatting for Feed-forward Pose-free Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/](https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TokenSplat_Token-aligned_3D_Gaussian_Splatting_for_Feed-forward_Pose-free_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://kidleyh.github.io/tokensplat/ (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 前馈重建, 无位姿, 多视图融合, 相机位姿估计
+**关键词**: 3D高斯泼溅, 前馈重建, 无位姿, 多视图融合, 相机位姿估计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/](https://papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/)  
 
 ## 一句话总结
 TokenSplat 是一个前馈框架，从任意张无位姿多视图图像中一次性联合预测稠密 3D 高斯和相机位姿：核心是在**特征空间**而非像素/3D空间做 token 级跨视图融合（Token-aligned Gaussian Prediction），并用一个**非对称双流解码器**把相机位姿线索和场景语义解耦，无需迭代优化即可在无位姿设定下取得更高重建保真度和更准的位姿。

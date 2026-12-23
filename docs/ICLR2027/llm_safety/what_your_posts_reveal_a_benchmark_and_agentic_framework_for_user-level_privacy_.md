@@ -13,17 +13,17 @@ tags:
   - "隐私暴露度指标"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.06784](https://arxiv.org/abs/2606.06784)  
 **OpenReview**: [https://openreview.net/forum?id=txswzldKOg](https://openreview.net/forum?id=txswzldKOg)  
 **领域**: LLM 安全  
-**关键词**: 社交媒体隐私泄露, 跨帖隐私推理, 溯因推理智能体, 多模态基准, 隐私暴露度指标
+**关键词**: 社交媒体隐私泄露, 跨帖隐私推理, 溯因推理智能体, 多模态基准, 隐私暴露度指标  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/)  
 
 ## 一句话总结
 本文提出面向社交媒体用户级多模态隐私泄露的可控合成基准 **SopriBench**、兼顾粒度与上下文敏感度的暴露度指标 **PES**，以及基于跨帖证据图与溯因推理的免训练智能体框架 **Argus**，在 SopriBench 上达到 0.55 PES（较最强基线 SingleAgent 相对提升 25%，跨帖泄露提升 +0.17 PES）。

@@ -13,16 +13,16 @@ tags:
   - "亚细胞结构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unsupervised Multi-Scale Segmentation of 3D Subcellular World with Stable Diffusion Foundation Model
 
-**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Uddin_Unsupervised_Multi-Scale_Segmentation_of_3D_Subcellular_World_with_Stable_Diffusion_CVPR_2026_paper.html)  
 **领域**: 医学图像  
-**关键词**: 冷冻电镜断层成像, 无监督分割, Stable Diffusion特征, 谱聚类, 亚细胞结构
+**关键词**: 冷冻电镜断层成像, 无监督分割, Stable Diffusion特征, 谱聚类, 亚细胞结构  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/)  
 
 ## 一句话总结
 不训练、不标注，直接借用预训练 Stable Diffusion 的注意力特征做谱聚类，再配一套启发式特征聚合与自适应阈值，把冷冻电镜断层图（cryo-ET）里大到细胞膜、小到核糖体的多尺度亚细胞结构一并分割出来，得到的伪标签训练下游模型后，效果逼近人工专家标注。

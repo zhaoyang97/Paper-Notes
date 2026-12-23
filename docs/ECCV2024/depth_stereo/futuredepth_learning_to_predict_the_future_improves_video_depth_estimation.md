@@ -13,17 +13,17 @@ tags:
   - "多帧特征聚合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FutureDepth: Learning to Predict the Future Improves Video Depth Estimation
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12953](https://arxiv.org/abs/2403.12953)  
 **代码**: 无（Qualcomm AI Research）  
 **领域**: 深度、法线与立体  
-**关键词**: 视频深度估计, 未来预测, 掩码自编码, 时序一致性, 多帧特征聚合
+**关键词**: 视频深度估计, 未来预测, 掩码自编码, 时序一致性, 多帧特征聚合  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "神经辐射场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # I²-SLAM: Inverting Imaging Process for Robust Photorealistic Dense SLAM
 
-**网页版**: [https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11347](https://arxiv.org/abs/2407.11347)  
 **代码**: [https://3d.snu.ac.kr/publications/I2SLAM](https://3d.snu.ac.kr/publications/I2SLAM) (项目页)  
 **领域**: 几何匹配与定位  
-**关键词**: SLAM, 运动模糊, HDR重建, 3D高斯溅射, 神经辐射场
+**关键词**: SLAM, 运动模糊, HDR重建, 3D高斯溅射, 神经辐射场  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)  
 
 ## 一句话总结
 提出I²-SLAM，将物理成像过程（运动模糊建模+色调映射）集成到视觉SLAM系统中，通过HDR辐射场地图、多虚拟相机运动模糊模拟和可微分色调映射的联合优化，从手持随意拍摄的退化视频中重建出清晰的HDR 3D地图和更精确的相机轨迹。

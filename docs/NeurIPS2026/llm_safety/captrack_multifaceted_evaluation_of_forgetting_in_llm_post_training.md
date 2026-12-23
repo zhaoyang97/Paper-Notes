@@ -13,17 +13,17 @@ tags:
   - "协议执行可靠性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.06610](https://arxiv.org/abs/2603.06610)  
 **代码**: [https://github.com/thomsonreuters/captrack](https://github.com/thomsonreuters/captrack)  
 **领域**: 安全  
-**关键词**: 大语言模型后训练, 灾难性遗忘, 能力级评测基准, 行为漂移, 协议执行可靠性
+**关键词**: 大语言模型后训练, 灾难性遗忘, 能力级评测基准, 行为漂移, 协议执行可靠性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/)  
 
 ## 一句话总结
 提出了将遗忘定义从参数化事实知识损失扩展至系统性行为与执行漂移的能力级评测框架 CapTrack，系统揭示了指令微调（IFT）较偏好优化（DPO）引发更严重能力遗忘、且模型规模无法消除稳定性-塑性权衡的规律。

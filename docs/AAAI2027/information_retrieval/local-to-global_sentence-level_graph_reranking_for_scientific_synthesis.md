@@ -12,16 +12,16 @@ tags:
   - "证据组织"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis
 
-**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2608.30525](https://arxiv.org/abs/2608.30525)  
 **领域**: 信息检索/RAG  
 **关键词**: 科学文献综合、句级重排序、图注意力、证据组织  
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/)  
 
 ## 一句话总结
 

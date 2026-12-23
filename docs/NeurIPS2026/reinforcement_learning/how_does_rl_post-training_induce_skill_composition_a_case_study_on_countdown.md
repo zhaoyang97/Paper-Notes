@@ -13,17 +13,17 @@ tags:
   - "前瞻瓶颈"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Does RL Post-training Induce Skill Composition? A Case Study on Countdown
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.01775](https://arxiv.org/abs/2512.01775)  
 **代码**: [https://github.com/princeton-pli/rl-skill-composition](https://github.com/princeton-pli/rl-skill-composition)  
 **领域**: 强化学习  
-**关键词**: 强化学习后训练, 技能组合, 组合泛化, 倒计时任务, 前瞻瓶颈
+**关键词**: 强化学习后训练, 技能组合, 组合泛化, 倒计时任务, 前瞻瓶颈  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/)  
 
 ## 一句话总结
 本文通过将倒计时任务建模为规范二叉表达式树，解耦了强化学习中的长度泛化与组合泛化，揭示出组合结构（浅层平衡树显著易于深层右偏树）是决定学习难度的核心瓶颈，并证实该前瞻瓶颈同样支配着形式化定理证明中的证明结构偏好。

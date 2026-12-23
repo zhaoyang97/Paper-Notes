@@ -13,17 +13,17 @@ tags:
   - "低内存"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Streaming Sliced Optimal Transport
 
-**网页版**: [https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.06835](https://arxiv.org/abs/2505.06835)  
 **代码**: https://github.com/khainb/StreamSW  
 **领域**: 优化/理论  
-**关键词**: Streaming OT、Quantile Sketch、Stream-SW、单次扫描、低内存
+**关键词**: Streaming OT、Quantile Sketch、Stream-SW、单次扫描、低内存  
+**网页版**: [https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/)  
 
 ## 一句话总结
 Stream-SW 是首个能在"样本流"上估计 sliced Wasserstein 距离的算法：每个一维投影上用 KLL/quantile sketch 维护近似分位函数，把 1D Wasserstein 的闭式积分变成可流式更新的估计量，空间复杂度对样本数仅对数级，从而把 SOT 带入 IoT / 边缘设备等"看一次就丢掉"的场景。

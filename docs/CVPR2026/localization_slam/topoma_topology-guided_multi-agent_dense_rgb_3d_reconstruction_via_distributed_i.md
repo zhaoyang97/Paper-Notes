@@ -13,16 +13,16 @@ tags:
   - "端到端SLAM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TopoMA: Topology-Guided Multi-Agent Dense RGB 3D Reconstruction via Distributed Inference
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TopoMA_Topology-Guided_Multi-Agent_Dense_RGB_3D_Reconstruction_via_Distributed_Inference_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  
-**关键词**: 多智能体3D重建, 拓扑骨架, 分布式推理, 回环检测, 端到端SLAM
+**关键词**: 多智能体3D重建, 拓扑骨架, 分布式推理, 回环检测, 端到端SLAM  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/)  
 
 ## 一句话总结
 TopoMA 用持久同调（persistent homology）学一张连接各智能体子图的「场景拓扑骨架」，把它当注意力偏置、回环门控和残差传输的统一调度核心，从而让多个智能体在纯分布式、无中心服务器的条件下各自重建并增量优化局部地图，仅靠轻量拓扑消息就实现全局一致的大规模 RGB 稠密重建。

@@ -13,18 +13,18 @@ tags:
   - "差分特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video-LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22823](https://arxiv.org/abs/2605.22823)  
 **论文**: [https://arxiv.org/abs/2605.22823](https://arxiv.org/abs/2605.22823)  
 **代码**: [https://github.com/KHU-VLL/DeltaDirect](https://github.com/KHU-VLL/DeltaDirect)  
 **领域**: 视频理解  
-**关键词**: Video-LLM, 运动方向盲区, 概念向量分析, 投影器监督, 差分特征
+**关键词**: Video-LLM, 运动方向盲区, 概念向量分析, 投影器监督, 差分特征  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/)  
 
 ## 一句话总结
 论文揭示了当前主流 Video-LLM 普遍存在无法辨别单物体平移运动方向的“方向性运动盲区”，通过表征探测证明该缺陷源于语言读取位置未能将已保留的运动信号与文字选项绑定的“方向绑定鸿沟”，并据此提出了在训练期监督投影器相邻帧特征差分预测归一化 2D 运动矢量的轻量目标 DeltaDirect。

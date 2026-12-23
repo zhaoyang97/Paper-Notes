@@ -13,17 +13,17 @@ tags:
   - "随机微分方程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # There and Back Again: Bidirectional Diffusion Bridges for Multimodality Translation
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.27885](https://arxiv.org/abs/2608.27885)  
 **代码**: [https://github.com/gabeguo/bit_diffusion](https://github.com/gabeguo/bit_diffusion)  
 **领域**: 图像生成  
-**关键词**: 扩散桥, 双向跨模态翻译, 文生图, 图像描述生成, 随机微分方程
+**关键词**: 扩散桥, 双向跨模态翻译, 文生图, 图像描述生成, 随机微分方程  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/)  
 
 ## 一句话总结
 本文提出双向图文扩散桥模型 BIT，通过正反向随机微分方程在连续文本词元嵌入与图像潜变量之间直接构造可逆的扩散桥，在一个统一框架内实现文生图、图生文、跨模态随机变体生成与结构保持的图像编辑，并在图文翻译和细胞命运建模任务上与噪声到数据扩散基线持平或更优。

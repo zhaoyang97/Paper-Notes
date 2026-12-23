@@ -13,17 +13,17 @@ tags:
   - "抽象解释"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Verifying Neural Network Robustness with Dual Perturbations
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duong_Verifying_Neural_Network_Robustness_with_Dual_Perturbations_CVPR_2026_paper.html)  
 **代码**: https://github.com/dynaroars/VeriDou  
 **领域**: 安全  
-**关键词**: 形式化验证, 鲁棒性, 卷积扰动, 对抗样本, 抽象解释
+**关键词**: 形式化验证, 鲁棒性, 卷积扰动, 对抗样本, 抽象解释  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/)  
 
 ## 一句话总结
 VeriDou 把"任意连续卷积扰动（如运动模糊各种角度）"和"逐像素独立噪声"合并成一个统一的扰动空间，编码成一层仿射网络前置到原网络上，让现成的 DNN 验证器（αβ-CROWN / Venus / NeuralSAT）能一次性验证这种"双重扰动"下的鲁棒性——结果发现很多被现有方法判为 100% 鲁棒的网络，在双重扰动下能找到高达 99% 的对抗样本。

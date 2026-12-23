@@ -13,18 +13,18 @@ tags:
   - "视觉-语言-动作模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12231](https://arxiv.org/abs/2610.12231)  
 **OpenReview**: [https://openreview.net/forum?id=fKq8qGzBwD](https://openreview.net/forum?id=fKq8qGzBwD)  
 **论文**: [Project Page](https://projects.thelabone.org/regression-policy/)  
 **领域**: 机器人  
-**关键词**: 机器人策略学习, 模仿学习, 异方差 Student-t 回归, 残差建模, 视觉-语言-动作模型
+**关键词**: 机器人策略学习, 模仿学习, 异方差 Student-t 回归, 残差建模, 视觉-语言-动作模型  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/)  
 
 ## 一句话总结
 本文从统计残差建模视角揭示了机器人模仿学习中 MSE 直接回归策略落后于扩散/流匹配生成式策略的根因——演示数据的动作残差具有输入依赖的尺度变化和重尾分布，并提出单次前向推理的异方差 Student-t 回归策略（HT-Policies），在多个仿真与真机基准上追平甚至超越生成式策略，同时实现最高 17.83 倍的整模型推理加速。

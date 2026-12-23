@@ -13,17 +13,17 @@ tags:
   - "解耦图编码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge
 
-**网页版**: [https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1022/)  
 **代码**: [https://github.com/ChenC2002/ReTA](https://github.com/ChenC2002/ReTA)  
 **领域**: 图学习  
-**关键词**: 电子健康记录 (EHR), 外部知识图谱, 拓扑增强, 强化学习, 解耦图编码
+**关键词**: 电子健康记录 (EHR), 外部知识图谱, 拓扑增强, 强化学习, 解耦图编码  
+**网页版**: [https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/)  
 
 ## 一句话总结
 针对传统医学知识图谱增强方法静态粗暴引入噪声与高昂推理开销的问题，ReTA 提出了一种基于强化学习的自适应时序图增强框架，通过离线精炼知识池并在每次就诊时按需决策执行特征级柔性注入、子图级刚性拓扑嫁接或自适应跳过，实现了临床预测精度与效率的双重突破。

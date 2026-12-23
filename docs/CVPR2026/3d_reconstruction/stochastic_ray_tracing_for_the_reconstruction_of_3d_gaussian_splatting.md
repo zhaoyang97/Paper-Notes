@@ -13,17 +13,17 @@ tags:
   - "重光照"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stochastic Ray Tracing for the Reconstruction of 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Stochastic_Ray_Tracing_for_the_Reconstruction_of_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 光线追踪, 随机估计, 可微渲染, 重光照
+**关键词**: 3D高斯泼溅, 光线追踪, 随机估计, 可微渲染, 重光照  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/)  
 
 ## 一句话总结
 把"光线追踪 3DGS 必须沿每条光线对所有相交高斯排序"这件昂贵的事，换成一个**无偏、无需排序的蒙特卡洛梯度估计器**，每条光线只采样极少数高斯就能反传梯度，从而在标准 3DGS 上追平光栅化的速度与质量、远超已有的排序式光线追踪，并把同一个估计器无缝扩展到带真实阴影光线的重光照 3DGS 重建。

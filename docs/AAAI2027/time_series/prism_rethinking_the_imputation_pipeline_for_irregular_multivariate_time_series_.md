@@ -13,16 +13,16 @@ tags:
   - "多变量预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting
 
-**网页版**: [https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/](https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.07577](https://arxiv.org/abs/2612.07577)  
 **领域**: 时间序列  
-**关键词**: 不规则时间序列、缺失值插补、时间点过程、潜状态、多变量预测
+**关键词**: 不规则时间序列、缺失值插补、时间点过程、潜状态、多变量预测  
+**网页版**: [https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/](https://papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/)  
 
 ## 一句话总结
 

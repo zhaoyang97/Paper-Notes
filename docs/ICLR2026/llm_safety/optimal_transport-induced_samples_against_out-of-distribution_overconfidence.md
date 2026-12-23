@@ -13,17 +13,17 @@ tags:
   - "OTIS"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Optimal Transport-Induced Samples against Out-of-Distribution Overconfidence
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/](https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21320](https://arxiv.org/abs/2601.21320)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: optimal transport, OOD overconfidence, singularity boundaries, confidence calibration, OTIS
+**关键词**: optimal transport, OOD overconfidence, singularity boundaries, confidence calibration, OTIS  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/](https://papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/)  
 
 ## 一句话总结
 

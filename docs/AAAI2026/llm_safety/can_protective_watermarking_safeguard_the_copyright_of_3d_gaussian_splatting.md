@@ -12,17 +12,17 @@ tags:
   - "HDBSCAN clustering"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/](https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.22262](https://arxiv.org/abs/2511.22262)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 3D Gaussian Splatting, watermark purification, copyright protection, HDBSCAN clustering
+**关键词**: 3D Gaussian Splatting, watermark purification, copyright protection, HDBSCAN clustering  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/](https://papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

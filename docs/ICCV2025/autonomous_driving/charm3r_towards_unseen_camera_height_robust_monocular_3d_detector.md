@@ -13,17 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CHARM3R: Towards Unseen Camera Height Robust Monocular 3D Detector
 
-**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.11185](https://arxiv.org/abs/2508.11185)  
 **代码**: [有](https://github.com/abhi1kumar/CHARM3R)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 相机高度鲁棒性, 深度估计外推, 地平面深度, 自动驾驶
+**关键词**: 单目3D检测, 相机高度鲁棒性, 深度估计外推, 地平面深度, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/)  
 
 ## 一句话总结
 

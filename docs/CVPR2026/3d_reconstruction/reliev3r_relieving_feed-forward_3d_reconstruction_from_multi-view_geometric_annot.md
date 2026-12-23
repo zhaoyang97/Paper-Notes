@@ -13,17 +13,17 @@ tags:
   - "无SfM训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reliev3R: Relieving Feed-forward 3D Reconstruction from Multi-View Geometric Annotations
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/](https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00548](https://arxiv.org/abs/2604.00548)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 前馈3D重建, 弱监督, 单目深度, 稀疏对应, 无SfM训练
+**关键词**: 前馈3D重建, 弱监督, 单目深度, 稀疏对应, 无SfM训练  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/](https://papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/)  
 
 ## 一句话总结
 

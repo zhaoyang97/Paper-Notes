@@ -12,16 +12,16 @@ tags:
   - "光照引导融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration
 
-**网页版**: [https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/)  
 **会议**: AAAI2027（录用为作者自报，未独立核实）  
 **arXiv**: [2608.10680](https://arxiv.org/abs/2608.10680)  
 **领域**: 目标检测  
 **关键词**: 可见光–红外检测、仿射配准、旋转边界框、光照引导融合  
+**网页版**: [https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/)  
 
 ## 一句话总结
 

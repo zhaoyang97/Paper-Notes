@@ -14,17 +14,17 @@ tags:
   - "策略树"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Doubly Robust Fusion of Many Treatments for Policy Learning
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2505.08092](https://arxiv.org/abs/2505.08092)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 个体化治疗规则, 治疗融合, 校准加权, 双重稳健, Fused Lasso, 策略树
+**关键词**: 个体化治疗规则, 治疗融合, 校准加权, 双重稳健, Fused Lasso, 策略树  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/)  
 
 ## 一句话总结
 

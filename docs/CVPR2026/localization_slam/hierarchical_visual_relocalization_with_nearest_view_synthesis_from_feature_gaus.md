@@ -13,17 +13,17 @@ tags:
   - "分层定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical Visual Relocalization with Nearest View Synthesis from Feature Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29185](https://arxiv.org/abs/2603.29185)  
 **代码**: [https://hqitao.github.io/SplatHLoc](https://hqitao.github.io/SplatHLoc)  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉重定位, 高斯溅射, 特征匹配, 新视角合成, 分层定位
+**关键词**: 视觉重定位, 高斯溅射, 特征匹配, 新视角合成, 分层定位  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/)  
 
 ## 一句话总结
 

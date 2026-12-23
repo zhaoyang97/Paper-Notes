@@ -13,17 +13,17 @@ tags:
   - "强化学习后训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Interactive Task Alignment as a POMDP
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.16412](https://arxiv.org/abs/2607.16412)  
 **OpenReview**: [https://openreview.net/forum?id=untGC2eNiN](https://openreview.net/forum?id=untGC2eNiN)  
 **领域**: LLM对齐  
-**关键词**: 任务对齐, POMDP, 交互式澄清, 不确定性消解, 强化学习后训练
+**关键词**: 任务对齐, POMDP, 交互式澄清, 不确定性消解, 强化学习后训练  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/)  
 
 ## 一句话总结
 本文将「在模糊需求下通过多轮对话确认用户真实任务」形式化为潜在任务空间上的 POMDP 评测与训练框架，揭示出当前主流 LLM 在购物、编程和专业工作场景下仅能恢复 22%–32% 的模糊意图（远低于人类的 48%），且 SFT/RL 后训练虽能大幅提升任务恢复率与置信度校准，仍显著落后于人类的交互沟通能力。

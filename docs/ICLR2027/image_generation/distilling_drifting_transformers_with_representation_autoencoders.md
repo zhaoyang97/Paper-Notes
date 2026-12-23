@@ -13,17 +13,17 @@ tags:
   - "内部漂移引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Distilling Drifting Transformers with Representation Autoencoders
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.15553](https://arxiv.org/abs/2606.15553)  
 **OpenReview**: [https://openreview.net/forum?id=OVMrRLGiPf](https://openreview.net/forum?id=OVMrRLGiPf)  
 **领域**: 图像生成  
-**关键词**: 表示自编码器, 漂移模型, 一步生成蒸馏, 流匹配, 内部漂移引导
+**关键词**: 表示自编码器, 漂移模型, 一步生成蒸馏, 流匹配, 内部漂移引导  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/)  
 
 ## 一句话总结
 本文提出 Drift-RAE，利用无需依赖教师 ODE 轨迹的漂移场（Drifting Field）在表示自编码器（RAE）潜空间中直接完成一步生成蒸馏，并结合基于 Diffusion-GAN 视角的三项改进与零额外开销的内部漂移引导（IDG），仅用 16 个 epoch 即在 ImageNet 256×256 上达到 1.48 FID。

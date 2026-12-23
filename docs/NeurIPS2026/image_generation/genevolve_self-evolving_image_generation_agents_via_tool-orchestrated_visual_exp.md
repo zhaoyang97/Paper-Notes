@@ -13,19 +13,19 @@ tags:
   - "多模态轨迹学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21605](https://arxiv.org/abs/2605.21605)  
 **OpenReview**: [https://openreview.net/forum?id=1wiUEkM8XE](https://openreview.net/forum?id=1wiUEkM8XE)  
 **论文**: [https://arxiv.org/abs/2605.21605](https://arxiv.org/abs/2605.21605)  
 **代码**: [https://ephemeral182.github.io/GenEvolve/](https://ephemeral182.github.io/GenEvolve/)  
 **领域**: 图像生成  
-**关键词**: 图像生成智能体, 工具编排, 视觉经验蒸馏, 在策略自蒸馏, 多模态轨迹学习
+**关键词**: 图像生成智能体, 工具编排, 视觉经验蒸馏, 在策略自蒸馏, 多模态轨迹学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/)  
 
 ## 一句话总结
 GenEvolve 将开放式图像生成重构为工具编排的多轮视觉轨迹学习任务，通过对比同请求下最佳与最差轨迹抽取五槽结构化视觉经验并注入特权教师分支，利用在策略自蒸馏与 GRPO 实现图像生成智能体的自演化。

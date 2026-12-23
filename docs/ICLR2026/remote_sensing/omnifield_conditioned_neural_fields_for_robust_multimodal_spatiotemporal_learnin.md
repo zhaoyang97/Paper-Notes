@@ -13,17 +13,17 @@ tags:
   - "噪声鲁棒"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniField: Conditioned Neural Fields for Robust Multimodal Spatiotemporal Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpWDZ3yTBn](https://openreview.net/forum?id=VpWDZ3yTBn)  
 **代码**: 待确认  
 **领域**: 遥感  
-**关键词**: 条件神经场、多模态融合、时空预测、传感器稀疏、噪声鲁棒
+**关键词**: 条件神经场、多模态融合、时空预测、传感器稀疏、噪声鲁棒  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/)  
 
 ## 一句话总结
 OmniField 把"科学观测数据"（气候、空气污染）建模成一个**以可用模态为条件的连续神经场**，用多模态串扰块（MCT）+ 迭代跨模态精修（ICMR）在解码前对齐异构信号，无需打网格或插值预处理就能统一做重建/插值/预测/跨模态预测，相对 8 个强基线平均降低 22.4% 误差，且在重度传感器噪声下几乎不掉点。

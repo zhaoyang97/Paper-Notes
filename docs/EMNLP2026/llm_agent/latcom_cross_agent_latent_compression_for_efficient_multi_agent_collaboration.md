@@ -13,16 +13,16 @@ tags:
   - "证据结构化训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LatCom: Cross-Agent Latent Compression for Efficient Multi-Agent Collaboration
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1068/)  
 **领域**: LLM Agent  
 **关键词**: 大语言模型智能体, 隐空间协作, 隐空间压缩, 跨智能体冗余, 证据结构化训练  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/)  
 
 ## 一句话总结
 LatCom 针对多智能体隐空间协作中直接传递隐状态导致的接收端上下文膨胀与跨智能体表征冗余问题，通过两阶段训练（单发送者可读性学习与多发送者融合学习）将多个发送者的连续隐状态轨迹压缩为固定槽位数量的紧凑消息，在保持相当任务精度的同时实现 2.46× 推理加速并减少 70.3% 输出 Token。

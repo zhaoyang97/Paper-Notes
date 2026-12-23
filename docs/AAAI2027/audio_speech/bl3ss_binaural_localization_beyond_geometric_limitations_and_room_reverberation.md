@@ -12,16 +12,16 @@ tags:
   - "对象槽"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation
 
-**网页版**: [https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/)  
 **会议**: AAAI2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.03887](https://arxiv.org/abs/2612.03887)  
 **领域**: 音频/语音  
 **关键词**: 双耳声源定位、头相关传递函数、室内混响、对象槽  
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/)  
 
 ## 一句话总结
 BL3SS 从双耳复数谱中先提取逐耳频谱线索，再自适应融合双耳信息，并用对象槽输出多个声源的位置和活动状态，在未见模拟房间及实测房间响应上降低了定位误差。

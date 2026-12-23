@@ -13,17 +13,17 @@ tags:
   - "多秘密隐藏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # All That Glitters Is Not Gold: Key-Secured 3D Secrets within 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CcxIDaTfLB](https://openreview.net/forum?id=CcxIDaTfLB)  
 **代码**: https://github.com/RY-Paper/KeySS  
 **领域**: 安全  
-**关键词**: 3D高斯泼溅, 隐写术, 密钥控制, 最优传输, 多秘密隐藏
+**关键词**: 3D高斯泼溅, 隐写术, 密钥控制, 最优传输, 多秘密隐藏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/)  
 
 ## 一句话总结
 KeySS 把"在一个 3DGS 封面场景里藏多个 3DGS 秘密场景"做成端到端可训练框架：用 CLIP 编码的密钥控制一个解码器把封面高斯直接变换成秘密高斯，错误密钥只会还原封面；同时发现高斯的不同属性对藏秘贡献并不相等（不透明度有用、球谐几乎无用），并提出 3D-Sinkhorn 距离在高斯参数空间里度量隐写隐蔽性，最终在重建保真度与抗检测安全性上都超过 GS-Hider。

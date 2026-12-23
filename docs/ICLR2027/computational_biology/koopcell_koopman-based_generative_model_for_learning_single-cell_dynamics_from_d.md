@@ -13,17 +13,17 @@ tags:
   - "细胞发育分支"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33350](https://arxiv.org/abs/2609.33350)  
 **OpenReview**: [https://openreview.net/forum?id=foEizau8LN](https://openreview.net/forum?id=foEizau8LN)  
 **领域**: 计算生物  
-**关键词**: Koopman 算子, 单细胞动力学, Mori-Zwanzig 形式, 分布快照, 细胞发育分支
+**关键词**: Koopman 算子, 单细胞动力学, Mori-Zwanzig 形式, 分布快照, 细胞发育分支  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/)  
 
 ## 一句话总结
 本文提出基于 Koopman-Mori-Zwanzig 理论的生成式动力学框架 KoopCell 及其记忆增强版 KoopCell-M，仅从时间稀疏且无细胞配对的单细胞分布快照中交替学习线性潜空间动力学与表征，并引入非马尔可夫记忆显式建模发育分支，在三个高维 scRNA-seq 数据集的外推任务上将平均 $W_2$ 误差较最强基线降低 2.0%–7.3%。

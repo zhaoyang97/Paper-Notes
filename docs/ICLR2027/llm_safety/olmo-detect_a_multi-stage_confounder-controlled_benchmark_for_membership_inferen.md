@@ -13,18 +13,18 @@ tags:
   - "OLMo 2"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02986](https://arxiv.org/abs/2610.02986)  
 **OpenReview**: [https://openreview.net/forum?id=YD3P9EI37h](https://openreview.net/forum?id=YD3P9EI37h)  
 **代码**: [https://github.com/LuckyDaydreamer/OLMo-Detect](https://github.com/LuckyDaydreamer/OLMo-Detect)  
 **领域**: LLM 安全  
-**关键词**: 成员推理攻击, 大语言模型隐私, 基准测试, 混淆变量控制, OLMo 2
+**关键词**: 成员推理攻击, 大语言模型隐私, 基准测试, 混淆变量控制, OLMo 2  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/)  
 
 ## 一句话总结
 本文基于全开源训练管线的 OLMo 2 构建了覆盖预训练、中训练与后训练三阶段、并在文本质量、时间范围与词汇分布上显式对齐且经严格 13-gram 过滤的成员推理基准 OLMo-Detect，系统评测 18 种攻防方法后揭示：消除混淆变量后现有最优攻击的 AUC 仅 0.68，可检测性主要由精选数学数据类型而非训练阶段驱动，且所有无监督方法对分布偏移均不鲁棒。

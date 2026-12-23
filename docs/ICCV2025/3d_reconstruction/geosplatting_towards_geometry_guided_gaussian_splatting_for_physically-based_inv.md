@@ -13,17 +13,17 @@ tags:
   - "网格引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GeoSplatting: Towards Geometry Guided Gaussian Splatting for Physically-based Inverse Rendering
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.24204](https://arxiv.org/abs/2410.24204)  
 **代码**: [项目页面](https://pku-vcl-geometry.github.io/GeoSplatting/)  
 **领域**: 重建与渲染  
-**关键词**: 逆渲染, 3D高斯泼溅, 材质分解, 环境光照, 网格引导
+**关键词**: 逆渲染, 3D高斯泼溅, 材质分解, 环境光照, 网格引导  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/)  
 
 ## 一句话总结
 

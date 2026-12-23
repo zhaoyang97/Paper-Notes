@@ -13,17 +13,17 @@ tags:
   - "兼容性缓存"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CORE-T: COherent REtrieval of Tables for Text-to-SQL
 
-**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.89/)  
 **代码**: [https://github.com/UKPLab/emnlp2026-core-t](https://github.com/UKPLab/emnlp2026-core-t)  
 **领域**: 信息检索/RAG  
-**关键词**: 表格检索, Text-to-SQL, 开放域检索, 模式连贯性, 兼容性缓存
+**关键词**: 表格检索, Text-to-SQL, 开放域检索, 模式连贯性, 兼容性缓存  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/)  
 
 ## 一句话总结
 针对真实跨数据库多表 Text-to-SQL 中稠密检索存在高干扰且破坏连接路径的瓶颈，CORE-T 提出了离线意图富化与键值约束兼容性缓存机制，在线通过单次大模型连贯子集选择与两阶段加性调整，在显著压缩候选表规模与大模型 Token 消耗的同时大幅提升多表 SQL 执行准确率。

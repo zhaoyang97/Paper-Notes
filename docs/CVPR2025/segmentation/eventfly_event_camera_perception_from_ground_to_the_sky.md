@@ -13,17 +13,17 @@ tags:
   - "对抗训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EventFly: Event Camera Perception from Ground to the Sky
 
-**网页版**: [https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19916](https://arxiv.org/abs/2503.19916)  
 **代码**: 有（[https://event-fly.github.io](https://event-fly.github.io)）  
 **领域**: 语义分割  
-**关键词**: 事件相机, 跨平台域适应, 语义分割, 数据混合, 对抗训练
+**关键词**: 事件相机, 跨平台域适应, 语义分割, 数据混合, 对抗训练  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/)  
 
 ## 一句话总结
 EventFly 提出了首个事件相机跨平台域适应框架，通过事件激活先验（EAP）识别高激活区域、EventBlend 混合源/目标域事件数据、EventMatch 双判别器对齐特征分布，在车辆→无人机→四足机器人三个平台间的语义分割任务上，相比 source-only 训练平均提升准确率 23.8%、mIoU 77.1%。

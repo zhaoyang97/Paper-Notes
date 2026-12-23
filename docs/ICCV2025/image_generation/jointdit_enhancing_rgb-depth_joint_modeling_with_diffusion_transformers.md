@@ -7,12 +7,10 @@ tags:
   - "图像生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JointDiT: Enhancing RGB-Depth Joint Modeling with Diffusion Transformers
-
-**网页版**: [https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://byungki-k.github.io/JointDiT/)
 - **领域**: 3D视觉
 - **关键词**: 扩散Transformer, RGB-Depth联合生成, 深度估计, 联合分布建模, Flow Matching
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/)
 
 ## 一句话总结
 JointDiT 基于 Flux 扩散 Transformer 构建 RGB-Depth 联合分布模型，通过自适应调度权重和非平衡时间步采样策略，使单一模型通过控制各模态的时间步即可灵活执行联合生成、深度估计和深度条件图像生成三种任务。

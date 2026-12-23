@@ -13,17 +13,17 @@ tags:
   - "F2 moment"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Skirting Additive Error Barriers for Private Turnstile Streams
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/](https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10360](https://arxiv.org/abs/2602.10360)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: differential privacy, continual release, turnstile stream, distinct elements, F2 moment
+**关键词**: differential privacy, continual release, turnstile stream, distinct elements, F2 moment  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/](https://papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/)  
 
 ## 一句话总结
 

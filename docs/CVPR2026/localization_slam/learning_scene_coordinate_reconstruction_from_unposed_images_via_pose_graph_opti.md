@@ -13,17 +13,17 @@ tags:
   - "ACE-Zero"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Scene Coordinate Reconstruction from Unposed Images via Pose Graph Optimization
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/](https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tse_Learning_Scene_Coordinate_Reconstruction_from_Unposed_Images_via_Pose_Graph_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 场景坐标回归, 位姿图优化, 无监督SfM, 不确定度建模, ACE-Zero
+**关键词**: 场景坐标回归, 位姿图优化, 无监督SfM, 不确定度建模, ACE-Zero  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/](https://papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/)  
 
 ## 一句话总结
 在无监督场景坐标回归框架 ACE-Zero 之上引入位姿图优化（PGO），用预测出的场景坐标自动构边、再用对极+光流双几何先验给每条边估置信度做加权全局优化，把原本只做局部精化、容易漂移的相机位姿拉到全局一致，PSNR 追平甚至超过 COLMAP，且重建时间从 38h 压到 30min。

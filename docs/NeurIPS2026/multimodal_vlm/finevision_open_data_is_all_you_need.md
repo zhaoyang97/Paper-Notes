@@ -13,17 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FineVision: Open Data Is All You Need
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.17269](https://arxiv.org/abs/2510.17269)  
 **代码**: [https://github.com/huggingface/large-scale-image-deduplication](https://github.com/huggingface/large-scale-image-deduplication)  
 **领域**: 多模态大模型  
-**关键词**: 多模态数据集、数据清洗去重、基准去污染、GUI动作空间统一、视觉语言模型
+**关键词**: 多模态数据集、数据清洗去重、基准去污染、GUI动作空间统一、视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/)  
 
 ## 一句话总结
 FineVision 整合并清洗了 200 余个公开多模态数据源，构建包含 2430 万样本、8890 万对话轮次和统一 GUI 动作空间的开源多模态指令微调数据集，并在严格基准去污染后全面超越同规模开源数据混合。

@@ -13,17 +13,17 @@ tags:
   - "additive valuations"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EFX and PO Allocation Exists for Two Types of Goods
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.03438](https://arxiv.org/abs/2601.03438)  
 **代码**: 无（理论工作）  
 **领域**: 安全  
 **关键词**: fair division, EFX, Pareto optimality, indivisible goods, additive valuations  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/)  
 
 ## 一句话总结
 

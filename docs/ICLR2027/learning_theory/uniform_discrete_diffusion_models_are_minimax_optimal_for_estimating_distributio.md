@@ -13,17 +13,17 @@ tags:
   - "KL 散度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07655](https://arxiv.org/abs/2610.07655)  
 **OpenReview**: [https://openreview.net/forum?id=86fbF6dWZt](https://openreview.net/forum?id=86fbF6dWZt)  
 **领域**: 学习理论  
-**关键词**: 均匀离散扩散模型, 有效支撑规模, 极小极大最优性, 总变差距离, KL 散度
+**关键词**: 均匀离散扩散模型, 有效支撑规模, 极小极大最优性, 总变差距离, KL 散度  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/)  
 
 ## 一句话总结
 本文以样本量自适应的「有效支撑规模」$\mathfrak{s}_n(P_0)$ 刻画离散数据分布的内在复杂度，证明均匀离散扩散模型在总变差（TV）损失下达到极小极大最优速率 $\mathcal{O}(\sqrt{\mathfrak{s}_n(P_0)/n})$，并在早停时间 $\delta=1/n$ 下以仅差一个 $\log n$ 因子的速率达到 KL 散度极小极大下界，从而摆脱对环境状态空间规模 $K^d$ 的多项式依赖。

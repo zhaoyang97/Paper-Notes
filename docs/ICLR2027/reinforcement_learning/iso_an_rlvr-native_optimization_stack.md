@@ -13,17 +13,17 @@ tags:
   - "优化器设计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ISO: An RLVR-Native Optimization Stack
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.19331](https://arxiv.org/abs/2607.19331)  
 **OpenReview**: [https://openreview.net/forum?id=7TlYUWak6o](https://openreview.net/forum?id=7TlYUWak6o)  
 **领域**: 强化学习  
-**关键词**: RLVR, 等谱优化, Stiefel 流形, 模型合并, 优化器设计
+**关键词**: RLVR, 等谱优化, Stiefel 流形, 模型合并, 优化器设计  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/)  
 
 ## 一句话总结
 本文通过功能性干预证实了 RLVR 中的“谱继承”现象（基础模型奇异值谱可复用，新能力主要通过左右奇异基适配获得），据此提出面向 RLVR 的等谱优化技术栈 ISO，涵盖无需采样与训练的离线专家合并器 ISO-Merger 以及固定谱在线优化器 ISO-Optimizer，在数学推理、代码生成与多专家合并任务上全面超越基线，并在 Qwen3-4B-Base 上以 1.5 倍更少的更新步数和 34% 更短的训练时间追平 AdamW 最终精度、在 400 步时高出 2.2 个百分点。

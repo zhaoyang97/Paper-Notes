@@ -13,17 +13,17 @@ tags:
   - "经验批处理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding the Challenges in Iterative Generative Optimization with LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/](https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.23994](https://arxiv.org/abs/2603.23994)  
 **代码**: [https://github.com/ameliakuang/LLM-Game-Playing-Agents](https://github.com/ameliakuang/LLM-Game-Playing-Agents)  
 **领域**: LLM Agent  
-**关键词**: 大模型生成式优化, 学习闭环, 起始工件, 信用分配视界, 经验批处理
+**关键词**: 大模型生成式优化, 学习闭环, 起始工件, 信用分配视界, 经验批处理  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/](https://papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/)  
 
 ## 一句话总结
 系统剖析基于大语言模型进行代码、工作流与提示词迭代自演化（生成式优化）在实际落地中的脆弱性根源，形式化定义了系统初始化（起始工件）与学习上下文构建（信用分配视界、经验批处理）三大隐式设计决策对优化成败的决定性影响，并给出了实用工程准则。

@@ -13,17 +13,17 @@ tags:
   - "parameter sharing"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Croppable Knowledge Graph Embedding
 
-**网页版**: [https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.02779](https://arxiv.org/abs/2407.02779)  
 **代码**: 基于 OpenKE 框架实现  
 **领域**: 图学习  
-**关键词**: knowledge graph embedding, croppable model, mutual learning, multi-dimensional, parameter sharing
+**关键词**: knowledge graph embedding, croppable model, mutual learning, multi-dimensional, parameter sharing  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
 
 ## 一句话总结
 提出 MED 框架训练"可裁剪"知识图谱嵌入——一次训练同时优化 64 个不同维度的子模型（共享嵌入前缀），通过互学习、进化改进和动态损失权重，各维度子模型直接裁剪使用即超越独立训练和蒸馏方法，训练速度快 10 倍。

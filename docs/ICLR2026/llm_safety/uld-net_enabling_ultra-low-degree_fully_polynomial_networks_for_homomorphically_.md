@@ -13,17 +13,17 @@ tags:
   - "隐私保护推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ULD-Net: Enabling Ultra-Low-Degree Fully Polynomial Networks for Homomorphically Encrypted Inference
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jngc6oTe8R](https://openreview.net/forum?id=Jngc6oTe8R)  
 **代码**: https://github.com/xiexi51/ULD-Net  
 **领域**: 安全  
-**关键词**: 同态加密, 全多项式网络, 超低次多项式, 归一化, 隐私保护推理
+**关键词**: 同态加密, 全多项式网络, 超低次多项式, 归一化, 隐私保护推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/)  
 
 ## 一句话总结
 ULD-Net 提出一套从零训练「全多项式网络」的方法，用只含加法和乘法的归一化层 PolyNorm 把激活值稳稳压在良态区间，从而首次让乘法深度 ≤3 的超低次全多项式模型扩展到 ViT/ImageNet 规模（ViT-Small 在 ImageNet 上 76.70% top-1），并相比此前 SOTA 取得 2.76× 的同态加密推理加速。

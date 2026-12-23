@@ -13,17 +13,17 @@ tags:
   - "连接器语义"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BrickNet: Graph-Backed Generative Brick Assembly
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22984](https://arxiv.org/abs/2604.22984)  
 **代码**: https://kulits.github.io/BrickNet (项目主页，数据集与模型公开)  
 **领域**: 3D生成与编辑  
-**关键词**: LEGO 积木装配, 图参数化, 自回归生成, LDraw 数据集, 连接器语义
+**关键词**: LEGO 积木装配, 图参数化, 自回归生成, LDraw 数据集, 连接器语义  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/)  
 
 ## 一句话总结
 本文把 LEGO 积木的搭建序列当作"程序"让 LLM 自回归生成，关键是放弃直接回归每块砖的 6-DoF 坐标、改用一种以"连接关系"为一等公民的图支撑参数化（生成树），配合首次构建的 32 万样本大规模人工设计 LDraw 数据集 BrickNet，使生成序列的连通有效步数从 < 50 步提升到 94+ 步。

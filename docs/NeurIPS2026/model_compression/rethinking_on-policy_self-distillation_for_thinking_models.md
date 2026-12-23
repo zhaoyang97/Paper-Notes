@@ -13,17 +13,17 @@ tags:
   - "测试期搜索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking On-Policy Self-Distillation for Thinking Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.05184](https://arxiv.org/abs/2607.05184)  
 **OpenReview**: [https://openreview.net/forum?id=TQYJEnjfUC](https://openreview.net/forum?id=TQYJEnjfUC)  
 **领域**: 模型压缩  
-**关键词**: 在策略自蒸馏, 思考模型, 特权上下文, 分叉抑制, 测试期搜索
+**关键词**: 在策略自蒸馏, 思考模型, 特权上下文, 分叉抑制, 测试期搜索  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/)  
 
 ## 一句话总结
 揭示了基于特权上下文的在策略自蒸馏（OPSD）会严重损害思考模型（Thinking Models）的长思维链推理性能，其根本机制在于特权教师对思维分叉点（Forking Positions）施加负向惩罚，导致模型丧失了回溯、自纠错与探索等关键测试期搜索能力（分叉抑制）。

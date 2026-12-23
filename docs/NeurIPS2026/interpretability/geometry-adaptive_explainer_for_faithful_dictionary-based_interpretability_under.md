@@ -13,18 +13,18 @@ tags:
   - "正交普氏分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometry-Adaptive Explainer for Faithful Dictionary-Based Interpretability under Distribution Shift
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21849](https://arxiv.org/abs/2605.21849)  
 **OpenReview**: [https://openreview.net/forum?id=hZQ6hH0lDD](https://openreview.net/forum?id=hZQ6hH0lDD)  
 **代码**: [https://github.com/MLAI-Yonsei/GAE](https://github.com/MLAI-Yonsei/GAE)  
 **领域**: 可解释性  
-**关键词**: 机械可解释性, 稀疏自编码器, 分布偏移, 忠实度差距, 正交普氏分析
+**关键词**: 机械可解释性, 稀疏自编码器, 分布偏移, 忠实度差距, 正交普氏分析  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/)  
 
 ## 一句话总结
 针对分布偏移导致字典解释器特征空间与模型真实激活子空间失配的问题，本文形式化了忠实度差距并证明其受二阶矩偏移上界约束，提出了无需梯度反传与微调的几何自适应解释器（GAE），利用少量无标签数据在闭式解下完成子空间正交对齐与受约束解码器重拟合。

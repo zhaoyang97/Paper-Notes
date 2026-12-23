@@ -13,17 +13,17 @@ tags:
   - "强化学习奖励"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reward Forcing: Efficient Streaming Video Generation with Rewarded Distribution Matching Distillation
 
-**网页版**: [https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/](https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Reward_Forcing_Efficient_Streaming_Video_Generation_with_Rewarded_Distribution_Matching_CVPR_2026_paper.html)  
 **代码**: [项目页 reward-forcing.github.io](https://reward-forcing.github.io/)  
 **领域**: 视频生成 / 扩散模型  
 **关键词**: 流式视频生成, 蒸馏, 注意力 sink, 分布匹配, 强化学习奖励  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/](https://papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/)  
 
 ## 一句话总结
 Reward Forcing 把双向视频扩散模型蒸馏成几步自回归学生模型，用 EMA-Sink 压缩历史上下文防止"复制初始帧"、用 Re-DMD 把分布匹配梯度按运动质量奖励加权偏向高动态样本，在单张 H100 上以 23.1 FPS 实时生成高质量流式视频，VBench 总分超过所有同规模 baseline。

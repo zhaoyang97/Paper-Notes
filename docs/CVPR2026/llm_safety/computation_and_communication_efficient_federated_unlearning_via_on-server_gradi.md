@@ -13,17 +13,17 @@ tags:
   - "Privacy"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.13795](https://arxiv.org/abs/2603.13795)  
 **代码**: 论文声明可复现但未提供公开链接  
 **领域**: 安全  
-**关键词**: Federated Unlearning, Gradient Conflict, Causal Disentanglement, On-server Aggregation, Privacy
+**关键词**: Federated Unlearning, Gradient Conflict, Causal Disentanglement, On-server Aggregation, Privacy  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/)  
 
 ## 一句话总结
 

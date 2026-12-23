@@ -13,17 +13,17 @@ tags:
   - "缓存模拟损失"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.11192](https://arxiv.org/abs/2602.11192)  
 **OpenReview**: [https://openreview.net/forum?id=j2MT0hGQPt](https://openreview.net/forum?id=j2MT0hGQPt)  
 **领域**: LLM效率  
-**关键词**: 混合专家模型, 专家卸载, 路由局部性, 内存高效推理, 缓存模拟损失
+**关键词**: 混合专家模型, 专家卸载, 路由局部性, 内存高效推理, 缓存模拟损失  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/)  
 
 ## 一句话总结
 MELINOE 在部署前通过缓存模拟损失与排序匹配损失微调 MoE 路由器，并配合轻量级提示词条件专家预测器与 INT4 量化常驻缓存，将单序列路由高度集中于少数偏好专家，在不掉点甚至提升下游任务效果的前提下，实现相对高效卸载基线 1.2–3×、相对高传输基线最高 14.7× 的吞吐提升。

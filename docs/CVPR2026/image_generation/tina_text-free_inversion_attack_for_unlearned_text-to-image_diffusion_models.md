@@ -13,12 +13,10 @@ tags:
   - "Adversarial Attack"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models
-
-**网页版**: [https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/)  
 
 ## 基本信息
 
@@ -27,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/qianlong0502/TINA)  
 **领域**: 图像生成 / AI安全 / 概念擦除攻击  
 **关键词**: Concept Erasure, Machine Unlearning, DDIM Inversion, Text-to-Image Diffusion, Adversarial Attack  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/)  
 
 ## 一句话总结
 

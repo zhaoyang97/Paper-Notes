@@ -13,17 +13,17 @@ tags:
   - "点云-RGB融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # G2SF: Geometry-Guided Score Fusion for Multimodal Industrial Anomaly Detection
 
-**网页版**: [https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10091](https://arxiv.org/abs/2503.10091)  
 **代码**: [GitHub](https://github.com/ctaoaa/G2SF)  
 **领域**: 自监督学习  
-**关键词**: 多模态异常检测, 度量学习, 各向异性距离, 工业检测, 点云-RGB融合
+**关键词**: 多模态异常检测, 度量学习, 各向异性距离, 工业检测, 点云-RGB融合  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/)  
 
 ## 一句话总结
 

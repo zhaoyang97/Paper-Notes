@@ -13,17 +13,17 @@ tags:
   - "低秩梯度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LangRef3DGS: Natural Language-Guided 3D Referential Segmentation from Partial Observations via 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_LangRef3DGS_Natural_Language-Guided_3D_Referential_Segmentation_from_Partial_Observations_via_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tap12345/LangGS （有）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯泼溅, 语言引导分割, 开放词表, 狄利克雷过程, 低秩梯度
+**关键词**: 3D高斯泼溅, 语言引导分割, 开放词表, 狄利克雷过程, 低秩梯度  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/)  
 
 ## 一句话总结
 在 3D Gaussian Splatting 表示上构建一个语义连续场，用狄利克雷过程自动发现新类、用梯度低秩约束压缩语义特征、再用图对比损失把零散候选组织成"不可见类"，从而在 RGB-D 视角稀疏/遮挡的部分观测条件下，依然能按自然语言提示稳健地做开放词表 3D 分割。

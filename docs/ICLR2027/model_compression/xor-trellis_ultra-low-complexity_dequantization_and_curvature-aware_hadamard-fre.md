@@ -13,17 +13,17 @@ tags:
   - "FP4 反量化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # XOR-Trellis: Ultra-Low-Complexity Dequantization and Curvature-Aware Hadamard-Free LLM Quantization
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00432](https://arxiv.org/abs/2610.00432)  
 **OpenReview**: [https://openreview.net/forum?id=bITW1JwxpG](https://openreview.net/forum?id=bITW1JwxpG)  
 **领域**: 模型压缩  
-**关键词**: 模型量化, 网格编码量化, 无旋转量化, 二阶曲率感知, FP4 反量化
+**关键词**: 模型量化, 网格编码量化, 无旋转量化, 二阶曲率感知, FP4 反量化  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/)  
 
 ## 一句话总结
 本文面向大语言模型极低比特权重量化，提出硬件友好的 XOR-Trellis FP4 反量化器与基于 LDL 分解对角曲率的无 Hadamard 旋转 Viterbi 路径优化，在约 2.25 bit 下实现了极简并行反量化并超越带旋转的 QTIP/YAQA/LLVQ 基线。

@@ -14,17 +14,17 @@ tags:
   - "上下文学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Causal Interventions on Continuous Variables: A Case Study on Verb Bias in Steering LLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.989/)  
 **代码**: [https://github.com/herbert-zhou/contVar_intervention_ICL.git](https://github.com/herbert-zhou/contVar_intervention_ICL.git)  
 **领域**: 可解释性  
-**关键词**: 因果干预, 连续变量, 转向向量, 动词偏置, 上下文学习
+**关键词**: 因果干预, 连续变量, 转向向量, 动词偏置, 上下文学习  
+**网页版**: [https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/)  
 
 ## 一句话总结
 本文提出了一种在语言模型表征中对连续变量执行因果干预的通用方法，以心理语言学中的动词偏置为切入点，证明了 steering vectors 编码了连续偏置并能因果调控句法偏好，同时揭示出 steering vectors 虽包含误差信号但在前向传播中未能自然复现基于误差驱动的上下文学习动态更新。

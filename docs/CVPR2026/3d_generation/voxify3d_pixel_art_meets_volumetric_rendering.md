@@ -13,17 +13,17 @@ tags:
   - "Gumbel-Softmax 离散量化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Voxify3D: Pixel Art Meets Volumetric Rendering
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.07834](https://arxiv.org/abs/2512.07834)  
 **代码**: [项目主页](https://yichuanh.github.io/Voxify-3D/)  
 **领域**: 3D生成与编辑  
-**关键词**: 体素艺术, 体渲染, DVGO, 正交投影监督, Gumbel-Softmax 离散量化
+**关键词**: 体素艺术, 体渲染, DVGO, 正交投影监督, Gumbel-Softmax 离散量化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/)  
 
 ## 一句话总结
 把 3D mesh 转成"乐高/像素块"风格体素艺术：用一个可微的两阶段体素辐射场，先用 DVGO 学出粗几何与颜色，再用六视图正交渲染的像素画监督 + patch 级 CLIP 语义损失 + 调色板约束的 Gumbel-Softmax 离散颜色优化，端到端产出语义清晰、色块干净、可控抽象度（2-8 色、20×-50× 分辨率）的体素艺术（CLIP-IQA 37.12，77.90% 用户偏好）。

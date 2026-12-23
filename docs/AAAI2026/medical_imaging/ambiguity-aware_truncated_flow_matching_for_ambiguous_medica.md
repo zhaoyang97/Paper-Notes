@@ -13,17 +13,17 @@ tags:
   - "语义一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ambiguity-aware Truncated Flow Matching for Ambiguous Medical Image Segmentation
 
-**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06857v2](https://arxiv.org/abs/2511.06857v2)  
 **代码**: [https://github.com/PerceptionComputingLab/ATFM](https://github.com/PerceptionComputingLab/ATFM)  
 **领域**: 医学图像  
 **关键词**: 模糊医学图像分割, 截断扩散模型, Flow Matching, 高斯截断表示, 语义一致性  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/)  
 
 ## 一句话总结
 

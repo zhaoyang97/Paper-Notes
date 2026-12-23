@@ -13,17 +13,17 @@ tags:
   - "scene graph"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HouseLayout3D: A Benchmark and Training-Free Baseline for 3D Layout Estimation in the Wild
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02450](https://arxiv.org/abs/2512.02450)  
 **代码**: [https://houselayout3d.github.io](https://houselayout3d.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D layout estimation, multi-floor buildings, benchmark, training-free, scene graph
+**关键词**: 3D layout estimation, multi-floor buildings, benchmark, training-free, scene graph  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/)  
 
 ## 一句话总结
 

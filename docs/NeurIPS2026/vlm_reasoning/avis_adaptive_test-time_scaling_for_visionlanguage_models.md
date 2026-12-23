@@ -13,12 +13,11 @@ tags:
   - "自洽性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AVIS: Adaptive Test-Time Scaling for Vision–Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11576](https://arxiv.org/abs/2606.11576)  
 **OpenReview**: [https://openreview.net/forum?id=k6TG2sm2Hc](https://openreview.net/forum?id=k6TG2sm2Hc)  
@@ -26,6 +25,7 @@ tags:
 **代码**: [https://avis-vlm.github.io/](https://avis-vlm.github.io/)  
 **领域**: VLM Reasoning  
 **关键词**: 视觉语言模型, 测试时缩放, 视觉Token剪枝, 自适应推理, 自洽性采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/)  
 
 ## 一句话总结
 针对视觉语言模型测试时长思维链推理带来的显存与计算开销激增，本文提出 AVIS 框架，在共享 Prefill 架构下通过无训练的 $O(N)$ 键多样性剪枝压缩视觉上下文，并利用轻量难度预测器自适应调配推理采样路径数，在显著降低 FLOPs 和延迟的同时全面超越基线准确率。

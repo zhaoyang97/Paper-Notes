@@ -13,17 +13,17 @@ tags:
   - "纹理生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Anime-Ready: Controllable 3D Anime Character Generation with Body-Aligned Component-Wise Garment Modeling
 
-**网页版**: [https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BRoAjhYWoQ](https://openreview.net/forum?id=BRoAjhYWoQ)  
 **代码**: 待确认  
 **领域**: 人体理解  
 **关键词**: 3D角色生成, 动漫角色, 可动画人体模型, 部件式服饰建模, 纹理生成  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/)  
 
 ## 一句话总结
 Anime-Ready 把文本或单图先规范到 A-pose 动漫角色图，再用 Anime-SMPL、身体对齐的部件式服饰 DiT 和分组件纹理生成，把 3D 动漫角色从“看起来像”推进到带骨骼、可换装、可表情控制的动画可用资产。

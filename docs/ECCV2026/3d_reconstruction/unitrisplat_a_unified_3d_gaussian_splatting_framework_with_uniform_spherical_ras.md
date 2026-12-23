@@ -13,17 +13,17 @@ tags:
   - "跨相机泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniTriSplat: A Unified 3D Gaussian Splatting Framework with Uniform Spherical Rasterization for Universal Cameras
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29794](https://arxiv.org/abs/2606.29794)  
 **代码**: 项目页 [https://yipengzhu0809.github.io/UniTriSplat/](https://yipengzhu0809.github.io/UniTriSplat/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 全景重建, HEALPix球面离散化, 鱼眼相机, 跨相机泛化
+**关键词**: 3D高斯泼溅, 全景重建, HEALPix球面离散化, 鱼眼相机, 跨相机泛化  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/)  
 
 ## 一句话总结
 把 3D Gaussian Splatting 的光栅化从「针对某一类相机的平面投影」搬到「单位球面上的 HEALPix 等面积网格」，用一套 camera-agnostic 的球面光栅器统一支持透视 / 鱼眼 / 全景相机，既消除了等距柱状投影的极区过采样、又拿到了稳定的跨相机泛化。

@@ -15,17 +15,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.13444](https://arxiv.org/abs/2602.13444)  
 **代码**: [https://huajian-zeng.github.io/projects/flowhoi](https://huajian-zeng.github.io/projects/flowhoi)  
 **领域**: 机器人  
-**关键词**: 流匹配, 人物交互 (HOI), 灵巧操纵, 3D 高斯泼溅, 具身智能
+**关键词**: 流匹配, 人物交互 (HOI), 灵巧操纵, 3D 高斯泼溅, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/)  
 
 ## 一句话总结
 FlowHOI 提出了首个解耦几何抓取与语义操纵的双阶段条件流匹配 (Flow Matching) 框架，结合第一人称视频高保真重建先验与 3D 高斯场景特征，实现了物理逼真、语义对齐的人手-物体交互生成，推理速度达扩散基线的 40 倍。

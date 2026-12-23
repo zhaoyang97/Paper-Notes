@@ -13,17 +13,17 @@ tags:
   - "图像分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CF³: Compact and Fast 3D Feature Fields
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05254](https://arxiv.org/abs/2508.05254)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D Gaussian Splatting, Feature Field, Sparsification, Feature Compression, Open-Vocabulary Segmentation
+**关键词**: 3D Gaussian Splatting, Feature Field, Sparsification, Feature Compression, Open-Vocabulary Segmentation  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/)  
 
 ## 一句话总结
 

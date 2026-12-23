@@ -13,17 +13,17 @@ tags:
   - "多粒度伪标签"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diffuse2Seg: Diffusion Models Can Segment Anything Without Supervision
 
-**网页版**: [https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.06491](https://arxiv.org/abs/2609.06491)  
 **OpenReview**: [https://openreview.net/forum?id=JOTNFTxGnP](https://openreview.net/forum?id=JOTNFTxGnP)  
 **领域**: 语义分割  
-**关键词**: 无监督实例分割, 开放世界实体分割, 扩散模型, 自注意力图传播, 多粒度伪标签
+**关键词**: 无监督实例分割, 开放世界实体分割, 扩散模型, 自注意力图传播, 多粒度伪标签  
+**网页版**: [https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/)  
 
 ## 一句话总结
 Diffuse2Seg 首次利用冻结的文生图扩散模型自注意力矩阵，通过保边非线性 $p$-Laplacian 点提示传播与层级凝聚聚类，在无需任何人工标注与微调的情况下自动生成稠密多粒度实例伪标签，并结合两轮自训练将其蒸馏至轻量 Mask2Former，在五个跨域伪标签基准上领先 UnSAM 4.3-7.1 p.p.，且在零样本与半监督开放世界实体分割中均刷新无监督 SOTA。

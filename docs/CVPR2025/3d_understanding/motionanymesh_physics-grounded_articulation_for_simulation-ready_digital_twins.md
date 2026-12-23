@@ -13,17 +13,17 @@ tags:
   - "物理约束优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MotionAnyMesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12936](https://arxiv.org/abs/2603.12936)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 铰接物体建模, 数字孪生, URDF生成, VLM推理, 物理约束优化
+**关键词**: 铰接物体建模, 数字孪生, URDF生成, VLM推理, 物理约束优化  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/)  
 
 ## 一句话总结
 提出 MotionAnyMesh，一种零样本框架，通过 SP4D 运动学先验引导 VLM 推理消除幻觉 + 物理约束轨迹优化保证无碰撞，将静态3D网格自动转化为仿真可用的铰接数字孪生，物理可执行率达 87%，是现有最好方法的近两倍。

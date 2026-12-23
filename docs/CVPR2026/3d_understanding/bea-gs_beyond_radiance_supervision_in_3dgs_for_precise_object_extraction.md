@@ -13,17 +13,17 @@ tags:
   - "占据先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BEA-GS: BEyond RAdiance Supervision in 3DGS for Precise Object Extraction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.09662](https://arxiv.org/abs/2605.09662)  
 **代码**: 无（论文未公开）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D Gaussian Splatting, 物体提取, 语义分割, 边界损失, 占据先验
+**关键词**: 3D Gaussian Splatting, 物体提取, 语义分割, 边界损失, 占据先验  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/)  
 
 ## 一句话总结
 针对 3DGS 场景里"物体提取后冒出隐藏高斯尖刺"的痛点，BEA-GS 在 2DGS 优化中加了两个互补损失——可见区的 2D 边界损失（沿光栅化传梯度，把越界高斯推回边界）和非可见区的 3D 占据损失（绕过光栅化、直接对体素先验里"无支撑"的高斯采样点惩罚），在 4 个数据集 6 个指标上拿到迄今最干净的物体边界。

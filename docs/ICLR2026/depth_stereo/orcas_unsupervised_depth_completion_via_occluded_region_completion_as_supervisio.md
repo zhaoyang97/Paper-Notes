@@ -13,17 +13,17 @@ tags:
   - "Structure-from-Motion"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ORCaS: Unsupervised Depth Completion via Occluded Region Completion as Supervision
 
-**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2skNLbrfF](https://openreview.net/forum?id=v2skNLbrfF)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 深度补全, 无监督学习, 遮挡区域补全, 归纳偏置, Structure-from-Motion
+**关键词**: 深度补全, 无监督学习, 遮挡区域补全, 归纳偏置, Structure-from-Motion  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/)  
 
 ## 一句话总结
 ORCaS 让无监督深度补全模型在训练时去预测「输入视角看不见、相邻视角才可见」的遮挡区域特征，以此强迫模型学到一种关于 3D 物体形状的归纳偏置，从而在 VOID1500 / NYUv2 上平均超过此前最优方法 8.91%，并在跨数据集泛化和稀疏输入上大幅领先。

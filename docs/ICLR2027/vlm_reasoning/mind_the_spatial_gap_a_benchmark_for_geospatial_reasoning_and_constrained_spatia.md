@@ -13,17 +13,17 @@ tags:
   - "空间基准测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mind the Spatial Gap: A Benchmark for Geospatial Reasoning and Constrained Spatial Editing
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12881](https://arxiv.org/abs/2610.12881)  
 **OpenReview**: [https://openreview.net/forum?id=U3XQbRi1eq](https://openreview.net/forum?id=U3XQbRi1eq)  
 **领域**: VLM Reasoning  
-**关键词**: 地理空间推理, 约束空间编辑, 多模态大语言模型, GeoJSON, 空间基准测试
+**关键词**: 地理空间推理, 约束空间编辑, 多模态大语言模型, GeoJSON, 空间基准测试  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/)  
 
 ## 一句话总结
 本文提出面向真实城市地理数据的评测基准 GeoSpatialBench，在统一 GIS 语义体系下将 28 类空间关系的问答与约束空间编辑结合起来，并系统揭示了前沿多模态大语言模型在“地图视觉 vs. 结构化矢量”、“定量度量计算”以及“被动识别 vs. 主动编辑”上的显著能力鸿沟。

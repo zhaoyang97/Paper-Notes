@@ -7,17 +7,17 @@ tags:
   - "安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ProbLog4Fairness: A Neurosymbolic Approach to Modeling and Mitigating Bias
 
-- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/](https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/)
 - **会议**: AAAI 2026
 - **arXiv**: [2511.09768](https://arxiv.org/abs/2511.09768)
 - **代码**: 未提供
 - **领域**: AI安全
 - **关键词**: 算法公平性, 神经符号AI, 概率逻辑编程, 偏差建模, DeepProbLog
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/](https://papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/)
 
 ## 一句话总结
 

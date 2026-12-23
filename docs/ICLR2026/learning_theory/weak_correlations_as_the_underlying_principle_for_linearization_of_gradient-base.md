@@ -14,17 +14,17 @@ tags:
   - "SGD动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Weak Correlations as the Underlying Principle for Linearization of Gradient-Based Learning Systems
 
-**网页版**: [https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vokk8t1gnp](https://openreview.net/forum?id=vokk8t1gnp)  
 **代码**: 有（论文称实验代码已开源）  
 **领域**: 学习理论 / 训练动力学  
-**关键词**: 弱导数相关, NTK线性化, 随机张量渐近, 宽神经网络, SGD动力学
+**关键词**: 弱导数相关, NTK线性化, 随机张量渐近, 宽神经网络, SGD动力学  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/)  
 
 ## 一句话总结
 本文提出“弱导数相关”是梯度学习系统出现参数空间线性化的根本判据：只要初始化处一阶导数与高阶导数的相关随宽度衰减，训练动力学就会靠近 NTK 线性模型，并且这种偏离可在 SGD 训练过程中得到宽度相关的上界。

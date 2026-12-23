@@ -13,17 +13,17 @@ tags:
   - "意图阶段标注"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12925](https://arxiv.org/abs/2605.12925)  
 **OpenReview**: [https://openreview.net/forum?id=uHjkDW1QfY](https://openreview.net/forum?id=uHjkDW1QfY)  
 **领域**: LLM Agent  
-**关键词**: 软件工程智能体, 过程级评测, 侥幸通过, 前缀树接收器, 意图阶段标注
+**关键词**: 软件工程智能体, 过程级评测, 侥幸通过, 前缀树接收器, 意图阶段标注  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/)  
 
 ## 一句话总结
 针对软件工程智能体仅凭最终补丁是否通过测试的“结果二元论”弊端，本文提出首个过程级评测框架 AgentLens 与基准数据集 AgentLens-Bench，利用前缀树接收器融合多正确解空间并结合上下文感知意图建模，揭示出高达 10.7% 的通过用例实为充斥盲目重试与缺失验证的“侥幸通过”。

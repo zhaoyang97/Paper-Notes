@@ -13,18 +13,18 @@ tags:
   - "过程奖励"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Anti-Self-Distillation for Reasoning RL via Pointwise Mutual Information
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11609](https://arxiv.org/abs/2605.11609)  
 **OpenReview**: [https://openreview.net/forum?id=m54c3b8Evb](https://openreview.net/forum?id=m54c3b8Evb)  
 **代码**: [https://github.com/FloyedShen/AntiSD](https://github.com/FloyedShen/AntiSD)  
 **领域**: Reasoning  
-**关键词**: 强化学习, 自蒸馏, 点互信息, 推理模型, 过程奖励
+**关键词**: 强化学习, 自蒸馏, 点互信息, 推理模型, 过程奖励  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/)  
 
 ## 一句话总结
 本文揭示了带有特权上下文的在线自蒸馏本质上是条件点互信息（PMI），由于其会不合理奖励捷径词并惩罚探索性思考词，作者提出了逆转梯度方向的反向自蒸馏（AntiSD），借助有界 JS 散度梯度上升和熵触发门控，在无需额外模型的前提下实现 2-10 倍训练加速并显著提升复杂推理性能。

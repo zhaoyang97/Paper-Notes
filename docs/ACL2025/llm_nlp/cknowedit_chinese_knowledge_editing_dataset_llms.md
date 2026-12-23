@@ -12,17 +12,17 @@ tags:
   - "文化知识"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CKnowEdit: A New Chinese Knowledge Editing Dataset for Linguistics, Facts, and Logic Error Correction in LLMs
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/](https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.05806](https://arxiv.org/abs/2409.05806)  
 **代码**: [https://github.com/zjunlp/EasyEdit](https://github.com/zjunlp/EasyEdit)  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, 中文数据集, 语言学, 逻辑陷阱, 文化知识
+**关键词**: 知识编辑, 中文数据集, 语言学, 逻辑陷阱, 文化知识  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/](https://papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/)  
 
 ## 一句话总结
 构建首个面向中文语言特性的知识编辑数据集 CKnowEdit，涵盖语言学（拼音/古诗/文言/成语/谚语）、事实（历史地理）和逻辑陷阱（谐音/推理/文字游戏）三大类共 1,854 条样本，系统评估五种主流知识编辑方法在四个中文 LLM 上的表现，揭示中文独有的编辑难题。

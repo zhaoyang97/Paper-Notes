@@ -14,18 +14,18 @@ tags:
   - "外推泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scientific Knowledge-Guided Machine Learning for Vessel Power Prediction: A Comparative Study
 
-**网页版**: [https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.18403](https://arxiv.org/abs/2602.18403)  
 **作者**: Orfeas Bourchas, George Papalambrou
 **代码**: 无  
 **领域**: 科学ML / 航海工程  
-**关键词**: 船舶功率预测, 混合建模, 物理残差学习, PINN, XGBoost, 外推泛化
+**关键词**: 船舶功率预测, 混合建模, 物理残差学习, PINN, XGBoost, 外推泛化  
+**网页版**: [https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/)  
 
 ## 一句话总结
 

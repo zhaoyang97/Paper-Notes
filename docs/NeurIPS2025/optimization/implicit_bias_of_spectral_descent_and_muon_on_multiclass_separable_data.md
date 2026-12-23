@@ -14,17 +14,17 @@ tags:
   - "Schatten norm"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Implicit Bias of Spectral Descent and Muon on Multiclass Separable Data
 
-**网页版**: [https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.04664](https://arxiv.org/abs/2502.04664)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: implicit bias, spectral descent, Muon, margin maximization, multiclass classification, Schatten norm
+**关键词**: implicit bias, spectral descent, Muon, margin maximization, multiclass classification, Schatten norm  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/)  
 
 ## 一句话总结
 本文首次完整刻画了归一化最速下降（NSD）和归一化动量最速下降（NMD）在多分类线性可分数据上的隐式偏差：这些算法以 $\mathcal{O}(1/\sqrt{t})$ 的速率收敛到相应 $p$-范数的最大 margin 解，涵盖 Spectral Descent（谱范数）和 Muon 作为特例，并扩展至 Adam（max-范数 margin）。

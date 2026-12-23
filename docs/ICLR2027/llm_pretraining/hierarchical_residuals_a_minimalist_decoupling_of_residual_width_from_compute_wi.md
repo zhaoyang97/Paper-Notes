@@ -13,17 +13,17 @@ tags:
   - "PostNorm 边界归一化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.41711](https://arxiv.org/abs/2610.41711)  
 **OpenReview**: [https://openreview.net/forum?id=LNuSGjmfwK](https://openreview.net/forum?id=LNuSGjmfwK)  
 **领域**: 预训练  
-**关键词**: 层级残差, 残差宽度解耦, 预训练架构, 缩放定律, PostNorm 边界归一化
+**关键词**: 层级残差, 残差宽度解耦, 预训练架构, 缩放定律, PostNorm 边界归一化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/)  
 
 ## 一句话总结
 本文提出极简架构 Hierarchical Residuals（HiRes），将 Transformer 按层分块，在块内维持标准 $d$ 维 PreNorm 残差流、在块间维护更宽的 $D$ 维 PostNorm 外层残差流并通过可学习读写投影衔接，在仅使用标准稠密矩阵乘与归一化的前提下实现 1.30x 预训练算力效率提升，并在 500B token 的 OLMoE-1B-7B 预训练上降低 0.0208 训练损失、提升 1.14 个百分点下游平均准确率。

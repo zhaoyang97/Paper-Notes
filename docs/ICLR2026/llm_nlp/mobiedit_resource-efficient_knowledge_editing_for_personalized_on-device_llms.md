@@ -13,17 +13,17 @@ tags:
   - "端侧个性化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MobiEdit: Resource-efficient Knowledge Editing for Personalized On-device LLMs
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fb7yTBOV3p](https://openreview.net/forum?id=fb7yTBOV3p)  
 **代码**: [https://github.com/UbiquitousLearning/MobiEdit](https://github.com/UbiquitousLearning/MobiEdit)  
 **领域**: LLM 其他  
 **关键词**: 知识编辑, locate-and-edit, 零阶优化, 移动 NPU, 量化, 端侧个性化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/)  
 
 ## 一句话总结
 MobiEdit 把经典 locate-and-edit 知识编辑（ROME）里资源沉重的反向传播换成「量化 + 前向零阶梯度估计」，再配早停和前缀激活复用两个系统优化，第一次让 3B LLM 的实时知识编辑能跑在普通商用手机的 NPU 上，内存省 7.1×、能耗省 15.8×、延迟省 3.4×。

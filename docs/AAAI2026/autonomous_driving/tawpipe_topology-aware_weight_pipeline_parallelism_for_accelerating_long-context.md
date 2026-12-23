@@ -13,17 +13,17 @@ tags:
   - "LLM训练加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TawPipe: Topology-Aware Weight Pipeline Parallelism for Accelerating Long-Context Large Models Training
 
-**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09741](https://arxiv.org/abs/2511.09741)  
 **代码**: [github.com/wuhouming/TawPipe](https://github.com/wuhouming/TawPipe)  
 **领域**: 分布式训练 / 系统优化  
-**关键词**: 流水线并行, 权重传递, 拓扑感知, 长上下文训练, LLM训练加速
+**关键词**: 流水线并行, 权重传递, 拓扑感知, 长上下文训练, LLM训练加速  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/)  
 
 ## 一句话总结
 

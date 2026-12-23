@@ -13,17 +13,17 @@ tags:
   - "adversarial examples"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Preventing Catastrophic Overfitting in Fast Adversarial Training: A Bi-level Optimization Perspective
 
-**网页版**: [https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.12443](https://arxiv.org/abs/2407.12443)  
 **代码**: [HandingWangXDGroup/FGSM-PCO](https://github.com/HandingWangXDGroup/FGSM-PCO)  
 **领域**: 安全  
-**关键词**: fast adversarial training, catastrophic overfitting, bilevel optimization, FGSM, adversarial examples
+**关键词**: fast adversarial training, catastrophic overfitting, bilevel optimization, FGSM, adversarial examples  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)  
 
 ## 一句话总结
 从双层优化视角分析快速对抗训练中灾难性过拟合的成因，提出 FGSM-PCO 方法，通过自适应融合历史与当前对抗样本并配合定制正则化损失，有效防止并纠正内层优化崩溃。

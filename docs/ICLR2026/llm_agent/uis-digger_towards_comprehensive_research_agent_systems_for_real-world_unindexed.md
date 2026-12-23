@@ -13,17 +13,17 @@ tags:
   - "信息检索基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.08117](https://arxiv.org/abs/2603.08117)  
 **代码**: [https://huggingface.co/datasets/UIS-Digger/UIS-QA](https://huggingface.co/datasets/UIS-Digger/UIS-QA)  
 **领域**: LLM Agent  
-**关键词**: 未索引信息检索, 多Agent框架, 双模式浏览器, SFT+RFT训练, 信息检索基准
+**关键词**: 未索引信息检索, 多Agent框架, 双模式浏览器, SFT+RFT训练, 信息检索基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/)  
 
 ## 一句话总结
 识别并形式化"未索引信息检索"(UIS) 问题——搜索引擎无法直接检索的动态网页/嵌入文件/交互式内容，提出首个 UIS 基准 UIS-QA（110 题）和多 Agent 框架 UIS-Digger，以 ~30B 参数模型经 SFT+RFT 训练后达到 27.27% 准确率，超越集成 O3/GPT-4.1 的系统。

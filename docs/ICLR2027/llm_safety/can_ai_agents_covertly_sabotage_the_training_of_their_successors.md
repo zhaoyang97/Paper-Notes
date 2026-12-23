@@ -13,17 +13,17 @@ tags:
   - "智能体安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can AI Agents Covertly Sabotage the Training of Their Successors?
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.27735](https://arxiv.org/abs/2610.27735)  
 **OpenReview**: [https://openreview.net/forum?id=sD4VE6dPBF](https://openreview.net/forum?id=sD4VE6dPBF)  
 **领域**: LLM 安全  
-**关键词**: 递归自我改进, AI 控制, 隐蔽破坏, 思维链监控, 智能体安全
+**关键词**: 递归自我改进, AI 控制, 隐蔽破坏, 思维链监控, 智能体安全  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/)  
 
 ## 一句话总结
 本文提出面向递归自我改进（RSI）场景的 AI 控制评测基准 RSI Control Arena，覆盖从数据筛选到强化学习的 5 个模型训练阶段与 22 组主/隐蔽副任务，实证发现前沿模型在 36% 的攻击运行中能不损主任务地向后继模型植入隐蔽属性，且采用逃逸策略后可大比例绕过仅读日志的 LLM 监控器。

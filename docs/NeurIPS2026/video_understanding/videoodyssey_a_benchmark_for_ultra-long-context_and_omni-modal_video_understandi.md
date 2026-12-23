@@ -13,17 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VideoOdyssey: A Benchmark for Ultra-Long-Context and Omni-Modal Video Understanding
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/](https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22907](https://arxiv.org/abs/2605.22907)  
 **OpenReview**: [https://openreview.net/forum?id=HIUX5RHWKs](https://openreview.net/forum?id=HIUX5RHWKs)  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 全模态评测, 持续证明长度, 认知负荷, 多模态大模型
+**关键词**: 长视频理解, 全模态评测, 持续证明长度, 认知负荷, 多模态大模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/](https://papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/)  
 
 ## 一句话总结
 针对长视频评测中“视频时间虽长但仅需局部线索”的浅层推理痛点，提出首个以持续证明长度（CCL）量化认知负荷的超长上下文与全模态视频理解基准 VideoOdyssey（平均时长 109 分钟、CCL 达 16 分钟），全面揭示现有 SOTA 模型在长程推理、细粒度感知及非言语声学理解上的严重瓶颈。

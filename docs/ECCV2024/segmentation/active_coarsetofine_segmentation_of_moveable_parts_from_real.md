@@ -13,17 +13,17 @@ tags:
   - "实景标注"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Active Coarse-to-Fine Segmentation of Moveable Parts from Real Images
 
-**网页版**: [https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)  
 **会议**: ECCV 2024  
 **arXiv**: [2303.11530](https://arxiv.org/abs/2303.11530)  
 **代码**: 无  
 **领域**: 语义分割 / 主动学习 / 铰接物体理解  
 **关键词**: 可运动部件分割, 主动学习, 由粗到细, 姿态感知注意力, 实景标注  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)  
 
 ## 一句话总结
 提出首个面向真实室内场景RGB图像中可运动部件实例分割的主动学习框架，通过姿态感知masked attention网络实现由粗到细的分割，仅需人工标注11.45%的图像即可获得全量验证的高质量分割结果，相比最优非AL方法节省60%人工时间。

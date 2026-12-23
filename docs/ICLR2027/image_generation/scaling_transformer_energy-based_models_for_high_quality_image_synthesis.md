@@ -12,17 +12,17 @@ tags:
   - "推理时扩展"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling Transformer Energy-Based Models for High Quality Image Synthesis
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31889](https://arxiv.org/abs/2610.31889)  
 **OpenReview**: [https://openreview.net/forum?id=ujTYHWhC7t](https://openreview.net/forum?id=ujTYHWhC7t)  
 **领域**: 图像生成  
-**关键词**: 能量模型, 视觉 Transformer, 图像生成, 表示对齐, 推理时扩展
+**关键词**: 能量模型, 视觉 Transformer, 图像生成, 表示对齐, 推理时扩展  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/)  
 
 ## 一句话总结
 本文提出在潜在空间运行的 Transformer 能量模型（TEM），通过多层能量头求和与仅针对正样本的正向表示对齐（PRA），首次将纯对比训练的能量模型扩展至 ImageNet $256\times 256$（无 CFG 下 FID-50K 达到 3.82）与 $512\times 512$（FID 8.24），同时完整保留了组合生成、零样本图像补全与单次前向 OOD 检测等原生优势。

@@ -13,17 +13,17 @@ tags:
   - "共享潜空间"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReGenHOI: Unifying Reconstruction and Generation for 3D Human-Object Interaction Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_ReGenHOI_Unifying_Reconstruction_and_Generation_for_3D_Human-Object_Interaction_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/xumiao66/ReGenHOI  
 **领域**: 人体理解  
-**关键词**: 人物-物体交互, 接触推理, 重建与生成统一, 扩散桥, 共享潜空间
+**关键词**: 人物-物体交互, 接触推理, 重建与生成统一, 扩散桥, 共享潜空间  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/)  
 
 ## 一句话总结
 ReGenHOI 把 3D 人物-物体交互（HOI）的"重建"（从图像还原观测到的接触）和"生成"（按语言指令想象未来交互）塞进同一个共享的语义-几何潜空间，靠"直接在 3D 点云上做接触推理 + 推理轨迹迭代精修 + 引力场扩散桥精修接触几何"三件套，在接触估计、重建精度和动作生成质量上同时刷过各自领域的 SOTA。

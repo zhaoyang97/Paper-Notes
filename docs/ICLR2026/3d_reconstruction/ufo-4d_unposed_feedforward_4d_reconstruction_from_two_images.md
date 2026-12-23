@@ -7,17 +7,17 @@ tags:
   - "重建与渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UFO-4D: Unposed Feedforward 4D Reconstruction from Two Images
 
-- **网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/)
 - **会议**: ICLR 2026
 - **arXiv**: [2602.24290](https://arxiv.org/abs/2602.24290)
 - **代码**: [项目页面](https://ufo-4d.github.io/)
 - **领域**: 3D 视觉 / 4D 重建
 - **关键词**: 4D Reconstruction, Dynamic 3D Gaussians, Feedforward, Scene Flow, Unposed, Self-Supervised
+- **网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/)
 
 ## 一句话总结
 

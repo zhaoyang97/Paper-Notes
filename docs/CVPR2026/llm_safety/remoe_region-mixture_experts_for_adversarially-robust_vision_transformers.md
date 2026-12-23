@@ -13,17 +13,17 @@ tags:
   - "注意力路由"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReMoE: Region-Mixture Experts for Adversarially-Robust Vision Transformers
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_ReMoE_Region-Mixture_Experts_for_Adversarially-Robust_Vision_Transformers_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhongskr0114/ReMoE  
 **领域**: 安全  
-**关键词**: 对抗鲁棒性, 混合专家(MoE), 区域级建模, ViT, 注意力路由
+**关键词**: 对抗鲁棒性, 混合专家(MoE), 区域级建模, ViT, 注意力路由  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/)  
 
 ## 一句话总结
 ReMoE 把 ViT 里普通的 FFN 换成一个"区域感知的混合专家层"——用全局/中心/区域三种粒度的专家配上注意力引导的路由，并在对抗训练里按区域脆弱度重加权、对齐干净/对抗样本的区域注意力分布，从而在几乎不增加算力的前提下显著提升 ViT 的对抗鲁棒性。

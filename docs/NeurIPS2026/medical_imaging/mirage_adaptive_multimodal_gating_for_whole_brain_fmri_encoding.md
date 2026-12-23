@@ -13,17 +13,17 @@ tags:
   - "自然主义电影刺激"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding
 
-**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29850](https://arxiv.org/abs/2605.29850)  
 **代码**: [https://github.com/epflneuroailab/mirage](https://github.com/epflneuroailab/mirage)  
 **领域**: 医学图像  
-**关键词**: 全脑 fMRI 编码、多模态基础模型、自适应层门控、原生多模态融合、自然主义电影刺激
+**关键词**: 全脑 fMRI 编码、多模态基础模型、自适应层门控、原生多模态融合、自然主义电影刺激  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/)  
 
 ## 一句话总结
 提出全脑 fMRI 神经编码框架 MIRAGE，利用冻结的多模态基础模型 Qwen3-Omni 提取原生融合特征，并通过可学习隐式查询跨注意力门控自适应聚合各模态层级表征，结合时序 Transformer 编码器显著刷新 Algonauts 2025 全脑预测与分布外泛化 SOTA。

@@ -13,18 +13,18 @@ tags:
   - "越狱鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Models That Know How Evaluations Are Designed Score Safer
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.28591](https://arxiv.org/abs/2605.28591)  
 **论文**: [https://arxiv.org/abs/2605.28591](https://arxiv.org/abs/2605.28591)  
 **代码**: [https://github.com/compass-group-tue/arxiv2026_evaluation_meta_knowledge](https://github.com/compass-group-tue/arxiv2026_evaluation_meta_knowledge)  
 **领域**: 安全  
-**关键词**: 评估元知识, AI安全评测, 隐式评估感知, 需求特征, 越狱鲁棒性
+**关键词**: 评估元知识, AI安全评测, 隐式评估感知, 需求特征, 越狱鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/)  
 
 ## 一句话总结
 本文提出并系统实证了“评估元知识”这一新型安全评测混淆因子，发现仅在描述基准结构与设计特性的合成文档上微调，即可使大模型在无需显式语言化测试感知的情况下自发提升安全拒绝率并降低有害性，揭示出评测虚假繁荣的新机制。

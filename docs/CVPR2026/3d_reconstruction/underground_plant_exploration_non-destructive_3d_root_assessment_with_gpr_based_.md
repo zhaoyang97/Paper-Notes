@@ -13,16 +13,16 @@ tags:
   - "点云上采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Underground Plant Exploration: Non-Destructive 3D Root Assessment with GPR Based on Point Graph Neural Network
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Underground_Plant_Exploration_Non-Destructive_3D_Root_Assessment_with_GPR_Based_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
-**关键词**: 探地雷达(GPR), 3D根系重建, 点图神经网络, 双曲线检测, 点云上采样
+**关键词**: 探地雷达(GPR), 3D根系重建, 点图神经网络, 双曲线检测, 点云上采样  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/)  
 
 ## 一句话总结
 本文用探地雷达(GPR)无损地把植物地下根系重建成 3D 点云：先在 B-scan 雷达图上检测根系反射形成的双曲线并回归其曲线参数得到稀疏 3D 点，再用一个带残差图卷积和双池化注意力的点图神经网络 + 上采样模块把稀疏点补全成稠密根系，在仿真数据上检测 AP 0.857、重建 EMD 5.03% 全面超过对比方法，且参数量仅 20.98M 最小。

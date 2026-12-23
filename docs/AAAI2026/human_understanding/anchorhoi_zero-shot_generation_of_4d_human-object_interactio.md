@@ -13,17 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AnchorHOI: Zero-shot Generation of 4D Human-Object Interaction via Anchor-based Prior Distillation
 
-**网页版**: [https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14095v1](https://arxiv.org/abs/2512.14095v1)  
 **代码**: 无  
 **领域**: 人体理解  
 **关键词**: 4D HOI生成, 零样本, 锚点先验蒸馏, NeRF, 视频扩散模型  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/)  
 
 ## 一句话总结
 提出 AnchorHOI，通过锚点NeRF和锚点关键点两种中间桥梁，分别从图像/视频扩散模型中蒸馏交互先验和运动先验，实现零样本的文本驱动4D人物-物体交互生成，在静态3D和动态4D HOI生成上均超越已有方法。

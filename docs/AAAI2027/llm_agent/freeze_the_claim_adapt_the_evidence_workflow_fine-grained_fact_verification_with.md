@@ -13,16 +13,16 @@ tags:
   - "自适应路由"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/](https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.09804](https://arxiv.org/abs/2612.09804)  
 **领域**: LLM Agent  
 **关键词**: 多智能体、事实核查、验证目标漂移、证据证书、自适应路由  
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/](https://papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "后悔界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/](https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33888](https://arxiv.org/abs/2609.33888)  
 **OpenReview**: [https://openreview.net/forum?id=Zg9n4ZJAHg](https://openreview.net/forum?id=Zg9n4ZJAHg)  
 **代码**: [https://github.com/alex-rbch/private-contextual-bandits](https://github.com/alex-rbch/private-contextual-bandits)  
 **领域**: 强化学习  
-**关键词**: 上下文老虎机, 策略优化, 差分隐私, 离线回归预言机, 后悔界
+**关键词**: 上下文老虎机, 策略优化, 差分隐私, 离线回归预言机, 后悔界  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/](https://papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/)  
 
 ## 一句话总结
 本文证明在随机上下文老虎机中，无需任何显式探索奖励的原生指数权重策略优化配合离线回归即可达到近最优 $\widetilde{O}(\sqrt{AT\log(|\mathcal{F}|/\delta)})$ 后悔界，并通过几何分批与单次隐私回归将整个发布策略序列扩展到无跨批组合开销的差分隐私保障。

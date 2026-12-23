@@ -13,17 +13,17 @@ tags:
   - "条件流匹配生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations
 
-**网页版**: [https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39635](https://arxiv.org/abs/2609.39635)  
 **OpenReview**: [https://openreview.net/forum?id=m440IhB0kZ](https://openreview.net/forum?id=m440IhB0kZ)  
 **领域**: 自监督学习  
-**关键词**: 对比分析, 显著因子发现, 表示自编码器, 视觉基础模型, 条件流匹配生成
+**关键词**: 对比分析, 显著因子发现, 表示自编码器, 视觉基础模型, 条件流匹配生成  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/)  
 
 ## 一句话总结
 SAGE 仅利用背景/目标数据集标签，在冻结的 RAEv2（DINOv3）高维空间潜在空间中将图像表示分解为共享因子与显著因子，在实现高保真重建（Digits-ImageNet 与 FFHQ 上 rFID 均低于 2）和无监督子类型发现（Digits-ImageNet 线性探测 0.950、视网膜 OCT 三类病变探测 0.960）的同时，以参考图像的显著表示条件驱动扩散 Transformer 生成保留子类型且内容多样的新样本。

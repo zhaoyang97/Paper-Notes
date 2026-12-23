@@ -13,17 +13,17 @@ tags:
   - "人类标注数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning 3D Shape Fidelity Metric from Real-world Distortions
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Learning_3D_Shape_Fidelity_Metric_from_Real-world_Distortions_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 形状保真度, 感知度量, 网格局部连接, LoRA微调, 人类标注数据集
+**关键词**: 形状保真度, 感知度量, 网格局部连接, LoRA微调, 人类标注数据集  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/)  
 
 ## 一句话总结
 本文提出可学习的 3D 形状保真度度量 LoCaSE：用网格拓扑的局部注意力捕捉细节、用 LoRA 式预训练-微调缓解模型偏差，并配套构建带真实失真和人类标注的 RSF 数据集，使度量结果显著比 Chamfer Distance 等几何度量更贴近人类感知。

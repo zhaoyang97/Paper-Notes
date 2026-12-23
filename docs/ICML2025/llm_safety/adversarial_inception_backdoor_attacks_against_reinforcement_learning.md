@@ -13,17 +13,17 @@ tags:
   - "奖励约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Adversarial Inception Backdoor Attacks against Reinforcement Learning
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/](https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.13995](https://arxiv.org/abs/2410.13995)  
 **代码**: [https://github.com/ethanrathbun/Q-Incept](https://github.com/ethanrathbun/Q-Incept)  
 **领域**: 安全  
-**关键词**: backdoor attack, 强化学习, 数据投毒, 动作操纵, 奖励约束
+**关键词**: backdoor attack, 强化学习, 数据投毒, 动作操纵, 奖励约束  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/](https://papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/)  
 
 ## 一句话总结
 提出"inception"后门攻击框架——通过在 RL 智能体的训练轨迹中插入触发器并将高回报动作替换为目标对抗动作，首次在严格奖励约束下实现 100% 攻击成功率，同时保持智能体在正常任务上的表现。

@@ -13,17 +13,17 @@ tags:
   - "LLM 安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.19829](https://arxiv.org/abs/2607.19829)  
 **代码**: [https://github.com/ZJU-LLM-Safety/DARWIN](https://github.com/ZJU-LLM-Safety/DARWIN)  
 **领域**: 安全  
-**关键词**: 越狱攻击, 安全护栏, 攻防协同演化, 在线对抗训练, LLM 安全
+**关键词**: 越狱攻击, 安全护栏, 攻防协同演化, 在线对抗训练, LLM 安全  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/)  
 
 ## 一句话总结
 本文提出攻防持续演化框架 DARWIN，将基于动态策略池与马尔可夫组合的进化式越狱攻击器（DARWIN-Attack）与对称伪装的在线对抗护栏训练（DARWIN-Guard）耦合成闭环，在前沿大模型与护栏上实现最高 99.7% 攻击成功率，同时使护栏在九个安全基准上达到 95.0% 平均有害召回率并保持近 100% 良性通过率。

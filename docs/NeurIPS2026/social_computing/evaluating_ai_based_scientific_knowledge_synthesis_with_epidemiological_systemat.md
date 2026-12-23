@@ -13,17 +13,17 @@ tags:
   - "双边图匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evaluating AI-based Scientific Knowledge Synthesis with Epidemiological Systematic Reviews
 
-**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/](https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.22327](https://arxiv.org/abs/2603.22327)  
 **代码**: [https://github.com/oxrml/agent-slr](https://github.com/oxrml/agent-slr)  
 **领域**: 社会计算  
-**关键词**: 系统文献综述, 流行病学, 大语言模型评测, 结构化数据抽取, 双边图匹配
+**关键词**: 系统文献综述, 流行病学, 大语言模型评测, 结构化数据抽取, 双边图匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/](https://papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/)  
 
 ## 一句话总结
 本文联合帝国理工学院流行病学评审组（PERG）构建了针对世卫组织优先病原体的大规模系统文献综述评测基准 AgentSLR，解耦检索、多阶段筛选和模式约束抽取等环节，揭示了前沿推理模型在流行病学结构化抽取上的普遍瓶颈。

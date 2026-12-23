@@ -12,17 +12,17 @@ tags:
   - "文本级评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ScEdit: Script-based Assessment of Knowledge Editing
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23291](https://arxiv.org/abs/2505.23291)  
 **代码**: 有 ([https://github.com/asdfo123/ScEdit](https://github.com/asdfo123/ScEdit))  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, 脚本生成, 评估基准, 程序性推理, 文本级评估
+**关键词**: 知识编辑, 脚本生成, 评估基准, 程序性推理, 文本级评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/)  
 
 ## 一句话总结
 

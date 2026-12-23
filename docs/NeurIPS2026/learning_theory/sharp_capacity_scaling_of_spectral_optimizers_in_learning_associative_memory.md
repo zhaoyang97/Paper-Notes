@@ -12,18 +12,18 @@ tags:
   - "临界批大小"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sharp Capacity Scaling of Spectral Optimizers in Learning Associative Memory
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/](https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.26554](https://arxiv.org/abs/2603.26554)  
 **OpenReview**: [https://openreview.net/forum?id=oNlQTzdbf5](https://openreview.net/forum?id=oNlQTzdbf5)  
 **论文**: [https://arxiv.org/abs/2603.26554](https://arxiv.org/abs/2603.26554)  
 **领域**: 学习理论  
-**关键词**: 谱优化器, Muon, 联想记忆, 缩放定律, 临界批大小
+**关键词**: 谱优化器, Muon, 联想记忆, 缩放定律, 临界批大小  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/](https://papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/)  
 
 ## 一句话总结
 本文针对非正交高斯嵌入与幂律频次分布下的线性联想记忆任务，严格给出了谱优化器 Muon 的锐化容量缩放定律，证明单步 Muon 即可达到与二阶牛顿法一致的 $\widetilde{\Theta}(d^{1+\frac{1}{2\alpha}})$ 记忆容量并饱和于更大的临界批大小。

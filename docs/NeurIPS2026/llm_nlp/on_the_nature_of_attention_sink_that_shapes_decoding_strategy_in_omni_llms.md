@@ -13,17 +13,17 @@ tags:
   - "掩码松弛"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14337](https://arxiv.org/abs/2603.14337)  
 **代码**: [https://github.com/kaistmm/Outro](https://github.com/kaistmm/Outro)  
 **领域**: LLM 其他  
-**关键词**: 全模态大模型, 注意力汇聚, 解码策略, 门控旋转, 掩码松弛
+**关键词**: 全模态大模型, 注意力汇聚, 解码策略, 门控旋转, 掩码松弛  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/)  
 
 ## 一句话总结
 本文首次系统性分析了全模态大语言模型（Omni-LLM）中注意力汇聚（Attention Sink）的表征本质，揭示了 Sink 值向量充当全局共享偏置的核心机制，并提出了免训练、无需额外前向推理且兼容 FlashAttention 的即插即用解码调制方法 OutRo。

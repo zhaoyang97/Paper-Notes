@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GAURA: Generalizable Approach for Unified Restoration and Rendering of Arbitrary Views
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/](https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08221](https://arxiv.org/abs/2407.08221)  
 **代码**: [https://vinayak-vg.github.io/GAURA](https://vinayak-vg.github.io/GAURA)  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 图像复原, 通用退化处理, 可泛化NeRF, Transformer
+**关键词**: 新视角合成, 图像复原, 通用退化处理, 可泛化NeRF, Transformer  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/](https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)  
 
 ## 一句话总结
 

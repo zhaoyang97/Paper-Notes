@@ -13,17 +13,17 @@ tags:
   - "过度顺从"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1028/)  
 **代码**: [https://github.com/serein356/ConflictGuard](https://github.com/serein356/ConflictGuard)  
 **领域**: 大语言模型智能体  
-**关键词**: 多模态GUI智能体, 冲突感知终止, 激活引导, 冲突基准, 过度顺从
+**关键词**: 多模态GUI智能体, 冲突感知终止, 激活引导, 冲突基准, 过度顺从  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/)  
 
 ## 一句话总结
 针对多模态GUI智能体在面对不可行指令时盲目执行的“过度顺从”缺陷，本文构建了包含指令内部逻辑矛盾与指令-界面上下文冲突的评测基准 CONFLICTGUI，并提出了无需微调的推理期引导框架 CONFLICTGUARD，通过可行性校验协议与条件激活引导相结合，在保持正常任务执行精度的同时使冲突任务终止成功率大幅提升超35个百分点。

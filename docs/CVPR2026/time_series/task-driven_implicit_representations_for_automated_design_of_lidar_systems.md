@@ -13,17 +13,17 @@ tags:
   - "计算成像"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Task-Driven Implicit Representations for Automated Design of LiDAR Systems
 
-**网页版**: [https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Behari_Task-Driven_Implicit_Representations_for_Automated_Design_of_LiDAR_Systems_CVPR_2026_paper.html)  
 **代码**: [项目页 nikhilbehari.github.io/implicitlidar](https://nikhilbehari.github.io/implicitlidar)  
 **领域**: 时间序列  
-**关键词**: LiDAR 系统设计、隐式密度、归一化流、期望最大化、计算成像
+**关键词**: LiDAR 系统设计、隐式密度、归一化流、期望最大化、计算成像  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/)  
 
 ## 一句话总结
 把 LiDAR 传感器配置编码成连续 6D 设计空间里的点，用归一化流学习"哪些设计对某个 3D 任务最有用"的隐式密度，再用 EM 把高斯混合"传感器"拟合到这个密度上，从而在任意物理约束下**自动生成**面向人脸扫描/机械臂跟踪/仓储检测等任务的 LiDAR 系统，并把带宽最高压到约 1/10。

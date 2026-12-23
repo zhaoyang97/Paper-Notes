@@ -13,18 +13,18 @@ tags:
   - "智能体规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Code2World: A GUI World Model via Renderable Code Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09856](https://arxiv.org/abs/2602.09856)  
 **OpenReview**: [https://openreview.net/forum?id=aG2jCapnlk](https://openreview.net/forum?id=aG2jCapnlk)  
 **代码**: [https://github.com/Code2World/Code2World](https://github.com/Code2World/Code2World)  
 **领域**: 代码智能  
-**关键词**: GUI世界模型, 可渲染代码生成, 强化学习, 视觉反馈修正, 智能体规划
+**关键词**: GUI世界模型, 可渲染代码生成, 强化学习, 视觉反馈修正, 智能体规划  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/)  
 
 ## 一句话总结
 本文提出面向图形用户界面（GUI）的世界模型 Code2World，摒弃传统抽象文本与连续像素扩散合成路线，将下一状态预测显式建模为可渲染的结构化 HTML 代码生成，并通过视觉反馈数据集构建与渲染感知强化学习（RARL）对齐视觉保真度与交互因果，显著提升下游 GUI 智能体的离线与在线长程导航规划能力。

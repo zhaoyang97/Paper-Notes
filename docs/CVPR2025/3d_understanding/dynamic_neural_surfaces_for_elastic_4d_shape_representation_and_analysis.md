@@ -13,17 +13,17 @@ tags:
   - "弹性度量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dynamic Neural Surfaces for Elastic 4D Shape Representation and Analysis
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03132](https://arxiv.org/abs/2503.03132)  
 **代码**: [https://4d-dsns.github.io/DSNS/](https://4d-dsns.github.io/DSNS/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D形状分析, 神经表面表示, 时空配准, 黎曼几何, 弹性度量
+**关键词**: 4D形状分析, 神经表面表示, 时空配准, 黎曼几何, 弹性度量  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/)  
 
 ## 一句话总结
 本文提出 Dynamic Spherical Neural Surfaces (D-SNS)，用 MLP 将 genus-0 的 4D 表面建模为时空连续函数，然后在 SRNF/SRVF 空间中直接完成时空配准、测地线计算和均值估计，无需离散化，在 4D 人体和面部数据集上超越了 4D Atlas。

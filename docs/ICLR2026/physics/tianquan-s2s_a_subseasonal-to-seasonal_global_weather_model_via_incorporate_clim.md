@@ -13,17 +13,17 @@ tags:
   - "ViT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TianQuan-S2S：通过引入气候态构建次季节-季节全球天气预报模型
 
-**网页版**: [https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Dvmq7MhwU](https://openreview.net/forum?id=7Dvmq7MhwU)  
 **代码**: https://github.com/zhangminglang42/TianQuan  
 **领域**: 物理/科学计算  
-**关键词**: 次季节-季节预报, 气候态融合, 不确定性建模, 模型坍缩, ViT
+**关键词**: 次季节-季节预报, 气候态融合, 不确定性建模, 模型坍缩, ViT  
+**网页版**: [https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/)  
 
 ## 一句话总结
 TianQuan-S2S 把"长期气候平均态"通过注意力融合塞进 patch embedding、并在 ViT 每一层注入可学习的高斯噪声，专治数据驱动模型在 15–45 天次季节预报上"越预测越糊"的模型坍缩问题，在 ERA5 上同时超过数值模式 ECMWF-S2S 和数据驱动的 FuXi-S2S。

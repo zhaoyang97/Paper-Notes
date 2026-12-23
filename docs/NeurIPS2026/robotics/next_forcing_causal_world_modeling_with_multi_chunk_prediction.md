@@ -13,17 +13,17 @@ tags:
   - "具身操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Next Forcing: Causal World Modeling with Multi-Chunk Prediction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/](https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11187](https://arxiv.org/abs/2606.11187)  
 **代码**: [https://gangweix.github.io/next-forcing/](https://gangweix.github.io/next-forcing/)  
 **领域**: 机器人  
 **关键词**: 世界模型、自回归视频生成、多块预测、因果链式结构、具身操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/](https://papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/)  
 
 ## 一句话总结
 

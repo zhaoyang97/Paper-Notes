@@ -13,17 +13,17 @@ tags:
   - "合成图像检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Editprint: General Digital Image Forensics via Editing Fingerprint with Self-Augmentation Training
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self-Augmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/HighwayWu/Editprint (有)  
 **领域**: 安全  
-**关键词**: 数字图像取证, 编辑指纹, 自增广训练, 语言引导对比学习, 合成图像检测
+**关键词**: 数字图像取证, 编辑指纹, 自增广训练, 语言引导对比学习, 合成图像检测  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/)  
 
 ## 一句话总结
 Editprint 用一个"在线编辑池"把仅 10 张原始 raw 图像自增广出上千万条带文本标签的「成像+后处理」编辑链，再用自增广训练（SAT）从中学一个通用的"编辑指纹"特征，使其在无标注、零样本的合成图像检测（SID）、社交网络溯源（SNP）和相机溯源（CSI）任务上同时逼近甚至超过有监督方法。

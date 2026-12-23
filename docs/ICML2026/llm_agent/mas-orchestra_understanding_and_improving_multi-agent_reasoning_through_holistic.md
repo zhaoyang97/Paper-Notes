@@ -13,17 +13,17 @@ tags:
   - "MASBench"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/](https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.14652](https://arxiv.org/abs/2601.14652)  
 **代码**: https://github.com/SalesforceAIResearch/MAS-Orchestra (有)  
 **领域**: LLM Agent  
 **关键词**: 多智能体系统, 整体编排, 函数调用, GRPO, MASBench  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/](https://papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/)  
 
 ## 一句话总结
 把"自动多智能体系统设计"重新表述为一次性输出整张 MAS 的函数调用 RL 问题，并配套 MASBench 从 Depth/Horizon/Breadth/Parallel/Robustness 五个轴说清楚"什么时候多智能体真的比单智能体强"。

@@ -13,17 +13,17 @@ tags:
   - "完整点云"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NOVA3R: Non-pixel-aligned Visual Transformer for Amodal 3D Reconstruction
 
-**网页版**: [https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04179](https://arxiv.org/abs/2603.04179)  
 **代码**: [项目页面](https://wrchen530.github.io/nova3r)  
 **领域**: 其他  
-**关键词**: 非像素对齐, amodal 3D重建, 场景token, flow-matching, 完整点云
+**关键词**: 非像素对齐, amodal 3D重建, 场景token, flow-matching, 完整点云  
+**网页版**: [https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/)  
 
 ## 一句话总结
 提出NOVA3R——从无位姿图像进行非像素对齐的完整3D重建：用可学习场景token跨视角聚合全局信息 + 基于flow-matching的扩散3D解码器生成完整(含遮挡区域)的点云，解决像素对齐方法只能重建可见面且重叠区域有冗余几何的两大根本限制，在SCRREAM/GSO等数据集上场景级和物体级重建均超越SOTA。

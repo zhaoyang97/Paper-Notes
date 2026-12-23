@@ -13,17 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StreamGaze: Gaze-Guided Temporal Reasoning and Proactive Understanding in Streaming Videos
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.01707](https://arxiv.org/abs/2512.01707)  
 **代码**: [https://github.com/daeunlee98/StreamGaze](https://github.com/daeunlee98/StreamGaze)  
 **领域**: VLM 推理  
-**关键词**: 流式视频理解, 视线引导, 时序因果推理, 前瞻性主动理解, 多模态大模型
+**关键词**: 流式视频理解, 视线引导, 时序因果推理, 前瞻性主动理解, 多模态大模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/)  
 
 ## 一句话总结
 针对流式视频中多模态大模型缺乏人类注意力感知信号的瓶颈，本文提出首个结合人眼注视点动态的流式评测基准 StreamGaze，涵盖过去、当前与前瞻性三大维度 10 项任务，揭示了前沿 MLLM 与人类水平（0.535 vs 0.827）在时序注意力转移与主动意图推理上的巨大差距。

@@ -13,17 +13,17 @@ tags:
   - "预测验证策略"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HCRE: LLM-based Hierarchical Classification for Cross-Document Relation Extraction
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07937](https://arxiv.org/abs/2604.07937)  
 **代码**: [https://github.com/XMUDeepLIT/HCRE](https://github.com/XMUDeepLIT/HCRE)  
 **领域**: LLM 其他  
-**关键词**: 跨文档关系抽取, 层次化分类, 大语言模型, 错误传播缓解, 预测验证策略
+**关键词**: 跨文档关系抽取, 层次化分类, 大语言模型, 错误传播缓解, 预测验证策略  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/)  
 
 ## 一句话总结
 提出 HCRE 模型，通过构建层次化关系树将跨文档关系抽取从大规模关系集的直接分类转化为逐层层次化分类，并设计预测-验证推理策略缓解层间错误传播，在 CodRED 数据集上显著超越 SLM 和 LLM 基线。

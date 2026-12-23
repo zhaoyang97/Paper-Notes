@@ -13,17 +13,17 @@ tags:
   - "推理时干预"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-VCD: Hallucination Mitigation in 3D-LLM Embodied Agents through Visual Contrastive Decoding
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ogunleye_3D-VCD_Hallucination_Mitigation_in_3D-LLM_Embodied_Agents_through_Visual_Contrastive_CVPR_2026_paper.html)  
 **代码**: https://plan-lab.github.io/3d-vcd （项目页）  
 **领域**: 安全  
-**关键词**: 3D-LLM, 视觉对比解码, 场景图扰动, 物体幻觉, 推理时干预
+**关键词**: 3D-LLM, 视觉对比解码, 场景图扰动, 物体幻觉, 推理时干预  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/)  
 
 ## 一句话总结
 3D-VCD 是首个面向 3D 具身智能体的**推理时**幻觉抑制框架：对物体中心的 3D 场景图施加语义/几何扰动得到一个"被破坏"的负样本上下文，让 MLLM 在原始图和扰动图上各跑一遍，再用对比解码公式把"换了场景也照样高概率"的 token 压下去——无需重训，几乎零额外开销，就在 3D-POPE / HEAL 上显著降低过度肯定与物体幻觉。

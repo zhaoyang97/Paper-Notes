@@ -13,18 +13,18 @@ tags:
   - "多模态指令"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control
 
-**网页版**: [https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14699](https://arxiv.org/abs/2606.14699)  
 **论文**: [https://arxiv.org/abs/2606.14699](https://arxiv.org/abs/2606.14699)  
 **代码**: [https://instruct-particulate.github.io](https://instruct-particulate.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 铰接三维物体、运动学控制、前向部件分割、关节参数估计、多模态指令
+**关键词**: 铰接三维物体、运动学控制、前向部件分割、关节参数估计、多模态指令  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/)  
 
 ## 一句话总结
 针对三维铰接物体标注数据匮乏及部件粒度歧义难题，提出 Instruct-Particulate 模型，通过引入包含文本、点提示及拓扑树的运动学规范指令实现前向部件分割与关节参数估计，并在构建的超 15 万异构三维数据集上完成大规模训练。

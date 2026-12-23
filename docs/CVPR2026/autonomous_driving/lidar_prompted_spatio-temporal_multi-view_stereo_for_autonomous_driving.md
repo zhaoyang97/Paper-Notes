@@ -13,17 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/Akina2001/DriveMVS.git  
 **领域**: 自动驾驶  
-**关键词**: 多视图立体, 度量深度, LiDAR提示, 时序一致性, 自动驾驶
+**关键词**: 多视图立体, 度量深度, LiDAR提示, 时序一致性, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/)  
 
 ## 一句话总结
 DriveMVS 把稀疏 LiDAR 当「几何提示」注入多视图立体（MVS）：既作硬约束锚定代价体的绝对尺度，又作软特征经三线索融合器与单目/几何先验融合，再用时空解码器保证跨帧一致，从而在自动驾驶零样本跨域设置下同时拿到度量精度、时序稳定与泛化（KITTI MAE 0.49 m、AbsRel 2.56%）。

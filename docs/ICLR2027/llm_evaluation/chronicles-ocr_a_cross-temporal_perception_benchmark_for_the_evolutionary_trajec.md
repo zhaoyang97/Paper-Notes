@@ -13,18 +13,18 @@ tags:
   - "数字人文"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/](https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.11960](https://arxiv.org/abs/2605.11960)  
 **OpenReview**: [https://openreview.net/forum?id=bp0HEA9om7](https://openreview.net/forum?id=bp0HEA9om7)  
 **代码**: [https://github.com/VirtualLUOUCAS/Chronicles-OCR](https://github.com/VirtualLUOUCAS/Chronicles-OCR)  
 **领域**: LLM 评测  
-**关键词**: 古文字 OCR, 视觉语言模型评测, 汉字演变, 阶段自适应标注, 数字人文
+**关键词**: 古文字 OCR, 视觉语言模型评测, 汉字演变, 阶段自适应标注, 数字人文  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/](https://papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/)  
 
 ## 一句话总结
 本文构建了首个覆盖汉字“七体”完整演变轨迹的跨时代视觉感知基准 Chronicles-OCR（2,800 张均衡图像），通过阶段自适应标注与四项解耦评测任务揭示了当前主流 VLLM 在古文字定位、释读及成熟书体细粒度笔画辨识上的系统性瓶颈。

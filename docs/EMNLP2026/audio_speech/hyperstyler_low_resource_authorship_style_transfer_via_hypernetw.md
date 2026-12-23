@@ -14,17 +14,17 @@ tags:
   - "无监督对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks
 
-**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/](https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1045/)  
 **代码**: [https://github.com/JK-SHIN-PG/HyperStyler](https://github.com/JK-SHIN-PG/HyperStyler)  
 **领域**: 音频/语音  
 **关键词**: 低资源作者写作风格迁移, 超网络, 动态适配器, 风格导航, 无监督对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/](https://papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/)  
 
 ## 一句话总结
 HyperStyler 将低资源作者写作风格迁移解耦为“上下文感知风格导航”与“参数调制风格实现”两个阶段，通过 Stylo-navigator 计算输入相关的风格坐标，并驱动 Stylo-hypernet 动态生成解码器前缀与低秩适配器参数，在显著降低内容风格纠缠的同时实现极高保真度与高推理效率。

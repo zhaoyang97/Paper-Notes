@@ -14,17 +14,17 @@ tags:
   - "联想记忆"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.12602](https://arxiv.org/abs/2512.12602)  
 **代码**: [https://github.com/declare-lab/EFLA](https://github.com/declare-lab/EFLA)  
 **领域**: LLM评测  
 **关键词**: 线性注意力, Delta规则, 连续时间动力学, 精确流, 联想记忆  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/)  
 
 ## 一句话总结
 本文将 Delta 规则线性注意力重新解释为零阶保持下连续时间常微分方程的一阶显式欧拉离散化，并利用动力学矩阵的秩 1 代数结构推导出无需数值近似的精确流闭式解（EFLA），在零新增参数与保持块级并行吞吐的前提下显著提升了模型的泛化性与鲁棒性。

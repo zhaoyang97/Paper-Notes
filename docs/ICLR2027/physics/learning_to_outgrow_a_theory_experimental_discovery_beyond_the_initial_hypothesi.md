@@ -13,17 +13,17 @@ tags:
   - "动力学系统辨识"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07627](https://arxiv.org/abs/2610.07627)  
 **OpenReview**: [https://openreview.net/forum?id=Dtt178l9kS](https://openreview.net/forum?id=Dtt178l9kS)  
 **领域**: 物理/科学计算  
-**关键词**: 自动化科学发现, 模型类修正, 联合实验设计, 随时有效检验, 动力学系统辨识
+**关键词**: 自动化科学发现, 模型类修正, 联合实验设计, 随时有效检验, 动力学系统辨识  
+**网页版**: [https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/)  
 
 ## 一句话总结
 本文提出面向共享结构误设的实验性模型类修正框架，通过学习“结构编辑—诊断实验”联合策略，将共享参数下的类级可区分性评分与随时有效序贯检验结合，在 400 个受控动力学环境中以 32 次真实实验预算达到 89.5% 的精确恢复率（较最强匹配基线提升 10.0 个百分点），并在开集机制下实现 88.0% 的库不足检测率。

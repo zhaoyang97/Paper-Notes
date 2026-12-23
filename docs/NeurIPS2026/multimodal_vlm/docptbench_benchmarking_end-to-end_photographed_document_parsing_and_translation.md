@@ -13,17 +13,17 @@ tags:
   - "端到端基准测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DocPTBench: Benchmarking End-to-End Photographed Document Parsing and Translation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.18434](https://arxiv.org/abs/2511.18434)  
 **代码**: [https://github.com/Topdu/DocPTBench](https://github.com/Topdu/DocPTBench)  
 **领域**: 多模态大模型  
-**关键词**: 文档解析与翻译, 真实拍照文档, 多模态大模型, 几何畸变与光度退化, 端到端基准测试
+**关键词**: 文档解析与翻译, 真实拍照文档, 多模态大模型, 几何畸变与光度退化, 端到端基准测试  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/)  
 
 ## 一句话总结
 DocPTBench 建立了首个面向真实拍照文档的端到端解析与翻译评测基准，包含 1,300+ 张高分辨率多领域图像与 8 个翻译语向，揭示出现有 MLLM 与专用解析模型在拍照退化下平均遭遇 18% 至 25% 解析性能滑坡以及 12% 翻译断崖的核心瓶颈。

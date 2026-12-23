@@ -14,17 +14,17 @@ tags:
   - "Nash equilibrium"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Collaborative Mean Estimation Among Heterogeneous Strategic Agents: Individual Rationality, Fairness, and Truthful Contribution
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/)  
 **会议**: ICML2025  
 **arXiv**: [2407.15881](https://arxiv.org/abs/2407.15881)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: collaborative learning, mechanism design, strategic agents, individual rationality, fairness, Nash equilibrium
+**关键词**: collaborative learning, mechanism design, strategic agents, individual rationality, fairness, Nash equilibrium  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/)  
 
 ## 一句话总结
 针对异构成本的多智能体协作均值估计问题，设计了同时满足个体理性(IR)、激励相容(IC)和公平性的无货币机制，在最坏情况下实现 $\mathcal{O}(\sqrt{m})$ 近似比，并证明了三条不可能性结果。

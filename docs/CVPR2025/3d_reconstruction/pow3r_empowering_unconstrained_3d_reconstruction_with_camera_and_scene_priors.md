@@ -13,17 +13,17 @@ tags:
   - "位姿估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pow3R: Empowering Unconstrained 3D Reconstruction with Camera and Scene Priors
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17316](https://arxiv.org/abs/2503.17316)  
 **代码**: [项目页面](https://europe.naverlabs.com/pow3r)  
 **领域**: 重建与渲染  
-**关键词**: 3D重建, DUSt3R, 多模态先验, 深度补全, 位姿估计
+**关键词**: 3D重建, DUSt3R, 多模态先验, 深度补全, 位姿估计  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "simplicial complex"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ARMesh: Autoregressive Mesh Generation via Next-Level-of-Detail Prediction
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/](https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20824](https://arxiv.org/abs/2509.20824)  
 **代码**: [项目主页](https://jblei.site/proj/armesh)  
 **领域**: 3D生成与编辑  
 **关键词**: 3D mesh generation, autoregressive model, level-of-detail, mesh simplification, simplicial complex  
 **单位**: 香港中文大学（深圳）、香港大学、腾讯混元  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/](https://papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/)  
 
 ## 一句话总结
 

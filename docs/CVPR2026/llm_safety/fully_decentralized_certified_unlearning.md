@@ -13,17 +13,17 @@ tags:
   - "删除容量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fully Decentralized Certified Unlearning
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lamri_Fully_Decentralized_Certified_Unlearning_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称已开源）  
 **领域**: 安全  
 **关键词**: 机器遗忘, 认证遗忘, 去中心化, 差分隐私, 删除容量  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/)  
 
 ## 一句话总结
 针对"无中心协调者的去中心化网络"这一被忽视的场景，本文提出 RR-DU——一个随机游走式的认证遗忘算法：只在发起删除的客户端上对遗忘集做带噪投影梯度上升、其余客户端继续做无噪下降，配合子采样高斯噪声和信任域投影，证明了 $(\varepsilon,\delta)$ 网络遗忘证书、收敛性与删除容量边界，且噪声不随遗忘集大小 $m$ 增长，在图像分类上把后门攻击成功率压到随机猜测水平同时保住干净精度。

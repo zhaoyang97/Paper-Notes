@@ -13,17 +13,17 @@ tags:
   - "极小极大遗憾界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05659](https://arxiv.org/abs/2610.05659)  
 **OpenReview**: [https://openreview.net/forum?id=dxNgY9vhAt](https://openreview.net/forum?id=dxNgY9vhAt)  
 **领域**: 学习理论  
-**关键词**: 带记忆线性赌博机, 内生非平稳性, Bellman 规划, 稀有切换, 极小极大遗憾界
+**关键词**: 带记忆线性赌博机, 内生非平稳性, Bellman 规划, 稀有切换, 极小极大遗憾界  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/)  
 
 ## 一句话总结
 针对动作历史通过已知矩阵映射改变奖励参数的带记忆线性与广义线性赌博机，本文提出将乐观奖励估计、Bellman 折扣规划与行列式加倍稀有切换结合的 RSM-LinUCB 与 RSM-GLMUCB，首次将记忆长度 $M$ 从 $\sqrt{T}$ 统计项中完全解耦为加性代价 $\widetilde{O}(dRS(M+1)+\sigma d\sqrt{T})$ 并给出匹配的极小极大下界。

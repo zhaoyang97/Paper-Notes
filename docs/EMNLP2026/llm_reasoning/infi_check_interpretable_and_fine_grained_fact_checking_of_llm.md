@@ -13,17 +13,17 @@ tags:
   - "弱监督合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # InFi-Check: Interpretable and Fine-Grained Fact-Checking of LLMs on Grounding Documents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/](https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1136/)  
 **代码**: [https://github.com/Phosphor-Bai/InFi-Check](https://github.com/Phosphor-Bai/InFi-Check)  
 **领域**: 大模型推理  
 **关键词**: 事实核查, 幻觉检测, 细粒度分类, 可解释性, 弱监督合成  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/](https://papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/)  
 
 ## 一句话总结
 针对现有基于基准文档的大模型事实核查仅输出二元标签且缺乏可解释性的瓶颈，本文提出 InFi-Check 框架，通过可控数据合成管线构建包含显式证据、6大细粒度错误类型、思维链归因与精准修正的 15.6k 训练集与高质量评测基准 InFi-Check-FG，训练出的 InFi-Checker 模型在平衡准确率上显著超越 GPT-4o 与 o3，并在句子级定位与跨任务泛化中展现卓越可靠性。

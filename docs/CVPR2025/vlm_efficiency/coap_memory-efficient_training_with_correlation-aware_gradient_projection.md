@@ -9,8 +9,8 @@ arxiv: "2412.00071"
 code: "https://byteaigc.github.io/coap/"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection
 

@@ -13,17 +13,17 @@ tags:
   - "点云生长"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pixel-GS: Density Control with Pixel-aware Gradient for 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.15530](https://arxiv.org/abs/2403.15530)  
 **代码**: [https://github.com/zhengzhang01/Pixel-GS](https://github.com/zhengzhang01/Pixel-GS)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 密度控制, 像素感知梯度, 新视角合成, 点云生长
+**关键词**: 3D高斯溅射, 密度控制, 像素感知梯度, 新视角合成, 点云生长  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

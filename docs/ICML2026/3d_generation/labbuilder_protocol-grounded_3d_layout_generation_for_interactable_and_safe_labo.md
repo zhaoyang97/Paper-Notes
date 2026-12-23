@@ -13,17 +13,17 @@ tags:
   - "层级布局"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LabBuilder: Protocol-Grounded 3D Layout Generation for Interactable and Safe Laboratory
 
-**网页版**: [https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02288](https://arxiv.org/abs/2605.02288)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 实验室场景生成、协议落地、化学安全、导航可达、层级布局
+**关键词**: 实验室场景生成、协议落地、化学安全、导航可达、层级布局  
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/)  
 
 ## 一句话总结
 LabBuilder 把自由文本的实验描述编译成"资产-化学协议"，再用层级化生成 + 几何/化学多目标优化 + 导航修复，产出既视觉合理、又能让机器人真正跑通实验流程的 3D 化学实验室布局。

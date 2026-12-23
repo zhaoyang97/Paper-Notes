@@ -13,17 +13,17 @@ tags:
   - "消息过滤"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/](https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.02546](https://arxiv.org/abs/2506.02546)  
 **代码**: [https://anonymous.4open.science/r/multi-com-1808](https://anonymous.4open.science/r/multi-com-1808)  
 **领域**: LLM Agent  
-**关键词**: 大语言模型多智能体系统, 信任管理, 注意力机制, 对抗鲁棒性, 消息过滤
+**关键词**: 大语言模型多智能体系统, 信任管理, 注意力机制, 对抗鲁棒性, 消息过滤  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/](https://papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/)  
 
 ## 一句话总结
 针对大语言模型多智能体系统盲目信任输入消息的脆弱性，本文基于人类语用学理论提出六维信任体系与基于内部注意力模式的轻量级评估方法 A-Trust，并构建了涵盖消息过滤与智能体动态追踪的双层信任管理系统（TMS）。

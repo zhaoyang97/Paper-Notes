@@ -14,17 +14,17 @@ tags:
   - "感知熵"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12112](https://arxiv.org/abs/2605.12112)  
 **OpenReview**: [https://openreview.net/forum?id=2TmlUKr7RZ](https://openreview.net/forum?id=2TmlUKr7RZ)  
 **领域**: 对齐/RLHF  
-**关键词**: 流匹配、RLHF、流模型对齐、多样性坍缩、感知熵
+**关键词**: 流匹配、RLHF、流模型对齐、多样性坍缩、感知熵  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/)  
 
 ## 一句话总结
 固定噪声调度下，流匹配 RLHF 的单步策略熵不随训练改变，却可能伴随视觉多样性坍缩；论文用感知特征离散度重塑奖励，改善了实验中的质量与多样性权衡。

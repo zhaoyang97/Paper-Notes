@@ -13,17 +13,17 @@ tags:
   - "INR"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NTK-Guided Implicit Neural Teaching
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.15487](https://arxiv.org/abs/2511.15487)  
 **代码**: 有 (Project page)  
 **领域**: 优化/理论  
 **关键词**: Implicit Neural Representations, Neural Tangent Kernel, 训练加速, 坐标采样, INR  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/)  
 
 ## 一句话总结
 提出 NINT，利用 Neural Tangent Kernel (NTK) 的行向量来度量每个坐标对全局函数更新的影响力，从而动态选择既有高拟合误差又有高全局影响力的坐标进行训练，将 INR 训练时间减少近一半且不损失重建质量。

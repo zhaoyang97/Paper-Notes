@@ -12,18 +12,18 @@ tags:
   - "离散状态转移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhiZero: A World Model Built Around Physical Language
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.28624](https://arxiv.org/abs/2607.28624)  
 **OpenReview**: [https://openreview.net/forum?id=7kXAUvQqkf](https://openreview.net/forum?id=7kXAUvQqkf)  
 **论文**: [Project Page](https://Phi-Zero.github.io/)  
 **领域**: 视频生成  
-**关键词**: 物理世界模型, 物理语言, 先推理后渲染, 离散状态转移, 视频生成
+**关键词**: 物理世界模型, 物理语言, 先推理后渲染, 离散状态转移, 视频生成  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/)  
 
 ## 一句话总结
 PhiZero 通过自监督学习将视频中的物理世界状态转移压缩为紧凑的离散「物理语言」序列，并采用「先推理、后渲染」范式（VLM 自回归预测物理语言 + 预训练扩散解码器渲染未来视频），在多项物理视频生成与物理理解基准上超越 Wan2.2-14B、Cosmos3-Super 等强基线，并支持动作条件模拟与零样本跨本体/虚实迁移。

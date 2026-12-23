@@ -13,17 +13,17 @@ tags:
   - "马尔可夫决策过程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TGPO: Temporal Grounded Policy Optimization for Signal Temporal Logic Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.00225](https://arxiv.org/abs/2510.00225)  
 **代码**: [https://github.com/mengyuest/TGPO](https://github.com/mengyuest/TGPO)  
 **领域**: 机器人  
-**关键词**: 信号时序逻辑, 强化学习, 时间扎根, 层次化策略优化, 马尔可夫决策过程
+**关键词**: 信号时序逻辑, 强化学习, 时间扎根, 层次化策略优化, 马尔可夫决策过程  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/)  
 
 ## 一句话总结
 TGPO 提出了一种将信号时序逻辑（STL）任务自顶向下解耦为带时间变量的子目标序列与不变量约束的层次化强化学习框架，利用 Critic 指导的贝叶斯 Metropolis-Hastings 采样确定可行时间分配，并依托紧凑增广状态与阶段性密集奖励训练低层时间条件策略，在多类高维长时域机器人控制任务中取得了显著超越基线的成功率。

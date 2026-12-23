@@ -13,17 +13,17 @@ tags:
   - "层重要性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers
 
-**网页版**: [https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00382](https://arxiv.org/abs/2607.00382)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 图生3D、Diffusion Transformer、结构化剪枝、自适应量化、层重要性
+**关键词**: 图生3D、Diffusion Transformer、结构化剪枝、自适应量化、层重要性  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/)  
 
 ## 一句话总结
 针对图生 3D 形状的 Diffusion Transformer（DiT），本文用一个基于 Earth Mover's Distance 的「层活力（vitality）」指标度量每层对几何合成的贡献，据此做结构化剪枝 + 分层混合精度量化 + 只微调最低活力层的定向蒸馏，在 Step1X-3D / Hunyuan3D 等 SOTA 模型上把 backbone 压缩最多 66% 而几乎不掉几何保真度。

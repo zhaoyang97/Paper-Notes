@@ -13,17 +13,17 @@ tags:
   - "码流感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VOCA: Visual Odometry with Codec Awareness
 
-**网页版**: [https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00189](https://arxiv.org/abs/2607.00189)  
 **代码**: 无（项目页面 [https://tum-vision.github.io/voca](https://tum-vision.github.io/voca)）  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉里程计, 视频压缩, KLT跟踪, 运动矢量先验, 码流感知
+**关键词**: 视觉里程计, 视频压缩, KLT跟踪, 运动矢量先验, 码流感知  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/)  
 
 ## 一句话总结
 VOCA利用H.264视频编码过程中内置的运动矢量作为KLT光流跟踪的初始化先验，在Basalt框架上实现了对百倍压缩视频的高精度因果视觉里程计，在EuRoC、TUM-VI和MSD三个数据集上全面超越了现有方法。

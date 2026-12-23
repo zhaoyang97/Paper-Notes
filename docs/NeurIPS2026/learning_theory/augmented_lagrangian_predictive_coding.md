@@ -13,18 +13,18 @@ tags:
   - "信用分配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Augmented Lagrangian Predictive Coding
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.31022](https://arxiv.org/abs/2605.31022)  
 **OpenReview**: [https://openreview.net/forum?id=CBiJrxWtct](https://openreview.net/forum?id=CBiJrxWtct)  
 **论文**: [https://arxiv.org/abs/2605.31022](https://arxiv.org/abs/2605.31022)  
 **领域**: 学习理论  
-**关键词**: 预测编码, 增广拉格朗日, 乘子法, 局部学习, 信用分配
+**关键词**: 预测编码, 增广拉格朗日, 乘子法, 局部学习, 信用分配  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/)  
 
 ## 一句话总结
 将预测编码置于增广拉格朗日乘子法框架下，通过在各层引入对偶变量累积预测误差，使纯局部动态在有限推理步数下实现对反向传播梯度的高效弹道式传播并完全闭合深窄网络下的性能差距。

@@ -14,17 +14,17 @@ tags:
 date: 2026-11-05
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Personalized Prompts for Healthcare Guidance
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.13/)  
 **代码**: [https://github.com/CGCL-codes/PPL](https://github.com/CGCL-codes/PPL)  
 **领域**: 医疗 LLM  
-**关键词**: 个性化提示学习, 离散提示优化, 强化学习, 临床健康指导, 电子病历建模
+**关键词**: 个性化提示学习, 离散提示优化, 强化学习, 临床健康指导, 电子病历建模  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/)  
 
 ## 一句话总结
 本文提出面向医疗指导的个性化提示学习框架 PPL，通过融合自身历史病历预测与相似病例协同信息构建个性化提示，并基于强化学习以医生实际诊疗建议为奖励信号进行离散词级优化，使闭源商业大模型无需微调即可生成高度个性化的专业医疗指导。

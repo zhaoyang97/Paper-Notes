@@ -13,17 +13,17 @@ tags:
   - "类不平衡去偏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_From_Selection_to_Scheduling_Federated_Geometry-Aware_Correction_Makes_Exemplar_Replay_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 优化/理论  
 **关键词**: 联邦持续学习, 样本回放, 等角紧框架, 几何对齐, 类不平衡去偏  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/)  
 
 ## 一句话总结
 针对联邦持续学习里"光会挑样本、不会用样本"的痛点，FEAT 不改回放策略，而是用一组所有客户端共享的固定 ETF 原型，在训练时做几何结构蒸馏拉齐各客户端的特征角度、在推理时用基于能量的几何校正把尾类特征从头类子空间里"拽回来"，作为即插即用模块叠在 Re-Fed+/FedCBDR 上即可稳定涨点。

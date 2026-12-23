@@ -14,17 +14,17 @@ tags:
   - "线性基础漂移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Adjoint Matching for Fine-tuning Diffusion Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11480](https://arxiv.org/abs/2605.11480)  
 **代码**: [https://github.com/swswss/EAM](https://github.com/swswss/EAM)  
 **领域**: 图像生成  
-**关键词**: 扩散模型微调, 随机最优控制, 伴随匹配, 奖励微调, 线性基础漂移
+**关键词**: 扩散模型微调, 随机最优控制, 伴随匹配, 奖励微调, 线性基础漂移  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/)  
 
 ## 一句话总结
 EAM 重设随机最优控制的参考漂移与终端代价，省去训练中的完整随机轨迹和反向伴随模拟。理想设定下它保留同一最优受控路径分布；在所测配置中，GPU 小时为标准 AM 基线的四分之一。

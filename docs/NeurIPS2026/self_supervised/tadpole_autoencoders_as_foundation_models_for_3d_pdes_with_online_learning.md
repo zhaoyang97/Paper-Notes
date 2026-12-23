@@ -13,18 +13,18 @@ tags:
   - "三维物理场表征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tadpole: Autoencoders as Foundation Models for 3D PDEs with Online Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15284](https://arxiv.org/abs/2605.15284)  
 **OpenReview**: [https://openreview.net/forum?id=sfkDy7Tri4](https://openreview.net/forum?id=sfkDy7Tri4)  
 **代码**: [https://github.com/tum-pbs/tadpole](https://github.com/tum-pbs/tadpole)  
 **领域**: 自监督/表示学习  
-**关键词**: 偏微分方程基础模型, 自监督自编码器, 在线数据生成, 参数高效微调, 三维物理场表征
+**关键词**: 偏微分方程基础模型, 自监督自编码器, 在线数据生成, 参数高效微调, 三维物理场表征  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/)  
 
 ## 一句话总结
 针对三维偏微分方程基础模型在数据存储、跨物理系统迁移和多任务拓展上的瓶颈，Tadpole 提出基于轻量 GPU 伪谱求解器的在线流式自编码预训练框架，结合重引入跳跃连接与 LoRA 的 Tadpole-DFT 微调策略，仅用极少可训参数即可在 3D 动力学预测、高保真重构与流匹配生成等任务上显著超越传统动力学预训练基础模型。

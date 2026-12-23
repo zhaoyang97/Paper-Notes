@@ -13,17 +13,17 @@ tags:
   - "LLM语言信号"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Preference Estimation via Opponent Modeling in Multi-Agent Negotiation
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/](https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.15687](https://arxiv.org/abs/2604.15687)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 对手建模, 贝叶斯推理, 偏好估计, 多方谈判, LLM语言信号
+**关键词**: 对手建模, 贝叶斯推理, 偏好估计, 多方谈判, LLM语言信号  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/](https://papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/)  
 
 ## 一句话总结
 

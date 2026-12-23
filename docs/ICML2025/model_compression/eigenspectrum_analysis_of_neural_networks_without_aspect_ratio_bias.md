@@ -13,17 +13,17 @@ tags:
   - "层级超参数分配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias
 
-**网页版**: [https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06280](https://arxiv.org/abs/2506.06280)  
 **代码**: [GitHub - FARMS](https://github.com/HUST-AI-HYZ/FARMS)  
 **领域**: 模型压缩  
-**关键词**: ESD, 重尾自正则化, 随机矩阵理论, 长宽比偏差, 层级超参数分配
+**关键词**: ESD, 重尾自正则化, 随机矩阵理论, 长宽比偏差, 层级超参数分配  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/)  
 
 ## 一句话总结
 论文提出 FARMS（Fixed-Aspect-Ratio Matrix Subsampling），通过固定长宽比子矩阵采样来消除权重特征谱分析中的长宽比偏差，从而显著提升基于 HT-SR 的分层学习率分配与模型剪枝效果。

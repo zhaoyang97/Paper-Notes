@@ -14,17 +14,17 @@ tags:
   - "即插即用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PHD: Personalized 3D Human Body Fitting with Point Diffusion
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.21257](https://arxiv.org/abs/2508.21257)  
 **代码**: [https://PHD-Pose.github.io](https://PHD-Pose.github.io)  
 **领域**: 人体理解  
-**关键词**: 人体姿态估计, 个性化体型, 点扩散模型, 体型先验, SMPL拟合, 即插即用
+**关键词**: 人体姿态估计, 个性化体型, 点扩散模型, 体型先验, SMPL拟合, 即插即用  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/)  
 
 ## 一句话总结
 提出个性化3D人体姿态估计范式PHD——先通过SHAPify校准用户体型，再用体型条件化的点扩散模型PointDiT作为3D先验，结合Point Distillation Sampling损失迭代优化姿态，在绝对姿态精度上达到EMDB数据集SOTA。

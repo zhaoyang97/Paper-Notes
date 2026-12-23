@@ -13,17 +13,17 @@ tags:
   - "跨模态注意力偏置"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.02367](https://arxiv.org/abs/2609.02367)  
 **OpenReview**: [https://openreview.net/forum?id=c0FkT35ydc](https://openreview.net/forum?id=c0FkT35ydc)  
 **领域**: 视频生成  
-**关键词**: 音视频联合生成, 剧本驱动生成, 时序上下文路由, 多镜头生成, 跨模态注意力偏置
+**关键词**: 音视频联合生成, 剧本驱动生成, 时序上下文路由, 多镜头生成, 跨模态注意力偏置  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/)  
 
 ## 一句话总结
 本文提出无参数的时序上下文路由机制（Temporal Context Routing, TCR）与由粗到精的多镜头剧本数据构建管线，将结构化剧本中每个镜头与对白的起止时间显式映射到音视频共享时间轴上的交叉注意力 logits 中，在 200 条测试剧本上将镜头边界平均绝对误差（Shot Boundary MAE）较最强开源基线 LTX-2.3 降低 96%（从 1.11 s 降至 0.042 s），同时将对白时间准确率（Dialogue Acc@0.5s）从 28.3% 提升至 84.1%。

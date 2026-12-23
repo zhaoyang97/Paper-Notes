@@ -13,17 +13,17 @@ tags:
   - "正则化必要性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Labyrinth and the Thread: Rethinking Regularizations in Sequential Knowledge Editing for Large Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/](https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26670](https://arxiv.org/abs/2605.26670)  
 **代码**: https://github.com/Wangzzzzzzzz/OTE-SE-Alignment (有)  
 **领域**: LLM 其他  
-**关键词**: 序列知识编辑, AlphaEdit, 零空间投影, OTE-SE 等价, 正则化必要性
+**关键词**: 序列知识编辑, AlphaEdit, 零空间投影, OTE-SE 等价, 正则化必要性  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/](https://papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/)  
 
 ## 一句话总结
 本文从优化角度证明：序列编辑（SE）之所以稳定，本质是"累积更新等价于一次性编辑（OTE）的解"，而 AlphaEdit 的零空间投影、PRUNE/RECT 的后处理正则等花哨机制并非关键——只要保证 OTE-SE 对齐，去掉这些正则也能在 4 个主流 LLM 上稳定完成 2000 步序列编辑。

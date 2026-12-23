@@ -13,17 +13,17 @@ tags:
   - "数值精度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34272](https://arxiv.org/abs/2609.34272)  
 **OpenReview**: [https://openreview.net/forum?id=LJvGaCWmFh](https://openreview.net/forum?id=LJvGaCWmFh)  
 **领域**: 预训练  
-**关键词**: FlashAttention, BF16 训练稳定性, 规范投影, 注意力反向传播, 数值精度
+**关键词**: FlashAttention, BF16 训练稳定性, 规范投影, 注意力反向传播, 数值精度  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/)  
 
 ## 一句话总结
 本文揭示了 BF16 FlashAttention-3 在预训练后期出现千倍梯度爆炸的根源——分数梯度舍入破坏了 softmax 反向传播的零行和守恒律并沿均值 Key 泄漏误差，并提出仅增加 4.7% 单步开销的规范投影方法 GProj，将 Query/Key 梯度误差降至与 FP32 注意力相当的水平并恢复从头训练的最终损失。

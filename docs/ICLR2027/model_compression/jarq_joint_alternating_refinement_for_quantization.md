@@ -13,17 +13,17 @@ tags:
   - "大语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JARQ: Joint Alternating Refinement for Quantization
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38599](https://arxiv.org/abs/2609.38599)  
 **代码**: [https://github.com/Euphoria040201/JARQ](https://github.com/Euphoria040201/JARQ)  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 分组量化, 混合整数最小二乘, 交替优化, 大语言模型
+**关键词**: 后训练量化, 分组量化, 混合整数最小二乘, 交替优化, 大语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/)  
 
 ## 一句话总结
 JARQ 是一种无需反向传播的即插即用后训练量化精修器，它在保持宿主量化器位宽、分组、零点与推理开销完全不变的前提下，交替执行跨组联合缩放因子最小二乘拟合与有界 Babai 多码块更新，在 96 组主实验对比中降低了 90 组困惑度，并将 3-bit RTN 困惑度最高压低 36.2%。

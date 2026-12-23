@@ -13,17 +13,17 @@ tags:
   - "选择性剪枝"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Logit-Margin Repulsion for Backdoor Defense
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/](https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Logit-Margin_Repulsion_for_Backdoor_Defense_CVPR_2026_paper.html)  
 **代码**: https://github.com/Trusted-LLM/LMR  
 **领域**: 安全  
-**关键词**: 后门攻击, 后门净化, logit margin, 条件后门, 选择性剪枝
+**关键词**: 后门攻击, 后门净化, logit margin, 条件后门, 选择性剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/](https://papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/)  
 
 ## 一句话总结
 LMR 把后门防御重新表述成一个**logit 空间的几何问题**：只用极少量干净样本（甚至 0.1%），先定位后门类，再在干净数据上人为拉大"后门类 logit 与最强竞争类 logit"之间的间隔、并剪掉与后门强相关的分类头通道，使触发器或量化/剪枝带来的 logit 偏移不足以翻转 top-1 预测，从而同时防住传统后门和量化/剪枝条件后门。

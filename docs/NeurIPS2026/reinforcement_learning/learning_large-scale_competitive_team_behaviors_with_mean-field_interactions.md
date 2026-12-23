@@ -13,17 +13,17 @@ tags:
   - "策略正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Large-Scale Competitive Team Behaviors with Mean-Field Interactions
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2504.21164](https://arxiv.org/abs/2504.21164)  
 **代码**: [https://github.com/bhavini-jeloka/mf-env](https://github.com/bhavini-jeloka/mf-env)  
 **领域**: 强化学习 / Reinforcement Learning  
-**关键词**: 平均场博弈, 零和多智能体强化学习, 团队竞争对抗, 邻域共识估计, 策略正则化
+**关键词**: 平均场博弈, 零和多智能体强化学习, 团队竞争对抗, 邻域共识估计, 策略正则化  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/)  
 
 ## 一句话总结
 针对成百上千智能体的大规模团队对抗维度爆炸难题，本文建立了零和平均场团队博弈理论，提出基于极小信息 Critic 与共享 Actor 的 MF-MAPPO 算法，并在部分可观测下设计了兼具理论收敛保证与鲁棒性的动态投影共识估计机制。

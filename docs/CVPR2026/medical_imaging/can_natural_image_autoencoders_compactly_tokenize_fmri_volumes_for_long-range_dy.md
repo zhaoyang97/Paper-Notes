@@ -13,17 +13,17 @@ tags:
   - "掩码token建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can Natural Image Autoencoders Compactly Tokenize fMRI Volumes for Long-Range Dynamics Modeling?
 
-**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03619](https://arxiv.org/abs/2604.03619)  
 **代码**: [GitHub](https://github.com/beotborry/TABLeT)  
 **领域**: 医学图像  
-**关键词**: fMRI分析, 自编码器迁移, 长序列建模, Transformer, 掩码token建模
+**关键词**: fMRI分析, 自编码器迁移, 长序列建模, Transformer, 掩码token建模  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/)  
 
 ## 一句话总结
 提出 TABLeT，利用预训练的 2D 自然图像自编码器（DCAE）将 3D fMRI 体积压缩为仅 27 个连续 token，配合简单 Transformer 编码器实现前所未有的长时序建模（256 帧），在 UKB、HCP、ADHD-200 上多任务超越 SOTA 体素方法，且计算效率大幅提升。

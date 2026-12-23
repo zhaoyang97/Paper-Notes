@@ -12,17 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Training Optimal Large Diffusion Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.03280](https://arxiv.org/abs/2510.03280)  
 **OpenReview**: [https://openreview.net/forum?id=VV80K0h5rJ](https://openreview.net/forum?id=VV80K0h5rJ)  
 **领域**: LLM 其他  
 **关键词**: 扩散语言模型, 缩放定律, 计算最优, 数据受限, 吸收掩码  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/)  
 
 ## 一句话总结
 提出了首个涵盖计算受限与数据受限两大体制的离散扩散语言模型大规模缩放定律 Quokka，指出扩散模型相比自回归模型更为数据饥渴（需分配 2–5 倍训练数据），并揭示了过拟合 U 型验证损失曲面及最优建模选择。

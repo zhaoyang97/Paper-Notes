@@ -13,17 +13,17 @@ tags:
   - "奖励模型污染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Auditing LLM Benchmarks with Item Response Theory
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.775.pdf)  
 **代码**: [https://huggingface.co/datasets/Writer/IRT-mislabeled-items](https://huggingface.co/datasets/Writer/IRT-mislabeled-items)  
 **领域**: LLM评测  
 **关键词**: 评测基准审计, 项目反应理论 (IRT), 4PL 模型, 错标检测, 奖励模型污染  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/)  
 
 ## 一句话总结
 本文将心理测量学四参数 Logistic 项目反应理论（4PL IRT）引入大语言模型基准审计，提出基于强制上限似然比（$\Delta \ell_i$）的无监督错标检测器，跨 114 款模型诊断了 7 大主流基准中高达 81% 的真实标签缺陷与前沿奖励模型的反常污染现象。

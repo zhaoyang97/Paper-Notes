@@ -14,16 +14,16 @@ tags:
   - "内部表征分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reinforcement Learning Improves Traversal of Parametric Knowledge in LLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/](https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1147/)  
 **领域**: LLM 推理  
-**关键词**: 强化学习, 参数化知识检索, 分层遍历, 在策略探索, 内部表征分析
+**关键词**: 强化学习, 参数化知识检索, 分层遍历, 在策略探索, 内部表征分析  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/](https://papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/)  
 
 ## 一句话总结
 本文发现强化学习（RL）并未牺牲大模型的参数化事实记忆，而是通过学习系统性的层级遍历策略激活了潜伏在参数中的未激活知识；结合受控知识注入实验与层级表征分析，证明模型在推理训练中重塑的是提问导航机制而非改写底层事实。

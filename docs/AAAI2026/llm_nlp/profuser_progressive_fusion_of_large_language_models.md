@@ -12,17 +12,17 @@ tags:
   - "知识蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ProFuser: Progressive Fusion of Large Language Models
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2408.04998](https://arxiv.org/abs/2408.04998)  
 **代码**: 无  
 **领域**: LLM NLP  
 **关键词**: 模型融合, 渐进式融合, 多模型集成, 知识蒸馏  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
 
 ## 一句话总结
 提出ProFuser，通过双模式优势评估（训练模式Min-CE + 推理模式Reward Model投票）全面识别各源模型在不同维度的优势，再用渐进式融合策略（先推理模式→后训练模式的easy-to-hard课程）将异构LLM的互补能力整合到单个目标模型中，在知识/推理/安全6个基准上平均提升1.65%。

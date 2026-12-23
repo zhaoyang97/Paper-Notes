@@ -13,17 +13,17 @@ tags:
   - "人体感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # mmWaveFlow: Unified Enhancement and Generation of mmWave Human Point Clouds
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_mmWaveFlow_Unified_Enhancement_and_Generation_of_mmWave_Human_Point_Clouds_CVPR_2026_paper.html)  
 **代码**: https://github.com/suchang-99/mmWaveFlow  
 **领域**: 3D生成与编辑  
-**关键词**: 毫米波点云、流匹配、点云增强、跨模态对齐、人体感知
+**关键词**: 毫米波点云、流匹配、点云增强、跨模态对齐、人体感知  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/)  
 
 ## 一句话总结
 把"把稀疏毫米波点云补稠密"和"从稠密点云反生成毫米波点云"这两件原本各做各的事，统一成稠密↔稀疏分布之间的一次**可逆传输**，用流匹配（flow matching）学这条传输路径，并通过跨模态隐空间对齐 + 起点感知（origin-aware）两个模块解决两端分布不对称、路径交叉的问题，单个模型在三个数据集上同时拿下增强与生成两项任务的 SOTA。

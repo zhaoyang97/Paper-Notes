@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Omni-Fake: Benchmarking Unified Multimodal Social Media Deepfake Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01638](https://arxiv.org/abs/2605.01638)  
 **代码**: [项目主页](https://tianxiao1201.github.io/omni-fake-project-page/)  
 **领域**: 安全  
-**关键词**: deepfake检测、多模态benchmark、OOD泛化、检测-定位-解释、强化学习
+**关键词**: deepfake检测、多模态benchmark、OOD泛化、检测-定位-解释、强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/)  
 
 ## 一句话总结
 本文构建了首个覆盖图像/音频/视频/音视频说话头四模态、含 100 万+ 训练样本和 20 万+ 完全不相交 OOD 样本、并统一标注"检测-定位-解释"三任务的社交媒体深伪基准 Omni-Fake，同时给出一个基于 Qwen2.5-Omni-7B、用"课程式 SFT + GSPO 强化学习"训练的统一检测器 Omni-Fake-R1，在四模态的检测、定位、解释和跨生成器泛化上全面超越单模态 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Global Average Precision for Representation Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.09863](https://arxiv.org/abs/2610.09863)  
 **OpenReview**: [https://openreview.net/forum?id=AsDkLi7mAk](https://openreview.net/forum?id=AsDkLi7mAk)  
 **领域**: 自监督/表示学习  
-**关键词**: 全局平均精度, 表示学习, 排序代理损失, 跨查询一致性, 对比学习
+**关键词**: 全局平均精度, 表示学习, 排序代理损失, 跨查询一致性, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/)  
 
 ## 一句话总结
 本文提出全局平均精度（gAP）的可微代理损失 gSAP，通过将整个批次的相似度矩阵展平做统一排序并结合负样本丢弃策略，在不改动编码器与训练配方的前提下直接替代 InfoNCE 与各类按查询排序损失，全面提升了跨模态对齐、自监督预训练、度量学习及含干扰查询检索中的跨查询相似度一致性与表征质量。

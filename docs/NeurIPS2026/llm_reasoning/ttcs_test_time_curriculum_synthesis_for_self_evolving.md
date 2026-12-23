@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TTCS: Test-Time Curriculum Synthesis for Self-Evolving
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22628](https://arxiv.org/abs/2601.22628)  
 **代码**: [https://github.com/XMUDeepLIT/TTCS](https://github.com/XMUDeepLIT/TTCS)  
 **领域**: LLM推理  
-**关键词**: 测试时训练, 自我演进, 课程合成, GRPO, 强化学习
+**关键词**: 测试时训练, 自我演进, 课程合成, GRPO, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/)  
 
 ## 一句话总结
 TTCS 提出了一种基于测试时课程合成的自演进框架，通过让同源初始化的合成器与求解器在双重 GRPO 循环中协同演进，利用能力边界驱动的奖励动态合成可解变体，将测试时无标签伪标签噪声转化为稳定的自监督课程。

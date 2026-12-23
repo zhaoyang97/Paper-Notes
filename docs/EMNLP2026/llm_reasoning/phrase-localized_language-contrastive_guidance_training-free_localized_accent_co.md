@@ -14,17 +14,17 @@ tags:
   - "语言对比引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Phrase-Localized Language-Contrastive Guidance: Training-Free Localized Accent Control for Code-Switching Text-to-Speech
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1325/)  
 **代码**: [https://github.com/saga1214/PhraseLocalizedLCG](https://github.com/saga1214/PhraseLocalizedLCG)  
 **领域**: LLM推理 / 语音合成 / 跨语言TTS  
-**关键词**: 语码转换TTS, 跨语言口音泄漏, 无需训练推理引导, 自注意力探测, 语言对比引导
+**关键词**: 语码转换TTS, 跨语言口音泄漏, 无需训练推理引导, 自注意力探测, 语言对比引导  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/)  
 
 ## 一句话总结
 针对零样本多语言语音大模型在语码转换时嵌入短语被主语言口音同化的痛点，本文提出无需训练的短语局部语言对比引导（LCG），利用解码器内部注意力探测自适应提取短语声学掩码，并将对比语言导向向量与全局文本引导解耦，实现精准且自然的局部母语口音控制。

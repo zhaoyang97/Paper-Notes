@@ -13,17 +13,17 @@ tags:
   - "路由训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MetaMoE: Diversity-Aware Proxy Selection for Privacy-Preserving Mixture-of-Experts Unification
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14289](https://arxiv.org/abs/2605.14289)  
 **代码**: [GitHub](https://github.com/ws-jiang/MetaMoE)  
 **领域**: 安全  
-**关键词**: MoE 统一, 隐私保护, DPP 多样性, 代理数据, 路由训练
+**关键词**: MoE 统一, 隐私保护, DPP 多样性, 代理数据, 路由训练  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/)  
 
 ## 一句话总结
 把多个客户端在私有数据上独立微调出的领域专家，无需共享私有数据就能合并成一个可部署的 MoE 模型——核心是用 relevance-weighted DPP 从公开数据里选「既相关又多样」的代理样本，先做 proxy-aligned 专家训练再训 context-aware router，从而对齐专家行为与代理监督，显著优于 FlexOlmo 等仅依赖相似度选代理的方法。

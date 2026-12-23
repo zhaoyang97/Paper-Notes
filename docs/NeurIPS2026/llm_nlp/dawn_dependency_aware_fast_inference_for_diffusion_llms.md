@@ -13,17 +13,17 @@ tags:
   - "冲突调度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DAWN: Dependency-Aware Fast Inference for Diffusion LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/](https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06953](https://arxiv.org/abs/2602.06953)  
 **代码**: [https://github.com/lizhuo-luo/DAWN](https://github.com/lizhuo-luo/DAWN)  
 **领域**: LLM 其他  
-**关键词**: 扩散大语言模型, 并行解码, 注意力依赖图, 锚点引导解码, 冲突调度
+**关键词**: 扩散大语言模型, 并行解码, 注意力依赖图, 锚点引导解码, 冲突调度  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/](https://papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/)  
 
 ## 一句话总结
 DAWN 提出了一种免训练的依赖感知快速推理方法，通过过滤注意力汇偏置构建稀疏依赖图，结合锚点引导解码与冲突感知贪心调度，在保持生成质量的前提下将扩散大语言模型的推理速度提升 1.80 至 8.06 倍。

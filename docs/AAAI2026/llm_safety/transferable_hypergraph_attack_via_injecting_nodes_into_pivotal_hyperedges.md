@@ -13,17 +13,17 @@ tags:
   - "可迁移攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Transferable Hypergraph Attack via Injecting Nodes into Pivotal Hyperedges
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/](https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10698](https://arxiv.org/abs/2511.10698)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 超图神经网络, 对抗攻击, 节点注入, 超边中枢性, 可迁移攻击
+**关键词**: 超图神经网络, 对抗攻击, 节点注入, 超边中枢性, 可迁移攻击  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/](https://papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/)  
 
 ## 一句话总结
 

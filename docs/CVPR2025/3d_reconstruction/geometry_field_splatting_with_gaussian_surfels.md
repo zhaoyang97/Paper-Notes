@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometry Field Splatting with Gaussian Surfels
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/](https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17067](https://arxiv.org/abs/2411.17067)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 高斯表面元, 几何场, 表面重建, 可微渲染, 新视角合成
+**关键词**: 高斯表面元, 几何场, 表面重建, 可微渲染, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/](https://papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/)  
 
 ## 一句话总结
 本文将 Geometry Field（几何场）理论引入 Gaussian Surfel 框架，推导出高效且近乎精确的可微渲染算法用于不透明表面重建，同时解决了 surfel 聚集时的损失不连续问题，并采用基于反射向量的潜在表示来更好地处理高光表面。

@@ -13,17 +13,17 @@ tags:
   - "视觉表征学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.12491](https://arxiv.org/abs/2605.12491)  
 **OpenReview**: [https://openreview.net/forum?id=oYxVTGVK6I](https://openreview.net/forum?id=oYxVTGVK6I)  
 **领域**: 模型压缩  
-**关键词**: 视觉 Transformer, 线性注意力, 核心-外围架构, 弹性推理, 视觉表征学习
+**关键词**: 视觉 Transformer, 线性注意力, 核心-外围架构, 弹性推理, 视觉表征学习  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/)  
 
 ## 一句话总结
 本文提出 VECA（Visual Elastic-Core Attention），通过一小组可学习的弹性「核心（core）」token 替代全连接的 patch-to-patch 自注意力，在保留并逐层更新全部稠密 patch 表征的同时将注意力复杂度从 $O(N^2)$ 降至 $O(N)$，在 7 项全局分类与稠密预测基准中的 6 项超越所有受控线性复杂度基线，并支持推理期无需重训的弹性算力调节。

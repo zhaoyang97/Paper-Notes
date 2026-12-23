@@ -13,17 +13,17 @@ tags:
   - "交互式建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Material Magic Wand: Material-Aware Grouping of 3D Parts in Untextured Meshes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/](https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_Material_Magic_Wand_Material-Aware_Grouping_of_3D_Parts_in_Untextured_CVPR_2026_paper.html)  
 **代码**: 项目页 https://umangi-jain.github.io/material-magic-wand （代码未明确开源 ⚠️）  
 **领域**: 3D表示与场景理解  
-**关键词**: 材质感知分组、3D part 检索、对比学习、无纹理网格、交互式建模
+**关键词**: 材质感知分组、3D part 检索、对比学习、无纹理网格、交互式建模  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/](https://papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/)  
 
 ## 一句话总结
 针对无纹理网格中"重复但几何各异的结构件该共享同一材质"这一痛点，本文提出 Material Magic Wand：用一个学到材质感知嵌入的 part encoder，把每个 3D part 编码成向量，单击一个 part 就能用最近邻检索自动选出所有同材质的 part，在自建 100 形状 / 241 query 的基准上检索 AUC 比最强基线高 8.6%、分组 F1 高 16.6%。

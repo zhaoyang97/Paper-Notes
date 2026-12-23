@@ -13,18 +13,18 @@ tags:
   - "状态空间模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LinQuant: Functional Invariances for Low-Precision Linear Recurrences
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.39418](https://arxiv.org/abs/2610.39418)  
 **OpenReview**: [https://openreview.net/forum?id=6egpMpGwZE](https://openreview.net/forum?id=6egpMpGwZE)  
 **代码**: [https://github.com/ntumm120/LinQuant](https://github.com/ntumm120/LinQuant)  
 **领域**: 模型压缩  
-**关键词**: 线性递推, 训练后量化, 功能不变性, INT8/INT4 核函数, 状态空间模型
+**关键词**: 线性递推, 训练后量化, 功能不变性, INT8/INT4 核函数, 状态空间模型  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/)  
 
 ## 一句话总结
 提出 LinQuant 框架，系统刻画了适用于线性、门控与 Delta-rule 递推架构的七种全精度功能不变性（四类基变换与三类衰减/写入因子吸收），并在 INT8/INT4 分块并行核函数中落地，在 Nemotron-H、Qwen3.5 和 Kimi Linear 等模型上恢复 65%–86% 的朴素 INT8 困惑度损失，同时实现最高 2.0× 的递推预填充加速。

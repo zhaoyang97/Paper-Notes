@@ -13,18 +13,18 @@ tags:
   - "后继特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23127](https://arxiv.org/abs/2610.23127)  
 **OpenReview**: [https://openreview.net/forum?id=0Krw9xEhhn](https://openreview.net/forum?id=0Krw9xEhhn)  
 **项目页**: [https://ylyem9x.github.io/BeJEPA-project/](https://ylyem9x.github.io/BeJEPA-project/)  
 **领域**: 机器人  
-**关键词**: 人形机器人全身控制, 行为世界模型, 无监督强化学习, JEPA, 后继特征
+**关键词**: 人形机器人全身控制, 行为世界模型, 无监督强化学习, JEPA, 后继特征  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/)  
 
 ## 一句话总结
 本文提出面向人形机器人的目标条件行为世界模型 BeJEPA，通过将一步物理动力学预测与长期后继特征预测解耦并在共享潜空间中联合训练，在无下游任务奖励与长视野想象展开的条件下实现全身姿态、世界坐标位置与朝向的协同控制，在 AMASS 20 秒长程跟踪中将全局身体位置误差相比世界坐标版 BFM-Zero 降低 61.7%、相比 SONIC 降低 58.7%，并在 Unitree G1 真机上验证了抗扰回位与倒地起身。

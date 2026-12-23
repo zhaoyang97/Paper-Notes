@@ -14,18 +14,18 @@ tags:
   - "电路保真度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.27510](https://arxiv.org/abs/2606.27510)  
 **OpenReview**: [https://openreview.net/forum?id=DA12jH1hET](https://openreview.net/forum?id=DA12jH1hET)  
 **代码**: [https://github.com/sankaranv/mech-interp-mediation-analysis](https://github.com/sankaranv/mech-interp-mediation-analysis)  
 **领域**: 可解释性  
-**关键词**: 激活修补, 因果中介分析, 交互效应, 纯间接效应, 电路保真度
+**关键词**: 激活修补, 因果中介分析, 交互效应, 纯间接效应, 电路保真度  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/)  
 
 ## 一句话总结
 论文证明，加噪修补测得的自然间接效应等于去噪修补测得的纯间接效应加上组件与旁路的交互，并在 GPT-2 的间接宾语识别任务上展示了该交互如何改变组件排名和电路保真度。

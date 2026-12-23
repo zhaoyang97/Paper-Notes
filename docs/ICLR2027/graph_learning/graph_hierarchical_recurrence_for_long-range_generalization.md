@@ -13,17 +13,17 @@ tags:
   - "图池化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Graph Hierarchical Recurrence for Long-Range Generalization
 
-**网页版**: [https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.18387](https://arxiv.org/abs/2605.18387)  
 **OpenReview**: [https://openreview.net/forum?id=JZVaMaxglU](https://openreview.net/forum?id=JZVaMaxglU)  
 **领域**: 图学习  
-**关键词**: 图层次循环, 长程依赖, 超出范围泛化, 图神经网络, 图池化
+**关键词**: 图层次循环, 长程依赖, 超出范围泛化, 图神经网络, 图池化  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/)  
 
 ## 一句话总结
 本文提出图层次循环框架 GHR，通过在原始细图与静态商图粗化抽象之间进行嵌套权重共享循环消息传递，以线性复杂度显著缓解长程信息衰减，在 ECHO、LRIM 等长程图基准与超出训练交互距离的泛化测试中全面提升各类消息传递骨干网络的表现。

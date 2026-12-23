@@ -13,17 +13,17 @@ tags:
   - "单目视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generative Camera Dolly: Extreme Monocular Dynamic Novel View Synthesis
 
-**网页版**: [https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/](https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.14868](https://arxiv.org/abs/2405.14868)  
 **代码**: [https://gcd.cs.columbia.edu](https://gcd.cs.columbia.edu) (有，项目页)  
 **领域**: 视频生成  
-**关键词**: 动态新视角合成, 视频扩散模型, Stable Video Diffusion, 相机控制, 单目视频
+**关键词**: 动态新视角合成, 视频扩散模型, Stable Video Diffusion, 相机控制, 单目视频  
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/](https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)  
 
 ## 一句话总结
 

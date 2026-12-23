@@ -13,17 +13,17 @@ tags:
   - "大规模聚类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Anchor in Dual Orthogonal Space for Fast Multi-view Clustering
 
-**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Learning_Anchor_in_Dual_Orthogonal_Space_for_Fast_Multi-view_Clustering_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多视图聚类 / 无监督学习  
 **关键词**: 多视图聚类, 锚点学习, 正交空间, 锚定聚类中心, 大规模聚类  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/)  
 
 ## 一句话总结
 提出 DOSFMVC，把大规模多视图聚类的锚点学习从"单一空间"扩展到"双正交空间"——既在锚点张成的空间里学锚，又引入以"锚定聚类中心"为基的额外正交空间协同学锚，并用锚点/原数据的聚类指示矩阵替代传统的一致锚图，在 7 个数据集（最大约 30 万样本）的 ACC/NMI/Purity/F1 上全面领先且保持线性复杂度。

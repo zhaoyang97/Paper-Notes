@@ -13,17 +13,17 @@ tags:
   - "检索增强基线"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Parameter-Based Knowledge Editing in Large Language Models: Theoretical Limits and Empirical Evidence
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00570](https://arxiv.org/abs/2606.00570)  
 **代码**: 论文提及 GitHub 链接（具体 URL 待确认）  
 **领域**: LLM 其他  
-**关键词**: 参数化知识编辑、维度坍塌、序列编辑、表示空间扰动、检索增强基线
+**关键词**: 参数化知识编辑、维度坍塌、序列编辑、表示空间扰动、检索增强基线  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/)  
 
 ## 一句话总结
 本文从"维度坍塌"假设出发，证明参数级知识编辑会沿低奇异值方向被放大并随序列编辑线性累积，进而在多模型、多数据集、多评测维度上系统性地拖垮 LLM 核心能力，并指出一个简单的检索式基线 SCR 在所有设定下都优于现有参数编辑方法。

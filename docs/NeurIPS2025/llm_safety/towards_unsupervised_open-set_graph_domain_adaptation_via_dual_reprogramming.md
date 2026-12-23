@@ -13,17 +13,17 @@ tags:
   - "对抗学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Unsupervised Open-Set Graph Domain Adaptation via Dual Reprogramming
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/](https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18363](https://arxiv.org/abs/2510.18363)  
 **代码**: [有](https://github.com/cszhangzhen/GraphRTA)  
 **领域**: 安全  
-**关键词**: 图域适应, 开放集识别, 模型重编程, 图重编程, 对抗学习
+**关键词**: 图域适应, 开放集识别, 模型重编程, 图重编程, 对抗学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/](https://papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/)  
 
 ## 一句话总结
 

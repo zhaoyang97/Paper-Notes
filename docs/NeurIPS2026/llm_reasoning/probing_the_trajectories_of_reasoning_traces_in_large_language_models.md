@@ -13,18 +13,18 @@ tags:
   - "跨模型救援"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Probing the Trajectories of Reasoning Traces in Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23163](https://arxiv.org/abs/2601.23163)  
 **OpenReview**: [https://openreview.net/forum?id=SqFPT2YE5W](https://openreview.net/forum?id=SqFPT2YE5W)  
 **代码**: [https://github.com/AndresAlgaba/probing_reasoning_traces](https://github.com/AndresAlgaba/probing_reasoning_traces)  
 **领域**: Reasoning  
-**关键词**: 大模型推理轨迹、思维链探针、测试时计算缩放、过度思考、跨模型救援
+**关键词**: 大模型推理轨迹、思维链探针、测试时计算缩放、过度思考、跨模型救援  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/)  
 
 ## 一句话总结
 提出一种按分位数截断并回注推理前缀的轨迹探针协议，证实长思维链的精度增益主要源于题目特异性的语义内容而非推理长度或风格外壳，并揭示了模型深层推理中的决策固着与置信度校准失效。

@@ -13,17 +13,17 @@ tags:
   - "伪标签平滑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Face-Guided Sentiment Boundary Enhancement for Weakly-Supervised Temporal Sentiment Localization
 
-**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/](https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Face-Guided_Sentiment_Boundary_Enhancement_for_Weakly-Supervised_Temporal_Sentiment_Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/CeilingHan/FSENet  
 **领域**: 多模态VLM / 视频理解  
 **关键词**: 时序情感定位, 点级弱监督, 人脸引导, 对比学习, 伪标签平滑  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/](https://papernotes.org/CVPR2026/multimodal_vlm/face-guided_sentiment_boundary_enhancement_for_weakly-supervised_temporal_sentim/)  
 
 ## 一句话总结
 FSENet 把人脸特征作为情感线索引导音视频交互，在只有"点级"时间戳标注的弱监督设定下，用对比学习对齐情感语义、再把稀疏点标注扩展成边界平滑的伪标签，从而在 TSL300 上把时序情感定位的平均 mAP 推到 21.45%，超过此前 SOTA 约 5%。

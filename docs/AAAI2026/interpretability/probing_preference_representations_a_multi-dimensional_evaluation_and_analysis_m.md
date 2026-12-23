@@ -13,17 +13,17 @@ tags:
   - "Inference-Time Probing"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Probing Preference Representations: A Multi-Dimensional Evaluation and Analysis Method for Reward Models
 
-**网页版**: [https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/](https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12464](https://arxiv.org/abs/2511.12464)  
 **代码**: 无  
 **领域**: 可解释性  
 **关键词**: Reward Model Evaluation, Preference Probing, MRMBench, Multi-Dimensional Preferences, Inference-Time Probing  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/](https://papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/)  
 
 ## 一句话总结
 

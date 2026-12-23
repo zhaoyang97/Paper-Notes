@@ -13,17 +13,17 @@ tags:
   - "跨场景泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeshSplat: Generalizable Sparse-View Surface Reconstruction via Gaussian Splatting
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.17811](https://arxiv.org/abs/2508.17811)  
 **代码**: [https://hanzhichang.github.io/meshsplat_web/](https://hanzhichang.github.io/meshsplat_web/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角重建, 表面重建, 2D高斯溅射, 前馈网络, 跨场景泛化
+**关键词**: 稀疏视角重建, 表面重建, 2D高斯溅射, 前馈网络, 跨场景泛化  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/)  
 
 ## 一句话总结
 

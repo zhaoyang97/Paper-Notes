@@ -13,17 +13,17 @@ tags:
   - "跨类别对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoSMo3D: Open-World Promptable 3D Semantic Segmentation through LLM-Guided Canonical Spatial Modeling
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_CoSMo3D_Open-World_Promptable_3D_Semantic_Segmentation_through_LLM-Guided_Canonical_Spatial_CVPR_2026_paper.html)  
 **代码**: https://github.com/JinLi998/CoSMo3D  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放世界分割, 3D语义分割, 规范空间, LLM引导, 跨类别对齐
+**关键词**: 开放世界分割, 3D语义分割, 规范空间, LLM引导, 跨类别对齐  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/)  
 
 ## 一句话总结
 CoSMo3D 把"开放世界可提示 3D 语义分割"从"在输入传感器坐标系里做几何—文本匹配"改造成"在一个从数据中学出来的隐式规范空间里推理部件语义"，靠 LLM 引导的跨类别规范化数据集 + 训练期专属的规范分支（规范图锚定 + 规范框校准两个损失），让同一功能部件在任意姿态、任意对称、任意类别下都收敛到同一个规范嵌入，从而在多个基准上大幅刷新 SOTA。

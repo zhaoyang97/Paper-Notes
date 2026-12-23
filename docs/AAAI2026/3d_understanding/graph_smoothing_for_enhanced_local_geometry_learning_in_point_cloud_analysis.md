@@ -13,17 +13,17 @@ tags:
   - "柱坐标系"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Graph Smoothing for Enhanced Local Geometry Learning in Point Cloud Analysis
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.11102](https://arxiv.org/abs/2601.11102)  
 **代码**: [https://github.com/shangboyuan/GSPoint](https://github.com/shangboyuan/GSPoint)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云分析, 图平滑, 局部几何学习, von Neumann核, 柱坐标系
+**关键词**: 点云分析, 图平滑, 局部几何学习, von Neumann核, 柱坐标系  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20352](https://arxiv.org/abs/2610.20352)  
 **OpenReview**: [https://openreview.net/forum?id=EEAWDYE7H9](https://openreview.net/forum?id=EEAWDYE7H9)  
 **领域**: VLM Reasoning  
-**关键词**: 指代表达理解, 轨迹级定位, 隐空间区域推理, 并行坐标解码, 强化学习
+**关键词**: 指代表达理解, 轨迹级定位, 隐空间区域推理, 并行坐标解码, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/)  
 
 ## 一句话总结
 本文提出轨迹级指代表达理解任务与基准 ReferFlow-Bench，并设计将连续区域隐状态推理（SRLR）与四轮几何约束并行坐标解码（TAPD）解耦的 ReferFlow 框架，结合 Grounding-Aware GRPO 后训练，以 2B 参数量在 ReferFlow-Bench 与多个通用 REC 基准上刷新 SOTA。

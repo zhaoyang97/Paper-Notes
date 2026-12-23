@@ -13,17 +13,17 @@ tags:
   - "双重评估框架"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26087](https://arxiv.org/abs/2605.26087)  
 **代码**: [https://github.com/polymathic-ai/DiscoverPhysics](https://github.com/polymathic-ai/DiscoverPhysics)  
 **领域**: LLM评测  
-**关键词**: 科学发现基准, 主动实验设计, 物理定律推断, N体模拟器, 双重评估框架
+**关键词**: 科学发现基准, 主动实验设计, 物理定律推断, N体模拟器, 双重评估框架  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/)  
 
 ## 一句话总结
 本文提出 DiscoverPhysics 交互式评测基准，构建了 22 个包含屏蔽引力、分数阶拉普拉斯、暗物质隐藏粒子及额外维度等非标准物理定律的模拟世界，通过多轮主动实验设计、参数拟合与外推预测，配合轨迹 MSE 与专家标准大模型概念解释双重指标，全面评估大语言模型自主发现未知科学定律的创新能力。

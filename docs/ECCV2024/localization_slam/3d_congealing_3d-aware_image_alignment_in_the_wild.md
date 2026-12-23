@@ -14,17 +14,17 @@ tags:
   - "DINO特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D Congealing: 3D-Aware Image Alignment in the Wild
 
-**网页版**: [https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.02125](https://arxiv.org/abs/2404.02125)  
 **代码**: [https://ai.stanford.edu/~yzzhang/projects/3d-congealing/](https://ai.stanford.edu/~yzzhang/projects/3d-congealing/) (项目页)  
 **领域**: 几何匹配与定位  
 **关键词**: 图像对齐, 3D canonical空间, NeRF, Score Distillation, 语义对应, DINO特征  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)  
 
 ## 一句话总结
 3D Congealing将一组语义相似的无标注互联网图像对齐到共享的3D canonical空间，通过结合预训练扩散模型的SDS指导获得3D形状 + DINO语义特征匹配估计位姿和坐标映射，无需模板、位姿标注或相机参数。

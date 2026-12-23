@@ -13,17 +13,17 @@ tags:
   - "LibHalluBench"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries
 
-**网页版**: [https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.78/)  
 **代码**: [https://github.com/itsluketwist/realistic-library-hallucinations](https://github.com/itsluketwist/realistic-library-hallucinations)  
 **领域**: 幻觉检测  
-**关键词**: 库幻觉, 代码生成, 提示词变体, 抢注攻击, 幻觉基准
+**关键词**: 库幻觉, 代码生成, 提示词变体, 抢注攻击, 幻觉基准  
+**网页版**: [https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/)  
 
 ## 一句话总结
 本文首次系统研究了真实开发者提示词变体（用户自然语言描述与控制拼写/虚构错误）对大模型代码生成中第三方库及成员幻觉的影响，揭示了模型对时间约束和用户拼写错误的极度脆弱性，并构建了首个代码库幻觉基准 LIBHALLUBENCH。

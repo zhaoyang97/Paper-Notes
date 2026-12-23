@@ -13,17 +13,17 @@ tags:
   - "时序定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CogniRoute: Learning to Route Social Evidence in Omni-Modal Models
 
-**网页版**: [https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.20970](https://arxiv.org/abs/2606.20970)  
 **论文**: [Project Page](https://plan-lab.github.io/cogniroute)  
 **领域**: 视频理解  
-**关键词**: 全模态推理, 社交视频问答, 混合专家路由, 强化学习, 时序定位
+**关键词**: 全模态推理, 社交视频问答, 混合专家路由, 强化学习, 时序定位  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/)  
 
 ## 一句话总结
 本文提出面向全模态社交视频问答的图式引导混合专家框架 CogniRoute，通过训练期专用的三轴认知图式对齐 MoE 全局路由分布，并结合路由感知的双分支强化学习联合优化文本生成与专家分配，在自建诊断基准 OmniSocialBench 上达到 59.38% 平均准确率，分别领先最强闭源模型和开源全模态基线 15.33 与 26.77 个百分点。

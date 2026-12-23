@@ -13,17 +13,17 @@ tags:
   - "实时渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3DGEER: 3D Gaussian Rendering Made Exact and Efficient for Generic Cameras
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.24053](https://arxiv.org/abs/2505.24053)  
 **代码**: [https://zixunh.github.io/3d-geer](https://zixunh.github.io/3d-geer)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 光线追踪, 鱼眼相机, 宽视场渲染, 实时渲染  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/)  
 
 ## 一句话总结
 提出 3DGEER 框架，通过推导沿光线积分高斯密度的闭式解、设计粒子包围截锥体 (PBF) 进行精确高效的光线-粒子关联、以及引入双极等角投影 (BEAP) 统一宽视场相机表示，在任意相机模型下实现了几何精确且实时高效的 3D 高斯渲染，在鱼眼和针孔数据集上全面超越现有方法。

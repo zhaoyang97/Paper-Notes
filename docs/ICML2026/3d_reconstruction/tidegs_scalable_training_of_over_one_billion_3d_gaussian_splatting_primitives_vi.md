@@ -13,17 +13,17 @@ tags:
   - "轨迹差分流式"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TideGS: Scalable Training of Over One Billion 3D Gaussian Splatting Primitives via Out-of-Core Optimization
 
-**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.20150](https://arxiv.org/abs/2605.20150)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3DGS、out-of-core、SSD-CPU-GPU 三级存储、可见性稀疏、轨迹差分流式
+**关键词**: 3DGS、out-of-core、SSD-CPU-GPU 三级存储、可见性稀疏、轨迹差分流式  
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/)  
 
 ## 一句话总结
 TideGS 把 3DGS 的参数表搬到 SSD 上，按"块"虚拟化并以 GPU VRAM 作为视锥可见工作集的缓存，配合三级异步流水线和轨迹自适应差分流式传输，在单张 24 GB GPU 上首次把可训练的高斯数量从约 11M（原生 3DGS）/ 105M（CLM）推到 **超过 10 亿**，且大场景重建质量优于所有评测的单卡基线。

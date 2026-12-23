@@ -13,17 +13,17 @@ tags:
   - "熵选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Token Compression for Accelerating ViT-based Sparse Multi-View 3D Object Detectors
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Revisiting_Token_Compression_for_Accelerating_ViT-based_Sparse_Multi-View_3D_Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mingqj/SEPatch3D  
 **领域**: 自动驾驶  
-**关键词**: 多视图3D检测, Token压缩, 动态Patch尺寸, ViT加速, 熵选择
+**关键词**: 多视图3D检测, Token压缩, 动态Patch尺寸, ViT加速, 熵选择  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/)  
 
 ## 一句话总结
 针对 ViT 多视图 3D 检测器推理慢的问题，本文提出 SEPatch3D，用「按场景时空分布动态选 patch 尺寸 + 把粗 patch 用细 patch 增强」替代传统 token 剪枝/合并，在 nuScenes 上比 StreamPETR 提速最高 57.7% 而精度几乎不掉。

@@ -15,17 +15,17 @@ tags:
   - "小样本学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hierarchical Material Recognition from Local Appearance
 
-**网页版**: [https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.22911](https://arxiv.org/abs/2505.22911)  
 **代码**: [Matador 项目页](https://cave.cs.columbia.edu/repository/Matador)  
 **领域**: 语义分割  
-**关键词**: 材质识别, 层级分类, 图注意力网络, 纹理识别, 材质分类体系, 新视角渲染, 小样本学习
+**关键词**: 材质识别, 层级分类, 图注意力网络, 纹理识别, 材质分类体系, 新视角渲染, 小样本学习  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/)  
 
 ## 一句话总结
 

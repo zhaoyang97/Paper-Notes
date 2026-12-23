@@ -7,12 +7,10 @@ tags:
   - "优化/理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reducing Class-Wise Performance Disparity via Margin Regularization
-
-**网页版**: [https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/)  
 
 ## 元信息
 - **会议**: ICLR 2026
@@ -20,6 +18,7 @@ tags:
 - **代码**: [https://github.com/BeierZhu/MR2](https://github.com/BeierZhu/MR2)
 - **领域**: LLM预训练
 - **关键词**: class-wise disparity, margin regularization, generalization bound, Rademacher complexity, representation learning
+- **网页版**: [https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/)
 
 ## 一句话总结
 提出 MR2（Margin Regularization for performance disparity Reduction），通过在 logit 和表征空间动态调整类别相关的 margin，基于理论推导的泛化界减少类间性能差异，同时提升整体准确率。

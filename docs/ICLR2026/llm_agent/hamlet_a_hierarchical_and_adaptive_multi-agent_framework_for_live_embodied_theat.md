@@ -13,17 +13,17 @@ tags:
   - "交互叙事"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HAMLET: A Hierarchical and Adaptive Multi-Agent Framework for Live Embodied Theatre
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.15518](https://arxiv.org/abs/2507.15518)  
 **代码**: [https://github.com/HAMLET-2025/HAMLET](https://github.com/HAMLET-2025/HAMLET)  
 **领域**: LLM Agent  
-**关键词**: 多智能体框架, 戏剧表演, LLM Agent, 感知与决策, 交互叙事
+**关键词**: 多智能体框架, 戏剧表演, LLM Agent, 感知与决策, 交互叙事  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/)  
 
 ## 一句话总结
 

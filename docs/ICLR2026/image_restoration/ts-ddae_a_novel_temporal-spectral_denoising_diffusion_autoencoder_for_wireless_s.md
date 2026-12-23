@@ -13,17 +13,17 @@ tags:
   - "调制识别"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TS-DDAE: A Novel Temporal-Spectral Denoising Diffusion AutoEncoder for Wireless Signal Recognition Model Pre-training
 
-**网页版**: [https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKDkqkkZ5m](https://openreview.net/forum?id=RKDkqkkZ5m)  
 **代码**: https://github.com/BUPT-GAMMA/FoundWSR  
 **领域**: 图像恢复  
-**关键词**: 无线信号识别, 扩散自编码器, 时-谱双域, 自监督预训练, 调制识别
+**关键词**: 无线信号识别, 扩散自编码器, 时-谱双域, 自监督预训练, 调制识别  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/)  
 
 ## 一句话总结
 针对无线信号识别（WSR）预训练，本文把扩散模型的"加噪-去噪"范式引入信号自监督，提出 TS-DDAE：在时域和频域同时给 IQ 信号注入高斯噪声，再用专门设计的双编码器 TS-Net（时域自注意力 + 频域通道注意力）联合还原，学到的表征在 4 个数据集、AMC/WTC 等多任务上平均超过最优基线 1.32%、超过 AMC SOTA 模型 IQFormer 约 8.75%。

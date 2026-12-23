@@ -13,17 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MatMart: Material Reconstruction of 3D Objects via Diffusion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/](https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MatMart_Material_Reconstruction_of_3D_Objects_via_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 材质重建, PBR材质, 扩散模型, 逆向渲染, 多视角一致性
+**关键词**: 材质重建, PBR材质, 扩散模型, 逆向渲染, 多视角一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/](https://papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/)  
 
 ## 一句话总结
 MatMart 用单个扩散模型把"从输入图像精确预测 PBR 材质"和"为未观测区域生成材质"两步统一在一个端到端框架里，并配合渐进式推理 + 视角-材质交叉注意力（VMCA），实现了对任意数量、任意分辨率输入的高保真、可扩展材质重建。

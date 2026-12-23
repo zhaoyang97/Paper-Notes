@@ -13,17 +13,17 @@ tags:
   - "网格重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # End-to-End HOI Reconstruction Transformer with Graph-based Encoding
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06012](https://arxiv.org/abs/2503.06012)  
 **代码**: [https://hoi-tg.github.io/](https://hoi-tg.github.io/)  
 **领域**: 人体理解  
-**关键词**: 人物交互重建, Transformer, 图卷积, 隐式交互建模, 网格重建
+**关键词**: 人物交互重建, Transformer, 图卷积, 隐式交互建模, 网格重建  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/)  
 
 ## 一句话总结
 提出 HOI-TG 框架，用 Transformer 的自注意力机制隐式学习人物交互关系，并在编码器中嵌入图残差模块分别增强人体和物体的拓扑结构建模，在 BEHAVE 和 InterCap 数据集上实现 SOTA 的 HOI 三维重建。

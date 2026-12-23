@@ -12,16 +12,16 @@ tags:
   - "多目标对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Focal Reward: Balanced Reinforcement Learning under Rubric-Based Rewards
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26579](https://arxiv.org/abs/2605.26579)  
 **领域**: 强化学习  
 **关键词**: 细则奖励, 强化学习, 逆奖励投影, 焦点重加权, 多目标对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/)  
 
 ## 一句话总结
 针对开放域生成中基于细则的强化学习（Rubric-based RL）因静态标量化权值导致的奖励极化与维度不平衡瓶颈，本文提出 Focal Reward，利用逆奖励投影机制动态估计前沿样本各维度的饱和度，将优化重点自适应转移至高提升潜力的未饱和准则，在三大模型规模与六大评测基准上均超越现有静态聚合基线。

@@ -13,17 +13,17 @@ tags:
   - "单图3D重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ComboVerse: Compositional 3D Assets Creation Using Spatially-Aware Diffusion Guidance
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12409](https://arxiv.org/abs/2403.12409)  
 **代码**: [https://cyw-3d.github.io/ComboVerse/](https://cyw-3d.github.io/ComboVerse/) (项目页面)  
 **领域**: 3D生成与编辑  
-**关键词**: 组合式3D生成, 多物体3D重建, 扩散模型引导, 空间感知SDS, 单图3D重建
+**关键词**: 组合式3D生成, 多物体3D重建, 扩散模型引导, 空间感知SDS, 单图3D重建  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "单应补偿"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kawano_Breaking_the_Scalability_Limit_of_Multi-Projector_Calibration_with_Embedded_Cameras_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 多投影仪标定, 嵌入式相机, 结构光, 方向编码, 单应补偿
+**关键词**: 多投影仪标定, 嵌入式相机, 结构光, 方向编码, 单应补偿  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/)  
 
 ## 一句话总结
 把若干相机直接嵌进标定板表面、让它们的光心贴在标定平面上，使所有投影仪能"同时"打结构光、靠入射方向把重叠的图案分离解码，从而把多投影仪标定所需的投影-拍摄次数从"随投影仪数线性增长"压到"近似常数"——25 台投影仪标定从 1100 张图案 12 分钟降到 54 张，精度仍与传统逐台标定相当。

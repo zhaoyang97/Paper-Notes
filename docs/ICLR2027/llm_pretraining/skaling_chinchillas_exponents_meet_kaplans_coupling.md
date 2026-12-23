@@ -13,17 +13,17 @@ tags:
   - "L 形稀疏网格"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Skaling: Chinchilla's Exponents Meet Kaplan's Coupling
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.07222](https://arxiv.org/abs/2608.07222)  
 **论文**: [OpenReview](https://openreview.net/forum?id=AIy7MvmZLA)  
 **领域**: 预训练  
-**关键词**: 缩放定律, 模型预训练, 耦合指数, 算力最优分配, L 形稀疏网格
+**关键词**: 缩放定律, 模型预训练, 耦合指数, 算力最优分配, L 形稀疏网格  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/)  
 
 ## 一句话总结
 本文提出仅增加单个外层耦合指数 $k$ 的广义缩放定律 Skaling，在保留 Chinchilla 独立内指数与闭式算力最优解的同时消除加性定律在极端配比边界的系统偏差，将外推误差降低 $1.5$–$3\times$，并配合 L 形低算力边界采样以约 $10\times$ 更低的探索算力准确恢复全网格规律。

@@ -13,17 +13,17 @@ tags:
   - "多体系统"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PAINET: A Principled Efficient Transformer for 3D Dynamics Modeling
 
-**网页版**: [https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=haQ0QIor4J](https://openreview.net/forum?id=haQ0QIor4J)  
 **代码**: https://github.com/Icarus1411/PAINET  
 **领域**: 物理/科学计算  
 **关键词**: 3D动力学、SE(3)等变、全对交互、物理启发注意力、多体系统  
+**网页版**: [https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/)  
 
 ## 一句话总结
 PAINET 将 3D 多体系统中未观测的长程全对交互写成一个能量最小化问题，并由此推导出带粒子类型自适应映射的等变 Transformer 编码器，再用并行 EGNN 解码未来轨迹，在人体动作、小分子、大分子和蛋白动力学上以接近同级的计算成本取得更低预测误差。

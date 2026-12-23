@@ -13,17 +13,17 @@ tags:
   - "吸引盆"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpectralSplats: Robust Differentiable Tracking via Spectral Moment Supervision
 
-**网页版**: [https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.24036](https://arxiv.org/abs/2603.24036)  
 **代码**: 未提及（补充材料附带 1D/2D demo 代码）  
 **领域**: 几何匹配与定位  
-**关键词**: 3D高斯溅射, 可微跟踪, 频域监督, 频率退火, 吸引盆
+**关键词**: 3D高斯溅射, 可微跟踪, 频域监督, 频率退火, 吸引盆  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/)  
 
 ## 一句话总结
 把 3DGS 可微跟踪的监督目标从空间域（逐像素光度误差）换成频域（谱矩），配上一套从相位缠绕原理严格推导出来的频率退火调度，让高斯资产即便初始化时和目标完全不重叠也能获得非零的方向梯度、平滑地"流"到正确位姿——从而无需人工对齐或类别先验就能做鲁棒跟踪。

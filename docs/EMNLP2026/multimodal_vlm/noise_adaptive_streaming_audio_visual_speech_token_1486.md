@@ -13,17 +13,17 @@ tags:
   - "Moshi"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1486/)  
 **代码**: [https://github.com/bellagodiva/av-ste.git](https://github.com/bellagodiva/av-ste.git)  
 **领域**: 多模态大模型  
-**关键词**: 全双工语音对话模型、音视频语音增强、流式语音Token、噪声自适应调制、Moshi
+**关键词**: 全双工语音对话模型、音视频语音增强、流式语音Token、噪声自适应调制、Moshi  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/)  
 
 ## 一句话总结
 针对全双工语音大模型在复杂声学噪声和多说话人干扰下理解崩溃的痛点，本文提出 AV-STE，构建了一种因果流式音视频语音 Token 增强前端，无需微调或重新训练下游语音 LLM 即可自适应融合唇动视觉线索并恢复被破坏的语义 Token。

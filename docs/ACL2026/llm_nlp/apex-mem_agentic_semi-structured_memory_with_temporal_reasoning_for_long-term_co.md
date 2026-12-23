@@ -13,17 +13,17 @@ tags:
   - "GraphSQL"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14362](https://arxiv.org/abs/2604.14362)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: Property Graph, Append-Only Storage, Temporal Reasoning, ReAct Agent, GraphSQL
+**关键词**: Property Graph, Append-Only Storage, Temporal Reasoning, ReAct Agent, GraphSQL  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/)  
 
 ## 一句话总结
 把对话长期记忆建成"领域无关本体支撑的属性图 + 只追加事件存储 + ReAct 多工具检索代理"三件套——构建时永不覆盖、检索时再做时序冲突解析，在 LOCOMO 拿到 88.88%（比 MIRIX 高 3.5 个点）、LongMemEval 拿到 86.2%（比最强 RAG baseline 高 13.7 个点）。

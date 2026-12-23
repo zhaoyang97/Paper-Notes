@@ -12,17 +12,17 @@ tags:
   - "伪增量学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentDet: A Shared-Blackboard Multi-Agent Framework for Zero-/Few-Shot Object Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AgentDet_A_Shared-Blackboard_Multi-Agent_Framework_for_Zero-Few-Shot_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 零/少样本检测, 多智能体, 共享黑板, 知识库, 伪增量学习
+**关键词**: 零/少样本检测, 多智能体, 共享黑板, 知识库, 伪增量学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/)  
 
 ## 一句话总结
 AgentDet 把零/少样本目标检测拆成 Scout / Pinner / Curator / Judge 四个 LLM 智能体，通过一块"共享黑板"+一个 patch 级"知识库"协作：把视觉证据碎片化存进知识库、组合成整体文本线索喂给 LLM 做框预测，并且只训练 Judge 一个智能体，就在 PASCAL VOC / COCO 的 ZSOD/FSOD 上做到了与 SOTA 强竞争的结果。

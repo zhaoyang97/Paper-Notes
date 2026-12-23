@@ -13,17 +13,17 @@ tags:
   - "课程学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sky2Ground: A Benchmark for Site Modeling under Varying Altitude
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.13740](https://arxiv.org/abs/2603.13740)  
 **代码**: 即将公开  
 **领域**: 几何匹配与定位  
-**关键词**: 跨视角定位, 卫星-航拍-地面, 多海拔3D重建, 高斯溅射, 课程学习
+**关键词**: 跨视角定位, 卫星-航拍-地面, 多海拔3D重建, 高斯溅射, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/)  
 
 ## 一句话总结
 本文提出Sky2Ground数据集（51个场景，80k图像，统一覆盖卫星/航拍/地面三种视角的合成+真实图像）和SkyNet模型（双流编码器+掩码卫星注意力+渐进式视角采样），首次系统研究了跨地面/航拍/卫星三视角联合相机定位问题，在RRA@5上提升9.6%，在RTA@5上提升18.1%。

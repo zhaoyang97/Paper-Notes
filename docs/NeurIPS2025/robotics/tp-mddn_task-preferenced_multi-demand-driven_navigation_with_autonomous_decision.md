@@ -13,17 +13,17 @@ tags:
   - "大语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TP-MDDN: Task-Preferenced Multi-Demand-Driven Navigation with Autonomous Decision-Making
 
-**网页版**: [https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17225](https://arxiv.org/abs/2511.17225)  
 **代码**: 暂无  
 **领域**: 机器人  
-**关键词**: 具身导航, 长程任务规划, 多需求驱动, 语义地图, 大语言模型
+**关键词**: 具身导航, 长程任务规划, 多需求驱动, 语义地图, 大语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/)  
 
 ## 一句话总结
 

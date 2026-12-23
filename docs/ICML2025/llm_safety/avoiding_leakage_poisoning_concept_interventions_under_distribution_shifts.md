@@ -13,17 +13,17 @@ tags:
   - "可解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Avoiding Leakage Poisoning: Concept Interventions Under Distribution Shifts
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.17921](https://arxiv.org/abs/2504.17921)  
 **代码**: [https://github.com/mateoespinosa/cem](https://github.com/mateoespinosa/cem)  
 **领域**: 安全  
-**关键词**: 概念瓶颈模型, 概念干预, 分布偏移, 泄漏中毒, 可解释性
+**关键词**: 概念瓶颈模型, 概念干预, 分布偏移, 泄漏中毒, 可解释性  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/)  
 
 ## 一句话总结
 揭示概念模型（CBM）中的"泄漏中毒"现象——绕过概念瓶颈的信息泄漏在分布偏移下反而损害预测准确率，使概念干预失效，提出 MixCEM 通过置信度门控动态决定何时使用/丢弃泄漏信息，在分布内外均保持高准确率和有效干预。

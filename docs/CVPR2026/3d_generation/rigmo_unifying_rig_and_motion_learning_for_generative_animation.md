@@ -13,17 +13,17 @@ tags:
   - "运动扩散"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RigMo: Unifying Rig and Motion Learning for Generative Animation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RigMo_Unifying_Rig_and_Motion_Learning_for_Generative_Animation_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 RigMoPage.github.io）  
 **领域**: 3D生成与编辑  
-**关键词**: 4D生成, 自动绑定, 蒙皮权重, 高斯骨骼, 运动扩散
+**关键词**: 4D生成, 自动绑定, 蒙皮权重, 高斯骨骼, 运动扩散  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/)  
 
 ## 一句话总结
 RigMo 把"绑定（rig）"和"运动（motion）"统一进一个前馈 VAE：直接从裸网格序列中自监督地学出一组高斯骨骼、蒙皮权重和逐帧 SE(3) 变换，无需任何人工骨架标注，再配一个在其潜空间里跑的 Motion-DiT 做可控运动生成，在重建精度、跨运动泛化和推理速度上都全面超过现有自动绑定与变形 baseline。

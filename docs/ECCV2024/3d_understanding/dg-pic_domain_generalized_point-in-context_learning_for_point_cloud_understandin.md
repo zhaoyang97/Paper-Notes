@@ -13,17 +13,17 @@ tags:
   - "测试时自适应"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08801](https://arxiv.org/abs/2407.08801)  
 **代码**: [https://github.com/Jinec98/DG-PIC](https://github.com/Jinec98/DG-PIC)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云理解, 领域泛化, 上下文学习, 多任务学习, 测试时自适应
+**关键词**: 点云理解, 领域泛化, 上下文学习, 多任务学习, 测试时自适应  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)  
 
 ## 一句话总结
 

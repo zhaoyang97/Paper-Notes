@@ -12,17 +12,17 @@ tags:
   - "探索边界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Explore with Parameter-Space Noise: A Deep Dive into Parameter-Space Noise for Reinforcement Learning with Verifiable Rewards
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02555](https://arxiv.org/abs/2602.02555)  
 **代码**: [https://github.com/hkust-nlp/simpleRL-reason](https://github.com/hkust-nlp/simpleRL-reason)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 参数空间噪声, 可验证奖励, 长程推理, 探索边界
+**关键词**: 强化学习, 参数空间噪声, 可验证奖励, 长程推理, 探索边界  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/)  
 
 ## 一句话总结
 针对基于可验证奖励的强化学习（RLVR）在长程推理中存在的探索天花板与策略坍缩问题，本文提出在采样阶段对策略参数（特别是 Transformer 的 MLP 层）施加参数空间噪声（PSN），结合截断重要性采样（TIS）矫正分布漂移，并构建基于语义多样性与自确定度的轻量实时自适应噪声调度器，在不破坏全局思维链逻辑一致性的前提下显著拓宽了推理模型的探索能力边界。

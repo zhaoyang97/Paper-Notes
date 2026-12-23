@@ -13,17 +13,17 @@ tags:
   - "表面-体积混合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SVG-Head: Hybrid Surface-Volumetric Gaussians for High-Fidelity Head Reconstruction and Real-Time Editing
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09597](https://arxiv.org/abs/2508.09597)  
 **代码**: [项目页](https://heyy-sun.github.io/SVG-Head/)  
 **领域**: 人体理解  
-**关键词**: 头部重建, 3D高斯, 纹理编辑, FLAME网格, 表面-体积混合
+**关键词**: 头部重建, 3D高斯, 纹理编辑, FLAME网格, 表面-体积混合  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/)  
 
 ## 一句话总结
 

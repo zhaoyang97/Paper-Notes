@@ -13,18 +13,18 @@ tags:
   - "体渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FieryGS: In-the-Wild Fire Synthesis with Physics-Integrated Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ziKFH7whvy](https://openreview.net/forum?id=ziKFH7whvy)  
 **论文**: [Project Page](https://pku-vcl-geometry.github.io/FieryGS/)  
 **代码**: 待发布  
 **领域**: 重建与渲染  
 **关键词**: Gaussian Splatting, 火焰合成, 物理仿真, 材料推理, 体渲染  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/)  
 
 ## 一句话总结
 FieryGS 把真实场景的 3D Gaussian Splatting 重建、MLLM 材料属性推理、可控燃烧仿真和统一体渲染接在一起，让用户能在野外采集的多视角场景中自动合成既像真火、又遵守材料与几何约束的动态火焰、烟雾和炭化效果。

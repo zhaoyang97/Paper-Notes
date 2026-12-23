@@ -12,17 +12,17 @@ tags:
   - "带限核采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Optimal Ansatz-free Hamiltonian Learning In Situ
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.19486](https://arxiv.org/abs/2606.19486)  
 **OpenReview**: [https://openreview.net/forum?id=ZYCtg2pJYn](https://openreview.net/forum?id=ZYCtg2pJYn)  
 **领域**: 物理/科学计算  
-**关键词**: 哈密顿量学习, 统计量子极限, 无构型假设, 原位表征, 带限核采样
+**关键词**: 哈密顿量学习, 统计量子极限, 无构型假设, 原位表征, 带限核采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/)  
 
 ## 一句话总结
 针对近中期量子设备缺乏相干控制与辅助比特的实验瓶颈，提出首个仅依赖泡利乘积态制备与测量的无构型哈密顿量学习算法，以最优演化时间 $\Theta(\frac{\Lambda}{\varepsilon^2}\log\frac{\Lambda}{\varepsilon})$ 达成标准量子极限。

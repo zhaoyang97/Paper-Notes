@@ -13,17 +13,17 @@ tags:
   - "大规模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling Image Geo-Localization to Continent Level
 
-**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26795](https://arxiv.org/abs/2510.26795)  
 **代码**: [https://scaling-geoloc.github.io](https://scaling-geoloc.github.io)  
 **领域**: 遥感 / 视觉定位  
-**关键词**: 地理定位, 跨视图检索, 分类原型, 航拍-地面匹配, 大规模
+**关键词**: 地理定位, 跨视图检索, 分类原型, 航拍-地面匹配, 大规模  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/)  
 
 ## 一句话总结
 混合方法结合分类学习的原型和航拍图像嵌入，在覆盖西欧43.3万平方公里上实现200m内68%+、100m内59.2%的定位率，首次在大陆规模实现此精度。

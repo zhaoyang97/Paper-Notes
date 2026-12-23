@@ -13,17 +13,17 @@ tags:
   - "BVH加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hermite Radial Basis Function for Surface Reconstruction via Differentiable Rendering
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Blanc_Hermite_Radial_Basis_Function_for_Surface_Reconstruction_via_Differentiable_Rendering_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 表面重建, HRBF隐式场, 可微渲染, 径向基函数, BVH加速  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/)  
 
 ## 一句话总结
 把经典的 Hermite 径向基函数（HRBF）隐式曲面搬进可微渲染框架——用一组带导数的局部 RBF 基函数构造一个全局隐式场 $F$，其权重、位置、尺度全部通过多视角 RGB 图像的体渲染端到端优化，借助 BVH 加速光线求交，在 DTU/BlendedMVS 上取得了优于 PGSR、Fast Dipole Sums 的 Chamfer 距离。

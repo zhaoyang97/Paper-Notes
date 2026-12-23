@@ -8,16 +8,16 @@ tags:
   - 大语言模型
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.12985](https://arxiv.org/abs/2510.12985)  
 **领域**: 机器人  
-**关键词**: 具身智能体、形式化安全评估、时序逻辑、计算树逻辑、反例反馈
+**关键词**: 具身智能体、形式化安全评估、时序逻辑、计算树逻辑、反例反馈  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/)  
 
 ## 一句话总结
 SENTINEL 首次将大模型具身智能体的物理安全需求形式化表征为时序逻辑规范，构建贯通「语义理解-高层规划-分支轨迹执行」的多层级形式化验证框架，能高效捕获各阶段安全违规并通过确定性反例驱动智能体闭环修复。

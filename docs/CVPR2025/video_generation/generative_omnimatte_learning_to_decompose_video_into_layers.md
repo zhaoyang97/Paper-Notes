@@ -13,17 +13,17 @@ tags:
   - "视频编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generative Omnimatte: Learning to Decompose Video into Layers
 
-**网页版**: [https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/](https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16683](https://arxiv.org/abs/2411.16683)  
 **代码**: [https://gen-omnimatte.github.io](https://gen-omnimatte.github.io) (项目页)  
 **领域**: 视频生成  
-**关键词**: 视频图层分解, Omnimatte, 视频扩散模型, 物体效果移除, 视频编辑
+**关键词**: 视频图层分解, Omnimatte, 视频扩散模型, 物体效果移除, 视频编辑  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/](https://papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/)  
 
 ## 一句话总结
 Generative Omnimatte 通过微调视频 inpainting 扩散模型（Casper）学会物体及其关联效果（阴影、反射）的联合移除，结合 trimask 条件和 omnimatte 优化，在无需静态背景假设或相机位姿的前提下实现了高质量的视频图层分解和被遮挡区域补全。

@@ -13,17 +13,17 @@ tags:
   - "3D生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SuperGaussian: Repurposing Video Models for 3D Super Resolution
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.00609](https://arxiv.org/abs/2406.00609)  
 **代码**: [项目页面](https://supergaussian.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D超分辨率, 视频上采样, Gaussian Splatting, 类别无关, 3D生成
+**关键词**: 3D超分辨率, 视频上采样, Gaussian Splatting, 类别无关, 3D生成  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)  
 
 ## 一句话总结
 

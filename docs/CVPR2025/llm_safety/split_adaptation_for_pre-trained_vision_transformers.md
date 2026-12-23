@@ -13,17 +13,17 @@ tags:
   - "模型知识产权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Split Adaptation for Pre-trained Vision Transformers
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00441](https://arxiv.org/abs/2503.00441)  
 **代码**: [https://github.com/conditionWang/Split_Adaptation](https://github.com/conditionWang/Split_Adaptation)  
 **领域**: 安全  
-**关键词**: 隐私保护, Vision Transformer, 分割学习, 少样本适配, 模型知识产权
+**关键词**: 隐私保护, Vision Transformer, 分割学习, 少样本适配, 模型知识产权  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/)  
 
 ## 一句话总结
 本文提出 Split Adaptation (SA)，将预训练 ViT 分割为前端（量化后发送给客户端）和后端（留在服务器），通过双层噪声注入保护数据隐私，配合OOD增强和patch检索增强缓解噪声影响和过拟合，在保护模型和数据的前提下实现高效少样本下游适配。

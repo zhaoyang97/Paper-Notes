@@ -13,17 +13,17 @@ tags:
   - "单目视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HRAvatar: High-Quality and Relightable Gaussian Head Avatar
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08224](https://arxiv.org/abs/2503.08224)  
 **代码**: 有（项目页面提供）  
 **领域**: 人体理解  
-**关键词**: 头部重建, 3D高斯溅射, 重光照, 可动画化, 单目视频
+**关键词**: 头部重建, 3D高斯溅射, 重光照, 可动画化, 单目视频  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/)  
 
 ## 一句话总结
 HRAvatar 提出了一种基于3DGS的单目视频头部重建方法，通过可学习blendshapes和LBS实现灵活变形，结合端到端表情编码器减少追踪误差，并引入物理渲染模型实现高质量实时重光照。

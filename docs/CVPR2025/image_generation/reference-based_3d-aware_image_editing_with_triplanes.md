@@ -14,17 +14,17 @@ tags:
   - "融合学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reference-Based 3D-Aware Image Editing with Triplanes
 
-**网页版**: [https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/)  
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2404.03632](https://arxiv.org/abs/2404.03632)  
 **代码**: 无（待公开）  
 **领域**: 图像生成  
-**关键词**: 三平面表示, 参考图像编辑, 3D感知, EG3D, 空间解耦, 融合学习
+**关键词**: 三平面表示, 参考图像编辑, 3D感知, EG3D, 空间解耦, 融合学习  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/)  
 
 ## 一句话总结
 

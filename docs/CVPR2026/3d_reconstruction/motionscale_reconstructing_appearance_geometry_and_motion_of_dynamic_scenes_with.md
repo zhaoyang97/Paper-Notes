@@ -13,17 +13,17 @@ tags:
   - "单目视频"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MotionScale: Reconstructing Appearance, Geometry, and Motion of Dynamic Scenes with Scalable 4D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29296](https://arxiv.org/abs/2603.29296)  
 **代码**: [项目主页](https://hrzhou2.github.io/motion-scale-web/)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 高斯泼溅, 动态场景, 运动场, 单目视频
+**关键词**: 4D重建, 高斯泼溅, 动态场景, 运动场, 单目视频  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/)  
 
 ## 一句话总结
 

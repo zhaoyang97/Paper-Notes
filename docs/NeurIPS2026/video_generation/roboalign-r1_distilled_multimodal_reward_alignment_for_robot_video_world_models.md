@@ -12,18 +12,18 @@ tags:
   - "滑动窗口重编码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RoboAlign-R1: Distilled Multimodal Reward Alignment for Robot Video World Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03821](https://arxiv.org/abs/2605.03821)  
 **OpenReview**: [https://openreview.net/forum?id=gDww59vSKZ](https://openreview.net/forum?id=gDww59vSKZ)  
 **代码**: 待开源（论文注明项目主页发布）  
 **领域**: 视频生成  
-**关键词**: 机器人世界模型, 视频生成, 奖励对齐, 强化学习后训练, 滑动窗口重编码
+**关键词**: 机器人世界模型, 视频生成, 奖励对齐, 强化学习后训练, 滑动窗口重编码  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/)  
 
 ## 一句话总结
 针对机器人视频世界模型在决策有效性对齐与长时程误差累积上的双重瓶颈，提出 RoboAlign-R1，通过多模态教师裁判蒸馏的高效奖励模型进行强化学习后训练，并配合无需重训的滑动窗口重编码推理策略，显著提升了交互动作的物理真实感与长程推演稳定性。

@@ -13,17 +13,17 @@ tags:
   - "3D 形状重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hyper-PCN: Hypergraph-Based Point Cloud Completion via High-Order Correlation Modeling
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyper-PCN_Hypergraph-Based_Point_Cloud_Completion_via_High-Order_Correlation_Modeling_CVPR_2026_paper.html)  
 **代码**: https://github.com/Rinfly/Hyper-PCN  
 **领域**: 3D生成与编辑  
-**关键词**: 点云补全, 超图神经网络, 高阶相关性, 编码器-解码器, 3D 形状重建
+**关键词**: 点云补全, 超图神经网络, 高阶相关性, 编码器-解码器, 3D 形状重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/)  
 
 ## 一句话总结
 针对点云补全里 Transformer 只能建模成对（pairwise）相关、在缺乏对称先验时补不好复杂结构的问题，Hyper-PCN 首次把超图引入**不完整**点云，用一个阈值退火的超图细化栈（HyperRS）由粗到细挖掘高阶相关性、再用锚点协同超图（A-HGNN）建模全局多对多关系，在 PCN / ShapeNet-55/34 / MVP 等多个基准上稳定刷新 SOTA。

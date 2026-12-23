@@ -13,18 +13,18 @@ tags:
   - "推理与微调基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.38315](https://arxiv.org/abs/2610.38315)  
 **OpenReview**: [https://openreview.net/forum?id=kEzHZvnAee](https://openreview.net/forum?id=kEzHZvnAee)  
 **代码**: [https://systems-power-review.github.io/training-power-trace-explorer/](https://systems-power-review.github.io/training-power-trace-explorer/)  
 **领域**: LLM效率  
-**关键词**: GPU 功耗轨迹, 大语言模型效率, 电力系统影响, 缩放定律, 推理与微调基准
+**关键词**: GPU 功耗轨迹, 大语言模型效率, 电力系统影响, 缩放定律, 推理与微调基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/)  
 
 ## 一句话总结
 本文发布开源数据集 LLM-PowerTrace，以 100 ms 采样率记录 1,788 次微调与 405 次推理服务的单卡 GPU 功耗时间序列及完整配置元数据，并提出面向电网的动态指标与微调/推理功耗缩放定律（推理未见配置中位误差 1.3%–6.1%）。

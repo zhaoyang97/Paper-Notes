@@ -13,17 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DATENeRF: Depth-Aware Text-based Editing of NeRFs
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.04526](https://arxiv.org/abs/2404.04526)  
 **代码**: [https://datenerf.github.io/DATENeRF/](https://datenerf.github.io/DATENeRF/) (项目页面)  
 **领域**: 重建与渲染  
-**关键词**: NeRF编辑, 扩散模型, 深度引导, 文本驱动3D编辑, 多视角一致性
+**关键词**: NeRF编辑, 扩散模型, 深度引导, 文本驱动3D编辑, 多视角一致性  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)  
 
 ## 一句话总结
 

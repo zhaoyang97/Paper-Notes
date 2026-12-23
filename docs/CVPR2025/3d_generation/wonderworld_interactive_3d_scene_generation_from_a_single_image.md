@@ -13,17 +13,17 @@ tags:
   - "实时生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WonderWorld: Interactive 3D Scene Generation from a Single Image
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/](https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.09394](https://arxiv.org/abs/2406.09394)  
 **代码**: [项目页面](https://kovenyu.com/WonderWorld/)  
 **领域**: 3D生成与编辑  
-**关键词**: 交互式3D场景生成, 高斯溅射, 分层表征, 深度扩散引导, 实时生成
+**关键词**: 交互式3D场景生成, 高斯溅射, 分层表征, 深度扩散引导, 实时生成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/](https://papernotes.org/CVPR2025/3d_generation/wonderworld_interactive_3d_scene_generation_from_a_single_image/)  
 
 ## 一句话总结
 

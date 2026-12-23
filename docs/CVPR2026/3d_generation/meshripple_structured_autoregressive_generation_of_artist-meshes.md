@@ -13,17 +13,17 @@ tags:
   - "稀疏注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeshRipple: Structured Autoregressive Generation of Artist-Meshes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_MeshRipple_Structured_Autoregressive_Generation_of_Artist-Meshes_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://maymhappy.github.io/MeshRipple/ ）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D网格生成, 自回归, 网格分词, 拓扑对齐, 稀疏注意力
+**关键词**: 3D网格生成, 自回归, 网格分词, 拓扑对齐, 稀疏注意力  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/)  
 
 ## 一句话总结
 MeshRipple 让自回归网格生成像水面涟漪一样从一条「活动生成前沿」向外扩张：通过一种「前沿感知的 BFS 分词」把下一个面的相关上下文锁死在序列尾部，使截断训练窗口天然覆盖到该有的局部邻域，再配合「联合预测面+下一根面」的扩张式解码和一个稀疏全局记忆模块，从根本上缓解了现有方法生成网格时频繁出现的破洞和碎片，在艺术家网格生成上全面超过近期强基线。

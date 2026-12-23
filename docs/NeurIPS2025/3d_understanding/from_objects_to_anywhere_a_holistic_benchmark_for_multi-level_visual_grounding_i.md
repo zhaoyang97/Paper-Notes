@@ -13,17 +13,17 @@ tags:
   - "MLLM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Objects to Anywhere: A Holistic Benchmark for Multi-level Visual Grounding in 3D Scenes
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04897](https://arxiv.org/abs/2506.04897)  
 **代码**: [https://anywhere-3d.github.io](https://anywhere-3d.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D视觉定位, 多层级定位, benchmark, 空间推理, MLLM
+**关键词**: 3D视觉定位, 多层级定位, benchmark, 空间推理, MLLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/)  
 
 ## 一句话总结
 提出 Anywhere3D-Bench，首个涵盖区域/空间/物体/部件四个层级的 3D 视觉定位基准，揭示即使最强的 Gemini-2.5-Pro 和 o3 在空间级任务上仅达约 30% 准确率、部件级约 40%，远低于人类的 95%。

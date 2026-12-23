@@ -13,17 +13,17 @@ tags:
   - "长程编程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions
 
-**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.30573](https://arxiv.org/abs/2606.30573)  
 **代码**: [https://github.com/scaleapi/SWE-Interact](https://github.com/scaleapi/SWE-Interact)  
 **领域**: 代码智能  
-**关键词**: 软件工程基准, 编程智能体, 多轮交互, 用户模拟器, 长程编程
+**关键词**: 软件工程基准, 编程智能体, 多轮交互, 用户模拟器, 长程编程  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/)  
 
 ## 一句话总结
 SWE-Interact 将 75 个前沿单轮软件工程基准任务重构为由真实开发者画像驱动、可检索工作区的智能体用户模拟器主导的多轮交互编程会话，揭示了最强编程模型在渐进需求下的解决率从约 50% 骤降至约 25% 的显著能力断层。

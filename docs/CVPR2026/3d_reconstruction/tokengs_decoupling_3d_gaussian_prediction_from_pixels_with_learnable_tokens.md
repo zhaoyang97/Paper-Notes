@@ -13,17 +13,17 @@ tags:
   - "测试时优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TokenGS: Decoupling 3D Gaussian Prediction from Pixels with Learnable Tokens
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_TokenGS_Decoupling_3D_Gaussian_Prediction_from_Pixels_with_Learnable_Tokens_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 前馈3DGS重建, 可学习高斯token, 编码器-解码器, 直接坐标回归, 测试时优化
+**关键词**: 前馈3DGS重建, 可学习高斯token, 编码器-解码器, 直接坐标回归, 测试时优化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/)  
 
 ## 一句话总结
 TokenGS 把前馈式 3D Gaussian Splatting 重建从「每个像素回归一条射线上的深度」改成「一组可学习的高斯 token 直接回归 3D 坐标」，从而让高斯数量彻底脱钩于输入分辨率和视角数量，在静态/动态场景上都拿到 SOTA，且几何更干净、对位姿噪声更鲁棒，并支持低成本的测试时 token 微调。

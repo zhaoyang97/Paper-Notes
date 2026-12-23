@@ -13,18 +13,18 @@ tags:
   - "自动驾驶"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RayNova: Scale-Temporal Autoregressive World Modeling in Ray Space
 
-**网页版**: [https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20685](https://arxiv.org/abs/2602.20685)  
 **作者**: Yichen Xie, Chensheng Peng, Mazen Abdelfattah, Yihan Hu 等 (Applied Intuition, UC Berkeley)  
 **代码**: [项目页](https://raynova-ai.github.io/)  
 **领域**: 视频生成  
-**关键词**: 世界模型, 多视角视频生成, 自回归, Plücker光线, 自动驾驶
+**关键词**: 世界模型, 多视角视频生成, 自回归, Plücker光线, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/)  
 
 ## 一句话总结
 

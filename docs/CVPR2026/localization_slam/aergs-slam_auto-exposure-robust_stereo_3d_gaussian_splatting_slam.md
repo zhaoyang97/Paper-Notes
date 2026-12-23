@@ -13,17 +13,17 @@ tags:
   - "解耦定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AERGS-SLAM: Auto-Exposure-Robust Stereo 3D Gaussian Splatting SLAM
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/](https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_AERGS-SLAM_Auto-Exposure-Robust_Stereo_3D_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)  
 **代码**: https://github.com/zzy-2021/AERGS-SLAM  
 **领域**: 几何匹配与定位  
 **关键词**: 3D高斯泼溅, SLAM, 自动曝光, 相机响应函数, 解耦定位  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/](https://papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/)  
 
 ## 一句话总结
 针对真实场景里相机自动曝光（AE）导致的图像外观漂移破坏 3DGS 光度一致性的问题，AERGS-SLAM 用一个把"渲染辐照图"和"曝光过程"解耦的相机曝光网络（CEN）+ 学习式光照鲁棒特征定位 + 时序感知的由粗到细优化，做出第一个抗曝光变化的解耦式 3DGS SLAM，在定位精度和高保真重建上都超过现有 baseline，且渲染比 HDR-GS 快近 10 倍。

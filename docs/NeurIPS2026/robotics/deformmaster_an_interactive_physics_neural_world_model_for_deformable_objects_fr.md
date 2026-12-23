@@ -13,16 +13,16 @@ tags:
   - "本构混合专家"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DeformMaster: An Interactive Physics-Neural World Model for Deformable Objects from Videos
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09586](https://arxiv.org/abs/2605.09586)  
 **领域**: 机器人  
-**关键词**: 交互式世界模型, 可变形物体动力学, 物理神经网络, 分布式柔性执行器, 本构混合专家
+**关键词**: 交互式世界模型, 可变形物体动力学, 物理神经网络, 分布式柔性执行器, 本构混合专家  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/)  
 
 ## 一句话总结
 DeformMaster 将单目或多视角交互视频转化为在线可交互的物理-神经世界模型，通过神经残差补偿连续介质力学误差、分布式柔性执行器吸收接触噪声、混合本构专家刻画非均质材料，并利用物质粒子驱动高斯泼溅实现高质量 4D 动态外观渲染与长程交互推演。

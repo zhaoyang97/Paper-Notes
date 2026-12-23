@@ -13,17 +13,17 @@ tags:
   - "触发器优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unleashing Stealthy Backdoor Pandemic by Infecting a Single Diffusion Model
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Al_Nahian_Unleashing_Stealthy_Backdoor_Pandemic_by_Infecting_a_Single_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/ML-Security-Research-LAB/Eidolon  
 **领域**: 安全  
-**关键词**: 后门攻击, 扩散模型, 数据增强, 传染式后门, 触发器优化
+**关键词**: 后门攻击, 扩散模型, 数据增强, 传染式后门, 触发器优化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/)  
 
 ## 一句话总结
 作者提出 Eidolon：只需在一个文生图扩散模型里植入一次后门，让它生成的"合成训练数据"自带触发器并被错标到目标类，下游任何用这些数据增强训练的分类器都会被"被动传染"上后门（ASR 普遍 95–100%），首次实现了"一次投毒、无限传播"的后门大流行。

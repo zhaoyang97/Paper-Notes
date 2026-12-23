@@ -13,17 +13,17 @@ tags:
   - "测试时训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReDT: Resolution-Decoupled Visual Geometry Transformer
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/](https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.25517](https://arxiv.org/abs/2610.25517)  
 **OpenReview**: [https://openreview.net/forum?id=JW6zLHoJTp](https://openreview.net/forum?id=JW6zLHoJTp)  
 **领域**: 重建与渲染  
-**关键词**: 多视角三维重建, 视觉几何 Transformer, 高分辨率缩放, 离散化不变注意力, 测试时训练
+**关键词**: 多视角三维重建, 视觉几何 Transformer, 高分辨率缩放, 离散化不变注意力, 测试时训练  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/](https://papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/)  
 
 ## 一句话总结
 ReDT 通过自适应四叉树分块、面积加权基向量投影（DIVA）与隐空间测试时训练（TTT），将视觉几何 Transformer 的内部特征交互与输入分辨率解耦，在 ETH3D 2K 上相对 VGGT-$\Omega$ 实现 16.17 倍加速、34% 峰值显存下降和 33% 倒角距离降低。

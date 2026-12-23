@@ -13,18 +13,18 @@ tags:
   - "视频扩散修补"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # G4Splat: Geometry-Guided Gaussian Splatting with Generative Prior
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdPmsMVhZf](https://openreview.net/forum?id=kdPmsMVhZf)  
 **项目主页**: [https://dali-jack.github.io/g4splat-web/](https://dali-jack.github.io/g4splat-web/)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: Gaussian Splatting, 稀疏视角重建, 生成先验, 平面几何, 视频扩散修补  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/)  
 
 ## 一句话总结
 G4Splat 主张"准确几何是用好生成先验的前提"，先用人造场景中普遍存在的平面结构推出尺度准确的 plane-aware 深度，再把这套几何贯穿到可见性估计、新视角选择和视频扩散修补全流程，从而在观测区和未观测区都拿到几何与外观双优的稀疏视角场景重建。

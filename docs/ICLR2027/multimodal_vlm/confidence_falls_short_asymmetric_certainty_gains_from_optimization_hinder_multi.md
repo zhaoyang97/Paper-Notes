@@ -13,17 +13,17 @@ tags:
   - "正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Confidence Falls Short: Asymmetric Certainty Gains from Optimization Hinder Multimodal Classification
 
-**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.28165](https://arxiv.org/abs/2609.28165)  
 **OpenReview**: [https://openreview.net/forum?id=8k3HVSKemN](https://openreview.net/forum?id=8k3HVSKemN)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态分类, 模态不平衡, 置信度校准, 预测确定性, 正则化
+**关键词**: 多模态分类, 模态不平衡, 置信度校准, 预测确定性, 正则化  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/)  
 
 ## 一句话总结
 本文揭示了多模态分类中因单模态固有歧义导致的「优化-确定性解耦」现象，并提出基于非线性稀疏度监控的最大置信度正则化方法 MaxCR，通过分别抑制强模态与激励弱模态的 Top-1 置信度，在六个主流多模态基准上实现了领先的分类精度与更优的置信度校准。

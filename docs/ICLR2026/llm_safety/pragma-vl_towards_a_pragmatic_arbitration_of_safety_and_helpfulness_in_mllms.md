@@ -13,18 +13,18 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pragma-VL: Towards a Pragmatic Arbitration of Safety and Helpfulness in MLLMs
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/](https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KwWYvt547M](https://openreview.net/forum?id=KwWYvt547M)  
 **论文**: [Project Page](https://sii-fleeecermw.github.io/PragmaVL-iclr26/)  
 **代码**: 暂未公开  
 **领域**: 多模态大模型安全  
 **关键词**: 多模态安全对齐, 安全-有用性权衡, 奖励模型, 视觉风险感知, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/](https://papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/)  
 
 ## 一句话总结
 Pragma-VL 针对多模态大模型中“该拒绝时不拒绝、该回答时过度拒绝”的双重失效，先用风险感知冷启动增强视觉风险识别，再用上下文调节的并行奖励模型和 GRPO 做策略对齐，从而在安全性、有用性和通用能力之间取得更细粒度的动态仲裁。

@@ -13,18 +13,18 @@ tags:
   - "Hessian阻尼"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Accelerating LLM Pre-Training through Flat-Direction Dynamics Enhancement
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22681](https://arxiv.org/abs/2602.22681)  
 **OpenReview**: [https://openreview.net/forum?id=lKebtNgu8P](https://openreview.net/forum?id=lKebtNgu8P)  
 **代码**: [https://github.com/SHUCHENZHU/LITE](https://github.com/SHUCHENZHU/LITE)  
 **领域**: 预训练  
-**关键词**: LLM预训练、自适应优化器、黎曼ODE动力学、平坦方向增强、Hessian阻尼
+**关键词**: LLM预训练、自适应优化器、黎曼ODE动力学、平坦方向增强、Hessian阻尼  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/)  
 
 ## 一句话总结
 基于黎曼流形上带Hessian阻尼的惯性动力学系统（RISHD），本文提出通用加速策略LITE，通过无额外优化器状态的高效子空间滤波，在平坦方向选择性放大更新步长与Hessian阻尼，显著加速Muon与SOAP的大模型预训练。

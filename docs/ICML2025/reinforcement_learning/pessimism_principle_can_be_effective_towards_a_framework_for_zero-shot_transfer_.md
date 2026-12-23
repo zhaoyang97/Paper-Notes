@@ -13,17 +13,17 @@ tags:
   - "negative transfer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer RL
 
-**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/](https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.18447](https://arxiv.org/abs/2505.18447)  
 **代码**: 无  
 **领域**: 强化学习 / 迁移学习  
-**关键词**: transfer RL, pessimism, robust MDP, distributed learning, negative transfer
+**关键词**: transfer RL, pessimism, robust MDP, distributed learning, negative transfer  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/](https://papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/)  
 
 ## 一句话总结
 提出基于悲观主义原则的迁移RL框架：用鲁棒MDP构建目标域性能保守下界作为代理目标优化，设计Averaged Operator和Minimal Pessimism两种代理及分布式算法，确保安全迁移并避免负迁移。

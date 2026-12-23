@@ -13,17 +13,17 @@ tags:
   - "有限阿贝尔群"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mapping the Solution-Set Structure of Grokking on Latin Squares
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35036](https://arxiv.org/abs/2610.35036)  
 **OpenReview**: [https://openreview.net/forum?id=UqYarTBVar](https://openreview.net/forum?id=UqYarTBVar)  
 **领域**: 优化/理论  
-**关键词**: 顿悟现象, 拉丁方, 最小范数解集, 隐式偏置, 有限阿贝尔群
+**关键词**: 顿悟现象, 拉丁方, 最小范数解集, 隐式偏置, 有限阿贝尔群  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/)  
 
 ## 一句话总结
 本文将成对输入任务的顿悟（grokking）泛化问题提升到「整个最小范数解集」的任务级刻画：以拉丁方着色在重标号轨道下的三相分布为研究对象，证明所有有限阿贝尔群族渐近处于「全好」极点而均匀随机拉丁方挫败任意基于观测的学习器，并通过合数阶实验揭示网络会先恢复粗粒度因子商再学会精确标签。

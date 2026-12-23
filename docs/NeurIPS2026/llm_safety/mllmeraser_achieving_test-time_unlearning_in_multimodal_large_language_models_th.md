@@ -13,17 +13,17 @@ tags:
   - "跨模态安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MLLMEraser: Achieving Test-Time Unlearning in Multimodal Large Language Models through Activation Steering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/](https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.04217](https://arxiv.org/abs/2510.04217)  
 **代码**: [https://github.com/chenluding/MLLMEraser](https://github.com/chenluding/MLLMEraser)  
 **领域**: LLM 安全  
-**关键词**: 多模态大模型、测试时机器遗忘、激活引导、零空间投影、跨模态安全
+**关键词**: 多模态大模型、测试时机器遗忘、激活引导、零空间投影、跨模态安全  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/](https://papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/)  
 
 ## 一句话总结
 

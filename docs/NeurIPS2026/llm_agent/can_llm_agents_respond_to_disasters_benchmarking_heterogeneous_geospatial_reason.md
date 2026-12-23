@@ -14,17 +14,17 @@ tags:
   - "基准评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11633](https://arxiv.org/abs/2605.11633)  
 **代码**: [https://github.com/Junjue-Wang/DORA](https://github.com/Junjue-Wang/DORA)  
 **领域**: LLM Agent  
-**关键词**: 灾害响应, 大模型智能体, 地理空间推理, 遥感图像, 基准评测
+**关键词**: 灾害响应, 大模型智能体, 地理空间推理, 遥感图像, 基准评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/)  
 
 ## 一句话总结
 提出了首个端到端灾害应急响应智能体基准 DORA，涵盖 45 场真实灾害事件的 515 个多步骤复杂任务，构建了包含 108 个 MCP 工具的生态系统，全面评测 13 种前沿大模型并揭示了多源异构数据与工具调用中的复合脆弱性。

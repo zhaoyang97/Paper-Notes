@@ -15,16 +15,16 @@ tags:
   - "INS数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MNE-SLAM: Multi-Agent Neural SLAM for Mobile Robots
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/)  
 **会议**: CVPR 2025  
 **代码**: [https://github.com/dtc111111/MNESLAM](https://github.com/dtc111111/MNESLAM)  
 **领域**: 几何匹配与定位  
-**关键词**: 多智能体SLAM, 神经隐式表示, 分布式建图, 点对点通信, 回环检测, 子地图融合, INS数据集
+**关键词**: 多智能体SLAM, 神经隐式表示, 分布式建图, 点对点通信, 回环检测, 子地图融合, INS数据集  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/)  
 
 ## 一句话总结
 提出首个完全分布式的多智能体协作神经 SLAM 框架 MNE-SLAM，每个智能体独立运行神经建图与追踪，通过点对点通信进行分层回环检测（内到外）和多子地图融合实现去中心化协作，在 Replica、ScanNet、TUM RGB-D 和自建 INS 数据集上验证；同时发布首个覆盖单/多智能体场景的真实室内神经 SLAM（INS）数据集。

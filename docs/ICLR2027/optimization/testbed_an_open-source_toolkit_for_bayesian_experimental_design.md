@@ -13,17 +13,17 @@ tags:
   - "基准评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TestBED: An Open-Source Toolkit for Bayesian Experimental Design
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.06633](https://arxiv.org/abs/2611.06633)  
 **代码**: [https://github.com/testbed-benchmark/testbed](https://github.com/testbed-benchmark/testbed)  
 **领域**: 优化/理论  
-**关键词**: 贝叶斯实验设计, 开源工具箱, 摊销策略学习, 期望信息增益, 基准评测
+**关键词**: 贝叶斯实验设计, 开源工具箱, 摊销策略学习, 期望信息增益, 基准评测  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/)  
 
 ## 一句话总结
 本文提出基于 PyTorch 的模块化贝叶斯实验设计（BED）开源工具箱 TestBED，通过解耦任务、设计器、目标函数与优化算法实现了主流方法的统一复现与自由组合，并在 8 个任务上开展大规模受控基准评测，揭示了时间嵌入、策略架构与估计器精度等实现细节往往比算法本身影响更大。

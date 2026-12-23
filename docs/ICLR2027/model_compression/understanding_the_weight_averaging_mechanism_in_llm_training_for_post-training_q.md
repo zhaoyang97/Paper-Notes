@@ -13,18 +13,18 @@ tags:
   - "LNWA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/](https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05329](https://arxiv.org/abs/2610.05329)  
 **OpenReview**: [https://openreview.net/forum?id=GYZUysAiKG](https://openreview.net/forum?id=GYZUysAiKG)  
 **代码**: [https://github.com/MOFA-LAB/weight-averaging-for-ptq](https://github.com/MOFA-LAB/weight-averaging-for-ptq)  
 **领域**: 模型压缩  
-**关键词**: 权重平均, 训练后量化, 大语言模型, 时间滞后与空间噪声权衡, LNWA
+**关键词**: 权重平均, 训练后量化, 大语言模型, 时间滞后与空间噪声权衡, LNWA  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/](https://papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/)  
 
 ## 一句话总结
 本文将 LLM 预训练中的权重平均形式化为「时间滞后（保留训练进度）」与「空间噪声（抗量化扰动）」之间的帕累托权衡，推导出闭式核族 LNWA 与基于简化 GPTQ 的量化误差理论框架，揭示了固定精度下的噪声容忍阈值及随量化比特数反转的最优平均偏好。

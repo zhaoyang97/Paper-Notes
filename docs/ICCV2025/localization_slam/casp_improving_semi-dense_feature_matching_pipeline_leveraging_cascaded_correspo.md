@@ -13,17 +13,17 @@ tags:
   - "Cross-Domain Generalization"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CasP: Improving Semi-Dense Feature Matching Pipeline Leveraging Cascaded Correspondence Priors for Guidance
 
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17312](https://arxiv.org/abs/2507.17312)  
 **代码**: [GitHub](https://github.com/pq-chen/CasP)  
 **领域**: 几何匹配与定位  
-**关键词**: Feature Matching, Cascaded Matching, Semi-Dense, Efficiency, Cross-Domain Generalization
+**关键词**: Feature Matching, Cascaded Matching, Semi-Dense, Efficiency, Cross-Domain Generalization  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/)  
 
 ## 一句话总结
 

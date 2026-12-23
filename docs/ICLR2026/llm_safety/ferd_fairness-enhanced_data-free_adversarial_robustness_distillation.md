@@ -13,17 +13,17 @@ tags:
   - "information bottleneck"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FERD: Fairness-Enhanced Data-Free Adversarial Robustness Distillation
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jGXTx64gal](https://openreview.net/forum?id=jGXTx64gal)  
 **代码**: [https://github.com/mayaobuduyao/FERD](https://github.com/mayaobuduyao/FERD)  
 **领域**: 安全  
 **关键词**: data-free robustness distillation, robust fairness, adversarial examples, class reweighting, information bottleneck  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/)  
 
 ## 一句话总结
 FERD 首次把"鲁棒公平性"引入数据无关鲁棒蒸馏，通过对合成样本的**类别比例**重加权和对抗目标的**分布**均匀化，让学生模型在最弱类别上的鲁棒性大幅提升，缓解了类间鲁棒性严重失衡的问题。

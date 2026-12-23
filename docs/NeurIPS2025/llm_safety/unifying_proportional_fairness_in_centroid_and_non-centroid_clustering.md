@@ -13,17 +13,17 @@ tags:
   - "近似算法"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unifying Proportional Fairness in Centroid and Non-Centroid Clustering
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.00447](https://arxiv.org/abs/2601.00447)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 公平聚类, 比例公平, 核稳定性, 半质心聚类, 近似算法
+**关键词**: 公平聚类, 比例公平, 核稳定性, 半质心聚类, 近似算法  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/)  
 
 ## 一句话总结
 将质心聚类(centroid)和非质心聚类(non-centroid)的比例公平性研究统一到"半质心聚类"框架中，证明了两者不可同时实现的不可能性定理，并设计了新算法在双度量损失下实现常数倍近似的核(core)保证。

@@ -13,17 +13,17 @@ tags:
   - "印度语言"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SN-WER: Script-Normalized WER for Multi-Script Indic ASR Evaluation
 
-**网页版**: [https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/)  
 **会议**: ACL2026  
 **arXiv**: [2606.02548](https://arxiv.org/abs/2606.02548)  
 **代码**: 待确认  
 **领域**: 音频语音  
-**关键词**: ASR评估, 多文字系统, WER, 音译规范化, 印度语言
+**关键词**: ASR评估, 多文字系统, WER, 音译规范化, 印度语言  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/)  
 
 ## 一句话总结
 

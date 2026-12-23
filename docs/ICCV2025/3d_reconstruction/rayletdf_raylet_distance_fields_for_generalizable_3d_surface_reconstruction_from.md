@@ -13,17 +13,17 @@ tags:
   - "Generalization"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RayletDF: Raylet Distance Fields for Generalizable 3D Surface Reconstruction from Point Clouds or Gaussians
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09830](https://arxiv.org/abs/2508.09830)  
 **代码**: [https://github.com/vLAR-group/RayletDF](https://github.com/vLAR-group/RayletDF)  
 **领域**: 重建与渲染  
 **关键词**: Raylet Distance Field, Surface Reconstruction, Point Cloud, 3DGS, Generalization  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/)  
 
 ## 一句话总结
 提出 RayletDF，一种基于"raylet"（光线片段）距离场的泛化3D表面重建方法，通过raylet特征提取器、距离场预测器和多raylet混合器三个模块，从点云或3D高斯直接预测表面点，在未见数据集上实现单次前向传播的高精度跨数据集泛化。

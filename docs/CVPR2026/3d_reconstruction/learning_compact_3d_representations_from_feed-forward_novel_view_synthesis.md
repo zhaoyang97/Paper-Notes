@@ -13,17 +13,17 @@ tags:
   - "特征提升"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Compact 3D Representations from Feed-Forward Novel View Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Learning_Compact_3D_Representations_from_Feed-Forward_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/C3G （项目页）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 前馈重建, 紧凑表示, 可学习查询, 特征提升
+**关键词**: 3D高斯泼溅, 前馈重建, 紧凑表示, 可学习查询, 特征提升  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/)  
 
 ## 一句话总结
 C3G 用一小撮可学习查询 token 经 self-attention 从无位姿多视图里"发现并解码"出只约 2K 个、放在关键空间位置的紧凑 3D 高斯，相比逐像素方法少约 65× 高斯却保持相当的新视图合成质量；并复用查询解码器涌现出的注意力图免训练地把任意 2D 特征无损提升到 3D，从而在更省显存、更快渲染的前提下显著提升 3D 开放词表分割等理解任务。

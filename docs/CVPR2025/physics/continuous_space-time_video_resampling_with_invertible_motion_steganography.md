@@ -13,16 +13,16 @@ tags:
   - "视频帧插值"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Continuous Space-Time Video Resampling with Invertible Motion Steganography
 
-**网页版**: [https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/)  
 **会议**: CVPR 2025  
 **代码**: 未公开  
 **领域**: 物理/科学计算  
-**关键词**: 时空重采样, 可逆隐写, 运动保持, 连续采样因子, 视频帧插值
+**关键词**: 时空重采样, 可逆隐写, 运动保持, 连续采样因子, 视频帧插值  
+**网页版**: [https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/)  
 
 ## 一句话总结
 提出可逆运动隐写模块（IMSM），在视频时间下采样过程中将运动信息隐写到低帧率帧中，上采样时通过逆变换精确恢复运动细节，同时支持连续（非整数）的时空重采样因子，在保持下采样帧视觉质量的同时显著提升重建质量。

@@ -13,18 +13,18 @@ tags:
   - "大语言模型预训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12492](https://arxiv.org/abs/2605.12492)  
 **OpenReview**: [https://openreview.net/forum?id=xFbqlwBtwM](https://openreview.net/forum?id=xFbqlwBtwM)  
 **代码**: [https://spherelab.ai/pion](https://spherelab.ai/pion)  
 **领域**: 优化/理论  
-**关键词**: 谱保持优化器, 正交等价变换, 训练稳定性, 李代数动量, 大语言模型预训练
+**关键词**: 谱保持优化器, 正交等价变换, 训练稳定性, 李代数动量, 大语言模型预训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/)  
 
 ## 一句话总结
 针对大语言模型训练中权重谱漂移和激活爆炸的痛点，本文提出基于正交等价变换的优化器 Pion，通过左右正交李群旋转完全保持权重矩阵的奇异值谱与超球面能量，结合 RMS 尺度一致性缩放与李代数动量，实现了无归一化层与极端深度下的稳定高效训练。

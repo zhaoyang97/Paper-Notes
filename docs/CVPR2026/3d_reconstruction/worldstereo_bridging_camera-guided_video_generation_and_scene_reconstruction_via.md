@@ -13,17 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WorldStereo: Bridging Camera-Guided Video Generation and Scene Reconstruction via 3D Geometric Memories
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_WorldStereo_Bridging_Camera-Guided_Video_Generation_and_Scene_Reconstruction_via_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/FuchengSu/WorldStereo (待开源)  
 **领域**: 重建与渲染  
-**关键词**: 相机引导视频生成、3D场景重建、世界模型、几何记忆、视频扩散模型
+**关键词**: 相机引导视频生成、3D场景重建、世界模型、几何记忆、视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/)  
 
 ## 一句话总结
 WorldStereo 在现成视频扩散模型（VDM）上挂两个互补的"几何记忆"ControlNet 分支——全局几何记忆（GGM）用增量更新的点云保结构、保相机精度，空间立体记忆（SSM）用检索参考帧 + pointmap 约束注意力保细节——从而沿多条相机轨迹生成彼此一致的视频，喂给前馈 3D 重建后得到高保真点云；再用蒸馏（DMD）把推理压到 4 步、20× 加速。

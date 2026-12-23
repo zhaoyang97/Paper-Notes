@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MU-GeNeRF: Multi-view Uncertainty-guided Generalizable Neural Radiance Fields for Distractor-aware Scene
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17965](https://arxiv.org/abs/2604.17965)  
 **代码**: https://github.com/Yanyilucas/MU-GeNeRF (有)  
 **领域**: 重建与渲染  
 **关键词**: 可泛化NeRF, 干扰物抑制, 不确定性建模, 异方差损失, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/)  
 
 ## 一句话总结
 针对可泛化 NeRF（GeNeRF）在动态真实场景中被瞬态干扰物（行人、阴影、动态物体）污染监督信号的问题，本文把"干扰物感知"拆成**源视图不确定性**（跨源视图的结构不一致）与**目标视图不确定性**（目标图里的观测异常）两个互补分量，再用一个异方差重建损失把二者融合，从而在前馈泛化框架下既能定位干扰物又不误伤静态结构，效果超过现有 GeNeRF 并逼近逐场景优化的 distractor-free NeRF。

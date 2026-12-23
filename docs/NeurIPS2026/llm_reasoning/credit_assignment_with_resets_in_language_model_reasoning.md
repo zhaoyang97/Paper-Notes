@@ -13,16 +13,16 @@ tags:
   - "保守策略迭代"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Credit Assignment with Resets in Language Model Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25507](https://arxiv.org/abs/2605.25507)  
 **领域**: Reasoning  
-**关键词**: 强化学习, 信用分配, 语言模型推理, 状态重置, 保守策略迭代
+**关键词**: 强化学习, 信用分配, 语言模型推理, 状态重置, 保守策略迭代  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/)  
 
 ## 一句话总结
 本文提出基于重置的强化学习后训练机制（RRPO 与 SRPO），通过模型自定位失败轨迹的首个错误推理步并重置采样反事实后缀，从理论和实证上解决了可验证奖励下全轨迹均匀分配信用的根本缺陷。

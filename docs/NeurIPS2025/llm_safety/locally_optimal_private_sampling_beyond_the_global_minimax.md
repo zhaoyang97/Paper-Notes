@@ -13,17 +13,17 @@ tags:
   - "公共数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Locally Optimal Private Sampling: Beyond the Global Minimax
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09485](https://arxiv.org/abs/2510.09485)  
 **代码**: [GitHub](https://github.com/hradghoukasian/private_sampling)  
 **领域**: 安全  
-**关键词**: 本地差分隐私, 隐私采样, minimax最优, f-散度, 公共数据
+**关键词**: 本地差分隐私, 隐私采样, minimax最优, f-散度, 公共数据  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/)  
 
 ## 一句话总结
 

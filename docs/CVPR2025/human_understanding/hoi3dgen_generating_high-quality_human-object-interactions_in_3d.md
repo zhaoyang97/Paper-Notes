@@ -13,17 +13,17 @@ tags:
   - "SMPL"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HOI3DGen: Generating High-Quality Human-Object-Interactions in 3D
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/](https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12126](https://arxiv.org/abs/2603.12126)  
 **代码**: [https://virtualhumans.mpi-inf.mpg.de/hoi3dgen/](https://virtualhumans.mpi-inf.mpg.de/hoi3dgen/)  
 **领域**: 人体理解  
-**关键词**: 人物交互生成, 文生3D, 接触语义, 数据标注, SMPL
+**关键词**: 人物交互生成, 文生3D, 接触语义, 数据标注, SMPL  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/](https://papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/)  
 
 ## 一句话总结
 提出 HOI3DGen 框架，通过MLLM自动标注高质量交互数据 + 视角条件化微调扩散模型 + 3D提升与SMPL配准，首次实现从文本精确控制接触语义的高质量3D人物交互生成，在文本一致性上超越基线4-15倍。

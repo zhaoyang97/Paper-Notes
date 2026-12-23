@@ -13,17 +13,17 @@ tags:
   - "细粒度奖励引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TGDPO: Harnessing Token-Level Reward Guidance for Enhancing Direct Preference Optimization
 
-**网页版**: [https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.14574](https://arxiv.org/abs/2506.14574)  
 **代码**: [dvlab-research/TGDPO](https://github.com/dvlab-research/TGDPO)  
 **领域**: LLM对齐/RLHF  
-**关键词**: DPO, token-level reward, preference optimization, RLHF, 细粒度奖励引导
+**关键词**: DPO, token-level reward, preference optimization, RLHF, 细粒度奖励引导  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
 
 ## 一句话总结
 

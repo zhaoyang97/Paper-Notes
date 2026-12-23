@@ -13,17 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19035](https://arxiv.org/abs/2602.19035)  
 **代码**: [openvo.github.io](https://openvo.github.io/)  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉里程计, 时间动态感知, 无标定相机, 3D流场, 自动驾驶
+**关键词**: 视觉里程计, 时间动态感知, 无标定相机, 3D流场, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/)  
 
 ## 一句话总结
 

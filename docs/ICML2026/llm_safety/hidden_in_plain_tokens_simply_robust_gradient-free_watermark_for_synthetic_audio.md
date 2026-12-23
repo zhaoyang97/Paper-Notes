@@ -13,17 +13,17 @@ tags:
   - "梯度自由"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hidden in Plain Tokens: Simply Robust, Gradient-Free Watermark for Synthetic Audio
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25967](https://arxiv.org/abs/2605.25967)  
 **代码**: https://g-milis.github.io/projects/nograd-audio-wm.html (项目页 + 部分代码)  
 **领域**: 安全  
-**关键词**: 自回归音频水印, KGW, 重编码鲁棒性, 词表社区检测, 梯度自由
+**关键词**: 自回归音频水印, KGW, 重编码鲁棒性, 词表社区检测, 梯度自由  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/)  
 
 ## 一句话总结
 针对自回归音频生成模型在 KGW 风格 token 水印下因"解码→重编码不幂等"导致水印信号指数级衰减的问题，作者用 codec 自身的混淆矩阵跑 Leiden 社区检测得到一个收缩后的"簇词表"，把水印的绿/红集合定义在簇而非 token 上，从而在完全梯度自由、黑盒访问 codec 的前提下把 $z$-score 的指数底从 $r$ 抬到 $r_{cl}>r$，detectability 相比基线和需要微调 codec 的 WMAR 普遍提升数个量级，且对 MP3、降噪、裁剪等扰动天然鲁棒。

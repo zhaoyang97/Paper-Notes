@@ -14,17 +14,17 @@ tags:
   - "注意力失配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WnW: Waxing-and-Waning KV Cache for Long-Form Speech LLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1076/)  
 **代码**: [https://github.com/XMUDeepLIT/WnW](https://github.com/XMUDeepLIT/WnW)  
 **领域**: 其他  
-**关键词**: 语音大模型, KV Cache 压缩, 长音频理解, 动态分层缓存, 注意力失配
+**关键词**: 语音大模型, KV Cache 压缩, 长音频理解, 动态分层缓存, 注意力失配  
+**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/)  
 
 ## 一句话总结
 针对长音频语音大模型中 Prefill 与 Decode 阶段注意力严重不匹配导致静态驱逐崩溃的缺陷，本文提出 WnW 动态分层缓存机制，通过离线三路磁头分类与解码期锚点驱动的 CPU-GPU 动态块置换，在仅保留 20% GPU 音频缓存时取得逼近全缓存的转录精度。

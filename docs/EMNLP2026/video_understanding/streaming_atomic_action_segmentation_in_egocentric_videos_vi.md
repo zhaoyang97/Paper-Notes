@@ -13,16 +13,16 @@ tags:
   - "迭代自引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Streaming Atomic Action Segmentation in Egocentric Videos via Iterative Boundary Refinement
 
-**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1163/)  
 **领域**: 视频理解  
-**关键词**: 流式视频理解, 第一人称视角, 原子动作分割, 多模态大模型蒸馏, 迭代自引导
+**关键词**: 流式视频理解, 第一人称视角, 原子动作分割, 多模态大模型蒸馏, 迭代自引导  
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/)  
 
 ## 一句话总结
 

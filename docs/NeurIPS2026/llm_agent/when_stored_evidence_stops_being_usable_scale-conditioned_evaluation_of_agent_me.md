@@ -12,17 +12,17 @@ tags:
   - "故障模式分解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07313](https://arxiv.org/abs/2605.07313)  
 **OpenReview**: [https://openreview.net/forum?id=LXvDQgan2w](https://openreview.net/forum?id=LXvDQgan2w)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆评测, 规模条件评测, 证据保全缩放, 检索交互负担, 故障模式分解
+**关键词**: 智能体记忆评测, 规模条件评测, 证据保全缩放, 检索交互负担, 故障模式分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/)  
 
 ## 一句话总结
 本文提出了一种基于证据保全缩放的智能体记忆规模条件评测协议，通过在固定任务关键证据的同时注入无关会话，结合预算依从可靠率（Pass@B）、长尾检索调用负担（P90R）、故障模式分解与可用规模边界四大轨迹级指标，揭示了智能体记忆可用性退化的根因差异。

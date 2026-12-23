@@ -13,17 +13,17 @@ tags:
   - "transferability"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Data-free Universal Adversarial Perturbation with Pseudo-Semantic Prior
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/](https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.21048](https://arxiv.org/abs/2502.21048)  
 **代码**: [https://github.com/ChnanChan/PSP-UAP](https://github.com/ChnanChan/PSP-UAP)  
 **领域**: 安全  
-**关键词**: UAP, adversarial perturbation, data-free, pseudo-semantic, transferability
+**关键词**: UAP, adversarial perturbation, data-free, pseudo-semantic, transferability  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/](https://papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/)  
 
 ## 一句话总结
 提出 PSP-UAP，一种无需训练数据的通用对抗扰动生成方法，通过从 UAP 自身提取伪语义先验、输入变换增强和样本重加权策略，在白盒平均 89.95% 愚弄率、黑盒也大幅超越现有方法，且无需任何训练数据。

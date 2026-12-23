@@ -13,17 +13,17 @@ tags:
   - "Minecraft"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20246](https://arxiv.org/abs/2605.20246)  
 **OpenReview**: [https://openreview.net/forum?id=UTxsBmHmKL](https://openreview.net/forum?id=UTxsBmHmKL)  
 **领域**: 强化学习  
-**关键词**: 视觉语言模型智能体, 开放世界强化学习, GRPO, 状态-动作分解, Minecraft
+**关键词**: 视觉语言模型智能体, 开放世界强化学习, GRPO, 状态-动作分解, Minecraft  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/)  
 
 ## 一句话总结
 本文提出面向开放世界 VLM 智能体的强化学习框架 GROW，通过将多轮交互轨迹分解为带折扣回报的状态-动作样本并在同组 rollout 内计算相对优势，克服标准 GRPO 上下文过长与噪声累积的瓶颈，在 800 余个 Minecraft 任务及 Language Table 连续控制任务上取得 SOTA 表现。

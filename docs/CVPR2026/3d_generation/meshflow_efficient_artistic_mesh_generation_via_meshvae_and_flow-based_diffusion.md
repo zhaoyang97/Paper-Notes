@@ -13,17 +13,17 @@ tags:
   - "非自回归"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeshFlow: Efficient Artistic Mesh Generation via MeshVAE and Flow-based Diffusion Transformer
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MeshFlow_Efficient_Artistic_Mesh_Generation_via_MeshVAE_and_Flow-based_Diffusion_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 艺术家级网格生成, 网格VAE, Rectified Flow, 连续潜空间, 非自回归
+**关键词**: 艺术家级网格生成, 网格VAE, Rectified Flow, 连续潜空间, 非自回归  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/)  
 
 ## 一句话总结
 MeshFlow 用一个把顶点位置、法向和「离散连通性」全部编码进**连续潜空间**的 MeshVAE，配合 Rectified Flow 扩散 Transformer **并行**生成所有顶点和边，约 1 秒就能产出艺术家级三角网格，比最快的自回归生成器快约 18 倍且避免量化误差。

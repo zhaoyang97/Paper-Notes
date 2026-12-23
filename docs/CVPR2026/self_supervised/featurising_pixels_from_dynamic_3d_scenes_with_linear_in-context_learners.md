@@ -13,17 +13,17 @@ tags:
   - "时序一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Featurising Pixels from Dynamic 3D Scenes with Linear In-Context Learners
 
-**网页版**: [https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.26488](https://arxiv.org/abs/2604.26488)  
 **代码**: https://lila-pixels.github.io (项目主页)  
 **领域**: 自监督学习  
-**关键词**: 像素级特征、视频自监督、线性 in-context 学习、深度与光流线索、时序一致性
+**关键词**: 像素级特征、视频自监督、线性 in-context 学习、深度与光流线索、时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/)  
 
 ## 一句话总结
 LILA 用一个冻结 DINOv2 编码器 + DPT 解码器，从无标注视频里学逐像素特征——核心训练信号是"线性 in-context 学习"：在上下文帧上拟合一个把特征映射到深度/光流/自蒸馏线索的最优线性投影，**强制同一个投影也能在相邻查询帧上重建对应线索**，从而把几何、语义与时序一致性都压进像素级特征里，下游 VOS / 表面法向 / 语义分割三个任务全面超越 FlowFeat、LoftUp 等。

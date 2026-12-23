@@ -13,17 +13,17 @@ tags:
   - "黎曼优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalized-CVO: Fast and Correspondence-Free Local Point Cloud Registration with Second Order Riemannian Optimization
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Generalized-CVO_Fast_and_Correspondence-Free_Local_Point_Cloud_Registration_with_Second_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://sites.google.com/tri.global/gcvo）  
 **领域**: 几何匹配与定位  
 **关键词**: 点云配准, 无对应配准, RKHS核嵌入, 各向异性核, 黎曼优化  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/)  
 
 ## 一句话总结
 G-CVO 把点云表示成 RKHS 里的连续函数、用各向异性核编码局部表面几何，再用带近似黎曼 Hessian 的二阶高斯-牛顿在 SE(3) 流形上求解配准，做到无需点对应、对特征稀疏场景鲁棒，且比同类一阶 RKHS 方法快约 10 倍。

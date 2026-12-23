@@ -13,17 +13,17 @@ tags:
   - "机器人操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SimVLA: Attributing Gains in VLA Models Through Controlled Ablation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.18224](https://arxiv.org/abs/2602.18224)  
 **项目主页**: [https://frontierrobo.github.io/SimVLA/](https://frontierrobo.github.io/SimVLA/)  
 **领域**: 机器人 / Robotics  
-**关键词**: 具身智能, VLA模型, 归因消融, 流匹配, 机器人操作
+**关键词**: 具身智能, VLA模型, 归因消融, 流匹配, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/)  
 
 ## 一句话总结
 提出了一个极简的视觉-语言-动作（VLA）模型基线 SimVLA，通过跨四大主流基准的严格单变量控制消融，揭示了训练动力学对性能的决定性主导作用（54%–94% 性能波动），证明未经海量机器人数据预训练的小参数模型即可刷新多项 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "全开源基础模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Audio-Visual Flamingo: Open Audio-Visual Intelligence for Long and Complex Videos
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.16107](https://arxiv.org/abs/2607.16107)  
 **OpenReview**: [https://openreview.net/forum?id=H4Lfwx7aXK](https://openreview.net/forum?id=H4Lfwx7aXK)  
 **领域**: 音频/语音  
 **关键词**: 音视频大语言模型、长视频理解、多模态时序对齐、时序交织思维链、全开源基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/)  
 
 ## 一句话总结
 针对现有音视频大模型局限于短片段且深层表征存在视觉偏差的瓶颈，本文推出全开源音视频大语言模型 AV-Flamingo，通过构建涵盖 700 万样本的 AV-Skills 数据集、三阶段长上下文课程学习体系，以及显式锚定时间戳的时序交织思维链（TAVIT），在 15+ 项音视频与全模态长视频基准上取得开源同量级最佳表现并匹敌前沿闭源系统。

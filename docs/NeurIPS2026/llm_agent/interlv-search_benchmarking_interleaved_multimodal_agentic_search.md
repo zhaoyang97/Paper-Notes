@@ -13,17 +13,17 @@ tags:
   - "开放网络搜索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/](https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07510](https://arxiv.org/abs/2605.07510)  
 **代码**: [https://github.com/hbhalpha/InterLV-Search-Bench](https://github.com/hbhalpha/InterLV-Search-Bench)  
 **领域**: LLM 智能体  
-**关键词**: 多模态智能体搜索, 图文交织搜索, 视觉证据探索, 智能体基准, 开放网络搜索
+**关键词**: 多模态智能体搜索, 图文交织搜索, 视觉证据探索, 智能体基准, 开放网络搜索  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/](https://papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/)  
 
 ## 一句话总结
 提出了首个针对图文交织多模态智能体搜索的基准 InterLV-Search，将中间视觉证据从传统的“最终问答终点”重新定义为“控制后续检索决策的枢纽”，涵盖从主动视觉检索、受控离线多跳到开放网络单链与多分支探索的 2,061 个全流程评测样本。

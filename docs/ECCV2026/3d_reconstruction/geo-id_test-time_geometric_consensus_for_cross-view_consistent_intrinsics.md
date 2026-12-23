@@ -13,17 +13,17 @@ tags:
   - "3D对应关系"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geo-ID: Test-Time Geometric Consensus for Cross-View Consistent Intrinsics
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.13859](https://arxiv.org/abs/2603.13859)  
 **代码**: 无（项目页含待发布说明 [https://alaradirik.github.io/geoid/](https://alaradirik.github.io/geoid/)）  
 **领域**: 重建与渲染  
-**关键词**: 本征图像分解, 多视图一致性, 扩散模型, 测试时几何引导, 3D对应关系
+**关键词**: 本征图像分解, 多视图一致性, 扩散模型, 测试时几何引导, 3D对应关系  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/)  
 
 ## 一句话总结
 

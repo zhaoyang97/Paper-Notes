@@ -13,17 +13,17 @@ tags:
   - "错误优先范式"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17467](https://arxiv.org/abs/2605.17467)  
 **代码**: [https://github.com/](https://github.com/)  
 **领域**: LLM智能体  
-**关键词**: 大语言模型多智能体系统, 故障归因, 假设检验, 轨迹级诊断, 错误优先范式
+**关键词**: 大语言模型多智能体系统, 故障归因, 假设检验, 轨迹级诊断, 错误优先范式  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/)  
 
 ## 一句话总结
 针对大模型多智能体协作中局部日志难以捕捉跨步依赖与协调崩溃的问题，本文提出“错误优先”的假设检验框架 VerifyMAS，将故障归因解耦为全轨迹三值假设验证与细粒度责任智能体定位，并设计结构化反事实微调策略，在两大基准上显著提升多模型归因精度。

@@ -13,17 +13,17 @@ tags:
   - "dynamic scene"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mono4DGS-HDR: High Dynamic Range 4D Gaussian Splatting from Alternating-exposure Monocular Videos
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/](https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.18489](https://arxiv.org/abs/2510.18489)  
 **代码**: [https://liujf1226.github.io/Mono4DGS-HDR](https://liujf1226.github.io/Mono4DGS-HDR)  
 **领域**: 重建与渲染  
-**关键词**: 4D Gaussian Splatting, HDR, monocular video, alternating exposure, dynamic scene
+**关键词**: 4D Gaussian Splatting, HDR, monocular video, alternating exposure, dynamic scene  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/](https://papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/)  
 
 ## 一句话总结
 首次解决从无位姿交替曝光单目视频重建可渲染 4D HDR 场景的问题，通过两阶段优化（正交视频空间 → 世界空间）、Video-to-World 高斯变换策略和时间亮度正则化，在合成数据上达到 37.64 dB HDR PSNR、161 FPS，全面超越现有方法。

@@ -13,17 +13,17 @@ tags:
   - "可解释性指标"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CORTEX: Learning to Share and Specialize in Dense Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34449](https://arxiv.org/abs/2609.34449)  
 **OpenReview**: [https://openreview.net/forum?id=eNPLqnZHfT](https://openreview.net/forum?id=eNPLqnZHfT)  
 **领域**: 预训练  
-**关键词**: 稠密语言模型、内部模块化、领域条件梯度、参数共享与特化、可解释性指标
+**关键词**: 稠密语言模型、内部模块化、领域条件梯度、参数共享与特化、可解释性指标  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/)  
 
 ## 一句话总结
 CORTEX 在不修改稠密语言模型架构的前提下，将权重矩阵划分为参数组并依据跨领域梯度相似度与幅值在训练中联合学习共享模块与领域特化模块的软分配，在 160M、Qwen3-8B 和 Qwen3-32B 上均取得了比稠密基线和多种 MoE 变体更低的平均困惑度与更清晰的模块特化结构。

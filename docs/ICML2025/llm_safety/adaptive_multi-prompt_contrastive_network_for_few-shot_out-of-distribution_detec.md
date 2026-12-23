@@ -14,17 +14,17 @@ tags:
   - "自适应阈值"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Adaptive Multi-prompt Contrastive Network for Few-shot Out-of-distribution Detection
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/)  
 **会议**: ICML2025  
 **arXiv**: [2506.17633](https://arxiv.org/abs/2506.17633)  
 **代码**: GitHub（作者声明开源）  
 **领域**: 安全  
-**关键词**: OOD检测, few-shot学习, prompt learning, CLIP, 对比学习, 自适应阈值
+**关键词**: OOD检测, few-shot学习, prompt learning, CLIP, 对比学习, 自适应阈值  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/)  
 
 ## 一句话总结
 

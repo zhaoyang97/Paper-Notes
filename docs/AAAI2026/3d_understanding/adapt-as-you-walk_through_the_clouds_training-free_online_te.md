@@ -15,17 +15,17 @@ tags:
   - "图正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15311v2](https://arxiv.org/abs/2511.15311v2)  
 **代码**: [有](https://github.com/Mehran-TAM/Uni-Adapter)  
 **领域**: 3D表示与场景理解  
 **关键词**: 测试时适应, 3D点云, 视觉-语言基础模型, 动态原型学习, 无训练适应, 在线聚类, 图正则化  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/)  
 
 ## 一句话总结
 

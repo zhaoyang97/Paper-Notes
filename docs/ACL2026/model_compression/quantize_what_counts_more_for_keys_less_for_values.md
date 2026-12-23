@@ -13,17 +13,17 @@ tags:
   - "LLM推理优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Quantize What Counts: More for Keys, Less for Values
 
-**网页版**: [https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.15075](https://arxiv.org/abs/2502.15075)  
 **代码**: [https://github.com/mohsenhariri/spectral-kv](https://github.com/mohsenhariri/spectral-kv)  
 **领域**: 模型压缩  
-**关键词**: KV缓存量化, 混合精度, 谱范数, Key-Value不对称, LLM推理优化
+**关键词**: KV缓存量化, 混合精度, 谱范数, Key-Value不对称, LLM推理优化  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/)  
 
 ## 一句话总结
 本文从线性代数角度证明 Transformer 中 Key 权重的谱范数和 Frobenius 范数系统性大于 Value 权重，据此提出 Key 优先的混合精度 KV 缓存量化策略（如 K4V2），在减少 25% 内存的同时保持 98.3% 的全精度准确率。

@@ -13,17 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Quadratic Upper Bound for Boosting Robustness
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/)  
 **会议**: ICML2025  
 **arXiv**: [2601.13645](https://arxiv.org/abs/2601.13645)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 对抗训练, 快速对抗训练, 二次上界, 损失函数平滑, 鲁棒性
+**关键词**: 对抗训练, 快速对抗训练, 二次上界, 损失函数平滑, 鲁棒性  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/)  
 
 ## 一句话总结
 

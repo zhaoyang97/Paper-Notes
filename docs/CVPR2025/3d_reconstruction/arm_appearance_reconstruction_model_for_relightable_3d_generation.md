@@ -13,17 +13,17 @@ tags:
   - "重光照"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ARM: Appearance Reconstruction Model for Relightable 3D Generation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10825](https://arxiv.org/abs/2411.10825)  
 **代码**: [https://arm-aigc.github.io](https://arm-aigc.github.io)  
 **领域**: 重建与渲染  
-**关键词**: 3D重建, 外观分解, PBR材质, UV纹理空间, 重光照
+**关键词**: 3D重建, 外观分解, PBR材质, UV纹理空间, 重光照  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/)  
 
 ## 一句话总结
 提出ARM框架，将几何和外观生成解耦，在UV纹理空间中通过反投影和全局感受野网络重建高质量纹理，并引入材质先验解决稀疏视角下材质与光照的歧义性，仅用8张H100训练即在GSO和OmniObject3D上超越现有方法。

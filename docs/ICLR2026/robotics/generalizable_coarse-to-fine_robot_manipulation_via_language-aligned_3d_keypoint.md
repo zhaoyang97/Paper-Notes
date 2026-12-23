@@ -13,17 +13,17 @@ tags:
   - "Language Grounding"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalizable Coarse-to-Fine Robot Manipulation via Language-Aligned 3D Keypoints
 
-**网页版**: [https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/](https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23575](https://arxiv.org/abs/2509.23575)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: Robot Manipulation, Coarse-to-Fine Policy, 3D Keypoints, VLM Fine-tuning, Language Grounding
+**关键词**: Robot Manipulation, Coarse-to-Fine Policy, 3D Keypoints, VLM Fine-tuning, Language Grounding  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/](https://papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/)  
 
 ## 一句话总结
 

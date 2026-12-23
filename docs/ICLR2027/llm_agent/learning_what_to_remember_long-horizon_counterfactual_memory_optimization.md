@@ -13,17 +13,17 @@ tags:
   - "文档级信息抽取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning What to Remember: Long-horizon Counterfactual Memory Optimization
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37930](https://arxiv.org/abs/2609.37930)  
 **OpenReview**: [https://openreview.net/forum?id=1xjSetmIGX](https://openreview.net/forum?id=1xjSetmIGX)  
 **领域**: LLM Agent  
-**关键词**: 持久记忆, 反事实信用分配, 强化学习, 长程推理, 文档级信息抽取
+**关键词**: 持久记忆, 反事实信用分配, 强化学习, 长程推理, 文档级信息抽取  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/)  
 
 ## 一句话总结
 本文提出记忆增益策略优化（MGPO），通过冻结下游阅读器并在当前及未来目标上反事实对比改写前后的记忆状态，剥离历史记忆的“继承效用”以精确归因每次记忆更新的增量价值，在文档级信息抽取上大幅提升性能并将平均记忆长度压缩近 80%，同时支持免微调跨阅读器与跨领域迁移。

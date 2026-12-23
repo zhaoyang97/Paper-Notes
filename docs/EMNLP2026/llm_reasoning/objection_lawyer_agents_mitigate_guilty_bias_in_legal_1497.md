@@ -13,16 +13,16 @@ tags:
   - "推理期去偏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OBJECTION! Lawyer Agents Mitigate Guilty Bias in Legal Judgment Prediction
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1497/)  
 **领域**: LLM推理  
-**关键词**: 法律裁判预测, 有罪偏见, 对抗式律师代理, 三阶层犯罪论, 推理期去偏
+**关键词**: 法律裁判预测, 有罪偏见, 对抗式律师代理, 三阶层犯罪论, 推理期去偏  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/)  
 
 ## 一句话总结
 

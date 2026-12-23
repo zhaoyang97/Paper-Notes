@@ -12,17 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Triage: Evaluating Prospective Metacognitive Control in LLMs under Resource Constraints
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13414](https://arxiv.org/abs/2605.13414)  
 **OpenReview**: [https://openreview.net/forum?id=Rsyi3nwmf6](https://openreview.net/forum?id=Rsyi3nwmf6)  
 **领域**: LLM 其他  
 **关键词**: 元认知控制、测试时算力分配、大语言模型评估、自主智能体、前瞻性规划  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/)  
 
 ## 一句话总结
 本文提出首个评估大语言模型前瞻性元认知控制能力的基准框架 TRIAGE，通过在有限 Token 预算下对任务池进行联合选择、排序与预算分配，对照 0-1 背包 Oracle 揭示出当前模型难以自律遵守自身预算、推理增强反而损害无解题识别能力的本质缺陷。

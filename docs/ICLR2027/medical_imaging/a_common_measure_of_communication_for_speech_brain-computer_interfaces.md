@@ -13,18 +13,18 @@ tags:
   - "词表选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Common Measure of Communication for Speech Brain-Computer Interfaces
 
-**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.02887](https://arxiv.org/abs/2609.02887)  
 **OpenReview**: [https://openreview.net/forum?id=ttj5xR0Agb](https://openreview.net/forum?id=ttj5xR0Agb)  
 **代码**: [https://github.com/neural-processing-lab/OVMI](https://github.com/neural-processing-lab/OVMI)  
 **领域**: 医学图像  
-**关键词**: 语音脑机接口, 开放词汇互信息, 信息论评测, 神经语音解码, 词表选择
+**关键词**: 语音脑机接口, 开放词汇互信息, 信息论评测, 神经语音解码, 词表选择  
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/)  
 
 ## 一句话总结
 本文提出**开放词汇互信息（OVMI）**，通过在显式参考通信分布上以词表覆盖率加权词表内互信息，首次将不同记录模态、数据集与词表规模的异构语音脑机接口（speech BCI）系统映射到统一通信尺度，并证明以 OVMI 为目标选择词表可在三个语音域上将解码准确率相对提升最高 16.3%。

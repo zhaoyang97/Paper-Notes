@@ -13,17 +13,17 @@ tags:
   - "Social Dilemmas"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # You Only Align Once: Propagating Cooperative Behaviors in Multi-Agent Systems through Seed Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.218/)  
 **代码**: [https://github.com/arcarae/YOAO](https://github.com/arcarae/YOAO)  
 **领域**: LLM Agent  
-**关键词**: Multi-Agent Systems, Alignment Propagation, Cooperative Reasoning, Seed Agents, Social Dilemmas
+**关键词**: Multi-Agent Systems, Alignment Propagation, Cooperative Reasoning, Seed Agents, Social Dilemmas  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/)  
 
 ## 一句话总结
 本文提出“对齐传播”（Alignment Propagation）机制，通过监督微调将前沿模型的合作推理与说服对话蒸馏至单一“种子智能体”，仅凭自然语言交互便能在未修改的群体中成倍传播合作行为，并零样本泛化至未知博弈环境与不同模型架构。

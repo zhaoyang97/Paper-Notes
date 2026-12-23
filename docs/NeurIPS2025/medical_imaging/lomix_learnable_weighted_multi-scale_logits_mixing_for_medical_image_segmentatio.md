@@ -13,17 +13,17 @@ tags:
   - "U-Net"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LoMix: Learnable Weighted Multi-Scale Logits Mixing for Medical Image Segmentation
 
-**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22995](https://arxiv.org/abs/2510.22995)  
 **代码**: [https://github.com/SLDGroup/LoMix](https://github.com/SLDGroup/LoMix)  
 **领域**: 医学图像分割  
-**关键词**: 多尺度融合, Logits混合, 深度监督, NAS, U-Net
+**关键词**: 多尺度融合, Logits混合, 深度监督, NAS, U-Net  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
 
 ## 一句话总结
 LoMix 提出通过组合突变模块（CMM）生成多尺度 logits 的"突变体"——4 种融合算子（加法/乘法/拼接/注意力加权）× 所有子集组合——配合 NAS 风格的 Softplus 可学习权重自动平衡各 logits 的贡献，在 Synapse 8 器官分割上 DICE 从 80.9% 提升到 85.1%（+4.2%），5% 训练数据下提升 +9.23%。

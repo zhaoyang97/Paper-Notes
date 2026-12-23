@@ -13,17 +13,17 @@ tags:
   - "因果局部性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AnyEdit++: Adaptive Long-Form Knowledge Editing via Bayesian Surprise
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01053](https://arxiv.org/abs/2606.01053)  
 **代码**: 论文称 GitHub 可用，但本地缓存未包含具体 URL  
 **领域**: LLM 其他  
 **关键词**: 贝叶斯惊讶, 自适应分块, 长文本知识编辑, 结构独立性, 因果局部性  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/)  
 
 ## 一句话总结
 AnyEdit++ 用 token 级 Bayesian Surprise 找到长文本中的语义转折点，把 AnyEdit 的固定窗口切分改成结构感知的 Bayes-Chunk，并在数学、代码、新闻、诗歌等长文本知识编辑任务上稳定提升 BLEU 与 BERT Score。

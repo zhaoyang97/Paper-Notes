@@ -13,17 +13,17 @@ tags:
   - "压力测试"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06161](https://arxiv.org/abs/2605.06161)  
 **代码**: [https://github.com/wengshihao/policy-invariance-judge](https://github.com/wengshihao/policy-invariance-judge)  
 **领域**: 大模型评测  
-**关键词**: 大模型评测, 智能体安全, LLM-as-a-Judge, 策略不变性, 压力测试
+**关键词**: 大模型评测, 智能体安全, LLM-as-a-Judge, 策略不变性, 压力测试  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/)  
 
 ## 一句话总结
 针对大模型安全评判器（LLM Safety Judge）将评判标准措辞变动误当行为差异的致命隐患，提出包含语义不变性、阈值不变性与歧义感知校准的三原则压力测试框架与 PIS 评分，揭示当前主流评判模型高达 18%–43% 的不合理翻转。

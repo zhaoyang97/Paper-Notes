@@ -13,17 +13,17 @@ tags:
   - "基础模型迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3DTeethSAM: Taming SAM2 for 3D Teeth Segmentation
 
-**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11557](https://arxiv.org/abs/2512.11557)  
 **代码**: [https://github.com/Crisitofy/3DTeethSAM](https://github.com/Crisitofy/3DTeethSAM)  
 **领域**: 医学图像  
 **关键词**: 3D牙齿分割, SAM2适配, 多视角渲染, 可变形注意力, 基础模型迁移  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/)  
 
 ## 一句话总结
 将SAM2基础模型迁移到3D牙齿分割任务，通过多视角渲染将3D mesh转为2D图像、设计三个轻量适配器（Prompt生成器、Mask精化器、Mask分类器）和可变形全局注意力插件（DGAP）来解决自动提示、边界精化和语义分类问题，在Teeth3DS上以91.90% T-mIoU刷新SOTA。

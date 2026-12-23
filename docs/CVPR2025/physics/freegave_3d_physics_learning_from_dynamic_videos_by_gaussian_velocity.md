@@ -13,17 +13,17 @@ tags:
   - "未来帧预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FreeGave: 3D Physics Learning from Dynamic Videos by Gaussian Velocity
 
-**网页版**: [https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.07865](https://arxiv.org/abs/2506.07865)  
 **代码**: [https://github.com/vLAR-group/FreeGave](https://github.com/vLAR-group/FreeGave)  
 **领域**: 物理/科学计算  
-**关键词**: 3D物理学习, 高斯速度场, 无散度速度场, 动态3DGS, 未来帧预测
+**关键词**: 3D物理学习, 高斯速度场, 无散度速度场, 动态3DGS, 未来帧预测  
+**网页版**: [https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/)  
 
 ## 一句话总结
 提出 FreeGave，一个从多视角动态视频中学习 3D 场景几何、外观和物理速度的通用框架，通过为每个 3D 高斯核引入可学习的物理编码（physics code）并设计无散度（divergence-free）速度场参数化，在不依赖 PINN 损失和目标先验的条件下实现精准的未来帧外推。

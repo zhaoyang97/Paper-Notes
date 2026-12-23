@@ -13,17 +13,17 @@ tags:
   - "3D Scene Graph"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Event-Driven Storytelling with Multiple Lifelike Humans in a 3D Scene
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/](https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19232](https://arxiv.org/abs/2507.19232)  
 **代码**: 见项目页面  
 **领域**: 人体理解  
 **关键词**: Multi-Human Motion, LLM Planning, Event-Based, Scene-Aware, 3D Scene Graph  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/](https://papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/)  
 
 ## 一句话总结
 提出基于事件驱动的LLM框架，将3D场景中多角色行为规划分解为叙述者逐事件生成和事件解析器的精细空间推理两个模块，首次实现了大规模多房间3D场景中4-5+角色的长时序自然交互运动生成。

@@ -13,17 +13,17 @@ tags:
   - "差分隐私"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Shift-Aware Score Transport for Privacy Auditing Without Retraining
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31549](https://arxiv.org/abs/2610.31549)  
 **OpenReview**: [https://openreview.net/forum?id=ruNZQYtXsp](https://openreview.net/forum?id=ruNZQYtXsp)  
 **领域**: 安全  
-**关键词**: 隐私审计, 成员推理攻击, 分布偏移, 反事实分数传输, 差分隐私
+**关键词**: 隐私审计, 成员推理攻击, 分布偏移, 反事实分数传输, 差分隐私  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/)  
 
 ## 一句话总结
 本文面向无法重训练模型的黑盒观测式隐私审计场景，提出基于预训练表示的反事实分数传输与面向偏移的保守校准框架，利用域外（OOD）非成员数据重建域内（IID）非成员分数分布并估计外推审计误差，在图像、语言和点击率预测等多类分布偏移基准上给出稳定且更紧的 $\mu$-GDP 隐私下界。

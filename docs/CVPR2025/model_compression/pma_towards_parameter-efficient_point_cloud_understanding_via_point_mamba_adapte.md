@@ -13,17 +13,17 @@ tags:
   - "状态空间模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PMA: Towards Parameter-Efficient Point Cloud Understanding via Point Mamba Adapter
 
-**网页版**: [https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.20941](https://arxiv.org/abs/2505.20941)  
 **代码**: [https://github.com/zyh16143998882/PMA](https://github.com/zyh16143998882/PMA)  
 **领域**: 模型压缩  
-**关键词**: 点云理解, 参数高效微调, Mamba, 中间层特征融合, 状态空间模型
+**关键词**: 点云理解, 参数高效微调, Mamba, 中间层特征融合, 状态空间模型  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/)  
 
 ## 一句话总结
 

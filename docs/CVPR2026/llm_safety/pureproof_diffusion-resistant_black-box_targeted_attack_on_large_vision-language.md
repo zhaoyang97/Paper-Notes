@@ -13,17 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PureProof: Diffusion-Resistant Black-box Targeted Attack on Large Vision-Language Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/](https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_PureProof_Diffusion-Resistant_Black-box_Targeted_Attack_on_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: VLM 安全, 定向对抗攻击, 黑盒攻击, 扩散净化, 对抗鲁棒性
+**关键词**: VLM 安全, 定向对抗攻击, 黑盒攻击, 扩散净化, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/](https://papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/)  
 
 ## 一句话总结
 PureProof 是首个能扛住"扩散净化（DBP）"防御的黑盒定向攻击：它用一个扩散代理只跑单步反向预测来对齐目标语义（SRA）、用时间步自适应再加噪稳定梯度（ARA）、再用自一致正则约束局部连贯（SCR），让对抗图像在被 DiffPure 等净化后仍能诱导 VLM 输出攻击者指定的目标文本。

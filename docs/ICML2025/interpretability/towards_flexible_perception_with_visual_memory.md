@@ -14,18 +14,18 @@ tags:
   - "scalable search"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Flexible Perception with Visual Memory
 
-**网页版**: [https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/)  
 **会议**: ICML2025  
 **arXiv**: [2408.08172](https://arxiv.org/abs/2408.08172)  
 **作者**: Robert Geirhos, Priyank Jaini, Austin Stone, Sourabh Medapati, Xi Yi, George Toderici, Abhijit Ogale, Jonathon Shlens (Google DeepMind)
 **代码**: 未开源  
 **领域**: 可解释性  
-**关键词**: visual memory, kNN classification, retrieval-based inference, machine unlearning, data attribution, scalable search
+**关键词**: visual memory, kNN classification, retrieval-based inference, machine unlearning, data attribution, scalable search  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/)  
 
 ## 一句话总结
 

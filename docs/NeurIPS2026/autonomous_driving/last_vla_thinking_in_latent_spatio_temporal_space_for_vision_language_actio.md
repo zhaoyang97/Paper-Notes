@@ -12,17 +12,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving
 
-**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.01928](https://arxiv.org/abs/2603.01928)  
 **代码**: [https://github.com/xxxx/LaST-VLA](https://github.com/xxxx/LaST-VLA)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶, 视觉语言动作模型, 潜在思维链, 时空表征, 强化学习
+**关键词**: 自动驾驶, 视觉语言动作模型, 潜在思维链, 时空表征, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/)  
 
 ## 一句话总结
 本文提出 LaST-VLA 框架，将端到端自动驾驶推理从显式离散文本转向连续潜在时空空间，利用 3D 几何与世界模型表征实施监督对齐，结合两阶段渐进式微调与 GRPO 强化学习，在 NAVSIM 等规划基准上刷新 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "点云相似性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fully Dynamic Algorithms for Chamfer Distance
 
-**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.16639](https://arxiv.org/abs/2512.16639)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: Chamfer距离, 动态算法, 近似最近邻, 重要性采样, 点云相似性
+**关键词**: Chamfer距离, 动态算法, 近似最近邻, 重要性采样, 点云相似性  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/)  
 
 ## 一句话总结
 提出首个全动态 Chamfer 距离维护算法，将问题归约为近似最近邻（ANN）查询，实现 $(1+\epsilon)$ 近似且更新时间 $\tilde{O}(\epsilon^{-d})$，大幅突破了静态重算的线性时间下界，在真实数据集上误差 <10% 且速度比朴素方法快数个数量级。

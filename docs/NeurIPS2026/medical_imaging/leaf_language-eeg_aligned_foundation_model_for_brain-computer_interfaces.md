@@ -13,16 +13,16 @@ tags:
   - "谱时空重构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces
 
-**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.24302](https://arxiv.org/abs/2509.24302)  
 **领域**: 医学图像  
-**关键词**: 脑机接口, 脑电基础模型, 语言对齐, 语义任务指令, 谱时空重构
+**关键词**: 脑机接口, 脑电基础模型, 语言对齐, 语义任务指令, 谱时空重构  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/)  
 
 ## 一句话总结
 LEAF 提出了一种面向脑机接口的语言-脑电对齐基础模型，通过自监督谱时空联合重构（STR）捕捉频带与双向/因果时序动力学，并借助指令条件 Q-Former（IQF）引入任务提示词与文本原型语义对齐，在 16 个跨范式 BCI 数据集上全面刷新 SOTA。

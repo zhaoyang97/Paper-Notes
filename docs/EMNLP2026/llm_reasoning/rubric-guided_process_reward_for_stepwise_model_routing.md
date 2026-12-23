@@ -13,16 +13,16 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rubric-Guided Process Reward for Stepwise Model Routing
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1222/)  
 **领域**: LLM推理  
-**关键词**: 步进式模型路由, 过程奖励, 评分准则, 大语言模型推理, 强化学习
+**关键词**: 步进式模型路由, 过程奖励, 评分准则, 大语言模型推理, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/)  
 
 ## 一句话总结
 针对步进式模型路由中采用结果奖励易导致欺骗性对齐的问题，RoRo 提出由评分准则生成器与裁判模型交替优化学习通用路由准则，结合统计验证门控提供细粒度过程奖励，在 GRPO 优化下大幅提升推理准确率并降低计算延迟。

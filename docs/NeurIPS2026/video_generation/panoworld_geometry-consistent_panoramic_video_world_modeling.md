@@ -13,18 +13,18 @@ tags:
   - "3D轨迹监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PanoWorld: Geometry-Consistent Panoramic Video World Modeling
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15391](https://arxiv.org/abs/2605.15391)  
 **OpenReview**: [https://openreview.net/forum?id=vq6RcMt70J](https://openreview.net/forum?id=vq6RcMt70J)  
 **代码**: [https://github.com/ostadabbas/PanoWorld](https://github.com/ostadabbas/PanoWorld)  
 **领域**: 视频生成  
-**关键词**: 全景视频生成, 视频世界模型, 几何一致性, 扩散Transformer, 3D轨迹监督
+**关键词**: 全景视频生成, 视频世界模型, 几何一致性, 扩散Transformer, 3D轨迹监督  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/)  
 
 ## 一句话总结
 PanoWorld 将全景视频生成重构为几何与动力学自洽的潜在状态建模问题，基于透视视频先验引入纬度感知编码、球面积加权与循环位移自适应，并通过离线伪标签监督的深度与 3D 点轨迹一致性损失，实现了从单幅透视图与文本驱动的高保真、几何时空一致的 360° 全景视频世界建模。

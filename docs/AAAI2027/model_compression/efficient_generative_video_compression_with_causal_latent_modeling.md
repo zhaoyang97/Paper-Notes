@@ -13,16 +13,16 @@ tags:
   - "率感知权衡"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Generative Video Compression with Causal Latent Modeling
 
-**网页版**: [https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.05520](https://arxiv.org/abs/2612.05520)  
 **领域**: 模型压缩  
 **关键词**: 视频压缩、因果视频词元器、熵编码、时序缓存、率感知权衡  
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/)  
 
 ## 一句话总结
 

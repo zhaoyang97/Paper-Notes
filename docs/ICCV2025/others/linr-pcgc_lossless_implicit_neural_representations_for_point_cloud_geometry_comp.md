@@ -13,17 +13,17 @@ tags:
   - "模型压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LINR-PCGC: Lossless Implicit Neural Representations for Point Cloud Geometry Compression
 
-**网页版**: [https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15686](https://arxiv.org/abs/2507.15686)  
 **代码**: [https://huangwenjie2023.github.io/LINR-PCGC/](https://huangwenjie2023.github.io/LINR-PCGC/)  
 **领域**: 其他  
-**关键词**: 点云无损压缩, 隐式神经表征, 多尺度稀疏卷积, GoP编码, 模型压缩
+**关键词**: 点云无损压缩, 隐式神经表征, 多尺度稀疏卷积, GoP编码, 模型压缩  
+**网页版**: [https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/)  
 
 ## 一句话总结
 

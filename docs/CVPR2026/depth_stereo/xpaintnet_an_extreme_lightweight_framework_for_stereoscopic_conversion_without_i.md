@@ -13,17 +13,17 @@ tags:
   - "光流"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # XPaintNet: An eXtreme Lightweight Framework for Stereoscopic Conversion without Inpainting Network
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/](https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yoon_XPaintNet_An_eXtreme_Lightweight_Framework_for_Stereoscopic_Conversion_without_Inpainting_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 立体转换, 2D转3D, 双向Warp, 实时渲染, 光流
+**关键词**: 立体转换, 2D转3D, 双向Warp, 实时渲染, 光流  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/](https://papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/)  
 
 ## 一句话总结
 针对 2D→3D 立体转换中"深度估计 + 前向 warp + 重型 inpainting 网络"流水线又慢又在遮挡边界出 artifact 的问题，本文提出 Bi-Warp（双向 warp 融合）彻底去掉 inpainting 网络，并据此搭出轻量网络 XPaintNet，在 2K 分辨率下跑到 100+ FPS 的同时质量与 SOTA 持平。

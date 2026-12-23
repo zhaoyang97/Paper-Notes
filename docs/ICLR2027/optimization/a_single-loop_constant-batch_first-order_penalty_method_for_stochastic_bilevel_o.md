@@ -13,17 +13,17 @@ tags:
   - "收敛率分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07290](https://arxiv.org/abs/2610.07290)  
 **OpenReview**: [https://openreview.net/forum?id=Z8CJon2kYe](https://openreview.net/forum?id=Z8CJon2kYe)  
 **领域**: 优化/理论  
-**关键词**: 随机双层优化, 一阶罚函数法, 单循环算法, 常数批量, 收敛率分析
+**关键词**: 随机双层优化, 一阶罚函数法, 单循环算法, 常数批量, 收敛率分析  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/)  
 
 ## 一句话总结
 本文针对非凸-强凸随机双层优化提出单循环、常数批量全一阶罚函数算法 SICO，通过每步投影耦合下层迭代与指数移动平均稳定上层超梯度估计，在标准有界方差下达到 $O(\kappa^{11}\epsilon^{-6})$、在均方光滑下达到 $O(\kappa^9\epsilon^{-4})$ 的最优已知样本复杂度。

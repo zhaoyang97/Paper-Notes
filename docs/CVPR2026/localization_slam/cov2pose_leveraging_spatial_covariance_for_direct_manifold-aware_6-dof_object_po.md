@@ -13,17 +13,17 @@ tags:
   - "直接位姿回归"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cov2Pose: Leveraging Spatial Covariance for Direct Manifold-aware 6-DoF Object Pose Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ousalah_Cov2Pose_Leveraging_Spatial_Covariance_for_Direct_Manifold-aware_6-DoF_Object_Pose_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 几何匹配与定位  
 **关键词**: 6-DoF位姿估计, 空间协方差, SPD流形, Cholesky分解, 直接位姿回归  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/)  
 
 ## 一句话总结
 针对单张 RGB 图像的 6-DoF 物体位姿估计，本文提出 Cov2Pose：用**空间协方差池化**把骨干特征编码成对称正定（SPD）矩阵以保留二阶统计量，再经流形感知的 BiMap+ReEig 层压缩到紧凑 SPD 码，最后用**可微 Cholesky 分解**把该 SPD 矩阵一一映射成连续 6D 旋转 + 平移，端到端直接回归位姿，在 LM/LM-O/YCB-V 上取得直接回归方法的 SOTA。

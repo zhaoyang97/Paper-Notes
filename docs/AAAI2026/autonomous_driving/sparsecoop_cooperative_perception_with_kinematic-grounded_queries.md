@@ -13,17 +13,17 @@ tags:
   - "车路协同"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SparseCoop: Cooperative Perception with Kinematic-Grounded Queries
 
-**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.06838](https://arxiv.org/abs/2512.06838)  
 **代码**: [github.com/wang-jh18-SVM/SparseCoop](https://github.com/wang-jh18-SVM/SparseCoop)  
 **领域**: 自动驾驶  
-**关键词**: 协同感知, 稀疏查询, 3D目标检测与跟踪, V2X通信, 车路协同
+**关键词**: 协同感知, 稀疏查询, 3D目标检测与跟踪, V2X通信, 车路协同  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
 
 ## 一句话总结
 

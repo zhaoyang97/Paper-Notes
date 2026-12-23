@@ -13,17 +13,17 @@ tags:
   - "时序掩码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TIMING: Temporality-Aware Integrated Gradients for Time Series Explanation
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.05035](https://arxiv.org/abs/2506.05035)  
 **代码**: [drumpt/TIMING](https://github.com/drumpt/TIMING)  
 **领域**: 安全  
-**关键词**: Integrated Gradients, 时间序列解释, 特征归因, 可解释AI, 时序掩码
+**关键词**: Integrated Gradients, 时间序列解释, 特征归因, 可解释AI, 时序掩码  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/)  
 
 ## 一句话总结
 

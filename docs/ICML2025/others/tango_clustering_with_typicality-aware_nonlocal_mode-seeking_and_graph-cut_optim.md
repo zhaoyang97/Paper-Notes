@@ -12,17 +12,17 @@ tags:
   - "谱聚类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TANGO: Clustering with Typicality-Aware Nonlocal Mode-Seeking and Graph-Cut Optimization
 
-**网页版**: [https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
 **会议**: ICML2025  
 **arXiv**: [2408.10084](https://arxiv.org/abs/2408.10084)  
 **代码**: [GitHub](https://github.com/SWJTU-ML/TANGO_code)  
 **领域**: 聚类  
-**关键词**: 密度聚类, 模式搜索, 典型性, 图割优化, 谱聚类
+**关键词**: 密度聚类, 模式搜索, 典型性, 图割优化, 谱聚类  
+**网页版**: [https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
 
 ## 一句话总结
 

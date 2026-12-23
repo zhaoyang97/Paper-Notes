@@ -13,17 +13,17 @@ tags:
   - "Molecular Sampling"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FALCON: Few-step Accurate Likelihoods for Continuous Flows
 
-**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2512.09914](https://arxiv.org/abs/2512.09914)  
 **代码**: 待确认  
 **领域**: 图像生成  
 **关键词**: Continuous Normalizing Flows, Boltzmann Generators, Flow Matching, Importance Sampling, Molecular Sampling  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
 
 ## 一句话总结
 

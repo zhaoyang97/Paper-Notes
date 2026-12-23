@@ -13,17 +13,17 @@ tags:
   - "标签平滑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Partitioning for Intrinsic Model Inversion Resistance in Collaborative Inference
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.15412](https://arxiv.org/abs/2506.15412)  
 **代码**: https://github.com/GoldenPartitionZone/GoldenPartitionZone  
 **领域**: 安全  
-**关键词**: 模型反演攻击, 协同推理, 划分策略, 信息熵, 标签平滑
+**关键词**: 模型反演攻击, 协同推理, 划分策略, 信息熵, 标签平滑  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/)  
 
 ## 一句话总结
 本文跳出"在浅层中间表示上加噪/加掩码"的传统防御套路，从信息论出发证明：在边-云协同推理里，模型应当被切在表示发生"特征→决策"突变的那一层（作者命名为 Golden Partition Zone，GPZ），而类内均方半径 $R_c^2$ 是定位 GPZ、且能被标签平滑训练动态地主动收缩的关键变量。

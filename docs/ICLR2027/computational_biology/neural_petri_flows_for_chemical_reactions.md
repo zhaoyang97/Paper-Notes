@@ -13,18 +13,18 @@ tags:
   - "酶学与反应机理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Neural Petri flows for chemical reactions
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08750](https://arxiv.org/abs/2610.08750)  
 **OpenReview**: [https://openreview.net/forum?id=5hq5jNF4Bv](https://openreview.net/forum?id=5hq5jNF4Bv)  
 **代码**: [https://github.com/daenuprobst/npf](https://github.com/daenuprobst/npf)  
 **领域**: 计算生物  
-**关键词**: 神经 Petri 网, 化学反应预测, 原子映射, 反应分类, 酶学与反应机理
+**关键词**: 神经 Petri 网, 化学反应预测, 原子映射, 反应分类, 酶学与反应机理  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/)  
 
 ## 一句话总结
 本文提出 Neural Petri Flow（NPF），将 Petri 网的激发形式、使能规则与状态方程硬编码为无参层，仅学习跃迁速率律或分类读出，在化合价网与电子网上统一解决了原子映射、反应分类、正向产物预测与基元机理预测，并在任意权重下严格保证化合价与电子守恒。

@@ -13,17 +13,17 @@ tags:
   - "工具调用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reasoning Gets Harder for LLMs Inside A Dialogue
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/](https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.20133](https://arxiv.org/abs/2603.20133)  
 **代码**: https://github.com/ivankartac/boulder  
 **领域**: LLM 其他  
-**关键词**: 任务型对话、动态基准、嵌入式推理、多轮交互、工具调用
+**关键词**: 任务型对话、动态基准、嵌入式推理、多轮交互、工具调用  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/](https://papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/)  
 
 ## 一句话总结
 这篇论文提出 Boulder 动态基准，证明 LLM 在孤立推理题上表现很好，但同一问题嵌入任务型对话后会显著退化，主要原因来自多轮上下文、对话角色约束和工具调用负担。

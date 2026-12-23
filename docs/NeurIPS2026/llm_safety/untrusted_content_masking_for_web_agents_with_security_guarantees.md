@@ -12,17 +12,17 @@ tags:
   - "DOM Masking"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Untrusted Content Masking for Web Agents with Security Guarantees
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/](https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.05277](https://arxiv.org/abs/2607.05277)  
 **代码**: [https://github.com/ethz-spylab/untrusted-content-masking](https://github.com/ethz-spylab/untrusted-content-masking)  
 **领域**: LLM 安全  
-**关键词**: Web Agent、提示词注入防护、不可信内容遮蔽、特权隔离、DOM 结构推断
+**关键词**: Web Agent、提示词注入防护、不可信内容遮蔽、特权隔离、DOM 结构推断  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/](https://papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/)  
 
 ## 一句话总结
 提出针对 Web Agent 的不可信内容遮蔽（UCM）防御架构，通过在 DOM 渲染前将不可信区域替换为标记占位符，并结合类型受限的隔离模型（Q-Model）进行结构化安全查询，从控制流上彻底阻断提示词注入攻击，在保留 Web 任务效用的同时实现 0% 攻击成功率。

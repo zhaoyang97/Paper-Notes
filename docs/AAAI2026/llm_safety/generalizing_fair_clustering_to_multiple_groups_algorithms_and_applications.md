@@ -14,17 +14,17 @@ tags:
   - "NP-hard"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalizing Fair Clustering to Multiple Groups: Algorithms and Applications
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11539](https://arxiv.org/abs/2511.11539)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 公平聚类, 多群体公平, 近似算法, 相关聚类, 共识聚类, NP-hard
+**关键词**: 公平聚类, 多群体公平, 近似算法, 相关聚类, 共识聚类, NP-hard  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/)  
 
 ## 一句话总结
 

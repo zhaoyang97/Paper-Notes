@@ -13,16 +13,16 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SimLens: Two-Token Continuation for Early Exit in Single-Token Decision Tasks
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1568/)  
 **领域**: LLM推理 / 早期退出与中间层解码  
-**关键词**: 早期退出, 中间层表征解码, 双Token续传, 候选评分, 推理加速
+**关键词**: 早期退出, 中间层表征解码, 双Token续传, 候选评分, 推理加速  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/)  
 
 ## 一句话总结
 针对多项选择与布尔判断等单 Token 决策任务，提出免训练的 SimLens 解码机制，仅保留起始 Token 与候选答案 Token 并经由高层前向续传以忠实唤起潜藏预测，并进一步通过轻量蒸馏监控器构建 SimExit 混合早期退出框架，在公平计算记账下实现最高 1.40× 稳定推理加速。

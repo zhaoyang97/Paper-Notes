@@ -14,17 +14,17 @@ tags:
   - "LLM Serving"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiSCo: Device-Server Collaborative LLM-Based Text Streaming Services
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/](https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11417](https://arxiv.org/abs/2502.11417)  
 **代码**: 未开源  
 **领域**: LLM 推理系统 / 端云协同  
 **关键词**: Device-Server Collaboration, QoE, TTFT, TBT, Token Migration, LLM Serving  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/](https://papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/)  
 
 ## 一句话总结
 

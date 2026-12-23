@@ -13,17 +13,17 @@ tags:
   - "非同步相机"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dynamic Gaussian Scene Reconstruction from Unsynchronized Videos
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11175](https://arxiv.org/abs/2511.11175)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 4D Gaussian Splatting, 时间对齐, 动态场景重建, 多视角视频, 非同步相机
+**关键词**: 4D Gaussian Splatting, 时间对齐, 动态场景重建, 多视角视频, 非同步相机  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/)  
 
 ## 一句话总结
 提出了一个粗到精（coarse-to-fine）的时间对齐模块，可插入到现有 4D Gaussian Splatting 框架中，解决多视角视频时间不同步导致的动态场景重建质量退化问题，在 DyNeRF 数据集上显著提升了多个基线方法的 PSNR/SSIM/LPIPS。

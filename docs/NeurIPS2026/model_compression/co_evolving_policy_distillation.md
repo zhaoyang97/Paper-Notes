@@ -13,16 +13,16 @@ tags:
   - "多模态推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Co-Evolving Policy Distillation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.27083](https://arxiv.org/abs/2604.27083)  
 **领域**: 模型压缩  
-**关键词**: 在线策略蒸馏, 强化学习, 多专家协同进化, 行为模式一致性, 多模态推理
+**关键词**: 在线策略蒸馏, 强化学习, 多专家协同进化, 行为模式一致性, 多模态推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/)  
 
 ## 一句话总结
 针对混合数据 RLVR 的能力冲突与传统静态多专家在线策略蒸馏（MOPD）中师生行为漂移导致的吸收效率低下问题，本文提出协同进化策略蒸馏（CoPD），让多个能力分支在并行探索自身领域强化学习的同时交替进行双向相互在线策略蒸馏，将师生行为距离始终维持在高效吸收区间，打破了统一模型无法超越专家的传统天花板。

@@ -13,17 +13,17 @@ tags:
   - "模拟器失配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scalable Diffusion SBI for Compositional Inference under Simulator Misspecification
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36950](https://arxiv.org/abs/2609.36950)  
 **OpenReview**: [https://openreview.net/forum?id=MU3zPRfKjc](https://openreview.net/forum?id=MU3zPRfKjc)  
 **领域**: 计算生物  
-**关键词**: 基于模拟的推断, 扩散模型, 组合采样, 分层贝叶斯推断, 模拟器失配
+**关键词**: 基于模拟的推断, 扩散模型, 组合采样, 分层贝叶斯推断, 模拟器失配  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/)  
 
 ## 一句话总结
 本文提出了一套统一的扩散式基于模拟的推断（SBI）框架，通过观测数量自适应的连续时间组合采样（F-NPSE-SDE）、采样时分层块更新（HBDS）以及路径正则化似然微调与 Girsanov 路径散度定位，在单一预训练条件扩散模型上同时实现多观测组合、分层潜变量推断与模拟器失配校正，并成功应用于包含 940 条跨细胞系观测的 BMP 信号通路模型。

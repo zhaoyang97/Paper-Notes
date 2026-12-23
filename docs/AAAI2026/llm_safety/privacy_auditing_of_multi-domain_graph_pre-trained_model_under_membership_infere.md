@@ -7,17 +7,17 @@ tags:
   - "安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Privacy Auditing of Multi-Domain Graph Pre-Trained Model under Membership Inference Attack
 
-- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/)
 - **会议**: AAAI 2026
 - **arXiv**: [2511.17989](https://arxiv.org/abs/2511.17989)
 - **代码**: [RingBDStack/MGP-MIA](https://github.com/RingBDStack/MGP-MIA)
 - **领域**: AI安全
 - **关键词**: 成员推理攻击, 多域图预训练, 隐私审计, 机器遗忘, 图神经网络
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/)
 
 ## 一句话总结
 

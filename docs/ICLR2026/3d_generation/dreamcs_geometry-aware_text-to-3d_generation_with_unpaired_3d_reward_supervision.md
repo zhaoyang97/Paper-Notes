@@ -13,17 +13,17 @@ tags:
   - "Cauchy-Schwarz 散度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DreamCS: Geometry-Aware Text-to-3D Generation with Unpaired 3D Reward Supervision
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PoU33ZdtCP](https://openreview.net/forum?id=PoU33ZdtCP)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D、偏好对齐、3D奖励模型、非配对学习、Cauchy-Schwarz 散度
+**关键词**: 文本到3D、偏好对齐、3D奖励模型、非配对学习、Cauchy-Schwarz 散度  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/)  
 
 ## 一句话总结
 DreamCS 提出第一个**直接在 3D 几何上做监督**的偏好对齐框架：先用 LLM + 人工标注造出 3 万条非配对 3D 网格偏好数据集 3D-MeshPref，再用 Cauchy-Schwarz 散度训练一个不需要成对样本的几何感知奖励模型 RewardCS，最后通过可微网格化 + 自适应网格融合 + 渐进式奖励引导把它插进 SDS 文本到 3D 管线，显著缓解 Janus 多脸和几何残缺问题。

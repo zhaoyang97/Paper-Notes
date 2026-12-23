@@ -13,17 +13,17 @@ tags:
   - "数据增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation
 
-**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1082/)  
 **代码**: [https://github.com/chen-kkk/cs-citation](https://github.com/chen-kkk/cs-citation)  
 **领域**: 信息检索/RAG  
-**关键词**: 检索增强生成, 子句级引用, 证据对齐, 引用充分性, 数据增强
+**关键词**: 检索增强生成, 子句级引用, 证据对齐, 引用充分性, 数据增强  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/)  
 
 ## 一句话总结
 针对现有检索增强生成系统段落/句子级引用冗长或缺失前置主语导致用户核查负担重的问题，提出子句级精准引用标准并构建双重标注基准，通过“规则校验+打分器过滤”生成高质量合成数据配合两阶段微调，在保持极低阅读长度的同时显著提升了引用的精准度与自包含性。

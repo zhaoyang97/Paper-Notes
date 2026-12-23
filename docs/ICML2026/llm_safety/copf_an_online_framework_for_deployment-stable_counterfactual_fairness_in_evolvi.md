@@ -13,17 +13,17 @@ tags:
   - "链路预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # COPF: An Online Framework for Deployment-Stable Counterfactual Fairness in Evolving Graphs
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00700](https://arxiv.org/abs/2606.00700)  
 **代码**: https://github.com/lsnnnnnnnn/COPF (有)  
 **领域**: 安全  
-**关键词**: 反事实公平、performative prediction、双重稳健估计、在线多重校准、链路预测
+**关键词**: 反事实公平、performative prediction、双重稳健估计、在线多重校准、链路预测  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/)  
 
 ## 一句话总结
 COPF 把"演进图上的在线链路推荐"看成一个 performative 决策过程，在 backbone 打分器之外加一层 **决策层 wrapper**：用带显式探索的在线日志协议保证反事实可识别，用图感知双重稳健（GA-DR）估计器估计"曝光-未曝光"的反事实组间差距，再用 Residual-OI 审计 + PI primal–dual 控制器在线压制部署后出现的公平性 spike，理论上给出从插件式 OI 到真实反事实差距的 transfer 证书，在 TGB 与合成二部流上以可控的效用损失显著降低 Deploy 阶段的 worst-case TE 差距。

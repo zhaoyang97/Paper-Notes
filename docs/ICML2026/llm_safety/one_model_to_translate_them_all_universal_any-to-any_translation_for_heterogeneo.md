@@ -13,17 +13,17 @@ tags:
   - "参数级 MoE"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # One Model to Translate Them All: Universal Any-to-Any Translation for Heterogeneous Collaborative Perception
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17907](https://arxiv.org/abs/2605.17907)  
 **代码**: https://github.com/CheeryLeeyy/UniTrans (有)  
 **领域**: 安全  
-**关键词**: 协同感知, 异构特征, 模态映射, 零样本翻译, 参数级 MoE
+**关键词**: 协同感知, 异构特征, 模态映射, 零样本翻译, 参数级 MoE  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/)  
 
 ## 一句话总结
 UniTrans 把"为每对车端模态训一个 adapter"的传统协同感知翻译范式，改写成"在一个模态内蕴空间里推断映射 → 通过 router 线性组合一组专家参数 → 当场实例化一个映射专属翻译器"，实现对未见过的新车型的零样本 BEV 特征翻译，在 OPV2V-H / DAIR-V2X 上平均 AP@0.7 较最强基线提升 ~7 / 3 个点，同时 GFLOPs / CPU 时间均低于 Classic MoE。

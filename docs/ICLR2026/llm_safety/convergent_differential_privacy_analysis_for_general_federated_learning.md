@@ -13,17 +13,17 @@ tags:
   - "shifted interpolation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Convergent Differential Privacy Analysis for General Federated Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7Zbe5ad3eX](https://openreview.net/forum?id=7Zbe5ad3eX)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 差分隐私, 联邦学习, f-DP, 收敛隐私, shifted interpolation
+**关键词**: 差分隐私, 联邦学习, f-DP, 收敛隐私, shifted interpolation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/)  
 
 ## 一句话总结
 本文用 f-DP 框架 + shifted interpolation 技术，首次证明了非凸光滑目标下两类经典联邦学习方法（Noisy-FedAvg / Noisy-FedProx）的"最坏隐私"在通信轮数 $T\to\infty$ 时**收敛到常数下界**而非发散，从理论上推翻了"FL-DP 长期训练必然耗尽隐私预算"的旧认知。

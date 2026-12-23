@@ -13,17 +13,17 @@ tags:
   - "随机插值"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diffusion Path Samplers via Sequential Monte Carlo
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/](https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21951](https://arxiv.org/abs/2601.21951)  
 **论文**: [https://arxiv.org/abs/2601.21951](https://arxiv.org/abs/2601.21951)  
 **领域**: 优化/理论  
-**关键词**: 扩散路径采样器, 序贯蒙特卡洛, 分数匹配, 控制变量, 随机插值
+**关键词**: 扩散路径采样器, 序贯蒙特卡洛, 分数匹配, 控制变量, 随机插值  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/](https://papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/)  
 
 ## 一句话总结
 针对非归一化目标分布的采样难题，本文提出基于序贯蒙特卡洛的扩散路径采样框架（DPSMC），通过序列化演化条件后验辅助变量实现无偏边际密度与高效可并行的分数估计，并结合最优控制变量调度将分数方差压至最低。

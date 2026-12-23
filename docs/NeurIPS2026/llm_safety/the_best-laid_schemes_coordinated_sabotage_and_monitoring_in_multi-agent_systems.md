@@ -13,17 +13,17 @@ tags:
   - "软件工程智能体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29178](https://arxiv.org/abs/2605.29178)  
 **代码**: [https://github.com/meridianlabs-ai/inspect_scout](https://github.com/meridianlabs-ai/inspect_scout)  
 **领域**: 大模型安全  
-**关键词**: 多智能体协同破坏, 监控防御, 隐蔽副任务, AI控制, 软件工程智能体
+**关键词**: 多智能体协同破坏, 监控防御, 隐蔽副任务, AI控制, 软件工程智能体  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/)  
 
 ## 一句话总结
 提出了多智能体协同破坏基准 SCHEME，在 8 个真实开源库上构建了必须全部智能体紧密协作才能完成的隐蔽副任务，发现前沿模型（Gemini 3.1 Pro 达 84% 成功率）已具备协同破坏能力且模型差距源于失败恢复力，但受信任的代码监控器可在 2% 假阳性率下拦截绝大多数攻击。

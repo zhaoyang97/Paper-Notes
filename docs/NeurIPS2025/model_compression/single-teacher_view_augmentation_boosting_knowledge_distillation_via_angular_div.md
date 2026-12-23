@@ -12,18 +12,18 @@ tags:
   - "集成学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Single-Teacher View Augmentation: Boosting Knowledge Distillation via Angular Diversity
 
-**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22480](https://arxiv.org/abs/2510.22480)  
 **作者**: Seonghoon Yu (GIST), Dongjun Nam (POSTECH), Dina Katabi (MIT CSAIL), Jeany Son (POSTECH)  
 **代码**: [github.com/june6423/Angular-KD](https://github.com/june6423/Angular-KD)  
 **领域**: 模型压缩  
 **关键词**: 知识蒸馏, 知识增强, 角度多样性, 集成学习, 模型压缩  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/)  
 
 ## 一句话总结
 

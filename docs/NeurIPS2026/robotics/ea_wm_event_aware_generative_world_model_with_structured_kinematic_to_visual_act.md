@@ -13,17 +13,17 @@ tags:
   - "事件感知双向融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EA-WM: Event-Aware Generative World Model with Structured Kinematic-to-Visual Action Fields
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06192](https://arxiv.org/abs/2605.06192)  
 **代码**: [https://github.com/Shownx-c/EA-WM](https://github.com/Shownx-c/EA-WM)  
 **领域**: 机器人  
-**关键词**: 具身世界模型, 视频扩散生成, 动作条件化生成, 运动学几何投影, 事件感知双向融合
+**关键词**: 具身世界模型, 视频扩散生成, 动作条件化生成, 运动学几何投影, 事件感知双向融合  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/)  
 
 ## 一句话总结
 EA-WM 将底层机械臂运动学状态直接投影为目标视角的结构化动作场（KVAF），并结合事件差分隐层监督（EDLS）驱动的双向交叉注意力门控，解决了传统世界模型中控制信号与视频合成的跨域失配以及局部交互动态丢失问题。

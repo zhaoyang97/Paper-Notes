@@ -13,17 +13,17 @@ tags:
   - "inference-time optimization"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MAS-ZERO: Designing Multi-Agent Systems with Zero Supervision
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/)  
 **会议**: NeurIPS 2025 (SEA Workshop, Oral)  
 **arXiv**: [2505.14996](https://arxiv.org/abs/2505.14996)  
 **代码**: [https://github.com/SalesforceAIResearch/MAS-Zero](https://github.com/SalesforceAIResearch/MAS-Zero)  
 **领域**: LLM Agent  
-**关键词**: multi-agent system, automatic MAS design, meta-agent, zero supervision, inference-time optimization
+**关键词**: multi-agent system, automatic MAS design, meta-agent, zero supervision, inference-time optimization  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/)  
 
 ## 一句话总结
 MAS-ZERO 是首个推理时自动 MAS 设计框架，通过 meta-agent 迭代设计、批评和改进 MAS 配置（包括任务分解和 sub-MAS 分配），无需验证集和训练，在推理（+16.69%）、编程（+16.66%）和搜索代理（+5.45%）任务上均超越手动和自动 MAS baseline，同时保持 Pareto 最优的准确率-成本权衡。

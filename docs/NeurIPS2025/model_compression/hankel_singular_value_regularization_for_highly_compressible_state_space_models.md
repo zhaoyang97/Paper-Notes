@@ -13,17 +13,17 @@ tags:
   - "Long Range Arena"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hankel Singular Value Regularization for Highly Compressible State Space Models
 
-**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/](https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22951](https://arxiv.org/abs/2510.22951)  
 **代码**: [GitHub](https://github.com/Algopaul/hankelreg)  
 **领域**: 模型压缩 / 状态空间模型  
-**关键词**: SSM压缩, Hankel奇异值, 平衡截断, 正则化, Long Range Arena
+**关键词**: SSM压缩, Hankel奇异值, 平衡截断, 正则化, Long Range Arena  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/](https://papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/)  
 
 ## 一句话总结
 

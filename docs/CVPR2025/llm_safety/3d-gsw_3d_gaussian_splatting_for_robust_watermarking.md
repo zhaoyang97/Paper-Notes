@@ -13,17 +13,17 @@ tags:
   - "DWT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-GSW: 3D Gaussian Splatting for Robust Watermarking
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.13222](https://arxiv.org/abs/2409.13222)  
 **代码**: [https://kuai-lab.github.io/cvpr20253dgsw/](https://kuai-lab.github.io/cvpr20253dgsw/)  
 **领域**: 安全  
 **关键词**: Watermarking, 3D-GS, Frequency-Guided Densification, Gradient Mask, DWT  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/)  
 
 ## 一句话总结
 提出3D-GSW，首个专为3D Gaussian Splatting设计的鲁棒数字水印方法，通过频率引导致密化（FGD）移除冗余高斯并在高频区域分裂高斯来增强鲁棒性，结合梯度掩码和小波子带损失保持渲染质量，在Blender/LLFF/Mip-NeRF 360数据集上同时实现了最优的水印鲁棒性和渲染质量。

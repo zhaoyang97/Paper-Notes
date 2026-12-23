@@ -1,9 +1,7 @@
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CART: A Generative Cross-Modal Retrieval Framework with Coarse-To-Fine Semantic Modeling
-
-**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/)  
 
 ## 基本信息
 
@@ -13,6 +11,7 @@
 - **领域**: 信息检索
 - **关键词**: 生成式检索, 跨模态检索, 语义标识符, K-Means, RQ-VAE, 粗到细
 - **一句话总结**: 提出首个支持文本到图像/音频/视频的生成式跨模态检索框架 CART，通过 K-Means + RQ-VAE 构建粗到细语义标识符，结合特征融合策略，在检索性能和效率之间实现优异平衡。
+- **网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/)
 
 ## 一句话总结
 

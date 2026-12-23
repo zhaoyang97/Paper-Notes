@@ -15,17 +15,17 @@ tags:
   - "unconditional generation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LT3SD: Latent Trees for 3D Scene Diffusion
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.08215](https://arxiv.org/abs/2409.08215)  
 **代码**: [https://quan-meng.github.io/projects/lt3sd](https://quan-meng.github.io/projects/lt3sd)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D scene generation, latent diffusion, latent tree, TUDF, coarse-to-fine, patch-based, unconditional generation
+**关键词**: 3D scene generation, latent diffusion, latent tree, TUDF, coarse-to-fine, patch-based, unconditional generation  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/)  
 
 ## 一句话总结
 

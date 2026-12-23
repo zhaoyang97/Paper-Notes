@@ -13,17 +13,17 @@ tags:
   - "解释性证据跨度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ParsHate: A Benchmark Dataset for Hate and Target Detection in Persian
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1406/)  
 **代码**: [https://github.com/zbokaee/ParsHate](https://github.com/zbokaee/ParsHate)  
 **领域**: LLM 安全  
-**关键词**: 波斯语仇恨言论检测, 细粒度多标签目标识别, 隐式仇恨, 跨年份时间漂移, 解释性证据跨度
+**关键词**: 波斯语仇恨言论检测, 细粒度多标签目标识别, 隐式仇恨, 跨年份时间漂移, 解释性证据跨度  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/)  
 
 ## 一句话总结
 构建了首个跨越十年（2013–2022）的波斯语仇恨言论基准数据集 ParsHate（10,000条推文，31%仇恨占比），结合全随机与分类器打分分层采样以消除关键词检索偏差，标注了显式/隐式仇恨、三大修辞策略、七类细粒度多标签攻击目标、显式/隐式目标标记及字符级证据跨度，并系统揭示了跨年份时间分布漂移与模型在隐式仇恨及稀有目标上的表征坍缩现象。

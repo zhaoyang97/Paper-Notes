@@ -13,18 +13,18 @@ tags:
   - "分布外泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20774](https://arxiv.org/abs/2605.20774)  
 **OpenReview**: [https://openreview.net/forum?id=61KKW28Kgg](https://openreview.net/forum?id=61KKW28Kgg)  
 **代码**: [https://github.com/IRVLUTD/VLAReplica](https://github.com/IRVLUTD/VLAReplica)  
 **领域**: 机器人  
-**关键词**: 视觉语言动作模型、真实世界基准、机械臂操作、跨实验室复现、分布外泛化
+**关键词**: 视觉语言动作模型、真实世界基准、机械臂操作、跨实验室复现、分布外泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/)  
 
 ## 一句话总结
 针对视觉语言动作（VLA）模型在真实世界中评测成本高昂且难以跨实验室复现的痛点，VLA-REPLICA 提出了硬件总成本约 1050 美元的标准化软硬件评测基准，通过摄影灯箱控光、AprilTag 与双路视频叠图校准、归一化关节空间动作映射以及覆盖分布内适应与分布外泛化的 90 个测试场景，实现了低门槛、去中心化且跨独立搭建站点高度一致的真实机器人评测。

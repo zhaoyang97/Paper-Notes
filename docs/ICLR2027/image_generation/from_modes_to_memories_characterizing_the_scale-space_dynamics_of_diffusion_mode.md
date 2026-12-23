@@ -13,17 +13,17 @@ tags:
   - "临界尺度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39648](https://arxiv.org/abs/2609.39648)  
 **OpenReview**: [https://openreview.net/forum?id=w54AHTqSLe](https://openreview.net/forum?id=w54AHTqSLe)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 记忆化检测, 动力系统, 尺度空间, 临界尺度
+**关键词**: 扩散模型, 记忆化检测, 动力系统, 尺度空间, 临界尺度  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/)  
 
 ## 一句话总结
 本文将扩散模型重新诠释为按噪声尺度索引的确定性动力系统族，提出用样本在固定尺度去噪迭代中保持为吸引子的最大噪声水平——临界尺度 $\sigma_{\mathrm{c}}$——来刻画和检测数据重复、过拟合及离群点引发的记忆化，并在 Stable Diffusion 上实现高精度图文记忆化检测与空间定位。

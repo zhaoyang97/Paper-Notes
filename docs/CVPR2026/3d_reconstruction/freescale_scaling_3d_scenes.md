@@ -13,17 +13,17 @@ tags:
   - "确定性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FreeScale: Scaling 3D Scenes via Certainty-Aware Free-View Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.10512](https://arxiv.org/abs/2604.10512)  
 **代码**: [https://mvp-ai-lab.github.io/FreeScale](https://mvp-ai-lab.github.io/FreeScale)  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 数据增强, 3D高斯溅射, 前馈重建, 确定性采样
+**关键词**: 新视角合成, 数据增强, 3D高斯溅射, 前馈重建, 确定性采样  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/)  
 
 ## 一句话总结
 FreeScale 通过从已有场景重建中以确定性引导的方式采样高质量自由视角图像，将有限的真实世界数据扩展为大规模训练数据，在前馈新视角合成模型上获得 2.7 dB PSNR 提升。

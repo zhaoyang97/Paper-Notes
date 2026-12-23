@@ -13,17 +13,17 @@ tags:
   - "激活分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mapping Faithful Reasoning in Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22362](https://arxiv.org/abs/2510.22362)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: CoT忠实性, 机械可解释性, 推理模型, 安全向量, 激活分析
+**关键词**: CoT忠实性, 机械可解释性, 推理模型, 安全向量, 激活分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/)  
 
 ## 一句话总结
 提出Concept Walk框架，通过将推理模型每步的残差流激活投影到从对比数据学到的概念方向上，追踪内部概念表示在推理过程中的演化轨迹，以此区分CoT链是真正参与计算的还是仅为事后合理化的装饰性输出。

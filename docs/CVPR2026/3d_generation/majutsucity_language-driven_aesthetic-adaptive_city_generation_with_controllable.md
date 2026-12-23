@@ -13,17 +13,17 @@ tags:
   - "交互编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MajutsuCity: Language-driven Aesthetic-adaptive City Generation with Controllable 3D Assets and Layouts
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/](https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MajutsuCity_Language-driven_Aesthetic-adaptive_City_Generation_with_Controllable_3D_Assets_and_CVPR_2026_paper.html)  
 **代码**: 项目页 https://longhz140516.github.io/MajutsuCity/  
 **领域**: 3D生成与编辑  
-**关键词**: 3D城市生成, 语言驱动, 可控布局, 显式网格, 交互编辑
+**关键词**: 3D城市生成, 语言驱动, 可控布局, 显式网格, 交互编辑  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/](https://papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/)  
 
 ## 一句话总结
 MajutsuCity 用一条「文本→场景设计→布局/高度图→资产与材质→场景组装」的四阶段流水线，把自然语言直接变成结构一致、风格可调、可对象级编辑的显式 3D 城市，并配套数据集 MajutsuDataset、编辑智能体 MajutsuAgent 与一套 VLM 评测指标（AQS/RDR），在布局 FID 上比 CityDreamer 降 83.7%、比 CityCraft 降 20.1%。

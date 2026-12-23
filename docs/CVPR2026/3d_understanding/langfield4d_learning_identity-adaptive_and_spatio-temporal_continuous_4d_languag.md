@@ -13,17 +13,17 @@ tags:
   - "时空连续语义"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LangField4D: Learning Identity-Adaptive and Spatio-Temporal Continuous 4D Language Fields for Dynamic Scenes
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_LangField4D_Learning_Identity-Adaptive_and_Spatio-Temporal_Continuous_4D_Language_Fields_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D语言场, 高斯泼溅, 开放词汇查询, 身份自适应, 时空连续语义
+**关键词**: 4D语言场, 高斯泼溅, 开放词汇查询, 身份自适应, 时空连续语义  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/)  
 
 ## 一句话总结
 LangField4D 在 4D 高斯泼溅上构建开放词汇语言场，用「身份自适应高斯分组」解决高斯随形变跨物体边界漂移导致的语义不一致，再用「TetraPlane 连续时空语义表示」替代离散状态原型，在动态场景的时间无关 / 时间敏感查询上都刷新了 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "参数选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Task-Adaptive Parameter-Efficient Fine-Tuning for Weather Foundation Models
 
-**网页版**: [https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eFExhM3tKr](https://openreview.net/forum?id=eFExhM3tKr)  
 **代码**: https://github.com/ShileiCao/WeatherPEFT  
 **领域**: 物理/科学计算  
-**关键词**: 天气基础模型, PEFT, 任务自适应 prompt, Fisher 信息, 参数选择
+**关键词**: 天气基础模型, PEFT, 任务自适应 prompt, Fisher 信息, 参数选择  
+**网页版**: [https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/)  
 
 ## 一句话总结
 针对天气基础模型（WFM）微调，提出 WeatherPEFT：前向用 Task-Adaptive Dynamic Prompting（TADP）从编码器嵌入权重里抽出"变量×分辨率×时空"的任务特征生成软 prompt，反向用 Stochastic Fisher-Guided Adaptive Selection（SFAS）只更新 Fisher 信息最高的少量参数，在三个下游任务上用 ~0.3%–4% 的可训练参数追平甚至超过全量微调（Full-Tuning）。

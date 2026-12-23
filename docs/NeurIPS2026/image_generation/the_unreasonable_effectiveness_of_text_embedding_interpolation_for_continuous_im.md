@@ -13,18 +13,18 @@ tags:
   - "免训练编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Unreasonable Effectiveness of Text Embedding Interpolation for Continuous Image Steering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/](https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17998](https://arxiv.org/abs/2603.17998)  
 **OpenReview**: [https://openreview.net/forum?id=654S7hINSk](https://openreview.net/forum?id=654S7hINSk)  
 **代码**: [https://github.com/YigitEkin/diffusion-sliders](https://github.com/YigitEkin/diffusion-sliders)  
 **领域**: 图像生成  
-**关键词**: 连续图像操纵, 文本嵌入插值, 引导向量, 弹性区间搜索, 免训练编辑
+**关键词**: 连续图像操纵, 文本嵌入插值, 引导向量, 弹性区间搜索, 免训练编辑  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/](https://papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/)  
 
 ## 一句话总结
 本文提出了一种完全免训练的连续图像与视频生成控制框架，通过大语言模型自动生成去偏对比文本对并提取文本编码器输出空间的均值差引导向量，结合自适应弹性区间搜索与规则引导的词元精准注入，以极低计算开销实现了与微调类滑块相当的平滑语义渐变。

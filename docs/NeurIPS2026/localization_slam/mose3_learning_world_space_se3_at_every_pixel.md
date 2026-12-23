@@ -13,17 +13,17 @@ tags:
   - "铰接物体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoSE3: Learning World-Space SE(3) at Every Pixel
 
-**网页版**: [https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/](https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2610.03716](https://arxiv.org/abs/2610.03716)  
 **代码**: [https://mose3-tracker.github.io](https://mose3-tracker.github.io)  
 **领域**: 几何匹配与定位  
-**关键词**: SE(3)运动估计、稠密点追踪、刚体嵌入、世界坐标系、铰接物体
+**关键词**: SE(3)运动估计、稠密点追踪、刚体嵌入、世界坐标系、铰接物体  
+**网页版**: [https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/](https://papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/)  
 
 ## 一句话总结
 本文提出了首个从单目RGB视频以纯前向方式预测像素级世界坐标系6-DoF刚体变换的MoSE3模型，通过将SE(3)分解为稠密3D轨迹与刚体嵌入并采用可微加权Horn拟合闭式求解，在大规模合成铰接数据集Art-Kubric上联合训练，在刚体与铰接场景中均取得了SOTA的SE(3)姿态恢复与3D点追踪性能。

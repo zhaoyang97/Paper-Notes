@@ -13,18 +13,18 @@ tags:
   - "弱到强泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/](https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.21601](https://arxiv.org/abs/2610.21601)  
 **OpenReview**: [https://openreview.net/forum?id=ndjcK7Ozn2](https://openreview.net/forum?id=ndjcK7Ozn2)  
 **代码**: [https://github.com/hhhbxloveai/WaypointOPD](https://github.com/hhhbxloveai/WaypointOPD)  
 **领域**: Reasoning  
-**关键词**: 在线策略蒸馏, 策略偏移迁移, 强化学习推理, 时序一致性门控, 弱到强泛化
+**关键词**: 在线策略蒸馏, 策略偏移迁移, 强化学习推理, 时序一致性门控, 弱到强泛化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/](https://papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/)  
 
 ## 一句话总结
 本文提出 Waypoint-OPD，利用同一教师强化学习训练过程中的中间检查点（Waypoint）衡量前后两段策略偏移在学生生成前缀上的方向一致性，以此门控端点策略偏移信号，仅增加一次冻结教师前向打分即在 Qwen3-8B/14B/30B-A3B 的数学与代码推理六个评测场景中全面超越现有在线策略蒸馏基线。

@@ -13,17 +13,17 @@ tags:
   - "混合框架"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UMAMI: Unifying Masked Autoregressive Models and Deterministic Rendering for View Synthesis
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.20107](https://arxiv.org/abs/2512.20107)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 掩码自回归, 扩散模型, 确定性渲染, 混合框架
+**关键词**: 新视角合成, 掩码自回归, 扩散模型, 确定性渲染, 混合框架  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/)  
 
 ## 一句话总结
 提出 UMAMI，一个统一掩码自回归模型（MAR）和确定性渲染的混合框架用于稀疏视角新视角合成：双向 Transformer 编码多视角图像 Token 和 Plücker 射线嵌入，两个轻量级 MLP 头分别处理可见区域（确定性回归）和遮挡区域（MAR 扩散生成），渲染速度比全生成基线快一个数量级。

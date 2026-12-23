@@ -13,18 +13,18 @@ tags:
   - "少步生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Enhancing Autoregressive Video Generation via Representation Adversarial Distillation
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40037](https://arxiv.org/abs/2609.40037)  
 **OpenReview**: [https://openreview.net/forum?id=usS4ezuqQp](https://openreview.net/forum?id=usS4ezuqQp)  
 **论文**: [项目页](https://rslinfy.github.io/Radian-Project-Page)  
 **领域**: 视频生成  
-**关键词**: 自回归视频生成, 分布匹配蒸馏, 表示空间对抗蒸馏, 视觉基础模型, 少步生成
+**关键词**: 自回归视频生成, 分布匹配蒸馏, 表示空间对抗蒸馏, 视觉基础模型, 少步生成  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/)  
 
 ## 一句话总结
 本文提出表示空间对抗蒸馏框架 Radian，在 on-policy 分布匹配蒸馏（DMD）之外引入基于冻结视觉基础模型（DINOv2）多尺度解码帧特征的真实数据对抗监督，在不改变推理架构和采样步数的前提下，在 Wan2.1-1.3B 的 4 步分块、1 步逐帧及 60 秒长视频生成上均取得最优画质与时序稳定性（4 步 VBench Total 0.8444、VideoAlign Total 0.8033，60 秒 VBench-Long Total 0.8041）。

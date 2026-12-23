@@ -13,17 +13,17 @@ tags:
   - "跨领域迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hyperagents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19461](https://arxiv.org/abs/2603.19461)  
 **代码**: [https://github.com/facebookresearch/Hyperagents](https://github.com/facebookresearch/Hyperagents)  
 **领域**: LLM Agent  
-**关键词**: 自我改进智能体, 元认知自我修改, 开放式演化, 达尔文哥德尔机, 跨领域迁移
+**关键词**: 自我改进智能体, 元认知自我修改, 开放式演化, 达尔文哥德尔机, 跨领域迁移  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/)  
 
 ## 一句话总结
 提出 Hyperagents 框架及其具体实现 DGM-Hyperagents (DGM-H)，通过将任务智能体与元智能体统一整合为单一可自编辑的自指程序，消除了传统自演进系统依赖于手工设计元机制和领域任务对齐的局限，实现了跨领域、跨任务的开放式元认知自我改进。

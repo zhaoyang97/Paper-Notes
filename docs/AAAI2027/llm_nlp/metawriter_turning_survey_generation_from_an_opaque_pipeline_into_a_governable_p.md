@@ -13,17 +13,17 @@ tags:
   - "人工审阅"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/)  
 **会议**: AAAI2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10703](https://arxiv.org/abs/2612.10703)  
 **代码**: [https://github.com/xuyuezoe/Meta-Writer](https://github.com/xuyuezoe/Meta-Writer)  
 **领域**: LLM 其他  
 **关键词**: 学术综述生成、长文本生成、故障归因、引用评估、人工审阅  
+**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/)  
 
 ## 一句话总结
 

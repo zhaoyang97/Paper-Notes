@@ -13,16 +13,16 @@ tags:
   - "对数深度树采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.07026](https://arxiv.org/abs/2607.07026)  
 **领域**: LLM 其他  
-**关键词**: 离散扩散语言模型, 约束解码, 有穷自动机, 概率图模型, 对数深度树采样
+**关键词**: 离散扩散语言模型, 约束解码, 有穷自动机, 概率图模型, 对数深度树采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/)  
 
 ## 一句话总结
 针对离散扩散语言模型多位置并行去噪导致传统自回归约束解码失效的瓶颈，本文将有穷自动机视作链式概率图模型，提出了首个精确可解且支持对数并行深度的有穷自动机约束解码算法，实现 100% 语法合规并在下游任务中取得显著精度跃升。

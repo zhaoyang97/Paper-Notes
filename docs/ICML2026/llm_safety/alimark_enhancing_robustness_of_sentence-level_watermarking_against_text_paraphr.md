@@ -13,17 +13,17 @@ tags:
   - "水印检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AliMark: Enhancing Robustness of Sentence-Level Watermarking Against Text Paraphrasing
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/](https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29434](https://arxiv.org/abs/2605.29434)  
 **代码**: https://github.com/imethanlee/AliMark  
 **领域**: 安全  
 **关键词**: 句子级水印, 文本改写鲁棒性, 序列对齐, 结构扰动, 水印检测  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/](https://papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/)  
 
 ## 一句话总结
 AliMark 将句子级文本水印从“前缀条件下的逐句检测”改写为“全局秘密比特序列的编码与对齐”，通过重构候选文本和自适应块编辑距离显著提升了对 DIPPER、GPT-3.5 等强改写攻击的检测鲁棒性。

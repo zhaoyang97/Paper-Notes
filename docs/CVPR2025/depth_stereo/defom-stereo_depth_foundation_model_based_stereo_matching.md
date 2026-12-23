@@ -13,17 +13,17 @@ tags:
   - "尺度更新"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DEFOM-Stereo: Depth Foundation Model Based Stereo Matching
 
-**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/](https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09466](https://arxiv.org/abs/2501.09466)  
 **代码**: [https://insta360-research-team.github.io/DEFOM-Stereo](https://insta360-research-team.github.io/DEFOM-Stereo)  
 **领域**: 深度、法线与立体  
-**关键词**: 立体匹配, 深度基础模型, 零样本泛化, 单目深度, 尺度更新
+**关键词**: 立体匹配, 深度基础模型, 零样本泛化, 单目深度, 尺度更新  
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/](https://papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/)  
 
 ## 一句话总结
 

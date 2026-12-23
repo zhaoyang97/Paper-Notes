@@ -13,18 +13,18 @@ tags:
   - "训练无关"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unveiling the Potential of Diffusion Large Language Model in Controllable Generation
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qhd0qv6L0k](https://openreview.net/forum?id=qhd0qv6L0k)  
 **项目页**: [eric2i.github.io/dLLM-CtrlGen](https://eric2i.github.io/dLLM-CtrlGen)  
 **代码**: 见项目页  
 **领域**: LLM 其他  
-**关键词**: 扩散大语言模型, 可控生成, 结构化输出, Schema Scaffolding, 训练无关
+**关键词**: 扩散大语言模型, 可控生成, 结构化输出, Schema Scaffolding, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/)  
 
 ## 一句话总结
 本文提出 **Self-adaptive Schema Scaffolding (S3)**——一种训练无关的方法，把结构模板（schema）当作"半去噪初始态"直接灌进扩散大语言模型（dLLM）的输出上下文，再配合 `null` 占位符自适应长度，让 dLLM 在更少去噪步数下稳定生成合法 JSON 等结构化输出，结构合规率从基线的 30%~80% 提升到 99%+，且幻觉率更低。

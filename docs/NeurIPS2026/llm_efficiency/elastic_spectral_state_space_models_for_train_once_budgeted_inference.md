@@ -13,16 +13,16 @@ tags:
   - "预算丢弃"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Elastic Spectral State Space Models for Train-Once Budgeted Inference
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22488](https://arxiv.org/abs/2601.22488)  
 **领域**: LLM效率  
-**关键词**: 状态空间模型, 弹性推理, 汉克尔谱滤波, 算子近似, 预算丢弃
+**关键词**: 状态空间模型, 弹性推理, 汉克尔谱滤波, 算子近似, 预算丢弃  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/)  
 
 ## 一句话总结
 针对传统序列模型无法低成本跨算力预算部署的难题，提出基于汉克尔谱滤波算子分解的 ES-SSM，结合自适应通道门控与对数预算丢弃（Budget Dropout）实现单次训练即可通过前缀截断直接导出任意紧凑模型。

@@ -13,17 +13,17 @@ tags:
   - "引导在线学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Action-Free Offline-to-Online RL via Discretised State Policies
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/](https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00629](https://arxiv.org/abs/2602.00629)  
 **代码**: 有（补充材料提供）  
 **领域**: 安全  
-**关键词**: 无动作离线RL, 状态策略, 状态离散化, DecQN, 引导在线学习
+**关键词**: 无动作离线RL, 状态策略, 状态离散化, DecQN, 引导在线学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/](https://papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/)  
 
 ## 一句话总结
 

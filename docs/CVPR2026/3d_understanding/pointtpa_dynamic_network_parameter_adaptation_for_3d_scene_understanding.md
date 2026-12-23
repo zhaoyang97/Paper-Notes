@@ -13,17 +13,17 @@ tags:
   - "场景级理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PointTPA: Dynamic Network Parameter Adaptation for 3D Scene Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04933](https://arxiv.org/abs/2604.04933)  
 **代码**: [https://github.com/H-EmbodVis/PointTPA](https://github.com/H-EmbodVis/PointTPA)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云语义分割, 测试时参数自适应, 动态网络, 参数高效微调, 场景级理解
+**关键词**: 点云语义分割, 测试时参数自适应, 动态网络, 参数高效微调, 场景级理解  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/)  
 
 ## 一句话总结
 

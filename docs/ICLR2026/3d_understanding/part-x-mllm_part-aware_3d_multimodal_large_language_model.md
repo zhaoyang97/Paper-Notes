@@ -13,18 +13,18 @@ tags:
   - "部件生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Part-X-MLLM: Part-aware 3D Multimodal Large Language Model
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WffiETiSeU](https://openreview.net/forum?id=WffiETiSeU)  
 **项目页**: [https://chunshi.wang/Part-X-MLLM/](https://chunshi.wang/Part-X-MLLM/)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D MLLM, 部件级理解, 结构化规划语言, 双编码器, 部件生成与编辑
+**关键词**: 3D MLLM, 部件级理解, 结构化规划语言, 双编码器, 部件生成与编辑  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/)  
 
 ## 一句话总结
 Part-X-MLLM 是一个原生 3D、部件感知的多模态大模型，它把生成、编辑、问答这些异构的 3D 任务统一成"用一套部件语法写程序"——输入 RGB 点云 + 自然语言，自回归吐出一条同时编码部件包围盒、语义描述、编辑指令的 token 序列，再交给现成几何引擎执行，从而用一个语言原生前端驱动各种 3D 资产操作，在 11 类任务上达到 SOTA。

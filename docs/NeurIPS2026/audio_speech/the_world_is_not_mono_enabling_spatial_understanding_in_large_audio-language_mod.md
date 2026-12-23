@@ -13,18 +13,18 @@ tags:
   - "对齐与偏好优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The World is Not Mono: Enabling Spatial Understanding in Large Audio-Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.02954](https://arxiv.org/abs/2601.02954)  
 **OpenReview**: [https://openreview.net/forum?id=51hFveUNno](https://openreview.net/forum?id=51hFveUNno)  
 **论文**: [https://arxiv.org/abs/2601.02954](https://arxiv.org/abs/2601.02954)  
 **领域**: 音频/语音  
-**关键词**: 空间音频语言模型、听觉场景分析、一阶双耳环绕声、多任务学习、对齐与偏好优化
+**关键词**: 空间音频语言模型、听觉场景分析、一阶双耳环绕声、多任务学习、对齐与偏好优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/)  
 
 ## 一句话总结
 针对现有大音频语言模型将多声道信号坍缩为单声道语义流而丧失空间感知的问题，本文形式化了三层听觉场景分析（ASA）任务，并提出 TWNM 框架，通过一阶 Ambisonics 物理仿真生成可验证元数据、槽位正则化空间编码器、多专家稠密混合投影与阶段式偏好对齐，实现了跨声源空间属性绑定与多跳物理推理。

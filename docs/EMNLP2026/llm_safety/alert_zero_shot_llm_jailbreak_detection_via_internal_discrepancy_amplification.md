@@ -14,16 +14,16 @@ tags:
   - "变分信息瓶颈"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ALERT: Zero-shot LLM Jailbreak Detection via Internal Discrepancy Amplification
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology (2026.emnlp-main.799)](https://aclanthology.org/2026.emnlp-main.799/)  
 **领域**: 安全  
-**关键词**: LLM安全, 越狱检测, 零样本检测, 内部表征, 门控激活, 变分信息瓶颈
+**关键词**: LLM安全, 越狱检测, 零样本检测, 内部表征, 门控激活, 变分信息瓶颈  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/)  
 
 ## 一句话总结
 针对现有越狱检测器严重过拟合训练期已知模板的问题，ALERT 提出首个在训练阶段完全不接触越狱模板的零样本越狱检测框架，通过层级浅层窗口定位、FFN 门控与上下文解耦特征提取以及基于原型距离的词元加权三阶段放大内部表征差异，在各大主流基准上取得超 90% 的零样本检测准确率与 F1 分数。

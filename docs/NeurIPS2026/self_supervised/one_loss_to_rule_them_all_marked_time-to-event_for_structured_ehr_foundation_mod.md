@@ -13,17 +13,17 @@ tags:
   - "离散化联合似然"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00541](https://arxiv.org/abs/2602.00541)  
 **OpenReview**: [https://openreview.net/forum?id=lNy0GEHZYE](https://openreview.net/forum?id=lNy0GEHZYE)  
 **领域**: 自监督/表示学习  
 **关键词**: 电子健康档案, 基础模型, 标记时间事件, 自监督预训练, 离散化联合似然  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/)  
 
 ## 一句话总结
 针对结构化电子健康档案中事件不规则采样与连续生理数值紧密耦合的特性，本文提出一种标记时间事件预训练目标 ORA，通过离散化复合代码特定似然联合建模未来事件发生时间与关联数值，显著提升分类、生存预测与回归任务的泛化能力。

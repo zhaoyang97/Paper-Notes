@@ -14,17 +14,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PCR-GS: COLMAP-Free 3D Gaussian Splatting via Pose Co-Regularizations
 
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13891](https://arxiv.org/abs/2507.13891)  
 **作者**: Yu Wei, Jiahui Zhang, Xiaoqin Zhang, Ling Shao, Shijian Lu (NTU, 浙工大, UCAS)
 **领域**: 几何匹配与定位  
-**关键词**: 3D Gaussian Splatting, COLMAP-Free, 相机位姿估计, DINO特征, 小波变换, 新视角合成
+**关键词**: 3D Gaussian Splatting, COLMAP-Free, 相机位姿估计, DINO特征, 小波变换, 新视角合成  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/)  
 
 ## 一句话总结
 

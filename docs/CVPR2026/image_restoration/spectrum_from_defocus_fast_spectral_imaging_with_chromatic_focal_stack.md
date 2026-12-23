@@ -13,17 +13,17 @@ tags:
   - "压缩感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spectrum from Defocus: Fast Spectral Imaging with Chromatic Focal Stack
 
-**网页版**: [https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/](https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aydin_Spectrum_from_Defocus_Fast_Spectral_Imaging_with_Chromatic_Focal_Stack_CVPR_2026_paper.html)  
 **代码**: https://nubivlab.github.io/spectrum_from_defocus  
 **领域**: 图像恢复  
-**关键词**: 高光谱成像、色差、焦点堆栈、即插即用 ADMM、压缩感知
+**关键词**: 高光谱成像、色差、焦点堆栈、即插即用 ADMM、压缩感知  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/](https://papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/)  
 
 ## 一句话总结
 用两片现成镜头加一个灰度传感器，靠镜头**色差**让不同波长在不同焦面对焦，拍 5 张散焦灰度图组成"色差焦点堆栈"，再用一个物理驱动的快速迭代算法在 1 秒内重建出高光谱图像，质量达到 SOTA（PSNR 30.81 dB），却只用了 4 个光学元件、几乎不损失入射光。

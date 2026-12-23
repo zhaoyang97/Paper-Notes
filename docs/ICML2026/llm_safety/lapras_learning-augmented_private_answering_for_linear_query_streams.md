@@ -13,17 +13,17 @@ tags:
   - "预算分配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LAPRAS: Learning-Augmented PRivate Answering for Linear Query Streams
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01960](https://arxiv.org/abs/2605.01960)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 差分隐私、线性查询、Matrix Mechanism、预测增强、预算分配
+**关键词**: 差分隐私、线性查询、Matrix Mechanism、预测增强、预算分配  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/)  
 
 ## 一句话总结
 LAPRAS 用一个"哪些查询会来"的预测器把在线 DP 查询流分成预测内/外两类，预测内的用离线最优 Matrix Mechanism 一次性低噪释放，预测外的用 Smooth Allocation 根据流中已观测到的"未预测查询"位置在线估计总数并平滑分配预算，在预测准时几乎追平离线最优、预测差时退化到在线 baseline 水平。

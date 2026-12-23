@@ -12,18 +12,18 @@ tags:
   - "多维可靠性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # When Can Digital Personas Reliably Approximate Human Survey Findings?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10659](https://arxiv.org/abs/2605.10659)  
 **OpenReview**: [https://openreview.net/forum?id=CiNOusijuK](https://openreview.net/forum?id=CiNOusijuK)  
 **代码**: [https://github.com/muminjia/digital-persona-suppl](https://github.com/muminjia/digital-persona-suppl)  
 **领域**: 社会计算  
-**关键词**: 数字画像, 问卷模拟, 大语言模型评测, 分布对齐, 多维可靠性
+**关键词**: 数字画像, 问卷模拟, 大语言模型评测, 分布对齐, 多维可靠性  
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/)  
 
 ## 一句话总结
 基于荷兰 LISS 概率追踪调查面板真实受访者前后纵向数据，系统构建并跨 4 种画像架构、3 种主流 LLM 与 6 个评估维度测评数字画像，揭示其在宏观总体分布对齐上表现显著但难以替代个体微观预测与多元相关结构的可靠性边界。

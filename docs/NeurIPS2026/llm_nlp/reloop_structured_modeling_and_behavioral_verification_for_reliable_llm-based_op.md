@@ -13,18 +13,18 @@ tags:
   - "静默失败检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReLoop: Structured Modeling and Behavioral Verification for Reliable LLM-Based Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15983](https://arxiv.org/abs/2602.15983)  
 **OpenReview**: [https://openreview.net/forum?id=L82BI6w4zr](https://openreview.net/forum?id=L82BI6w4zr)  
 **代码**: [https://github.com/junbolian/ReLoop](https://github.com/junbolian/ReLoop)  
 **领域**: LLM 其他  
-**关键词**: LLM代码生成, 运筹优化建模, 行为验证, 扰动灵敏度分析, 静默失败检测
+**关键词**: LLM代码生成, 运筹优化建模, 行为验证, 扰动灵敏度分析, 静默失败检测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/)  
 
 ## 一句话总结
 针对大语言模型生成运筹优化代码时求解器可行却语义错误的“静默失败”痛点，本文提出结合四阶段结构化建模与求解器参数扰动行为验证的 ReLoop 框架，在无需真实标签下大幅消除可行性与正确性鸿沟。

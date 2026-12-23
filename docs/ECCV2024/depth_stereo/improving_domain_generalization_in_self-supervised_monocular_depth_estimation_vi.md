@@ -13,17 +13,17 @@ tags:
   - "UNet"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Improving Domain Generalization in Self-Supervised Monocular Depth Estimation via Stabilized Adversarial Training
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2411.02149](https://arxiv.org/abs/2411.02149)  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 自监督单目深度估计, 域泛化, 对抗训练, 梯度冲突, UNet
+**关键词**: 自监督单目深度估计, 域泛化, 对抗训练, 梯度冲突, UNet  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "攻防对抗"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AI Agents May Always Fall for Prompt Injections
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17634](https://arxiv.org/abs/2605.17634)  
 **论文**: [https://arxiv.org/abs/2605.17634](https://arxiv.org/abs/2605.17634)  
 **领域**: 安全  
-**关键词**: 提示注入, 智能体安全, 语境完整性, 委托规范, 攻防对抗
+**关键词**: 提示注入, 智能体安全, 语境完整性, 委托规范, 攻防对抗  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/)  
 
 ## 一句话总结
 论文揭示了现有“数据与指令分离”防御范式在面对语境操纵型攻击时的根本失效，首次将提示注入重新表述为隐私理论中的“语境完整性（CI）”违规，并通过理论不可能性证明与跨模型实验揭示了自主智能体在规范推断与信息流分离上的固有脆弱性。

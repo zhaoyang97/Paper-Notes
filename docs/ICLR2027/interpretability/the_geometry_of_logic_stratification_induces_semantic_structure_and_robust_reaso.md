@@ -13,17 +13,17 @@ tags:
   - "符号推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32927](https://arxiv.org/abs/2609.32927)  
 **OpenReview**: [https://openreview.net/forum?id=kNE7WNxuZK](https://openreview.net/forum?id=kNE7WNxuZK)  
 **领域**: 可解释性  
-**关键词**: 几何分层, 数据-控制解耦, 机制可解释性, 拓扑锁定, 符号推理
+**关键词**: 几何分层, 数据-控制解耦, 机制可解释性, 拓扑锁定, 符号推理  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/)  
 
 ## 一句话总结
 本文提出将残差流显式划分为互不正交干扰的数据子空间与类型子空间的 STRAT 架构，从结构上根除标准 Transformer 的数据-控制干扰，仅凭 10 个基础训练样本即可在带符号算术中实现 35 倍中位 OOD 误差下降，并在涵盖 10 类逻辑任务的 11 个数据集上取得比标准 Transformer 高 26.00 个百分点的平均准确率优势。

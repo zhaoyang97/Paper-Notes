@@ -13,17 +13,17 @@ tags:
   - "数据稀缺"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EthoCLIP: Ontology-Enhanced Video-Language Pretraining for Animal Behavior Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_EthoCLIP_Ontology-Enhanced_Video-Language_Pretraining_for_Animal_Behavior_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/PRIS-CV/AnimalBand （有）  
 **领域**: 视频理解  
 **关键词**: 动物行为理解, 视频-语言对比学习, 本体知识, 层级图注意力, 数据稀缺  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/)  
 
 ## 一句话总结
 针对动物行为视频"数据极度稀缺"的痛点，本文把专家构建的神经行为本体（NBO）当作归纳偏置注入 CLIP 式视频-语言对比学习：先用本体统一标注口径构建 7.4 万条视频的 AnimalBand 数据集，再用本体语义嵌入 + 层级感知图注意力把行为标签之间的"父子/同义"关系显式编码进文本端，从而在迁移与分类上显著超过传统骨干和通用 VLM，且只用 40%–60% 数据就能逼近全量效果。

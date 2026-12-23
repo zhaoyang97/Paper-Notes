@@ -13,17 +13,17 @@ tags:
   - "时空注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UST-Hand: An Uncertainty-aware Spatiotemporal Point Cloud Interaction Network for 3D Self-supervised Hand Pose Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.17742](https://arxiv.org/abs/2605.17742)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 自监督手部姿态估计, 不确定性建模, 归一化流, 概率点云, 时空注意力
+**关键词**: 自监督手部姿态估计, 不确定性建模, 归一化流, 概率点云, 时空注意力  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/)  
 
 ## 一句话总结
 UST-Hand 用条件归一化流把每个视角的 2D 手部关节建成一个**概率分布**而非确定点，采样出多个假设后三角化进一个统一的概率 3D 点云空间，再用时空点 Transformer（STPT）迭代细化，从而在只有含噪 2D 伪标签监督的自监督设定下，把多视角手部网格误差（MPVPE）相对前 SOTA 最多降低 37.8%。

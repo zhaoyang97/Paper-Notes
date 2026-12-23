@@ -13,17 +13,17 @@ tags:
   - "边缘检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SGCR: Spherical Gaussians for Efficient 3D Curve Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.04668](https://arxiv.org/abs/2505.04668)  
 **代码**: [https://github.com/Martinyxr/SGCR](https://github.com/Martinyxr/SGCR)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯, 球形高斯, 3D曲线重建, 多视图, 边缘检测
+**关键词**: 3D高斯, 球形高斯, 3D曲线重建, 多视图, 边缘检测  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/)  
 
 ## 一句话总结
 

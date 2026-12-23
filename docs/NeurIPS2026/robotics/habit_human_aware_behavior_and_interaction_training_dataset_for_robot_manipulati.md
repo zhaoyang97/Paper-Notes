@@ -14,17 +14,17 @@ tags:
   - "交互数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.31682](https://arxiv.org/abs/2606.31682)  
 **项目主页**: [https://habit-dataset.github.io](https://habit-dataset.github.io)  
 **领域**: 机器人  
-**关键词**: 具身智能、人机交互、机器人操作、VLA模型、交互数据集
+**关键词**: 具身智能、人机交互、机器人操作、VLA模型、交互数据集  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/)  
 
 ## 一句话总结
 针对现有机器人操作数据集缺乏人机共存交互导致策略无法应对人机协同与避碰的问题，本文提出了首个大规模人机共存双臂操作示范数据集 HABIT（包含 60 个任务、10,563 条轨迹和 164 小时数据），将交互解耦为协作者、工友和监督者三种角色，通过反应式采集协议成功激发了主动避让、手势对齐及动作时空同步等社会性协同行为。

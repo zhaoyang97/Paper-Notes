@@ -13,17 +13,17 @@ tags:
   - "结构学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # P-SLCR: Unsupervised Point Cloud Semantic Segmentation via Prototypes Structure Learning and Consistent Reasoning
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.06321](https://arxiv.org/abs/2603.06321)  
 **代码**: [https://github.com/lixinzhan98/P-SLCR](https://github.com/lixinzhan98/P-SLCR)  
 **领域**: 3D表示与场景理解  
-**关键词**: 无监督语义分割, 点云, 原型学习, 一致性推理, 结构学习
+**关键词**: 无监督语义分割, 点云, 原型学习, 一致性推理, 结构学习  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/)  
 
 ## 一句话总结
 提出 P-SLCR，一种原型库驱动的无监督点云语义分割方法，通过将点分离为"一致"和"模糊"两类，用一致结构学习对齐一致点与原型 + 语义关系一致性推理约束两个原型库，在 S3DIS 上无监督达 47.1% mIoU，超越全监督 PointNet。

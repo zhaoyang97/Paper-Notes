@@ -13,17 +13,17 @@ tags:
   - "神经光线追踪"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalizable Radio-Frequency Radiance Fields for Spatial Spectrum Synthesis
 
-**网页版**: [https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Generalizable_Radio-Frequency_Radiance_Fields_for_Spatial_Spectrum_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 时间序列  
-**关键词**: 射频辐射场, 空间谱合成, 谱插值定理, 几何感知 Transformer, 神经光线追踪
+**关键词**: 射频辐射场, 空间谱合成, 谱插值定理, 几何感知 Transformer, 神经光线追踪  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/)  
 
 ## 一句话总结
 GRaF 把 NeRF 思想搬到射频域，但用一条"目标发射机的空间谱可由邻近发射机的谱插值近似"的定理，把"逐场景重训"的 NeRF 改造成"跨场景泛化"的潜在射频辐射场——靠几何感知 Transformer 编码邻居谱、再用复数值神经光线追踪重建空间谱，在单场景和未见场景上都超过 NeRF2。

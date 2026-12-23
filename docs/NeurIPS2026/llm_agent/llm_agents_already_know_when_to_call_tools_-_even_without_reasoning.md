@@ -13,17 +13,17 @@ tags:
   - "When2Tool基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLM Agents Already Know When to Call Tools - Even Without Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09252](https://arxiv.org/abs/2605.09252)  
 **代码**: [https://github.com/Trustworthy-ML-Lab/when2tool](https://github.com/Trustworthy-ML-Lab/when2tool)  
 **领域**: LLM Agent  
-**关键词**: 工具调用决策, 智能体效率, 隐层线性探测, 引导式预填充 (Probe&Prefill), When2Tool基准
+**关键词**: 工具调用决策, 智能体效率, 隐层线性探测, 引导式预填充 (Probe&Prefill), When2Tool基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/)  
 
 ## 一句话总结
 本文揭示了大语言模型智能体内部隐状态在生成前已高度编码工具调用必要性（AUROC 达 0.89–0.96），但生成过程未能转化为自洽动作；据此提出 Probe&Prefill 轻量线性探测与预填充引导机制，在仅损失 1.7% 准确率下削减 48% 的工具调用。

@@ -13,17 +13,17 @@ tags:
   - "数据重加权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Select-then-differentiate: Solving Bilevel Optimization with Manifold Lower-level Solution Sets
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09209](https://arxiv.org/abs/2605.09209)  
 **OpenReview**: [https://openreview.net/forum?id=NLXLf4kGZu](https://openreview.net/forum?id=NLXLf4kGZu)  
 **领域**: 优化/理论  
-**关键词**: 双层优化, 流形解集, 乐观选择, 超梯度, 数据重加权
+**关键词**: 双层优化, 流形解集, 乐观选择, 超梯度, 数据重加权  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/)  
 
 ## 一句话总结
 针对过参数化与非凸神经网络中下层解集呈现连通流形且非单值的挑战，本文提出“先选择后微分”（Select-then-differentiate）框架，证明了乐观选择唯一性是超目标可微的充要条件并推导出广义伪逆超梯度公式，进而构建了基于 Gibbs 采样与 Best-of-N 机制的 HG-MS 算法及其内在维度复杂度界。

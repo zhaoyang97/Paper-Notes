@@ -14,18 +14,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SUGAR: A Scalable Human-Video-Driven Generalizable Humanoid Loco-Manipulation Learning Framework
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20373](https://arxiv.org/abs/2605.20373)  
 **OpenReview**: [https://openreview.net/forum?id=pgPiH1SLrT](https://openreview.net/forum?id=pgPiH1SLrT)  
 **代码**: [https://tianshuwu.github.io/sugar-humanoid/](https://tianshuwu.github.io/sugar-humanoid/)  
 **领域**: 机器人/具身智能  
-**关键词**: 人形机器人, 移动操作, 视频学习, 物理精炼, 扩散策略
+**关键词**: 人形机器人, 移动操作, 视频学习, 物理精炼, 扩散策略  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/)  
 
 ## 一句话总结
 针对非受限人类视频中运动学先验存在严重遮挡、接触失真且无法直接泛化到真实物理硬件的瓶颈，SUGAR 提出了三阶段学习框架：全自动视频交互先验提取、特权物理强化学习精炼以及无参考分层自主策略蒸馏，在宇树 G1 人形机器人上实现了六类移动操作任务的零样本真机泛化与抗扰动闭环自愈。

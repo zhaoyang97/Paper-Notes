@@ -13,17 +13,17 @@ tags:
   - "分类器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 机器遗忘的两个盲点：过度遗忘与原型重学习攻击
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.01318](https://arxiv.org/abs/2506.01318)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 机器遗忘, 过度遗忘, 重学习攻击, 隐私, 分类器
+**关键词**: 机器遗忘, 过度遗忘, 重学习攻击, 隐私, 分类器  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/)  
 
 ## 一句话总结
 本文揭示机器遗忘的两个关键盲点——过度遗忘（对边界附近样本的误伤）和原型重学习攻击（用少量样本复原遗忘知识），并提出 Spotter 框架通过边界掩膜蒸馏和类内散布损失同时缓解这两个问题。

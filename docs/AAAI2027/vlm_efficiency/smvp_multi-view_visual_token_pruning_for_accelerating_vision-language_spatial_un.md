@@ -12,17 +12,17 @@ tags:
   - "空间问答"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding
 
-**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/](https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.06846](https://arxiv.org/abs/2612.06846)  
 **代码**: [https://github.com/fanyunfeng-bit/SMVP](https://github.com/fanyunfeng-bit/SMVP)  
 **领域**: VLM Efficiency  
 **关键词**: 视觉 token 剪枝、多视角、跨视角对应、空间问答  
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/](https://papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/)  
 
 ## 一句话总结
 

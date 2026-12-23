@@ -13,17 +13,17 @@ tags:
   - "异构模型调度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08847](https://arxiv.org/abs/2602.08847)  
 **项目页**: [https://langfengq.github.io/DrMAS](https://langfengq.github.io/DrMAS)  
 **领域**: 大模型智能体  
-**关键词**: 多智能体系统, 强化学习后训练, 优势基线归一化, 梯度稳定性, 异构模型调度
+**关键词**: 多智能体系统, 强化学习后训练, 优势基线归一化, 梯度稳定性, 异构模型调度  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/)  
 
 ## 一句话总结
 针对多智能体大语言模型强化学习中全局 GRPO 优势基线引起的方差爆炸与梯度尖峰，本文提出了基于智能体自身活跃奖励统计进行归一化的 Dr. MAS 算法与统一资源调度系统，显著提升了数学推理与多轮检索的协同性能与训练稳定性。

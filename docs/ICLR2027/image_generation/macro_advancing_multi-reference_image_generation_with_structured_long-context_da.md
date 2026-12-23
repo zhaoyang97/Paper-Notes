@@ -13,17 +13,17 @@ tags:
   - "词元选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MACRO: Advancing Multi-Reference Image Generation with Structured Long-Context Data
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.25319](https://arxiv.org/abs/2603.25319)  
 **OpenReview**: [https://openreview.net/forum?id=7YfXUOMINd](https://openreview.net/forum?id=7YfXUOMINd)  
 **领域**: 图像生成  
-**关键词**: 多参考图像生成, 上下文生成, 长上下文数据, 基准评测, 词元选择
+**关键词**: 多参考图像生成, 上下文生成, 长上下文数据, 基准评测, 词元选择  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/)  
 
 ## 一句话总结
 针对开源多参考图像生成模型在参考图超过 3-5 张后性能急剧退化的数据瓶颈，本文构建了覆盖 Customization、Illustration、Spatial、Temporal 四维度的 400K 长上下文数据集 MacroData（单样本最多 10 张参考图）及 4,000 样本基准 MacroBench，微调开源模型 Bagel 后在 MacroBench 上均分从 3.03 跃升至 5.71，显著缩小了与闭源模型的差距。

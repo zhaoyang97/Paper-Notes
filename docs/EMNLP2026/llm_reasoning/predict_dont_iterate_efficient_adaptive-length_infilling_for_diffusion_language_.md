@@ -13,17 +13,17 @@ tags:
   - "多槽并行解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Predict, Don’t Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1053/)  
 **代码**: [https://github.com/Hsu1023/PILL](https://github.com/Hsu1023/PILL)  
 **领域**: LLM 推理  
-**关键词**: 扩散语言模型, 文本填充, 自适应长度, 双向注意力, 多槽并行解码
+**关键词**: 扩散语言模型, 文本填充, 自适应长度, 双向注意力, 多槽并行解码  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/)  
 
 ## 一句话总结
 针对扩散语言模型在文本/代码填充时预设掩码长度敏感且迭代搜索开销巨大的缺陷，提出冻结骨干的 PILL 框架，通过单次前向探测直接预测目标长度、多槽并行解码生成局部候选并在单次评分中完成事后选择，仅增加 2 次前向传播即超越最强基线并提速 1.82 倍。

@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MuGS: Multi-Baseline Generalizable Gaussian Splatting Reconstruction
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.04297](https://arxiv.org/abs/2508.04297)  
 **代码**: [https://github.com/EuclidLou/MuGS](https://github.com/EuclidLou/MuGS)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射、多基线泛化、单目深度估计、多视角立体、新视角合成
+**关键词**: 3D高斯溅射、多基线泛化、单目深度估计、多视角立体、新视角合成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/)  
 
 ## 一句话总结
 本文提出 MuGS，首个面向多基线设定的泛化 3D 高斯溅射方法，通过融合多视角立体（MVS）和单目深度估计（MDE）特征，并设计投影-采样深度一致性网络，实现在小基线和大基线场景下的 SOTA 新视角合成。

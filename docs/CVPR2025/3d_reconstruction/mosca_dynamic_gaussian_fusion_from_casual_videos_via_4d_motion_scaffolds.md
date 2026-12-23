@@ -14,17 +14,17 @@ tags:
   - "pose-free"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoSca: Dynamic Gaussian Fusion from Casual Videos via 4D Motion Scaffolds
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.17421](https://arxiv.org/abs/2405.17421)  
 **代码**: [https://www.cis.upenn.edu/~leijh/projects/mosca](https://www.cis.upenn.edu/~leijh/projects/mosca)  
 **领域**: 重建与渲染  
-**关键词**: 4D reconstruction, dynamic scene, Gaussian splatting, motion scaffold, deformation graph, pose-free
+**关键词**: 4D reconstruction, dynamic scene, Gaussian splatting, motion scaffold, deformation graph, pose-free  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/)  
 
 ## 一句话总结
 

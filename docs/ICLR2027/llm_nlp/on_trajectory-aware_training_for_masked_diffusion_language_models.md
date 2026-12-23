@@ -13,17 +13,17 @@ tags:
   - "块扩散"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On Trajectory-Aware Training for Masked Diffusion Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/](https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37974](https://arxiv.org/abs/2609.37974)  
 **OpenReview**: [https://openreview.net/forum?id=QrfmwA02ec](https://openreview.net/forum?id=QrfmwA02ec)  
 **领域**: LLM 其他  
-**关键词**: 掩码扩散语言模型, 轨迹感知训练, 渐进式解掩码, 截断随时间反向传播, 块扩散
+**关键词**: 掩码扩散语言模型, 轨迹感知训练, 渐进式解掩码, 截断随时间反向传播, 块扩散  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/](https://papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/)  
 
 ## 一句话总结
 本文提出轨迹感知训练框架 PUMBA，将渐进式解掩码、跨步连续隐状态传递与窗口内截断 BPTT 统一在同一训练范式中，在 TinyGSM 上以多词元并行解码追平同规模自回归模型，并在 LLaDA-8B 全画布与块扩散指令微调中显著前推性能-计算量（NFE）帕累托前沿。

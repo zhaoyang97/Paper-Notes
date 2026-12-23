@@ -13,17 +13,17 @@ tags:
   - "机械可解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.30417](https://arxiv.org/abs/2608.30417)  
 **OpenReview**: [https://openreview.net/forum?id=rGUbthevD0](https://openreview.net/forum?id=rGUbthevD0)  
 **领域**: 学习理论  
-**关键词**: 等变多头自注意力, 表达能力权衡, 神经代数几何, 群表示论, 机械可解释性
+**关键词**: 等变多头自注意力, 表达能力权衡, 神经代数几何, 群表示论, 机械可解释性  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/)  
 
 ## 一句话总结
 本文首次给出了群等变多头自注意力（MHSA）的完备结构刻画，并借代数几何证明任何在同规模下通过多项式参数化硬编码精确等变性的 MHSA 架构都只能覆盖等变轨迹中极庞大不可约分支集合里的至多一支，从而必然带来表达能力损失，同时在模加法与视觉 Transformer 实验中验证了理论预测的注意力头簇轨道结构会自然涌现。

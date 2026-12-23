@@ -13,17 +13,17 @@ tags:
   - "保护性扰动"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.02606](https://arxiv.org/abs/2507.02606)  
 **代码**: [有](https://de-antifake.github.io)  
 **领域**: 安全  
-**关键词**: 对抗净化, 语音克隆防御, 扩散模型, 音素引导, 保护性扰动
+**关键词**: 对抗净化, 语音克隆防御, 扩散模型, 音素引导, 保护性扰动  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/)  
 
 ## 一句话总结
 

@@ -13,16 +13,16 @@ tags:
   - "链式一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JPO: Juris Policy Optimization for Structured Legal Argumentation
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1071/)  
 **领域**: 多模态VLM  
-**关键词**: 法律裁判预测, 强化学习, 策略优化, 结构化法律论证, 链式一致性
+**关键词**: 法律裁判预测, 强化学习, 策略优化, 结构化法律论证, 链式一致性  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/)  
 
 ## 一句话总结
 JPO 提出了一个两阶段后训练框架，先通过教师模型生成的标准化四步论证链（事实抽取→法条分析→罪名认定→刑期预测）进行监督微调，再结合预测精度、结构完备性与跨步骤逻辑一致性构建复合奖励，并配合法律逻辑与不确定性加权的 token 级优势重加权及自适应梯度裁剪，显著提升了大语言模型在刑事裁判预测中的决策准确度与法律论证质量。

@@ -15,17 +15,17 @@ tags:
   - "测地线净化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Breaking the Adversarial Robustness-Performance Trade-off in Text Classification via Manifold Purification
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07888](https://arxiv.org/abs/2511.07888)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 对抗防御, 文本分类, 流形纠正, Normalizing Flow, 黎曼几何, OOD检测, 测地线净化
+**关键词**: 对抗防御, 文本分类, 流形纠正, Normalizing Flow, 黎曼几何, OOD检测, 测地线净化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/)  
 
 ## 一句话总结
 

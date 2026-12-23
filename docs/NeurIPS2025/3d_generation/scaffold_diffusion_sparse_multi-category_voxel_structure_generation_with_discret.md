@@ -13,17 +13,17 @@ tags:
   - "Minecraft"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaffold Diffusion: Sparse Multi-Category Voxel Structure Generation with Discrete Diffusion
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.00062](https://arxiv.org/abs/2509.00062)  
 **代码**: [https://scaffold.deepexploration.org/](https://scaffold.deepexploration.org/) (在线Demo)  
 **领域**: 3D生成与编辑  
-**关键词**: 离散扩散模型, 体素生成, 稀疏结构, 3D生成, Minecraft
+**关键词**: 离散扩散模型, 体素生成, 稀疏结构, 3D生成, Minecraft  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/)  
 
 ## 一句话总结
 

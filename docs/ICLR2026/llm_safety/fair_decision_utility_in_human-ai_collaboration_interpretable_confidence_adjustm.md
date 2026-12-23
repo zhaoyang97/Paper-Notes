@@ -13,17 +13,17 @@ tags:
   - "认知异质性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fair Decision Utility in Human-AI Collaboration: Interpretable Confidence Adjustment for Humans with Cognitive Disparities
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hqq6GyYISN](https://openreview.net/forum?id=hqq6GyYISN)  
 **代码**: [AI-Ethics-Safety-PaperCode/Fair_HAI](https://github.com/WEILaboratory/AI-Ethics-Safety-PaperCode/tree/main/Fair%20HAI%20(ICLR2026))  
 **领域**: 安全  
 **关键词**: 人机协作决策, AI 置信度校准, 效用公平, 多重校准 (multicalibration), 认知异质性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/)  
 
 ## 一句话总结
 针对"专家和新手共用同一套 AI 辅助决策"场景，本文指出现有的校准（calibration）和人对齐（human-alignment）都无法保证不同认知能力人群获得公平的决策效用，提出新目标 **组间对齐（inter-group-alignment）** 并用 **认知感知多重校准** 同时实现高效用和效用公平。

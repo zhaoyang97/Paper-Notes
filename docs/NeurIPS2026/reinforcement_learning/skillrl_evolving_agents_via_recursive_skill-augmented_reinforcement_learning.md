@@ -12,18 +12,18 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08234](https://arxiv.org/abs/2602.08234)  
 **OpenReview**: [https://openreview.net/forum?id=1BZdDrOyJH](https://openreview.net/forum?id=1BZdDrOyJH)  
 **代码**: [https://github.com/aiming-lab/SkillRL](https://github.com/aiming-lab/SkillRL)  
 **领域**: 强化学习  
-**关键词**: LLM Agent, 强化学习, 技能提炼, 递归进化, GRPO
+**关键词**: LLM Agent, 强化学习, 技能提炼, 递归进化, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/)  
 
 ## 一句话总结
 SkillRL 提出了一种技能增强强化学习框架，将智能体交互轨迹差异化提炼为分层技能库，并在 GRPO 强化学习过程中根据验证集失败模式实现技能与策略的递归共进化，在 ALFWorld 和 WebShop 等复杂任务上大幅超越现有记忆与强化学习基线。

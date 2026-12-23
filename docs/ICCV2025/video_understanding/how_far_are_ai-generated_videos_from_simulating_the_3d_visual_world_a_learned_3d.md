@@ -13,17 +13,17 @@ tags:
   - "Deepfake Detection"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Far are AI-generated Videos from Simulating the 3D Visual World: A Learned 3D Evaluation Approach
 
-**网页版**: [https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.19568](https://arxiv.org/abs/2406.19568)  
 **代码**: 未公开  
 **领域**: 视频理解  
-**关键词**: Video Evaluation, 3D Coherence, Monocular 3D Cues, Contrastive Learning, Deepfake Detection
+**关键词**: Video Evaluation, 3D Coherence, Monocular 3D Cues, Contrastive Learning, Deepfake Detection  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/)  
 
 ## 一句话总结
 提出 Learned 3D Evaluation (L3DE)，一种基于单目3D线索（运动、深度、外观）和对比学习的客观可量化评估方法，用于衡量AI生成视频在3D视觉一致性方面与真实视频的差距，无需人工标注缺陷或质量标签。

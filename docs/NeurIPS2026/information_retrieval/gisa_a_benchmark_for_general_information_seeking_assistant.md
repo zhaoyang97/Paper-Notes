@@ -13,17 +13,17 @@ tags:
   - "人类搜索轨迹"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GISA: A Benchmark for General Information Seeking Assistant
 
-**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08543](https://arxiv.org/abs/2602.08543)  
 **代码**: [https://github.com/RUC-NLPIR/GISA](https://github.com/RUC-NLPIR/GISA)  
 **领域**: 信息检索/RAG  
-**关键词**: 搜索智能体, 基准评测, 信息检索, 确定性评测, 人类搜索轨迹
+**关键词**: 搜索智能体, 基准评测, 信息检索, 确定性评测, 人类搜索轨迹  
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/)  
 
 ## 一句话总结
 针对现有搜索智能体评测中“由答案逆向构题”、“缺乏纵深与广度结合”、“静态答案易受预训练污染”及“LLM打分不稳定”等痛点，提出由人类正向构建的通用信息搜索基准 GISA，涵盖四种结构化答案格式与动态实时子集，并提供完整人类真实搜索轨迹以支持过程级监督。

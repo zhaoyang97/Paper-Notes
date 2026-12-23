@@ -13,17 +13,17 @@ tags:
   - "透视投影"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues
 
-**网页版**: [https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13015](https://arxiv.org/abs/2511.13015)  
 **代码**: [https://github.com/marcotam2002/geounips](https://github.com/marcotam2002/geounips)  
 **领域**: 深度、法线与立体  
-**关键词**: 光度立体, 几何先验, 3D重建基础模型, VGGT, 透视投影
+**关键词**: 光度立体, 几何先验, 3D重建基础模型, VGGT, 透视投影  
+**网页版**: [https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "大语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding the Interplay between Memorization and Learning in Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.14777](https://arxiv.org/abs/2507.14777)  
 **代码**: [https://github.com/bishwamittra/formaLLM](https://github.com/bishwamittra/formaLLM)  
 **领域**: 可解释性  
-**关键词**: 记忆与泛化, 上下文记忆, 形式语言, 记忆感知训练, 大语言模型
+**关键词**: 记忆与泛化, 上下文记忆, 形式语言, 记忆感知训练, 大语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/)  
 
 ## 一句话总结
 提出了区分机械死记与结构泛化的上下文记忆指标（Contextual Memorization），通过形式语言严格受控实验揭示出最优语言学习必然伴随局部记忆，并设计了动态下采样已学样本的记忆感知训练策略（MAT）以提升泛化均匀性与训练效率。

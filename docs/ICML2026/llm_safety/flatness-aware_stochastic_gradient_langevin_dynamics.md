@@ -13,17 +13,17 @@ tags:
   - "随机权重扰动"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Flatness-Aware Stochastic Gradient Langevin Dynamics
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/](https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.02174](https://arxiv.org/abs/2510.02174)  
 **代码**: https://github.com/youngsikhwang/Flatness-aware-SGLD (有)  
 **领域**: 安全  
-**关键词**: SGLD, 平坦最小值, Hessian-trace 正则, Gibbs 分布, 随机权重扰动
+**关键词**: SGLD, 平坦最小值, Hessian-trace 正则, Gibbs 分布, 随机权重扰动  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/](https://papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/)  
 
 ## 一句话总结
 本文提出 fSGLD：在标准 SGLD 更新里把梯度处的参数 $\theta$ 换成被高斯扰动过的 $\theta+\epsilon$，并将扰动尺度 $\sigma$ 与逆温度 $\beta$ 通过 $\sigma=\beta^{-(1+\eta)/4}$ 严格耦合，从而在不增加任何梯度/内存开销的前提下，让算法的不变测度逼近 Hessian-trace 正则化目标 $v(\theta)=u(\theta)+\tfrac{\sigma^2}{2}\mathrm{tr}(H(\theta))$ 对应的 Gibbs 分布，并给出 Wasserstein-1 与超额风险的非渐近界，在 CIFAR/WebVision/ViT 上取得与 SAM/ASAM 相当或更优、但训练时间近乎减半的效果。

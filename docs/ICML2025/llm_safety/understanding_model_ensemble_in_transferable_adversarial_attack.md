@@ -13,17 +13,17 @@ tags:
   - "信息论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding Model Ensemble in Transferable Adversarial Attack
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.06851](https://arxiv.org/abs/2410.06851)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 对抗迁移性, 模型集成攻击, Rademacher复杂度, 脆弱性-多样性分解, 信息论
+**关键词**: 对抗迁移性, 模型集成攻击, Rademacher复杂度, 脆弱性-多样性分解, 信息论  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/)  
 
 ## 一句话总结
 

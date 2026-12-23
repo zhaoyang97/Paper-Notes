@@ -12,17 +12,17 @@ tags:
   - "协同层防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Breaking and Fixing Defenses Against Control Flow Hijacking in Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PNU9Rj5RDQ](https://openreview.net/forum?id=PNU9Rj5RDQ)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 控制流劫持, 多智能体, 间接提示注入, 控制流完整性, 协同层防御
+**关键词**: 控制流劫持, 多智能体, 间接提示注入, 控制流完整性, 协同层防御  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/)  
 
 ## 一句话总结
 这篇论文先证明了现有"对齐检查"类防御（如 LlamaFirewall）能被精心改写的控制流劫持攻击绕过，再提出 CONTROLVALVE——一个借鉴程序控制流完整性思想的协同层防御：在任务规划期生成"允许的智能体调用图 + 每条边的上下文规则"，运行期对每次智能体跳转只做"是否在图里、是否满足边规则"的窄判定，从而在不掉基准任务性能的前提下把所有评测攻击的成功率压到 0%。

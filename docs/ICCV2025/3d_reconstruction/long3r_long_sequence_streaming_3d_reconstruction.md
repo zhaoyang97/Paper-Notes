@@ -13,17 +13,17 @@ tags:
   - "实时推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LONG3R: Long Sequence Streaming 3D Reconstruction
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18255](https://arxiv.org/abs/2507.18255)  
 **代码**: [项目主页](https://zgchen33.github.io/LONG3R/)  
 **领域**: 重建与渲染  
-**关键词**: 流式3D重建, 点图回归, 时空记忆, 长序列重建, 实时推理
+**关键词**: 流式3D重建, 点图回归, 时空记忆, 长序列重建, 实时推理  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/)  
 
 ## 一句话总结
 

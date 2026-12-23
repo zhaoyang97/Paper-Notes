@@ -13,16 +13,16 @@ tags:
   - "误报率控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring
 
-**网页版**: [https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/](https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/)  
 **会议**: ICLR 2026  
 **代码**: [github.com/ibm-granite/granite-tsfm](https://github.com/ibm-granite/granite-tsfm/tree/main/notebooks/hfdemo/adaptive_conformal_tsad)  
 **领域**: 时间序列  
 **关键词**: 时间序列基础模型, 共形预测, 自适应异常检测, 信号监测, 误报率控制  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/](https://papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/)  
 
 ## 一句话总结
 提出 W1-ACAS：一种 post-hoc、免微调的自适应共形异常检测框架，把预训练时序基础模型（TSFM）的预测误差转成可直接解释为误报率（p-value）的异常分数，并通过最小化 Wasserstein 距离在线学习权重，在非平稳数据下稳定控制误报。

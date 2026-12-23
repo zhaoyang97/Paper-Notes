@@ -13,18 +13,18 @@ tags:
   - "Hard Negative Mining"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ASAP: Advancing Semantic Alignment Promotes Multi-Modal Manipulation Detecting and Grounding
 
-**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12718](https://arxiv.org/abs/2412.12718)  
 **代码**: [https://github.com/CriliasMiller/ASAP](https://github.com/CriliasMiller/ASAP)  
 **领域**: 机器人  
 **关键词**: Multi-Modal Manipulation Detection, Semantic Alignment, Cross Attention, DGM4, Hard Negative Mining  
-**作者**: Zhenxing Zhang, Yaxiong Wang 等 (合肥工业大学)
+**作者**: Zhenxing Zhang, Yaxiong Wang 等 (合肥工业大学)  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
 
 ## 一句话总结
 提出ASAP框架，通过大模型辅助对齐(LMA)、篡改引导交叉注意力(MGCA)和补丁篡改建模(PMM)三个核心模块，系统性地推进图文语义对齐以提升多模态篡改检测与定位性能——在DGM4基准上AUC达94.38%，文本定位F1达76.52%，显著超越现有方法。

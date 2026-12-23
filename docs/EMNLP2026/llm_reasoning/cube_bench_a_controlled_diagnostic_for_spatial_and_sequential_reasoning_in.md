@@ -13,17 +13,17 @@ tags:
   - "鲁比克魔方"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cube Bench: A Controlled Diagnostic for Spatial and Sequential Reasoning in Multimodal Large Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1259/)  
 **代码**: [https://github.com/dana-23/cube-bench](https://github.com/dana-23/cube-bench)  
 **领域**: LLM推理  
-**关键词**: 空间推理, 多模态大模型, 序贯决策, 自我反思, 鲁比克魔方
+**关键词**: 空间推理, 多模态大模型, 序贯决策, 自我反思, 鲁比克魔方  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in/)  
 
 ## 一句话总结
 本文构建了基于鲁比克魔方的可控诊断基准 Cube Bench，通过具有确定性转移与神谕状态距离的 7 项解耦测试，证实主流 MLLM 普遍缺乏多模态融合增益、单步因果预测能力随深度剧烈崩塌，且自反思无法实现错误恢复（首步恢复率全员归零）。

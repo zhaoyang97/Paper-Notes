@@ -13,17 +13,17 @@ tags:
   - "对抗训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RemedyGS: Defend 3D Gaussian Splatting Against Computation Cost Attacks
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/](https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_RemedyGS_Defend_3D_Gaussian_Splatting_Against_Computation_Cost_Attacks_CVPR_2026_paper.html)  
 **代码**: https://github.com/Polly-LYP/RemedyGS  
 **领域**: 安全  
-**关键词**: 3D 高斯泼溅, 计算开销攻击, DoS 防御, 图像净化, 对抗训练
+**关键词**: 3D 高斯泼溅, 计算开销攻击, DoS 防御, 图像净化, 对抗训练  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/](https://papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/)  
 
 ## 一句话总结
 RemedyGS 提出首个针对 3DGS"计算开销攻击"（Poison-splat 这类通过毒化输入图像触发高斯爆炸、耗尽 GPU 资源造成拒绝服务的攻击）的黑盒防御框架，用"检测器+净化器+对抗训练"两阶段流水线，只对被判定为中毒的图做净化，从而把计算开销拉回正常水平的同时几乎不损伤正常用户的重建质量。

@@ -13,18 +13,18 @@ tags:
   - "推理模型恢复"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11332](https://arxiv.org/abs/2610.11332)  
 **OpenReview**: [https://openreview.net/forum?id=zoxktKfA83](https://openreview.net/forum?id=zoxktKfA83)  
 **代码**: [https://github.com/jianghoucheng/ReCal](https://github.com/jianghoucheng/ReCal)  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, 在线策略蒸馏, 校准加权, 前向 KL 散度, 推理模型恢复
+**关键词**: 结构化剪枝, 在线策略蒸馏, 校准加权, 前向 KL 散度, 推理模型恢复  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/)  
 
 ## 一句话总结
 本文提出即插即用的恢复感知校准方法 ReCal，利用未剪枝教师模型与剪枝探针在教师轨迹上的 token 级前向 KL 散度对校准统计量重加权，在不改变基础剪枝准则和 SFT-OPD 恢复流程的前提下，显著提升结构化剪枝模型在数学推理与代码生成任务上的蒸馏恢复上限（AIME 最高提升 16.7 个百分点）。

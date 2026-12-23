@@ -12,17 +12,17 @@ tags:
   - "泛化性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TangleScore: Tangle-Guided Purge and Imprint for Unstructured Knowledge Editing
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TbLkgJCGfc](https://openreview.net/forum?id=TbLkgJCGfc)  
 **代码**: https://github.com/famoustourist/TangleScore  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, 非结构化知识, 编辑难度量化, 知识遗忘, 泛化性
+**关键词**: 知识编辑, 非结构化知识, 编辑难度量化, 知识遗忘, 泛化性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/)  
 
 ## 一句话总结
 本文提出一个无需依赖具体编辑算法、只由「模型 + 知识样本」决定的内在难度指标 **TangleScore**，用它度量某条知识有多「难改」，并据此设计 **PIPE**（先清除旧知识、再印刻新知识的两阶段编辑框架），在四个不同规模 LLM、两个非结构化编辑基准上把泛化性能平均提升 6.49%。

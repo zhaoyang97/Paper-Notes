@@ -13,18 +13,18 @@ tags:
   - "长上下文建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding Mamba-3 through Oscillatory Dynamics
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13341](https://arxiv.org/abs/2610.13341)  
 **OpenReview**: [https://openreview.net/forum?id=UYCXBMnJQj](https://openreview.net/forum?id=UYCXBMnJQj)  
 **代码**: [https://shutian-liang.github.io/oscillationmamba/](https://shutian-liang.github.io/oscillationmamba/)  
 **领域**: 可解释性  
-**关键词**: 状态空间模型, Mamba-3, 振荡动力学, 欠阻尼系统, 长上下文建模
+**关键词**: 状态空间模型, Mamba-3, 振荡动力学, 欠阻尼系统, 长上下文建模  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/)  
 
 ## 一句话总结
 本文将 Mamba-3 的输入相关旋转状态转移解释为二阶欠阻尼振荡系统，通过阻尼态受控对比、从头预训练与相位因果干预证明：学习到的振荡相位不仅显著提升状态追踪能力，还通过抑制历史状态与新写入信息的同向累积并维持读写相位一致来改善长上下文语言建模与长度外推。

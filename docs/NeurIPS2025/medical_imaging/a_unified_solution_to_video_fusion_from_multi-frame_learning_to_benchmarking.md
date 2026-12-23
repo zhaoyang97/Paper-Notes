@@ -13,18 +13,18 @@ tags:
   - "benchmark"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking
 
-**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.19858](https://arxiv.org/abs/2505.19858)  
 **代码**: [vfbench.github.io](https://vfbench.github.io)  
 **领域**: 医学图像  
 **关键词**: 视频融合, 多帧学习, 光流对齐, 时序一致性, benchmark  
 **作者**: Zixiang Zhao (ETH Zürich), Haowen Bai, Bingxin Ke, Yukun Cui, Lilun Deng, Yulun Zhang, Kai Zhang, Konrad Schindler  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/)  
 
 ## 一句话总结
 

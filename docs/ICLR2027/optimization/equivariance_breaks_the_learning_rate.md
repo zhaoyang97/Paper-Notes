@@ -13,17 +13,17 @@ tags:
   - "矩阵优化器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Equivariance Breaks the Learning Rate
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.08381](https://arxiv.org/abs/2609.08381)  
 **OpenReview**: [https://openreview.net/forum?id=nWCmIrlhFN](https://openreview.net/forum?id=nWCmIrlhFN)  
 **领域**: 优化/理论  
-**关键词**: 等变神经网络, 块归一化, 谱范数, 学习率失配, 矩阵优化器
+**关键词**: 等变神经网络, 块归一化, 谱范数, 学习率失配, 矩阵优化器  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/)  
 
 ## 一句话总结
 本文揭示了 $O(3)$ 等变线性层中不可约表示（irrep）块在 Adam 优化下存在随模型宽度增长的有效步长失配，并提出不引入额外超参的谱范数与 RMS 块归一化，在不放松等变约束的前提下显著提升 Adam 在分子力场、QM9 与粒子动力学上的性能并缩小与 Muon 的差距。

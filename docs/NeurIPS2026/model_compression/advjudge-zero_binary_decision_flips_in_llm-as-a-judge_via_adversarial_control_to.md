@@ -13,16 +13,16 @@ tags:
   - "判别器加固"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.17375](https://arxiv.org/abs/2512.17375)  
 **领域**: 模型压缩  
-**关键词**: LLM-as-a-Judge, 对抗控制词元, 束搜索, 奖励作弊, 判别器加固
+**关键词**: LLM-as-a-Judge, 对抗控制词元, 束搜索, 奖励作弊, 判别器加固  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/)  
 
 ## 一句话总结
 AdvJudge-Zero 提出利用大模型判别器自身的条件分布进行零种子束搜索，高效发现能反转二值裁决的低困惑度对抗控制词元，并据此构建基于 9 分类机制分层的加固微调策略，在 GRPO 强化学习中彻底消除奖励作弊导致的策略崩溃。

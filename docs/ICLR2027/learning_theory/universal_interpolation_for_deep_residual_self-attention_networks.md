@@ -13,18 +13,18 @@ tags:
   - "几何控制论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Universal interpolation for deep residual self-attention networks
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01981](https://arxiv.org/abs/2610.01981)  
 **OpenReview**: [https://openreview.net/forum?id=u02SERBXpM](https://openreview.net/forum?id=u02SERBXpM)  
 **代码**: [https://github.com/sibyllema/attention_universality](https://github.com/sibyllema/attention_universality)  
 **领域**: 学习理论  
-**关键词**: 通用插值, 残差自注意力网络, 李代数秩, 循环 Transformer, 几何控制论
+**关键词**: 通用插值, 残差自注意力网络, 李代数秩, 循环 Transformer, 几何控制论  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/)  
 
 ## 一句话总结
 本文从几何控制论与李代数秩视角证明：仅用两个独立高斯初始化且权重完全冻结的单头非因果残差 softmax 自注意力块，即可在连续深度与有限深度下对任意批量大小和序列长度实现通用插值；同时精确刻画了因果掩码引入的首 token 线性守恒障碍及其在受限核空间上的恢复条件。

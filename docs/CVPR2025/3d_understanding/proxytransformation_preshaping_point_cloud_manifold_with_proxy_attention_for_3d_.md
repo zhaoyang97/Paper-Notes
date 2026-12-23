@@ -13,17 +13,17 @@ tags:
   - "流形变换"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ProxyTransformation: Preshaping Point Cloud Manifold with Proxy Attention for 3D Visual Grounding
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19247](https://arxiv.org/abs/2502.19247)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D视觉定位, 点云增强, 可变形聚类, 代理注意力, 流形变换
+**关键词**: 3D视觉定位, 点云增强, 可变形聚类, 代理注意力, 流形变换  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/)  
 
 ## 一句话总结
 

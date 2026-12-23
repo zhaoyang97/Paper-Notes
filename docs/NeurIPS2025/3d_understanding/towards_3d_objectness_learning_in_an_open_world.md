@@ -13,17 +13,17 @@ tags:
   - "SAM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards 3D Objectness Learning in an Open World
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/](https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17686](https://arxiv.org/abs/2510.17686)  
 **代码**: [https://github.com/op3det](https://github.com/op3det)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D objectness, open-world detection, class-agnostic, cross-modal MoE, SAM
+**关键词**: 3D objectness, open-world detection, class-agnostic, cross-modal MoE, SAM  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/](https://papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/)  
 
 ## 一句话总结
 

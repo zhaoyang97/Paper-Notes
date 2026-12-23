@@ -13,17 +13,17 @@ tags:
   - "3D 监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiMeR: Disentangled Mesh Reconstruction Model with Normal-only Geometry Training
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fK2pCgoavb](https://openreview.net/forum?id=fK2pCgoavb)  
 **代码**: 有（项目页公开，论文标注 Project Page）  
 **领域**: 重建与渲染  
-**关键词**: 网格重建, 几何纹理解耦, 法线图, 前馈式 LRM, 3D 监督
+**关键词**: 网格重建, 几何纹理解耦, 法线图, 前馈式 LRM, 3D 监督  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/)  
 
 ## 一句话总结
 DiMeR 把"从稀疏视图前馈重建网格"拆成两条互不干扰的支路——几何只看法线图、纹理只看 RGB 图，再给几何支路配上精简版 FlexiCubes 提取器和真正的 3D 监督（eikonal + GT SDF + PBR 期望损失），在 GSO / OmniObject3D 上把 Chamfer Distance 降低 30% 以上。

@@ -13,17 +13,17 @@ tags:
   - "智能体树搜索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # S4VY: Segment Anything in Feed-Forward 4D Visual Geometry
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36875](https://arxiv.org/abs/2609.36875)  
 **OpenReview**: [https://openreview.net/forum?id=t62keNF6Zx](https://openreview.net/forum?id=t62keNF6Zx)  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D 实例分割, 前馈视觉几何, 3D/4D 视觉定位, 提示式分割, 智能体树搜索
+**关键词**: 4D 实例分割, 前馈视觉几何, 3D/4D 视觉定位, 提示式分割, 智能体树搜索  
+**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/)  
 
 ## 一句话总结
 S4VY 基于前馈 4D 视觉几何主干（VGGT-$\Omega$）构建了统一的 4D Segment Anything 框架，将无提示全量 4D 实例分割、点/框条件选择与面向大观测空间的智能体自然语言定位融于同一几何表征，在静态 3D 与动态 4D 分割和定位基准上全面刷新 SOTA。

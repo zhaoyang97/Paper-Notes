@@ -13,17 +13,17 @@ tags:
   - "非欧几何"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Curvature-Aware Captioning: Leveraging Geodesic Attention for 3D Scene Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Curvature-Aware_Captioning_Leveraging_Geodesic_Attention_for_3D_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D稠密描述, 测地注意力, Oblique流形, Lorentz双曲空间, 非欧几何  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/)  
 
 ## 一句话总结
 针对 3D 稠密描述里"精确定位"和"层级语义"对几何空间需求相互冲突的问题，本文用分阶段的非欧测地注意力——编码端在 Oblique 流形上做定位、解码端在 Lorentz 双曲空间上建语义层级——把 Vote2Cap-DETR++ 升级为 CAC 框架，在 ScanRefer / Nr3D 上 CIDEr@0.5 刷新到 SOTA。

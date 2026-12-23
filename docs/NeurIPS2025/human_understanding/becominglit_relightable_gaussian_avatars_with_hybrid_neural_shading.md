@@ -14,17 +14,17 @@ tags:
   - "face reconstruction"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BecomingLit: Relightable Gaussian Avatars with Hybrid Neural Shading
 
-**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06271](https://arxiv.org/abs/2506.06271)  
 **代码**: [jonathsch.github.io/becominglit](https://jonathsch.github.io/becominglit)  
 **领域**: 人体理解  
 **关键词**: relightable avatar, 3D Gaussian Splatting, hybrid neural shading, light stage, BRDF, face reconstruction  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/)  
 
 ## 一句话总结
 

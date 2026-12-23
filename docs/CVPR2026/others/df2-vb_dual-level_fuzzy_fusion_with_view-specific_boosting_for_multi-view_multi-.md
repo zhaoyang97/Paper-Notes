@@ -12,17 +12,17 @@ tags:
   - "Boosting"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DF²-VB: Dual-level Fuzzy Fusion with View-specific Boosting for Multi-view Multi-label Classification
 
-**网页版**: [https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/](https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_DF2-VB_Dual-level_Fuzzy_Fusion_with_View-specific_Boosting_for_Multi-view_Multi-label_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 多视图多标签分类  
 **关键词**: 多视图多标签分类, 模糊集理论, 特征级融合, 决策级融合, Boosting  
+**网页版**: [https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/](https://papernotes.org/CVPR2026/others/df2-vb_dual-level_fuzzy_fusion_with_view-specific_boosting_for_multi-view_multi-/)  
 
 ## 一句话总结
 针对多视图多标签分类（MVMLC）里"特征级融合表达力强但不用标签、决策级融合用标签但表征弱"这对此消彼长的矛盾，DF²-VB 把两级融合拧成一个统一框架——用模糊隶属函数在元素粒度上动态加权一致性特征（FDF），再用 Boosting 自适应衡量样本与各视图原子分类器的重要性（VB），让表达力与判别力互相补强，在 6 个公开数据集上全面刷新 SOTA。

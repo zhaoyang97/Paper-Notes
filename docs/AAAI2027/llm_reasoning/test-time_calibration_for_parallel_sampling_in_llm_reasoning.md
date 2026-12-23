@@ -13,16 +13,16 @@ tags:
   - "Best-of-N"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Test-Time Calibration for Parallel Sampling in LLM Reasoning
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/](https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2510.15674](https://arxiv.org/abs/2510.15674)  
 **领域**: Reasoning  
 **关键词**: 数学推理、测试时校准、并行采样、过程奖励模型、Best-of-N  
+**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/](https://papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/)  
 
 ## 一句话总结
 

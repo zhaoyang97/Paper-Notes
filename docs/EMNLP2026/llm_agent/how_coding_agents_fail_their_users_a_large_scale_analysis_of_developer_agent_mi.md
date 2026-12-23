@@ -13,17 +13,17 @@ tags:
   - "交互日志分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1011/)  
 **代码**: [https://github.com/ND-SaNDwichLAB/coding-agent-misalignment](https://github.com/ND-SaNDwichLAB/coding-agent-misalignment)  
 **领域**: LLM Agent  
-**关键词**: 代码智能体, 人机未对齐, 开发者反馈, 实证软件工程, 交互日志分析
+**关键词**: 代码智能体, 人机未对齐, 开发者反馈, 实证软件工程, 交互日志分析  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/)  
 
 ## 一句话总结
 针对真实软件开发中代码智能体屡屡违背用户预期的交互痛点，本文基于 1,639 个代码仓共 20,574 场真实会话日志，构建了首个通过开发者反驳与纠偏显式落地的四维未对齐分析管线，揭示出 90.50% 的未对齐主要消耗开发者的认知精力与信任成本而非造成不可逆破坏，但 91.49% 的可见解决极端依赖人类介入纠错，且随着模型演进交互型约束违背占比反而持续上升。

@@ -13,17 +13,17 @@ tags:
   - "双记忆"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
 
-**网页版**: [https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/)  
 **会议**: AAAI 2027（录用仅据作者在预印本中的声明）  
 **arXiv**: [2612.05317](https://arxiv.org/abs/2612.05317)  
 **代码**: [https://github.com/dreamkeeperhu/Pass-Critic](https://github.com/dreamkeeperhu/Pass-Critic)  
 **领域**: 机器人  
 **关键词**: 视觉语言动作策略、机器人操作、阶段语义、测试时选择、双记忆  
+**网页版**: [https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "语义点特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # X-Part: High Fidelity And Structure Coherent Shape Decomposition And Completion
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_X-Part_High_Fidelity_And_Structure_Coherent_Shape_Decomposition_And_Completion_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称将公开，Project Page: https://yanxinhao.github.io/Projects/X-Part/）  
 **领域**: 3D表示与场景理解  
 **关键词**: 部件级3D生成, 形状分解与补全, 多部件扩散, 包围盒提示, 语义点特征  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/)  
 
 ## 一句话总结
 X-Part 把一个完整 3D 物体分解成语义合理、结构连贯、且能补全被遮挡内部几何的多个部件——核心是用「包围盒」当部件提示、注入逐点语义特征当语义引导，在一个同步的多部件扩散框架里一次性生成所有部件，在部件分解和整体生成两项任务上都刷到 SOTA。

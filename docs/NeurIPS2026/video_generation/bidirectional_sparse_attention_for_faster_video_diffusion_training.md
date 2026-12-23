@@ -9,16 +9,16 @@ tags:
   - "双向稀疏注意力 / 视频扩散模型 / DiT训练加速 / 动态统计阈值 / 查询剪枝"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bidirectional Sparse Attention for Faster Video Diffusion Training
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.01085](https://arxiv.org/abs/2509.01085)  
 **领域**: 视频生成  
-**关键词**: 双向稀疏注意力 / 视频扩散模型 / DiT训练加速 / 动态统计阈值 / 查询剪枝
+**关键词**: 双向稀疏注意力 / 视频扩散模型 / DiT训练加速 / 动态统计阈值 / 查询剪枝  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/)  
 
 ## 一句话总结
 针对视频扩散 Transformer（DiT）长序列训练中注意力计算开销占比超 90% 的瓶颈，本文提出首个正交解耦的“查询-键值双向稀疏注意力”（BSA）框架，通过时空局部语义查询剪枝与基于统计分布的动态自适应 KV 块选择，在保证甚至提升生成质量的前提下实现最高 20× 计算量削减与 17.79× 训练注意力加速。

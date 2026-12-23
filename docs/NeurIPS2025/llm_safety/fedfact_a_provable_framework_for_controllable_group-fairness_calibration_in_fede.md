@@ -13,17 +13,17 @@ tags:
   - "后处理校准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FedFACT: A Provable Framework for Controllable Group-Fairness Calibration in Federated Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03777](https://arxiv.org/abs/2506.03777)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 联邦学习, 群体公平性, 贝叶斯最优分类器, 代价敏感学习, 后处理校准
+**关键词**: 联邦学习, 群体公平性, 贝叶斯最优分类器, 代价敏感学习, 后处理校准  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/)  
 
 ## 一句话总结
 

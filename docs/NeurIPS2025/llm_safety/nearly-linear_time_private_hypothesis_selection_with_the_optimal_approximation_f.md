@@ -13,17 +13,17 @@ tags:
   - "指数机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Nearly-Linear Time Private Hypothesis Selection with the Optimal Approximation Factor
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01162](https://arxiv.org/abs/2506.01162)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 假设选择, 差分隐私, 近线性时间, 最优近似因子, 指数机制
+**关键词**: 假设选择, 差分隐私, 近线性时间, 最优近似因子, 指数机制  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/)  
 
 ## 一句话总结
 

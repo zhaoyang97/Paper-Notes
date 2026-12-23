@@ -13,18 +13,18 @@ tags:
   - "PGExplainer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00713](https://arxiv.org/abs/2610.00713)  
 **OpenReview**: [https://openreview.net/forum?id=fPyMZ3IrSf](https://openreview.net/forum?id=fPyMZ3IrSf)  
 **代码**: [https://github.com/gmum/wombat/](https://github.com/gmum/wombat/)  
 **领域**: 可解释性  
-**关键词**: GNN 可解释性, 白盒预言机, 分子归因评测, Integrated Gradients, PGExplainer
+**关键词**: GNN 可解释性, 白盒预言机, 分子归因评测, Integrated Gradients, PGExplainer  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/)  
 
 ## 一句话总结
 WOMBAT 构建了 14 个手工设定权重的白盒消息传递神经网络（MPNN），在数百万个真实 PubChem 分子上以 100% 经验准确率检测无环 SMARTS 化学模体，从而提供无模型-解释器歧义的精确归因真值，并据此定位和放大了 Integrated Gradients 与 PGExplainer 等主流事后解释器的具体失效机制。

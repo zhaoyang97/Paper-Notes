@@ -14,18 +14,18 @@ tags:
   - "知识蒸馏放射性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TextSeal: A Localized LLM Watermark for Provenance & Distillation Protection
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12456](https://arxiv.org/abs/2605.12456)  
 **论文**: [https://arxiv.org/abs/2605.12456](https://arxiv.org/abs/2605.12456)  
 **代码**: [https://github.com/facebookresearch/textseal](https://github.com/facebookresearch/textseal)  
 **领域**: 安全  
 **关键词**: 大模型水印、无失真采样、双密钥路由、熵权检验、多区域定位、知识蒸馏放射性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/)  
 
 ## 一句话总结
 

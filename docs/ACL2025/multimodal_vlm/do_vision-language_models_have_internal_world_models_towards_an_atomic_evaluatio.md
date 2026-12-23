@@ -13,17 +13,17 @@ tags:
   - "原子化基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation
 
-**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21876](https://arxiv.org/abs/2506.21876)  
 **代码**: [项目主页](https://wm-abench.maitrix.org/)  
 **领域**: 多模态VLM  
 **关键词**: 世界模型, VLM评估, 感知-预测框架, 直觉物理, 原子化基准  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/)  
 
 ## 一句话总结
 

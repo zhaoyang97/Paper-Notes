@@ -13,18 +13,18 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Splat the Net: Radiance Fields with Splattable Neural Primitives
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v3ejhJxT1W](https://openreview.net/forum?id=v3ejhJxT1W)  
 **论文**: [项目主页](https://vcai.mpi-inf.mpg.de/projects/SplatNet/)  
 **代码**: 无（仅项目页）  
 **领域**: 重建与渲染  
-**关键词**: 辐射场, 神经基元, splatting, 闭式积分, 新视角合成
+**关键词**: 辐射场, 神经基元, splatting, 闭式积分, 新视角合成  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/)  
 
 ## 一句话总结
 这篇论文提出"可 splatting 的神经基元"——把每个基元的密度场用一个浅层神经网络（SIREN）表示、空间上由椭球包围，并推导出密度沿视线积分的**闭式解**，从而既保留神经表示的强表达力、又能像 3DGS 那样高效 splatting；在新视角合成上用 10× 更少的基元、6× 更少的参数达到与 3DGS 相当的质量和速度。

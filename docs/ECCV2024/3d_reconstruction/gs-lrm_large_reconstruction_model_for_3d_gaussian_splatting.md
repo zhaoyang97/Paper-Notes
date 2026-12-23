@@ -13,17 +13,17 @@ tags:
   - "前馈3D重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GS-LRM: Large Reconstruction Model for 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.19702](https://arxiv.org/abs/2404.19702)  
 **代码**: [https://sai-bi.github.io/project/gs-lrm/](https://sai-bi.github.io/project/gs-lrm/)  
 **领域**: 重建与渲染  
-**关键词**: 大规模重建模型, 3D高斯溅射, Transformer, 稀疏视角重建, 前馈3D重建
+**关键词**: 大规模重建模型, 3D高斯溅射, Transformer, 稀疏视角重建, 前馈3D重建  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

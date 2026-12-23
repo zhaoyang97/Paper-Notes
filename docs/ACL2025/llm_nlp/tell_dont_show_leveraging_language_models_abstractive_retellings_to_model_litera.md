@@ -13,19 +13,19 @@ tags:
   - "cultural analytics"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tell, Don't Show: Leveraging Language Models' Abstractive Retellings to Model Literary Themes
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/)  
 **会议**: ACL2025  
 **arXiv**: [2505.23166](https://arxiv.org/abs/2505.23166)  
 **代码**: [lucy3/tell_dont_show](https://github.com/lucy3/tell_dont_show)  
 **作者**: Li Lucy, Camilla Griffiths, Sarah Levine, Jennifer L. Eberhardt, Dorottya Demszky, David Bamman
 **机构**: UC Berkeley, Stanford University
 **领域**: LLM 其他  
-**关键词**: topic modeling, literary analysis, abstractive retelling, LDA, cultural analytics
+**关键词**: topic modeling, literary analysis, abstractive retelling, LDA, cultural analytics  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/)  
 
 ## 一句话总结
 

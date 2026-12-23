@@ -13,19 +13,19 @@ tags:
   - "长时程稳定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Orbia: Do Generated Videos Form a Consistent 3D World?
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/](https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20693](https://arxiv.org/abs/2610.20693)  
 **OpenReview**: [https://openreview.net/forum?id=Ml7SujKmPd](https://openreview.net/forum?id=Ml7SujKmPd)  
 **论文**: [https://orbia-bench.github.io](https://orbia-bench.github.io)  
 **代码**: [https://github.com/worldbench/Orbia](https://github.com/worldbench/Orbia)  
 **领域**: 视频生成  
-**关键词**: 视频世界模型, 3D 一致性评测, 探索与重访, 基准数据集, 长时程稳定性
+**关键词**: 视频世界模型, 3D 一致性评测, 探索与重访, 基准数据集, 长时程稳定性  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/](https://papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/)  
 
 ## 一句话总结
 本文提出面向交互式视频世界模型与文/图生视频模型的 3D 一致性评测基准 Orbia，通过 720 个带配准参考与可控重访的室内外用例及三维度六层级指标，系统评测 27 个模型在短时与一分钟长程探索中的空间一致性与遗忘问题。

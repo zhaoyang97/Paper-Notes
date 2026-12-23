@@ -13,17 +13,17 @@ tags:
   - "内存效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A²TG: Adaptive Anisotropic Textured Gaussians for Efficient 3D Scene Representation
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EPN5MU4liR](https://openreview.net/forum?id=EPN5MU4liR)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 纹理高斯, 各向异性纹理, 自适应分辨率, 内存效率
+**关键词**: 高斯泼溅, 纹理高斯, 各向异性纹理, 自适应分辨率, 内存效率  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/)  
 
 ## 一句话总结
 A²TG 给每个 2D 高斯配一张分辨率和长宽比都自适应的「各向异性纹理」，用梯度驱动的选择 + 升采样规则把纹理参数只花在真正需要高频细节的高斯上，从而在相同显存预算下比固定方形纹理的高斯泼溅画质更高、显存更省。

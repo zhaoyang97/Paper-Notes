@@ -13,17 +13,17 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Protection against Source Inference Attacks in Federated Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/](https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1GMw3IwEHW](https://openreview.net/forum?id=1GMw3IwEHW)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 联邦学习, 来源推断攻击, shuffle 模型, 剩余数系统, 隐私保护
+**关键词**: 联邦学习, 来源推断攻击, shuffle 模型, 剩余数系统, 隐私保护  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/](https://papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/)  
 
 ## 一句话总结
 针对联邦学习里"服务器猜某条数据属于哪个客户端"的来源推断攻击（SIA），本文指出标准 shuffle 不够用——攻击者能借影子数据集把打乱的模型重新映射回原主人；作者把**参数级 shuffle 与剩余数系统（RNS）+ 一元编码**组合到比特粒度，让服务器只能看到聚合结果、看不到任何单个客户端模型，从而把 SIA 成功率压回随机猜测水平，且几乎不损失联合模型精度。

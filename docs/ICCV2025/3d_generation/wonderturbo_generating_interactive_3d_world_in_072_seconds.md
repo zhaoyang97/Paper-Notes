@@ -13,17 +13,17 @@ tags:
   - "交互式生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WonderTurbo: Generating Interactive 3D World in 0.72 Seconds
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.02261](https://arxiv.org/abs/2504.02261)  
 **代码**: [https://github.com/GigaAI-research/WonderTurbo](https://github.com/GigaAI-research/WonderTurbo)  
 **领域**: 3D生成与编辑  
-**关键词**: 实时3D场景生成、高斯溅射、深度补全、扩散蒸馏、交互式生成
+**关键词**: 实时3D场景生成、高斯溅射、深度补全、扩散蒸馏、交互式生成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AP-OOD: Attention Pooling for Out-of-Distribution Detection
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06031](https://arxiv.org/abs/2602.06031)  
 **代码**: [https://github.com/ml-jku/ap-ood](https://github.com/ml-jku/ap-ood)  
 **领域**: 安全  
 **关键词**: 分布外检测, 注意力池化, Mahalanobis距离, token级信息, 语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/)  
 
 ## 一句话总结
 提出AP-OOD，将Mahalanobis距离的均值池化替换为可学习的注意力池化，解决了均值池化丢失token级异常信息的问题，在文本OOD检测中将XSUM摘要的FPR95从27.84%降至4.67%，支持无监督到半监督的平滑过渡。

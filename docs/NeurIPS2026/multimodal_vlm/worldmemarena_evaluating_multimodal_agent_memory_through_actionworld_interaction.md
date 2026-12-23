@@ -13,19 +13,19 @@ tags:
   - "智能体执行"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WorldMemArena: Evaluating Multimodal Agent Memory Through Action–World Interaction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/](https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29341](https://arxiv.org/abs/2605.29341)  
 **OpenReview**: [https://openreview.net/forum?id=o06F424mDf](https://openreview.net/forum?id=o06F424mDf)  
 **论文**: [https://arxiv.org/abs/2605.29341](https://arxiv.org/abs/2605.29341)  
 **代码**: [https://github.com/WorldMemArena/WorldMemArena](https://github.com/WorldMemArena/WorldMemArena)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态智能体记忆, 动作-环境交互回环, 生命周期诊断, 终身演化, 智能体执行
+**关键词**: 多模态智能体记忆, 动作-环境交互回环, 生命周期诊断, 终身演化, 智能体执行  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/](https://papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/)  
 
 ## 一句话总结
 提出了 WorldMemArena 基准，将多模态智能体记忆形式化为涵盖写入、维护、检索和使用四阶段的“动作-环境交互回环”，通过 461 个多会话任务与细粒度金标证据链，首次系统解耦并对比了长上下文、人工设计记忆与 Harness 自主管理记忆三大范式。

@@ -13,17 +13,17 @@ tags:
   - "块稀疏注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Addressing Corpus Knowledge Poisoning Attacks on RAG Using Sparse Attention
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1399/](https://aclanthology.org/2026.emnlp-main.1399/)  
 **代码**: [https://github.com/sagiede/SDAG](https://github.com/sagiede/SDAG)  
 **领域**: 安全  
-**关键词**: 检索增强生成 (RAG), 知识投毒攻击, 稀疏注意力, 解码器大模型, 块稀疏注意力
+**关键词**: 检索增强生成 (RAG), 知识投毒攻击, 稀疏注意力, 解码器大模型, 块稀疏注意力  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/)  
 
 ## 一句话总结
 

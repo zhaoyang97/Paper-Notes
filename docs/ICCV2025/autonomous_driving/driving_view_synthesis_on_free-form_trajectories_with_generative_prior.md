@@ -14,17 +14,17 @@ tags:
   - "图像修复"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DriveX: Driving View Synthesis on Free-form Trajectories with Generative Prior
 
-**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01717](https://arxiv.org/abs/2412.01717)  
 **代码**: [https://fudan-zvg.github.io/DriveX](https://fudan-zvg.github.io/DriveX)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶仿真, 自由轨迹视图合成, 3D高斯, 视频扩散, 生成先验蒸馏, Inpainting修复
+**关键词**: 自动驾驶仿真, 自由轨迹视图合成, 3D高斯, 视频扩散, 生成先验蒸馏, Inpainting修复  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/)  
 
 ## 一句话总结
 提出驾驶视图合成框架DriveX，通过渐进式地将视频扩散模型的生成先验蒸馏到3DGS表示中——设计inpainting-based视频修复任务来生成新轨迹伪标注，迭代优化3D重建，实现自由轨迹上的高质量实时渲染。

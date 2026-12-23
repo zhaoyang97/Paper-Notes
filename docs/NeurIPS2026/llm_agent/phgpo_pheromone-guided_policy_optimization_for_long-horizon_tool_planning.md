@@ -13,18 +13,18 @@ tags:
   - "智能体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhGPO: Pheromone-Guided Policy Optimization for Long-Horizon Tool Planning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/](https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.13691](https://arxiv.org/abs/2602.13691)  
 **OpenReview**: [https://openreview.net/forum?id=sAUmVeY7RI](https://openreview.net/forum?id=sAUmVeY7RI)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 工具规划, 强化学习, 蚁群算法, 信息素先验, 智能体
+**关键词**: 工具规划, 强化学习, 蚁群算法, 信息素先验, 智能体  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/](https://papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/)  
 
 ## 一句话总结
 受蚁群算法启发，PhGPO 将历史成功工具调用轨迹显式蒸馏为 MCP 转移图上的信息素先验，通过挥发与任务检索动态更新，并在 GRPO 框架下引导采样与递进策略优化，显著提升长程多步工具规划的成功率与采样效率。

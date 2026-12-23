@@ -13,16 +13,16 @@ tags:
   - "免训练解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Text Following: Repairable Arbitration Reversals in Audio-Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/](https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1088/)  
 **领域**: 音频/语音  
-**关键词**: 音频语言模型, 跨模态冲突, 证据仲裁, 激活修补, 免训练解码
+**关键词**: 音频语言模型, 跨模态冲突, 证据仲裁, 激活修补, 免训练解码  
+**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/](https://papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/)  
 
 ## 一句话总结
 针对音频语言模型在图文/音文冲突下盲目顺从文本的仲裁反转失效，本文提出一种免训练的门控反事实对数校正算法 GACL，通过因果激活修补定位到答案边界残差流的表征位移，在严格忠实度预算下显著挽救音频遵循决策。

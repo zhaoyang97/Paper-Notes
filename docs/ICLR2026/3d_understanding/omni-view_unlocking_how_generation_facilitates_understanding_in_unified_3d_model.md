@@ -13,17 +13,17 @@ tags:
   - "多视图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.07222](https://arxiv.org/abs/2511.07222)  
 **代码**: [https://github.com/AIDC-AI/Omni-View](https://github.com/AIDC-AI/Omni-View)  
 **领域**: 3D表示与场景理解  
-**关键词**: 统一理解与生成, 3D场景理解, 新视角合成, 空间推理, 多视图
+**关键词**: 统一理解与生成, 3D场景理解, 新视角合成, 空间推理, 多视图  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/)  
 
 ## 一句话总结
 构建统一的3D场景理解与生成模型 Omni-View，通过纹理模块（新视角合成）和几何模块（深度/位姿估计）的生成能力增强理解性能，在 VSI-Bench 上达到 55.4 分超越所有现有专用3D理解模型。

@@ -12,17 +12,17 @@ tags:
   - "信念收缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Belief Contraction in Dynamic Epistemic Logic
 
-**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31861](https://arxiv.org/abs/2606.31861)  
 **代码**: 无  
 **领域**: 逻辑推理 / 认知逻辑  
-**关键词**: 信念修正, 动态认知逻辑, 对冲公开宣告, Kripke模型, 信念收缩
+**关键词**: 信念修正, 动态认知逻辑, 对冲公开宣告, Kripke模型, 信念收缩  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 本文在标准Kripke模型上定义了一种基于加边（而非删边）的信念收缩操作，用于建模对冲公开宣告导致的信念撤销，并给出了完整的公理化系统HPAL及其推广到私有宣告场景的广义动态认知逻辑GDEL。

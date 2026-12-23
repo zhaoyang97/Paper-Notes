@@ -13,17 +13,17 @@ tags:
   - "多智能体上下文管理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EntityBench: Towards Entity-Consistent Long-Range Multi-Shot Video Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15199](https://arxiv.org/abs/2605.15199)  
 **代码**: [https://github.com/catherinehe99/EntityBench](https://github.com/catherinehe99/EntityBench)  
 **领域**: 视频生成  
-**关键词**: 多镜头视频生成、长程实体一致性、基准评测、记忆增强生成、多智能体上下文管理
+**关键词**: 多镜头视频生成、长程实体一致性、基准评测、记忆增强生成、多智能体上下文管理  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/)  
 
 ## 一句话总结
 针对多镜头长程叙事视频生成中跨镜头角色、物体与场景漂移的瓶颈，本文构建了包含 140 个长故事剧集（2,491 个镜头）、支持显式逐镜头实体排期的基准 EntityBench，提出涵盖单镜头质量、提示词遵循度与跨镜头一致性的三支柱评测框架（51 项指标与保真度门控），并设计了基于前置实体记忆库的免微调系统 EntityMem。

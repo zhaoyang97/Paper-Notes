@@ -14,17 +14,17 @@ tags:
   - "大语言模型推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gradients Know What Outcomes Don’t: Unlocking Reinforcement Learning for LLM Reasoning with Gradient-Aligned Rewards
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.594/)  
 **代码**: [https://github.com/LQgdwind/GAR](https://github.com/LQgdwind/GAR)  
 **领域**: LLM推理  
-**关键词**: 强化学习, 梯度对齐奖励, 过程监督, RLVR, 大语言模型推理
+**关键词**: 强化学习, 梯度对齐奖励, 过程监督, RLVR, 大语言模型推理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/)  
 
 ## 一句话总结
 针对结果验证强化学习（RLVR）中正确轨迹奖励扁平无法区分推理优劣的问题，本文提出梯度对齐奖励（GAR），通过输出投影层截断反向传播提取 rollout 与专家思维链锚点的梯度表征并计算余弦相似度，以不到 9% 的训练耗时开销为正确解提供密集且语义结构感知的过程奖励。

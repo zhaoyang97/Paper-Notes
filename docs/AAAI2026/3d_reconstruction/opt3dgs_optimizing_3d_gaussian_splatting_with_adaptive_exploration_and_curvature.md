@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Opt3DGS: Optimizing 3D Gaussian Splatting with Adaptive Exploration and Curvature-Aware Exploitation
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13571](https://arxiv.org/abs/2511.13571)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 非凸优化, 随机梯度朗日万动力学, 拟牛顿法, 新视角合成
+**关键词**: 3D高斯泼溅, 非凸优化, 随机梯度朗日万动力学, 拟牛顿法, 新视角合成  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/)  
 
 ## 一句话总结
 

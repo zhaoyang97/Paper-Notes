@@ -13,17 +13,17 @@ tags:
   - "粒子梯度流"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Vertical Sliced Wasserstein Distances for Meta-Measures
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20743](https://arxiv.org/abs/2610.20743)  
 **OpenReview**: [https://openreview.net/forum?id=dyRAZ3n57Z](https://openreview.net/forum?id=dyRAZ3n57Z)  
 **领域**: 优化/理论  
-**关键词**: 元测度, 最优传输, 切片 Wasserstein 距离, 高斯过程, 粒子梯度流
+**关键词**: 元测度, 最优传输, 切片 Wasserstein 距离, 高斯过程, 粒子梯度流  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/)  
 
 ## 一句话总结
 本文提出面向「分布的分布」（元测度）的垂直切片 Wasserstein 距离（VSW），通过高斯过程采样连续测试函数将每个内层测度直接投影为标量后再做外层一维最优传输，在保证严格度量性、弱收敛拓扑等价与无维统计收敛率的同时，免去内层 OT 与分位数构建，在点云、图像块与形状分类等任务上较 DSW 提速 2.3–5.7 倍并支持显式粒子梯度流优化。

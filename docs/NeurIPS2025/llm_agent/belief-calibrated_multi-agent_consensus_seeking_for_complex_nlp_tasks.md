@@ -13,17 +13,17 @@ tags:
   - "LLM协作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Belief-Calibrated Multi-Agent Consensus Seeking for Complex NLP Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06307](https://arxiv.org/abs/2510.06307)  
 **代码**: [https://github.com/dengwentao99/BCCS](https://github.com/dengwentao99/BCCS)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 共识机制, 信念校准, 协作推理, LLM协作
+**关键词**: 多智能体系统, 共识机制, 信念校准, 协作推理, LLM协作  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/)  
 
 ## 一句话总结
 提出 Belief-Calibrated Consensus Seeking (BCCS) 框架，通过引入信念（belief）校准的共识判断、冲突感知的协作者分配和领导者选择三个模块，让多智能体系统在复杂NLP任务上达成更稳定的共识，在 MATH 和 MMLU 上的困难任务分别提升 2.23% 和 3.95%。

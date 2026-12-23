@@ -13,17 +13,17 @@ tags:
   - "置信度过滤"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PCDreamer: Point Cloud Completion Through Multi-view Diffusion Priors
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19036](https://arxiv.org/abs/2411.19036)  
 **代码**: [https://gsw-d.github.io/PCDreamer/](https://gsw-d.github.io/PCDreamer/)  
 **领域**: 3D生成与编辑  
-**关键词**: 点云补全, 多视图扩散先验, 多模态融合, 形状巩固, 置信度过滤
+**关键词**: 点云补全, 多视图扩散先验, 多模态融合, 形状巩固, 置信度过滤  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/)  
 
 ## 一句话总结
 

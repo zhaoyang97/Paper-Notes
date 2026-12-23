@@ -13,18 +13,18 @@ tags:
   - "自动驾驶仿真"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving
 
-**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15112](https://arxiv.org/abs/2610.15112)  
 **OpenReview**: [https://openreview.net/forum?id=4hJ82iauw9](https://openreview.net/forum?id=4hJ82iauw9)  
 **论文**: [Project Page](https://silence-ai423.github.io/Drive3R/)  
 **领域**: 自动驾驶  
-**关键词**: 视觉几何基础模型, 块级流式推理, 稠密 3D 重建, 置信度重锚定, 自动驾驶仿真
+**关键词**: 视觉几何基础模型, 块级流式推理, 稠密 3D 重建, 置信度重锚定, 自动驾驶仿真  
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/)  
 
 ## 一句话总结
 Drive3R 提出一种面向长时程自动驾驶视频流的块级流式几何基础模型，通过块内双向、块间 KV 缓存因果注意力与置信度感知的动态 $\mathrm{SE}(3)$ 重锚定机制，在保持在线流式可扩展性的同时显著抑制尺度漂移与轨迹断裂，在 nuScenes、Waymo 与 KITTI 上全面超越离线、逐帧流式与分块对齐基线。

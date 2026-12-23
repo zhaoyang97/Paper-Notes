@@ -8,15 +8,15 @@ tags:
   - "图像生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalization of Diffusion Models Arises with a Balanced Representation Space
 
-**网页版**: [https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.20963](https://arxiv.org/abs/2512.20963)  
 **领域**: 图像生成 / 扩散模型理论  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
 
 ## 一句话总结
 本文是扩散模型泛化理论领域的重要突破。通过分析两层非线性 ReLU DAE 的最优解，统一刻画了记忆化和泛化两种行为模式，并创造性地从表征空间的角度提供了一个以表征为中心的泛化理解。理论结论在 EDM、DiT 和 Stable Diffusion v1.4 上获得了一致的实验验证，且催生了两个实用应用：记忆化检测和可控编辑。理论的深度与实用性兼备。

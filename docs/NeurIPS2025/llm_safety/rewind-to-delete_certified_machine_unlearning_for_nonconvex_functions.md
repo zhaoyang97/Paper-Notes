@@ -13,17 +13,17 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rewind-to-Delete: Certified Machine Unlearning for Nonconvex Functions
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.09778](https://arxiv.org/abs/2409.09778)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 机器遗忘, 差分隐私, 非凸优化, 认证遗忘, 隐私保护
+**关键词**: 机器遗忘, 差分隐私, 非凸优化, 认证遗忘, 隐私保护  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/)  
 
 ## 一句话总结
 本文提出R2D（Rewind-to-Delete），首个适用于一般非凸损失函数的一阶、黑盒认证机器遗忘算法，通过"回溯"到训练过程中的较早检查点再对保留数据执行梯度下降来实现数据删除，同时提供(ε,δ)认证遗忘保证和隐私-效用-效率的理论权衡。

@@ -13,17 +13,17 @@ tags:
   - "碰撞处理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gaussian-Augmented Physics Simulation and System Identification with Complex Colliders
 
-**网页版**: [https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06846](https://arxiv.org/abs/2511.06846)  
 **代码**: [有](https://as-diffmpm.github.io)  
 **领域**: 物理/科学计算  
-**关键词**: 可微物理模拟, 系统辨识, Material Point Method, 3D Gaussian Splatting, 碰撞处理
+**关键词**: 可微物理模拟, 系统辨识, Material Point Method, 3D Gaussian Splatting, 碰撞处理  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/)  
 
 ## 一句话总结
 

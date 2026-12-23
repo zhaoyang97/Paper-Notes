@@ -13,17 +13,17 @@ tags:
   - "个性化 RLHF"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Federated Variational Preference Alignment with Gumbel-Softmax Prior for Personalized User Preferences
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30873](https://arxiv.org/abs/2605.30873)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 联邦偏好对齐、变分推断、Gumbel-Softmax 混合先验、后验崩溃、个性化 RLHF
+**关键词**: 联邦偏好对齐、变分推断、Gumbel-Softmax 混合先验、后验崩溃、个性化 RLHF  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/)  
 
 ## 一句话总结
 本文提出 FedVPA-GP：在联邦学习的隐私约束下，用"客户端混合先验 + Gumbel-Softmax 可学习权重 + 正交原型损失"把每个客户端的偏好建模成一个连续隐变量 $z$，从根上修掉了把 VPL 直接搬到 FL 时遭遇的"后验崩溃"，使一个奖励模型可以在 helpful 与 harmless 这两种冲突偏好之间动态切换。

@@ -13,17 +13,17 @@ tags:
   - "解耦现象"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding Reliability in LLM-based Human Behavior Simulation
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1269/)  
 **代码**: [Project Page](https://yupei-wang.github.io/understand_reliability/)  
 **领域**: LLM 推理  
-**关键词**: 人类行为模拟, 可靠性评测, 画像条件化, 群体分布对齐, 解耦现象
+**关键词**: 人类行为模拟, 可靠性评测, 画像条件化, 群体分布对齐, 解耦现象  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/)  
 
 ## 一句话总结
 本文提出大语言模型人类行为模拟的三层可靠性诊断框架 ReliMap，将模拟解构为基底分布、画像条件化与群体聚合三层级，并在模型容量、画像完整度与群体覆盖度三维空间下联合评测个体精度（R1）与群体对齐（R2），揭示了个体准确率提升无法直接迁移至群体分布对齐的根本解耦现象。

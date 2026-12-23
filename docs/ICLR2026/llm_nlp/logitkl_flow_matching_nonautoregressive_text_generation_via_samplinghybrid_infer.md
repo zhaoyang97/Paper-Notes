@@ -13,17 +13,17 @@ tags:
   - "Iterative Sampling"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Logit-KL Flow Matching：用采样-混合推理做非自回归文本生成
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=scgtQSpROE](https://openreview.net/forum?id=scgtQSpROE)  
 **代码**: 待确认  
 **领域**: LLM 其他  
 **关键词**: Non-Autoregressive Generation, Conditional Flow Matching, KL Geodesic, Logit Interpolation, Iterative Sampling  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/)  
 
 ## 一句话总结
 本文用"logit 空间的线性插值"（等价于 simplex 上的 KL 测地线）作为离散流匹配的路径，证明了最大化条件似然恰好恢复出流匹配的速度场，并配上一套"去噪-再加噪"的迭代采样器和混合推理方案，在非自回归文本/代码生成上显著刷低困惑度、刷高 BLEU。

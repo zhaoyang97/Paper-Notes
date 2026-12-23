@@ -13,17 +13,17 @@ tags:
   - "benchmark"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Benchmarking and Learning Multi-Dimensional Quality Evaluator for Text-to-3D Generation
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.11170](https://arxiv.org/abs/2412.11170)  
 **代码**: [https://mate-3d.github.io/](https://mate-3d.github.io/)  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D生成, 质量评估, 多维度评价, 超网络, benchmark
+**关键词**: 文本到3D生成, 质量评估, 多维度评价, 超网络, benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/)  
 
 ## 一句话总结
 构建了包含1280个文本生成3D模型的多维度基准MATE-3D（8类prompt × 8种方法 × 4维评分 × 21名标注者），并提出基于超网络的多维度质量评估器HyperScore，通过条件特征融合和自适应映射在所有评估维度上超越现有指标。

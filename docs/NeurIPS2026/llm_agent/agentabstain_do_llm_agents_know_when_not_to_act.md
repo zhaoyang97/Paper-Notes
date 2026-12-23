@@ -14,18 +14,18 @@ tags:
   - "不可逆动作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentAbstain: Do LLM Agents Know When Not to Act?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.10059](https://arxiv.org/abs/2607.10059)  
 **论文**: [https://arxiv.org/abs/2607.10059](https://arxiv.org/abs/2607.10059)  
 **代码**: [https://agentabstain.github.io](https://agentabstain.github.io)  
 **领域**: LLM Agent  
-**关键词**: 智能体弃权, 工具调用安全, 评估基准, 任务配对评估, 不可逆动作
+**关键词**: 智能体弃权, 工具调用安全, 评估基准, 任务配对评估, 不可逆动作  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/)  
 
 ## 一句话总结
 提出了首个针对工具调用型智能体的系统性弃权评测基准 AgentAbstain 与自动化合成管线 AbstainGen，构建了覆盖执行前与运行时 8 类弃权场景的 263 组受控配对任务，评测 17 款前沿模型发现即便是最优模型配对准确率也仅为 59.5%，并揭示了智能体执行能力与弃权克制能力在统计上相互独立的严峻鸿沟。

@@ -13,16 +13,16 @@ tags:
   - "抓放规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements
 
-**网页版**: [https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.04581](https://arxiv.org/abs/2612.04581)  
 **领域**: 机器人  
 **关键词**: 桌面整理、机器人重排、空间关系、度量配准、抓放规划  
+**网页版**: [https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/)  
 
 ## 一句话总结
 

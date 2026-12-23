@@ -13,17 +13,17 @@ tags:
   - "交互轨迹"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10404](https://arxiv.org/abs/2612.10404)  
 **代码**: [https://warren118.github.io/rail-project/](https://warren118.github.io/rail-project/)  
 **领域**: LLM Agent  
 **关键词**: 多智能体系统、认知偏差、双锚点、提示归因、交互轨迹  
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/)  
 
 ## 一句话总结
 

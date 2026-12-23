@@ -14,17 +14,17 @@ tags:
   - "多智能体评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Litmus: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/](https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10779](https://arxiv.org/abs/2605.10779)  
 **代码**: [https://github.com/alienzhang19961005/LITMUS](https://github.com/alienzhang19961005/LITMUS)  
 **领域**: LLM Agent  
 **关键词**: 智能体安全、行为越狱、执行幻觉、操作系统基准、多智能体评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/](https://papernotes.org/NeurIPS2026/llm_agent/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/)  
 
 ## 一句话总结
 

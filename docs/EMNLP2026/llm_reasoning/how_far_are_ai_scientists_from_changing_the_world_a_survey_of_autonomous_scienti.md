@@ -13,16 +13,16 @@ tags:
   - "能力演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Far Are AI Scientists from Changing the World? A Survey of Autonomous Scientific Discovery
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/](https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1285/)  
 **领域**: LLM推理  
-**关键词**: AI科学家, 自主科学发现, 闭环推理研究, 可审计证据链, 能力演化
+**关键词**: AI科学家, 自主科学发现, 闭环推理研究, 可审计证据链, 能力演化  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/](https://papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/)  
 
 ## 一句话总结
 

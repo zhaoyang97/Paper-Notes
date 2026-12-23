@@ -13,17 +13,17 @@ tags:
   - "前馈3D模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PAGE-4D: VGGT-4D Perception via Disentangled Pose and Geometry Estimation
 
-**网页版**: [https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nfmzp5PBzr](https://openreview.net/forum?id=Nfmzp5PBzr)  
 **代码**: 待确认（论文称提供 necessary code 与 demo）  
 **领域**: 几何匹配与定位  
-**关键词**: 动态场景重建, VGGT, 相机位姿估计, 动态感知掩码, 前馈3D模型
+**关键词**: 动态场景重建, VGGT, 相机位姿估计, 动态感知掩码, 前馈3D模型  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/)  
 
 ## 一句话总结
 PAGE-4D 给前馈式 3D 基础模型 VGGT 接上一个「动态感知聚合器」，用一张自监督学出来的动态掩码把运动信息按任务拆开——估位姿时压制它、重几何时放大它——只微调中间 10 层就让 VGGT 在动态场景的位姿、深度和点云重建上全面超过原版。

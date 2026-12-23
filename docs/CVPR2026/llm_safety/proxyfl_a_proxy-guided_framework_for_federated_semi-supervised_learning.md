@@ -13,17 +13,17 @@ tags:
   - "伪标签"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ProxyFL: A Proxy-Guided Framework for Federated Semi-Supervised Learning
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21078](https://arxiv.org/abs/2602.21078)  
 **代码**: [DuowenC/FSSLlib](https://github.com/DuowenC/FSSLlib)  
 **领域**: 安全  
-**关键词**: 联邦学习, 半监督学习, 数据异质性, 代理学习, 伪标签
+**关键词**: 联邦学习, 半监督学习, 数据异质性, 代理学习, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/)  
 
 ## 一句话总结
 

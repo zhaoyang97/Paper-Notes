@@ -13,17 +13,17 @@ tags:
   - "最近发展区"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance
 
-**网页版**: [https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.10336](https://arxiv.org/abs/2612.10336)  
 **代码**: [https://github.com/HyeonGyu-Kang/LPR-Diff.git](https://github.com/HyeonGyu-Kang/LPR-Diff.git)  
 **领域**: 推荐系统  
 **关键词**: 学习路径推荐、离散扩散、知识追踪、先修关系、最近发展区  
+**网页版**: [https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/)  
 
 ## 一句话总结
 

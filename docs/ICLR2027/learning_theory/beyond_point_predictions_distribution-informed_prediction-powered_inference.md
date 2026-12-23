@@ -13,17 +13,17 @@ tags:
   - "交叉拟合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32006](https://arxiv.org/abs/2609.32006)  
 **OpenReview**: [https://openreview.net/forum?id=vRGJ2l85DH](https://openreview.net/forum?id=vRGJ2l85DH)  
 **领域**: 学习理论  
-**关键词**: 预测驱动推断, 预测分布, 估计方程, 矩阵校准, 交叉拟合
+**关键词**: 预测驱动推断, 预测分布, 估计方程, 矩阵校准, 交叉拟合  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/)  
 
 ## 一句话总结
 本文提出分布感知的预测驱动推断框架 DiPPI，通过将预测系统输出的完整预测分布（而非单一均值或众数点预测）编码为低维特征，结合三折交叉拟合与矩阵校准来估计条件得分函数，在保证渐近无偏与正学习（不劣于纯标注估计）的前提下，进一步缩小估计方差与置信区间宽度。

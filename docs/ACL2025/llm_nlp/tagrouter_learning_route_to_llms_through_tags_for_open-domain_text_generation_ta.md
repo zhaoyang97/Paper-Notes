@@ -13,17 +13,17 @@ tags:
   - "open-domain generation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TagRouter: Learning Route to LLMs through Tags for Open-Domain Text Generation Tasks
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12473](https://arxiv.org/abs/2506.12473)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: model routing, tag generation, LLM ensemble, cost-efficient inference, open-domain generation
+**关键词**: model routing, tag generation, LLM ensemble, cost-efficient inference, open-domain generation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/)  
 
 ## 一句话总结
 这篇论文提出 TagRouter，用一个小型标签生成器把开放域文本生成请求先压缩成一组语义标签，再基于标签统计每个候选 LLM 的相对优势并进行路由，从而在不重新训练路由器的前提下，把多模型系统的接受率做得比单个大模型更高，同时显著降低推理成本。

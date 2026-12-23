@@ -13,17 +13,17 @@ tags:
   - "并行解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Predict, Don’t Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/](https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/)  
 **会议**: EMNLP 2026  
 **论文**: https://aclanthology.org/2026.emnlp-main.1053/  
 **代码**: [https://github.com/Hsu1023/PILL](https://github.com/Hsu1023/PILL)  
 **领域**: LLM 其他  
-**关键词**: 扩散语言模型, 文本填空, 自适应长度生成, 探测器, 并行解码
+**关键词**: 扩散语言模型, 文本填空, 自适应长度生成, 探测器, 并行解码  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/](https://papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/)  
 
 ## 一句话总结
 针对扩散语言模型（DLM）做文本填空时必须预设掩码长度且传统动态搜索开销巨大的难题，本文提出 PILL 框架，仅需两个额外前向传播（轻量隐状态长度探测 + 块因果事后选择）并结合免额外开销的多槽位位置内插并行解码，在完全无需预设初始长度的前提下全面超越 SOTA。

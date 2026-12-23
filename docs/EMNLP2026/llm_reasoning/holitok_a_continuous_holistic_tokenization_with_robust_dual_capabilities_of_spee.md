@@ -14,17 +14,17 @@ tags:
   - "AR+DiT架构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HoliTok: A Continuous Holistic Tokenization with Robust Dual Capabilities of Speech Generation and Understanding
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/](https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1308/)  
 **代码**: [https://github.com/bovod-sjtu/HoliTok](https://github.com/bovod-sjtu/HoliTok)  
 **领域**: 音频/语音  
-**关键词**: 语音分词器, 连续隐空间, 统一生成与理解, 渐进式训练, AR+DiT架构
+**关键词**: 语音分词器, 连续隐空间, 统一生成与理解, 渐进式训练, AR+DiT架构  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/](https://papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/)  
 
 ## 一句话总结
 本文提出面向多模态统一生成与理解的连续语音分词器 HoliTok，将 48 kHz 音频压缩为 25 Hz 的 128 维连续表征，并通过三阶段渐进式训练在保持高保真波形重建的同时注入多粒度语义与多任务语言监督，在共享 AR+DiT 架构下首次打破统一语音生成与识别之间的表征妥协。

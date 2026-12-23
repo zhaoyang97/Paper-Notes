@@ -7,12 +7,10 @@ tags:
   - "3D表示与场景理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Disentangling Instance and Scene Contexts for 3D Semantic Scene Completion
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/)  
 
 ## 论文信息
 
@@ -21,6 +19,7 @@ tags:
 - **代码**: [https://github.com/Enyu-Liu/DISC](https://github.com/Enyu-Liu/DISC)
 - **领域**: 3D 感知 / 语义场景补全
 - **关键词**: semantic scene completion, BEV, instance-scene disentanglement, dual-stream, autonomous driving
+- **网页版**: [https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/)
 
 ## 一句话总结
 

@@ -14,17 +14,17 @@ tags:
   - "实时语义建图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Online Language Splatting
 
-**网页版**: [https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09447](https://arxiv.org/abs/2503.09447)  
 **代码**: [https://saimouli.github.io/onlineLang](https://saimouli.github.io/onlineLang)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D Gaussian Splatting, SLAM, 开放词汇, 语言特征嵌入, CLIP, 实时语义建图
+**关键词**: 3D Gaussian Splatting, SLAM, 开放词汇, 语言特征嵌入, CLIP, 实时语义建图  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/)  
 
 ## 一句话总结
 

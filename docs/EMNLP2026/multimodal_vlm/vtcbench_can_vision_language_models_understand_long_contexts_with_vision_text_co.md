@@ -12,17 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VTCBench: Can Vision-Language Models Understand Long Contexts with Vision-Text Compression?
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.145/)  
 **代码**: [https://moenupa.github.io/VTCBench/](https://moenupa.github.io/VTCBench/)  
 **领域**: 多模态 VLM  
-**关键词**: 视觉-文本压缩, 视觉语言模型, 长上下文理解, 关联推理, 上下文光学压缩
+**关键词**: 视觉-文本压缩, 视觉语言模型, 长上下文理解, 关联推理, 上下文光学压缩  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/)  
 
 ## 一句话总结
 

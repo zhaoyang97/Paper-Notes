@@ -7,12 +7,10 @@ tags:
   - "机器人"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GaussianProperty: Integrating Physical Properties to 3D Gaussians with LMMs
-
-**网页版**: [https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/](https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://Gaussian-Property.github.io)
 - **领域**: 3D视觉
 - **关键词**: 3D Gaussian Splatting, 物理属性估计, 大型多模态模型, 机器人抓取, 动态仿真
+- **网页版**: [https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/](https://papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/)
 
 ## 一句话总结
 GaussianProperty 提出了一个免训练框架，利用 SAM 分割和 GPT-4V 识别能力，通过全局-局部推理模块和多视角投票策略，将物理属性（密度、弹性模量、摩擦系数等）赋予 3D Gaussians，支持物理仿真和机器人抓取两大下游任务。

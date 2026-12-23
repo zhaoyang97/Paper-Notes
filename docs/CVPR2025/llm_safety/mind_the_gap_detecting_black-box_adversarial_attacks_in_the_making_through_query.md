@@ -13,17 +13,17 @@ tags:
   - "状态化防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mind the Gap: Detecting Black-box Adversarial Attacks in the Making through Query Update Analysis
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02986](https://arxiv.org/abs/2503.02986)  
 **代码**: [https://github.com/jpark04-qub/GWAD](https://github.com/jpark04-qub/GWAD)  
 **领域**: 安全  
-**关键词**: 对抗攻击检测, 黑盒攻击, 查询分析, Delta相似度, 状态化防御
+**关键词**: 对抗攻击检测, 黑盒攻击, 查询分析, Delta相似度, 状态化防御  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/)  
 
 ## 一句话总结
 

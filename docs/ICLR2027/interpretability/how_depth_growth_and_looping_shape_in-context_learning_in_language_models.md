@@ -13,17 +13,17 @@ tags:
   - "函数向量头"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Depth Growth and Looping Shape In-Context Learning in Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31421](https://arxiv.org/abs/2610.31421)  
 **OpenReview**: [https://openreview.net/forum?id=MOIKCu9eSG](https://openreview.net/forum?id=MOIKCu9eSG)  
 **领域**: 可解释性  
-**关键词**: 上下文学习, 深度生长, 循环 Transformer, 归纳头, 函数向量头
+**关键词**: 上下文学习, 深度生长, 循环 Transformer, 归纳头, 函数向量头  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/)  
 
 ## 一句话总结
 本文系统剖析了深度生长（LIDAS/MIDAS）与循环复用（Looped Transformer）两类跨层计算复用范式如何塑造大语言模型的上下文学习（ICL）：在 360M–3B 预训练语言模型与 RegBench/Omniglot 受控任务上证实二者共享偏向上下文学习的归纳偏置（更早涌现、更强保持、对长上下文与少样本增益更大），并通过注意力头谱系追踪与均值消融揭示其机制根源在于层复制将早期归纳头沿深度传播并放大了模型对归纳头的因果依赖。

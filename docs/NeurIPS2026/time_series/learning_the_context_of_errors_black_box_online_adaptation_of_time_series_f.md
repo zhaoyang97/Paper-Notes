@@ -13,17 +13,17 @@ tags:
   - "贝叶斯更新"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning the Context of Errors: Black-Box Online Adaptation of Time Series Foundation Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14222](https://arxiv.org/abs/2606.14222)  
 **代码**: [https://github.com/Fifthky/ORCA](https://github.com/Fifthky/ORCA)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 黑盒在线自适应, 误差上下文, 玻尔兹曼路由, 贝叶斯更新
+**关键词**: 时间序列基础模型, 黑盒在线自适应, 误差上下文, 玻尔兹曼路由, 贝叶斯更新  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/)  
 
 ## 一句话总结
 针对时序基础模型（TSFM）走向商业化闭源API后无法访问模型参数与内部梯度的困境，本文提出仅依赖外部输入输出接口的黑盒在线自适应框架ORCA，通过学习以历史输入和基础预测为条件的误差上下文分布，并结合结构化偏置线性适配器、带衰减经验回放与玻尔兹曼路由机制，在5个最新SOTA基础模型与8个基准数据集上取得了稳健的残差修正效果。

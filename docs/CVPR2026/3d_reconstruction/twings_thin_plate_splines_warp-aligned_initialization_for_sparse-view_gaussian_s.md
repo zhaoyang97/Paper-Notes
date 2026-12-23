@@ -13,17 +13,17 @@ tags:
   - "非刚性配准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TWINGS: Thin Plate Splines Warp-aligned Initialization for Sparse-View Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/](https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.22069](https://arxiv.org/abs/2605.22069)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角、3D高斯泼溅、薄板样条、点云初始化、非刚性配准
+**关键词**: 稀疏视角、3D高斯泼溅、薄板样条、点云初始化、非刚性配准  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/](https://papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/)  
 
 ## 一句话总结
 TWINGS 用薄板样条（TPS）把单目深度反投影出来的稠密点云，非刚性地对齐到多视角三角化出的稀疏 3D 控制点上，再在控制点附近采样得到稠密且几何精确的初始点云，作为即插即用模块喂给 3DGS，在 DTU / LLFF / Mip-NeRF360 的极稀疏视角下显著超过现有方法（DTU 3-view PSNR 21.52，比次优高 1.6+ dB）。

@@ -13,17 +13,17 @@ tags:
   - "人机协作写作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Frankentext: Stitching Random Text Fragments into Long-Form Narratives
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.18128](https://arxiv.org/abs/2505.18128)  
 **代码**: [GitHub](https://github.com/chtmp223/Frankentext)  
 **领域**: LLM 其他  
-**关键词**: AIGC检测, 混合作者归因, 可控文本生成, AI文本检测器, 人机协作写作
+**关键词**: AIGC检测, 混合作者归因, 可控文本生成, AI文本检测器, 人机协作写作  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/)  
 
 ## 一句话总结
 

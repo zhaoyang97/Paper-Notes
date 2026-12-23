@@ -13,17 +13,17 @@ tags:
   - "实时渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gaussian Eigen Models for Human Heads
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.04545](https://arxiv.org/abs/2407.04545)  
 **代码**: [https://zielon.github.io/gem/](https://zielon.github.io/gem/) (项目页，代码将公开)  
 **领域**: 人体理解  
-**关键词**: Gaussian人头建模, 特征基蒸馏, 线性形变模型, 跨人reenactment, 实时渲染
+**关键词**: Gaussian人头建模, 特征基蒸馏, 线性形变模型, 跨人reenactment, 实时渲染  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/)  
 
 ## 一句话总结
 提出 Gaussian Eigen Models (GEM)，通过 PCA 将高质量 CNN-based Gaussian Avatar 蒸馏为轻量级线性特征基表示，仅需低维系数的线性组合即可生成面部动画，实现高质量、超轻量（7MB起）和超快速（200+ fps）的可动画头像，并支持从单目视频的实时跨人表情驱动。

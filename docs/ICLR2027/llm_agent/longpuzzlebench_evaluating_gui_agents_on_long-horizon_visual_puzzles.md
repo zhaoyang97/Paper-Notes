@@ -13,18 +13,18 @@ tags:
   - "因果诊断"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34769](https://arxiv.org/abs/2609.34769)  
 **OpenReview**: [https://openreview.net/forum?id=V83SUr7fnZ](https://openreview.net/forum?id=V83SUr7fnZ)  
 **代码**: [https://github.com/AzureStarz/LongPuzzleBench](https://github.com/AzureStarz/LongPuzzleBench)  
 **领域**: LLM Agent  
-**关键词**: GUI 智能体, 长程视觉推理, 视觉解谜基准, 死局恢复, 因果诊断
+**关键词**: GUI 智能体, 长程视觉推理, 视觉解谜基准, 死局恢复, 因果诊断  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/)  
 
 ## 一句话总结
 本文提出包含 6 款视觉解谜游戏、114 个关卡的原生 GUI 基准 LongPuzzleBench，并在 14 个智能体与四组受控状态干预中揭示了当前模型的核心短板：它们依据眼前的可见进展而非未来保留的可行空间来决策，导致在长程强耦合任务上频繁陷入静默死局且难以自我恢复。

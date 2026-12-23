@@ -13,17 +13,17 @@ tags:
   - "概率估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Steering Diffusion Models to Rare Events with Sequential Monte Carlo
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08652](https://arxiv.org/abs/2610.08652)  
 **OpenReview**: [https://openreview.net/forum?id=8k8TDJiXMj](https://openreview.net/forum?id=8k8TDJiXMj)  
 **领域**: 优化/理论  
-**关键词**: 扩散模型, 稀有事件采样, 序贯蒙特卡洛, 推理时引导, 概率估计
+**关键词**: 扩散模型, 稀有事件采样, 序贯蒙特卡洛, 推理时引导, 概率估计  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/)  
 
 ## 一句话总结
 本文提出 DireSMC，利用预训练扩散模型自带的去噪退火链构造序贯蒙特卡洛采样器，结合高斯 CDF 平滑奖励与 Tweedie 闭式前瞻引导，在单次去噪过程中同时生成稀有事件样本并给出无偏概率估计，在气候仿真器上的 $10^{-3}$ 至 $10^{-5}$ 级极端复合事件中相对朴素蒙特卡洛取得 $9\times$ 至 $1413\times$ 的净加速。

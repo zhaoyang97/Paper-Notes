@@ -12,17 +12,17 @@ tags:
   - "技能演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10920](https://arxiv.org/abs/2612.10920)  
 **代码**: [https://github.com/bj-jin/MemMESC](https://github.com/bj-jin/MemMESC)  
 **领域**: LLM 其他  
 **关键词**: 多模态情感支持对话、情绪图式、长期对话记忆、技能演化  
+**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/)  
 
 ## 一句话总结
 

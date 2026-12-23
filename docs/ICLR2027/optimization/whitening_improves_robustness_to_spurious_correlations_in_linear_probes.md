@@ -13,17 +13,17 @@ tags:
   - "最大间隔分类器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Whitening Improves Robustness to Spurious Correlations in Linear Probes
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39177](https://arxiv.org/abs/2609.39177)  
 **OpenReview**: [https://openreview.net/forum?id=jyS8W0bWJR](https://openreview.net/forum?id=jyS8W0bWJR)  
 **领域**: 优化/理论  
-**关键词**: 线性探针, 白化, 伪相关性, 简单性偏置, 最大间隔分类器
+**关键词**: 线性探针, 白化, 伪相关性, 简单性偏置, 最大间隔分类器  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/)  
 
 ## 一句话总结
 本文从最大间隔分类器与 $\ell_2$ 正则化逻辑回归的协方差谱结构出发，证明线性探针天生偏向经验协方差矩阵的大特征值方向（即简单性偏置），并提出在拟合线性探针前使用非线性收缩白化预处理，无需任何分组标签或伪相关性先验即可显著提升多组伪相关性基准上的最差组鲁棒性。

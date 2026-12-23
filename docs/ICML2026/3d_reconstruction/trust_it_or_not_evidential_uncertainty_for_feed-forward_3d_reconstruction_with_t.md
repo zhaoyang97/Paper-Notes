@@ -13,17 +13,17 @@ tags:
   - "几何基础模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Trust3R: Evidential Uncertainty for Feed-Forward 3D Reconstruction
 
-**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19539](https://arxiv.org/abs/2605.19539)  
 **代码**: https://trust3r-z.github.io/  
 **领域**: 重建与渲染  
-**关键词**: 证据学习, 不确定性量化, 3D重建, 点图, 几何基础模型
+**关键词**: 证据学习, 不确定性量化, 3D重建, 点图, 几何基础模型  
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/)  
 
 ## 一句话总结
 Trust3R 为 MASt3R 等 feed-forward 3D 重建模型引入概率化证据学习框架，用 Normal-Inverse-Wishart 先验为每个 3D 点预测闭形式多元 Student-t 分布，取代启发式置信度，单遍前向推理就能输出概率可解释的逐点不确定性，并在 ScanNet++ 上 AURC 降低 25%、AUSE 降低 41%。

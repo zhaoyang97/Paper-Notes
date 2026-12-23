@@ -13,17 +13,17 @@ tags:
   - "置信度聚合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18583](https://arxiv.org/abs/2610.18583)  
 **OpenReview**: [https://openreview.net/forum?id=3jRtNUf9T6](https://openreview.net/forum?id=3jRtNUf9T6)  
 **领域**: LLM 推理  
-**关键词**: 测试时扩展, 成对比较, Logit 调整, 自一致性, 置信度聚合
+**关键词**: 测试时扩展, 成对比较, Logit 调整, 自一致性, 置信度聚合  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/)  
 
 ## 一句话总结
 受社会选择理论中 Condorcet 原则启发，本文提出即插即用的成对引导 Logit 调整框架（PGLA），通过对不同候选答案支持路径的置信度进行跨组两两比较，并以 KL 正则化将其闭式融入任意投票分布，在 10 个推理与代码基准及 7 个 1.7B–32B 模型上平均提升约 2% 准确率，同时支持降低 50%–75% 采样开销的在线早停。

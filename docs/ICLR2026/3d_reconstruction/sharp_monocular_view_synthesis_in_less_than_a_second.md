@@ -13,17 +13,17 @@ tags:
   - "feedforward"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sharp Monocular View Synthesis in Less Than a Second
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.10685](https://arxiv.org/abs/2512.10685)  
 **代码**: [github.com/apple/ml-sharp](https://github.com/apple/ml-sharp)  
 **领域**: 重建与渲染  
-**关键词**: view synthesis, 3D Gaussian splatting, monocular depth, real-time rendering, feedforward
+**关键词**: view synthesis, 3D Gaussian splatting, monocular depth, real-time rendering, feedforward  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/)  
 
 ## 一句话总结
 

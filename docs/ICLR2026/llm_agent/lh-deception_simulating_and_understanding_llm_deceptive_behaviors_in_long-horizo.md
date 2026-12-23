@@ -13,17 +13,17 @@ tags:
   - "deception chain"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03999](https://arxiv.org/abs/2510.03999)  
 **代码**: [github](https://github.com/deeplearning-wisc/LongHorizonDeception)  
 **领域**: LLM Agent  
-**关键词**: LLM deception, long-horizon interaction, multi-agent simulation, trust erosion, deception chain
+**关键词**: LLM deception, long-horizon interaction, multi-agent simulation, trust erosion, deception chain  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/)  
 
 ## 一句话总结
 

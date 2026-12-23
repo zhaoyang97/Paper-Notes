@@ -13,17 +13,17 @@ tags:
   - "难负例槽特化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MARS: What Retrieval Signals Are Hidden in Multimodal Large Language Models for Text-Video Retrieval?
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/](https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1347/)  
 **代码**: [https://github.com/sejong-rcv/MARS](https://github.com/sejong-rcv/MARS)  
 **领域**: LLM推理  
-**关键词**: 文本-视频检索, 多模态大语言模型, 多层特征融合, 自适应表征槽, 难负例槽特化
+**关键词**: 文本-视频检索, 多模态大语言模型, 多层特征融合, 自适应表征槽, 难负例槽特化  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/](https://papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/)  
 
 ## 一句话总结
 

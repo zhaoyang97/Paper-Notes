@@ -13,17 +13,17 @@ tags:
   - "可解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Internal Value Alignment in Large Language Models through Controlled Value Vector Activation
 
-**网页版**: [https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.11316](https://arxiv.org/abs/2507.11316)  
 **代码**: [https://github.com/hr-jin/ConVA](https://github.com/hr-jin/ConVA)  
 **领域**: LLM对齐/安全  
-**关键词**: 价值对齐, 激活工程, 价值向量, Schwartz价值理论, 可解释性
+**关键词**: 价值对齐, 激活工程, 价值向量, Schwartz价值理论, 可解释性  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/)  
 
 ## 一句话总结
 提出 ConVA（Controlled Value Vector Activation）框架，通过上下文控制的数据集精准识别 LLM 隐空间中的价值向量，并用门控最小扰动机制在推理时激活目标价值，在 Schwartz 10 种基本价值上实现平均 29.6% 的控制成功率提升，同时保持 97%+ 的文本流畅度和通用能力。激活过程无需微调。

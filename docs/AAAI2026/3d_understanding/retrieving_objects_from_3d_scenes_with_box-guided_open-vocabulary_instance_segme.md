@@ -13,17 +13,17 @@ tags:
   - "2D-to-3D提升"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Retrieving Objects from 3D Scenes with Box-Guided Open-Vocabulary Instance Segmentation
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.19088](https://arxiv.org/abs/2512.19088)  
 **代码**: [https://github.com/ndkhanh360/BoxOVIS](https://github.com/ndkhanh360/BoxOVIS)  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词汇3D实例分割, 3D目标检索, 超点, YOLO-World, 2D-to-3D提升
+**关键词**: 开放词汇3D实例分割, 3D目标检索, 超点, YOLO-World, 2D-to-3D提升  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/)  
 
 ## 一句话总结
 

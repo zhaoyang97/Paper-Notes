@@ -14,17 +14,17 @@ tags:
   - "离线轨迹预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Language-Conditioned World Modeling for Visual Navigation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/)  
 **会议**: NeurIPS 2026（任务元数据标注 Oral / 0.36%；未独立核实官方录用等级及统计口径）  
 **arXiv**: [2603.26741v2](https://arxiv.org/abs/2603.26741)  
 **代码**: [https://github.com/UWMILab/LCVN](https://github.com/UWMILab/LCVN)  
 **领域**: 机器人/具身智能  
 **关键词**: 语言条件导航、世界模型、潜空间想象、演员–评论家、离线轨迹预测  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/)  
 
 ## 一句话总结
 

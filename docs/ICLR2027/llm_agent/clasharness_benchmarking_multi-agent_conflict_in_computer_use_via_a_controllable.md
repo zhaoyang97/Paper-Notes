@@ -13,18 +13,18 @@ tags:
   - "协调协议"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19128](https://arxiv.org/abs/2610.19128)  
 **OpenReview**: [https://openreview.net/forum?id=zlF4nBSJba](https://openreview.net/forum?id=zlF4nBSJba)  
 **代码**: [https://github.com/google-research/CLASHarness](https://github.com/google-research/CLASHarness)  
 **领域**: LLM Agent  
-**关键词**: 多智能体冲突、计算机使用、可控基准生成、多模态证据锚定、协调协议
+**关键词**: 多智能体冲突、计算机使用、可控基准生成、多模态证据锚定、协调协议  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/)  
 
 ## 一句话总结
 本文提出可控且可验证的多智能体冲突场景生成框架 CLASHarness 及配套的 600 轮多模态计算机使用基准，通过渲染前真值预提交与参考轨迹编译校验保证任务 100% 可解，并在 15 个前沿模型上揭示了盲信误导、执行落差与收尾协议普遍失效三大瓶颈。

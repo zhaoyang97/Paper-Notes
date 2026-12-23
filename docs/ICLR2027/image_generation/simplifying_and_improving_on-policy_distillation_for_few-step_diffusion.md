@@ -13,17 +13,17 @@ tags:
   - "教师排斥正则"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Simplifying and Improving On-Policy Distillation for Few-Step Diffusion
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/](https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18472](https://arxiv.org/abs/2610.18472)  
 **OpenReview**: [https://openreview.net/forum?id=Gw5ySwdrU1](https://openreview.net/forum?id=Gw5ySwdrU1)  
 **领域**: 图像生成  
-**关键词**: 少步扩散蒸馏, 在策略蒸馏, 速度匹配, 代理路径, 教师排斥正则
+**关键词**: 少步扩散蒸馏, 在策略蒸馏, 速度匹配, 代理路径, 教师排斥正则  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/](https://papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/)  
 
 ## 一句话总结
 本文提出完全基于回归的在策略少步扩散蒸馏框架 SMD，在直接速度匹配基线上引入仅用于训练的零积分残差分支 Pivot 与弱教师排斥项，在不改动学生模型结构与推理流程的前提下，在 4-NFE 下覆盖图像、编辑、3D、视频与 33B 音视频联合生成并超越多项强基线与多步教师。

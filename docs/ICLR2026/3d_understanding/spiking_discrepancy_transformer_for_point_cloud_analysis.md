@@ -13,17 +13,17 @@ tags:
   - "能效"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Spiking Discrepancy Transformer for Point Cloud Analysis
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Brnh0aNFn](https://openreview.net/forum?id=7Brnh0aNFn)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 脉冲神经网络, 点云分析, Spiking Transformer, 脉冲差异注意力, 能效
+**关键词**: 脉冲神经网络, 点云分析, Spiking Transformer, 脉冲差异注意力, 能效  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）做点云分析时"点积注意力抹平边缘、且难以同时建模局部与全局"的痛点，本文提出用脉冲序列之间的**差异（discrepancy）**代替点积相似度作为注意力，配合一个把坐标注入初始膜电位的空间感知脉冲神经元，搭出层次化的 Spiking Discrepancy Transformer，在 SNN 阵营中取得 SOTA，且能耗只有 ANN SOTA 的百分之几。

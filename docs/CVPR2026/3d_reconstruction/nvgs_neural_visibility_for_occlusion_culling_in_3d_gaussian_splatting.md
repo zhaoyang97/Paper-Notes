@@ -13,17 +13,17 @@ tags:
   - "大规模渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NVGS: Neural Visibility for Occlusion Culling in 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zoomers_NVGS_Neural_Visibility_for_Occlusion_Culling_in_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://brent-zoomers.github.io/nvgs/ (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 遮挡剔除, 神经可见性, 实例化光栅化, 大规模渲染
+**关键词**: 3D高斯泼溅, 遮挡剔除, 神经可见性, 实例化光栅化, 大规模渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/)  
 
 ## 一句话总结
 NVGS 把每个 3DGS 资产里所有高斯的"视点相关可见性"蒸馏进一个共享小 MLP，在光栅化前查询它来丢弃被遮挡的高斯，再配上一个只对存活高斯做实例化的光栅化器，让由上亿高斯组成的复合场景在实时帧率下渲染，同时把显存压到 V3DG 的约四分之一、画质反而更高。

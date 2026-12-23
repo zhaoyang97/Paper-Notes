@@ -13,17 +13,17 @@ tags:
   - "深度一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MV3DIS: Multi-View Mask Matching via 3D Guides for Zero-Shot 3D Instance Segmentation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/zybjn/MV3DIS  
 **领域**: 3D表示与场景理解  
-**关键词**: 零样本3D实例分割, 多视角一致性, SAM, 掩码匹配, 深度一致性
+**关键词**: 零样本3D实例分割, 多视角一致性, SAM, 掩码匹配, 深度一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/)  
 
 ## 一句话总结
 MV3DIS 把"粗 3D 分割块的投影"当作跨视角的公共参照来匹配并筛选 SAM 产生的 2D 掩码，再用一致的 2D 掩码反过来精修 3D 实例，从而在不依赖视频跟踪、不需要任何 3D 标注的前提下，把零样本 3D 实例分割的 mAP 在 ScanNetV2 上推到 38.5（超过前 SOTA 4.5）。

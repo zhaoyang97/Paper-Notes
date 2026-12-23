@@ -13,17 +13,17 @@ tags:
   - "可见性预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ray-Distance Volume Rendering for Neural Scene Reconstruction
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/](https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.15524](https://arxiv.org/abs/2408.15524)  
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 室内场景重建, 神经隐式表面, SRDF, 体渲染, 可见性预测  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/](https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)  
 
 ## 一句话总结
 

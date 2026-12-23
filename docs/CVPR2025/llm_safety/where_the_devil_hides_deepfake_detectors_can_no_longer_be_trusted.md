@@ -13,17 +13,17 @@ tags:
   - "对抗安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Where the Devil Hides: Deepfake Detectors Can No Longer Be Trusted
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.08255](https://arxiv.org/abs/2505.08255)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 后门攻击, Deepfake检测, 密码控制触发器, 数据投毒, 对抗安全
+**关键词**: 后门攻击, Deepfake检测, 密码控制触发器, 数据投毒, 对抗安全  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/)  
 
 ## 一句话总结
 

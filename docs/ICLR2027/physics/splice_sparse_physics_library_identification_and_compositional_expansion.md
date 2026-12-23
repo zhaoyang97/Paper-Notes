@@ -13,18 +13,18 @@ tags:
   - "偏微分方程仿真"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPLICE: Sparse Physics Library Identification and Compositional Expansion
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17029](https://arxiv.org/abs/2610.17029)  
 **OpenReview**: [https://openreview.net/forum?id=5T8G04HDYa](https://openreview.net/forum?id=5T8G04HDYa)  
 **代码**: [https://github.com/LucasStill/SPLICE](https://github.com/LucasStill/SPLICE)  
 **领域**: 物理/科学计算  
-**关键词**: 神经算子分裂, 物理机制发现, 稀疏凸优化, 组合泛化, 偏微分方程仿真
+**关键词**: 神经算子分裂, 物理机制发现, 稀疏凸优化, 组合泛化, 偏微分方程仿真  
+**网页版**: [https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/)  
 
 ## 一句话总结
 本文提出无标签物理算子库发现与扩展框架 SPLICE，通过交替求解凸非负最小二乘权重分配与多步滚动潜码优化，从多种物理机制同时作用的无标签混合轨迹中适配并重播生长神经算子，再用独立参考求解器对学到的算子做事后物理身份识别，在 1D 混合 PDE（5/5 机制恢复、95.0% 活跃机制选择准确率）和 2D 耦合 Navier-Stokes（NRMSE 0.139，优于纯机制监督库 0.159）上实现了接近甚至超越监督算子库的零样本组合仿真。

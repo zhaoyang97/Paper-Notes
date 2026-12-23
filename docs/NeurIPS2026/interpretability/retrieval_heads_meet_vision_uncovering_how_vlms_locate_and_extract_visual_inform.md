@@ -13,16 +13,16 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Retrieval Heads Meet Vision: Uncovering How VLMs Locate and Extract Visual Information
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.27417](https://arxiv.org/abs/2608.27417)  
 **领域**: 可解释性  
 **关键词**: 视觉语言模型, 视觉检索头, 机制可解释性, 视觉定位, 因果分析  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/)  
 
 ## 一句话总结
 本文系统揭示了视觉语言模型（VLM）中负责提取视觉信息的机制回路，证明仅占约 1.7%~2.6% 的“视觉检索头（VRH）”是模型将文本指代绑定到图像对应区域并路由至输出的因果核心，且该机制具有跨模型架构共享与跨视觉推理任务泛化的本质特性。

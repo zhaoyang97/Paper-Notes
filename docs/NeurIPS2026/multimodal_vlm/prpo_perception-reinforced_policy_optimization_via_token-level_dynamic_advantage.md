@@ -13,17 +13,17 @@ tags:
   - "策略优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PRPO: Perception-Reinforced Policy Optimization via Token-Level Dynamic Advantage Reshaping
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/](https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.08708](https://arxiv.org/abs/2606.08708)  
 **OpenReview**: [https://openreview.net/forum?id=EBgHiMRxW5](https://openreview.net/forum?id=EBgHiMRxW5)  
 **领域**: 其他  
-**关键词**: 多模态强化学习, 视觉语言模型, 信用分配, 视觉依赖度, 策略优化
+**关键词**: 多模态强化学习, 视觉语言模型, 信用分配, 视觉依赖度, 策略优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/](https://papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/)  
 
 ## 一句话总结
 针对多模态推理中关键感知 token 稀疏且被语言先验淹没的粗粒度信用分配痛点，提出感知强化策略优化（PRPO），通过强弱扰动联合量化鲁棒视觉依赖度（RVD），并结合 S 型突触激活曲线动态重塑 token 级优势函数，显著提升 LVLM 的视觉对齐与复杂多模态推理能力。

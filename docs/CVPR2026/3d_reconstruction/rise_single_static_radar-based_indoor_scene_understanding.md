@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RISE: Single Static Radar-based Indoor Scene Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_RISE_Single_Static_Radar-based_Indoor_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: https://rise-cvpr.github.io  
 **领域**: 重建与渲染  
-**关键词**: 毫米波雷达, 室内场景理解, 多径反射, 布局重建, 扩散模型
+**关键词**: 毫米波雷达, 室内场景理解, 多径反射, 布局重建, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/)  
 
 ## 一句话总结
 RISE 用一台**固定不动**的毫米波雷达，把传统被当噪声丢掉的"多径鬼影"反过来当几何线索，配合双角度信号增强（BAME）和仿真到真实的层次扩散（SRHD），首次实现单静态雷达下的室内墙体布局重建 + 家具检测，Chamfer 距离比 SOTA 降 60%（到 16 cm），家具检测 IoU 达 58%。

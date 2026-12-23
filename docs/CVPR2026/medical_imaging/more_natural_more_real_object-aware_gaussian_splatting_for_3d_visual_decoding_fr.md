@@ -13,17 +13,17 @@ tags:
   - "神经解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # More Natural, More Real: Object-aware Gaussian Splatting for 3D Visual Decoding from Human Brain
 
-**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_More_Natural_More_Real_Object-aware_Gaussian_Splatting_for_3D_Visual_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 脑信号解码, 3D高斯泼溅(3DGS), fMRI/EEG, 多视角一致性, 神经解码
+**关键词**: 脑信号解码, 3D高斯泼溅(3DGS), fMRI/EEG, 多视角一致性, 神经解码  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/)  
 
 ## 一句话总结
 BrainGS 是首个基于 3D 高斯泼溅（3DGS）的脑信号→3D 物体重建框架：用时空融合网络编码 fMRI/EEG，用多属性控制器把脑信号按视觉-语义-颜色三类锚点解耦对齐，再用多视角稳定器追踪并校正物体视角变化，最终在 fMRI/EEG-3D 数据集上把重建保真度刷到 SOTA（fMRI 2.936 FPD / 0.202 LPIPS）。

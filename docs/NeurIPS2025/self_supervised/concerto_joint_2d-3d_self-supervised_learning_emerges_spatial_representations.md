@@ -13,18 +13,18 @@ tags:
   - "场景理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Concerto: Joint 2D-3D Self-Supervised Learning Emerges Spatial Representations
 
-**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23607](https://arxiv.org/abs/2510.23607)  
 **代码**: [pointcept.github.io/Concerto](https://pointcept.github.io/Concerto)  
 **领域**: 自监督学习  
 **关键词**: 自监督学习, 点云, 2D-3D 跨模态, 联合嵌入预测, 场景理解  
 **机构**: 港大 (Hengshuang Zhao 组), 中文大学, 哈工大(深圳)  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "消费级GPU"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DynamicInfer: Runtime-Aware Sparse Offloading for LLMs Inference on a Consumer-Grade GPU
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CvjmvjlczZ](https://openreview.net/forum?id=CvjmvjlczZ)  
 **代码**: 未确认  
 **领域**: LLM效率  
 **关键词**: 稀疏激活, 模型卸载, LLM推理, 动态调度, 消费级GPU  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
 
 ## 一句话总结
 DynamicInfer 面向显存不足的消费级 GPU，把 LLM FFN 神经元按运行时激活模式在 CPU/GPU 之间动态调度，并用跨层预测、分层神经元缓存和负载感知阈值让更多真正会被用到的神经元落到 GPU 上，最终在保持精度基本不变的前提下比 llama.cpp 和 PowerInfer 明显加速。

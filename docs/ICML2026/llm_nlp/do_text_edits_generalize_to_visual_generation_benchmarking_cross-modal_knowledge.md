@@ -12,17 +12,17 @@ tags:
   - "条件通路"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do Text Edits Generalize to Visual Generation? Benchmarking Cross-Modal Knowledge Editing in UMMs
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00477](https://arxiv.org/abs/2606.00477)  
 **代码**: https://github.com/gxx27/UniKE (有)  
 **领域**: LLM 其他  
-**关键词**: 知识编辑、跨模态迁移、统一多模态模型、推理增强、条件通路
+**关键词**: 知识编辑、跨模态迁移、统一多模态模型、推理增强、条件通路  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/)  
 
 ## 一句话总结
 本文提出 UniKE——首个面向统一多模态模型 (UMM) 的"跨模态知识编辑"基准（2,971 个编辑主体、5,535 条 VQA 可验证实例），系统性地揭示了"文本侧编辑成功率 ~92% 但图像生成 VQA 仅 ~18.5%"的模态鸿沟，并通过"推理增强参数编辑"协议把 VQA 准确率最多拉高 18.6 个百分点，进一步用条件通路上的余弦漂移指标将根因定位到 LLM-to-DiT 投影瓶颈。

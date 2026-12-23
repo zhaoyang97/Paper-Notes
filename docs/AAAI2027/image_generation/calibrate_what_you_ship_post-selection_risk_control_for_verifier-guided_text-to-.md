@@ -12,17 +12,17 @@ tags:
   - "风险控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Calibrate What You SHIP: Post-Selection Risk Control for Verifier-Guided Text-to-Image Generation
 
-**网页版**: [https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2608.21748](https://arxiv.org/abs/2608.21748)  
 **代码**: [https://github.com/xuanhuayin/SHIP](https://github.com/xuanhuayin/SHIP)  
 **领域**: 图像生成  
 **关键词**: 文本到图像、选择后校准、顺序停止、风险控制  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/)  
 
 ## 一句话总结
 

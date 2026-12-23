@@ -14,17 +14,17 @@ tags:
   - "3D高斯溅射"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OpenFly: A Comprehensive Platform for Aerial Vision-Language Navigation
 
-**网页版**: [https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.18041](https://arxiv.org/abs/2502.18041)  
 **代码**: 有(开源)  
 **领域**: 机器人  
-**关键词**: 空中VLN, 无人机导航, 多渲染引擎, 自动数据生成, 关键帧感知, 3D高斯溅射
+**关键词**: 空中VLN, 无人机导航, 多渲染引擎, 自动数据生成, 关键帧感知, 3D高斯溅射  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/)  
 
 ## 一句话总结
 

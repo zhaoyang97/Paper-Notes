@@ -13,17 +13,17 @@ tags:
   - "NeRF"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sat3DGen: Comprehensive Street-level 3D Scene Generation from Single Satellite Image
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E7JzkZCofa](https://openreview.net/forum?id=E7JzkZCofa)  
 **代码**: https://github.com/qianmingduowan/Sat3DGen  
 **领域**: 重建与渲染  
 **关键词**: 卫星图生成3D、街景合成、前馈image-to-3D、几何先验、NeRF  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/)  
 
 ## 一句话总结
 给定一张俯视卫星图，Sat3DGen 在前馈 tri-plane NeRF 框架上注入三类几何约束（重力密度先验、卫星视深度先验、边界空间 token）外加全景转透视的视角增训，把街景 3D 的几何 RMSE 从 6.76m 降到 5.20m，同时让渲染 FID 从 ~40 降到 19。

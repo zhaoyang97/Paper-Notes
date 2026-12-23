@@ -13,17 +13,17 @@ tags:
   - "互斥多抽头"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Optimal Coding for I-ToF under Practical Sensor Constraints
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Revisiting_Optimal_Coding_for_I-ToF_under_Practical_Sensor_Constraints_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 间接飞行时间, 编码方案, 深度方差, 硬件约束, 互斥多抽头
+**关键词**: 间接飞行时间, 编码方案, 深度方差, 硬件约束, 互斥多抽头  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/)  
 
 ## 一句话总结
 这篇论文把 I-ToF 相机在真实噪声模型下的深度误差推成一个可计算的「深度方差度量」，再把峰值功率、带宽、二值波形、互斥多抽头这些硬件约束直接折进编码方案的设计阶段，从而能在被约束压缩后的可行空间里直接搜索出最优编码方案——搜出的两套方案（高/低 SNR 各一套）在仿真和真实商用传感器上都稳稳超过 Hamiltonian 和 double ramp。

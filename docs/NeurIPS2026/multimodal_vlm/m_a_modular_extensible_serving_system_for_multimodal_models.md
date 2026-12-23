@@ -13,18 +13,18 @@ tags:
   - "异构硬件放置"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # M*: A Modular, Extensible, Serving System for Multimodal Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.12688](https://arxiv.org/abs/2606.12688)  
 **OpenReview**: [https://openreview.net/forum?id=xwpS322agK](https://openreview.net/forum?id=xwpS322agK)  
 **代码**: [https://github.com/vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态推理系统, 计算图抽象, 游走图 (Walk Graph), 级联模型部署, 异构硬件放置
+**关键词**: 多模态推理系统, 计算图抽象, 游走图 (Walk Graph), 级联模型部署, 异构硬件放置  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/)  
 
 ## 一句话总结
 针对传统自回归服务框架难以承载复合多模态模型多样化计算拓扑的瓶颈，提出将多模态推理形式化为计算图遍历的通用服务系统 M*，通过 Walk Graph 抽象与细粒度分布式运行时实现了任意循环、并行分支及流式传输的高效调度与物理放置。

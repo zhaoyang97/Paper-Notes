@@ -13,18 +13,18 @@ tags:
   - "无监督结构指标"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bridging Academia and Industry: A Comprehensive Benchmark for Attributed Graph Clustering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08519](https://arxiv.org/abs/2602.08519)  
 **OpenReview**: [https://openreview.net/forum?id=qBpyipVo0p](https://openreview.net/forum?id=qBpyipVo0p)  
 **代码**: [https://github.com/Cloudy1225/PyAGC](https://github.com/Cloudy1225/PyAGC)  
 **领域**: 图学习  
-**关键词**: 属性图聚类、基准评测、工业图学习、可扩展性、无监督结构指标
+**关键词**: 属性图聚类、基准评测、工业图学习、可扩展性、无监督结构指标  
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/)  
 
 ## 一句话总结
 提出工业级属性图聚类基准与开源库 PyAGC，将经典与前沿聚类算法统一在“编码-聚类-优化”范式下，通过邻居采样与小批量化打破全图内存墙，在跨越 5 个数量级（最高达 1.11 亿节点）的 12 个数据集上揭示了学术界与工业界在异质性、表格特征与无监督评测上的巨大断层。

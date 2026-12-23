@@ -13,16 +13,16 @@ tags:
   - "三次正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How to Cure Newton for Unlearning Neural Networks? An Empirical Study from the Hessian Perspective
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dHz2LBCyTh](https://openreview.net/forum?id=dHz2LBCyTh)  
 **领域**: 安全  
-**关键词**: 机器遗忘, 二阶遗忘, 牛顿法, Hessian 退化, 三次正则化
+**关键词**: 机器遗忘, 二阶遗忘, 牛顿法, Hessian 退化, 三次正则化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/)  
 
 ## 一句话总结
 本文发现牛顿型二阶遗忘（Newton unlearning）在真实神经网络/LLM 上会因 Hessian 退化（大量零/负特征值）而失效，提出基于三次正则化的 CuReNU 及其随机 Hessian-free 变体 CuReNUS，能自动确定阻尼因子 $\gamma$、保证收敛到二阶驻点，并在批量与序列遗忘乃至 LLM 规模上达到与 SOTA 经验方法相当的遗忘效果。

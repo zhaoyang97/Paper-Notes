@@ -7,12 +7,10 @@ tags:
   - "3D生成与编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Repurposing 2D Diffusion Models with Gaussian Atlas for 3D Generation
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/)  
 
 ## 元信息
 - **会议**: ICCV 2025
@@ -20,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://cs.stanford.edu/~xtiange/projects/gaussianatlas)
 - **领域**: 3D生成 · 扩散模型
 - **关键词**: 3D高斯, 2D扩散模型迁移, Gaussian Atlas, 大规模数据集, 文本到3D
+- **网页版**: [https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/)
 
 ## 一句话总结
 提出 Gaussian Atlas 表示法，将无序3D高斯通过最优传输映射到球面再展平为规整2D网格，从而直接微调预训练2D Latent Diffusion模型实现高质量文本到3D生成。

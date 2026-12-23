@@ -13,17 +13,17 @@ tags:
   - "语义分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PointCNN++: Performant Convolution on Native Points
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/](https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PointCNN_Performant_Convolution_on_Native_Points_CVPR_2026_paper.html)  
 **代码**: https://github.com/ant-research/pointelligence  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云卷积, 稀疏卷积, GPU算子, 点云配准, 语义分割
+**关键词**: 点云卷积, 稀疏卷积, GPU算子, 点云配准, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/](https://papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/)  
 
 ## 一句话总结
 PointCNN++ 把稀疏卷积从"体素"推广到"原生点"——卷积中心直接落在原始高精度坐标上、邻域在连续空间里搜、只在最后一步做局部自适应体素化来配对卷积核，并把整个计算抽象成 MVMR（矩阵-向量乘加归约）问题手写 GPU 核，做到零额外显存，因而在保住几何精度的同时比体素法更省显存、更快，作为骨干"即插即用"地把点云配准（KITTI Recall 99.8%）和语义分割（nuScenes mIoU 78.2%）都刷到 SOTA。

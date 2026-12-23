@@ -13,17 +13,17 @@ tags:
   - "空间-焦距双约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DualFocus: Depth from Focus with Spatio-Focal Dual Variational Constraints
 
-**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21992](https://arxiv.org/abs/2509.21992)  
 **代码**: 未开源  
 **领域**: 深度、法线与立体  
 **关键词**: Depth from Focus, 变分约束, 焦距堆栈, 深度估计, 空间-焦距双约束  
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/)  
 
 ## 一句话总结
 

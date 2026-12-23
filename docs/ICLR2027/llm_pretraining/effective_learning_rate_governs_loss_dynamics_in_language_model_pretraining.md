@@ -13,16 +13,16 @@ tags:
   - "延迟加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24814](https://arxiv.org/abs/2608.24814)  
 **领域**: 预训练  
-**关键词**: 有效学习率, 范数控制, 泛函缩放律, 损失动力学, 延迟加速
+**关键词**: 有效学习率, 范数控制, 泛函缩放律, 损失动力学, 延迟加速  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/)  
 
 ## 一句话总结
 本文揭示了语言模型预训练中的「有效学习率（ELR）坍缩」宏观规律：只要匹配学习率与参数范数的比值（ELR），不同学习率调度和范数控制策略下的训练损失轨迹就会在 $10^{-3}$ 量级上重合，并借此实现了泛函缩放律跨范数控制方法的零重拟合迁移以及对「延迟加速」现象的定量解释与主动调控。

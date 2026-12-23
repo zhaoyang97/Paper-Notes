@@ -13,18 +13,18 @@ tags:
   - "SVD杠杆度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PACE: A Proxy for Agentic Capability Evaluation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.02032](https://arxiv.org/abs/2607.02032)  
 **OpenReview**: [https://openreview.net/forum?id=tkOFdQaXLa](https://openreview.net/forum?id=tkOFdQaXLa)  
 **代码**: [https://github.com/neulab/pace](https://github.com/neulab/pace)  
 **领域**: LLM Agent  
 **关键词**: 智能体评测、代理基准、能力预测、子集选择、SVD杠杆度  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/)  
 
 ## 一句话总结
 PACE 提出了一种基于非智能体原子测试题库构建紧凑代理基准的方法，通过解耦 SVD 杠杆度与目标秩相关性的双路实例选择及 Bootstrap 重采样回归，仅需 100 道低成本静态测试题即可以低于 4% 的平均绝对误差预测模型在昂贵智能体基准上的表现，将评测成本压缩至百分之一以下。

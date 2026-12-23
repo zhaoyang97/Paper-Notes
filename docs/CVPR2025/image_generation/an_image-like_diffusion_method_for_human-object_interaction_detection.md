@@ -9,15 +9,15 @@ tags:
   - 图像生成
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HOI-IDiff: An Image-like Diffusion Method for Human-Object Interaction Detection
 
-**网页版**: [https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/](https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/)  
 **会议**: CVPR 2025  
 **机构**: Lancaster University  
 **关键词**: 人物交互检测、扩散模型、多项式扩散、HOI Image  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/](https://papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/)  
 
 ## 一句话总结
 

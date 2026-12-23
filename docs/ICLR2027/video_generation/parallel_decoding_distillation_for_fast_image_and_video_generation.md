@@ -13,18 +13,18 @@ tags:
   - "无数据蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Parallel Decoding Distillation for Fast Image and Video Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.26004](https://arxiv.org/abs/2607.26004)  
 **OpenReview**: [https://openreview.net/forum?id=mkncGn42Ir](https://openreview.net/forum?id=mkncGn42Ir)  
 **论文**: [Project Page](https://research.nvidia.com/labs/genair/pdd)  
 **领域**: 视频生成  
-**关键词**: 并行解码蒸馏, 流匹配, 少步视频生成, 轨迹蒸馏, 无数据蒸馏
+**关键词**: 并行解码蒸馏, 流匹配, 少步视频生成, 轨迹蒸馏, 无数据蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/)  
 
 ## 一句话总结
 本文提出并行解码蒸馏（PDD），通过让共享骨干接多组线性输出头在单次前向中同时预测连续多个时间区间的平均速度，并用纯回归式的在策略（on-policy）损失对齐教师的 Runge-Kutta 步进，从而无需 VSD/GAN 损失、JVP 或有限差分即可将大规模图像与视频流模型蒸馏为 4-8 步可变 NFE 生成器，在 Wan2.1、LTX-2.3 和 Qwen-Image 上达到 SOTA 质量并显著保留样本多样性与动态幅度。

@@ -13,17 +13,17 @@ tags:
   - "训练免"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance
 
-**网页版**: [https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.01047](https://arxiv.org/abs/2602.01047)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 幻觉缓解, 解码策略, 视觉语言模型, 残差引导, 训练免
+**关键词**: 幻觉缓解, 解码策略, 视觉语言模型, 残差引导, 训练免  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/)  
 
 ## 一句话总结
 提出 Residual Decoding (ResDec)——一种训练免的即插即用解码策略，通过分析历史 token 的 logit 分布中的 U 型 JSD 模式发现语义锚定阶段，聚合该阶段的历史 logits 作为残差引导融入当前解码，以近乎零的额外推理开销有效抑制 LVLM 中的语言先验幻觉。

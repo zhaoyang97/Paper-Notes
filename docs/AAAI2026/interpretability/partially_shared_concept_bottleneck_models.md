@@ -12,17 +12,17 @@ tags:
   - "图像分类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Partially Shared Concept Bottleneck Models
 
-**网页版**: [https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22170](https://arxiv.org/abs/2511.22170)  
 **代码**: [github.com/7494zdl/PS-CBM](https://github.com/7494zdl/PS-CBM)  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 可解释性, 视觉-语言模型, 概念效率, 图像分类
+**关键词**: 概念瓶颈模型, 可解释性, 视觉-语言模型, 概念效率, 图像分类  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
 
 ## 一句话总结
 

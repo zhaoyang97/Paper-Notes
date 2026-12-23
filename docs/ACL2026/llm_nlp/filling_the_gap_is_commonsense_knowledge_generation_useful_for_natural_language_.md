@@ -13,17 +13,17 @@ tags:
   - "选择性知识注入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Filling the Gap: Is Commonsense Knowledge Generation useful for Natural Language Inference?
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.15100](https://arxiv.org/abs/2507.15100)  
 **代码**: 无（论文未提供链接）  
 **领域**: LLM 其他  
-**关键词**: NLI、Commonsense Axiom、SNLI、ANLI、选择性知识注入
+**关键词**: NLI、Commonsense Axiom、SNLI、ANLI、选择性知识注入  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/)  
 
 ## 一句话总结
 论文让 LLM 自己生成连接 premise 和 hypothesis 的自然语言"常识公理"，再用一个"factuality 判官"过滤掉不靠谱的公理只留下高质量的注入回 NLI 提示，结果 Llama-3.1-70B 和 gpt-oss-120b 在 SNLI/ANLI 上准确率提升 1.99-6.88%，并显著减弱了"宁可选 Neutral"的安全偏好。

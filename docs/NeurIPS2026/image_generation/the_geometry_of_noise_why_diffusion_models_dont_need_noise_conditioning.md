@@ -13,17 +13,17 @@ tags:
   - "流匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.18428](https://arxiv.org/abs/2602.18428)  
 **OpenReview**: [https://openreview.net/forum?id=YLJPbabQTH](https://openreview.net/forum?id=YLJPbabQTH)  
 **领域**: 图像生成  
-**关键词**: 扩散模型、自主生成模型、边缘能量、黎曼梯度流、流匹配
+**关键词**: 扩散模型、自主生成模型、边缘能量、黎曼梯度流、流匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/)  
 
 ## 一句话总结
 论文揭示了无噪声条件约束的自主生成模型隐式在边缘能量曲面上执行黎曼梯度流，证明了速度参数化凭借单位增益吸收后验不确定性而天然稳定，破解了无条件扩散动力学在数据流形处的奇异性悖论。

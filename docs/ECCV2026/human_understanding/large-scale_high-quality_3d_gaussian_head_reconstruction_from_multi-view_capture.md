@@ -13,18 +13,18 @@ tags:
   - "前馈网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Large-Scale High-Quality 3D Gaussian Head Reconstruction from Multi-View Captures
 
-**网页版**: [https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.04035](https://arxiv.org/abs/2605.04035)  
 **项目**: [https://apple.github.io/ml-headsup/](https://apple.github.io/ml-headsup/)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 3D高斯泼溅, 头部重建, 多视图, UV参数化, 前馈网络
+**关键词**: 3D高斯泼溅, 头部重建, 多视图, UV参数化, 前馈网络  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/)  
 
 ## 一句话总结
 HeadsUp 提出一种可扩展的前馈式方法，将多相机捕捉的多视图图像通过跨注意力 Transformer 压缩为紧凑 2D 潜变量，再解码到锚定于中性头部模板的 UV 参数化 3D 高斯上，从而将输出高斯数量与输入图像分辨率和视角数解耦，在 10,000+ 人的内部数据集上达到 SOTA 重建质量，且无需测试时优化。

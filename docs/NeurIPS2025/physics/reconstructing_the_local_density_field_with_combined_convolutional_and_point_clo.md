@@ -13,17 +13,17 @@ tags:
   - "特异速度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reconstructing the Local Density Field with Combined Convolutional and Point Cloud Architecture
 
-**网页版**: [https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/)  
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
 **arXiv**: [2510.08573](https://arxiv.org/abs/2510.08573)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: 暗物质密度场重建, U-Net, DeepSets, 点云, 特异速度
+**关键词**: 暗物质密度场重建, U-Net, DeepSets, 点云, 特异速度  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/)  
 
 ## 一句话总结
 提出一种混合卷积（U-Net）与点云（DeepSets）的神经网络架构，用于从暗物质晕的视线方向特异速度重建局部暗物质密度场，在小尺度上显著优于纯卷积和线性重建方法。

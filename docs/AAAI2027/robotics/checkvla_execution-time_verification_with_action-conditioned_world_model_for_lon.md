@@ -13,16 +13,16 @@ tags:
   - "后缀重写"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation
 
-**网页版**: [https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/)  
 **会议**: AAAI 2027（仅据 arXiv v2 作者自报录用，未经官方名单核验）  
 **arXiv**: [2607.26789](https://arxiv.org/abs/2607.26789)  
 **领域**: 机器人  
 **关键词**: 移动操作、视觉语言动作模型、动作条件世界模型、执行时验证、后缀重写  
+**网页版**: [https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/)  
 
 ## 一句话总结
 

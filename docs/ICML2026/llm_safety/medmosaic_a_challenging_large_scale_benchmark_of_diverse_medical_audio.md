@@ -13,17 +13,17 @@ tags:
   - "嵌入式语音 QA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MedMosaic: A Challenging Large Scale Benchmark of Diverse Medical Audio
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00969](https://arxiv.org/abs/2605.00969)  
 **代码**: 样本数据 https://shorturl.at/Lyp33  
 **领域**: 安全  
-**关键词**: 医学音频 QA, 合成临床语音, 多轮推理, 开放式回答, 嵌入式语音 QA
+**关键词**: 医学音频 QA, 合成临床语音, 多轮推理, 开放式回答, 嵌入式语音 QA  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/)  
 
 ## 一句话总结
 MedMosaic 用合成管道构造了一个覆盖生理声 + 真实/合成临床对话的医学音频 QA 基准（46,701 条 QA、10 种问题类型），系统评测 13 个音频/多模态模型，发现即使 Gemini-2.5-Pro 也只能拿到约 68.1% 加权准确率，揭示当代 LALM 在医学音频推理上的根本短板。

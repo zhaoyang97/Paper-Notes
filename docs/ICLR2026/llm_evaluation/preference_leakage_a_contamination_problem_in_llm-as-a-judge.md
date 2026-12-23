@@ -13,17 +13,17 @@ tags:
   - "合成数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Preference Leakage: A Contamination Problem in LLM-as-a-judge
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
 **会议**: ICLR2026  
 **arXiv**: [2502.01534](https://arxiv.org/abs/2502.01534)  
 **代码**: [David-Li0406/Preference-Leakage](https://github.com/David-Li0406/Preference-Leakage)  
 **领域**: LLM评测  
-**关键词**: LLM-as-a-Judge, 偏好泄漏, 数据污染, 评估偏差, 合成数据
+**关键词**: LLM-as-a-Judge, 偏好泄漏, 数据污染, 评估偏差, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "责任归因"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08715](https://arxiv.org/abs/2605.08715)  
 **项目主页**: [https://zbox1005.github.io/agent-foresight/](https://zbox1005.github.io/agent-foresight/)  
 **领域**: 大语言模型智能体  
-**关键词**: 多智能体系统, 在线审计, 早期故障预测, 强化学习, 责任归因
+**关键词**: 多智能体系统, 在线审计, 早期故障预测, 强化学习, 责任归因  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/)  
 
 ## 一句话总结
 本文提出面向多智能体系统的在线审计范式 AgentForesight，通过构建 AFTraj-22K 前缀语料并结合粗到细强化学习训练 7B 审计模型，在轨迹逐步展开时实时捕捉首个决定性错误并归因责任角色，显著优于 GPT-4.1 等闭源大模型。

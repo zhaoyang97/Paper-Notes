@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.07817](https://arxiv.org/abs/2605.07817)  
 **OpenReview**: [https://openreview.net/forum?id=Mmqyvcl3j5](https://openreview.net/forum?id=Mmqyvcl3j5)  
 **领域**: VLM Reasoning  
-**关键词**: 主动视觉, 内部注意力控制, 多模态推理, 高分辨率视觉问答, GRPO
+**关键词**: 主动视觉, 内部注意力控制, 多模态推理, 高分辨率视觉问答, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/)  
 
 ## 一句话总结
 GazeVLM 通过在训练阶段为模型自发生成的 `<LOOK>` 边界框施加可释放的连续注意力抑制偏置，并结合 SFT 与 GRPO 将这种自上而下的空间注意力路由内化到标准 VLM 权重中，在推理时完全关闭外部偏置且无需裁剪重编码即可在 4B 骨干上将 HRBench-4k/8k 提升约 4 个点，并以约 $5\times$ 更少的输出 token 显著超越 7B 缩放智能体。

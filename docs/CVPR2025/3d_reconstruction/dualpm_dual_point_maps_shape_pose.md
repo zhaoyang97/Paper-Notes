@@ -13,17 +13,17 @@ tags:
   - "四足动物"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DualPM: Dual Posed-Canonical Point Maps for 3D Shape and Pose Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04464](https://arxiv.org/abs/2412.04464)  
 **代码**: [https://dualpm.github.io](https://dualpm.github.io)  
 **领域**: 重建与渲染  
-**关键词**: 双点图, 可变形物体重建, 规范空间, 姿态估计, 四足动物
+**关键词**: 双点图, 可变形物体重建, 规范空间, 姿态估计, 四足动物  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_point_maps_shape_pose/)  
 
 ## 一句话总结
 

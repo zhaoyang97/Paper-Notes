@@ -14,18 +14,18 @@ tags:
   - "Common Crawl"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Bitter Lesson for Data Filtering
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19407](https://arxiv.org/abs/2605.19407)  
 **OpenReview**: [https://openreview.net/forum?id=1bGfOCtPWO](https://openreview.net/forum?id=1bGfOCtPWO)  
 **代码**: [https://github.com/chrismohrii/bitter-lesson-data-filtering](https://github.com/chrismohrii/bitter-lesson-data-filtering)  
 **领域**: 预训练  
-**关键词**: 数据过滤, 预训练缩放定律, 苦涩的教训, 噪声鲁棒性, Common Crawl
+**关键词**: 数据过滤, 预训练缩放定律, 苦涩的教训, 噪声鲁棒性, Common Crawl  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/)  
 
 ## 一句话总结
 在对已抽取正文的 Common Crawl 样本进行的预训练实验中，保留整池在算力较低时并不占优，但在模型够大、训练够久时，验证损失可以低于五种受测过滤方案。

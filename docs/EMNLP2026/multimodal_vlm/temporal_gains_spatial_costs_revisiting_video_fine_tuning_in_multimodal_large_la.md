@@ -13,16 +13,16 @@ tags:
   - "混合帧自适应采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Temporal Gains, Spatial Costs: Revisiting Video Fine-Tuning in Multimodal Large Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.114/)  
 **领域**: 多模态视觉语言模型  
-**关键词**: 视频微调, 多模态大模型, 时空表征权衡, 负迁移, 混合帧自适应采样
+**关键词**: 视频微调, 多模态大模型, 时空表征权衡, 负迁移, 混合帧自适应采样  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/)  
 
 ## 一句话总结
 系统揭示并理论证明了多模态大模型在视频微调（Video-SFT）中显著提升时序能力却普遍削弱静态空间感知能力的“时空陷阱”（temporal trap），并提出一种基于指令自适应分配帧预算的 Hybrid-Frame 策略以有效缓解负迁移。

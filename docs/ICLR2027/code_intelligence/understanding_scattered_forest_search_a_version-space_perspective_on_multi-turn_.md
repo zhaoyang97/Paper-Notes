@@ -13,17 +13,17 @@ tags:
   - "修复指令优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding Scattered Forest Search: A Version-Space Perspective on Multi-Turn Program Correction
 
-**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.23989](https://arxiv.org/abs/2604.23989)  
 **OpenReview**: [https://openreview.net/forum?id=4VMmxO5eLl](https://openreview.net/forum?id=4VMmxO5eLl)  
 **领域**: 代码智能  
-**关键词**: 多轮程序修复, 版本空间, 测试时扩展, 蒙特卡洛树搜索, 修复指令优化
+**关键词**: 多轮程序修复, 版本空间, 测试时扩展, 蒙特卡洛树搜索, 修复指令优化  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/)  
 
 ## 一句话总结
 本文借用学习理论中的版本空间框架剖析多轮程序修复方法 Scattered Forest Search（SFS），证明其在有限预算下的搜索行为更接近“固定初始程序、迭代优化修复指令”的宽度优先范式（IRRI）而非深度优先的链式自修正（Line），进而表明无需复杂 MCTS 结构的 IRRI 即可取得与 SFS 相当的 Pass@k 表现且推理开销更低。

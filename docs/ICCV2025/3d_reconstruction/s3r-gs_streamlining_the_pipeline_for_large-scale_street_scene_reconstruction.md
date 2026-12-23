@@ -7,18 +7,17 @@ tags:
   - "重建与渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # S3R-GS: Streamlining the Pipeline for Large-Scale Street Scene Reconstruction
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
 - **arXiv**: [2503.08217](https://arxiv.org/abs/2503.08217)
 - **领域**: 3D视觉
 - **关键词**: 3D Gaussian Splatting, 大规模街景重建, 自动驾驶, 动态场景, 计算效率
+- **网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/)
 
 ## 一句话总结
 S3R-GS 通过识别传统街景重建管线中的三大计算冗余（不必要的局部-全局坐标变换、过多的3D-2D投影、低效的远距离内容渲染），提出实例特定投影、时序可见性过滤和自适应LOD策略，将重建时间降至竞争方法的20%-50%，同时保持SOTA渲染质量。

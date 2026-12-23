@@ -13,17 +13,17 @@ tags:
   - "知识产权保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DeepTracer: Tracing Stolen Model via Deep Coupled Watermarks
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08985](https://arxiv.org/abs/2511.08985)  
 **代码**: [GitHub](https://github.com/yangyunfei16/DeepTracer)  
 **领域**: 安全  
-**关键词**: 模型水印, 模型窃取, 深度耦合水印, 黑盒验证, 知识产权保护
+**关键词**: 模型水印, 模型窃取, 深度耦合水印, 黑盒验证, 知识产权保护  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/)  
 
 ## 一句话总结
 

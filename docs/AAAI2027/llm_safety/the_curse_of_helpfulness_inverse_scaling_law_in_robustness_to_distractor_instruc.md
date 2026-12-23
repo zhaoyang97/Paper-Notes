@@ -13,16 +13,16 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2605.29491](https://arxiv.org/abs/2605.29491)  
 **领域**: 安全  
 **关键词**: 指令鲁棒性、数据与指令分离、逆向缩放、困惑度、强化学习  
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/)  
 
 ## 一句话总结
 

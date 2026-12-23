@@ -13,17 +13,17 @@ tags:
   - "探针评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Feat2GS: Probing Visual Foundation Models with Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09606](https://arxiv.org/abs/2412.09606)  
 **代码**: [https://github.com/fanegg/Feat2GS](https://github.com/fanegg/Feat2GS)  
 **领域**: 可解释性  
-**关键词**: 视觉基础模型, 3D感知, 高斯溅射, 新视角合成, 探针评测
+**关键词**: 视觉基础模型, 3D感知, 高斯溅射, 新视角合成, 探针评测  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出 Feat2GS，一个统一框架，通过将视觉基础模型（VFM）的 2D 特征经轻量级 MLP 读出为 3D 高斯属性，在新视角合成任务上分别探测 VFM 的几何感知和纹理感知能力，无需 3D 真值数据即可在大规模多样数据集上全面评测 10+ 种 VFM 的 3D 意识。

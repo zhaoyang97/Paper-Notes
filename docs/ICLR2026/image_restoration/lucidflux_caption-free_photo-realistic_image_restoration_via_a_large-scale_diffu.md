@@ -12,17 +12,17 @@ tags:
   - "数据筛选"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LucidFlux: Caption-Free Photo-Realistic Image Restoration via a Large-Scale Diffusion Transformer
 
-**网页版**: [https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qrCAGOE483](https://openreview.net/forum?id=qrCAGOE483)  
 **代码**: https://github.com/W2GenAI-Lab/LucidFlux  
 **领域**: 图像恢复  
-**关键词**: 图像恢复, 扩散Transformer, 无字幕语义对齐, Flux.1, 数据筛选
+**关键词**: 图像恢复, 扩散Transformer, 无字幕语义对齐, Flux.1, 数据筛选  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
 
 ## 一句话总结
 LucidFlux 用冻结的 12B Flux.1 大规模扩散 Transformer 做真实图像恢复，通过双分支条件器、时间步-层级自适应调制、SigLIP 无字幕语义对齐和大规模高质量数据筛选，在多项真实与合成退化基准上取得更强的感知质量和语义一致性。

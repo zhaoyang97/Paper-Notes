@@ -5,17 +5,17 @@ tags: [AI Agent, General Agent, Evaluation, Benchmark, MCP, Tool Calling, Code A
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # General Agent Evaluation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22953](https://arxiv.org/abs/2602.22953)  
 **代码**: [https://www.exgentic.ai](https://www.exgentic.ai)  
 **领域**: LLM Agent  
-**关键词**: 通用智能体评估, 统一协议, Exgentic基准框架, 全因子分析, 通用性陷洞
+**关键词**: 通用智能体评估, 统一协议, Exgentic基准框架, 全因子分析, 通用性陷洞  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/)  
 
 ## 一句话总结
 IBM 与 MIT 团队构建了首个通用智能体评估基准 Exgentic 与统一协议 Unified Protocol，在 5 种智能体架构 × 5 款基座模型 × 6 大基准上开展全因子评测，发现顶尖通用智能体在 4/6 领域媲美领域定制专家，但开源模型在特定架构与高维工具空间存在显著的“通用性陷洞”。

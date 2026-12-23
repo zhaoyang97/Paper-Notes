@@ -13,16 +13,16 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling Laws for Mixed Quantization
 
-**网页版**: [https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.142/)  
 **领域**: 模型压缩  
 **关键词**: 混合精度量化, 缩放法则, 块粒度, 后训练量化, 部署优化  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/)  
 
 ## 一句话总结
 提出了首个面向大语言模型后训练混合精度量化（PTQ）的统一缩放法则，将量化诱导的困惑度损失劣化建模为模型参数量、低精度参数比例与量化块大小的可分乘积函数，揭示了大模型对高低精度比例更具容忍度以及细粒度分块收益随规模递减的核心规律。

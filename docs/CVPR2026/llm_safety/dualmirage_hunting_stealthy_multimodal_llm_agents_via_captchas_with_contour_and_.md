@@ -13,17 +13,17 @@ tags:
   - "身份暴露"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DualMirage: Hunting Stealthy Multimodal LLM Agents via CAPTCHAs with Contour and Adversarial Illusions
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: CAPTCHA, MLLM Agent检测, 错觉轮廓, 对抗扰动, 身份暴露  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/)  
 
 ## 一句话总结
 DualMirage 用一张图同时埋两类"幻象"——人眼能看懂、机器看不懂的彩色错觉轮廓（Colored Abutting Grating），加上机器能"看懂"、人眼察觉不到的对抗扰动，既挡住伪装成人类的恶意多模态智能体（最高 100% 拦截率），又主动诱导它说出自己的模型名（白盒 58.8%、黑盒 21.9%），把传统 CAPTCHA 从"测能力"升级为"猎身份"。

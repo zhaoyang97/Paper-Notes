@@ -13,17 +13,17 @@ tags:
   - "非确定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Synchronizing Probabilities in Model-Driven Lossless Compression
 
-**网页版**: [https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nGzYkW4FSB](https://openreview.net/forum?id=nGzYkW4FSB)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: 无损压缩, 算术编码, 模型驱动压缩, 预测失配, 非确定性
+**关键词**: 无损压缩, 算术编码, 模型驱动压缩, 预测失配, 非确定性  
+**网页版**: [https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/)  
 
 ## 一句话总结
 针对 LLM 驱动的无损压缩中"编解码两端预测概率必须逐位完全一致、否则级联解码崩溃"的致命问题，本文提出 PMATIC——一种把比特概率量化到分箱、再用低熵 helper 比特让两端锁定同一量化概率的算术编码替代方案，能容忍有界的预测失配，理论上保证正确解码，实测在真实跨机非确定性下全部文件正确还原，同时压缩率仍大幅领先 gzip/cmix 等传统工具。

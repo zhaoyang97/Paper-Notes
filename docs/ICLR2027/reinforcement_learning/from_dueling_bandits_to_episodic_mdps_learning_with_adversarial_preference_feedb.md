@@ -13,17 +13,17 @@ tags:
   - "极小极大遗憾界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Dueling Bandits to Episodic MDPs: Learning with Adversarial Preference Feedback
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/)  
 **会议**: ICLR 2027  
 **arXiv**: [2507.11706](https://arxiv.org/abs/2507.11706)  
 **OpenReview**: [https://openreview.net/forum?id=DTySOElXfw](https://openreview.net/forum?id=DTySOElXfw)  
 **领域**: 强化学习  
-**关键词**: 偏好强化学习, 对决老虎机, 对抗性马尔可夫决策过程, Borda 分数, 极小极大遗憾界
+**关键词**: 偏好强化学习, 对决老虎机, 对抗性马尔可夫决策过程, Borda 分数, 极小极大遗憾界  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/)  
 
 ## 一句话总结
 本文首次提出对抗性状态级偏好反馈的回合制 MDP 模型（state-wise PbMDPs），在 Borda 分数损失下分别设计了极小极大最优的全局占据测度优化算法与闭式更新的策略优化算法，并证明了动作依赖的状态转移会将 $T^{2/3}$ 遗憾界严格放大 $H^{1/3}$ 倍。

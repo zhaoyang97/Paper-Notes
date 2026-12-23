@@ -14,16 +14,16 @@ tags:
   - "等周不等式"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the depth of monotone ReLU neural networks and ICNNs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.06169](https://arxiv.org/abs/2505.06169)  
 **领域**: 机器学习理论  
-**关键词**: 深度下界, 单调神经网络, 输入凸神经网络 (ICNN), 牛顿多面体, 等周不等式
+**关键词**: 深度下界, 单调神经网络, 输入凸神经网络 (ICNN), 牛顿多面体, 等周不等式  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/)  
 
 ## 一句话总结
 本文用次微分保序性证明单调 ReLU 不能任意逼近最大值函数，并用牛顿多面体构造了深度 2 通用 ReLU 能精确表示、却超出任意给定深度预算的 ICNN 见证函数。

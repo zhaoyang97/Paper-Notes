@@ -13,17 +13,17 @@ tags:
   - "实例分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OnlinePG: Online Open-Vocabulary Panoptic Mapping with 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.18510](https://arxiv.org/abs/2603.18510)  
 **机构**: 浙江大学 CAD&CG 国家重点实验室, VIVO BlueImage Lab, HKUST
 **领域**: 3D表示与场景理解  
-**关键词**: 全景建图, 开放词汇, 3D高斯溅射, 在线重建, 实例分割
+**关键词**: 全景建图, 开放词汇, 3D高斯溅射, 在线重建, 实例分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

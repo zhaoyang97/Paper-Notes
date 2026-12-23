@@ -13,18 +13,18 @@ tags:
   - "马尔可夫转移核"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11318](https://arxiv.org/abs/2610.11318)  
 **OpenReview**: [https://openreview.net/forum?id=CvdXzwOP6G](https://openreview.net/forum?id=CvdXzwOP6G)  
 **代码**: [https://github.com/mlbelab/FinslerFlowMatching](https://github.com/mlbelab/FinslerFlowMatching)  
 **领域**: 计算生物  
-**关键词**: 单细胞轨迹推断, Finsler 几何, 流匹配, 最优传输, 马尔可夫转移核
+**关键词**: 单细胞轨迹推断, Finsler 几何, 流匹配, 最优传输, 马尔可夫转移核  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/)  
 
 ## 一句话总结
 本文提出 Finsler Flow Matching (FFM)，从单细胞马尔可夫转移矩阵的一阶与二阶局部矩构造受 Freidlin-Wentzell 最小作用量启发的 Randers 几何，进而指导神经测地线插值、非对称最优传输耦合与各向异性随机流匹配，在合成鞍面及胰腺/器官类分化基准上显著提升了缺失中间细胞群的恢复精度。

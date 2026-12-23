@@ -13,17 +13,17 @@ tags:
   - "隐私保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding and Mitigating Memorization in Diffusion Models for Tabular Data
 
-**网页版**: [https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/)  
 **会议**: ICML2025  
 **arXiv**: [2412.11044](https://arxiv.org/abs/2412.11044)  
 **代码**: [GitHub - TabCutMix](https://github.com/fangzy96/TabCutMix)  
 **领域**: LLM 其他  
-**关键词**: 表格数据生成, 扩散模型, 记忆化, 数据增强, 隐私保护
+**关键词**: 表格数据生成, 扩散模型, 记忆化, 数据增强, 隐私保护  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/)  
 
 ## 一句话总结
 首次系统研究表格扩散模型中的记忆化现象，发现记忆化随训练轮次增加而加剧且与数据集大小强相关，提出TabCutMix/TabCutMixPlus通过特征段交换缓解记忆化同时保持生成质量。

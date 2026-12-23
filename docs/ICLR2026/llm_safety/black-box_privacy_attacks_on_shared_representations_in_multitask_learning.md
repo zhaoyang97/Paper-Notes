@@ -13,17 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Black-Box Privacy Attacks on Shared Representations in Multitask Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mTsWEVhcZM](https://openreview.net/forum?id=mTsWEVhcZM)  
 **代码**: https://github.com/johnmath/task-inference-attacks  
 **领域**: 安全  
 **关键词**: 多任务学习, 共享表示, 任务推断, 隐私泄露, 黑盒攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/)  
 
 ## 一句话总结
 本文提出"任务推断（task-inference）"威胁模型，证明仅靠对多任务学习共享表示的黑盒查询、拿到同一任务若干样本的 embedding，攻击者就能在不训练影子模型、不用任何参考数据的前提下，判断某个任务是否被纳入了训练集——核心抓手是同一任务的 embedding 之间存在强协同依赖。

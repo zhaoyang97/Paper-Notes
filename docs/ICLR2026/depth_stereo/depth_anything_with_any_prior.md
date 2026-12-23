@@ -13,18 +13,18 @@ tags:
   - "深度先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Depth Anything with Any Prior
 
-**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IROtFft9Q4](https://openreview.net/forum?id=IROtFft9Q4)  
 **项目页**: https://prior-depth-anything.github.io/  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 度量深度, 深度补全, 深度超分, 深度先验
+**关键词**: 单目深度估计, 度量深度, 深度补全, 深度超分, 深度先验  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/)  
 
 ## 一句话总结
 Prior Depth Anything 用"先粗后细"的两段式流程，把传感器测出来的**精确但稀疏**的度量深度先验，和单目深度模型预测出来的**完整但相对**的几何结构融合起来，单个模型零样本统一了深度补全、超分、修复三类任务，在 7 个真实数据集上追平甚至超过各自的专用 SOTA。

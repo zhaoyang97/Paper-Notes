@@ -13,17 +13,17 @@ tags:
   - "Agent Security"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14786](https://arxiv.org/abs/2605.14786)  
 **OpenReview**: [https://openreview.net/forum?id=DT4P4Xo3iP](https://openreview.net/forum?id=DT4P4Xo3iP)  
 **领域**: LLM Agent  
-**关键词**: LLM Browser Agent, UI Trace Fingerprinting, Passive Side-Channel, Behavioral Biometrics, Agent Security
+**关键词**: LLM Browser Agent, UI Trace Fingerprinting, Passive Side-Channel, Behavioral Biometrics, Agent Security  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/)  
 
 ## 一句话总结
 论文揭示了黑客或网站运营者可通过注入被动 JavaScript 脚本监听网页端 UI 交互轨迹（事件时序与动作结构），无需特权网络流量或内部状态即可对 14 种前沿 LLM 浏览器智能体实现高达 96% 的基座模型指纹识别，进而使针对特定模型的提示注入与消耗算力的海绵攻击成为可能。

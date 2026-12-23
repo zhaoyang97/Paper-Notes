@@ -13,17 +13,17 @@ tags:
   - "结构保持对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00656](https://arxiv.org/abs/2602.00656)  
 **OpenReview**: [https://openreview.net/forum?id=mhAWnLhyoC](https://openreview.net/forum?id=mhAWnLhyoC)  
 **领域**: 图学习  
-**关键词**: 图域自适应, 黎曼流匹配, 测地极坐标, 常曲率流形, 结构保持对齐
+**关键词**: 图域自适应, 黎曼流匹配, 测地极坐标, 常曲率流形, 结构保持对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/)  
 
 ## 一句话总结
 本文提出极坐标黎曼流匹配框架 DisRFM，通过在常曲率流形的原点切空间做径向与角向极坐标解耦，分别使用一维 Wasserstein 距离校准拓扑尺度、使用置信度门控与径向加权原型对齐类别语义，并通过停梯度极坐标最优传输耦合与度量校正流匹配替代对抗训练，在节点密度、边密度与特征偏移等跨图域分类任务上全面超越现有基线。

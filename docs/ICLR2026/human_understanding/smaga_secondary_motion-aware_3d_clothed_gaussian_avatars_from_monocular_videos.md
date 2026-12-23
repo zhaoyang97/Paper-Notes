@@ -13,17 +13,17 @@ tags:
   - "自回归形变"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SMAGA: Secondary Motion-Aware 3D Clothed Gaussian Avatars from Monocular Videos
 
-**网页版**: [https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2A3Q2EtGTF](https://openreview.net/forum?id=2A3Q2EtGTF)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 3D Gaussian Splatting、可动画化人体、次级运动、松散服装、自回归形变
+**关键词**: 3D Gaussian Splatting、可动画化人体、次级运动、松散服装、自回归形变  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/)  
 
 ## 一句话总结
 针对单目视频重建的 3DGS 人体 avatar 难以表现松散服装（如裙子）的随动飘逸，本文提出一个两阶段框架：先用无模板的个性化高斯初始化对齐着衣轮廓，再用一个把高斯结构成图、自回归预测二阶动力学（质点-弹簧-阻尼）的 GNN 形变器，从而在单视角约束下生成逼真、随时间连贯的服装动态。

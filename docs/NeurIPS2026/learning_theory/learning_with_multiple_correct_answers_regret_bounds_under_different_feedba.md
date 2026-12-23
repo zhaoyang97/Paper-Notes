@@ -13,16 +13,16 @@ tags:
   - "Littlestone维度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning with Multiple Correct Answers: Regret Bounds under Different Feedback Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/](https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09402](https://arxiv.org/abs/2602.09402)  
 **领域**: 学习理论  
-**关键词**: 在线学习, 多正确答案, 反馈模型, 悔界, Littlestone维度
+**关键词**: 在线学习, 多正确答案, 反馈模型, 悔界, Littlestone维度  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/](https://papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/)  
 
 ## 一句话总结
 本文系统形式化了样本允许多个正确答案的在线多标签学习问题，针对错误未知、错误已知与集合值三种反馈机制，通过定义新型树状组合维度精确刻画了可实现设定的最优错误界，并在不可知设定中揭示出线性、次线性乃至常数阶悔界的分离现象。

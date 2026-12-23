@@ -10,17 +10,17 @@ tags:
   - 混合专家系统
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08712](https://arxiv.org/abs/2605.08712)  
 **项目**: [https://arlo0o.github.io/KVLR-project/](https://arlo0o.github.io/KVLR-project/)  
 **领域**: 视频生成  
-**关键词**: 手术视频生成、关节运动学、像平面动作场、分层路由、动作自适应高效生成
+**关键词**: 手术视频生成、关节运动学、像平面动作场、分层路由、动作自适应高效生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/)  
 
 ## 一句话总结
 针对手术机器人动作条件视频生成中低维关节控制与高维图像空间演化失配的难题，KVLR 提出将低维关节运动学升维为五模态像素对齐的运动学到视觉动作场（KVA-Field），并通过物理模态与运动尺度双层路由动态分配条件计算，结合运动学先验正则化与稀疏蒸馏，在显著降低延迟的同时大幅提升了动作忠实度与视觉保真度。

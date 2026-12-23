@@ -13,17 +13,17 @@ tags:
   - "保守预取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06472](https://arxiv.org/abs/2605.06472)  
 **代码**: [https://github.com/whu-dmlab/PBKV](https://github.com/whu-dmlab/PBKV)  
 **领域**: 模型推理与部署  
-**关键词**: 大模型智能体推理, KV-Cache管理, 多步调用预测, 分层淘汰策略, 保守预取
+**关键词**: 大模型智能体推理, KV-Cache管理, 多步调用预测, 分层淘汰策略, 保守预取  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/)  
 
 ## 一句话总结
 针对动态多智能体工作流调用顺序不确定导致的KV-Cache管理失效问题，本文提出基于多步预测的PBKV系统，通过融合图拓扑与Prefill语义实现调用概率预测，结合生命周期感知的分层淘汰与保守预取，在保证稳定性的同时显著提升命中率与服务吞吐。

@@ -13,17 +13,17 @@ tags:
   - "推土机距离"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tree Search With Distributional Predictions
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/](https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32260](https://arxiv.org/abs/2609.32260)  
 **OpenReview**: [https://openreview.net/forum?id=zzqLU5eSbj](https://openreview.net/forum?id=zzqLU5eSbj)  
 **领域**: 学习理论  
-**关键词**: 学习增强算法, 树搜索, 分布预测, 路径宽度, 推土机距离
+**关键词**: 学习增强算法, 树搜索, 分布预测, 路径宽度, 推土机距离  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/](https://papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/)  
 
 ## 一句话总结
 本文针对带分布预测的树搜索问题，提出一种基于边界顶点压缩与倍增调度的确定性算法，在路径宽度为 $k$ 的树上实现了渐近紧的 $O(H(p) + k\log\eta)$ 期望查询复杂度，并在真实路网与百万节点合成树上将严重分布偏移下的查询开销降低约 19%–25%。

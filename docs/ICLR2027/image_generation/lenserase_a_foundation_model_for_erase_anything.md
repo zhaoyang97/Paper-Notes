@@ -13,17 +13,17 @@ tags:
   - "流匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LensErase: A Foundation Model for Erase Anything
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18072](https://arxiv.org/abs/2610.18072)  
 **OpenReview**: [https://openreview.net/forum?id=LqgBCd5zmO](https://openreview.net/forum?id=LqgBCd5zmO)  
 **领域**: 图像生成  
-**关键词**: 图像擦除, 物体移除, 掩码感知位置编码, 扩散模型强化学习, 流匹配
+**关键词**: 图像擦除, 物体移除, 掩码感知位置编码, 扩散模型强化学习, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/)  
 
 ## 一句话总结
 本文提出通用掩码擦除基础模型 LensErase，依托亿级五类场景数据集 LensErase-100M、零额外 token 的 Mask-Aware RoPE 双分支流匹配架构、契约引导强化学习与 TraceFusion 后处理，在六个公开基准和 LensErase-Bench 上大幅刷新 SOTA（HiFi Removal 达 82.80%，远超最强基线 42.80%）。

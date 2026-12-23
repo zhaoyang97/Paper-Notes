@@ -12,17 +12,17 @@ tags:
   - "Triton算子"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17170](https://arxiv.org/abs/2605.17170)  
 **论文**: [arXiv 2605.17170](https://arxiv.org/abs/2605.17170)  
 **领域**: 模型压缩  
 **关键词**: KV Cache量化, Agent推理, 混合精度量化, 语义结构敏感度, 融合解码算子  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/)  
 
 ## 一句话总结
 针对 Agent 复杂长上下文交互中单维度量化破坏关键 Token 表征的瓶颈，TriAxialKV 提出联合建模时序、模态与语义角色的三轴混合精度量化体系，在 Qwen3-VL 运行 OSWorld 时无损维持 BF16 精度的同时容纳 4.5 倍 KV Cache 并实现最高 1.52 倍吞吐加速。

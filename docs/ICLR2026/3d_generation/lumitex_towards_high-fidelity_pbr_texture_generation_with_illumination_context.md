@@ -13,18 +13,18 @@ tags:
   - "纹理补全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LumiTex: Towards High-Fidelity PBR Texture Generation with Illumination Context
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CDwG0Bebfo](https://openreview.net/forum?id=CDwG0Bebfo)  
 **论文**: [https://lumitex.vercel.app](https://lumitex.vercel.app)  
 **代码**: 未公开  
 **领域**: 3D生成与编辑  
 **关键词**: PBR材质、光照上下文、多视角扩散、材质分解、纹理补全  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/)  
 
 ## 一句话总结
 LumiTex 面向给定网格和参考图像的 PBR 纹理生成，把多视角光照上下文、分支式 albedo / metallic-roughness 材质推理和基于 LVSM 的几何引导视角补全接到一个流程里，在纹理质量、重光照一致性和人工偏好上都超过了开源与商业基线。

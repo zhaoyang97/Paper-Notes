@@ -13,17 +13,17 @@ tags:
   - "流形投影"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors
 
-**网页版**: [https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YRrlJ8oVEH](https://openreview.net/forum?id=YRrlJ8oVEH)  
 **代码**: [https://github.com/ymxlzgy/FoundAD](https://github.com/ymxlzgy/FoundAD)  
 **领域**: 目标检测  
 **关键词**: 少样本异常检测, 基础视觉编码器, DINOv3, 自然图像流形, 流形投影  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/)  
 
 ## 一句话总结
 作者发现冻结的基础视觉编码器其实"悄悄"已经能区分异常——图像中异常区域的面积与其特征到自然图像流形的距离成正相关，于是只在编码器之上训练一个轻量非线性投影算子（FOUNDAD），把异常特征拉回正常流形、再用投影前后差异打分，就在少样本、多类别工业异常检测上达到 SOTA。

@@ -13,17 +13,17 @@ tags:
   - "软体仿真"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mani-GS: Gaussian Splatting Manipulation with Triangular Mesh
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.17811](https://arxiv.org/abs/2405.17811)  
 **代码**: 暂未公开（参见项目页面）  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 网格操控, 三角形局部坐标系, 可编辑渲染, 软体仿真
+**关键词**: 3D Gaussian Splatting, 网格操控, 三角形局部坐标系, 可编辑渲染, 软体仿真  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/)  
 
 ## 一句话总结
 Mani-GS 提出了一种基于三角网格操控 3D Gaussian Splatting 的方法——通过在每个三角形上定义局部坐标系来绑定高斯，使得网格变形时高斯的位置、旋转和缩放能自适应调整，从而实现大变形、局部编辑和软体仿真等多种操控类型，同时保持高质量渲染且对网格精度有高容忍度。

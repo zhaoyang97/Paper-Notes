@@ -13,18 +13,18 @@ tags:
   - "模型级联"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Predictable performance is suboptimal, and what it means for model routing
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31428](https://arxiv.org/abs/2610.31428)  
 **OpenReview**: [https://openreview.net/forum?id=YESnLwnbDF](https://openreview.net/forum?id=YESnLwnbDF)  
 **代码**: [https://github.com/socialfoundations/performance-prediction](https://github.com/socialfoundations/performance-prediction)  
 **领域**: LLM 评测  
-**关键词**: 性能预测, 模型路由, 置信度校准, 模型次优性, 模型级联
+**关键词**: 性能预测, 模型路由, 置信度校准, 模型次优性, 模型级联  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/)  
 
 ## 一句话总结
 本文从理论和实验两方面证明，独立性能预测器相对模型自身置信度的优势完全受限于候选模型的次优性与预测器新增参数带来的容量增益，这一上界同样支配两模型级联路由中可额外捕获的弱模型错误，且任务微调会显著削弱独立预测器与学习型路由器的边际收益。

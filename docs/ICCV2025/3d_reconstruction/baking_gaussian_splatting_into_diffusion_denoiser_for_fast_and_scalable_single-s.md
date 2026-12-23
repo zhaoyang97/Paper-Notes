@@ -13,17 +13,17 @@ tags:
   - "混合训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Baking Gaussian Splatting into Diffusion Denoiser for Fast and Scalable Single-stage Image-to-3D Generation and Reconstruction
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.14384](https://arxiv.org/abs/2411.14384)  
 **代码**: [https://caiyuanhao1998.github.io/project/DiffusionGS/](https://caiyuanhao1998.github.io/project/DiffusionGS/)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 扩散模型, 单视图3D生成, 场景重建, 混合训练
+**关键词**: 3D Gaussian Splatting, 扩散模型, 单视图3D生成, 场景重建, 混合训练  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/)  
 
 ## 一句话总结
 

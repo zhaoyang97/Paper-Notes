@@ -13,16 +13,16 @@ tags:
   - "过程评估模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/](https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1092/)  
 **领域**: 大模型安全  
 **关键词**: 提示注入防御, 外部数据合规, 逐指令归因, 强化学习, 过程评估模型  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/](https://papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/)  
 
 ## 一句话总结
 针对外部数据中良性指令与恶意注入混合共存导致传统防御陷入“非全拒即全信”的困境，本文形式化了逐指令受控合规（EDIC）框架，通过场景化混合数据合成、反事实因果过滤以及解耦奖励指导的强化学习，实现了对外部指令的精准识别、逐条分类与差异化执行。

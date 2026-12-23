@@ -13,17 +13,17 @@ tags:
   - "冗余感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RADAR: Redundancy-Aware Diffusion for Multi-Agent Communication Structure Generation
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09907](https://arxiv.org/abs/2605.09907)  
 **代码**: https://github.com/cszhangzhen/RADAR  
 **领域**: LLM Agent  
-**关键词**: 多智能体协作, 图扩散, 通信拓扑, effective size, 冗余感知
+**关键词**: 多智能体协作, 图扩散, 通信拓扑, effective size, 冗余感知  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/)  
 
 ## 一句话总结
 RADAR 把多 LLM-Agent 系统的通信拓扑设计建模为一个"冗余感知"的离散图扩散过程，用 effective size 作为指导信号一步步增量生成 query-自适应的协作图，在 6 个基准上同时拿到更高准确率、更低 token 消耗和更强鲁棒性。

@@ -13,17 +13,17 @@ tags:
   - "相机响应函数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IRIS: Inverse Rendering of Indoor Scenes from Low Dynamic Range Images
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2401.12977](https://arxiv.org/abs/2401.12977)  
 **代码**: [https://irisldr.github.io/](https://irisldr.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 逆渲染, 室内场景, 低动态范围, HDR恢复, 相机响应函数
+**关键词**: 逆渲染, 室内场景, 低动态范围, HDR恢复, 相机响应函数  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/)  
 
 ## 一句话总结
 IRIS提出了一个从多视角LDR图像中联合恢复HDR光照、物理材质和相机响应函数的逆渲染框架，通过显式建模色调映射、自动检测发光体和迭代优化策略，在真实和合成室内场景上实现了高质量的材质估计、重光照和虚拟物体插入。

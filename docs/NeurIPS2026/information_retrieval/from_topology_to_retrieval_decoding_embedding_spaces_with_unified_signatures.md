@@ -13,17 +13,17 @@ tags:
   - "柏拉图表征假说"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Topology to Retrieval: Decoding Embedding Spaces with Unified Signatures
 
-**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.22150](https://arxiv.org/abs/2511.22150)  
 **代码**: [https://github.com/Boehringer-Ingelheim/unified-topological-signatures](https://github.com/Boehringer-Ingelheim/unified-topological-signatures)  
 **领域**: 信息检索  
 **关键词**: 统一拓扑特征, 稠密检索, 嵌入空间几何, 可检索性偏差, 柏拉图表征假说  
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/)  
 
 ## 一句话总结
 本文提出统一拓扑特征（UTS），通过整合多尺度持续同调、内蕴维度、多样性、各向同性及聚类等几何描述符构建特征向量，实现了对文本嵌入空间的精细刻画，在无需标注数据下精准预测稠密检索下游性能与文档可检索性偏差，并证伪了基于模型规模的全局表征收敛假设。

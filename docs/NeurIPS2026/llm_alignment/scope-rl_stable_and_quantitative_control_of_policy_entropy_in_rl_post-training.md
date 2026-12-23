@@ -13,17 +13,17 @@ tags:
   - "正样本正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SCOPE-RL: Stable and Quantitative Control of Policy Entropy in RL Post-Training
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/](https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.08141](https://arxiv.org/abs/2510.08141)  
 **代码**: [https://github.com/597358816/SCOPE-RL](https://github.com/597358816/SCOPE-RL)  
 **领域**: 对齐/RLHF  
-**关键词**: 强化学习后训练、GRPO、策略熵坍塌、温度自适应、正样本正则化
+**关键词**: 强化学习后训练、GRPO、策略熵坍塌、温度自适应、正样本正则化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/](https://papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/)  
 
 ## 一句话总结
 

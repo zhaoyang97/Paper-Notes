@@ -13,18 +13,18 @@ tags:
   - "stepwise decomposition"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Discrete Diffusion Trajectory Alignment via Stepwise Decomposition
 
-**网页版**: [https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/](https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/)  
 **会议**: ICLR2026  
 **arXiv**: [2507.04832](https://arxiv.org/abs/2507.04832)  
 **代码**: [hanjq17/discrete-diffusion-sdpo](https://github.com/hanjq17/discrete-diffusion-sdpo)  
 **领域**: 计算生物  
 **关键词**: discrete diffusion, preference optimization, RLHF, trajectory alignment, stepwise decomposition  
 **作者**: Jiaqi Han, Austin Wang, Minkai Xu, Wenda Chu, Meihua Dang, Haotian Ye, Huayu Chen, Yisong Yue, Stefano Ermon (Stanford, Caltech, Tsinghua)  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/](https://papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/)  
 
 ## 一句话总结
 

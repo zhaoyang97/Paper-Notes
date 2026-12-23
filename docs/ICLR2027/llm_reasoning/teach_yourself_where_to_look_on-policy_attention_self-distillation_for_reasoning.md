@@ -13,17 +13,17 @@ tags:
   - "大语言模型后训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33200](https://arxiv.org/abs/2609.33200)  
 **OpenReview**: [https://openreview.net/forum?id=3GvThWswFd](https://openreview.net/forum?id=3GvThWswFd)  
 **领域**: Reasoning  
-**关键词**: 在线自蒸馏, 注意力蒸馏, 特权信息, 数学推理, 大语言模型后训练
+**关键词**: 在线自蒸馏, 注意力蒸馏, 特权信息, 数学推理, 大语言模型后训练  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/)  
 
 ## 一句话总结
 本文提出在线注意力自蒸馏（OPASD），通过将特权教师的注意力投影并重归一化到学生可见位置，为在线自蒸馏补充“该看哪里”的上下文监督，在 Qwen3 三个尺寸的竞赛数学基准上较纯 token 蒸馏 OPSD 提升 4.98–8.40 个百分点，同时将训练 rollout token 数减少 73.9%、训练加速 1.53 倍。

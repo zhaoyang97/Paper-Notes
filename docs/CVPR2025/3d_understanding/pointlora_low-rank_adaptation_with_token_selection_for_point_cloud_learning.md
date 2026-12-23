@@ -13,17 +13,17 @@ tags:
   - "预训练模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PointLoRA: Low-Rank Adaptation with Token Selection for Point Cloud Learning
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.16023](https://arxiv.org/abs/2504.16023)  
 **代码**: [https://github.com/songw-zju/PointLoRA](https://github.com/songw-zju/PointLoRA)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云学习, 参数高效微调, LoRA, Token选择, 预训练模型
+**关键词**: 点云学习, 参数高效微调, LoRA, Token选择, 预训练模型  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/)  
 
 ## 一句话总结
 

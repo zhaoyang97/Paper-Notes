@@ -13,17 +13,17 @@ tags:
   - "文本到图像生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BitDance: Scaling Autoregressive Generative Models with Binary Tokens
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14041](https://arxiv.org/abs/2602.14041)  
 **代码**: [https://github.com/shallowdream204/BitDance](https://github.com/shallowdream204/BitDance)  
 **领域**: 图像生成  
 **关键词**: 自回归图像生成, 二值视觉分词器, 二值扩散头, 下一Patch扩散, 文本到图像生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/)  
 
 ## 一句话总结
 BitDance 提出了一种基于高熵二值视觉 Token（词表规模最高达 $2^{256}$）的可扩展自回归图像生成框架，通过二值扩散头（Binary Diffusion Head）和下一 Patch 扩散（Next-Patch Diffusion）并行预测机制，在 ImageNet 256×256 上取得自回归模型最优的 1.24 FID，并在 1024×1024 文生图任务上实现超 30 倍推理加速。

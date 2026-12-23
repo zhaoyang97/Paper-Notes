@@ -5,19 +5,19 @@ date: 2026-10-30
 tags: [LLM Agent, Forecasting, Test-Time Adaptation, World Model, Benchmark]
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FutureSim: Replaying World Events to Evaluate Adaptive Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15188](https://arxiv.org/abs/2605.15188)  
 **OpenReview**: [https://openreview.net/forum?id=VBt2tCcXYT](https://openreview.net/forum?id=VBt2tCcXYT)  
 **论文**: [https://arxiv.org/abs/2605.15188](https://arxiv.org/abs/2605.15188)  
 **代码**: [https://openrewardstandard.io/](https://openrewardstandard.io/)  
 **领域**: LLM Agent  
-**关键词**: 智能体评测, 开放世界预测, 测试时适应, 严格沙箱隔离, Brier技能分数
+**关键词**: 智能体评测, 开放世界预测, 测试时适应, 严格沙箱隔离, Brier技能分数  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/)  
 
 ## 一句话总结
 FutureSim 通过严格防未来信息泄露的沙箱回放模型知识切断期之后的真实新闻流与事件解析序列，以开放式概率预测与 Brier 技能分数全面衡量前沿大模型智能体的长程测试时自适应与不确定性推理能力。

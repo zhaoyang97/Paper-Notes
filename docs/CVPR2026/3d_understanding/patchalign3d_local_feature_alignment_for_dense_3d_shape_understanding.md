@@ -13,17 +13,17 @@ tags:
   - "多正样本对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PatchAlign3D: Local Feature Alignment for Dense 3D Shape Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hadgi_PatchAlign3D_Local_Feature_Alignment_for_Dense_3D_Shape_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 souhail-hadgi.github.io/patchalign3dsite）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D 部件分割, 零样本, 点云 Transformer, 特征蒸馏, 多正样本对比学习
+**关键词**: 3D 部件分割, 零样本, 点云 Transformer, 特征蒸馏, 多正样本对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/)  
 
 ## 一句话总结
 PatchAlign3D 是第一个直接在点云上输出「语言对齐的 patch 级特征」的纯编码器 3D 模型，通过「DINOv2 特征蒸馏 + patch-文本对比」两阶段预训练，在单次前馈、无需多视角渲染的情况下做零样本 3D 部件分割，ShapeNetPart 上 mIoU 比此前最强的渲染式方法 COPS 高出 +31.3%。

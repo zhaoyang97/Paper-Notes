@@ -12,17 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.102/)  
 **代码**: [https://github.com/Zhenghao-He/LatentCoT](https://github.com/Zhenghao-He/LatentCoT)  
 **领域**: LLM 推理  
-**关键词**: 思维链激发、稀疏自编码器、激活导向、潜特征干预、因果验证
+**关键词**: 思维链激发、稀疏自编码器、激活导向、潜特征干预、因果验证  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/)  
 
 ## 一句话总结
 本文利用稀疏自编码器（SAE）从大语言模型中解耦出驱动思维链的核心潜特征，仅在第一个解码步对极少数推理特征实施规范化残差注入，即可在无需显式 CoT 提示词（甚至包含抑制思考指令）的情况下激发出紧凑高效的完整多步推理链。

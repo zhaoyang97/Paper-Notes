@@ -13,16 +13,16 @@ tags:
   - "硬件治理机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Detecting Hidden ML Training With Zero-Overhead Telemetry
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/](https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.19262](https://arxiv.org/abs/2606.19262)  
 **领域**: 安全  
-**关键词**: 计算治理, 负载分类, GPU遥测, 对抗鲁棒性, 硬件治理机制
+**关键词**: 计算治理, 负载分类, GPU遥测, 对抗鲁棒性, 硬件治理机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/](https://papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/)  
 
 ## 一句话总结
 基于始终可用且零运行时开销的 1 Hz NVML 物理遥测信号，通过两阶段随机森林与时序特征工程，在 9 种 GPU 上实现 98.2% 的模型训练检测准确率，并在 5 轮红蓝对抗迭代与留一逃逸策略评估下证明了防御者的物理非对称优势。

@@ -13,17 +13,17 @@ tags:
   - "视觉语言动作模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11324](https://arxiv.org/abs/2606.11324)  
 **代码**: [https://github.com/pickxiguapi/Embodied-R1.5](https://github.com/pickxiguapi/Embodied-R1.5)  
 **领域**: 机器人  
-**关键词**: 具身基础模型, 具身推理, 闭环自主性, 强化微调, 视觉语言动作模型
+**关键词**: 具身基础模型, 具身推理, 闭环自主性, 强化微调, 视觉语言动作模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/)  
 
 ## 一句话总结
 Embodied-R1.5 将空间认知、任务规划与纠错、具身指向三大维度统一于单一 8B 基础模型，配合多任务平衡强化微调与 Planner-Grounder-Corrector (PGC) 闭环框架，无需大规模动作预训练即可实现卓越的长程真实机器人自主执行与自纠错。

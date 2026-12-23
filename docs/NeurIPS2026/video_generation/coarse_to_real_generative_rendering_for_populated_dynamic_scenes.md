@@ -13,17 +13,17 @@ tags:
   - "隐式时空特征"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22301](https://arxiv.org/abs/2601.22301)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  
 **领域**: 视频生成  
-**关键词**: 生成式渲染, 动态人群场景, 粗粒度到真实, 域对冲策略, 隐式时空特征
+**关键词**: 生成式渲染, 动态人群场景, 粗粒度到真实, 域对冲策略, 隐式时空特征  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/)  
 
 ## 一句话总结
 C2R 提出了一种两阶段生成式渲染框架，利用轻量级粗粒度 3D 模拟控制场景布局、运镜轨迹与人群动态，并通过自监督隐式时空特征与“虚实域对冲”策略，将极粗粒度的 3D 代理渲染转化为高质量、强时序一致性的真实城市场景视频。

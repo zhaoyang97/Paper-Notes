@@ -13,17 +13,17 @@ tags:
   - "方差分解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Within-Model vs Between-Prompt Variability in Large Language Models for Creative Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21339](https://arxiv.org/abs/2601.21339)  
 **OpenReview**: [https://openreview.net/forum?id=d535njwZHX](https://openreview.net/forum?id=d535njwZHX)  
 **领域**: LLM 评测  
-**关键词**: 大语言模型, 提示词工程, 采样随机性, 发散思维, 方差分解
+**关键词**: 大语言模型, 提示词工程, 采样随机性, 发散思维, 方差分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/)  
 
 ## 一句话总结
 通过对 12 款主流 LLM 在 10 种发散性创造力提示词下进行万次级（N=12,000）重复采样与线性混合效应方差分解，揭示输出质量（独创性）主要由模型选择与提示词共同驱动，而输出数量（流畅度）则完全被模型固有属性与模型内采样随机性主导，从实证上证伪了单次采样评测的有效性。

@@ -13,16 +13,16 @@ tags:
   - "Metropolis–Hastings"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Accelerating Discrete Langevin Samplers via Continuous Intermediates
 
-**网页版**: [https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/)  
 **会议**: AAAI 2027（录用为作者声明）  
 **arXiv**: [2612.09123](https://arxiv.org/abs/2612.09123)  
 **领域**: 优化/理论  
 **关键词**: 离散采样、马尔可夫链蒙特卡洛、朗之万提议、连续中间点、Metropolis–Hastings  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/)  
 
 ## 一句话总结
 

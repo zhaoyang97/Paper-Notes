@@ -13,17 +13,17 @@ tags:
   - "虚拟对应"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Linear Fundamental Matrix Estimation from 7 or 5 Points
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/](https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kucukpinar_Linear_Fundamental_Matrix_Estimation_from_7_or_5_Points_CVPR_2026_paper.html)  
 **代码**: https://github.com/CIVA-Lab/v-umlaut  
 **领域**: 几何匹配与定位  
-**关键词**: 基础矩阵、极小求解器、两视图几何、RANSAC、虚拟对应
+**关键词**: 基础矩阵、极小求解器、两视图几何、RANSAC、虚拟对应  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/](https://papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/)  
 
 ## 一句话总结
 本文给出"7点基础矩阵估计在一种特殊点线构型（V-Umlaut：5点落在两条线上）下唯一可解"这一现象的**初等几何解释**，并首次给出该极小问题的**线性求解器**；进一步把它当成一个 5 点求解器（用两个虚拟中点补足），配合 Early Non-Minimal Refitting，在 RANSAC 下做到精度与 SOTA 5 点法相当、运行时却快数倍。

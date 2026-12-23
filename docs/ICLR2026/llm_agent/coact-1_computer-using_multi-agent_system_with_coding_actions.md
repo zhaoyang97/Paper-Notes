@@ -12,17 +12,17 @@ tags:
   - "任务分解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoAct-1: Computer-using Multi-agent System with Coding Actions
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l1MQVgIKEU](https://openreview.net/forum?id=l1MQVgIKEU)  
 **代码**: https://github.com/SalesforceAIResearch/CoAct-1  
 **领域**: LLM Agent  
-**关键词**: 计算机操作智能体, 编码动作, 多智能体, GUI 操作, 任务分解
+**关键词**: 计算机操作智能体, 编码动作, 多智能体, GUI 操作, 任务分解  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/)  
 
 ## 一句话总结
 CoAct-1 把"写代码并执行"当成 GUI 点击之外的一等动作，用 Orchestrator 把每个子任务动态派给会写 Python/Bash 的 Programmer 或会点屏幕的 GUI Operator，从而在 OSWorld 上把成功率推到 60.8%（WindowsAgentArena 52.5%）的同时，把平均步数压到 10.15 步。

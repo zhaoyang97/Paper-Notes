@@ -13,17 +13,17 @@ tags:
   - "样本重加权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fine-Grained Class-Conditional Distribution Balancing for Debiased Learning
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NEFldJX4zb](https://openreview.net/forum?id=NEFldJX4zb)  
 **代码**: https://github.com/MiaoyunZhao/FG_CCDB  
 **领域**: 安全  
 **关键词**: 伪相关, 去偏学习, worst-group robustness, 类条件分布平衡, 样本重加权  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/)  
 
 ## 一句话总结
 本文把无偏置标注的 group-robust learning 拆成“先用模型过拟合找偏置模式、再按混淆矩阵做细粒度类条件分布匹配”，提出 MST 与 FG-CCDB，在真实二分类、多 shortcut 和极端多分类场景中接近甚至超过依赖人工 group 标注的方法。

@@ -13,18 +13,18 @@ tags:
   - "生成式世界模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.11499](https://arxiv.org/abs/2602.11499)  
 **OpenReview**: [https://openreview.net/forum?id=GHb5Ym3aMu](https://openreview.net/forum?id=GHb5Ym3aMu)  
 **论文**: [https://arxiv.org/abs/2602.11499](https://arxiv.org/abs/2602.11499)  
 **领域**: 人体理解  
-**关键词**: 开放词表人物交互检测, 多模态大语言模型, 智能体强化学习, 认知映射, 生成式世界模型
+**关键词**: 开放词表人物交互检测, 多模态大语言模型, 智能体强化学习, 认知映射, 生成式世界模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/)  
 
 ## 一句话总结
 提出 ImagineAgent 智能体框架，构建包含 6K 条高质量思维链的 hicodet-6K 数据集完成监督微调，结合多模态工具库（检索、裁剪与生成式补全/跨视角想象）与带复合奖励的 GRPO 强化学习，显著增强开放词表人物交互（OV-HOI）理解能力。

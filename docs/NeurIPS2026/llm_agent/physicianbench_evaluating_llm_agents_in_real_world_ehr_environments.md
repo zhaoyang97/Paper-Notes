@@ -13,18 +13,18 @@ tags:
   - "基准评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/](https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02240](https://arxiv.org/abs/2605.02240)  
 **论文**: [https://arxiv.org/abs/2605.02240](https://arxiv.org/abs/2605.02240)  
 **代码**: [https://healthrex.github.io/PhysicianBench/](https://healthrex.github.io/PhysicianBench/)  
 **领域**: LLM Agent  
 **关键词**: 临床智能体, 电子健康记录 (EHR), FHIR标准, 复杂临床工作流, 基准评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/](https://papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/)  
 
 ## 一句话总结
 斯坦福大学团队提出 PhysicianBench 基准，基于真实多专科电子会诊构建 100 个长程临床任务，部署于符合国际标准 FHIR R4 的交互式 EHR 环境中，通过 670 个细粒度检查点实现执行落地验证，揭示顶尖模型（GPT-5.5）仅达 46.3% 单次成功率和 28% 可靠一致性。

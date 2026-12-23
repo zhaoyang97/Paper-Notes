@@ -13,17 +13,17 @@ tags:
   - "隐蔽性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Batman_Benign_Knowledge_Alignment_Through_Malicious_Null_Space_in_Federated_CVPR_2026_paper.html)  
 **代码**: https://github.com/WenddHe0119/Batman  
 **领域**: 安全  
-**关键词**: 联邦学习, 后门攻击, 零空间, 良性知识对齐, 隐蔽性
+**关键词**: 联邦学习, 后门攻击, 零空间, 良性知识对齐, 隐蔽性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/)  
 
 ## 一句话总结
 针对联邦后门攻击"对齐良性知识会削弱攻击、不对齐又容易被防御识破"的两难，Batman 用 SVD 把恶意知识压进参数矩阵的主导方向、在其正交的"恶意零空间"里对齐良性知识，使隐蔽性提升而后门功能几乎不受损，在四个数据集、六种聚合/防御下都能同时拿到高 ASR 和高 ACC。

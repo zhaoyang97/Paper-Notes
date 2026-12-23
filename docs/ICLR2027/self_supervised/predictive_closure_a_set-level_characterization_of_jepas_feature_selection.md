@@ -13,18 +13,18 @@ tags:
   - "间接表征引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection
 
-**网页版**: [https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.27364](https://arxiv.org/abs/2610.27364)  
 **OpenReview**: [https://openreview.net/forum?id=8rftN5ad3o](https://openreview.net/forum?id=8rftN5ad3o)  
 **代码**: [https://github.com/Mosh0110/predictive-closure](https://github.com/Mosh0110/predictive-closure)  
 **领域**: 自监督学习  
-**关键词**: 联合嵌入预测架构, 预测闭包, 特征选择, 预测信息, 间接表征引导
+**关键词**: 联合嵌入预测架构, 预测闭包, 特征选择, 预测信息, 间接表征引导  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/)  
 
 ## 一句话总结
 本文将 JEPA 的训练目标重新刻画为在隐空间容量约束下选择「预测闭包」——即当前与下一时刻联合互信息最大的特征集合，揭示了不可预测特征可通过帮助预测同伴特征而被保留，并证明借助辅助重构目标或预测器侧信息可实现对目标特征的间接引导。

@@ -13,17 +13,17 @@ tags:
   - "LLM能力边界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # StrucText-Eval: Evaluating LLM's Reasoning on Structure-Rich Text
 
-**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/structext_eval/](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2406.10621](https://arxiv.org/abs/2406.10621)  
 **代码**: [MikeGu721/StrucText-Eval](https://github.com/MikeGu721/StrucText-Eval)  
 **领域**: LLM评测  
 **关键词**: 结构化文本推理, benchmark自动生成, 复杂度可控评测, 语义无关评测, LLM能力边界  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/structext_eval/](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
 
 ## 一句话总结
 提出 StrucText-Eval——通过自动生成语义无关的结构化文本样本，覆盖 8 种结构化语言和 29 个任务共 5,800 个样本，以可控的嵌套深度和宽度调节难度，揭示最强开源 LLM 在困难集上仅 45.8% 而人类达 92.6%，系统性暴露了 LLM 在纯结构推理上的严重短板。

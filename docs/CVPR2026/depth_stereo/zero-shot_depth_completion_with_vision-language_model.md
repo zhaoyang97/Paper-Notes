@@ -13,17 +13,17 @@ tags:
   - "文本监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Zero-Shot Depth Completion with Vision-Language Model
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Zero-Shot_Depth_Completion_with_Vision-Language_Model_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 深度补全, 视觉语言模型, 零样本, 稀疏深度, 文本监督
+**关键词**: 深度补全, 视觉语言模型, 零样本, 稀疏深度, 文本监督  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/)  
 
 ## 一句话总结
 把稀疏深度以「视觉 token + 文本提示 + 文本监督」三种方式注入一个几乎不改结构的 VLM（Qwen2.5-VL 3B），让它像理解语言指令一样理解「哪里该补、哪里该保留」，从而无需稠密真值就能做零样本深度补全，在 7 个跨域 benchmark 上最高提升 17.3%。

@@ -13,17 +13,17 @@ tags:
   - "机械可解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Language Model Activations Inhabit Privileged Error-Correcting Basins
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04183](https://arxiv.org/abs/2610.04183)  
 **OpenReview**: [https://openreview.net/forum?id=5hAlvsyzZh](https://openreview.net/forum?id=5hAlvsyzZh)  
 **领域**: 可解释性  
-**关键词**: 激活空间几何, 吸引盆地, 纠错动力学, 线性激活引导, 机械可解释性
+**关键词**: 激活空间几何, 吸引盆地, 纠错动力学, 线性激活引导, 机械可解释性  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/)  
 
 ## 一句话总结
 本文通过球面探针刻画大语言模型激活空间的几何结构，发现自然语言激活驻留在彼此由速度势垒隔开的纠错吸引盆地中，并据此提出无参自适应引导方法，按样本动态将激活精准送入目标特征盆地以显著提升跨语言引导效果。

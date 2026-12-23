@@ -12,17 +12,17 @@ tags:
   - "知识融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unlocking Speech Instruction Data Potential with Query Rewriting
 
-**网页版**: [https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.08603](https://arxiv.org/abs/2507.08603)  
 **代码**: 未公开  
 **领域**: 其他  
 **关键词**: 语音指令数据, Query Rewriting, TTS, 多智能体标注, 知识融合  
+**网页版**: [https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/)  
 
 ## 一句话总结
 

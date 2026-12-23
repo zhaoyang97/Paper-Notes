@@ -13,18 +13,18 @@ tags:
   - "EMA 教师模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LoopRPT: Reinforcement Pre-Training for Looped Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19714](https://arxiv.org/abs/2603.19714)  
 **OpenReview**: [https://openreview.net/forum?id=h8EZBjmDcp](https://openreview.net/forum?id=h8EZBjmDcp)  
 **代码**: 待开源（评审阶段提供匿名仓库）  
 **领域**: LLM 预训练  
 **关键词**: 循环语言模型、强化预训练、潜空间推理、自适应早退、EMA 教师模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/)  
 
 ## 一句话总结
 针对循环语言模型中隐式多步推理与传统基于输出 Token 的稀疏强化学习信号结构性错配的问题，LoopRPT 提出了首个专用于循环架构的强化预训练框架，通过高熵 Token 筛选、基于动态 EMA 教师的步级密集奖励与高斯噪声隐空间采样，实现了潜空间表征质量提升与早退推理效率的帕累托最优。

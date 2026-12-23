@@ -1,14 +1,14 @@
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Information Shapes Koopman Representation
 
-**网页版**: [https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13025](https://arxiv.org/abs/2510.13025)  
 **代码**: [https://github.com/Wenxuan52/InformationKoopman](https://github.com/Wenxuan52/InformationKoopman)  
 **领域**: 可解释性  
-**关键词**: koopman operator, information bottleneck, dynamical systems, representation learning, von neumann entropy
+**关键词**: koopman operator, information bottleneck, dynamical systems, representation learning, von neumann entropy  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/)  
 
 ## 一句话总结
 

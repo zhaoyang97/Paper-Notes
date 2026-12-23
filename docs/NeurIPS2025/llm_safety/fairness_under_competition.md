@@ -13,17 +13,17 @@ tags:
   - "生态系统公平性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fairness under Competition
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16291](https://arxiv.org/abs/2505.16291)  
 **代码**: [GitHub](https://github.com/eilamshapira/FairnessUnderCompetition)  
 **领域**: 安全  
-**关键词**: 算法公平性, 竞争生态, Equal Opportunity, 多分类器公平性, 生态系统公平性
+**关键词**: 算法公平性, 竞争生态, Equal Opportunity, 多分类器公平性, 生态系统公平性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/)  
 
 ## 一句话总结
 本文首次研究竞争环境下多个公平分类器的联合公平性问题，理论证明即使每个分类器都满足 Equal Opportunity (EO)，生态系统可能仍然不公平，且对偏差分类器进行公平性调整反而可能降低生态系统公平性。

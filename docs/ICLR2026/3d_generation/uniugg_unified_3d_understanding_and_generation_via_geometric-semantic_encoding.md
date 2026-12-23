@@ -13,17 +13,17 @@ tags:
   - "空间VQA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XbMp83tvK7](https://openreview.net/forum?id=XbMp83tvK7)  
 **项目页**: [https://fudan-zvg.github.io/UniUGG](https://fudan-zvg.github.io/UniUGG)  
 **领域**: 3D生成与编辑  
-**关键词**: 统一理解与生成, 3D场景生成, 几何-语义编码, Spatial-VAE, 空间VQA
+**关键词**: 统一理解与生成, 3D场景生成, 几何-语义编码, Spatial-VAE, 空间VQA  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/)  
 
 ## 一句话总结
 UniUGG 是第一个面向 3D 模态的「统一理解与生成」框架：用一个几何-语义联合预训练的 ViT 编码视觉表征，再让 LLM 结合扩散模型在压缩后的隐 token 上做条件去噪，从一张参考图 + 任意视角变换「想象」出几何一致的 3D 场景，同时保留空间 VQA 能力，在 VSI-Bench 上比次优方法高 17.9%。

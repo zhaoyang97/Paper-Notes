@@ -13,17 +13,17 @@ tags:
   - "最优传输"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Decoupling Bias, Aligning Distributions: Synergistic Fairness Optimization for Deepfake Detection
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/ywh1093/Fairness-Optimization  
 **领域**: 安全  
-**关键词**: 公平性优化, Deepfake检测, 通道解耦, 分布对齐, 最优传输
+**关键词**: 公平性优化, Deepfake检测, 通道解耦, 分布对齐, 最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/)  
 
 ## 一句话总结
 针对 Deepfake 检测器在性别/种族等人口学群体上的偏见，本文提出"结构级公平解耦 + 全局分布对齐"的双机制协同框架：先用通道敏感度指标剪掉最编码敏感属性的卷积通道，再用熵正则最优传输把各子群的预测分布对齐到全局分布，在多个数据集上同时改善组间/组内公平性且不牺牲（甚至提升）检测 AUC。

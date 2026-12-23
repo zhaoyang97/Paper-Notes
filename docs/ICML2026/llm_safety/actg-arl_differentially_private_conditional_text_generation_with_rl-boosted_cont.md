@@ -13,17 +13,17 @@ tags:
   - "奖励黑客"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ACTG-ARL: Differentially Private Conditional Text Generation with RL-Boosted Control
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.18232](https://arxiv.org/abs/2510.18232)  
 **代码**: https://github.com/actg-arl/ACTG-ARL  
 **领域**: 安全  
-**关键词**: 隐私合成数据, 条件文本生成, 属性控制, 指令跟随, 奖励黑客
+**关键词**: 隐私合成数据, 条件文本生成, 属性控制, 指令跟随, 奖励黑客  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/)  
 
 ## 一句话总结
 本文提出一个分层框架 ACTG，将隐私文本生成分解为特征学习与条件文本生成两个子任务；进一步引入 Anchored RL，通过混合强化学习目标与基于最优 N 选一的 SFT 锚点，在保持文本保真度的前提下提升条件生成器的指令跟随能力，在生物医学数据上相比先前工作提升 20% MAUVE。

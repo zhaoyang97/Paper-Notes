@@ -13,17 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # G2P: Gaussian-to-Point Attribute Alignment for Boundary-Aware 3D Segmentation
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2601.03510](https://arxiv.org/abs/2601.03510)  
 **代码**: 待确认（项目页：[https://hojunking.github.io/webpages/G2P/](https://hojunking.github.io/webpages/G2P/)）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D点云分割, 3D高斯泼溅, 几何偏差, 边界感知, 知识蒸馏
+**关键词**: 3D点云分割, 3D高斯泼溅, 几何偏差, 边界感知, 知识蒸馏  
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/)  
 
 ## 一句话总结
 本文提出 G2P，通过马氏距离建立高斯-点云之间的精确对应关系，将 3D Gaussian Splatting 中的不透明度和尺度属性迁移到点云上，在保留原始点几何结构的同时引入外观线索，从而有效缓解几何形状相似但外观不同的物体的分割混淆问题。

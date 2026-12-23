@@ -13,18 +13,18 @@ tags:
   - "安全生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Video Unlearning via Low-Rank Refusal Vector
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U1XBHtXl7Y](https://openreview.net/forum?id=U1XBHtXl7Y)  
 **论文**: [Project Page](https://www.pinlab.org/video-unlearning)  
 **代码**: 见项目页（暂未明确给出代码仓库）  
 **领域**: 安全  
-**关键词**: 视频遗忘、拒绝向量、对比低秩分解、闭式权重更新、安全生成
+**关键词**: 视频遗忘、拒绝向量、对比低秩分解、闭式权重更新、安全生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/)  
 
 ## 一句话总结
 本文提出首个面向视频扩散模型的「免训练、闭式权重更新」概念擦除框架：只用 5 对安全/不安全提示估计一个「拒绝向量」，再用对比低秩分解把目标概念从无关语义中剥离，最后把修正解析地写进模型权重，在 OPEN-SORA 与 ZEROSCOPET2V 上平均把不安全生成率分别降低 36.3% 和 58.2%，且不损视频质量、不加推理开销。

@@ -13,17 +13,17 @@ tags:
   - "proxy mesh跟踪"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bringing Your Portrait to 3D Presence
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bringing_Your_Portrait_to_3D_Presence_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 单图3D Avatar、Dual-UV表示、3D Gaussian、合成数据、proxy mesh跟踪
+**关键词**: 单图3D Avatar、Dual-UV表示、3D Gaussian、合成数据、proxy mesh跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/)  
 
 ## 一句话总结
 用一个把图像特征投到规范 UV 空间的 **Dual-UV 表示**，配上一套「3D 渲染 + 2D 生成」的因子化合成数据和鲁棒的 proxy mesh 跟踪器，做到只用单张人像（头部 / 半身 / 全身都行）就能重建出可驱动的 3D Gaussian avatar，且只在合成数据上训练就能泛化到真实照片。

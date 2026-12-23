@@ -13,18 +13,18 @@ tags:
   - "运行时自适应调度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.14647](https://arxiv.org/abs/2607.14647)  
 **OpenReview**: [https://openreview.net/forum?id=CacgTMv4l5](https://openreview.net/forum?id=CacgTMv4l5)  
 **代码**: [https://github.com/vllm-project/vllm/pull/47131](https://github.com/vllm-project/vllm/pull/47131)  
 **领域**: LLM 效率  
-**关键词**: 推测解码, 批量推理, 验证深度剪枝, 块并行草稿模型, 运行时自适应调度
+**关键词**: 推测解码, 批量推理, 验证深度剪枝, 块并行草稿模型, 运行时自适应调度  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/)  
 
 ## 一句话总结
 本文提出无需训练的批量推测解码验证剪枝方法 D-cut，通过跨请求草稿置信度排序与启动时硬件代价建模动态裁剪低效草稿后缀，在高并发下将 DFlash（块长 16）的平均加速比从 $1.26\times$ 提升至 $1.65\times$，并在 MoE 模型上达到最高 $3.04\times$ 加速。

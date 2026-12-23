@@ -13,17 +13,17 @@ tags:
   - "Parseval定理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpecGuard: Spectral Projection-based Advanced Invisible Watermarking
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/)  
 **会议**: ICCV2025  
 **arXiv**: [2510.07302](https://arxiv.org/abs/2510.07302)  
 **代码**: [https://github.com/SpecGuard](https://github.com/SpecGuard) (已开源)  
 **领域**: 安全  
-**关键词**: 不可见水印, 频谱投影, 小波变换, FFT, Parseval定理
+**关键词**: 不可见水印, 频谱投影, 小波变换, FFT, Parseval定理  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/)  
 
 ## 一句话总结
 SpecGuard 提出将水印信息嵌入到小波分解后的高频子带的频谱域中（通过 FFT 近似的频谱投影），编码端用强度因子增强鲁棒性，解码端利用 Parseval 定理设计可学习阈值进行比特恢复，在保持高图像质量（PSNR>42dB）的同时实现了对畸变、再生成和对抗攻击的全面鲁棒性，超越了现有 SOTA 方法。

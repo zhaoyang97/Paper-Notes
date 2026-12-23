@@ -13,18 +13,18 @@ tags:
   - "BF16"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Defeating the Training-Inference Mismatch via FP16
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/)  
 **会议**: ICLR 2027  
 **arXiv**: [2510.26788](https://arxiv.org/abs/2510.26788)  
 **OpenReview**: [https://openreview.net/forum?id=VCa6ExL3Zg](https://openreview.net/forum?id=VCa6ExL3Zg)  
 **代码**: [https://github.com/sail-sg/Precision-RL](https://github.com/sail-sg/Precision-RL)  
 **领域**: 强化学习  
-**关键词**: 强化学习微调, 训练-推理不一致, 混合精度, FP16, BF16
+**关键词**: 强化学习微调, 训练-推理不一致, 混合精度, FP16, BF16  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/)  
 
 ## 一句话总结
 本文指出大模型强化学习微调中“训练-推理不一致”导致训练崩溃的根源在于默认 BF16 精度过低，只需将训练与推理精度统一改回 FP16，即可在几乎零额外开销下消除失配、闭合部署差距，并在多种算法、框架与模型规模上显著提升稳定性与推理性能。

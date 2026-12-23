@@ -13,17 +13,17 @@ tags:
   - "词汇多样性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Antislop: A Comprehensive Framework for Identifying and Eliminating Repetitive Patterns in Language Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gLcyM1khyp](https://openreview.net/forum?id=gLcyM1khyp)  
 **代码**: https://github.com/sam-paech/auto-antislop （MIT）  
 **领域**: LLM 其他  
-**关键词**: slop 抑制, 回溯采样, 偏好优化, 创意写作, 词汇多样性
+**关键词**: slop 抑制, 回溯采样, 偏好优化, 创意写作, 词汇多样性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/)  
 
 ## 一句话总结
 Antislop 把"LLM 生成里那些一眼能认出是 AI 的重复套话（slop）"当成可量化、可定位、可消除的对象：先用频率比统计画出模型专属的"slop 指纹"，再用一个推理期的回溯采样器精准压制这些模式，最后把采样器的拦截记录自动转成偏好数据，用新提出的 FTPO 微调把抑制能力永久焊进权重——在 GSM8K/MMLU/创意写作上几乎不掉点的前提下做到 90% 的 slop 削减。

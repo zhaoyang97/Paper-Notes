@@ -13,17 +13,17 @@ tags:
   - "理由监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Refuse without Refusal: A Structural Analysis of Safety-Tuning Responses for Reducing False Refusals in Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1326/)  
 **代码**: [https://github.com/mz-kim/RwR](https://github.com/mz-kim/RwR)  
 **领域**: LLM推理  
-**关键词**: 安全对齐, 错误拒绝, 结构解耦, 拒绝陈述, 理由监督
+**关键词**: 安全对齐, 错误拒绝, 结构解耦, 拒绝陈述, 理由监督  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/)  
 
 ## 一句话总结
 本文从数据中心视角解构大语言模型安全微调数据，发现模板化拒绝陈述是诱发浅层线索依赖与错误拒绝的核心推手，提出仅保留拒绝理由的 Rationale-Only 监督方案，在近乎不牺牲防御能力与通用能力的前提下大幅降低过度防御率。

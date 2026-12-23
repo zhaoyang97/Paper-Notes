@@ -13,17 +13,17 @@ tags:
   - "凸优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Differentially Private Mixing of Public Datasets Improves Private Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06636](https://arxiv.org/abs/2610.06636)  
 **OpenReview**: [https://openreview.net/forum?id=7CCTaMlmaj](https://openreview.net/forum?id=7CCTaMlmaj)  
 **领域**: LLM 安全  
-**关键词**: 差分隐私, 公开预训练, 数据配比优化, DP-SGD, 凸优化
+**关键词**: 差分隐私, 公开预训练, 数据配比优化, DP-SGD, 凸优化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/)  
 
 ## 一句话总结
 本文提出端到端差分隐私公开数据配比学习流程 DP-MixMin，将多源公开数据的配比搜索转化为低维概率单纯形上的私有凸优化问题，在医学影像（NIH ChestX-ray14 宏平均 AUC 最高提升 +0.037）和语言建模（Enron 用户级 DP 测试困惑度最高降低 16%）上稳定优于均匀预训练与随机搜索。

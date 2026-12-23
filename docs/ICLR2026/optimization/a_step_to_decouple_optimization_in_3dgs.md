@@ -13,17 +13,17 @@ tags:
   - "稀疏优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Step to Decouple Optimization in 3DGS
 
-**网页版**: [https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.16736](https://arxiv.org/abs/2601.16736)  
 **代码**: [https://eliottdjay.github.io/adamwgs/](https://eliottdjay.github.io/adamwgs/)  
 **领域**: 优化/理论  
 **关键词**: 3DGS, 优化器, Adam, 权重衰减, 稀疏优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/)  
 
 ## 一句话总结
 深入分析 3DGS 优化中被忽视的更新步耦合（不可见视点下的隐式更新和动量重缩放）和梯度耦合（正则化与光度损失在 Adam 动量中的耦合），通过解耦和重组提出 AdamW-GS 优化器，在不引入额外剪枝操作的情况下同时提升重建质量和减少冗余原语。

@@ -13,17 +13,17 @@ tags:
   - "条件流匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01381](https://arxiv.org/abs/2610.01381)  
 **OpenReview**: [https://openreview.net/forum?id=k8ijbuQ0VT](https://openreview.net/forum?id=k8ijbuQ0VT)  
 **领域**: 计算生物  
-**关键词**: 生成式分子动力学, 隐式转移算子, 超分子自组装, 多肽自组装, 条件流匹配
+**关键词**: 生成式分子动力学, 隐式转移算子, 超分子自组装, 多肽自组装, 条件流匹配  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/)  
 
 ## 一句话总结
 本文提出面向周期性超分子体系的可迁移生成式分子动力学框架 SupraTITO，通过分子一致的最小镜像位移目标与周期性几何感知的 Transformer 条件流匹配，在多肽自组装基准上实现对未见序列和训练外浓度的结构与动力学高保真泛化。

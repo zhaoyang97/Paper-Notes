@@ -13,17 +13,17 @@ tags:
   - "大语言模型推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # KL for a KL: On-Policy Distillation with Control Variate Baseline
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07865](https://arxiv.org/abs/2605.07865)  
 **代码**: [https://github.com/holi-lab/vOPD](https://github.com/holi-lab/vOPD)  
 **领域**: 模型压缩  
-**关键词**: 在线蒸馏, 控制变量基线, 策略梯度, 方差缩减, 大语言模型推理
+**关键词**: 在线蒸馏, 控制变量基线, 策略梯度, 方差缩减, 大语言模型推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/)  
 
 ## 一句话总结
 针对在线知识蒸馏（OPD）中单样本蒙特卡洛估计梯度方差过大导致的训练不稳定，本文将 OPD 形式化为强化学习策略梯度问题，推导出 OPD 价值函数的闭式解即为每步负向逆向 KL 散度，提出无需额外 Critic 网络且保持无偏的控制变量基线方法 vOPD，并引入 top-$k$ 截断近似以极低计算开销达成全词表 KL 的稳定效果与卓越性能。

@@ -13,17 +13,17 @@ tags:
   - "前馈模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Plana3R: Zero-shot Metric Planar 3D Reconstruction via Feed-Forward Planar Splatting
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/](https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18714](https://arxiv.org/abs/2510.18714)  
 **代码**: [项目页面](https://lck666666.github.io/plana3r/)  
 **领域**: 重建与渲染  
-**关键词**: 平面3D重建, 度量重建, 平面splatting, 室内场景, 前馈模型
+**关键词**: 平面3D重建, 度量重建, 平面splatting, 室内场景, 前馈模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/](https://papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/)  
 
 ## 一句话总结
 

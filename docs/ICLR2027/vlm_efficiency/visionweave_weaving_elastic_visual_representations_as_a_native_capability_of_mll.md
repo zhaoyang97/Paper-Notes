@@ -13,18 +13,18 @@ tags:
   - "自蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs
 
-**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07987](https://arxiv.org/abs/2610.07987)  
 **OpenReview**: [https://openreview.net/forum?id=fWZhqCfsio](https://openreview.net/forum?id=fWZhqCfsio)  
 **代码**: [https://github.com/FFY0/VisionWeave](https://github.com/FFY0/VisionWeave)  
 **领域**: VLM Efficiency  
-**关键词**: 弹性视觉表征, 视觉词元压缩, 门控空间池化, 粒度路由, 自蒸馏
+**关键词**: 弹性视觉表征, 视觉词元压缩, 门控空间池化, 粒度路由, 自蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/)  
 
 ## 一句话总结
 VisionWeave 通过门控空间池化器、多深度粒度路由器与三阶段自蒸馏，赋予原生分辨率多模态大语言模型按视觉内容自适应编织细粒度与粗粒度表征的能力，在 Qwen3.8-27B 上平均节省 43.0% 视觉词元、保留 98.9% 原生性能，并在 SGLang 上实现 2.30 倍端到端吞吐加速。

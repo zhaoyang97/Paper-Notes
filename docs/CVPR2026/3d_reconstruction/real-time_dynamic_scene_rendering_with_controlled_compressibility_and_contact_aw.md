@@ -13,17 +13,17 @@ tags:
   - "物理先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Real-Time Dynamic Scene Rendering with Controlled Compressibility and Contact Awareness
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/](https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Real-Time_Dynamic_Scene_Rendering_with_Controlled_Compressibility_and_Contact_Awareness_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 动态场景渲染, 4D高斯泼溅, 可压缩流, 接触约束, 物理先验
+**关键词**: 动态场景渲染, 4D高斯泼溅, 可压缩流, 接触约束, 物理先验  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/](https://papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/)  
 
 ## 一句话总结
 针对动态 3D 高斯泼溅常用"不可压缩、无源"运动假设导致接触/遮挡边界出现伪影的问题，本文用一个"源感知的连续性方程 + 隐式曲面接触约束"的投影框架，把网络预测的速度场投影到物理可行集上去监督训练，在 Plenoptic Video（33.84 dB PSNR、120 FPS）和 D-NeRF（35.24 dB PSNR、300 FPS）上同时拿到更高保真度和实时速度。

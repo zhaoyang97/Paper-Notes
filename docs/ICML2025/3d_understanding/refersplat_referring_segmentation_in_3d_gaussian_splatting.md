@@ -13,17 +13,17 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReferSplat: Referring Segmentation in 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2508.08252](https://arxiv.org/abs/2508.08252)  
 **代码**: [https://github.com/heshuting555/ReferSplat](https://github.com/heshuting555/ReferSplat)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D Gaussian Splatting, 指称分割, 自然语言, 空间推理, 对比学习
+**关键词**: 3D Gaussian Splatting, 指称分割, 自然语言, 空间推理, 对比学习  
+**网页版**: [https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/)  
 
 ## 一句话总结
 ReferSplat 提出了 Referring 3D Gaussian Splatting Segmentation（R3DGS）新任务，通过构建 3D Gaussian Referring Fields、位置感知跨模态交互模块和 Gaussian-Text 对比学习，实现了基于自然语言描述在 3DGS 场景中分割目标物体（包括遮挡/不可见物体），在新构建的 Ref-LERF 数据集和开放词汇分割基准上取得 SOTA。

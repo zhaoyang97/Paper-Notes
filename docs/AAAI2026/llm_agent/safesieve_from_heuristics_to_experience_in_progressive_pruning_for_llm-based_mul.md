@@ -13,17 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.11733](https://arxiv.org/abs/2508.11733)  
 **代码**: [https://github.com/csgen/SafeSieve](https://github.com/csgen/SafeSieve)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 通信剪枝, 0-extension聚类, LLM协作, 对抗鲁棒性
+**关键词**: 多智能体系统, 通信剪枝, 0-extension聚类, LLM协作, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/)  
 
 ## 一句话总结
 提出SafeSieve，一种渐进式自适应多智能体通信剪枝框架，通过语义启发初始化→历史反馈驱动的双阶段边评分和0-extension聚类机制，在6个基准上实现94.01%平均准确率同时减少12.4%-27.8% token消耗，并展现出对prompt注入攻击的天然鲁棒性。

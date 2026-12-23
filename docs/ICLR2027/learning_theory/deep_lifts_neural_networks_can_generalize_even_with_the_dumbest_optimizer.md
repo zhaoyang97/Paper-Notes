@@ -13,17 +13,17 @@ tags:
   - "温和过拟合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # "Deep lifts": Neural networks can generalize even with the dumbest optimizer
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23009](https://arxiv.org/abs/2610.23009)  
 **OpenReview**: [https://openreview.net/forum?id=qY0WTSkFj9](https://openreview.net/forum?id=qY0WTSkFj9)  
 **领域**: 学习理论  
-**关键词**: 泛化界, 深度提升, 过参数化神经网络, 结构稳定性, 温和过拟合
+**关键词**: 泛化界, 深度提升, 过参数化神经网络, 结构稳定性, 温和过拟合  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/)  
 
 ## 一句话总结
 本文提出连续参数空间上的“深度提升”（deep lifting）证明技术，证明即便采用最朴素的均匀随机插值采样器，宽 $W$ 深 $D$ 的连续权重 ReLU 网络也能在存在小规模稳定见证网络时自适应泛化，且在对抗标签噪声、不可实现目标及分类任务下依然成立。

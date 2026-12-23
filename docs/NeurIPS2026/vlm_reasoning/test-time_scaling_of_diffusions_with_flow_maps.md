@@ -13,17 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Test-time scaling of diffusions with flow maps
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.22688](https://arxiv.org/abs/2511.22688)  
 **代码**: [https://flow-map-trajectory-tilting.github.io/](https://flow-map-trajectory-tilting.github.io/)  
 **领域**: VLM 推理  
-**关键词**: 扩散模型, 流映射, 测试时缩放, 奖励引导, 视觉语言模型
+**关键词**: 扩散模型, 流映射, 测试时缩放, 奖励引导, 视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/)  
 
 ## 一句话总结
 本文提出流映射轨迹倾斜（Flow Map Trajectory Tilting, FMTT），利用流映射具备任意时刻瞬时向前预测（look-ahead）终点的性质计算下游复杂奖励梯度，结合简化的 Jarzynski 重要性权重与序列蒙特卡洛/贪婪搜索，实现了扩散模型在测试时的高效可扩展推理与多模态 VLM 语义对齐。

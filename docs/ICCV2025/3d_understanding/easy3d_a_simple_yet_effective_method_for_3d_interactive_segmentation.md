@@ -7,12 +7,10 @@ tags:
   - "3D表示与场景理解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Easy3D: A Simple Yet Effective Method for 3D Interactive Segmentation
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -21,6 +19,7 @@ tags:
 - **领域**: 3D Vision / 3D 交互式分割
 - **关键词**: 3D交互式实例分割, 体素编码器, 隐式点击融合, 负嵌入, 跨域泛化
 - **作者**: Andrea Simonelli, Norman Müller, Peter Kontschieder (Meta Reality Labs Zürich)
+- **网页版**: [https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/)
 
 ## 一句话总结
 

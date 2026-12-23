@@ -13,17 +13,17 @@ tags:
   - "梯度冲突"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.17951](https://arxiv.org/abs/2602.17951)  
 **代码**: [https://github.com/CASE-Lab-UMD/ROCKET-VLA](https://github.com/CASE-Lab-UMD/ROCKET-VLA)  
 **领域**: 机器人/具身智能  
-**关键词**: 具身智能, 视觉语言动作模型, 空间表征对齐, 残差流, 梯度冲突
+**关键词**: 具身智能, 视觉语言动作模型, 空间表征对齐, 残差流, 梯度冲突  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/)  
 
 ## 一句话总结
 ROCKET 提出了一种基于残差流的多层表征对齐框架，通过层级不变的跨层共享投影器与套娃式稀疏激活机制，消除了多层蒸馏中的梯度冲突并平衡各深度表征，仅用约 4% 的训练计算量即在 LIBERO 基准上取得 98.5% 的最先进操作成功率。

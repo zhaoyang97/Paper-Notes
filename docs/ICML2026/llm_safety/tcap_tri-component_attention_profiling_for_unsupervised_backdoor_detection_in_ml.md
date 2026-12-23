@@ -13,17 +13,17 @@ tags:
   - "EM 投票"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TCAP: Tri-Component Attention Profiling for Unsupervised Backdoor Detection in MLLM Fine-Tuning
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/](https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21692](https://arxiv.org/abs/2601.21692)  
 **代码**: https://github.com/m1ng2u/TCAP (有)  
 **领域**: 安全  
-**关键词**: 后门防御、MLLM 微调、注意力分配、高斯混合模型、EM 投票
+**关键词**: 后门防御、MLLM 微调、注意力分配、高斯混合模型、EM 投票  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/](https://papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/)  
 
 ## 一句话总结
 针对 Fine-Tuning-as-a-Service 场景下多模态大模型被投毒微调的问题，本文发现"被触发样本会把首个生成 token 的注意力在 system / vision / text 三大组件之间畸形地极化"这一通用指纹，并据此提出无监督的 TCAP 框架：用 GMM 在 system 注意力上挑出 trigger-responsive 注意力头，再用 EM-based Dawid–Skene 投票聚合，跨 5 种触发模式、3 种 MLLM、5 个数据集都能把 ASR 从 90%+ 压到 ~0% 而几乎不损失 Clean Performance。

@@ -13,17 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-Agent Debate with Memory Masking (MAD-M²)
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EdTt8nMAMA](https://openreview.net/forum?id=EdTt8nMAMA)  
 **代码**: [https://github.com/tmlr-group/MAD-MM](https://github.com/tmlr-group/MAD-MM)  
 **领域**: LLM Agent  
 **关键词**: 多智能体辩论, 记忆掩码, 测试时扩展, LLM 推理, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/)  
 
 ## 一句话总结
 本文指出多智能体辩论（MAD）会被上一轮残留的"错误记忆"带偏，并从理论上证明 MAD 性能受制于记忆质量，进而提出在每轮辩论前对上一轮记忆做"评估—掩码"过滤的 MAD-M²，让智能体只基于可靠记忆推理。

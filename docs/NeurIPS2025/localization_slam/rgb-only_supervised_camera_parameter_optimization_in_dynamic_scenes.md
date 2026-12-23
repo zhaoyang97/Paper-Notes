@@ -13,17 +13,17 @@ tags:
   - "visual odometry"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RGB-Only Supervised Camera Parameter Optimization in Dynamic Scenes
 
-**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15123](https://arxiv.org/abs/2509.15123)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: camera parameter estimation, dynamic scene, RGB-only supervision, outlier-aware optimization, visual odometry
+**关键词**: camera parameter estimation, dynamic scene, RGB-only supervision, outlier-aware optimization, visual odometry  
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/)  
 
 ## 一句话总结
 ROS-Cam 提出仅用单个RGB视频作为监督的动态场景相机参数（焦距+位姿）优化方法，通过Patch-wise跟踪过滤器建立稀疏鲁棒对应关系、Cauchy分布异常值感知联合优化自适应降权运动物体、以及基于Softplus/凸极小分析的两阶段优化策略，在5个数据集上以最少监督实现最优精度和最快速度。

@@ -13,19 +13,19 @@ tags:
   - "奖励黑客"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OdysSim: Building Foundation Models for Human Behavior Simulation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14199](https://arxiv.org/abs/2606.14199)  
 **OpenReview**: [https://openreview.net/forum?id=dwBRLnNr28](https://openreview.net/forum?id=dwBRLnNr28)  
 **论文**: [https://arxiv.org/abs/2606.14199](https://arxiv.org/abs/2606.14199)  
 **代码**: [https://github.com/cmu-lti/odyssim](https://github.com/cmu-lti/odyssim)  
 **领域**: 自监督学习  
-**关键词**: 行为基座模型、人类行为模拟、中期训练、强化学习、奖励黑客
+**关键词**: 行为基座模型、人类行为模拟、中期训练、强化学习、奖励黑客  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/)  
 
 ## 一句话总结
 

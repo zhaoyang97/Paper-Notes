@@ -14,17 +14,17 @@ tags:
   - "mode-covering/mode-seeking"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AMiD: Knowledge Distillation for LLMs with $\alpha$-mixture Assistant Distribution
 
-**网页版**: [https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7WPJ0EgPdW](https://openreview.net/forum?id=7WPJ0EgPdW)  
 **代码**: [https://github.com/aailab-kaist/AMiD](https://github.com/aailab-kaist/AMiD)  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, LLM 压缩, 辅助分布, 信息几何, α-mixture, mode-covering/mode-seeking  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/)  
 
 ## 一句话总结
 本文用信息几何的「广义 $f_\alpha$ 均值」把知识蒸馏里此前零散提出的各种「辅助分布」（教师-学生中间分布）统一成一个带新设计变量 $\alpha$ 的 **α-mixture 辅助分布族**，并据此提出统一蒸馏框架 AMiD，理论证明其最优性、揭示 $\alpha$ 调控 mode-covering/mode-seeking，实验上稳定且全面超越现有辅助分布方法。

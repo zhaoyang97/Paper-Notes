@@ -13,17 +13,17 @@ tags:
   - "湿实验验证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ABC-Bench: An Agentic Bio-Capabilities Benchmark for Biosecurity
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11150](https://arxiv.org/abs/2606.11150)  
 **代码**: 待确认（任务以 model card 中的 "Screening Evasion / Fragment Design / Liquid Handling Robot" 形式被多家厂商引用）  
 **领域**: 安全  
-**关键词**: 生物安全, 双用途风险, Agent 基准, DNA 合成筛查, 湿实验验证
+**关键词**: 生物安全, 双用途风险, Agent 基准, DNA 合成筛查, 湿实验验证  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/)  
 
 ## 一句话总结
 ABC-Bench 把"AI agent 会不会真的动手做分子生物学"做成三道可自动判分的任务（设计 DNA 片段、规避合成筛查、操控移液机器人跑 Gibson Assembly），实测八个前沿模型在全部三项任务上都超过分子生物学博士专家的中位数，并用真实湿实验证明 o4-mini-high 写的脚本能在 OpenTrons 机器人上把 DNA 真的拼出来。

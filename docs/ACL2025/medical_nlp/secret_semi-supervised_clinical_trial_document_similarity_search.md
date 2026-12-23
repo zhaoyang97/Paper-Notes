@@ -13,19 +13,19 @@ tags:
   - "information retrieval"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SECRET: Semi-supervised Clinical Trial Document Similarity Search
 
-**网页版**: [https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/](https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/)  
 **会议**: ACL2025  
 **arXiv**: [2505.10780](https://arxiv.org/abs/2505.10780)  
 **作者**: Trisha Das, Afrah Shafquat, Beigi Mandis, Jacob Aptekar, Jimeng Sun
 **机构**: University of Illinois Urbana-Champaign, Medidata Solutions
 **代码**: 未开源  
 **领域**: 医学NLP  
-**关键词**: clinical trial, document similarity, contrastive learning, semi-supervised, information retrieval
+**关键词**: clinical trial, document similarity, contrastive learning, semi-supervised, information retrieval  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/](https://papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/)  
 
 ## 一句话总结
 

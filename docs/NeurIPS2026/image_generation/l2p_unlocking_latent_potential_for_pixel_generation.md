@@ -14,18 +14,18 @@ tags:
   - "零真实数据微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # L2P: Unlocking Latent Potential for Pixel Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12013](https://arxiv.org/abs/2605.12013)  
 **OpenReview**: [https://openreview.net/forum?id=KJ3CT9VwVV](https://openreview.net/forum?id=KJ3CT9VwVV)  
 **代码**: [https://nju-pcalab.github.io/projects/L2P/](https://nju-pcalab.github.io/projects/L2P/)  
 **领域**: 图像生成  
-**关键词**: 像素扩散模型, 潜在扩散模型, 知识迁移, 4K图像生成, 零真实数据微调
+**关键词**: 像素扩散模型, 潜在扩散模型, 知识迁移, 4K图像生成, 零真实数据微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/)  
 
 ## 一句话总结
 L2P 在 8 张 GPU 上用源模型合成的图像训练像素接口、保留扩散主干，在 1K 上取得 86.00 的 DPG-Bench 分数（源模型为 84.86），并用真实高分辨率数据训练原生 4K 版本。

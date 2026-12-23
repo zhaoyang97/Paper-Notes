@@ -13,17 +13,17 @@ tags:
   - "检测器增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLM as an Algorithmist: Enhancing Anomaly Detectors via Programmatic Synthesis
 
-**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rV8ML7Q3r](https://openreview.net/forum?id=5rV8ML7Q3r)  
 **代码**: https://github.com/HangtingYe/LLM_DAS  
 **领域**: 代码智能  
-**关键词**: 表格异常检测, 困难异常合成, LLM 算法推理, 数据无关, 检测器增强
+**关键词**: 表格异常检测, 困难异常合成, LLM 算法推理, 数据无关, 检测器增强  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/)  
 
 ## 一句话总结
 把 LLM 从"数据处理器"重新定位为"算法策略师"——它只看检测器的算法描述、不碰任何真实数据，就推理出该检测器的逻辑盲点并生成一段可跨数据集复用的 Python 合成代码，用来造出专门骗过这个检测器的"困难异常"，从而把原本只有正常样本的单类问题升级成更可分的两类问题，在 36 个表格异常检测基准上稳定提升五种主流检测器。

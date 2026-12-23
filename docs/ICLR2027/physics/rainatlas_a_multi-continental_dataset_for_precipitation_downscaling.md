@@ -13,17 +13,17 @@ tags:
   - "气候科学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39833](https://arxiv.org/abs/2609.39833)  
 **OpenReview**: [https://openreview.net/forum?id=zpBLtZDJlR](https://openreview.net/forum?id=zpBLtZDJlR)  
 **领域**: 物理/科学计算  
-**关键词**: 降水降尺度, 地球科学基准, 地理泛化, 扩散模型, 气候科学
+**关键词**: 降水降尺度, 地球科学基准, 地理泛化, 扩散模型, 气候科学  
+**网页版**: [https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/)  
 
 ## 一句话总结
 RainAtlas 发布了首个统一到 2 km 等面积网格、覆盖北美、欧洲与东亚三大洲且超 120 万样本的 ML 就绪小时级降水降尺度数据集与基准，并系统评测了主流确定性与生成式降尺度模型在域内和跨区域地理泛化下的表现。

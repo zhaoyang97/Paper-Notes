@@ -13,17 +13,17 @@ tags:
   - "线性混合蒙皮"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SV-GS: Sparse View 4D Reconstruction with Skeleton-Driven Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chao_SV-GS_Sparse_View_4D_Reconstruction_with_Skeleton-Driven_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 4D 重建, 高斯泼溅, 骨架驱动形变, 稀疏视角, 线性混合蒙皮
+**关键词**: 4D 重建, 高斯泼溅, 骨架驱动形变, 稀疏视角, 线性混合蒙皮  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/)  
 
 ## 一句话总结
 SV-GS 用一段「输入骨架图 + 首帧静态重建」驱动的形变场，在每个时刻只有一张任意视角图像（比常规稠密视频少约 20×）的极端稀疏条件下重建关节物体的连续 4D 运动，靠「只让关节位姿随时间变化」实现平滑插值，在合成数据上 PSNR 比 SOTA 高最多 34%。

@@ -13,17 +13,17 @@ tags:
   - "收敛性分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.08850](https://arxiv.org/abs/2605.08850)  
 **OpenReview**: [https://openreview.net/forum?id=qcR1vctbGZ](https://openreview.net/forum?id=qcR1vctbGZ)  
 **领域**: 优化/理论  
-**关键词**: 约束优化, 无投影优化, Broximal 算子, 局部线性最小化, 收敛性分析
+**关键词**: 约束优化, 无投影优化, Broximal 算子, 局部线性最小化, 收敛性分析  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/)  
 
 ## 一句话总结
 本文提出 Broximal Gradient Descent（BroxGD），将投影梯度下降中的二次邻近惩罚替换为硬球约束，使每步迭代转化为在约束集与局部球交集上的线性最小化，从而在无投影框架下匹配 ProjGD 的收敛率且摆脱 Frank–Wolfe 对集合直径与紧性的依赖。

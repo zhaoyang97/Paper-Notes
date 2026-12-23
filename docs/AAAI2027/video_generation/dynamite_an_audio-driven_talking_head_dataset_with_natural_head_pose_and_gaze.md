@@ -13,16 +13,16 @@ tags:
   - "姿态不变评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze
 
-**网页版**: [https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/)  
 **会议**: AAAI 2027  
 **arXiv**: [2612.07516](https://arxiv.org/abs/2612.07516)  
 **领域**: 视频生成  
 **关键词**: 音频驱动头像、自然对话、多视角数据集、凝视方向、姿态不变评估  
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/)  
 
 ## 一句话总结
 

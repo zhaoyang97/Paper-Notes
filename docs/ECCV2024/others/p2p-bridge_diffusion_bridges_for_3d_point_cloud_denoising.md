@@ -13,17 +13,17 @@ tags:
   - "DINOv2"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # P2P-Bridge: Diffusion Bridges for 3D Point Cloud Denoising
 
-**网页版**: [https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.16325](https://arxiv.org/abs/2408.16325)  
 **代码**: [项目页](https://p2p-bridge.github.io)  
 **领域**: 其他  
 **关键词**: 点云去噪, Schrödinger Bridge, 扩散模型, 最优传输, DINOv2  
+**网页版**: [https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)  
 
 ## 一句话总结
 

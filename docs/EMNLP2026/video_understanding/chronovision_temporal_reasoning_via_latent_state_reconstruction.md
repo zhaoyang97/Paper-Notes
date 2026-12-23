@@ -13,17 +13,17 @@ tags:
   - "视频问答"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ChronoVision: Temporal Reasoning via Latent State Reconstruction
 
-**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.791/](https://aclanthology.org/2026.emnlp-main.791/)  
 **代码**: [https://pediamedai.com/Cognition-MLLM/ChronoVision/](https://pediamedai.com/Cognition-MLLM/ChronoVision/)  
 **领域**: 视频理解  
-**关键词**: 多模态大语言模型, 视觉时序推理, 隐状态重构, 强化学习, 视频问答
+**关键词**: 多模态大语言模型, 视觉时序推理, 隐状态重构, 强化学习, 视频问答  
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/)  
 
 ## 一句话总结
 ChronoVision 针对多模态大语言模型在连续时序物理推理中因纯文本表达失真而导致的推理瓶颈，提出在隐空间重构最终状态表征并通过注意力聚焦动态区域，结合过程接地的多目标 GRPO 强化学习，在严格视频乱序重排基准 Vbvr-VQA 和真实物理基准 IntPhys 2 上取得了显著超越现有开源与商业模型的 SOTA 表现。

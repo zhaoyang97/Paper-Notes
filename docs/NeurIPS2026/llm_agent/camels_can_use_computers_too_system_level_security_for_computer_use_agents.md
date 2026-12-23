@@ -13,17 +13,17 @@ tags:
   - "分支操纵攻击 (Branch Steering)"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CAMELS Can Use Computers Too: System-Level Security for Computer Use Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.09923](https://arxiv.org/abs/2601.09923)  
 **代码**: [https://github.com/cleverhans-lab/camel-cua](https://github.com/cleverhans-lab/camel-cua)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体 (CUA), 控制流完整性 (CFI), 双LLM架构, 观察-验证-行动 (NOVA), 分支操纵攻击 (Branch Steering)
+**关键词**: 计算机使用智能体 (CUA), 控制流完整性 (CFI), 双LLM架构, 观察-验证-行动 (NOVA), 分支操纵攻击 (Branch Steering)  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/)  
 
 ## 一句话总结
 针对基于视觉的计算机使用智能体易受提示词注入攻击的问题，本文首次将双LLM架构与单次预先规划（Single-Shot Planning）拓展至CUA场景，提出CaMeL-NOVA范式，在形式化保障控制流完整性的同时，揭示了底层数据流中新型分支操纵攻击（Branch Steering）的残留威胁。

@@ -13,17 +13,17 @@ tags:
   - "机器人操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Point Tracking Improves World Action Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23856](https://arxiv.org/abs/2605.23856)  
 **OpenReview**: [https://openreview.net/forum?id=sVFAjZ4nrj](https://openreview.net/forum?id=sVFAjZ4nrj)  
 **领域**: 机器人/具身智能  
-**关键词**: 具身智能、世界动作模型、点追踪、扩散模型、机器人操作
+**关键词**: 具身智能、世界动作模型、点追踪、扩散模型、机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/)  
 
 ## 一句话总结
 本文提出联合像素与轨迹的世界动作模型 JOPAT，在扩散 Transformer 中联合去噪视觉潜变量、带可见性的 2D 点追踪轨迹与机器人动作，以显式对应点运动作为感知与控制的统一未来状态接口，在 LIBERO 40 项任务上取得 97.8% 成功率新 SOTA。

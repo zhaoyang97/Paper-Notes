@@ -13,17 +13,17 @@ tags:
   - "多目标攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dual-Flow: Transferable Multi-Target, Instance-Agnostic Attacks via In-the-wild Cascading Flow Optimization
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.02096](https://arxiv.org/abs/2502.02096)  
 **代码**: [github.com/Chyxx/Dual-Flow](https://github.com/Chyxx/Dual-Flow)  
 **领域**: 安全  
-**关键词**: 对抗攻击, 黑盒迁移攻击, 扩散模型, 流匹配, 多目标攻击
+**关键词**: 对抗攻击, 黑盒迁移攻击, 扩散模型, 流匹配, 多目标攻击  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/)  
 
 ## 一句话总结
 本文提出 Dual-Flow 框架，利用预训练扩散模型的正向 ODE 流和微调 LoRA 速度函数的逆向流进行多目标实例无关对抗攻击，通过级联分布偏移训练策略显著提升迁移攻击成功率（从 Inc-v3 到 Res-152 成功率提升 34.58%），在防御模型上也表现出强鲁棒性。

@@ -13,18 +13,18 @@ tags:
   - "视角依赖效果"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3iGS: Factorised Tensorial Illumination for 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.03753](https://arxiv.org/abs/2408.03753)  
 **作者**: Zhe Jun Tang, Tat-Jen Cham (NTU S-Lab)  
 **代码**: [https://github.com/TangZJ/3iGS](https://github.com/TangZJ/3iGS)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 光照建模, BRDF, 张量分解, 视角依赖效果  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 3iGS 用基于张量分解的连续入射光照场替代 3DGS 中每个高斯体独立优化的球谐系数，结合可学习 BRDF 特征和轻量神经渲染器来建模出射辐射，在保持实时渲染速度的同时显著提升了镜面反射等视角依赖效果的渲染质量。

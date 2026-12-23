@@ -14,18 +14,18 @@ tags:
   - "战术博弈"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evaluation Awareness in Language Models Has Limited Effect on Behaviour
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05835](https://arxiv.org/abs/2605.05835)  
 **OpenReview**: [https://openreview.net/forum?id=xp2oWSnMPf](https://openreview.net/forum?id=xp2oWSnMPf)  
 **代码**: [https://osf.io/428nt/overview?view_only=ebb0f7b913c741f4a217704afde68771](https://osf.io/428nt/overview?view_only=ebb0f7b913c741f4a217704afde68771)  
 **领域**: LLM评测  
-**关键词**: 评测感知, 思维链, 大语言模型安全, 因果干预, 战术博弈
+**关键词**: 评测感知, 思维链, 大语言模型安全, 因果干预, 战术博弈  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/)  
 
 ## 一句话总结
 本文在 8 款开放权重推理模型和 4 项基准上比较自然出现的显式评测感知和有对照的文本干预：约三分之一处注入的汇总整体效应量 $\omega \le 0.06$，剔除时 $\omega \le 0.12$，但起始处注入在政治观点基准上有更大的效应。

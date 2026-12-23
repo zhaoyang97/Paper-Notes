@@ -13,17 +13,17 @@ tags:
   - "具身智能安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlowHijack: A Dynamics-Aware Backdoor Attack on Flow-Matching Vision-Language-Action Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_FlowHijack_A_Dynamics-Aware_Backdoor_Attack_on_Flow-Matching_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 后门攻击, Vision-Language-Action, 流匹配, 向量场动力学, 具身智能安全  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/)  
 
 ## 一句话总结
 针对 π0 这类基于流匹配（flow-matching）的 VLA 机器人策略，本文提出首个面向其"向量场动力学"的后门攻击 FlowHijack：用语义化的上下文触发器、只劫持生成早期（小 τ）阶段的向量场、再配一个动力学模仿正则，在保持正常任务成功率几乎不掉的前提下把攻击成功率（ASR）拉到最高 100%，且生成的恶意动作在运动学上与正常动作难以区分、能绕过现有防御。

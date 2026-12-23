@@ -13,18 +13,18 @@ tags:
   - "几何保真度评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.10873](https://arxiv.org/abs/2605.10873)  
 **OpenReview**: [https://openreview.net/forum?id=sl18wlwHr6](https://openreview.net/forum?id=sl18wlwHr6)  
 **代码**: [https://github.com/anniedoris/CADBench](https://github.com/anniedoris/CADBench)  
 **领域**: 3D生成与编辑  
-**关键词**: CAD程序生成, 多模态基准, B-rep复杂度分层, 模态偏移鲁棒性, 几何保真度评测
+**关键词**: CAD程序生成, 多模态基准, B-rep复杂度分层, 模态偏移鲁棒性, 几何保真度评测  
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/)  
 
 ## 一句话总结
 本文提出面向多模态 CAD 程序生成的统一评测基准 CADBench，涵盖 6 个来源家族、18,000 个复杂度分层与多样性采样样本、5 种洁净/扰动 2D 与 3D 输入模态及 6 项互补指标，并在 11 个专用与通用模型上生成超 140 万份 CAD 程序，系统揭示了复杂度退化、模态偏移脆弱性与指标排序分歧三大核心失败模式。

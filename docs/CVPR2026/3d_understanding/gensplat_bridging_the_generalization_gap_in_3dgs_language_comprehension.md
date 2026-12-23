@@ -13,17 +13,17 @@ tags:
   - "跨场景泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GenSplat_Bridging_the_Generalization_Gap_in_3DGS_Language_Comprehension_CVPR_2026_paper.html)  
 **代码**: https://github.com/fawnliu/GenSplat （作者承诺开源，截稿时尚未放出）  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D高斯泼溅, 语言理解, 指代分割, MLLM推理, 跨场景泛化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/)  
 
 ## 一句话总结
 GenSplat 把 3DGS 场景的语言理解拆成「语义→实例→自由文本」的渐进式课程，再用 MLLM 推理出的 `<SEG>` token 去查询 3D 高斯特征，配合几何感知的关键帧选择器，做到了**一个模型跨场景、跨任务**（指代分割 / VQA / 开放词表）都 SOTA，且推理时不再需要逐场景优化。

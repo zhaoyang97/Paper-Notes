@@ -13,17 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AR-1-to-3: Single Image to Consistent 3D Object Generation via Next-View Prediction
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12929](https://arxiv.org/abs/2503.12929)  
 **代码**: 有 (项目页面见arXiv)  
 **领域**: 3D生成与编辑  
 **关键词**: 单图3D生成, 自回归多视角合成, 扩散模型, 下一视角预测, 多视角一致性  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/)  
 
 ## 一句话总结
 提出AR-1-to-3，一种基于扩散模型的自回归下一视角预测框架，通过"先近后远"的渐进式生成策略，配合Stacked-LE（堆叠局部特征编码）和LSTM-GE（全局特征编码）两种条件注入机制，显著提升了单图到多视角生成的一致性，在GSO数据集上PSNR达13.18（相比InstantMesh的10.67提升23.5%），Chamfer Distance降至0.063（InstantMesh为0.117）。

@@ -13,17 +13,17 @@ tags:
   - "上下文学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Theme-Explanation Structure for Table Summarization Using Large Language Models
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.10487](https://arxiv.org/abs/2501.10487)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 表格摘要, 主题-解释结构, CoT推理, 韩语行政文档, 上下文学习
+**关键词**: 表格摘要, 主题-解释结构, CoT推理, 韩语行政文档, 上下文学习  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/)  
 
 ## 一句话总结
 

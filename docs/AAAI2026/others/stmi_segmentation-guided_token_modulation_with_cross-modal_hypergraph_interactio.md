@@ -13,17 +13,17 @@ tags:
   - "token调制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STMI: Segmentation-Guided Token Modulation with Cross-Modal Hypergraph Interaction for Multi-Modal Object Re-Identification
 
-**网页版**: [https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/](https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.00695](https://arxiv.org/abs/2603.00695)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 多模态ReID, 跨模态融合, 超图交互, 分割引导, token调制
+**关键词**: 多模态ReID, 跨模态融合, 超图交互, 分割引导, token调制  
+**网页版**: [https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/](https://papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/)  
 
 ## 一句话总结
 STMI提出一个三组件的多模态目标重识别框架，通过SAM分割引导的特征调制（SFM）抑制背景噪声、语义Token重新分配（STR）提取紧凑表示、以及跨模态超图交互（CHI）捕获高阶语义关系，在RGBNT201等benchmark上取得了显著提升。

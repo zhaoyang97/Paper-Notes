@@ -13,18 +13,18 @@ tags:
   - "在线向量量化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Representation Forcing for Bottleneck-Free Unified Multimodal Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.31604](https://arxiv.org/abs/2605.31604)  
 **OpenReview**: [https://openreview.net/forum?id=QlWRlAlLYa](https://openreview.net/forum?id=QlWRlAlLYa)  
 **代码**: [https://github.com/yuqingwang1029/RepresentationForcing](https://yuqingwang1029.github.io/RepresentationForcing)  
 **领域**: 多模态 VLM  
-**关键词**: 统一多模态模型, 像素级扩散, 表征强制, 结构性瓶颈, 在线向量量化
+**关键词**: 统一多模态模型, 像素级扩散, 表征强制, 结构性瓶颈, 在线向量量化  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/)  
 
 ## 一句话总结
 针对统一多模态模型中独立预训练 VAE 构成的结构性瓶颈与质量上限问题，提出 Representation Forcing（表征强制），让解码器自回归预测理解编码器提取的高层离散表征 token 作为上下文脚手架，以原生端到端方式无缝引导像素空间流匹配图像生成，在消除 VAE 的同时全面匹配 SOTA 图像生成质量并显著提升视觉理解性能。

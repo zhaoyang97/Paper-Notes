@@ -13,17 +13,17 @@ tags:
   - "下一最佳视点"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AREA3D: Active Reconstruction Agent with Unified Feed-Forward 3D Perception and Vision-Language Guidance
 
-**网页版**: [https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_AREA3D_Active_Reconstruction_Agent_with_Unified_Feed-Forward_3D_Perception_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 机器人  
-**关键词**: 主动重建, 前馈3D模型, 视觉语言模型, 不确定性场, 下一最佳视点
+**关键词**: 主动重建, 前馈3D模型, 视觉语言模型, 不确定性场, 下一最佳视点  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/)  
 
 ## 一句话总结
 AREA3D 是一个主动 3D 重建智能体：它把"下一步该看哪"拆成两路互补信号——前馈 3D 模型给出的**几何置信度**（哪里已经看清楚了）和 VLM 给出的**语义推理**（哪里可能被遮挡、还没看到），在体素网格上融合成一个统一的"where-to-look"不确定性场，再用带可见性约束的贪心策略在很紧的视点预算下挑出最有价值的几个视点，从而在稀疏观测下重建出高保真几何。

@@ -13,17 +13,17 @@ tags:
   - "指令微调"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Interaction-Aware Influence Functions for Group Attribution
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.15675](https://arxiv.org/abs/2605.15675)  
 **OpenReview**: [https://openreview.net/forum?id=aZ4BU8bGIL](https://openreview.net/forum?id=aZ4BU8bGIL)  
 **领域**: 可解释性  
-**关键词**: 影响函数, 群体归因, 数据选择, 二阶展开, 指令微调
+**关键词**: 影响函数, 群体归因, 数据选择, 二阶展开, 指令微调  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/)  
 
 ## 一句话总结
 本文通过对目标函数在训练参数处做二阶泰勒展开，在经典一阶影响函数上补入由目标曲率诱导的成对交互项，既显著提升了群体留出重训的归因保真度（6 组数据集-模型上 Spearman 相关性最高提升 0.67），又在 Llama-3.1-8B 指令微调数据选择中以 5% 数据量在 7 项下游任务上取得 66.85 的平均分（5/7 最优，较一阶加性基线提升 9.54 分）。

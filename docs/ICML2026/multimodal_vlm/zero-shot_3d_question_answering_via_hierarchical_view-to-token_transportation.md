@@ -13,17 +13,17 @@ tags:
   - "token压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation
 
-**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/](https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03100](https://arxiv.org/abs/2606.03100)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 3D问答, 零样本, 关键视图选择, 最优传输, token压缩
+**关键词**: 3D问答, 零样本, 关键视图选择, 最优传输, token压缩  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/](https://papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/)  
 
 ## 一句话总结
 KeyVT 把"从 3D 点云采样的多视图喂给 2D VLM 做 3D 问答"这件事拆成"先选关键视图、再选关键 token"两级层级流程——视图级用相机几何参数把场景切成空间连续的子场景并按相关性分配预算，token 级用最优传输（OT）压掉跨视图冗余，使免训练方法在 ScanQA/SQA3D/VSI-Bench 上逼近甚至超过需要训练的模型。

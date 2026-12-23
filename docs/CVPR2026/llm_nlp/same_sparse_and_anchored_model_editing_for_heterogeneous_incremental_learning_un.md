@@ -13,17 +13,17 @@ tags:
   - "双锚约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SAME: Sparse and Anchored Model Editing for Heterogeneous Incremental Learning under Limited Data
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_SAME_Sparse_and_Anchored_Model_Editing_for_Heterogeneous_Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 原文标注有 Project Page，但未给出明确代码仓库 ⚠️  
 **领域**: LLM 其他  
-**关键词**: 模型编辑, 异构增量学习, 视觉语言模型, 少样本, 双锚约束
+**关键词**: 模型编辑, 异构增量学习, 视觉语言模型, 少样本, 双锚约束  
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/)  
 
 ## 一句话总结
 把大语言模型里的「定位—编辑 FFN 键值对」思路搬到 CLIP 这类视觉语言模型上，提出在无任务标识、跨域、少样本的「异构增量学习（HIL）」新设定下，用稀疏微调 + 双锚约束 + 闭式求解把每个新任务的知识直接写进 FFN 输出投影矩阵，不加任何额外参数，平均精度比现有持续学习方法高 6.8%、保留 oracle 性能的 95.8%。

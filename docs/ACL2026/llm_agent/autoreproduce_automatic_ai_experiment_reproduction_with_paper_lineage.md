@@ -12,17 +12,17 @@ tags:
   - "科研自动化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/](https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.20662](https://arxiv.org/abs/2505.20662)  
 **代码**: [https://github.com/AI9Stars/AutoReproduce](https://github.com/AI9Stars/AutoReproduce)  
 **领域**: LLM Agent  
-**关键词**: 论文复现, 论文谱系, 多智能体, 代码生成, 科研自动化
+**关键词**: 论文复现, 论文谱系, 多智能体, 代码生成, 科研自动化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/](https://papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/)  
 
 ## 一句话总结
 

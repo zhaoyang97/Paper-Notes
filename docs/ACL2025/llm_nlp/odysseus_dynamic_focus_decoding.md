@@ -13,17 +13,17 @@ tags:
   - "知识感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Odysseus Navigates the Sirens' Song: Dynamic Focus Decoding for Factual and Diverse Open-Ended Text Generation
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.08057](https://arxiv.org/abs/2503.08057)  
 **代码**: [https://github.com/lllllw-222/Siren-DFD](https://github.com/lllllw-222/Siren-DFD)  
 **领域**: LLM 其他  
 **关键词**: 解码策略, 事实性, 多样性, 动态温度, 知识感知  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/)  
 
 ## 一句话总结
 提出动态聚焦解码（DFD），通过追踪 LLM 各层间分布差异（KL 散度）来识别知识密集型解码步骤，自适应调整温度——知识密集步用低温保事实性，非知识密集步用高温促多样性——在七个数据集上同时提升事实性和多样性。

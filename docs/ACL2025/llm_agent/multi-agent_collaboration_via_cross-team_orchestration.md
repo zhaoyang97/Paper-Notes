@@ -13,17 +13,17 @@ tags:
   - "故事生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Multi-Agent Collaboration via Cross-Team Orchestration
 
-**网页版**: [https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.08979](https://arxiv.org/abs/2406.08979)  
 **代码**: [GitHub](https://github.com/OpenBMB/ChatDev/tree/macnet)  
 **领域**: LLM Agent  
-**关键词**: 多智能体协作, 跨团队编排, 解决方案聚合, 软件开发, 故事生成
+**关键词**: 多智能体协作, 跨团队编排, 解决方案聚合, 软件开发, 故事生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/)  
 
 ## 一句话总结
 

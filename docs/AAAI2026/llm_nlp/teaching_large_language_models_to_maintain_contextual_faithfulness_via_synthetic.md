@@ -13,17 +13,17 @@ tags:
   - "幻觉抑制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Canoe: Teaching LLMs to Maintain Contextual Faithfulness via Synthetic Tasks and RL
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.16483](https://arxiv.org/abs/2505.16483)  
 **代码**: [GitHub](https://github.com/S1s-Z/CANOE)  
 **领域**: LLM 其他  
-**关键词**: 上下文忠实度, 强化学习, 合成数据, GRPO, 幻觉抑制
+**关键词**: 上下文忠实度, 强化学习, 合成数据, GRPO, 幻觉抑制  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/)  
 
 ## 一句话总结
 提出 Canoe 框架，通过从 Wikidata 三元组合成四类可验证的短形式 QA 数据，配合 Dual-GRPO（含准确率奖励、长形式代理奖励和格式奖励）同时优化短/长形式生成的忠实度，使 Llama-3-8B 在 11 个下游任务上平均提升 22.6%，超越 GPT-4o。

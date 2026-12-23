@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the Error Analysis of 3D Gaussian Splatting and an Optimal Projection Strategy
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.00752](https://arxiv.org/abs/2402.00752)  
 **代码**: [https://letianhuang.github.io/op43dgs/](https://letianhuang.github.io/op43dgs/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 投影误差分析, 最优投影, 实时渲染, 新视角合成
+**关键词**: 3D高斯溅射, 投影误差分析, 最优投影, 实时渲染, 新视角合成  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)  
 
 ## 一句话总结
 

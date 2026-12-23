@@ -13,18 +13,18 @@ tags:
   - "主观异质性建模"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CAREBench: Evaluating LLMs' Emotion Understanding by Assessing Cognitive Appraisal Reasoning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17176](https://arxiv.org/abs/2605.17176)  
 **OpenReview**: [https://openreview.net/forum?id=WwTZWhjAvk](https://openreview.net/forum?id=WwTZWhjAvk)  
 **代码**: [https://github.com/ZhaoyueSun/CAREBench](https://github.com/ZhaoyueSun/CAREBench)  
 **领域**: LLM评测  
-**关键词**: 认知评价理论, 情绪理解评测, 过程级因果推断, 心理理论, 主观异质性建模
+**关键词**: 认知评价理论, 情绪理解评测, 过程级因果推断, 心理理论, 主观异质性建模  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/)  
 
 ## 一句话总结
 CAREBench 基于认知评价理论构建了首个涵盖「情境→开放式评价推理→多维评价量化打分→多标签情绪输出」完整因果链与双重视角的人类真实情绪叙事基准，揭示了大语言模型在下游离散情绪预测上看似比肩人类、实则严重缺乏深层评价推理与主观异质性建模能力的断层现象。

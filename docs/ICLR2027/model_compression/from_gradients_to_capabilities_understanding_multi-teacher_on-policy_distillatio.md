@@ -13,18 +13,18 @@ tags:
   - "参数更新分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02179](https://arxiv.org/abs/2610.02179)  
 **OpenReview**: [https://openreview.net/forum?id=kqCLUujaMh](https://openreview.net/forum?id=kqCLUujaMh)  
 **论文**: [arXiv](https://arxiv.org/abs/2610.02179) / [OpenReview PDF](https://openreview.net/pdf?id=kqCLUujaMh)  
 **领域**: 模型压缩  
-**关键词**: 多教师在线蒸馏, 损失归一化, 优化器动量, 词表截断, 参数更新分析
+**关键词**: 多教师在线蒸馏, 损失归一化, 优化器动量, 词表截断, 参数更新分析  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/)  
 
 ## 一句话总结
 本文系统剖析了多教师在线策略蒸馏（MOPD）中从教师监督信号到学生参数更新与任务能力的完整传导链条，揭示了损失平均规则的隐式响应加权效应、Adam 一阶动量对教师差异的掩盖、BF16 舍入造成的伪稀疏表象，以及更高精度的词表梯度近似并不必然转化为更优任务能力的反直觉现象。

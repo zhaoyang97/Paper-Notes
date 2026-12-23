@@ -13,17 +13,17 @@ tags:
   - "间隙保持归约"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Recognizing Signomial Convexity is Hard
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01812](https://arxiv.org/abs/2610.01812)  
 **OpenReview**: [https://openreview.net/forum?id=WoWPD7sfty](https://openreview.net/forum?id=WoWPD7sfty)  
 **领域**: 优化/理论  
-**关键词**: 符号项式优化, 凸性识别, 对数-对数凸性, 强 NP 难, 间隙保持归约
+**关键词**: 符号项式优化, 凸性识别, 对数-对数凸性, 强 NP 难, 间隙保持归约  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/)  
 
 ## 一句话总结
 本文证明了识别符号项式（signomial）的原变量凸性、对数坐标凸性和对数-对数凸性这三种凸性，无论在紧致盒域上还是全局定义域上，均构成强 NP 难问题（共六项强 NP 难定理）。

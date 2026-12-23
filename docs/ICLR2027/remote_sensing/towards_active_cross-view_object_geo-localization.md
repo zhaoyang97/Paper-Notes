@@ -13,17 +13,17 @@ tags:
   - "GRPO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Active Cross-View Object Geo-Localization
 
-**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.19662](https://arxiv.org/abs/2609.19662)  
 **OpenReview**: [https://openreview.net/forum?id=AMxZBBqCXB](https://openreview.net/forum?id=AMxZBBqCXB)  
 **领域**: 遥感  
-**关键词**: 跨视角目标地理定位, 主动感知, 无人机视觉, 强化学习, GRPO
+**关键词**: 跨视角目标地理定位, 主动感知, 无人机视觉, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/)  
 
 ## 一句话总结
 本文提出主动跨视角目标地理定位任务（ActiveGeo）及三阶段训练框架 ActiveMoPT，使无人机智能体能够复用初始提示、按需选择新的未观测视角并自适应决定停止时机，在 MoP-UAV 上仅用平均 1.45 个视角即达到 SOTA 并在零样本测试集 ActiveGeo-858 上大幅领先基线。

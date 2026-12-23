@@ -13,17 +13,17 @@ tags:
   - "机器遗忘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Can LLMs Be Constrained to the Past? Improving Knowledge Cutoff through Recall-Based Prompting
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.895/)  
 **代码**: [https://github.com/isct-lrlab/MHEB](https://github.com/isct-lrlab/MHEB)  
 **领域**: LLM 其他  
-**关键词**: 知识截止, 时间对齐, 大语言模型, 提示词工程, 机器遗忘
+**关键词**: 知识截止, 时间对齐, 大语言模型, 提示词工程, 机器遗忘  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/)  
 
 ## 一句话总结
 针对直接回答提示在隐式/因果时序问题上容易遗忘失效、而链式思维推理反而诱发后截止期知识泄漏的问题，本文提出自召回（SR）与问题召回（QR）两种轻量级前置召回策略，在黑盒大模型上显著提升时间知识截止约束成功率。

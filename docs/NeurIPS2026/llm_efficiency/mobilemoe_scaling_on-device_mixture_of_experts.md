@@ -13,16 +13,16 @@ tags:
   - "移动端推理内核"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MobileMoE: Scaling On-Device Mixture of Experts
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27358](https://arxiv.org/abs/2605.27358)  
 **领域**: 大模型高效推理与部署  
-**关键词**: 混合专家模型 (MoE), 端侧部署, 缩放法则, 量化感知训练, 移动端推理内核
+**关键词**: 混合专家模型 (MoE), 端侧部署, 缩放法则, 量化感知训练, 移动端推理内核  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/)  
 
 ## 一句话总结
 针对端侧算力与 DRAM 内存严苛约束，Meta 提出首个面向次十亿级活跃参数的 MobileMoE 架构家族（0.3B–0.9B 活跃/1.3B–5.3B 总参数），通过端侧专用 MoE 缩放法则与四阶段全流程训练配方，配合定制融合算子在智能手机上实现高达 1.8–3.8 倍的预填充加速与 2.2–3.4 倍的解码加速。

@@ -13,17 +13,17 @@ tags:
   - "data curation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Enhancing Multilingual LLM Pretraining with Model-Based Data Selection
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.10361](https://arxiv.org/abs/2502.10361)  
 **代码**: [github.com/epfml/fineweb2-hq](https://github.com/epfml/fineweb2-hq)  
 **领域**: 预训练  
-**关键词**: multilingual pretraining, data selection, model-based filtering, FineWeb-2, data curation
+**关键词**: multilingual pretraining, data selection, model-based filtering, FineWeb-2, data curation  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/)  
 
 ## 一句话总结
 

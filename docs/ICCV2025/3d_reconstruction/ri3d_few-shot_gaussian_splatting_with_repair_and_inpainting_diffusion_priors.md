@@ -7,12 +7,10 @@ tags:
   - "重建与渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RI3D: Few-Shot Gaussian Splatting With Repair and Inpainting Diffusion Priors
-
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -22,6 +20,7 @@ tags:
 - **代码**: [项目主页](https://people.engr.tamu.edu/nimak/Papers/RI3D)
 - **领域**: 3D视觉 / 稀疏视图合成
 - **关键词**: 3D Gaussian Splatting, 扩散模型先验, 稀疏视图重建, inpainting, few-shot
+- **网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/)
 
 ## 一句话总结
 提出 RI3D，将稀疏视图合成分解为"修复可见区域"和"补全缺失区域"两个子任务，引入两个个性化扩散模型（repair + inpainting）配合两阶段优化策略，在极端稀疏输入下实现高质量 3DGS 重建。

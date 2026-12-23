@@ -13,17 +13,17 @@ tags:
   - "推理加速"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On State Reduction in Linear Attention
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/](https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.04852](https://arxiv.org/abs/2602.04852)  
 **代码**: [https://github.com/camail-official/LinearAttentionPruning](https://github.com/camail-official/LinearAttentionPruning)  
 **领域**: 模型压缩  
-**关键词**: 线性注意力, 状态压缩, 结构化剪枝, 秩揭示 QR 分解, 推理加速
+**关键词**: 线性注意力, 状态压缩, 结构化剪枝, 秩揭示 QR 分解, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/](https://papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/)  
 
 ## 一句话总结
 本文从理论与实证两方面剖析了预训练线性注意力模型循环隐藏状态的低秩冗余问题，并提出一种兼容深度因果卷积与现有高速算子的轴对齐结构化剪枝框架及基于强秩揭示 QR 分解的联合通道选择方法 DRRQR，在 DeltaNet、Gated DeltaNet、Mamba-2 与 Qwen3.5 9B 上可将循环状态减半并带来最高约 1.47 倍的端到端解码加速，同时仅造成轻微的语言建模困惑度上升。

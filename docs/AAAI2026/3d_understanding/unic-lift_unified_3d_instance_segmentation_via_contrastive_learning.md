@@ -13,17 +13,17 @@ tags:
   - "嵌入到标签"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniC-Lift: Unified 3D Instance Segmentation via Contrastive Learning
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.24763](https://arxiv.org/abs/2512.24763)  
 **代码**: [github.com/val-iisc/UniC-Lift](https://github.com/val-iisc/UniC-Lift)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D实例分割, 3D高斯溅射, 对比学习, 多视图一致性, 嵌入到标签
+**关键词**: 3D实例分割, 3D高斯溅射, 对比学习, 多视图一致性, 嵌入到标签  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/)  
 
 ## 一句话总结
 

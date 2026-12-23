@@ -13,17 +13,17 @@ tags:
   - "光流监督"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Physics-Informed Deformable Gaussian Splatting: Towards Unified Constitutive Laws for Time-Evolving Material Field
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/](https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06299](https://arxiv.org/abs/2511.06299)  
 **代码**: [https://github.com/SCAILab-USTC/Physics-Informed-Deformable-Gaussian-Splatting](https://github.com/SCAILab-USTC/Physics-Informed-Deformable-Gaussian-Splatting)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 动态场景重建, 物理信息神经网络, 连续介质力学, 光流监督
+**关键词**: 3D Gaussian Splatting, 动态场景重建, 物理信息神经网络, 连续介质力学, 光流监督  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/](https://papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/)  
 
 ## 一句话总结
 将每个3D Gaussian视为拉格朗日物质点，引入时变材料场预测粒子速度和本构应力张量，通过Cauchy动量残差作为物理约束 + 拉格朗日粒子流匹配作为数据拟合项，在单目动态视图合成中实现了物理一致性和跨场景泛化能力，在自建物理驱动数据集和HyperNeRF真实数据集上均达到SOTA。

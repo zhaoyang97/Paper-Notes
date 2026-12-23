@@ -13,17 +13,17 @@ tags:
   - "time-travel sampling"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NatADiff: Adversarial Boundary Guidance for Natural Adversarial Diffusion
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uWvLZqxjmx](https://openreview.net/forum?id=uWvLZqxjmx)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 自然对抗样本, 对抗边界引导, 扩散模型, 攻击迁移性, time-travel sampling  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/)  
 
 ## 一句话总结
 NatADiff 用扩散模型把采样轨迹引向"真类与对抗类的交界处"，生成的不是加扰动的约束对抗样本，而是天然混入对抗类语义线索的"自然对抗样本"，从而在保持白盒攻击成功率的同时大幅提升跨架构迁移性，并在分布上更像真实的 test-time error。

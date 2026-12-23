@@ -13,17 +13,17 @@ tags:
   - "collateral forgetting"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Hard Can It Be? Hardness-Aware Multi-Objective Unlearning
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/](https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02119](https://arxiv.org/abs/2606.02119)  
 **代码**: https://github.com/aoi3142/HAMU  
 **领域**: 安全  
-**关键词**: machine unlearning, 多目标优化, 约束优化, 梯度点积, collateral forgetting
+**关键词**: machine unlearning, 多目标优化, 约束优化, 梯度点积, collateral forgetting  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/](https://papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/)  
 
 ## 一句话总结
 把"遗忘 vs 保留"的 trade-off 直接写成"每步带约束的一阶凸优化"问题，用 retain/forget 梯度的点积 $\kappa = \bm{g_r}\cdot\bm{g_f}$ 同时充当 hardness 度量、更新方向切换开关和提前停止条件，在 CIFAR-10/ResNet-20 与 Llama-2-7B/WaterDrum-TOFU 上比 GA、GDiff、SCRUB、KL 等基线更稳。

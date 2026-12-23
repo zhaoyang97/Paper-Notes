@@ -14,18 +14,18 @@ tags:
   - "视觉敏锐度阈值"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unveiling the Lack of LVLM Robustness to Fundamental Visual Variations: Why and Path Forward
 
-**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.16727](https://arxiv.org/abs/2504.16727)  
 **代码**: [GitHub](https://github.com/toward-agi/Visual-Variations-Robustness)  
 **领域**: 多模态VLM  
 **关键词**: LVLM鲁棒性, 视觉变化, V2R-Bench, 多模态对齐, 位置偏差, 视觉敏锐度阈值  
 **作者**: Zhiyuan Fan, Yumeng Wang, Sandeep Polisetty, Yi R. (May) Fung (香港科技大学)  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "LLM agent security"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Inject: Automated Prompt Injection via Reinforcement Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/](https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05746](https://arxiv.org/abs/2602.05746)  
 **OpenReview**: [https://openreview.net/forum?id=TmeVCourtc](https://openreview.net/forum?id=TmeVCourtc)  
 **代码**: [https://github.com/RPC2/AutoInject](https://github.com/RPC2/AutoInject)  
 **领域**: 安全  
-**关键词**: prompt injection, reinforcement learning, GRPO, dense reward, LLM agent security
+**关键词**: prompt injection, reinforcement learning, GRPO, dense reward, LLM agent security  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/](https://papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/)  
 
 ## 一句话总结
 针对大模型智能体提示词注入成功信号极端稀疏且无法被常规越狱优化器有效覆盖的问题，AutoInject 提出了一种基于大模型成对偏好反思的稠密对比奖励机制，通过组相对策略优化（GRPO）实现了兼顾攻击成功率与良性任务效用的黑盒自动化后缀生成。

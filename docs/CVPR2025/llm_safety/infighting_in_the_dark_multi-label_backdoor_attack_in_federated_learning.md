@@ -13,17 +13,17 @@ tags:
   - "对抗适应"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Infighting in the Dark: Multi-Label Backdoor Attack in Federated Learning
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.19601](https://arxiv.org/abs/2409.19601)  
 **代码**: 论文中提及已开源  
 **领域**: 安全  
-**关键词**: 联邦学习, 后门攻击, 多标签后门, 分布内映射, 对抗适应
+**关键词**: 联邦学习, 后门攻击, 多标签后门, 分布内映射, 对抗适应  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/)  
 
 ## 一句话总结
 

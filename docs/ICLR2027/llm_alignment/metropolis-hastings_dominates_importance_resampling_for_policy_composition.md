@@ -13,18 +13,18 @@ tags:
   - "解码时采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Metropolis-Hastings Dominates Importance Resampling for Policy Composition
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03480](https://arxiv.org/abs/2610.03480)  
 **OpenReview**: [https://openreview.net/forum?id=d7pIOjGLTu](https://openreview.net/forum?id=d7pIOjGLTu)  
 **代码**: [https://github.com/akurennoy/mh-policy-composition.git](https://github.com/akurennoy/mh-policy-composition.git)  
 **领域**: 对齐/RLHF  
-**关键词**: 多目标对齐, 策略组合, Metropolis-Hastings, 重要性重采样, 解码时采样
+**关键词**: 多目标对齐, 策略组合, Metropolis-Hastings, 重要性重采样, 解码时采样  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/)  
 
 ## 一句话总结
 针对大语言模型多目标对齐中解码时策略组合的局部采样偏差问题，本文证明在任意有限候选预算 $M$ 与任意凸 $f$-散度下，从局部提议初始化的独立 Metropolis-Hastings（MH）采样均严格或弱优于普通重要性重采样（SIR），并在可枚举问题及 Gemma-4-E2B-it 的 GSM8K、HH-RLHF 与 MATH 任务上验证了其分布逼近与共识目标优势。

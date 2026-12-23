@@ -13,17 +13,17 @@ tags:
   - "鲁棒-精度 trade-off"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Evaluation Paradigms in IBP-based Certified Training
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02134](https://arxiv.org/abs/2606.02134)  
 **代码**: https://github.com/ada-research/CTRAIN  
 **领域**: 安全  
 **关键词**: 区间界传播, 认证训练, Pareto 前沿, 多目标贝叶斯优化, 鲁棒-精度 trade-off  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/)  
 
 ## 一句话总结
 作者指出 IBP 类认证训练长期以"挑一个偏心配置"的方式相互比较是不公平的，提出用多目标贝叶斯超参搜索画出每种方法的 Pareto 前沿，证明既有 SOTA 普遍欠调优——CROWN-IBP 干净精度可再涨约 $6\%$、Tiny ImageNet 上 MTL-IBP 同时涨 $\sim2\%$ 干净精度和认证精度。

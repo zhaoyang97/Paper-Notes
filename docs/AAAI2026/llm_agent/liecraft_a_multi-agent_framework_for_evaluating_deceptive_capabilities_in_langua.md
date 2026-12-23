@@ -13,17 +13,17 @@ tags:
   - "安全评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.06874](https://arxiv.org/abs/2603.06874)  
 **代码**: [GitHub](https://github.com/LieCraftGame/LieCraft)  
 **领域**: LLM Agent  
-**关键词**: 欺骗评估, 多agent博弈, 隐藏角色, 策略欺骗, 安全评估
+**关键词**: 欺骗评估, 多agent博弈, 隐藏角色, 策略欺骗, 安全评估  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/)  
 
 ## 一句话总结
 设计LieCraft多人隐藏角色博弈框架（约束满足问题确保平衡），评估12个LLM的战略欺骗能力，发现所有测试的前沿LLM（含GPT-4）在激励下都展现90%+的欺骗率——安全训练未消除策略性撒谎能力。

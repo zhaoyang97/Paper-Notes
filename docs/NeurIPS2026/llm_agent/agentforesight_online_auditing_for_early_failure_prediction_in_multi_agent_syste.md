@@ -13,18 +13,18 @@ tags:
   - "决定性错误"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08715](https://arxiv.org/abs/2605.08715)  
 **论文**: [https://arxiv.org/abs/2605.08715](https://arxiv.org/abs/2605.08715)  
 **代码**: [https://zbox1005.github.io/agent-foresight/](https://zbox1005.github.io/agent-foresight/)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 在线审计, 早期故障预测, 强化学习, 决定性错误
+**关键词**: 多智能体系统, 在线审计, 早期故障预测, 强化学习, 决定性错误  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/)  
 
 ## 一句话总结
 针对多智能体系统中间步骤错误极易级联导致任务彻底失败的痛点，AgentForesight 提出了前缀级别的在线审计框架，基于构建的 AFTraj-22K 多智能体轨迹数据集，通过两阶段粗到细强化学习算法训练出 7B 审计模型，在仅观测当前前缀的情况下于决定性错误发生的当下精准报警并归因责任智能体。

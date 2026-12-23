@@ -12,18 +12,18 @@ tags:
 - 自适应预测参数
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Diffusion Model Predictions Through Dimensionality
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21419](https://arxiv.org/abs/2601.21419)  
 **OpenReview**: [https://openreview.net/forum?id=NAHtkZBZqR](https://openreview.net/forum?id=NAHtkZBZqR)  
 **论文**: [https://arxiv.org/abs/2601.21419](https://arxiv.org/abs/2601.21419)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 预测目标, 流匹配, 几何维度, 自适应预测参数
+**关键词**: 扩散模型, 预测目标, 流匹配, 几何维度, 自适应预测参数  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/)  
 
 ## 一句话总结
 本文通过极简线性扩散模型推导出预测目标误差在流形切空间与正交环境空间的严格解耦动力学，证明流匹配中最优预测目标解析解为 $k^* = D / (D + d)$，并提出仅需单一可学习标量的 $k$-Diff 框架，实现了从低维潜空间到高分辨率像素空间的自适应无缝过渡与生成增益。

@@ -13,17 +13,17 @@ tags:
   - "规划"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Drive is a Free Gift: Large-Scale Label-Free Autonomy Pretraining from Unposed In-The-Wild Videos
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22091](https://arxiv.org/abs/2602.22091)  
 **代码**: [项目页面](https://lfg-ai.github.io/)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶预训练, 无标签学习, 视频基础模型, 4D场景理解, 规划
+**关键词**: 自动驾驶预训练, 无标签学习, 视频基础模型, 4D场景理解, 规划  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/)  
 
 ## 一句话总结
 

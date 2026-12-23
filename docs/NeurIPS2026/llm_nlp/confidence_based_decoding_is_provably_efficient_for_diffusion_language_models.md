@@ -13,16 +13,16 @@ tags:
   - "信息论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Confidence-Based Decoding is Provably Efficient for Diffusion Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.22248](https://arxiv.org/abs/2603.22248)  
 **领域**: LLM 其他  
-**关键词**: 扩散语言模型, 置信度解码, 迭代复杂度, 采样加速, 信息论
+**关键词**: 扩散语言模型, 置信度解码, 迭代复杂度, 采样加速, 信息论  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/)  
 
 ## 一句话总结
 本文首次为扩散语言模型（DLMs）的置信度自适应解码建立了严格的理论分析框架，证明了基于累积熵和阈值截断的解码策略能在 KL 散度 $\varepsilon$ 误差下以 $\widetilde{O}(H(X_0)/\varepsilon)$ 的期望迭代步数实现对数据分布内在复杂度的自适应采样加速。

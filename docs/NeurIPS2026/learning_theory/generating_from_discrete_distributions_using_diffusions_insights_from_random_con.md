@@ -5,17 +5,17 @@ tags: [diffusion-models, discrete-diffusion, random-csp, belief-propagation, pha
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generating from Discrete Distributions Using Diffusions: Insights from Random Constraint Satisfaction Problems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.20589](https://arxiv.org/abs/2603.20589)  
 **OpenReview**: [https://openreview.net/forum?id=iGHKaEN77P](https://openreview.net/forum?id=iGHKaEN77P)  
 **领域**: 学习理论  
-**关键词**: 离散生成模型, 扩散模型, 随机约束满足问题, 信念传播, 相变理论
+**关键词**: 离散生成模型, 扩散模型, 随机约束满足问题, 信念传播, 相变理论  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/)  
 
 ## 一句话总结
 本文基于随机约束满足问题（CSP）与统计物理相变理论，系统评测了离散数据扩散生成方法，证实连续高斯扩散在离散解生成上一致性优于离散掩码扩散，且学习型去噪器能达到理论极限，创新的拓扑变量重排机制大幅推高了可采样密度阈值。

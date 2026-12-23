@@ -13,17 +13,17 @@ tags:
   - "z-order致密化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Faster-GS: Analyzing and Improving Gaussian Splatting Optimization
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hahlbohm_Faster-GS_Analyzing_and_Improving_Gaussian_Splatting_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/nerficgproject/faster-gaussian-splatting  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 训练加速, GPU内存优化, 核融合, z-order致密化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/)  
 
 ## 一句话总结
 本文把散落在多篇 3DGS 后续工作里的训练提速技巧系统地梳理、对齐、整合到一个干净的基线里，再补上「内存合并友好的 z-order 致密化」和「反向传播-优化器融合 + 自定义 Adam」两项新优化，在不改变重建质量和高斯数量的前提下把 3DGS 训练加速最高 5×、显存降 30%，把单场景重建压到 2 分钟内。

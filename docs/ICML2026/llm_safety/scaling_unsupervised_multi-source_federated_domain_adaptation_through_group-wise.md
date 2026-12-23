@@ -13,17 +13,17 @@ tags:
   - "Digit-18"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Scaling Unsupervised Multi-Source Federated Domain Adaptation through Group-Wise Discrepancy Minimization
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.08150](https://arxiv.org/abs/2510.08150)  
 **代码**: 论文未明示（推测 GitHub，需查作者主页）  
 **领域**: 安全  
-**关键词**: 联邦域适应、多源域、群级差异、负迁移、Digit-18
+**关键词**: 联邦域适应、多源域、群级差异、负迁移、Digit-18  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/)  
 
 ## 一句话总结
 针对现有联邦多源无监督域适应 (UMDA) 方法只能处理 2–6 个源、源数一多就训练不稳或算力爆掉的问题，作者提出 GALA：把所有源随机分成若干小组、组间对预测分布做差异最小化（把 $O(N^2)$ 的两两对齐压成线性），再叠一个基于质心+温度的相似度加权挑出真正贴近目标域的源——在新建的 Digit-18 (18 源) 基准上稳定收敛，且把基线一一推开。

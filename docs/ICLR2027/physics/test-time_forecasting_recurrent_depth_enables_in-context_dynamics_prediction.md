@@ -13,17 +13,17 @@ tags:
   - "Koopman 算子"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Test-Time Forecasting: Recurrent Depth Enables In-Context Dynamics Prediction
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19552](https://arxiv.org/abs/2610.19552)  
 **OpenReview**: [https://openreview.net/forum?id=y9TdCNCSPF](https://openreview.net/forum?id=y9TdCNCSPF)  
 **领域**: 物理/科学计算  
-**关键词**: 测试时预测, 循环深度, 上下文学习, 动力系统, Koopman 算子
+**关键词**: 测试时预测, 循环深度, 上下文学习, 动力系统, Koopman 算子  
+**网页版**: [https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/)  
 
 ## 一句话总结
 本文建立循环线性注意力与（扩展）动态模态分解（DMD/EDMD）之间的理论等价性，并将其推广为将隐空间单步预测回归与梯度下降迭代嵌入循环深度的 Test-Time Forecasting（TTF）框架，使参数量极轻的 ODE/PDE 模型在测试时能泛化到未见且更难的系统参数与长程自回归推演。

@@ -13,18 +13,18 @@ tags:
   - "四次方劣化律"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Geometry of Alignment Collapse: When Fine-Tuning Breaks Safety
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15799](https://arxiv.org/abs/2602.15799)  
 **OpenReview**: [https://openreview.net/forum?id=ObCQR8ZBAj](https://openreview.net/forum?id=ObCQR8ZBAj)  
 **代码**: [https://github.com/m-springer/geometry-alignment-collapse](https://github.com/m-springer/geometry-alignment-collapse)  
 **领域**: 其他  
-**关键词**: 大模型安全、微调对齐崩溃、费歇尔信息矩阵、曲率耦合、四次方劣化律
+**关键词**: 大模型安全、微调对齐崩溃、费歇尔信息矩阵、曲率耦合、四次方劣化律  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/)  
 
 ## 一句话总结
 论文揭示了良性数据微调导致大语言模型安全对齐崩溃的本质几何机制：微调损失曲面的二阶曲率耦合会在梯度流演化中对轨迹产生向高曲率对齐敏感子空间的持续加速度，推导并验证了对齐效用随训练时间四次方（$\Omega(\lambda \gamma^2 t^4)$）迅速劣化的动力学规律。

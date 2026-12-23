@@ -13,18 +13,18 @@ tags:
   - "宽度深度控制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08083](https://arxiv.org/abs/2605.08083)  
 **OpenReview**: [https://openreview.net/forum?id=oH6xObXkeJ](https://openreview.net/forum?id=oH6xObXkeJ)  
 **代码**: [https://github.com/zhengkid/AutoTTS](https://github.com/zhengkid/AutoTTS)  
 **领域**: Reasoning  
-**关键词**: 测试时计算扩展, 智能体发现, 离线重放环境, 探索策略优化, 宽度深度控制
+**关键词**: 测试时计算扩展, 智能体发现, 离线重放环境, 探索策略优化, 宽度深度控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/)  
 
 ## 一句话总结
 提出 AutoTTS 环境驱动发现框架，将测试时扩展策略设计转化为离线重放环境中的代码控制器合成问题，利用参数单标量化与细粒度执行轨迹反馈，以极低成本自动发现优于强人工设计策略的推理计算分配算法。

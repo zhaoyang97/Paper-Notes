@@ -13,17 +13,17 @@ tags:
   - "卡尔曼滤波"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BA-GS: Bayesian Adaptive Gaussian Splatting for SFM-Free 3D Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_BA-GS_Bayesian_Adaptive_Gaussian_Splatting_for_SFM-Free_3D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, SfM-free, 稀疏视角重建, 贝叶斯不确定性, 卡尔曼滤波
+**关键词**: 3D高斯泼溅, SfM-free, 稀疏视角重建, 贝叶斯不确定性, 卡尔曼滤波  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/)  
 
 ## 一句话总结
 针对稀疏视角下免 SfM 的 3D 高斯泼溅，BA-GS 用一个两层贝叶斯框架显式建模高斯基元的不确定性——全局初始化用变分贝叶斯高斯混合模型（VB-GMM）按密度/梯度把基元分成四类做裁剪与插值，局部细化用自适应卡尔曼滤波把每步梯度更新当作带噪观测来融合先验，在 Tanks and Temples、MVImgNet、LLFF 上 PSNR/SSIM/LPIPS 全面超过 InstantSplat 等基线，同时基元更少、渲染更快。

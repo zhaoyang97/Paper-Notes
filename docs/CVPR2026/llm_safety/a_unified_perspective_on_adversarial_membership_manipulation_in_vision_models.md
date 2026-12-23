@@ -13,17 +13,17 @@ tags:
   - "视觉模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Unified Perspective on Adversarial Membership Manipulation in Vision Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02780](https://arxiv.org/abs/2604.02780)  
 **代码**: [https://github.com/Sjtubrian/Adversarial_Membership_Manipulation](https://github.com/Sjtubrian/Adversarial_Membership_Manipulation)  
 **领域**: 安全  
-**关键词**: 成员推断攻击, 对抗成员伪造, 梯度范数, 隐私审计, 视觉模型
+**关键词**: 成员推断攻击, 对抗成员伪造, 梯度范数, 隐私审计, 视觉模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/)  
 
 ## 一句话总结
 首次揭示视觉模型成员推断攻击(MIA)面临的对抗性成员操纵漏洞——不可感知扰动可将非成员伪造为成员欺骗审计，发现伪造成员的梯度范数塌缩特征签名，并提出基于梯度几何的检测策略和对抗鲁棒推断框架。

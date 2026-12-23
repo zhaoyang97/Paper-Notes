@@ -12,18 +12,18 @@ tags:
   - "自适应平滑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping
 
-**网页版**: [https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13909](https://arxiv.org/abs/2610.13909)  
 **OpenReview**: [https://openreview.net/forum?id=wfkAb1ORCz](https://openreview.net/forum?id=wfkAb1ORCz)  
 **代码**: [https://github.com/yandex-research/tabular-regression](https://github.com/yandex-research/tabular-regression)  
 **领域**: 其他  
-**关键词**: 表格深度回归, 分位数损失, 异方差噪声, 全局早停, 自适应平滑
+**关键词**: 表格深度回归, 分位数损失, 异方差噪声, 全局早停, 自适应平滑  
+**网页版**: [https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/)  
 
 ## 一句话总结
 本文在 41 个表格回归数据集上系统重评了 18 种回归目标函数，发现分位数损失跨骨干网络最稳定地优于精调 MSE，并揭示异方差数据下不同噪声区域的最佳停止轮次冲突限制了全局早停，进而提出带输入相关平滑的自适应分位数回归目标 AdaQR 以缓解该冲突。

@@ -13,17 +13,17 @@ tags:
   - "黑盒策略梯度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # JANUS: A Lightweight Framework for Jailbreaking Text-to-Image Models via Distribution Optimization
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/](https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_JANUS_A_Lightweight_Framework_for_Jailbreaking_Text-to-Image_Models_via_Distribution_CVPR_2026_paper.html)  
 **代码**: https://github.com/dimshimmer/JANUS  
 **领域**: 安全  
-**关键词**: 文图模型, 越狱攻击, 安全过滤, 分布优化, 黑盒策略梯度
+**关键词**: 文图模型, 越狱攻击, 安全过滤, 分布优化, 黑盒策略梯度  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/](https://papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/)  
 
 ## 一句话总结
 JANUS 把对文图（T2I）模型的越狱攻击重构成一个"低维分布优化"问题——用两个语义锚定的高斯分布做"波干涉"式混合、再用轻量策略梯度在黑盒端到端奖励下学最优混合系数，不靠大模型生成器就把 SD3.5 Large Turbo 上的 ASR-8 从 25.30% 拉到 43.15%，揭示当前 T2I 安全管线的结构性弱点。

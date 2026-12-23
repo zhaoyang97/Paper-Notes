@@ -13,17 +13,17 @@ tags:
   - "architecture-agnostic"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Weight Space Representation Learning on Diverse NeRF Architectures
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.09623](https://arxiv.org/abs/2502.09623)  
 **代码**: 有（论文提供链接）  
 **领域**: 3D表示与场景理解  
-**关键词**: NeRF, weight space, graph meta-network, contrastive learning, architecture-agnostic
+**关键词**: NeRF, weight space, graph meta-network, contrastive learning, architecture-agnostic  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/)  
 
 ## 一句话总结
 提出首个能处理多种 NeRF 架构（MLP/tri-plane/hash table）权重的表示学习框架，通过 Graph Meta-Network 编码器 + SigLIP 对比损失构建架构无关的潜在空间，在 13 种 NeRF 架构上实现分类、检索和语言任务，并能泛化到训练时未见的架构。

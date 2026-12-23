@@ -13,16 +13,16 @@ tags:
   - "程序化评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ContractBench: Can LLM Agents Preserve Observation Contracts?
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/)  
 **会议**: NeurIPS 2026 Evaluations & Datasets  
 **arXiv**: [2605.17281](https://arxiv.org/abs/2605.17281)  
 **领域**: LLM Agent  
 **关键词**: 观察契约、时间有效性、字节完整性、工具使用、程序化评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/)  
 
 ## 一句话总结
 

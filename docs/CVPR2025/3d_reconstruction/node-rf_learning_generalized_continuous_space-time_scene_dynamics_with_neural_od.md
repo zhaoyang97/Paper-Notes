@@ -13,17 +13,17 @@ tags:
   - "轨迹泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Node-RF: Learning Generalized Continuous Space-Time Scene Dynamics with Neural ODE-based NeRFs
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12078](https://arxiv.org/abs/2603.12078)  
 **代码**: 将开源  
 **领域**: 重建与渲染  
-**关键词**: Neural ODE, 动态NeRF, 连续时间建模, 时序外推, 轨迹泛化
+**关键词**: Neural ODE, 动态NeRF, 连续时间建模, 时序外推, 轨迹泛化  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
 
 ## 一句话总结
 提出 Node-RF，将 Neural ODE 与动态 NeRF 紧密耦合，用潜在向量的 ODE 演化建模场景连续时间动力学，实现超出训练序列的长程时序外推和跨轨迹泛化，无需光流或深度监督。

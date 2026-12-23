@@ -13,17 +13,17 @@ tags:
   - "多任务通用模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Deformation-based In-Context Learning for Point Cloud Understanding
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02845](https://arxiv.org/abs/2604.02845)  
 **代码**: [链接](https://github.com/linchengxing/DeformPIC)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云上下文学习, 形变网络, 几何推理, 掩码点建模, 多任务通用模型
+**关键词**: 点云上下文学习, 形变网络, 几何推理, 掩码点建模, 多任务通用模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/)  
 
 ## 一句话总结
 提出 DeformPIC，将点云 In-Context Learning 从"掩码重建"范式重新定义为"形变迁移"范式，通过 Deformation Extraction Network 提取任务语义 + Deformation Transfer Network 迁移形变到查询点云，在重建/去噪/配准上分别降低 CD 1.6/1.8/4.7。

@@ -13,17 +13,17 @@ tags:
   - "委托代理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2505.21627](https://arxiv.org/abs/2505.21627)  
 **代码**: https://github.com/Human-Centric-Machine-Learning/token-pricing (有)  
 **领域**: LLM 其他  
-**关键词**: 按 token 计费、激励兼容、分词多重性、按字符计费、委托代理
+**关键词**: 按 token 计费、激励兼容、分词多重性、按字符计费、委托代理  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/)  
 
 ## 一句话总结
 本文把 LLM-as-a-Service 建模成"委托-代理"问题，证明现在主流的"按 token 收费"机制天然激励服务商把同一字符串重新切成更长的 token 序列来超额收费，并且即使强制服务商公开 next-token 分布，多收费而不被发现也只是 NP-Hard 而非不可行——作者给出一个简单启发式算法在保持合理性的前提下实测最多多收 11.2% 的 token，最后证明唯一能消除该激励的可加性定价机制是"按字符长度线性计费"。

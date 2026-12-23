@@ -13,17 +13,17 @@ tags:
   - "三角网格"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PaNDaS: Learnable Shape Interpolation Modeling with Localized Control
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Besnier_PaNDaS_Learnable_Shape_Interpolation_Modeling_with_Localized_Control_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://daidedou.sorpi.fr/publication/pandas ）  
 **领域**: 3D生成与编辑  
-**关键词**: 网格变形, 非刚性形状插值, 局部控制, 神经雅可比场, 三角网格
+**关键词**: 网格变形, 非刚性形状插值, 局部控制, 神经雅可比场, 三角网格  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/)  
 
 ## 一句话总结
 PaNDaS 用「源网格上的逐面局部特征 + 目标网格的全局编码」拼出一个变形特征场，喂给基于神经雅可比场的变形生成器，只用整体变形监督训练，却能在测试期通过对全局特征做二值掩码实现任意区域的局部非刚性插值，在手/身体/脸三类网格上同时刷新整体与局部插值精度。

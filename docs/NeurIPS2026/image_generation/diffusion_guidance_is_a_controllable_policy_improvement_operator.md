@@ -13,17 +13,17 @@ tags:
   - "目标条件行为克隆"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diffusion Guidance Is a Controllable Policy Improvement Operator
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.23458](https://arxiv.org/abs/2505.23458)  
 **代码**: [https://github.com/kvfrans/cfgrl](https://github.com/kvfrans/cfgrl)  
 **领域**: 图像生成  
-**关键词**: 扩散模型引导, 策略改进算子, 无分类器引导, 离线强化学习, 目标条件行为克隆
+**关键词**: 扩散模型引导, 策略改进算子, 无分类器引导, 离线强化学习, 目标条件行为克隆  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/)  
 
 ## 一句话总结
 本文首次在理论上严格证明了扩散模型与流匹配中的无分类器引导（CFG）等价于强化学习中的策略改进算子，提出无需重训即可在测试期连续调控探索-最优权衡的 CFGRL 框架，并在无需拟合价值函数的纯目标条件模仿学习中实现了性能的免费大幅跃升。

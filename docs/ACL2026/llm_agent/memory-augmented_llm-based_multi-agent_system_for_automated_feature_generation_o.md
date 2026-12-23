@@ -13,17 +13,17 @@ tags:
   - "AutoML"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memory-Augmented LLM-based Multi-Agent System for Automated Feature Generation on Tabular Data
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20261](https://arxiv.org/abs/2604.20261)  
 **代码**: [GitHub](https://github.com/fxdong24/MALMAS)  
 **领域**: LLM Agent  
-**关键词**: 自动特征工程, 多智能体系统, 记忆增强, 表格数据, AutoML
+**关键词**: 自动特征工程, 多智能体系统, 记忆增强, 表格数据, AutoML  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/)  
 
 ## 一句话总结
 提出 MALMAS，一个记忆增强的 LLM 多智能体系统用于表格数据自动特征生成，通过六个专职 Agent 分工探索不同特征空间维度 + 三级记忆机制（过程/反馈/概念）实现跨轮迭代优化，在 16 个分类和 7 个回归数据集上超越现有基线。

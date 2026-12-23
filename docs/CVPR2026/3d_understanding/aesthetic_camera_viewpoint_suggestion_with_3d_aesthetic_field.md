@@ -13,17 +13,17 @@ tags:
   - "构图美学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Aesthetic_Camera_Viewpoint_Suggestion_with_3D_Aesthetic_Field_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D美学场、3D高斯泼溅、特征蒸馏、视点建议、构图美学
+**关键词**: 3D美学场、3D高斯泼溅、特征蒸馏、视点建议、构图美学  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/)  
 
 ## 一句话总结
 这篇论文提出"3D 美学场"——用一个前馈 3D 高斯泼溅网络，把预训练 2D 美学模型的高层知识蒸馏成逐高斯的美学特征，从而只用稀疏几张照片就能在 3D 空间里预测任意新视角的构图美感，再配合"粗采样 + 梯度精修"的两阶段搜索，高效地推荐出最好看的拍摄视点，避开了以往要么单图局部微调、要么靠密集采集 + 强化学习硬搜的两难。

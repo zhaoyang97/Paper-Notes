@@ -13,17 +13,17 @@ tags:
   - "离散对数问题"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Spectral Amplitude Principle for Dynamics of Quantum Neural Networks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/](https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2409.06682](https://arxiv.org/abs/2409.06682)  
 **论文**: [arXiv](https://arxiv.org/abs/2409.06682)  
 **领域**: 物理与科学计算  
 **关键词**: 量子神经网络, 谱振幅优先原理, 频域梯度动力学, 量子神经正切核, 离散对数问题  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/](https://papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/)  
 
 ## 一句话总结
 揭示并严格证明了量子神经网络（QNN）训练中的“谱振幅优先原理”（Spectral Amplitude Priority），指出 QNN 的拟合优先级由信号振幅决定而非频率阶次，从而打破了经典深度神经网络固有的低频谱偏置，为量子机器学习在高频强非线性任务中的表达优势提供了动力学解释。

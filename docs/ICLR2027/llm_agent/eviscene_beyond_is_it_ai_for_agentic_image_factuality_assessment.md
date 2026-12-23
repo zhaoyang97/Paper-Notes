@@ -13,18 +13,18 @@ tags:
   - "事实核查"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14609](https://arxiv.org/abs/2610.14609)  
 **OpenReview**: [https://openreview.net/forum?id=nJsLCIVXUQ](https://openreview.net/forum?id=nJsLCIVXUQ)  
 **代码**: [https://github.com/wangzian828/EVISCENE](https://github.com/wangzian828/EVISCENE)  
 **领域**: LLM Agent  
-**关键词**: 图像事实性评估, 多模态智能体, 证据检索, 特权在策略自蒸馏, 事实核查
+**关键词**: 图像事实性评估, 多模态智能体, 证据检索, 特权在策略自蒸馏, 事实核查  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/)  
 
 ## 一句话总结
 本文提出无声明条件下的图像事实性评估任务（Image Factuality Assessment）及包含 10,174 张图像的基准 EviLens，并构建了交替执行视觉检视、外部检索与证据比对的多模态 ReAct 智能体 EviScene，通过全轨迹 SFT 与特权在策略自蒸馏（PSD）训练的 Qwen3.5-9B 策略在 1,527 张测试图上取得 79.05% 平衡准确率和全场最高的 52.26% 严格证据充分率（SESR）。

@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VectorGym: A Multi-Task Benchmark for SVG Code Generation, Sketching and Editing
 
-**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.820/)  
 **代码**: [https://github.com/ServiceNow/VectorGym](https://github.com/ServiceNow/VectorGym)  
 **领域**: 代码智能  
-**关键词**: 矢量图代码生成, 多模态代码基准, SVG编辑, 草图转SVG, 强化学习
+**关键词**: 矢量图代码生成, 多模态代码基准, SVG编辑, 草图转SVG, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/)  
 
 ## 一句话总结
 提出了覆盖草图转SVG、复杂多步SVG编辑、文本生成SVG及SVG代码描述四项任务的专家级基准 VectorGym，并构建了基于渲染反馈与课程强化学习的多任务统一训练基线。

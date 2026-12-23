@@ -13,17 +13,17 @@ tags:
   - "视觉表征学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # E-RayZer: Self-supervised 3D Reconstruction as Spatial Visual Pre-training
 
-**网页版**: [https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10950](https://arxiv.org/abs/2512.10950)  
 **代码**: [qitaozhao.github.io/E-RayZer](https://qitaozhao.github.io/E-RayZer)  
 **领域**: 自监督学习  
-**关键词**: 自监督预训练, 3D高斯泼溅, 多视角重建, 位姿估计, 视觉表征学习
+**关键词**: 自监督预训练, 3D高斯泼溅, 多视角重建, 位姿估计, 视觉表征学习  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/)  
 
 ## 一句话总结
 

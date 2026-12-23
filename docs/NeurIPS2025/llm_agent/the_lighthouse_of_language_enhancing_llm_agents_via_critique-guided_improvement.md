@@ -13,17 +13,17 @@ tags:
   - "Agent训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Lighthouse of Language: Enhancing LLM Agents via Critique-Guided Improvement
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.16024](https://arxiv.org/abs/2503.16024)  
 **代码**: [https://github.com/rhyang2021/CGI](https://github.com/rhyang2021/CGI)  
 **领域**: Agent  
-**关键词**: 自然语言反馈, Actor-Critic, 迭代精炼, 交互式环境, Agent训练
+**关键词**: 自然语言反馈, Actor-Critic, 迭代精炼, 交互式环境, Agent训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/)  
 
 ## 一句话总结
 提出 CGI（Critique-Guided Improvement）双角色框架，训练专门的 Critic 模型为 Actor Agent 提供结构化自然语言反馈（判别+修正建议），并通过迭代动作精炼让 Actor 学会利用这些反馈，在 WebShop/ScienceWorld/TextCraft 三个环境中平均得分 74.20%，超越 GPT-4o（45.46%）和 Iterative SFT（58.21%）。

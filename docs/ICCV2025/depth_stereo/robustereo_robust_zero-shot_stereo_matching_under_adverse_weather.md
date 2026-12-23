@@ -14,17 +14,17 @@ tags:
   - "深度估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RobuSTereo: Robust Zero-Shot Stereo Matching under Adverse Weather
 
-**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01653](https://arxiv.org/abs/2507.01653)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 立体匹配, 恶劣天气, 零样本泛化, 扩散模型数据生成, 鲁棒特征编码器, 深度估计
+**关键词**: 立体匹配, 恶劣天气, 零样本泛化, 扩散模型数据生成, 鲁棒特征编码器, 深度估计  
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/)  
 
 ## 一句话总结
 

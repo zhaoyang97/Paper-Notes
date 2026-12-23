@@ -13,17 +13,17 @@ tags:
   - "语言鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PinPoint: Evaluation of Composed Image Retrieval with Explicit Negatives, Multi-Image Queries, and Paraphrase Testing
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04598](https://arxiv.org/abs/2603.04598)  
 **代码**: 无（数据集和评测代码开源）  
 **领域**: 安全  
-**关键词**: 组合图像检索, 评测基准, 显式负样本, 多图像查询, 语言鲁棒性
+**关键词**: 组合图像检索, 评测基准, 显式负样本, 多图像查询, 语言鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/)  
 
 ## 一句话总结
 

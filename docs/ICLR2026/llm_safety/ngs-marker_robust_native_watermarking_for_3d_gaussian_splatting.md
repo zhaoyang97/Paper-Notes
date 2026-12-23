@@ -13,17 +13,17 @@ tags:
   - "版权验证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NGS-Marker: Robust Native Watermarking for 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yli4zJhJB0](https://openreview.net/forum?id=yli4zJhJB0)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 3D Gaussian Splatting, 原生水印, 部分侵权, 渐进式嵌入, 版权验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 NGS-Marker 把水印直接刻进 3D 高斯基元本身，而不是渲染图像里，因此即便攻击者只抠走场景的一小撮高斯拼进新场景，也能从任意局部区域解码出归属信息，专治现有方法束手无策的「部分侵权」。

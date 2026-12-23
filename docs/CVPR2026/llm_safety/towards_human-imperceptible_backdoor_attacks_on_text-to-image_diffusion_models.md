@@ -13,16 +13,16 @@ tags:
   - "复合触发器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Human-Imperceptible Backdoor Attacks on Text-to-Image Diffusion Models
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Towards_Human-Imperceptible_Backdoor_Attacks_on_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html)  
 **领域**: 安全  
-**关键词**: 后门攻击, clean-label, 文本到图像扩散, 双模态投毒, 复合触发器
+**关键词**: 后门攻击, clean-label, 文本到图像扩散, 双模态投毒, 复合触发器  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/)  
 
 ## 一句话总结
 本文提出首个面向文本到图像扩散模型的 **clean-label（干净标签）后门攻击**：通过给图像注入潜空间里几乎不可见的扰动、给文本注入"同义词替换 + 句式改写"的复合语义触发器，让被投毒的图文对在人和自动审查工具看来都语义自洽、毫无异常，却能在推理时被严格的组合触发条件激活，生成攻击者预设的不安全图像，平均攻击成功率（人评）达 97.2%，且对主流 NSFW 过滤器的检出率为 0。

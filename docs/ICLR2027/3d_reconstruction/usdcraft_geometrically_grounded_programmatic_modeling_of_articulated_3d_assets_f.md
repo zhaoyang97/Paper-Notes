@@ -13,17 +13,17 @@ tags:
   - "real-to-sim-to-real"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/](https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11322](https://arxiv.org/abs/2610.11322)  
 **OpenReview**: [https://openreview.net/forum?id=Pul541M80q](https://openreview.net/forum?id=Pul541M80q)  
 **领域**: 重建与渲染  
-**关键词**: 铰接 3D 资产重建, 程序化建模, 几何锚定, 物理仿真, real-to-sim-to-real
+**关键词**: 铰接 3D 资产重建, 程序化建模, 几何锚定, 物理仿真, real-to-sim-to-real  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/](https://papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/)  
 
 ## 一句话总结
 USDCraft 将可交互铰接 3D 资产重建表述为基于局部几何证据的程序化建模任务，让预训练 LLM 借助轴向几何文本编码、迭代几何复核与视觉反馈直接编写并修订可编译为 Isaac Sim USD 资产的程序，在 USDCraft-bench 与 Lightwheel 上取得领先的部件与关节恢复精度，并显著缩小 real-to-sim-to-real 机器人操作迁移落差。

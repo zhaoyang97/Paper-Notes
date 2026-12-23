@@ -13,17 +13,17 @@ tags:
   - "PBR材质"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Lafite: A Generative Latent Field for 3D Native Texturing
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/](https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Lafite_A_Generative_Latent_Field_for_3D_Native_Texturing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
 **关键词**: 3D纹理生成, 稀疏隐空间, 变分自编码器, 整流流, PBR材质  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/](https://papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/)  
 
 ## 一句话总结
 Lafite 把 3D 纹理建模成一个「稀疏隐式颜色场」——先用 VAE 把网格表面采样的彩色点云压成贴着表面的稀疏体素隐码、再解码成可在任意点查询的连续颜色场（重建 PSNR 比此前 SOTA 高 10 dB 以上），然后用整流流（Rectified Flow）在这个隐空间里、以「纯几何隐码」为条件生成新纹理，彻底绕开多视图投影与 UV 展开的接缝/畸变问题。

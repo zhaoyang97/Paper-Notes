@@ -13,17 +13,17 @@ tags:
   - "KITTI counter-factual"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SplAttN: Bridging 2D and 3D with Gaussian Soft Splatting and Attention for Point Cloud Completion
 
-**网页版**: [https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.01466](https://arxiv.org/abs/2605.01466)  
 **代码**: https://github.com/zay002/SplAttN (有)  
 **领域**: 3D生成与编辑  
-**关键词**: 点云补全, 可微高斯泼溅, 跨模态熵塌陷, 多模态学习理论, KITTI counter-factual
+**关键词**: 点云补全, 可微高斯泼溅, 跨模态熵塌陷, 多模态学习理论, KITTI counter-factual  
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/)  
 
 ## 一句话总结
 本文指出多模态点云补全里"硬投影把 3D 点直接打到 2D 网格"会让支持集 Lebesgue 测度为零、梯度被 Dirac delta 截断（称为 Cross-Modal Entropy Collapse），用可微 Gaussian Soft Splatting 把硬投影换成连续密度估计，搭配 EdgeConv 局部 + Transformer 全局的混合编码器和全局-局部解码器，在 PCN/ShapeNet-55/34 拿到 SOTA，并用 KITTI 上的 counter-factual 评估证明 baseline 实际是退化的"单模态模板检索器"。

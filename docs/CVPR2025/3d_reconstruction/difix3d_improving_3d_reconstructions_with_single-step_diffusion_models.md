@@ -13,17 +13,17 @@ tags:
   - "神经渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/](https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01774](https://arxiv.org/abs/2503.01774)  
 **代码**: [https://research.nvidia.com/labs/toronto-ai/difix3d](https://research.nvidia.com/labs/toronto-ai/difix3d)  
 **领域**: 重建与渲染  
-**关键词**: 3D重建增强、扩散模型、伪影去除、新视角合成、神经渲染
+**关键词**: 3D重建增强、扩散模型、伪影去除、新视角合成、神经渲染  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/](https://papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "音视频大模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TAC: Timestamped Audio Captioning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/](https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15766](https://arxiv.org/abs/2602.15766)  
 **OpenReview**: [https://openreview.net/forum?id=vn02SDACyt](https://openreview.net/forum?id=vn02SDACyt)  
 **代码**: [https://sonalkum.github.io/tacmodel/](https://sonalkum.github.io/tacmodel/)  
 **领域**: 音频/语音  
-**关键词**: 音频描述, 声音事件检测, 说话人日志, 多模态时序对齐, 音视频大模型
+**关键词**: 音频描述, 声音事件检测, 说话人日志, 多模态时序对齐, 音视频大模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/](https://papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/)  
 
 ## 一句话总结
 针对大音频语言模型在复杂重叠声景中缺乏细粒度时序接地与幻觉频发的瓶颈，TAC 构建了多粒度动态合成混音管线并引入时序/说话人加权损失，以高精度带时间戳的稠密音频描述作为语义桥梁，在事件检测、说话人日志及级联下游推理任务上全面刷新 SOTA。

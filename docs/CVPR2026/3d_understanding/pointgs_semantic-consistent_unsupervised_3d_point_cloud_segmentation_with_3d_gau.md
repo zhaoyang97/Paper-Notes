@@ -13,17 +13,17 @@ tags:
   - "ICP 配准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PointGS: Semantic-Consistent Unsupervised 3D Point Cloud Segmentation with 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_PointGS_Semantic-Consistent_Unsupervised_3D_Point_Cloud_Segmentation_with_3D_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://github.com/SebastianYIXIAO/pointGS  
 **领域**: 3D表示与场景理解  
-**关键词**: 无监督点云分割, 3D 高斯泼溅, SAM, 跨模态语义蒸馏, ICP 配准
+**关键词**: 无监督点云分割, 3D 高斯泼溅, SAM, 跨模态语义蒸馏, ICP 配准  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/)  
 
 ## 一句话总结
 PointGS 把稀疏点云先重建成稠密的 3D 高斯场作为统一中间表示，在渲染图上用 SAM 抽 2D mask 并通过尺度感知对比学习把语义蒸馏到高斯基元，再经两步 ICP 把高斯对齐回原始点云做最近邻标签传递，在无标注、无点云预训练的前提下于 S3DIS（+2.8% mIoU）和 ScanNet-v2（+0.9% mIoU）上超过现有无监督方法。

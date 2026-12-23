@@ -13,17 +13,17 @@ tags:
   - "人口统计平等"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fair Representation Learning with Controllable High Confidence Guarantees via Adversarial Inference
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21017](https://arxiv.org/abs/2510.21017)  
 **代码**: [https://github.com/JamesLuoyh/FRG](https://github.com/JamesLuoyh/FRG)  
 **领域**: 安全  
-**关键词**: 公平表征学习, 高置信保证, 对抗推断, 统计检验, 人口统计平等
+**关键词**: 公平表征学习, 高置信保证, 对抗推断, 统计检验, 人口统计平等  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/)  
 
 ## 一句话总结
 提出 FRG（Fair Representation learning with high-confidence Guarantees），首个允许用户指定公平性阈值 $\varepsilon$ 和置信水平 $1-\delta$ 的公平表征学习框架：通过 VAE 候选选择 + 对抗推断最大化协方差 + Student's t-检验构造高置信上界，保证对**任意**下游模型和任务，$\Delta_{DP} \leq \varepsilon$ 以至少 $1-\delta$ 概率成立。

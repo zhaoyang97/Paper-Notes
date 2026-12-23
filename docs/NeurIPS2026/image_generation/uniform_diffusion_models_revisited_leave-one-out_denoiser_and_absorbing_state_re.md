@@ -13,18 +13,18 @@ tags:
   - "预测器-校正器采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Uniform Diffusion Models revisited: Leave-One-Out Denoiser and Absorbing State Reformulation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/](https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22765](https://arxiv.org/abs/2605.22765)  
 **OpenReview**: [https://openreview.net/forum?id=JJGRXH8cyk](https://openreview.net/forum?id=JJGRXH8cyk)  
 **代码**: [https://github.com/samsongourevitch/rev_udm](https://github.com/samsongourevitch/rev_udm)  
 **领域**: 图像生成  
-**关键词**: 离散扩散模型, 均匀扩散模型, 留一去噪器, 吸收态重构, 预测器-校正器采样
+**关键词**: 离散扩散模型, 均匀扩散模型, 留一去噪器, 吸收态重构, 预测器-校正器采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/](https://papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/)  
 
 ## 一句话总结
 揭示了均匀扩散模型（UDM）中 Plug-in Bridge 参数化与标准去噪交叉熵目标之间的理论不匹配，证明其 ELBO 最小化目标本质上是留一后验分布（Leave-One-Out Posterior），并通过显式转换公式与吸收态重构（AUDM/ReAUDM）彻底消除 UDM 与掩码扩散模型（MDM）在性能与采样上的长期差距。

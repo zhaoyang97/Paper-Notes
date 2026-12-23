@@ -13,17 +13,17 @@ tags:
   - "高分辨率表面重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # High Resolution UDF Meshing via Iterative Networks
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17212](https://arxiv.org/abs/2509.17212)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 无符号距离场, 网格化, 迭代网络, 伪符号预测, 高分辨率表面重建
+**关键词**: 无符号距离场, 网格化, 迭代网络, 伪符号预测, 高分辨率表面重建  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/)  
 
 ## 一句话总结
 本文提出首个针对无符号距离场（UDF）的迭代式网格化方法，通过多轮次前向传播逐步将邻域信息传播到局部体素的伪符号预测中，有效解决了高分辨率下神经 UDF 噪声导致的表面空洞和不连续问题，在多个数据集上显著优于现有单遍方法。

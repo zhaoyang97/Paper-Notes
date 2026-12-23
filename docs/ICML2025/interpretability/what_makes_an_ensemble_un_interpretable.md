@@ -13,17 +13,17 @@ tags:
   - "transparency"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # What Makes an Ensemble (Un)interpretable?
 
-**网页版**: [https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08216](https://arxiv.org/abs/2506.08216)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: ensemble learning, interpretability, model complexity, feature importance, transparency
+**关键词**: ensemble learning, interpretability, model complexity, feature importance, transparency  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
 
 ## 一句话总结
 系统研究集成学习方法的可解释性问题——什么因素使集成模型难以解释，以及如何在保持预测性能的同时提高集成的可解释性，提出了量化集成可解释性的理论框架和实用的可解释集成构建方法。

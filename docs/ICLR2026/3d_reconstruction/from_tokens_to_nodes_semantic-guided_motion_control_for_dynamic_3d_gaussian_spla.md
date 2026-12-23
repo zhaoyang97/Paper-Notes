@@ -13,17 +13,17 @@ tags:
   - "样条轨迹"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # From Tokens to Nodes: Semantic-Guided Motion Control for Dynamic 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ginzNWATI1](https://openreview.net/forum?id=ginzNWATI1)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 动态 3D Gaussian Splatting, 稀疏控制点, 视觉基础模型, 运动自适应, 样条轨迹  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/)  
 
 ## 一句话总结
 用视觉基础模型的语义与运动先验把控制点"按运动复杂度"而非"按几何均匀"地分配，并用三次样条参数化节点轨迹替代 MLP 形变场，从单目视频中又快又好地重建动态 3DGS 场景。

@@ -13,17 +13,17 @@ tags:
   - "意图擦除"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.40926](https://arxiv.org/abs/2610.40926)  
 **OpenReview**: [https://openreview.net/forum?id=6hKhOvyIo8](https://openreview.net/forum?id=6hKhOvyIo8)  
 **领域**: 安全  
-**关键词**: 多轮越狱, 自动化红队测试, 多样性奖励, GRPO, 意图擦除
+**关键词**: 多轮越狱, 自动化红队测试, 多样性奖励, GRPO, 意图擦除  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/)  
 
 ## 一句话总结
 CoFiBreak 在 GRPO 强化学习框架中引入受攻击有效性门控的粗到细双层多样性奖励，在不增加推理成本的前提下使单个本地多轮越狱攻击模型在 AdvBench 上达到 98.8% ASR@10、多样性提升至最强基线的 2.1 倍，并将对未见前沿模型 Claude-Opus-4.6 的迁移成功率推高至 71.0% ASR@10。

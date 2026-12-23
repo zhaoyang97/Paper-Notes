@@ -13,17 +13,17 @@ tags:
   - "代理模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Improving the Convergence Rate of Ray Search Optimization for Query-Efficient Hard-Label Attacks
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2512.21241](https://arxiv.org/abs/2512.21241)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 硬标签攻击, 黑盒对抗, 查询效率, 动量加速, 代理模型
+**关键词**: 硬标签攻击, 黑盒对抗, 查询效率, 动量加速, 代理模型  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/)  
 
 ## 一句话总结
 

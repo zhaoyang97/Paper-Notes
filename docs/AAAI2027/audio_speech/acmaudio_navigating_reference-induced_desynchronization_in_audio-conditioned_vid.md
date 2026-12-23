@@ -13,17 +13,17 @@ tags:
   - "流匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation
 
-**网页版**: [https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/](https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/)  
 **会议**: AAAI2027（录用据作者声明）  
 **arXiv**: [2612.10648](https://arxiv.org/abs/2612.10648)  
 **代码**: [https://github.com/inseong00/ACMAudio](https://github.com/inseong00/ACMAudio)  
 **领域**: 音频/语音  
 **关键词**: 视频到音频、参考音频、音画同步、拟音、流匹配  
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/](https://papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/)  
 
 ## 一句话总结
 

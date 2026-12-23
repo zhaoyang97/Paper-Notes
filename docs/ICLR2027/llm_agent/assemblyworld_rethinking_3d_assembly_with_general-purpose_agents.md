@@ -13,18 +13,18 @@ tags:
   - "跨领域评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AssemblyWorld: Rethinking 3D Assembly with General-Purpose Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40353](https://arxiv.org/abs/2609.40353)  
 **OpenReview**: [https://openreview.net/forum?id=UbWa5tcebQ](https://openreview.net/forum?id=UbWa5tcebQ)  
 **论文**: [Project Page](https://assemblyworld.github.io)  
 **领域**: LLM Agent  
-**关键词**: 3D 部件装配、通用智能体、模型上下文协议、交互式 3D 环境、跨领域评测基准
+**关键词**: 3D 部件装配、通用智能体、模型上下文协议、交互式 3D 环境、跨领域评测基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/)  
 
 ## 一句话总结
 本文提出基于 MCP 的交互式 3D 装配环境 AssemblyWorld 与跨领域评测基准 AssemblyWorldBench（80 个物体、100 项任务），系统评估了 8 个未做装配专项微调的通用智能体，发现最强系统部件准确率达 80.9% 但整装成功率仅 59.4%，并揭示了视觉交互与专用几何模型互补的混合范式。

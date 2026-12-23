@@ -13,17 +13,17 @@ tags:
   - "渐进训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Seeing Depth Through Frequency and Motion: A Progressive Training Paradigm for Monocular Depth Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Seeing_Depth_Through_Frequency_and_Motion_A_Progressive_Training_Paradigm_CVPR_2026_paper.html)  
 **代码**: https://github.com/ACoTAI/FGDepth  
 **领域**: 深度、法线与立体  
-**关键词**: 自监督单目深度, 频率混叠, 频率引导采样, 位姿估计, 渐进训练
+**关键词**: 自监督单目深度, 频率混叠, 频率引导采样, 位姿估计, 渐进训练  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/)  
 
 ## 一句话总结
 针对自监督单目深度估计里"边界模糊源于下采样频率混叠"和"位姿网络对跨帧运动建模不足"两个痛点，本文提出即插即用的频率引导采样模块（FGS）保高频细节、PoseQuery 网络（PQNet）用通道对齐注意力建模跨帧运动，再用一套渐进三阶段解耦训练把深度与位姿的互补性榨干，在 KITTI 上 Sq Rel 较强基线降低 4.1%。

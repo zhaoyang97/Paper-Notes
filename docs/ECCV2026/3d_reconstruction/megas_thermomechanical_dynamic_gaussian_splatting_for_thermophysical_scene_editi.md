@@ -13,17 +13,17 @@ tags:
   - "相变"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MeGAS: Thermomechanical Dynamic Gaussian Splatting for Thermophysical Scene Editing
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.23455](https://arxiv.org/abs/2606.23455)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 热力学模拟, 物理仿真, 场景编辑, 相变
+**关键词**: 3D高斯泼溅, 热力学模拟, 物理仿真, 场景编辑, 相变  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/)  
 
 ## 一句话总结
 

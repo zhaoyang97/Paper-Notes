@@ -13,16 +13,16 @@ tags:
   - "去噪不确定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EigenScore: OOD Detection using Posterior Covariance in Diffusion Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/](https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dq64kthckN](https://openreview.net/forum?id=Dq64kthckN)  
 **领域**: 安全  
-**关键词**: OOD检测, 扩散模型, 后验协方差, 特征值谱, 去噪不确定性
+**关键词**: OOD检测, 扩散模型, 后验协方差, 特征值谱, 去噪不确定性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/](https://papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/)  
 
 ## 一句话总结
 本文提出 **EigenScore**：把在 InD 数据上训好的扩散模型搬到 OOD 样本上时，去噪后验协方差会在主方向上系统性膨胀，于是用其**特征值谱**（top-K 特征值之和）作为分布偏移的信号，并用免雅可比的子空间迭代高效估计，在标准 OOD 基准上平均 AUROC 达到 SOTA（最高比最佳基线高约 2%），尤其在 CIFAR-10 vs CIFAR-100 这类近 OOD 场景下不崩。

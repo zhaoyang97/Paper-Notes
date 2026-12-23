@@ -13,17 +13,17 @@ tags:
   - "度量尺度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Any4D: Unified Feed-Forward Metric 4D Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Karhade_Any4D_Unified_Feed-Forward_Metric_4D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://any-4d.github.io （项目页，开源承诺中）  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 场景流, 前馈Transformer, 多模态, 度量尺度
+**关键词**: 4D重建, 场景流, 前馈Transformer, 多模态, 度量尺度  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/)  
 
 ## 一句话总结
 Any4D 用一个多视图 Transformer 把 N 帧视频在**单次前馈**里直接回归出稠密、度量尺度的几何 + 运动（深度、相机位姿、3D 场景流），靠"egocentric/allocentric 因式分解 + 全局尺度因子"的表示来混合各种残缺标注数据训练，并能选用 RGB-D / IMU / 雷达多普勒等额外传感器，比此前 SOTA 快 15×、误差低 2–3×。

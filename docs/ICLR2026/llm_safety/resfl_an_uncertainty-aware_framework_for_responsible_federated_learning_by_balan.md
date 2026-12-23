@@ -13,17 +13,17 @@ tags:
   - "公平聚合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wfz7gpoDSl](https://openreview.net/forum?id=Wfz7gpoDSl)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 联邦学习, 隐私-公平权衡, 证据不确定性, 梯度反转, 公平聚合
+**关键词**: 联邦学习, 隐私-公平权衡, 证据不确定性, 梯度反转, 公平聚合  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/)  
 
 ## 一句话总结
 RESFL 把"对抗式隐私解耦"和"不确定性引导的公平聚合"塞进同一条联邦学习流水线，用证据神经网络算出一个尺度无关的群组公平指标 UFM 来给客户端更新加权，在自动驾驶目标检测上同时压低隐私泄露、缩小群组差距，且几乎不掉精度。

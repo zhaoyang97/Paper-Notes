@@ -13,17 +13,17 @@ tags:
   - "开放词汇"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GaussLite: Online Task-Conditioned 3D Gaussian Splatting for Real-Time Robotic Mapping
 
-**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30809](https://arxiv.org/abs/2606.30809)  
 **代码**: [https://github.com/annikathomas/gausslite](https://github.com/annikathomas/gausslite) (有)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 任务驱动重建, 在线建图, 多智能体融合, 开放词汇
+**关键词**: 3D Gaussian Splatting, 任务驱动重建, 在线建图, 多智能体融合, 开放词汇  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 GaussLite 提出一种任务驱动的在线 3DGS 建图系统，通过自然语言指令引导高斯密度分配，在相同 Gaussian 预算下将渲染质量集中到任务相关区域，单智能体 ROI PSNR 提升 +2.72 dB，并支持多机器人按体素投票融合各自专化地图。

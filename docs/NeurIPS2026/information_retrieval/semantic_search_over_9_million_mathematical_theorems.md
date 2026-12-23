@@ -13,19 +13,19 @@ tags:
   - "大语言模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Semantic Search over 9 Million Mathematical Theorems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05216](https://arxiv.org/abs/2602.05216)  
 **OpenReview**: [https://openreview.net/forum?id=GcmwQESSmp](https://openreview.net/forum?id=GcmwQESSmp)  
 **论文**: [https://arxiv.org/abs/2602.05216](https://arxiv.org/abs/2602.05216)  
 **代码**: [https://github.com/uw-math-ai/theorem-search](https://github.com/uw-math-ai/theorem-search)  
 **领域**: 信息检索/RAG  
-**关键词**: 语义检索, 数学信息检索, 定理检索, 文本嵌入, 大语言模型
+**关键词**: 语义检索, 数学信息检索, 定理检索, 文本嵌入, 大语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/)  
 
 ## 一句话总结
 针对现有学术检索工具仅停留在论文级而无法定位具体数学命题的痛点，构建了涵盖 920 万条定理语句的最大规模非形式化数学定理库，提出利用 LLM 生成自然语言标语（slogan）表征并结合两阶段向量检索架构，在专业数学家评测集上将定理级 Hit@20 提升至 45.0%。

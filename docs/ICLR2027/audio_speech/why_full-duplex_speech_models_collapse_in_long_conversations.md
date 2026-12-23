@@ -13,17 +13,17 @@ tags:
   - "重复惩罚"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Why Full-Duplex Speech Models Collapse in Long Conversations
 
-**网页版**: [https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32349](https://arxiv.org/abs/2610.32349)  
 **OpenReview**: [https://openreview.net/forum?id=SbI8ap4e6o](https://openreview.net/forum?id=SbI8ap4e6o)  
 **领域**: 音频/语音  
-**关键词**: 全双工语音模型, 长对话崩溃, KV缓存, 注意力汇聚, 重复惩罚
+**关键词**: 全双工语音模型, 长对话崩溃, KV缓存, 注意力汇聚, 重复惩罚  
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/)  
 
 ## 一句话总结
 本文构建了面向数十分钟交互的全双工长时程基准 FD-LHB，揭示了五款主流全双工语音模型均会出现复读、长静默或乱码崩溃，并针对滑动窗口模型定位了「初始化锚点驱逐」与「近期输出自我强化」两大成因，提出免训练的 IAP 与 DRP 干预手段，在保持实时推理的前提下将 1 小时对话中的乱码率从 100% 降至 0% 并大幅抑制复读与长静默。

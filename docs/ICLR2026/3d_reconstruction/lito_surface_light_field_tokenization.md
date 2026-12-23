@@ -13,17 +13,17 @@ tags:
   - "flow matching"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LiTo: Surface Light Field Tokenization
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.11047](https://arxiv.org/abs/2603.11047)  
 **代码**: 无(Apple内部)  
 **领域**: 重建与渲染  
-**关键词**: 表面光场, 3D latent表示, 视角依赖外观, Gaussian Splatting, flow matching
+**关键词**: 表面光场, 3D latent表示, 视角依赖外观, Gaussian Splatting, flow matching  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/)  
 
 ## 一句话总结
 提出LiTo——通过将表面光场(surface light field)编码为紧凑latent向量集合来同时建模3D几何和视角依赖外观：输入RGB-D多视角图像的光场随机子采样 -> Perceiver IO编码器(支持100万token输入的3D局部attention) + flow-matching几何解码器 + 高阶球谐Gaussian解码器 -> 实现重建和单图到3D生成都超越TRELLIS，首次在latent 3D表示中建模高光/菲涅尔反射等视角依赖效果。

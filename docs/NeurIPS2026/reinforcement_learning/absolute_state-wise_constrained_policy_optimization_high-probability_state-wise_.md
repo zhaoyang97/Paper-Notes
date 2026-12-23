@@ -13,17 +13,17 @@ tags:
   - "极大马尔可夫决策过程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Absolute State-wise Constrained Policy Optimization: High-Probability State-wise Constraints Satisfaction
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/)  
 **会议**: NeurIPS 2024 / 2026  
 **arXiv**: [2410.01212](https://arxiv.org/abs/2410.01212)  
 **代码**: [https://github.com/intelligent-control-lab/Absolute-State-wise-Constrained-Policy-Optimization](https://github.com/intelligent-control-lab/Absolute-State-wise-Constrained-Policy-Optimization)  
 **领域**: 强化学习  
-**关键词**: 安全强化学习, 状态级约束, 高概率约束满足, 置信域策略优化, 极大马尔可夫决策过程
+**关键词**: 安全强化学习, 状态级约束, 高概率约束满足, 置信域策略优化, 极大马尔可夫决策过程  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/)  
 
 ## 一句话总结
 针对传统安全强化学习仅约束期望成本无法排除长尾违规风险的难题，本文提出绝对状态级约束策略优化（ASCPO），首次在无已知系统动力学假设的模型无关设定下，通过推导轨迹最大状态成本期望与方差的紧致代数上界，实现了高概率保证的状态级安全约束满足。

@@ -13,17 +13,17 @@ tags:
   - "扰动集成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07883](https://arxiv.org/abs/2610.07883)  
 **OpenReview**: [https://openreview.net/forum?id=mBhT7xduiY](https://openreview.net/forum?id=mBhT7xduiY)  
 **领域**: 重建与渲染  
-**关键词**: 前馈 3D 重建, 不确定性估计, 规范自由度, 相似变换对齐, 扰动集成
+**关键词**: 前馈 3D 重建, 不确定性估计, 规范自由度, 相似变换对齐, 扰动集成  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/)  
 
 ## 一句话总结
 针对冻结前馈 3D 点云重建模型因输出坐标系存在未观测的 $\mathrm{Sim}(3)$ 规范自由度而导致朴素扰动方差失效的问题，本文推导出随场景尺度增长的闭式规范污染项，并提出免训练的输出侧估计器 ReVar3R，在计算逐点方差前通过鲁棒相似变换将多次扰动预测对齐到同一参考系，在 3 个主流主干和 6 个数据集的 15/18 组设定中降低了 AUSE。

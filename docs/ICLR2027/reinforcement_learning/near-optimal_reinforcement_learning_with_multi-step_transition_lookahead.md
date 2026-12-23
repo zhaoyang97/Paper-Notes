@@ -13,17 +13,17 @@ tags:
   - "噪声预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Near-Optimal Reinforcement Learning with Multi-Step Transition Lookahead
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.11807](https://arxiv.org/abs/2609.11807)  
 **OpenReview**: [https://openreview.net/forum?id=IfWqfjO4eJ](https://openreview.net/forum?id=IfWqfjO4eJ)  
 **领域**: 强化学习  
-**关键词**: 转移前瞻, 强化学习规划, 随机多项式时间近似方案, 遗憾最小化, 噪声预测
+**关键词**: 转移前瞻, 强化学习规划, 随机多项式时间近似方案, 遗憾最小化, 噪声预测  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/)  
 
 ## 一句话总结
 本文证明了多步转移前瞻（$\ell \ge 2$）下的精确规划在任意固定折扣因子下均为 NP-hard，随后提出一种基于采样字典与在线反向归纳的两阶段随机多项式时间近似方案（RPTAS），并将其扩展至未知转移（遗憾界 $\widetilde{O}_\ell(\sqrt{|\mathcal{S}||\mathcal{A}|T/(1-\gamma)} + |\mathcal{S}|^2|\mathcal{A}|/(1-\gamma)^2)$）与带噪前瞻场景，在风电储能控制基准上显著超越 BOLA 与 MPC。

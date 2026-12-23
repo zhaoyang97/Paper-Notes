@@ -15,17 +15,17 @@ tags:
   - "动态场景"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.07961](https://arxiv.org/abs/2504.07961)  
 **代码**: [https://geo4d.github.io](https://geo4d.github.io)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 视频扩散模型, 多模态几何, 点云图, 视差图, 射线图, 动态场景
+**关键词**: 4D重建, 视频扩散模型, 多模态几何, 点云图, 视差图, 射线图, 动态场景  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/)  
 
 ## 一句话总结
 将预训练视频扩散模型(DynamiCrafter)改造为单目4D动态场景重建器——同时预测点云图、视差图和射线图三种互补几何模态，通过多模态对齐融合算法和滑动窗口推理，仅用合成数据训练即可零样本泛化至真实视频，大幅超越当前视频深度估计SOTA。

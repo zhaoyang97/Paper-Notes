@@ -13,17 +13,17 @@ tags:
   - "语义实例互增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation
 
-**网页版**: [https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08980](https://arxiv.org/abs/2606.08980)  
 **代码**: https://github.com/Runsong123/EPS3D  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词表、3D全景分割、前馈重建、3D高斯、语义实例互增强
+**关键词**: 开放词表、3D全景分割、前馈重建、3D高斯、语义实例互增强  
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/)  
 
 ## 一句话总结
 EPS3D 是首个端到端前馈的开放词表 3D 全景分割框架：从无位姿多视图图像一次前向直接预测带语义/实例属性的统一 3D 全景高斯，靠 2D 基础模型蒸馏监督摆脱 3D 标注，并用语义-实例互增强模块让两路预测相互校正，在 Replica 上语义 mIoU 比 SOTA 高约 13%、每个场景仅需 1 秒。

@@ -13,17 +13,17 @@ tags:
   - "运动解耦"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoRe: Motion-aware Feed-forward 4D Reconstruction Transformer
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05078](https://arxiv.org/abs/2603.05078)  
 **代码**: [项目页面](https://hellexf.github.io/MoRe/)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 动态场景, 注意力强制, 流式推理, 运动解耦
+**关键词**: 4D重建, 动态场景, 注意力强制, 流式推理, 运动解耦  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/)  
 
 ## 一句话总结
 

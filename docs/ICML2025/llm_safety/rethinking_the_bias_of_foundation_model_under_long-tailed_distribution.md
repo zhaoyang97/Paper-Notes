@@ -13,17 +13,17 @@ tags:
   - "后门调整"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking the Bias of Foundation Model under Long-tailed Distribution
 
-**网页版**: [https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.15955](https://arxiv.org/abs/2501.15955)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 长尾学习, 基础模型偏差, 参数不平衡, 因果推断, 后门调整
+**关键词**: 长尾学习, 基础模型偏差, 参数不平衡, 因果推断, 后门调整  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/)  
 
 ## 一句话总结
 

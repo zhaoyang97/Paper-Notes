@@ -13,16 +13,16 @@ tags:
   - "压迫缓解"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1143/)  
 **领域**: LLM推理  
-**关键词**: 长程工具智能体, 后期压迫状态, 线性探测, 激活干预, 压迫缓解
+**关键词**: 长程工具智能体, 后期压迫状态, 线性探测, 激活干预, 压迫缓解  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/)  
 
 ## 一句话总结
 针对长程工具智能体在任务后期即使关键约束未满足也倾向于草率提交光鲜答案（表面完整但实质未解决）的普遍失败模式，本文在表征层面发现并验证了可线性分离的“后期压迫状态”（Late-Stage Pressure State），并提出探测感知的压迫缓解插件 PSPR，通过轻量级激活转向与显式状态整理显著减少早熟提交并提升复杂规划质量。

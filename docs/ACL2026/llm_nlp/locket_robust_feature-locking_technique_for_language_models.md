@@ -14,17 +14,17 @@ tags:
   - "按需付费"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LOCKET: Robust Feature-Locking Technique for Language Models
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/](https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.12117](https://arxiv.org/abs/2510.12117)  
 **代码**: https://github.com/ssg-research/locket (有)  
 **领域**: LLM 其他  
-**关键词**: 特征锁, LoRA 适配器合并, Latent Adversarial Training, 频谱范数裁剪, 越狱防御, 按需付费
+**关键词**: 特征锁, LoRA 适配器合并, Latent Adversarial Training, 频谱范数裁剪, 越狱防御, 按需付费  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/](https://papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/)  
 
 ## 一句话总结
 为 LLM "按特征付费解锁" 商业模式设计了一个不用密码、可扩展、抗越狱的 feature-locking 方案 LOCKET：每个待锁特征训一个 LoRA adapter（用 LAT 做对抗强化拒答），合并多个 adapter 时按层做频谱范数裁剪 (spectral norm clipping) 防止"过度拒答"塌缩，最终在 3 个模型 × 4 特征 (Math/SQL/Summarize/MMLU) 上拿到 100% 拒答率、≤7% 效用损失、≤5% 越狱攻击成功率，全面碾压 password-locking 基线。

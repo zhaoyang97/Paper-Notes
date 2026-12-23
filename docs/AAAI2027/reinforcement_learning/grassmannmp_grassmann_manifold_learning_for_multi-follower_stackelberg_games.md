@@ -13,17 +13,17 @@ tags:
   - "累积遗憾"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games
 
-**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/](https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/)  
 **会议**: AAAI 2027（作者自报，未独立核实）  
 **arXiv**: [2612.05186](https://arxiv.org/abs/2612.05186)  
 **代码**: [https://github.com/TechCloud-x/GrassmannMP](https://github.com/TechCloud-x/GrassmannMP)  
 **领域**: 强化学习  
 **关键词**: Stackelberg 博弈、线性老虎机、Grassmann 流形、最佳响应、累积遗憾  
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/](https://papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "统计学习理论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the Price of Privacy for Language Identification and Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.07238](https://arxiv.org/abs/2604.07238)  
 **OpenReview**: [https://openreview.net/forum?id=tuVOBgviZm](https://openreview.net/forum?id=tuVOBgviZm)  
 **领域**: 安全  
 **关键词**: 差分隐私, 语言识别, 语言生成, 隐私代价, 统计学习理论  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/)  
 
 ## 一句话总结
 首次系统建立了不可知统计语言学习（识别与生成）的差分隐私理论框架，证明在近似差分隐私下隐私成本为零，而在纯差分隐私下收敛指数仅损失 $\min\{1, \varepsilon\}$ 因子且紧致匹配下界。

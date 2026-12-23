@@ -13,18 +13,18 @@ tags:
   - "Bayesian稀疏选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FedP²EFT: Federated Learning to Personalize PEFT for Multilingual LLMs
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/)  
 **会议**: AAAI2026  
 **arXiv**: [2502.04387](https://arxiv.org/abs/2502.04387)  
 **作者**: Royson Lee, Minyoung Kim, Fady Rezk, Rui Li, Stylianos I. Venieris, Timothy Hospedales (Samsung AI / Univ. of Edinburgh)  
 **代码**: [GitHub](https://github.com/SamsungLabs/fedp2eft)  
 **领域**: 优化  
 **关键词**: 联邦学习, 个性化PEFT, LoRA rank选择, 多语言LLM, Bayesian稀疏选择  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/)  
 
 ## 一句话总结
 

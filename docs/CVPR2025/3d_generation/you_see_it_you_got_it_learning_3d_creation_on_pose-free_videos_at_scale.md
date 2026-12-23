@@ -13,17 +13,17 @@ tags:
   - "大规模学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # You See it, You Got it: Learning 3D Creation on Pose-Free Videos at Scale
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06699](https://arxiv.org/abs/2412.06699)  
 **代码**: [项目页面](https://vision.baai.ac.cn/see3d)  
 **领域**: 3D生成与编辑  
-**关键词**: 多视图扩散, 无位姿训练, 视频数据, 3D生成, 大规模学习
+**关键词**: 多视图扩散, 无位姿训练, 视频数据, 3D生成, 大规模学习  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/)  
 
 ## 一句话总结
 

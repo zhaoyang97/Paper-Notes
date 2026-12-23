@@ -13,18 +13,18 @@ tags:
   - "根因分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17467](https://arxiv.org/abs/2605.17467)  
 **OpenReview**: [https://openreview.net/forum?id=mCxhih62ys](https://openreview.net/forum?id=mCxhih62ys)  
 **代码**: [https://github.com/hezheqiao/VerifyMAS](https://github.com/hezheqiao/VerifyMAS)  
 **领域**: LLM Agent  
-**关键词**: 大模型多智能体系统, 故障归因, 假设验证, 全局交互轨迹, 根因分析
+**关键词**: 大模型多智能体系统, 故障归因, 假设验证, 全局交互轨迹, 根因分析  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/)  
 
 ## 一句话总结
 针对大模型多智能体系统中直接预测故障或智能体优先归因难以捕获跨步骤与跨智能体全局错误的问题，提出基于三值假设验证的错误优先归因框架 VerifyMAS，将归因显式解耦为全轨迹级错误验证与责任智能体定位，并结合细粒度负样本构建专用验证器微调模型。

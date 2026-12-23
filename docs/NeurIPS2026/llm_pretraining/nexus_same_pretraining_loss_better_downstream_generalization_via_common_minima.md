@@ -13,17 +13,17 @@ tags:
   - "下游泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.09258](https://arxiv.org/abs/2604.09258)  
 **OpenReview**: [https://openreview.net/forum?id=gEYdmlnR5G](https://openreview.net/forum?id=gEYdmlnR5G)  
 **领域**: 预训练  
-**关键词**: 预训练优化器、隐式偏置、公共极小值、梯度相似度、下游泛化
+**关键词**: 预训练优化器、隐式偏置、公共极小值、梯度相似度、下游泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/)  
 
 ## 一句话总结
 针对传统优化器收敛于仅最小化加权总损失的“平均型极小值”而损害跨任务泛化的问题，本文提出即插即用的 Nexus 二阶梯度近似器，通过最大化不同数据源间的梯度余弦相似度将模型引导至各任务极小值紧密聚集的“公共极小值”，在预训练损失几乎一致的前提下大幅提升下游泛化性能。

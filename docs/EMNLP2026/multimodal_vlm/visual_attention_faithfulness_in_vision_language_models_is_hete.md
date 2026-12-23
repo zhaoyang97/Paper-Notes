@@ -13,16 +13,16 @@ tags:
   - "注意力机制解释性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Visual Attention Faithfulness in Vision-Language Models is Heterogeneous
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1155/)  
 **领域**: 多模态 VLM  
-**关键词**: 视觉注意力忠实度、因果扰动分析、多模态大模型、充分性与完备性、注意力机制解释性
+**关键词**: 视觉注意力忠实度、因果扰动分析、多模态大模型、充分性与完备性、注意力机制解释性  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/)  
 
 ## 一句话总结
 本文通过首个针对视觉-语言模型（VLM）中视觉 Token 的 Token 级因果扰动分析（完备性与充分性差距），揭示出视觉注意力忠实度并非全有或全无的二元属性，而是异质性地分布在忠实充分、忠实分布式与非聚焦三种处理模式中，并揭示了模型真实因果依赖与人类标注区域之间仅约 60% 重合的系统性分歧。

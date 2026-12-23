@@ -13,17 +13,17 @@ tags:
   - "形状先验"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Reassembly: Fractured Object Recovery with Missing Parts
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Reassembly_Fractured_Object_Recovery_with_Missing_Parts_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 碎片重组, 缺失部件预测, 点云, Transformer, 形状先验
+**关键词**: 碎片重组, 缺失部件预测, 点云, Transformer, 形状先验  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/)  
 
 ## 一句话总结
 针对"碎片有缺失、甚至有孤立碎片无法对齐"的真实考古场景，本文提出全新的**碎片物体恢复（fractured object recovery）**任务，用一个 Transformer 把"估计现有碎片位姿"和"预测缺失碎片形状"两件事**联合求解**——缺失部件被表示成可学习的掩码 token，与现有碎片特征相互关联，从而在没有重叠先验时也能靠形状先验把整个物体补全，在位姿和补全两项指标上都超过把"组装+补全"拆成两段的基线。

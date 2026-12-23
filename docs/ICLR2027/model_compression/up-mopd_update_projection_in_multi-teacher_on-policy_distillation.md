@@ -13,18 +13,18 @@ tags:
   - "能力整合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation
 
-**网页版**: [https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08398](https://arxiv.org/abs/2610.08398)  
 **OpenReview**: [https://openreview.net/forum?id=LZxfSX1Oqu](https://openreview.net/forum?id=LZxfSX1Oqu)  
 **代码**: [https://anonymous.4open.science/r/UP-MOPD/](https://anonymous.4open.science/r/UP-MOPD/)  
 **领域**: 模型压缩  
-**关键词**: 在策略蒸馏, 多教师蒸馏, 更新投影, 优化器干扰, 能力整合
+**关键词**: 在策略蒸馏, 多教师蒸馏, 更新投影, 优化器干扰, 能力整合  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/)  
 
 ## 一句话总结
 针对多教师在策略蒸馏（M-OPD）中 AdamW 优化器的动量、自适应缩放与权重衰减会导致「梯度无冲突但实际参数更新损害某一领域」的错配问题，本文提出 UP-MOPD，在参数提交前对违背约束的候选更新位移做最小欧氏投影，在医疗-通用整合（60.03）和数学-代码-指令遵循公开基准（32.67）上均取得最优综合表现。

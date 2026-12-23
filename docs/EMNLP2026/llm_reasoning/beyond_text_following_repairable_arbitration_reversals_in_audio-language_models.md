@@ -14,16 +14,16 @@ tags:
   - "免训练解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beyond Text Following: Repairable Arbitration Reversals in Audio-Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1088/)  
 **领域**: LLM推理  
-**关键词**: 音频语言模型, 多模态证据仲裁, 可修复仲裁逆转, 激活补丁, 免训练对数几率校准
+**关键词**: 音频语言模型, 多模态证据仲裁, 可修复仲裁逆转, 激活补丁, 免训练对数几率校准  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/)  
 
 ## 一句话总结
 本文揭示音频语言模型在音文冲突下的失误并非感知盲区而是决策仲裁逆转，通过将答案位置残差流修复方向映射到输出候选打分差，提出免训练门控反事实校准策略GACL，在严格忠实度预算下大幅恢复音频正确答案。

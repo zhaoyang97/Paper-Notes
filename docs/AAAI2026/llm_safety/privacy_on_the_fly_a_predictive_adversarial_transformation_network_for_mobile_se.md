@@ -13,17 +13,17 @@ tags:
   - "时序数据"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.07242](https://arxiv.org/abs/2511.07242)  
 **代码**: [https://github.com/skysky4/PATN](https://github.com/skysky4/PATN)  
 **领域**: 安全  
-**关键词**: 传感器隐私, 对抗扰动, 实时隐私保护, 移动安全, 时序数据
+**关键词**: 传感器隐私, 对抗扰动, 实时隐私保护, 移动安全, 时序数据  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "人类视觉系统"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # R3-PCQA: Ray-Reprojection-Reinforcement for No-Reference 3D Point Cloud Quality Assessment
 
-**网页版**: [https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_R3-PCQA_Ray-Reprojection-Reinforcement_for_No-Reference_3D_Point_Cloud_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 点云质量评估, 无参考质量评估, 强化学习, 多视角融合, 人类视觉系统  
+**网页版**: [https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/)  
 
 ## 一句话总结
 R3-PCQA 把人类视觉感知 3D 物体的三个机制（视点依赖、选择性注意、多视角整合）显式编码进无参考点云质量评估流程：用射线-点云求交建立精确的 2D–3D 对应、用强化学习的上下文老虎机自适应挑选最关键的局部子云、再用全局视点注意力做局部到全局聚合，在 SJTU-PCQA / WPC / WPC2.0 三个基准上全面达到 SOTA。

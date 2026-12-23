@@ -14,17 +14,17 @@ tags:
   - "多模态融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # E-VLA: Event-Augmented Vision-Language-Action Model for Dark and Blurred Scenes
 
-**网页版**: [https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.04834](https://arxiv.org/abs/2604.04834)  
 **代码**: 待公开  
 **领域**: robotics  
 **关键词**: 事件相机, VLA模型, 低光照操作, 运动模糊鲁棒性, 事件计数窗口, 多模态融合  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/)  
 
 ## 一句话总结
 

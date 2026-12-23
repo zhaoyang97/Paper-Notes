@@ -12,17 +12,17 @@ tags:
   - "geometric feature"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SegPoint: Segment Any Point Cloud via Large Language Model
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13761](https://arxiv.org/abs/2407.13761)  
 **代码**: [https://heshuting555.github.io/SegPoint](https://heshuting555.github.io/SegPoint)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D point cloud segmentation, LLM, unified framework, instruction segmentation, geometric feature
+**关键词**: 3D point cloud segmentation, LLM, unified framework, instruction segmentation, geometric feature  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)  
 
 ## 一句话总结
 提出 SegPoint，首个利用多模态 LLM 推理能力在统一框架中完成 3D 指令分割、引用分割、语义分割和开放词汇分割四种任务的模型，并构建 Instruct3D 基准测试（2,565 对），mIoU 达 27.5%。

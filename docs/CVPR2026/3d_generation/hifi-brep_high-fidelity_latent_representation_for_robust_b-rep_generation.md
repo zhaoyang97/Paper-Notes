@@ -13,17 +13,17 @@ tags:
   - "可微有效性约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HiFi-BRep: High-Fidelity Latent Representation for Robust B-Rep Generation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_HiFi-BRep_High-Fidelity_Latent_Representation_for_Robust_B-Rep_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/1nnoh/HiFi-BRep  
 **领域**: 3D生成与编辑  
-**关键词**: B-Rep生成, 边界表示, 拓扑感知编码, 单阶段解码, 可微有效性约束
+**关键词**: B-Rep生成, 边界表示, 拓扑感知编码, 单阶段解码, 可微有效性约束  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/)  
 
 ## 一句话总结
 HiFi-BRep 用一个"无填充噪声的拓扑感知编码器 + 单阶段联合解码几何与拓扑的解码器"构建高保真隐空间，把"每条边恰好属于两个面"的流形约束变成可微训练目标，从而在 CAD 边界表示（B-Rep）生成上同时拿到更高的结构有效性、更小的"可编译却不合法"差距，以及 2–7 倍的推理加速。

@@ -13,17 +13,17 @@ tags:
   - "文本分类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 新闻文本中的时间框架揭示
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/](https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/)  
 **会议**: ACL 2026 Oral  
 **arXiv**: [2606.00294](https://arxiv.org/abs/2606.00294)  
 **代码**: https://mbzuai-nlp.github.io/temporal-framing/  
 **领域**: LLM 其他  
-**关键词**: 时间框架、修辞分析、新闻话语、多语言语料库、文本分类
+**关键词**: 时间框架、修辞分析、新闻话语、多语言语料库、文本分类  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/](https://papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/)  
 
 ## 一句话总结
 

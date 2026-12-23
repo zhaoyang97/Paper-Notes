@@ -13,17 +13,17 @@ tags:
   - "衣物变化鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On Denoising Walking Videos for Gait Recognition
 
-**网页版**: [https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.18582](https://arxiv.org/abs/2505.18582)  
 **代码**: [https://github.com/ShiqiYu/OpenGait](https://github.com/ShiqiYu/OpenGait)  
 **领域**: 人体理解  
-**关键词**: 步态识别, 扩散模型, 特征去噪, 光流场, 衣物变化鲁棒性
+**关键词**: 步态识别, 扩散模型, 特征去噪, 光流场, 衣物变化鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/)  
 
 ## 一句话总结
 

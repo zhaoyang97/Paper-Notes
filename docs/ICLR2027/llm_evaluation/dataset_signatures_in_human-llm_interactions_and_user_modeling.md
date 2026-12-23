@@ -13,18 +13,18 @@ tags:
   - "数据选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dataset Signatures in Human-LLM Interactions and User Modeling
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05534](https://arxiv.org/abs/2610.05534)  
 **OpenReview**: [https://openreview.net/forum?id=CqNmaUE2kf](https://openreview.net/forum?id=CqNmaUE2kf)  
 **代码**: [https://github.com/JosephJeesungSuh/dataset-signature-human-llm](https://github.com/JosephJeesungSuh/dataset-signature-human-llm)  
 **领域**: LLM评测  
-**关键词**: 数据集特征签名, 人机交互数据集, 用户建模, 跨数据集泛化, 数据选择
+**关键词**: 数据集特征签名, 人机交互数据集, 用户建模, 跨数据集泛化, 数据选择  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/)  
 
 ## 一句话总结
 本文系统检验了七大主流人机对话数据集中的「数据集签名」，发现仅凭用户侧文本即可远高于随机概率识别对话来源且该差异无法被人工分类体系解释，进而证明这些签名会遗传给用户模型、显著改变助手评测结论与用户模型排名，并提出基于分类器重要性重采样的目标域数据选择方法。

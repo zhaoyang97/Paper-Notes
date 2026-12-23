@@ -13,17 +13,17 @@ tags:
   - "网络对称性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WARP: Weight Teleportation for Attack-Resilient Unlearning Protocols
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/](https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=404TzkOCUD](https://openreview.net/forum?id=404TzkOCUD)  
 **代码**: https://github.com/mammadmaheri7/WARP_Unlearning  
 **领域**: 安全  
-**关键词**: 近似遗忘, 成员推断, 数据重构, 权重传送, 网络对称性
+**关键词**: 近似遗忘, 成员推断, 数据重构, 权重传送, 网络对称性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/](https://papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/)  
 
 ## 一句话总结
 本文指出近似机器遗忘会反过来泄漏被遗忘的数据，把泄漏归因到「遗忘样本梯度范数大」与「遗忘后参数离原模型太近」两个根因，并提出即插即用的 WARP 防御：利用神经网络的保损对称性把模型「传送」到损失等值面上的另一点，同时压低遗忘梯度范数、拉大参数位移，在六种遗忘算法上把黑盒攻击 AUC 最多降 64%、白盒最多降 92% 而几乎不损精度。

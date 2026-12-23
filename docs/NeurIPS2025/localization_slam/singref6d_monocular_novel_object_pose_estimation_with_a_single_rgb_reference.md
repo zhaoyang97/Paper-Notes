@@ -13,17 +13,17 @@ tags:
   - "深度感知匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SingRef6D: Monocular Novel Object Pose Estimation with a Single RGB Reference
 
-**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/](https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21927](https://arxiv.org/abs/2509.21927)  
 **代码**: [https://plusgrey.github.io/singref6d/](https://plusgrey.github.io/singref6d/)  
 **领域**: 几何匹配与定位  
-**关键词**: 6D位姿估计, 单目深度估计, 单参考图像, Depth-Anything, 深度感知匹配
+**关键词**: 6D位姿估计, 单目深度估计, 单参考图像, Depth-Anything, 深度感知匹配  
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/](https://papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "扩散模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MARVEL-40M+: Multi-Level Visual Elaboration for High-Fidelity Text-to-3D Content Creation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17945](https://arxiv.org/abs/2411.17945)  
 **代码**: [https://sankalpsinha-cmos.github.io/MARVEL/](https://sankalpsinha-cmos.github.io/MARVEL/)  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D, 3D标注, 数据集, 多层级描述, Stable Diffusion
+**关键词**: 文本到3D, 3D标注, 数据集, 多层级描述, Stable Diffusion  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "无损检测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # InsideOut: Integrated RGB-Radiative Gaussian Splatting for Comprehensive 3D Object Representation
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/](https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.17864](https://arxiv.org/abs/2510.17864)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射、X射线成像、多模态融合、三维重建、无损检测
+**关键词**: 3D高斯溅射、X射线成像、多模态融合、三维重建、无损检测  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/](https://papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/)  
 
 ## 一句话总结
 

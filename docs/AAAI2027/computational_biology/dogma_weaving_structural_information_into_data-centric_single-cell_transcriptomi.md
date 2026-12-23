@@ -13,17 +13,17 @@ tags:
   - "后验不确定性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DOGMA: Weaving Structural Information into Data-centric Single-cell Transcriptomics Analysis
 
-**网页版**: [https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2602.01839](https://arxiv.org/abs/2602.01839)  
 **代码**: [https://github.com/starrynight517/DOGMA](https://github.com/starrynight517/DOGMA)  
 **领域**: 计算生物  
 **关键词**: 单细胞转录组、细胞图、基因本体、零样本分组、后验不确定性  
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/)  
 
 本文依据 arXiv:2602.01839v3 的正文与附录；该版首页标题为 *DOGMA: Weaving Graph Topology into Data-centric Single-cell Transcriptomics Analysis*，本页保留清单标题。
 

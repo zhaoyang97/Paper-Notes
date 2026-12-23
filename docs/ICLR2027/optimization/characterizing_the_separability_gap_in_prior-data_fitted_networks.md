@@ -13,17 +13,17 @@ tags:
   - "贝叶斯后验预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Characterizing the Separability Gap in Prior-Data Fitted Networks
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14989](https://arxiv.org/abs/2610.14989)  
 **OpenReview**: [https://openreview.net/forum?id=m51bD7lgjx](https://openreview.net/forum?id=m51bD7lgjx)  
 **领域**: 优化/理论  
-**关键词**: 先验数据拟合网络, 可分性差距, 非可分先验, 半监督上下文学习, 贝叶斯后验预测
+**关键词**: 先验数据拟合网络, 可分性差距, 非可分先验, 半监督上下文学习, 贝叶斯后验预测  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/)  
 
 ## 一句话总结
 本文揭示了主流先验数据拟合网络（PFN）在非可分先验下实际逼近的是「查询更新后验预测分布」而非文献默认假设的「上下文更新后验预测分布」，从理论与实证两方面刻画了由此产生的有限样本预测差距与失配最优性差距，并提出显式利用无标注上下文的 SemiTabICL 在半监督表格分类上显著超越监督基线。

@@ -13,17 +13,17 @@ tags:
   - "诊断基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TimeSense: Decoupling Modality Learning for Robust Time Series Reasoning
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1216/)  
 **代码**: [https://github.com/NetManAIOps/TimeSense](https://github.com/NetManAIOps/TimeSense)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型, 时间序列推理, 模态解耦, 时序重构监督, 诊断基准
+**关键词**: 多模态大语言模型, 时间序列推理, 模态解耦, 时序重构监督, 诊断基准  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/)  
 
 ## 一句话总结
 

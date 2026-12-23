@@ -13,17 +13,17 @@ tags:
   - "物理粒子模拟"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WeatherCity: Urban Scene Reconstruction with Controllable Multi-Weather Transformation
 
-**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/](https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_WeatherCity_Urban_Scene_Reconstruction_with_Controllable_Multi-Weather_Transformation_CVPR_2026_paper.html)  
 **代码**: https://github.com/IRMVLab/WeatherCity  
 **领域**: 自动驾驶  
-**关键词**: 4D重建, 高斯泼溅, 多天气编辑, 自动驾驶仿真, 物理粒子模拟
+**关键词**: 4D重建, 高斯泼溅, 多天气编辑, 自动驾驶仿真, 物理粒子模拟  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/](https://papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/)  
 
 ## 一句话总结
 WeatherCity 把「2D 天气图像编辑 + 共享特征的多天气高斯表示 + 物理驱动粒子模拟」三件事串成一个统一框架，让自动驾驶 4D 场景在重建之后还能可控地切换晴/雨/雪/雾并调强度，在 Waymo / nuScenes 上 CLIP-S、Sem-CS 等指标全面领先，且渲染速度达 25.67 FPS。

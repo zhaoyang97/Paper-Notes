@@ -13,17 +13,17 @@ tags:
   - "半监督标注"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # M4-SAR: A Multi-Resolution, Multi-Polarization, Multi-Scene, Multi-Source Dataset and Benchmark for optical-SAR Object Detection
 
-**网页版**: [https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/](https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/)  
 **会议**: ECCV 2026  
 **arXiv**: [2505.10931](https://arxiv.org/abs/2505.10931)  
 **代码**: [https://github.com/wchao0601/M4-SAR](https://github.com/wchao0601/M4-SAR)  
 **领域**: 遥感  
 **关键词**: 光学-SAR融合, 旋转目标检测, 多源遥感数据集, Mamba跨模态交互, 半监督标注  
+**网页版**: [https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/](https://papernotes.org/ECCV2026/remote_sensing/m4-sar_a_multi-resolution_multi-polarization_multi-scene_multi-source_dataset_an/)  
 
 ## 一句话总结
 本文提出 M4-SAR——首个大规模光学-SAR 配对旋转目标检测数据集（112,174 对图像、981,862 实例、6 类），配套统一评测工具 MSRODet 和端到端融合检测框架 E2E-OSDet（FAM + CMIM + AFM），融合后 mAP 比最优单源提升 5.1%，复杂环境下增益尤为显著。

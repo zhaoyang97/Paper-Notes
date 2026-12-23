@@ -13,17 +13,17 @@ tags:
   - "稀疏注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # IDESplat: Iterative Depth Probability Estimation for Generalizable 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/](https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_IDESplat_Iterative_Depth_Probability_Estimation_for_Generalizable_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://github.com/CVL-UESTC/IDESplat  
 **领域**: 重建与渲染  
-**关键词**: 泛化3DGS、前馈高斯重建、深度概率估计、迭代 warp、稀疏注意力
+**关键词**: 泛化3DGS、前馈高斯重建、深度概率估计、迭代 warp、稀疏注意力  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/](https://papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/)  
 
 ## 一句话总结
 IDESplat 把"单次 warp 估深度"换成"多次级联 warp 迭代 boost 深度概率"，让前馈式泛化 3DGS 的高斯中心（深度）预测更准，在 RE10K 上用 DepthSplat 约 1/10 的参数就反超 0.33 dB PSNR，并在跨数据集 DTU 上大涨 2.95 dB。

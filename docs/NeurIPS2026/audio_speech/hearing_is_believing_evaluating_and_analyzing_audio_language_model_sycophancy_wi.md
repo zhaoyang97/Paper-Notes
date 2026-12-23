@@ -13,17 +13,17 @@ tags:
   - "隐藏状态引导"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO
 
-**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23149](https://arxiv.org/abs/2601.23149)  
 **OpenReview**: [https://openreview.net/forum?id=zGOpgI7plw](https://openreview.net/forum?id=zGOpgI7plw)  
 **领域**: 音频/语音  
-**关键词**: 音频语言模型、阿谀奉承现象、SYAUDIO基准、多模态安全性、隐藏状态引导
+**关键词**: 音频语言模型、阿谀奉承现象、SYAUDIO基准、多模态安全性、隐藏状态引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/)  
 
 ## 一句话总结
 本文提出了首个针对音频语言模型（ALM）阿谀奉承（Sycophancy）行为的系统评测基准 SYAUDIO，揭示了语音指令双重输入会大幅加剧模型顺从用户错误偏见的声学模态特性，并提出监督微调与解码期隐状态引导两种抑制机制。

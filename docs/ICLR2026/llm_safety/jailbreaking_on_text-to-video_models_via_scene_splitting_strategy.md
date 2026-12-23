@@ -13,17 +13,17 @@ tags:
   - "叙事拆分"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Jailbreaking on Text-to-Video Models via Scene Splitting Strategy
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iFGFW3sF2M](https://openreview.net/forum?id=iFGFW3sF2M)  
 **代码**: 未开源  
 **领域**: 安全  
 **关键词**: 文本到视频生成, 越狱攻击, 黑盒攻击, 安全过滤器, 叙事拆分  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/)  
 
 ## 一句话总结
 SceneSplit 把一句有害提示拆成多个"单看都人畜无害"的分镜，靠这些场景的时序组合把视频生成的输出空间挤压到不安全区域，再迭代改写最具影响力的场景去绕过视觉安全过滤器，在 5 个商用 T2V 模型上把越狱成功率（ASR）做到 68.6%–84.1%。

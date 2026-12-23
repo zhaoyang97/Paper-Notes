@@ -13,17 +13,17 @@ tags:
   - "硬件无关性能指标"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CUDABench: Benchmarking LLMs for Text-to-CUDA Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02236](https://arxiv.org/abs/2603.02236)  
 **代码**: [https://github.com/CUDA-Bench/CUDABench](https://github.com/CUDA-Bench/CUDABench)  
 **领域**: 代码智能  
-**关键词**: 大语言模型, CUDA核函数生成, 基准评测, Roofline模型, 硬件无关性能指标
+**关键词**: 大语言模型, CUDA核函数生成, 基准评测, Roofline模型, 硬件无关性能指标  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/)  
 
 ## 一句话总结
 提出了首个涵盖六大计算领域、多尺度输入与分级提示的三维评测基准 CUDABench，并构建了基于 Roofline 模型的硬件无关性能指标 CUDABench-Score 与生成式验证流水线，全面揭示了现代大语言模型在直接文本生成 CUDA 核函数时编译成功率虚高、功能语义错误频发以及硬件利用率严重受限的核心瓶颈。

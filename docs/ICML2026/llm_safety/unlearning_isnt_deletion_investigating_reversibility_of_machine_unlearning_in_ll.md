@@ -13,17 +13,17 @@ tags:
   - "隐私"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 遗忘并非删除：大语言模型机器遗忘中的可逆性调查
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.16831](https://arxiv.org/abs/2505.16831)  
 **代码**: https://github.com/XiaoyuXU1/Representational_Analysis_Tools  
 **领域**: 安全  
-**关键词**: 机器遗忘, 可逆性, 表征分析, LLM 安全, 隐私
+**关键词**: 机器遗忘, 可逆性, 表征分析, LLM 安全, 隐私  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/)  
 
 ## 一句话总结
 本文通过表征层面的诊断工具系统分析 LLM 遗忘的可逆性——发现许多遗忘方法只是抑制而非真正删除信息，提出四层遗忘分类体系区分真正的信息擦除与表面性能退化。

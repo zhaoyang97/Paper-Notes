@@ -12,17 +12,17 @@ tags:
   - "代码重构"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution
 
-**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08366](https://arxiv.org/abs/2605.08366)  
 **代码**: [https://github.com/scaleapi/SWE-Atlas](https://github.com/scaleapi/SWE-Atlas)  
 **领域**: 代码智能  
-**关键词**: 代码智能、软件工程评测、编码智能体、变异测试、代码重构
+**关键词**: 代码智能、软件工程评测、编码智能体、变异测试、代码重构  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/)  
 
 ## 一句话总结
 SWE Atlas 构建了涵盖代码库问答、测试编写和代码重构三大真实软件工程工作流的 284 项专家任务基准，引入结合程序化运行检查与原子细粒度评分准则的混合评测体系，全面评估编码智能体在功能正确性之外的软件工程质量与架构可维护性。

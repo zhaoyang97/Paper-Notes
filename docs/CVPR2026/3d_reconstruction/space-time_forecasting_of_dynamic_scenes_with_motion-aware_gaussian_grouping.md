@@ -13,17 +13,17 @@ tags:
   - "刚体/非刚体约束"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Space-Time Forecasting of Dynamic Scenes with Motion-aware Gaussian Grouping
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Space-Time_Forecasting_of_Dynamic_Scenes_with_Motion-aware_Gaussian_Grouping_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 动态场景预测, 运动分组, 长时外推, 刚体/非刚体约束
+**关键词**: 4D高斯泼溅, 动态场景预测, 运动分组, 长时外推, 刚体/非刚体约束  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/)  
 
 ## 一句话总结
 MoGaF 在 4D Gaussian Splatting 上把高斯按物体级运动分组并标注刚体/非刚体，再分组施加运动约束优化、用每组一个轻量 Transformer 自回归外推未来运动，从而把"只能内插已观测帧"的动态重建推进到物理一致的长时场景预测。

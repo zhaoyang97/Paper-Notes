@@ -13,17 +13,17 @@ tags:
   - "条件化评测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/)  
 **会议**: NeurIPS2026（任务队列归属；本文依据 arXiv v2）  
 **arXiv**: [2605.21127](https://arxiv.org/abs/2605.21127)  
 **代码**: [https://github.com/itsluketwist/thinkpack/](https://github.com/itsluketwist/thinkpack/)  
 **领域**: LLM 推理  
 **关键词**: 推理轨迹坍塌、结构有效性、监督微调、损失掩码、条件化评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/)  
 
 ## 一句话总结
 

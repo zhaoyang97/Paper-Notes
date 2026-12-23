@@ -11,17 +11,17 @@ tags:
   - 扩散模型推理加速
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Focused Forcing: Content-Aware Per-Frame KV Selection for Efficient Autoregressive Video Diffusion
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18346](https://arxiv.org/abs/2605.18346)  
 **代码**: [https://github.com/sjtu-caipl/focused-forcing](https://github.com/sjtu-caipl/focused-forcing)  
 **领域**: 视频生成  
-**关键词**: 自回归视频扩散, KV Cache 压缩, 内容感知选择, 逐帧历史检索, 变长 FlashAttention
+**关键词**: 自回归视频扩散, KV Cache 压缩, 内容感知选择, 逐帧历史检索, 变长 FlashAttention  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/)  
 
 ## 一句话总结
 

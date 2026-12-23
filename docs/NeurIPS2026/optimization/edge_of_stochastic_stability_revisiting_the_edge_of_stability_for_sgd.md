@@ -13,17 +13,17 @@ tags:
   - "弹射机制"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Edge of Stochastic Stability: Revisiting the Edge of Stability for SGD
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2412.20553](https://arxiv.org/abs/2412.20553)  
 **代码**: [https://github.com/arseniqum/edge-of-stochastic-stability](https://github.com/arseniqum/edge-of-stochastic-stability)  
 **领域**: 优化算法  
-**关键词**: 随机稳定性边缘, Batch Sharpness, SGD动力学, 渐进锐化, 弹射机制
+**关键词**: 随机稳定性边缘, Batch Sharpness, SGD动力学, 渐进锐化, 弹射机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/)  
 
 ## 一句话总结
 揭示了小批量随机梯度下降（SGD）在均方误差神经网络训练中并不以全批次海森矩阵最大特征值 $\lambda_{\max}$ 为稳定性边界，而是由小批量锐度（Batch Sharpness，即小批量海森矩阵沿其随机梯度方向的期望瑞利商）在 $2/\eta$ 处饱和所主导的“随机稳定性边缘”（EoSS）机制，阐明了小批次选择平坦极小值的内生动力学根源。

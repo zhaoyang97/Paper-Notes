@@ -13,17 +13,17 @@ tags:
   - "协同过滤"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GRAM: Generative Recommendation via Semantic-aware Multi-granular Late Fusion
 
-**网页版**: [https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01673](https://arxiv.org/abs/2506.01673)  
 **代码**: [https://github.com/skleee/GRAM](https://github.com/skleee/GRAM)  
 **领域**: 推荐系统  
 **关键词**: 生成式推荐, 多粒度融合, 语义翻译, LLM推荐, 协同过滤  
+**网页版**: [https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/)  
 
 ## 一句话总结
 

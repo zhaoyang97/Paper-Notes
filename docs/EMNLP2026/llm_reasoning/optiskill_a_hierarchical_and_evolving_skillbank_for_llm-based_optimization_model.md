@@ -13,17 +13,17 @@ tags:
   - "可靠性感知检索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OptiSkill: A Hierarchical and Evolving SkillBank for LLM-Based Optimization Modeling
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1316/)  
 **代码**: [https://github.com/rachhhhing/OptiSkill](https://github.com/rachhhhing/OptiSkill)  
 **领域**: LLM推理  
 **关键词**: 运筹优化建模, 层次化技能库, 离线轨迹蒸馏, 批次测试时演化, 可靠性感知检索  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/)  
 
 ## 一句话总结
 OptiSkill 为冻结大语言模型构建了由全局求解策略与局部防错经验构成的层次化技能库，通过解算器验证的轨迹蒸馏紧凑技能，并在测试阶段以批次验证机制稳健演化与更新技能库，在八大运筹建模基准上显著超越现有智能体方法。

@@ -13,17 +13,17 @@ tags:
   - "仿真资产"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ART: Articulated Reconstruction Transformer
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ART_Articulated_Reconstruction_Transformer_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://kyleleey.github.io/ART/)（未见开源代码）  
 **领域**: 重建与渲染  
-**关键词**: 铰接物体重建, 前馈Transformer, 部件级预测, 运动结构, 仿真资产
+**关键词**: 铰接物体重建, 前馈Transformer, 部件级预测, 运动结构, 仿真资产  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/)  
 
 ## 一句话总结
 ART 把"铰接物体重建"重新表述成**部件级前馈预测**问题——用一组可学习的 part slot，从稀疏多视角、多状态 RGB 图像里一次性解码出每个刚性部件的几何、纹理和显式运动参数（轴/枢轴/运动类型），无需逐物体优化、跨类别通用，在部件级和整体几何指标上大幅超越前馈与优化两类基线。

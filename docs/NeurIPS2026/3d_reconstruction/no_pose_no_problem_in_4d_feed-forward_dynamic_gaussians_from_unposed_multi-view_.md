@@ -13,17 +13,17 @@ tags:
 - 运动解耦分解
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos
 
-**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22190](https://arxiv.org/abs/2605.22190)  
 **代码**: [https://github.com/bralani/nopo4d_html](https://bralani.github.io/nopo4d_html/)  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 前向重建, 无位姿估计, 多视角动态视频, 运动解耦分解
+**关键词**: 4D高斯泼溅, 前向重建, 无位姿估计, 多视角动态视频, 运动解耦分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/)  
 
 ## 一句话总结
 针对无已知相机位姿、多视角动态视频的 4D 重建空白，NoPo4D 首次提出完全前馈的 4D 高斯泼溅架构，通过将高斯运动解耦为图像平面位移与深度变化并利用光流监督，实现了秒级高质量动态新视角合成。

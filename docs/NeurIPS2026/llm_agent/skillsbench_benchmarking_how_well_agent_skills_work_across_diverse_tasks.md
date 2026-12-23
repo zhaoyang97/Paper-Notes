@@ -13,18 +13,18 @@ tags:
   - "BenchFlow"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12670](https://arxiv.org/abs/2602.12670)  
 **OpenReview**: [https://openreview.net/forum?id=Utmr8dZbrt](https://openreview.net/forum?id=Utmr8dZbrt)  
 **代码**: [https://github.com/benchflow-ai/skillsbench](https://github.com/benchflow-ai/skillsbench)  
 **领域**: LLM Agent  
-**关键词**: Agent Skills, 智能体基准评测, 配对评估, 程序性知识, BenchFlow
+**关键词**: Agent Skills, 智能体基准评测, 配对评估, 程序性知识, BenchFlow  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/)  
 
 ## 一句话总结
 提出了首个将 Agent Skills 作为一等评估对象的基准 SkillsBench，包含 8 个专业领域共 87 项真实复杂任务与确定性评测器，通过严格配对评估揭示出人工精选 Skills 可带来平均 +16.6 个百分点的任务通过率提升。

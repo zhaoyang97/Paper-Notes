@@ -13,18 +13,18 @@ tags:
   - "组相对策略优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STAPO: Stabilizing Reinforcement Learning for LLMs by Silencing Rare Spurious Tokens
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15620](https://arxiv.org/abs/2602.15620)  
 **OpenReview**: [https://openreview.net/forum?id=xnL7HqJSHm](https://openreview.net/forum?id=xnL7HqJSHm)  
 **代码**: [https://github.com/didi/STAPO](https://github.com/didi/STAPO)  
 **领域**: 强化学习  
-**关键词**: 大语言模型推理, 强化学习稳定性, 伪标记抑制, 策略熵崩塌, 组相对策略优化
+**关键词**: 大语言模型推理, 强化学习稳定性, 伪标记抑制, 策略熵崩塌, 组相对策略优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/)  
 
 ## 一句话总结
 针对大语言模型强化学习推理训练后期的熵失控与性能崩塌，STAPO 揭示了约 0.01% 的罕见非因果“伪标记”（spurious tokens）凭借全序列奖励放大梯度的根本原因，提出静默伪标记（S2T）机制自适应屏蔽低概率低熵标记更新，在 Qwen 1.7B 到 14B 模型上实现优异的熵稳定性并显著提升数学推理准确率。

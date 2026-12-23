@@ -13,17 +13,17 @@ tags:
   - "可微渲染"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PoseGaussian: 6D Pose Estimation for Unseen Objects via Sparse-View Object-Level 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_PoseGaussian_6D_Pose_Estimation_for_Unseen_Objects_via_Sparse-View_Object-Level_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 6D位姿估计, 未见物体, 3D高斯泼溅, 稀疏视角, 可微渲染
+**关键词**: 6D位姿估计, 未见物体, 3D高斯泼溅, 稀疏视角, 可微渲染  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/)  
 
 ## 一句话总结
 PoseGaussian 只用 8 张稀疏 RGB-D 参考图、无需 CAD 模型，先靠深度先验初始化一个物体级 3DGS 并用稀疏鲁棒训练策略压住浮点和过拟合，再用「两阶段学习引导 ICP 给初始位姿 + 3DGS 可微渲染迭代精修」估计未见物体的 6D 位姿，在 LINEMOD / GenMOP 上稀疏视角下反超用 16 视角的基线。

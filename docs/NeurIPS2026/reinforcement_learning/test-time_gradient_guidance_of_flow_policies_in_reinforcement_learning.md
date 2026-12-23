@@ -12,18 +12,18 @@ tags:
   - "离线强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Test-Time Gradient Guidance of Flow Policies in Reinforcement Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11087](https://arxiv.org/abs/2606.11087)  
 **OpenReview**: [https://openreview.net/forum?id=NYzL9idgNU](https://openreview.net/forum?id=NYzL9idgNU)  
 **代码**: [https://github.com/zhouzypaul/qgf](https://github.com/zhouzypaul/qgf)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 流匹配策略, 测试时计算, Critic梯度引导, 离线强化学习
+**关键词**: 强化学习, 流匹配策略, 测试时计算, Critic梯度引导, 离线强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/)  
 
 ## 一句话总结
 提出了 Q-Guided Flow (QGF) 算法，通过单步欧拉积分解耦去噪动作并截断雅可比矩阵，以低方差 Critic 梯度在测试时引导流匹配策略生成高价值动作，彻底规避训练期 Actor-Critic 联合优化与时间反向传播的不稳定性。

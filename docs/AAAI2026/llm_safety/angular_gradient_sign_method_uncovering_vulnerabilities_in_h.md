@@ -13,17 +13,17 @@ tags:
   - "跨模态检索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Angular Gradient Sign Method: Uncovering Vulnerabilities in Hyperbolic Networks
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12985v2](https://arxiv.org/abs/2511.12985v2)  
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 对抗攻击, 双曲网络, 角度梯度, Poincaré球, 跨模态检索  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/)  
 
 ## 一句话总结
 提出Angular Gradient Sign Method (AGSM)，将双曲空间中的梯度分解为径向（层次深度）和角度（语义）分量，仅沿角度方向施加扰动来生成对抗样本，在图像分类和跨模态检索任务上比标准FGSM/PGD多降低5-13%的准确率。

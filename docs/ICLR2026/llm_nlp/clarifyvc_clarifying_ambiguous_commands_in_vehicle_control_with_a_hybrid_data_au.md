@@ -13,17 +13,17 @@ tags:
   - "数据增强"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ClarifyVC: Clarifying Ambiguous Commands in Vehicle Control with a Hybrid Data Augmentation Pipeline
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=afO3vnSNsS](https://openreview.net/forum?id=afO3vnSNsS)  
 **代码**: https://anonymous.4open.science/r/ClarifyVC  
 **领域**: LLM 其他  
-**关键词**: 歧义澄清、车辆控制、函数调用、多轮对话、数据增强
+**关键词**: 歧义澄清、车辆控制、函数调用、多轮对话、数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/)  
 
 ## 一句话总结
 ClarifyVC 用一个 Agent 编排的四阶段数据增强流水线，从 2 万条真实车载指令里"种"出大量歧义丰富、协议合规的单轮/多轮对话，配上三层评测协议与数据质量分 DQS，在这套数据上微调后让车载语音指令的解析准确率提升约 15%、歧义消解提升约 20%、协议合规度达 98%。

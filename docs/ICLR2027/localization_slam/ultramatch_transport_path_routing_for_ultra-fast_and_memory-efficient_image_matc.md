@@ -13,18 +13,18 @@ tags:
   - "高分辨率推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching
 
-**网页版**: [https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36980](https://arxiv.org/abs/2609.36980)  
 **OpenReview**: [https://openreview.net/forum?id=zJtGycZulV](https://openreview.net/forum?id=zJtGycZulV)  
 **代码**: [https://github.com/JiajunLe/UltraMatch](https://github.com/JiajunLe/UltraMatch)  
 **领域**: 几何匹配与定位  
-**关键词**: 图像特征匹配, 半稠密匹配, 传输路径路由, 稀疏全局 Dual-Softmax, 高分辨率推理
+**关键词**: 图像特征匹配, 半稠密匹配, 传输路径路由, 稀疏全局 Dual-Softmax, 高分辨率推理  
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/)  
 
 ## 一句话总结
 UltraMatch 通过在粗尺度特征块上执行传输路径路由（Transport Path Routing）与稀疏全局 Dual-Softmax，绕过了传统半稠密匹配器中二次复杂度的全对全 token 相似度矩阵构建，在保持与 SOTA 半稠密方法相当的几何精度的同时，将 MegaDepth-1500 推理延迟降至 32.26 ms、峰值显存压至 0.44 GiB，并在单张 RTX 3090 上扩展至 6K 分辨率推理。

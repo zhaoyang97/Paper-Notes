@@ -13,18 +13,18 @@ tags:
   - "智能体评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15710](https://arxiv.org/abs/2605.15710)  
 **论文**: [https://arxiv.org/abs/2605.15710](https://arxiv.org/abs/2605.15710)  
 **代码**: [https://huggingface.co/datasets/HuacanChai/SMMBench](https://huggingface.co/datasets/HuacanChai/SMMBench)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态智能体记忆, 源分布式记忆, 跨源推理, 冲突消解, 智能体评测基准
+**关键词**: 多模态智能体记忆, 源分布式记忆, 跨源推理, 冲突消解, 智能体评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/)  
 
 ## 一句话总结
 针对现有评测多局限于单一预组装上下文的弊端，本文提出首个源分布式多模态智能体记忆评测基准 SMMBench，涵盖 264 个独立源与 1,877 个样本，评测跨源证据检索、对齐、时序冲突消解与动作执行，揭示出当前主流记忆与检索系统在跨源协同上的严重瓶颈。

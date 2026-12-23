@@ -13,18 +13,18 @@ tags:
   - "在线学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.13591](https://arxiv.org/abs/2607.13591)  
 **OpenReview**: [https://openreview.net/forum?id=ADB8Hdq0Q6](https://openreview.net/forum?id=ADB8Hdq0Q6)  
 **代码**: [https://github.com/ericjiang18/MemCon/](https://github.com/ericjiang18/MemCon/)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆、自适应检索、上下文赌博机、记忆控制、在线学习
+**关键词**: 智能体记忆、自适应检索、上下文赌博机、记忆控制、在线学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/)  
 
 ## 一句话总结
 本文提出后端无关的在线记忆控制框架 MemCon，将大语言模型智能体的记忆访问与维护建模为马尔可夫决策过程，在不增加任何额外 LLM 调用的前提下，通过轻量级表格型 UCB 策略动态决定检索深度、成功计划注入与记忆剪枝，在 GPT-4.1-mini 上相比底层 G-Memory 提升六基准平均成功率 2.6–4.2 个百分点，同时降低平均输入 token 消耗 10.9–24.1%。

@@ -13,17 +13,17 @@ tags:
   - "机器人抓取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SE(3)-Equivariance with Geometric and Topological Guidance for Category-Level Object Pose Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_SE3-Equivariance_with_Geometric_and_Topological_Guidance_for_Category-Level_Object_Pose_CVPR_2026_paper.html)  
 **代码**: 未提及  
 **领域**: 3D表示与场景理解  
-**关键词**: 类别级位姿估计, SE(3)-等变, 持续同调, 点云重建, 机器人抓取
+**关键词**: 类别级位姿估计, SE(3)-等变, 持续同调, 点云重建, 机器人抓取  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/)  
 
 ## 一句话总结
 SEGPose 是一个纯深度（点云）输入的类别级 6D 物体位姿估计方法，首次把点云的几何特征、拓扑特征和 SE(3)-等变性三者同时引入位姿估计：用持续同调生成拓扑标签引导点云重建，再用向量神经元网络提取 SE(3)-等变特征引导位姿预测头，在 REAL275 / CAMERA25 上超过所有基于深度的同类方法，并逼近大多数 RGB-D 方法。

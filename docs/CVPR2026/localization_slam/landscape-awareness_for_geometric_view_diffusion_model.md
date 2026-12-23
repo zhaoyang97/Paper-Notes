@@ -13,17 +13,17 @@ tags:
   - "Zero123"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Landscape-Awareness for Geometric View Diffusion Model
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/](https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Landscape-Awareness_for_Geometric_View_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 两视图位姿估计, 扩散模型, score-based 优化, 优化 landscape, Zero123
+**关键词**: 两视图位姿估计, 扩散模型, score-based 优化, 优化 landscape, Zero123  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/](https://papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/)  
 
 ## 一句话总结
 针对"用 Zero123 噪声空间 MSE 做两视图相机位姿估计时，损失曲面布满局部极小、必须靠暴力多初始化才能收敛"的痛点，本文先把优化失败的根因归结为物体几何对称/自相似造成的 landscape 局部极小，再用一个 score 网络在第一阶段把更新方向重塑到真值位姿的高似然区，第二阶段再用冻结的 Zero123 MSE 做精修，从而在几乎不依赖多初始化的前提下大幅提升成功率与采样效率。

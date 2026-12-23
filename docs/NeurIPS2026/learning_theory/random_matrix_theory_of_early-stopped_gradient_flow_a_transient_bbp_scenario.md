@@ -12,17 +12,17 @@ tags:
   - "各向异性协方差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Random Matrix Theory of Early-Stopped Gradient Flow: A Transient BBP Scenario
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.18450](https://arxiv.org/abs/2604.18450)  
 **OpenReview**: [https://openreview.net/forum?id=lycAOHlEXy](https://openreview.net/forum?id=lycAOHlEXy)  
 **领域**: 学习理论  
-**关键词**: 随机矩阵理论, 早停机制, BBP相变, 梯度流, 各向异性协方差
+**关键词**: 随机矩阵理论, 早停机制, BBP相变, 梯度流, 各向异性协方差  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/)  
 
 ## 一句话总结
 本文针对线性教师-学生模型下的梯度流动力学，引入输入协方差的双块各向异性结构，通过 $2\times 2$ Dyson 方程与秩二行列式条件严格解析刻画了权重谱的瞬态 BBP 相变，首次从随机矩阵理论角度为早停机制提供了极简且自洽的谱分离物理图像。

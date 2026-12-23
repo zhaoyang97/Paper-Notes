@@ -13,17 +13,17 @@ tags:
   - "确定性联合验证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EgoBench: An Interactive Egocentric Multimodal Benchmark for Tool-Using Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27820](https://arxiv.org/abs/2605.27820)  
 **代码**: [https://github.com/Wind-Flipped/EgoBench](https://github.com/Wind-Flipped/EgoBench)  
 **领域**: 多模态VLM  
-**关键词**: 第一人称基准, 工具使用智能体, 动态用户交互, 多跳推理, 确定性联合验证
+**关键词**: 第一人称基准, 工具使用智能体, 动态用户交互, 多跳推理, 确定性联合验证  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/)  
 
 ## 一句话总结
 提出了首个结合第一人称动态视频、多跳工具调用与动态多轮用户交互的多模态 Agent 评测基准 EgoBench，涵盖五大生活场景的 1,590 个任务，并建立了基于调用过程与数据库状态等价性的确定性评测机制。

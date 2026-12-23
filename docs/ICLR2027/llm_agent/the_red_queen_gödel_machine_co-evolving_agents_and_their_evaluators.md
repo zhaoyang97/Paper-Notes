@@ -13,17 +13,17 @@ tags:
   - "对抗正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.26294](https://arxiv.org/abs/2606.26294)  
 **OpenReview**: [https://openreview.net/forum?id=o3txFJw4JR](https://openreview.net/forum?id=o3txFJw4JR)  
 **领域**: LLM Agent  
-**关键词**: 自我改进智能体, 协同演化, 评测器演化, 哥德尔机, 对抗正则化
+**关键词**: 自我改进智能体, 协同演化, 评测器演化, 哥德尔机, 对抗正则化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/)  
 
 ## 一句话总结
 本文提出红皇后哥德尔机（RQGM），通过锚点门控的周期化评测器替换与选择性记录擦除，将评测器纳入自我改进智能体的代码树搜索闭环，在 DeepSWE、Polyglot、论文写作/审稿、IMO 证明/评分与奖励设计五大领域全面超越固定评测基线 HGM-H。

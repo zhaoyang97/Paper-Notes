@@ -13,17 +13,17 @@ tags:
   - "锚点表示"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoRel: Long-Range Flicker-Free 4D Motion Modeling via Anchor Relay-based Bidirectional Blending with Hierarchical Densification
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwak_MoRel_Long-Range_Flicker-Free_4D_Motion_Modeling_via_Anchor_Relay-based_Bidirectioanl_CVPR_2026_paper.html)  
 **代码**: https://cmlab-korea.github.io/MoRel/ (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 动态场景重建, 长序列建模, 时序一致性, 锚点表示
+**关键词**: 4D高斯泼溅, 动态场景重建, 长序列建模, 时序一致性, 锚点表示  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/)  
 
 ## 一句话总结
 MoRel 用「关键帧锚点 + 双向形变 + 可学习时序不透明度混合」把几千帧的长序列动态场景拆成一段段锚点接力建模，在显存有界的前提下消除了分块训练在边界处的闪烁，tOF 降到 0.203 拿到所有对比方法里最好的时序一致性。

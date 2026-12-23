@@ -13,18 +13,18 @@ tags:
   - "跨提示词逆向KL"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.10674](https://arxiv.org/abs/2604.10674)  
 **OpenReview**: [https://openreview.net/forum?id=ZeThM3k7x0](https://openreview.net/forum?id=ZeThM3k7x0)  
 **代码**: [https://skill-sd.github.io](https://skill-sd.github.io)  
 **领域**: LLM Agent  
-**关键词**: LLM智能体, 自蒸馏, 强化学习, 技能调节, 跨提示词逆向KL
+**关键词**: LLM智能体, 自蒸馏, 强化学习, 技能调节, 跨提示词逆向KL  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/)  
 
 ## 一句话总结
 Skill-SD 将多轮交互智能体自身探索的历史轨迹提炼为紧凑的自然语言技能，并将其作为训练期独占的动态特权上下文注入教师模型，结合重要性权重逆向 KL 散度与动态参数同步，实现了无测试期检索依赖的高效多轮策略学习。

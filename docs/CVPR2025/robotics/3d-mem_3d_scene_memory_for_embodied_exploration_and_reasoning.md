@@ -13,17 +13,17 @@ tags:
   - "终身学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning
 
-**网页版**: [https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17735](https://arxiv.org/abs/2411.17735)  
 **代码**: [https://github.com/UMass-Embodied-AGI/3D-Mem](https://github.com/UMass-Embodied-AGI/3D-Mem)  
 **领域**: 机器人  
 **关键词**: 场景记忆, Memory Snapshot, Frontier Exploration, VLM, 终身学习  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/)  
 
 ## 一句话总结
 提出3D-Mem——基于"记忆快照"的3D场景记忆框架，用少量精选多视角图像紧凑表示已探索区域，结合Frontier Snapshot表示未探索区域，配合VLM实现高效的具身探索与推理。

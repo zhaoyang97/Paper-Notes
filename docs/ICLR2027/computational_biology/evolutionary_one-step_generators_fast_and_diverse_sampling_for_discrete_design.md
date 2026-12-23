@@ -13,17 +13,17 @@ tags:
   - "候选库多样性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evolutionary One-Step Generators: Fast and Diverse Sampling for Discrete Design
 
-**网页版**: [https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08367](https://arxiv.org/abs/2610.08367)  
 **OpenReview**: [https://openreview.net/forum?id=ncIgYIZi4s](https://openreview.net/forum?id=ncIgYIZi4s)  
 **领域**: 计算生物  
-**关键词**: 一步离散生成, 进化策略, 分子图生成, 骨架补全, 候选库多样性
+**关键词**: 一步离散生成, 进化策略, 分子图生成, 骨架补全, 候选库多样性  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/)  
 
 ## 一句话总结
 本文提出 EGO（Evolutionary Generators with One-step inference），利用共享 Gumbel 噪声的对偶低秩进化策略直接基于硬解码离散图的分布匹配、结构约束和历史稀缺度奖励来训练紧凑一步生成器，在分子生成、骨架补全和神经架构搜索上以单次前向推理产出远多于基线的去重有效候选。

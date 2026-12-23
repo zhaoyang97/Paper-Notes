@@ -13,17 +13,17 @@ tags:
   - "无概率重加权"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # dgMARK: Decoding-Guided Watermarking for Diffusion Language Models
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22985](https://arxiv.org/abs/2601.22985)  
 **代码**: https://dgmark-watermarking.github.io  
 **领域**: 安全  
-**关键词**: dLLM 水印, 解码顺序, 奇偶哈希, 鲁棒检测, 无概率重加权
+**关键词**: dLLM 水印, 解码顺序, 奇偶哈希, 鲁棒检测, 无概率重加权  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/)  
 
 ## 一句话总结
 dgMARK 把扩散语言模型（dLLM）固有的"解码顺序自由度"用作水印通道——根据二进制哈希优先解码满足奇偶条件的位置，无需修改 token 概率分布，就能在 LLaDA / Dream 上嵌入可统计检测且对插删替/改写鲁棒的水印。

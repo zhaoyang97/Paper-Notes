@@ -13,18 +13,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.19734](https://arxiv.org/abs/2604.19734)  
 **论文**: [https://arxiv.org/abs/2604.19734](https://arxiv.org/abs/2604.19734)  
 **代码**: [https://xpeng-robotics.github.io/unit/](https://xpeng-robotics.github.io/unit/)  
 **领域**: 其他  
-**关键词**: 具身智能、人形机器人、潜在动作表示、跨实体迁移、世界模型
+**关键词**: 具身智能、人形机器人、潜在动作表示、跨实体迁移、世界模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/)  
 
 ## 一句话总结
 UniT 提出基于“视觉锚定”的三分支跨重构潜在动作 Tokenizer，通过视觉预测动作与动作预测视觉的双向约束将异构人机运动投射到共享离散物理意图空间，在人形机器人 VLA 策略泛化、零样本任务迁移及跨实体世界模型控制上均取得显著突破。

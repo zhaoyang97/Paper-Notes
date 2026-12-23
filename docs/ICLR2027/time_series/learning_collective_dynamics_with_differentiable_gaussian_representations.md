@@ -13,18 +13,18 @@ tags:
   - "概率时间序列预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Collective Dynamics with Differentiable Gaussian Representations
 
-**网页版**: [https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.28405](https://arxiv.org/abs/2609.28405)  
 **OpenReview**: [https://openreview.net/forum?id=B6UlUJSvQo](https://openreview.net/forum?id=B6UlUJSvQo)  
 **代码**: [https://github.com/OranAi-Ltd/oransim](https://github.com/OranAi-Ltd/oransim)  
 **领域**: 时间序列  
-**关键词**: 群体动力学, 可微高斯表示, 聚合计数预测, 状态空间反馈, 概率时间序列预测
+**关键词**: 群体动力学, 可微高斯表示, 聚合计数预测, 状态空间反馈, 概率时间序列预测  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/)  
 
 ## 一句话总结
 本文提出可微高斯动力学模型 Differentiable Gaussian Dynamics (DGD)，通过可学习的群体高斯混合表示、触达-行为联合可微积分与包含记忆/疲劳/到达误差的反馈递推，仅用聚合计数即可端到端学习群体响应动力学，在 KuaiRand-Pure 与 Online Retail II 四个窗口上以至多 1/5 的参数量全面超越 DeepAR-joint 的联合行为 NLL 和次日行为计数 MAE。

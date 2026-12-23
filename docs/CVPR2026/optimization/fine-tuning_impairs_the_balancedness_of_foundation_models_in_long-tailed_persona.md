@@ -13,17 +13,17 @@ tags:
   - "残差学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Fine-Tuning Impairs the Balancedness of Foundation Models in Long-tailed Personalized Federated Learning
 
-**网页版**: [https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.02247](https://arxiv.org/abs/2605.02247)  
 **代码**: https://github.com/shihaohou/FedPuReL (有)  
 **领域**: 优化/理论  
-**关键词**: 个性化联邦学习, 长尾分布, CLIP, 梯度净化, 残差学习
+**关键词**: 个性化联邦学习, 长尾分布, CLIP, 梯度净化, 残差学习  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/)  
 
 ## 一句话总结
 本文先实证揭示「在长尾联邦场景里微调 CLIP 会破坏其天生的类别均衡性、甚至跌破 zero-shot」，再提出 FedPuReL：用 zero-shot 预测把本地梯度「净化」成不破坏均衡的方向来训一个均衡的全局模型，并把个性化重构成冻结全局模型之上的「残差修正」，从而在 8 个长尾数据集上的全局模型和个性化模型都超过现有 SOTA。

@@ -14,16 +14,16 @@ tags:
   - "激活导向"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Probing Syntactic Knowledge in Instruction-Tuned LLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1111/)  
 **领域**: LLM推理  
-**关键词**: 拒绝机制, 知识拒绝, 安全拒绝, 机制可解释性, 激活导向
+**关键词**: 拒绝机制, 知识拒绝, 安全拒绝, 机制可解释性, 激活导向  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/)  
 
 ## 一句话总结
 本文针对知识拒绝（KR）与安全拒绝（SR）长期割裂研究的现状，构建了 213 组结构严格配对的四元组基准，通过控制性微调与表征层机制分析，揭示了大语言模型拒绝行为遵循“先承诺拒绝、后特异细化”（commit-then-specify）的层级生成机制。

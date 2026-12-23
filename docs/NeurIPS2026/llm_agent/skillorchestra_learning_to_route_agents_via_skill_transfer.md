@@ -13,18 +13,18 @@ tags:
   - "帕累托优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SkillOrchestra: Learning to Route Agents via Skill Transfer
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.19672](https://arxiv.org/abs/2602.19672)  
 **OpenReview**: [https://openreview.net/forum?id=5B5fOqwuhG](https://openreview.net/forum?id=5B5fOqwuhG)  
 **代码**: [https://github.com/jiayuww/SkillOrchestra](https://github.com/jiayuww/SkillOrchestra)  
 **领域**: LLM Agent  
-**关键词**: 复合智能体系统, 智能体编排, 模型路由, 技能迁移, 帕累托优化
+**关键词**: 复合智能体系统, 智能体编排, 模型路由, 技能迁移, 帕累托优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/)  
 
 ## 一句话总结
 SkillOrchestra 改变了端到端强化学习直接训练编排策略的传统范式，通过构建可复用、跨模型迁移的结构化技能手册（Skill Handbook）显式建模智能体在细粒度技能上的能力与成本，在多轮模型路由与复杂智能体编排中以显著降低的训练与推理成本突破帕累托前沿。

@@ -13,17 +13,17 @@ tags:
   - "等角紧框架"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Detecting Out-of-Distribution through the Lens of Neural Collapse
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/)  
 **会议**: CVPR 2025  
 **arXiv**: [2311.01479](https://arxiv.org/abs/2311.01479)  
 **代码**: [https://github.com/litianliu/NCI-OOD](https://github.com/litianliu/NCI-OOD)  
 **领域**: 安全  
-**关键词**: OOD检测、神经坍缩、特征几何、权重向量近邻性、等角紧框架
+**关键词**: OOD检测、神经坍缩、特征几何、权重向量近邻性、等角紧框架  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/)  
 
 ## 一句话总结
 从 Neural Collapse 理论出发，发现中心化后的 ID 特征聚集在预测类别的权重向量附近且远离原点（形成 simplex ETF），据此设计 NCI 检测器——结合特征与权重向量的角度近邻度（pScore）和特征范数过滤，在 CIFAR-10/100 和 ImageNet 多架构上实现最佳综合 OOD 检测性能且推理延迟与 softmax 基线持平。

@@ -13,18 +13,18 @@ tags:
   - "语音离散单元"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GSLM2: Multi-Stream Speech Representation Learning and Generative Spoken Language Modeling
 
-**网页版**: [https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.01143](https://arxiv.org/abs/2611.01143)  
 **OpenReview**: [https://openreview.net/forum?id=y7pGlnqLdE](https://openreview.net/forum?id=y7pGlnqLdE)  
 **代码**: [https://github.com/facebookresearch/gslm2](https://github.com/facebookresearch/gslm2)  
 **领域**: 音频/语音  
-**关键词**: 口语语言建模, 多流语音表征, 自监督学习, 可微分词, 语音离散单元
+**关键词**: 口语语言建模, 多流语音表征, 自监督学习, 可微分词, 语音离散单元  
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/)  
 
 ## 一句话总结
 本文提出面向无文本口语语言建模的 GSLM2 框架，通过带层级可微预测头与熵正则化的自监督编码器 SpidR 2.0 提取多抽象层级的离散语音单元，再由配备流特定头、深度 Transformer 生成头与转移级自蒸馏的多流口语语言模型联合建模，在最高 600 万小时语音和 65 亿参数规模下将口语模型与文本语言模型的数据效率差距缩小约两个数量级。

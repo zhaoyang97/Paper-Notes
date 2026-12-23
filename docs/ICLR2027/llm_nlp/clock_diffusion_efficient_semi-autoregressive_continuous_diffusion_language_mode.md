@@ -13,17 +13,17 @@ tags:
   - "自推测解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00894](https://arxiv.org/abs/2610.00894)  
 **OpenReview**: [https://openreview.net/forum?id=6mobCb4hQ7](https://openreview.net/forum?id=6mobCb4hQ7)  
 **领域**: LLM 其他  
-**关键词**: 连续扩散语言模型, 半自回归生成, 位置相关噪声调度, KV 缓存, 自推测解码
+**关键词**: 连续扩散语言模型, 半自回归生成, 位置相关噪声调度, KV 缓存, 自推测解码  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/)  
 
 ## 一句话总结
 本文提出 Clock Diffusion 框架，通过位置相关的局部时钟噪声调度构建半自回归连续扩散语言模型（ClockDLMs），为连续扩散文本生成解锁了任意长度解码、KV 缓存复用与 Cache Grab 加速采样，在 OpenWebText 上取得 19.5 的变分困惑度（超越块级离散扩散 BD3LM），并在 GSM8K 上结合自推测解码以 35.5 NFEs 达到 67.6% pass@1，超过自回归基线。

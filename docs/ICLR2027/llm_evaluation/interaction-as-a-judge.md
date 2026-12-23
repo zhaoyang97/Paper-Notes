@@ -13,17 +13,17 @@ tags:
   - "交互式应用生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Interaction-as-a-Judge
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17895](https://arxiv.org/abs/2610.17895)  
 **OpenReview**: [https://openreview.net/forum?id=OCyBrCgtPE](https://openreview.net/forum?id=OCyBrCgtPE)  
 **领域**: LLM 评测  
-**关键词**: 交互式评测, Computer-Use Agent, 人类偏好对齐, 奖励模型, 交互式应用生成
+**关键词**: 交互式评测, Computer-Use Agent, 人类偏好对齐, 奖励模型, 交互式应用生成  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/)  
 
 ## 一句话总结
 本文系统提出并研究了 Interaction-as-a-Judge 范式，让计算机操作智能体（CUA）直接与网页和游戏等交互式应用交互并产出多模态轨迹作为评判依据，在人类偏好预测、需求验证、推理时迭代修复和无代码强化学习后训练四条链路上均显著优于静态代码或截图评测。

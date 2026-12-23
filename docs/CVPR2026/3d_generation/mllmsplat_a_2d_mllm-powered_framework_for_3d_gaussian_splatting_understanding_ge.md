@@ -13,17 +13,17 @@ tags:
   - "前馈编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MLLMSplat: A 2D MLLM-Powered Framework for 3D Gaussian Splatting Understanding, Generation, and Editing
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/](https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiu_MLLMSplat_A_2D_MLLM-Powered_Framework_for_3D_Gaussian_Splatting_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D Gaussian Splatting, 多模态大模型, 3DGS tokenizer, 潜在扩散, 前馈编辑
+**关键词**: 3D Gaussian Splatting, 多模态大模型, 3DGS tokenizer, 潜在扩散, 前馈编辑  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/](https://papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/)  
 
 ## 一句话总结
 MLLMSplat 把一个现成的 2D 多模态大模型（OmniGen2）几乎不动权重地"接"到 3DGS 上——用免训练的 3DGS tokenizer 让它**理解**高斯场景，用一套双旋转位置编码 + 双流解码器把它的 2D 潜在扩散器**生成**成 3D 一致的高斯，再借一个新视角外推的代理任务把图像编辑能力迁移成单次前向的 3DGS **编辑**，在理解/生成/编辑三个任务上同时刷到 SOTA。

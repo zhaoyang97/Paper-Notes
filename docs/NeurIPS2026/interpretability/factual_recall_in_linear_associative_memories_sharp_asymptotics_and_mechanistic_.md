@@ -13,17 +13,17 @@ tags:
   - "极端值机理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Factual recall in linear associative memories: sharp asymptotics and mechanistic insights
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10795](https://arxiv.org/abs/2605.10795)  
 **OpenReview**: [https://openreview.net/forum?id=Tv6Zf9bZKi](https://openreview.net/forum?id=Tv6Zf9bZKi)  
 **领域**: 可解释性  
-**关键词**: 线性联想记忆, 事实召回, 存储容量相变, 统计物理副本法, 极端值机理
+**关键词**: 线性联想记忆, 事实召回, 存储容量相变, 统计物理副本法, 极端值机理  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/)  
 
 ## 一句话总结
 通过引入解耦候选输出的等价模型并借助统计物理副本法，首次严格证明了单层与双层线性联想记忆在精确事实召回任务中的容量渐近相变阈值为 $\alpha_c = p \log p / d^2 = 1/2$，并揭示了最优解通过将对角正例得分精准抬升至竞争输出极值边界之上的底层存储机理。

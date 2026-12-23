@@ -13,17 +13,17 @@ tags:
   - "潜空间动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # How Diffusion Models Memorize
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.25705](https://arxiv.org/abs/2509.25705)  
 **论文**: [https://arxiv.org/abs/2509.25705](https://arxiv.org/abs/2509.25705)  
 **领域**: 图像生成  
-**关键词**: 扩散模型、数据记忆、Classifier-Free Guidance、早期过度估计、潜空间动力学
+**关键词**: 扩散模型、数据记忆、Classifier-Free Guidance、早期过度估计、潜空间动力学  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/)  
 
 ## 一句话总结
 揭示扩散模型记忆训练数据并非单纯源于传统过拟合，而是由 Classifier-Free Guidance 在去噪早期线性放大条件预测引发对训练样本的过度估计（Overestimation），进而导致潜空间轨迹早熟坍缩并抹除初始随机性。

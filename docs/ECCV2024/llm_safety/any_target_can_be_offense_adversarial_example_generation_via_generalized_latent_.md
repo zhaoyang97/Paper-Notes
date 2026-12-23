@@ -13,17 +13,17 @@ tags:
   - "Feature Infection"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Any Target Can Be Offense: Adversarial Example Generation via Generalized Latent Infection
 
-**网页版**: [https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12292](https://arxiv.org/abs/2407.12292)  
 **代码**: [https://github.com/VL-Group/GAKer](https://github.com/VL-Group/GAKer)  
 **领域**: 安全  
-**关键词**: adversarial attack, Targeted Attack, Generalization, Unknown Classes, Feature Infection
+**关键词**: adversarial attack, Targeted Attack, Generalization, Unknown Classes, Feature Infection  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)  
 
 ## 一句话总结
 提出 GAKer，首个可泛化到未知目标类别的定向对抗攻击生成器，通过在 UNet 中间层注入目标特征（latent infection）+ 余弦距离损失替代交叉熵实现类别无关训练，在未知类上的攻击成功率比 HGN 高 14.13%。

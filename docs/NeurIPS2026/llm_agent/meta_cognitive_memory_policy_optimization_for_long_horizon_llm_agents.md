@@ -13,19 +13,19 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30159](https://arxiv.org/abs/2605.30159)  
 **OpenReview**: [https://openreview.net/forum?id=26CTl3jZo9](https://openreview.net/forum?id=26CTl3jZo9)  
 **论文**: [https://arxiv.org/abs/2605.30159](https://arxiv.org/abs/2605.30159)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 记忆策略优化, 信念熵, 长程智能体, 部分可观测马尔可夫决策过程, 强化学习
+**关键词**: 记忆策略优化, 信念熵, 长程智能体, 部分可观测马尔可夫决策过程, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/)  
 
 ## 一句话总结
 针对长程交互中基于结果反馈的稀疏强化学习难以定位中间记忆退化、导致语义噪声累积与信念偏差的问题，MMPO 将长程决策建模为部分可观测马尔可夫决策过程，提出利用锚点问题探测模型认知不确定性的信念熵指标，通过子轨迹级密集奖励与群相对优势估计为中间记忆状态提供细粒度过程监督，在高达 3.5M 上下文扩展中显著提升长程推理稳定性。

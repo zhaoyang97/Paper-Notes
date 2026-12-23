@@ -14,17 +14,17 @@ tags:
   - "模型生物"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors
 
-**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.11949](https://arxiv.org/abs/2512.11949)  
 **代码**: [https://neuralchameleons.com](https://neuralchameleons.com)  
 **领域**: 可解释性  
-**关键词**: 激活监控, 神经变色龙, 内部不对齐, 探针规避, 模型生物
+**关键词**: 激活监控, 神经变色龙, 内部不对齐, 探针规避, 模型生物  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/)  
 
 ## 一句话总结
 在受控压力测试中，只在良性概念上微调的语言模型使事后训练的欺骗和有害性探针召回率下降，而常用能力基准的表现大体保持稳定。

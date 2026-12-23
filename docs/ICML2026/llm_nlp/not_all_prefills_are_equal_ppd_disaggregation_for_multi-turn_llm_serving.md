@@ -13,17 +13,17 @@ tags:
   - "SLO"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Not All Prefills Are Equal: PPD Disaggregation for Multi-turn LLM Serving
 
-**网页版**: [https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.13358](https://arxiv.org/abs/2603.13358)  
 **代码**: 无（基于 vLLM disaggregated serving 原型）  
 **领域**: LLM 其他  
-**关键词**: PD 分离、多轮对话、KV cache 复用、动态路由、SLO
+**关键词**: PD 分离、多轮对话、KV cache 复用、动态路由、SLO  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/)  
 
 ## 一句话总结
 本文指出多轮对话场景下传统 Prefill-Decode 分离架构因每轮都要 P→D 重算并传输 KV 而严重低效，提出 PPD（Prefill-capable Decode）动态路由系统，让 decode 节点根据 SLO 权重决定是否本地处理 Turn 2+ 的 append-prefill，把 Turn 2+ TTFT 降低约 68%。

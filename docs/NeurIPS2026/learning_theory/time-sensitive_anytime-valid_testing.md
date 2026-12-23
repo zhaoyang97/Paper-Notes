@@ -13,17 +13,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Time-Sensitive Anytime-Valid Testing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06521](https://arxiv.org/abs/2605.06521)  
 **OpenReview**: [https://openreview.net/forum?id=ugSaVm063Y](https://openreview.net/forum?id=ugSaVm063Y)  
 **领域**: 学习理论  
 **关键词**: 随时有效检验, 对赌检验, E-过程, 贝尔曼方程, 指数衰减奖励  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/)  
 
 ## 一句话总结
 论文将随时有效检验（Anytime-Valid Testing）中的对赌机制转化为受控序贯决策问题，通过为拒绝发生时刻赋予时间敏感奖励函数，建立了财富与时间状态下的贝尔曼动态规划方程，并针对指数衰减奖励推导出基于 Rényi 散度的闭式 EDO 最优下注准则。

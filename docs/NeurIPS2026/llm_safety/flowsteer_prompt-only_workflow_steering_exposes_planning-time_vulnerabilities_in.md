@@ -12,16 +12,16 @@ tags:
   - "提示词注入"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11514](https://arxiv.org/abs/2605.11514)  
 **领域**: 安全  
-**关键词**: 多智能体系统、规划期安全、工作流操纵、提示词注入、社会影响力诊断
+**关键词**: 多智能体系统、规划期安全、工作流操纵、提示词注入、社会影响力诊断  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/)  
 
 ## 一句话总结
 针对大语言模型多智能体规划-执行架构在生成阶段的脆弱性，FlowSteer 仅通过用户端输入提示词便可操纵工作流的任务分解与路由依赖，在不触碰底层智能体的前提下将恶意攻击成功率提高多达 55%，并据此提出了输入端解耦防御 FlowGuard。

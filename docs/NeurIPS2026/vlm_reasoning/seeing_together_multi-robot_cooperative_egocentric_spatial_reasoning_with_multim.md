@@ -13,18 +13,18 @@ tags:
   - "特权位姿蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Seeing Together: Multi-Robot Cooperative Egocentric Spatial Reasoning with Multimodal Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18431](https://arxiv.org/abs/2605.18431)  
 **OpenReview**: [https://openreview.net/forum?id=9LAZdtxn3n](https://openreview.net/forum?id=9LAZdtxn3n)  
 **代码**: [https://github.com/KPeng9510/seeing-together.git](https://github.com/KPeng9510/seeing-together.git)  
 **领域**: 多模态 VLM  
-**关键词**: 多机器人协作、第一视角视频理解、多模态大模型、空间推理、特权位姿蒸馏
+**关键词**: 多机器人协作、第一视角视频理解、多模态大模型、空间推理、特权位姿蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/)  
 
 ## 一句话总结
 针对多机器人第一视角视频流下空间与动态推理难以协同的瓶颈，本文构建了首个多机器人协作空间推理基准 CoopSR（含 11.4 万道 QA），并提出 SG-CoR 框架，通过时域频域能量采样、位姿与频谱引导的多视角融合以及训练期特权位姿提示词蒸馏，在无需测试期位姿输入的条件下显著提升了多模态大模型的协作推理能力。

@@ -14,17 +14,17 @@ tags:
   - "启发式防御评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Cliopatra: Extracting Private Information from LLM Insights
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.09781](https://arxiv.org/abs/2603.09781)  
 **OpenReview**: [https://openreview.net/forum?id=SNNm5MJ9dg](https://openreview.net/forum?id=SNNm5MJ9dg)  
 **领域**: 安全  
 **关键词**: 大语言模型隐私、提示注入攻击、数据投毒、属性推断、启发式防御评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/)  
 
 ## 一句话总结
 Cliopatra 的本地 Clio 实验显示，聚合摘要仍可能泄露合成对话中的诊断；在单症状设定下，弃权版本仅对部分目标给出判断，对这些判断的精准率为 98.4%–100.0%。

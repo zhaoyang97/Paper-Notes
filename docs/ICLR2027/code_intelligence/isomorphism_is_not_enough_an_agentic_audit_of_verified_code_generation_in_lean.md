@@ -13,18 +13,18 @@ tags:
   - "同构评分"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Isomorphism Is Not Enough: An Agentic Audit of Verified Code Generation in Lean
 
-**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.23772](https://arxiv.org/abs/2605.23772)  
 **OpenReview**: [https://openreview.net/forum?id=vpeBqISgks](https://openreview.net/forum?id=vpeBqISgks)  
 **代码**: [https://github.com/barabbs/IsomorphismNotEnough](https://github.com/barabbs/IsomorphismNotEnough)  
 **领域**: 代码智能  
-**关键词**: 可验证代码生成, Lean 4, 智能体审计, 自动形式化评测, 同构评分
+**关键词**: 可验证代码生成, Lean 4, 智能体审计, 自动形式化评测, 同构评分  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/)  
 
 ## 一句话总结
 本文使用三套独立智能体栈（Claude Opus 4.6、GPT-5.4、Kimi K2.5）对 Lean 4 端到端可验证代码生成基准 Clever 的全部 161 题展开系统审计，发现 80 题参考规范存在争议性错误、4 题固定组件导致任务不可行且另有 13 题存在合理歧义，同时证明前沿智能体在健全前提下端到端成功率已达 96.2%，揭示了单参考同构评分机制的结构性缺陷。

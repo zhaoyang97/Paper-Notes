@@ -13,17 +13,17 @@ tags:
   - "视图丢弃策略"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MVDiffusion++: A Dense High-Resolution Multi-View Diffusion Model for Single or Sparse-View 3D Object Reconstruction
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.12712](https://arxiv.org/abs/2402.12712)  
 **代码**: [https://github.com/MVDiffusion/MVDiffusion-plusplus](https://github.com/MVDiffusion/MVDiffusion-plusplus)  
 **领域**: 重建与渲染  
-**关键词**: 多视图扩散模型, 三维重建, 新视角合成, 无位姿架构, 视图丢弃策略
+**关键词**: 多视图扩散模型, 三维重建, 新视角合成, 无位姿架构, 视图丢弃策略  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)  
 
 ## 一句话总结
 

@@ -12,17 +12,17 @@ tags:
 - 部件解耦
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.07628](https://arxiv.org/abs/2512.07628)  
 **项目主页**: [https://lizhiqi49.github.io/MoCA](https://lizhiqi49.github.io/MoCA)  
 **领域**: 3D生成与编辑  
-**关键词**: 组合式3D生成, 稀疏注意力机制, 扩散Transformer, 混合组件注意力, 部件解耦
+**关键词**: 组合式3D生成, 稀疏注意力机制, 扩散Transformer, 混合组件注意力, 部件解耦  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/)  
 
 ## 一句话总结
 针对组合式3D生成中全局注意力随部件数量暴涨导致的二次方计算瓶颈，本文提出MoCA，通过轻量级重要性路由选择Top-k关键组件保留全量tokens、并对远端不重要组件进行压缩降维，首次将端到端组合式生成扩展至单样本32个细粒度部件与复杂场景实例。

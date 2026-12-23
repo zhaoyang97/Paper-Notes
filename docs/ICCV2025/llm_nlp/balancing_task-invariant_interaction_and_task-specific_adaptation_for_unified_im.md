@@ -13,17 +13,17 @@ tags:
   - "梯度冲突"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Balancing Task-Invariant Interaction and Task-Specific Adaptation for Unified Image Fusion
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.05164](https://arxiv.org/abs/2504.05164)  
 **代码**: [github.com/huxingyuabc/TITA](https://github.com/huxingyuabc/TITA)  
 **领域**: LLM 其他  
-**关键词**: 统一图像融合, 多任务学习, 像素注意力, 自适应融合, 梯度冲突
+**关键词**: 统一图像融合, 多任务学习, 像素注意力, 自适应融合, 梯度冲突  
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/)  
 
 ## 一句话总结
 

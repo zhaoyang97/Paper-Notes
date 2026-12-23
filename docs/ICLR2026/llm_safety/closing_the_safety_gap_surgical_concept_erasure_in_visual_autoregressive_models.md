@@ -13,17 +13,17 @@ tags:
   - "模型编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Closing the Safety Gap: Surgical Concept Erasure in Visual Autoregressive Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tlYSbw5GXY](https://openreview.net/forum?id=tlYSbw5GXY)  
 **代码**: https://github.com/ndhg1213/S-VARE  
 **领域**: 安全  
 **关键词**: 概念擦除, 视觉自回归模型, 文生图安全, NSFW防护, 模型编辑  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/)  
 
 ## 一句话总结
 这篇论文针对视觉自回归文生图模型缺少安全概念擦除机制的问题，提出 VARE 与 S-VARE，用辅助视觉 token 稳定擦除训练，并用过滤交叉熵和保持损失实现“只删目标概念、尽量不伤生成能力”的外科式概念擦除。

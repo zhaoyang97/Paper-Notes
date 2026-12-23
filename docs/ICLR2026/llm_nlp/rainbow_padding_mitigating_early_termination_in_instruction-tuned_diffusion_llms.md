@@ -13,17 +13,17 @@ tags:
   - "instruction-tuning"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rainbow Padding: Mitigating Early Termination in Instruction-Tuned Diffusion LLMs
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cznTlh7Msz](https://openreview.net/forum?id=cznTlh7Msz)  
 **代码**: https://ai-isl.github.io/rainbow-padding  
 **领域**: LLM 其他  
-**关键词**: 扩散 LLM, 早停, eos 填充, 循环填充, instruction-tuning
+**关键词**: 扩散 LLM, 早停, eos 填充, 循环填充, instruction-tuning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/)  
 
 ## 一句话总结
 本文发现 instruction-tuned 扩散语言模型存在「`<eos>` overflow」早停顽疾——分配的生成长度越长、回答反而越短甚至塌缩成一串 `<eos>`；根因是 `<eos>` 同时被当作终止符和填充符，于是作者提出 Rainbow Padding：只保留一个 `<eos>` 标记真正结束、其余填充位用 K 个不同 padding token 循环铺满，仅靠 7 个 token + 单 epoch LoRA 就能恢复长度鲁棒性，把 LLaDA 在 MATH 上的准确率从 0.6% 拉到 32.6%。

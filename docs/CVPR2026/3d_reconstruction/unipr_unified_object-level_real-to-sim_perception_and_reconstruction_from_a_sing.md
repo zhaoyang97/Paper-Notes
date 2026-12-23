@@ -13,16 +13,16 @@ tags:
   - "机器人抓取"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # UniPR: Unified Object-level Real-to-Sim Perception and Reconstruction from a Single Stereo Pair
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniPR_Unified_Object-level_Real-to-Sim_Perception_and_Reconstruction_from_a_Single_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
-**关键词**: 立体视觉、real-to-sim、端到端重建、位姿感知形状表示、机器人抓取
+**关键词**: 立体视觉、real-to-sim、端到端重建、位姿感知形状表示、机器人抓取  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/)  
 
 ## 一句话总结
 UniPR 用一对立体图像、一次前向推理，同时检测场景里所有物体并重建它们带真实物理比例的 3D 形状，靠立体几何约束消除尺度歧义、靠位姿感知形状表示（PASR）甩掉"每类预定义规范空间"，相比 image-to-3D 模型把整场景重建快了 100×、形状比例精度提升约 3×。

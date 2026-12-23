@@ -13,17 +13,17 @@ tags:
   - "多尺度交互"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FSI2P: A Hierarchical Focus–Sweep Registration Network with Dynamically Allocated Depth
 
-**网页版**: [https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07607](https://arxiv.org/abs/2605.07607)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 图像-点云配准, Mamba/SSM, 强化学习层数选择, Focus-Sweep, 多尺度交互
+**关键词**: 图像-点云配准, Mamba/SSM, 强化学习层数选择, Focus-Sweep, 多尺度交互  
+**网页版**: [https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/)  
 
 ## 一句话总结
 本文把人类“先扫一眼再逐块细看”的观察过程抽象为 Focus-Sweep 两阶段范式，用 Mamba 替换 Transformer 做图像-点云交互，并用强化学习动态决定每个尺度上的交互层数，在 RGB-D Scenes V2 和 7-Scenes 上拿到 I2P 配准的 SOTA。

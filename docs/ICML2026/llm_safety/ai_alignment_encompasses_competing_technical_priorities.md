@@ -13,17 +13,17 @@ tags:
   - "对齐张力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Position: 'AI Alignment' Encompasses Competing Technical Priorities
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/](https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14315](https://arxiv.org/abs/2606.14315)  
 **代码**: 无（立场论文）  
 **领域**: 安全  
-**关键词**: AI 对齐, 立场论文, 威胁模型, 概念分析, 对齐张力
+**关键词**: AI 对齐, 立场论文, 威胁模型, 概念分析, 对齐张力  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/](https://papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/)  
 
 ## 一句话总结
 这是一篇 ICML 立场论文，主张"AI alignment（AI 对齐）"是一个**多义词**：ML 文献里至少有三种互相竞争而非仅仅不同的对齐理念（任务可靠性 / 社会审慎性 / 接管规避），现实中提升其中一种对齐往往会**主动损害**另一种，作者用"威胁模型差异"与"正向/负向对齐差异"两条横切区分来解释这些张力，并给研究者提出五条具体建议。

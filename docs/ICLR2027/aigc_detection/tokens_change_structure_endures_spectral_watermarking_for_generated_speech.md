@@ -13,17 +13,17 @@ tags:
   - "重词元化鲁棒性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech
 
-**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33774](https://arxiv.org/abs/2609.33774)  
 **OpenReview**: [https://openreview.net/forum?id=XhaJ9V3HhQ](https://openreview.net/forum?id=XhaJ9V3HhQ)  
 **领域**: AIGC检测  
-**关键词**: 语音水印, 生成式音频溯源, 图拉普拉斯谱基, 神经音频编解码器, 重词元化鲁棒性
+**关键词**: 语音水印, 生成式音频溯源, 图拉普拉斯谱基, 神经音频编解码器, 重词元化鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/)  
 
 ## 一句话总结
 本文提出面向语音语言模型的免训练生成时水印方法 Redwing，利用神经编解码器重词元化中的词元替换图谱构造平滑谱基，并在逐词元幅值约束下联合求解解耦的嵌入与检测函数，在 8 轮 Mimi 重合成后将 Moshi 的检测真阳性率从 KGW 的 8.3% 提升至 80.7%（1% 假阳性率下）。

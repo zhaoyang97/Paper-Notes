@@ -13,17 +13,17 @@ tags:
   - "Poly-Fourier 轨迹"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MOSAIC-GS: Monocular Scene Reconstruction via Advanced Initialization for Complex Dynamic Environments
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Morkva_MOSAIC-GS_Monocular_Scene_Reconstruction_via_Advanced_Initialization_for_Complex_Dynamic_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 单目动态重建, 高斯泼溅, 场景流初始化, 刚性约束, Poly-Fourier 轨迹
+**关键词**: 单目动态重建, 高斯泼溅, 场景流初始化, 刚性约束, Poly-Fourier 轨迹  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/)  
 
 ## 一句话总结
 MOSAIC-GS 把单目动态场景重建的「运动估计」从光度优化阶段挪到一个四步预处理流水线里——先检测/分割/追踪动态物体，再用刚性约束精修出场景流，并用 Poly-Fourier 曲线把轨迹**直接初始化**给动态高斯，配合静态/动态高斯解耦，从而在质量与 SOTA 相当（LPIPS 反超）的同时把训练和渲染速度提升好几倍。

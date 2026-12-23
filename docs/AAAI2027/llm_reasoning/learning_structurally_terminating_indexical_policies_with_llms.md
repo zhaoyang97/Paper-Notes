@@ -13,17 +13,17 @@ tags:
   - "反例引导合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Structurally Terminating Indexical Policies with LLMs
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/)  
 **会议**: AAAI 2027（作者自报，未独立核实）  
 **arXiv**: [2612.08894](https://arxiv.org/abs/2612.08894)  
 **代码**: [https://doi.org/10.5281/zenodo.24784529](https://doi.org/10.5281/zenodo.24784529)  
 **领域**: Reasoning  
 **关键词**: 广义规划、指称式策略、结构终止、强连通分量、反例引导合成  
+**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/)  
 
 ## 一句话总结
 

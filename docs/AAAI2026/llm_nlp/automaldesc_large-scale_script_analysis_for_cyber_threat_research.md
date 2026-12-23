@@ -13,17 +13,17 @@ tags:
   - "脚本安全"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AutoMalDesc: Large-Scale Script Analysis for Cyber Threat Research
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13333](https://arxiv.org/abs/2511.13333)  
 **代码**: [https://github.com/CrowdStrike/automaldesc](https://github.com/CrowdStrike/automaldesc)  
 **领域**: LLM 其他  
-**关键词**: 恶意软件分析, 自我改进LLM, 自步学习, 静态分析, 脚本安全
+**关键词**: 恶意软件分析, 自我改进LLM, 自步学习, 静态分析, 脚本安全  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/)  
 
 ## 一句话总结
 提出 AutoMalDesc 自动化静态分析框架，通过迭代自步学习流水线——从 900 个专家标注种子样本出发，经 LoRA 微调 Llama-3.3-70B 生成伪标签，多阶段质量过滤后进行 V2 训练——实现 5 种脚本语言的恶意软件自动分类和行为描述，Batch 脚本检测准确率从 52.7% 提升到 82.4%。

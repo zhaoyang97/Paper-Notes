@@ -16,17 +16,17 @@ tags:
   - "LoRA"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # 3D-Free Meets 3D Priors: Novel View Synthesis from a Single Image with Pretrained Diffusion Guidance
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/)  
 **会议**: AAAI 2026  
 **arXiv**: [2408.06157](https://arxiv.org/abs/2408.06157)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 新视角合成, 单图生成, Stable Diffusion, CLIP, Zero123++, 3D-free, 相机控制, LoRA  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/)  
 
 ## 一句话总结
 

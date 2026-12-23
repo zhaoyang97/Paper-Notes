@@ -12,16 +12,16 @@ tags:
   - "线性规划松弛"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Computing Thiele Rules on Interval Elections and Their Generalizations
 
-**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03067](https://arxiv.org/abs/2605.03067)  
 **领域**: 社会计算  
-**关键词**: 计算社会选择, Thiele规则, 赞同式委员会选举, 结构化偏好, 线性规划松弛
+**关键词**: 计算社会选择, Thiele规则, 赞同式委员会选举, 结构化偏好, 线性规划松弛  
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/)  
 
 ## 一句话总结
 本文证明了在选民-候选人区间（VCI）域和线性一致（LC）域上，计算所有广义 Thiele 规则的 LP 松弛均存在多项式时间可求的整数最优解，并在 PAV 等递减正权重规则下证明所有最优极值点均为整数，同时证明了树表示域下的 NP-完全性。

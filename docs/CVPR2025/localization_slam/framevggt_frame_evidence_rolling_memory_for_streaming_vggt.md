@@ -13,17 +13,17 @@ tags:
   - "在线几何推理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FrameVGGT: Frame Evidence Rolling Memory for streaming VGGT
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.07690](https://arxiv.org/abs/2603.07690)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 流式3D重建, KV缓存管理, 有界内存, VGGT, 在线几何推理
+**关键词**: 流式3D重建, KV缓存管理, 有界内存, VGGT, 在线几何推理  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/)  
 
 ## 一句话总结
 提出 FrameVGGT，将流式 VGGT 的 KV 缓存从 token 级保留重组为帧级证据块保留，通过中期记忆库+稀疏锚点的双层有界内存结构，在固定内存预算下保持更连贯的几何支撑，实现长序列3D重建/深度/位姿估计的精度-内存最优权衡。

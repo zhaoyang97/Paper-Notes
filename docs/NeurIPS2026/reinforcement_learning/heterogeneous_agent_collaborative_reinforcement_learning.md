@@ -12,17 +12,17 @@ tags:
   - "样本复用"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Heterogeneous Agent Collaborative Reinforcement Learning
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02604](https://arxiv.org/abs/2603.02604)  
 **代码**: [https://zzx-peter.github.io/hacrl/](https://zzx-peter.github.io/hacrl/)  
 **领域**: 强化学习  
-**关键词**: 强化学习, RLVR, 异构智能体协同, 优势估计, 样本复用
+**关键词**: 强化学习, RLVR, 异构智能体协同, 优势估计, 样本复用  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出异构智能体协同强化学习问题（HACRL）及 HACPO 算法，通过智能体能力感知优势基准、能力差异调制系数、指数重要性采样与逐步截断四大机制，在保证单模型独立推理的前提下实现异构模型训练期跨模型 rollout 高效复用与双向互补学习。

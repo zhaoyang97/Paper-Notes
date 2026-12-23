@@ -13,17 +13,17 @@ tags:
   - "平坦最小值"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BPzSV4uw0x](https://openreview.net/forum?id=BPzSV4uw0x)  
 **代码**: https://github.com/junkangLiu0/LA-LORA  
 **领域**: 安全  
-**关键词**: 差分隐私联邦学习, LoRA, 梯度解耦, 噪声放大, 平坦最小值
+**关键词**: 差分隐私联邦学习, LoRA, 梯度解耦, 噪声放大, 平坦最小值  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/)  
 
 ## 一句话总结
 针对差分隐私联邦学习（DPFL）中直接套用 LoRA 会性能崩塌的问题，本文剖析出梯度耦合、噪声乘性放大、聚合后陷入尖锐解三大病根，提出 LA-LoRA——在每个本地轮内交替更新两个低秩矩阵、并用一个固定高斯低通滤波器平滑带噪梯度，在 Swin Transformer 和 RoBERTa 上都拿到 SOTA（Swin-B / Tiny-ImageNet / $\epsilon=1$ 比最好基线 RoLoRA 高 16.83%）。

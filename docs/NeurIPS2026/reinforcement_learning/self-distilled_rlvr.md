@@ -13,18 +13,18 @@ tags:
   - "特权信息泄漏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Self-Distilled RLVR
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.03128](https://arxiv.org/abs/2604.03128)  
 **OpenReview**: [https://openreview.net/forum?id=TAt6jrbMb8](https://openreview.net/forum?id=TAt6jrbMb8)  
 **论文**: [https://arxiv.org/abs/2604.03128](https://arxiv.org/abs/2604.03128)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 自蒸馏, 信用分配, 真实奖励验证, 特权信息泄漏
+**关键词**: 强化学习, 自蒸馏, 信用分配, 真实奖励验证, 特权信息泄漏  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/)  
 
 ## 一句话总结
 RLSD 保留 GRPO 的组相对优势符号，用参考答案条件下的自蒸馏信号调整各 token 的优势幅度，在五项多模态推理评测中比 GRPO 平均高 2.32 个百分点。

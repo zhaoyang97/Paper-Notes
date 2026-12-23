@@ -13,17 +13,17 @@ tags:
   - "DINOv2"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/](https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_EfficientVPR_Toward_Efficient_Visual_Place_Recognition_via_Scene-Aware_Prompt_Tuning_CVPR_2026_paper.html)  
 **代码**: https://github.com/WiniTang/EfficientVPR  
 **领域**: 几何匹配与定位  
 **关键词**: 视觉地点识别, 视觉提示微调, 参数高效微调, 局部特征增强, DINOv2  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/](https://papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/)  
 
 ## 一句话总结
 用一套"场景自适应的视觉提示微调（SceneVPT）+ 实例相关的关键局部特征增强模块"在最轻的 DINOv2-small 上做单阶段视觉地点识别，描述子只有 3456 维，却把同规模方法全部超过，相比 DINOv2-large 的两阶段 SOTA 提速约 73× 而平均 R@1 只差 2.5% 以内。

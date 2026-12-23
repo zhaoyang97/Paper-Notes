@@ -13,17 +13,17 @@ tags:
   - "漫反射散射"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Physically-Guided Optical Inversion Enable Non-Contact Side-Channel Attack on Isolated Screens
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=evepIXBxL8](https://openreview.net/forum?id=evepIXBxL8)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 侧信道攻击, 光学投影, 物理引导反演, 屏幕内容重建, 漫反射散射
+**关键词**: 侧信道攻击, 光学投影, 物理引导反演, 屏幕内容重建, 漫反射散射  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/)  
 
 ## 一句话总结
 本文首次证明墙面漫反射散射光可以充当一条「光学投影侧信道」，并提出物理引导的反演网络 IR4Net，仅凭被动捕获的散射光斑、在无直视、无电磁、无网络连接的条件下，把物理隔离屏幕上的显示内容重建出来。

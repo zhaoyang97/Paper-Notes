@@ -13,17 +13,17 @@ tags:
   - "大规模输出空间"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces
 
-**网页版**: [https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/](https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/)  
 **会议**: ICML 2025  
 **arXiv**: [2510.11168](https://arxiv.org/abs/2510.11168)  
 **代码**: [xmc-aalto/elmo](https://github.com/xmc-aalto/elmo)  
 **领域**: 推荐系统  
-**关键词**: 极端多标签分类, 低精度训练, 峰值显存优化, Float8, 大规模输出空间
+**关键词**: 极端多标签分类, 低精度训练, 峰值显存优化, Float8, 大规模输出空间  
+**网页版**: [https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/](https://papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/)  
 
 ## 一句话总结
 

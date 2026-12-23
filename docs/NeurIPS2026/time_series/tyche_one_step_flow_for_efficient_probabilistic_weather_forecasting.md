@@ -12,18 +12,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tyche: One Step Flow for Efficient Probabilistic Weather Forecasting
 
-**网页版**: [https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/](https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06916](https://arxiv.org/abs/2605.06916)  
 **OpenReview**: [https://openreview.net/forum?id=JTuJz4sg7i](https://openreview.net/forum?id=JTuJz4sg7i)  
 **代码**: [https://github.com/Sunxkissed/Tyche](https://github.com/Sunxkissed/Tyche)  
 **领域**: 时间序列  
 **关键词**: 概率天气预报、单步流匹配、平均速度场、雅可比向量积、CRPS课程微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/](https://papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/)  
 
 ## 一句话总结
 针对概率天气预报中多步生成模型推理成本高昂的难题，Tyche 通过目标感知平均速度流与雅可比向量积（JVP）正则化实现无需蒸馏的单步条件传输（1-NFE），并结合 CRPS 课程自回归微调抑制长时间预报的误差累积，在保持物理一致性与集合校准度的同时实现了 12 至 45 倍的生成加速。

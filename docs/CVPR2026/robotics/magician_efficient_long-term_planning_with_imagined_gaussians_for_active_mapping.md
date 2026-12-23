@@ -13,17 +13,17 @@ tags:
   - "视点选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping
 
-**网页版**: [https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22650](https://arxiv.org/abs/2603.22650)  
 **代码**: [https://shiyao-li.github.io/magician/](https://shiyao-li.github.io/magician/)  
 **领域**: 机器人  
-**关键词**: 主动建图, 长期规划, 3D高斯溅射, 场景重建, 视点选择
+**关键词**: 主动建图, 长期规划, 3D高斯溅射, 场景重建, 视点选择  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/)  
 
 ## 一句话总结
 

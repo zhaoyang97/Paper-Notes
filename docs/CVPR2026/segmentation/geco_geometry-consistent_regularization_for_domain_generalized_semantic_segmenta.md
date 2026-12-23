@@ -13,17 +13,17 @@ tags:
   - "测地正则"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation
 
-**网页版**: [https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zang_GeCo_Geometry-Consistent_Regularization_for_Domain_Generalized_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/DZhaoXd/GeCo  
 **领域**: 语义分割  
 **关键词**: 域泛化语义分割, 视觉基础模型, 参数高效微调, 曲率引导扰动, 测地正则  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/)  
 
 ## 一句话总结
 GeCo 针对"用 PEFT 适配视觉基础模型（VFM）做域泛化语义分割时会过拟合源域、破坏预训练几何结构"的问题，提出**曲率引导扰动**（按 token 局部流形复杂度调节扰动强度/方向）+ **测地正则**（在概率单纯形的超球面上约束预测一致性），在闭集与开集 DGSS 上只用 4.7M 可训练参数就刷到 SOTA。

@@ -12,17 +12,17 @@ tags:
   - "前瞻性安全预警"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TRACES: Proactive Safety Auditing for Multi-Turn LLM Agents via Trajectory-State Modeling
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/](https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.723/)  
 **代码**: [https://github.com/lab-flair/TRACES](https://github.com/lab-flair/TRACES)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 安全审计, 轨迹隐状态建模, 机制表征库, 前瞻性安全预警
+**关键词**: LLM Agent, 安全审计, 轨迹隐状态建模, 机制表征库, 前瞻性安全预警  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/](https://papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/)  
 
 ## 一句话总结
 针对多轮工具交互中 LLM 智能体安全风险沿执行过程逐步积累的隐蔽特性，TRACES 通过从外部观察者 LLM 隐层提取结构化机制表征并追踪时序演化，以弱监督前缀目标实现无逐步标注的高精度前瞻性早期风险预警与全轨迹安全判定。

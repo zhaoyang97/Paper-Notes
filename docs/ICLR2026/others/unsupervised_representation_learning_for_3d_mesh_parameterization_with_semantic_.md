@@ -13,17 +13,17 @@ tags:
   - "无监督表示学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unsupervised Representation Learning for 3D Mesh Parameterization with Semantic and Visibility Objectives
 
-**网页版**: [https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9LYsvna4Sk](https://openreview.net/forum?id=9LYsvna4Sk)  
 **代码**: https://github.com/AHHHZ975/Semantic-Visibility-UV-Param  
 **领域**: 其他  
 **关键词**: 3D网格参数化, UV展开, 语义感知, 可见性感知, 无监督表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/)  
 
 ## 一句话总结
 这篇论文把无监督神经 UV 参数化从“只追求低几何畸变”推进到“服务真实贴图工作流”：先用语义分块让 UV island 对齐 3D 部件，再用环境光遮蔽引导 seam 落到不显眼区域，从而得到更适合编辑、纹理生成和资产复用的 3D mesh UV atlas。

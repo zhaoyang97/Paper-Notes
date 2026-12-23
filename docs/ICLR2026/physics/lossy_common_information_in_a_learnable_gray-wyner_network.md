@@ -13,17 +13,17 @@ tags:
   - "可学习熵模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Lossy Common Information in a Learnable Gray-Wyner Network
 
-**网页版**: [https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v05SW2X3IC](https://openreview.net/forum?id=v05SW2X3IC)  
 **代码**: [github.com/adeandrade/research](https://github.com/adeandrade/research)  
 **领域**: 物理/科学计算  
 **关键词**: Gray-Wyner Network, 有损公共信息, transmit-receive tradeoff, 多任务编码, 可学习熵模型  
+**网页版**: [https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/)  
 
 ## 一句话总结
 把信息论里的经典 Gray-Wyner 网络做成可学习的三通道编解码器，用一个带 β 超参的目标函数把两个视觉任务之间的"公共信息"和"私有信息"分离开，并在"发送速率"与"接收速率"之间做可调权衡。

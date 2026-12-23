@@ -12,17 +12,17 @@ tags:
   - "有效样本量"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Industrializing Prediction-Powered Inference: The GLIDE Library for Reliable GenAI and Agentic Systems Evaluation
 
-**网页版**: [https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
 **会议**: ICML2026  
 **arXiv**: [2605.31278](https://arxiv.org/abs/2605.31278)  
 **代码**: https://github.com/EmertonData/glide  
 **领域**: LLM 评测 / 统计推断 / Agentic 系统  
 **关键词**: Prediction-Powered Inference、LLM-as-Judge、Stratified Sampling、Active Sampling、有效样本量  
+**网页版**: [https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
 
 ## 一句话总结
 GLIDE 把 PPI（prediction-powered inference）家族的最新估计器（PPI++、Stratified PPI、PTD、ASI）与采样器（uniform、stratified、active、cost-optimal）统一封装成 scipy 风格的均值估计库，专门解决"贵的人类标注 + 便宜但有偏的 LLM-as-judge"的混合评测问题，并配套蒙特卡洛验证与一颗决策树，让 GenAI / Agentic 系统的可信评估真的能上工业化。

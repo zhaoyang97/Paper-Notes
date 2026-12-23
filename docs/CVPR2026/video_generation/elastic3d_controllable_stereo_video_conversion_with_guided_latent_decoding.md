@@ -13,17 +13,17 @@ tags:
   - "极线注意力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Elastic3D: Controllable Stereo Video Conversion with Guided Latent Decoding
 
-**网页版**: [https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Metzger_Elastic3D_Controllable_Stereo_Video_Conversion_with_Guided_Latent_Decoding_CVPR_2026_paper.html)  
 **代码**: 项目页 https://elastic3d.github.io （代码未明确开源）  
 **领域**: 视频生成  
 **关键词**: 单目转立体, 立体视频转换, 引导式潜空间解码, 视差可控, 极线注意力  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/)  
 
 ## 一句话总结
 Elastic3D 用一个 1 步条件潜扩散模型，把单目视频**直接**合成出右眼视频（不估深度、不做 warp），靠一个标量"视差因子"让用户连续调节 3D 强度，再用一个带极线注意力的"引导式 VAE 解码器"从左视图把高频细节注回右视图、消除双目竞争伪影，在三个真实立体视频数据集上全面超过 warp-based 和 warp-free 基线。

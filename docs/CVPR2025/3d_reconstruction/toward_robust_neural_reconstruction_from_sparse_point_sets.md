@@ -13,17 +13,17 @@ tags:
   - "对抗样本"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Toward Robust Neural Reconstruction from Sparse Point Sets
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/](https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.16361](https://arxiv.org/abs/2412.16361)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 稀疏点云重建, 符号距离函数, 分布鲁棒优化, Wasserstein距离, 对抗样本
+**关键词**: 稀疏点云重建, 符号距离函数, 分布鲁棒优化, Wasserstein距离, 对抗样本  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/](https://papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/)  
 
 ## 一句话总结
 

@@ -13,16 +13,16 @@ tags:
   - "模型感知先验软化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Seeing is Believing: Benchmarking and Mitigating the Interference of Language Priors on Visual Perception in MLLMs
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1512/)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型、语言先验干扰、视觉感知、动态先验归纳、模型感知先验软化
+**关键词**: 多模态大语言模型、语言先验干扰、视觉感知、动态先验归纳、模型感知先验软化  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/)  
 
 ## 一句话总结
 针对多模态大模型常因语言先验压倒视觉证据导致“信认知而不信所见”的痼疾，本文构建了包含六大先验领域的真实罕见场景基准 ViSiP-Bench，揭示出模型盲测正确掩盖先验依赖以及大模型“两极分化”现象，并提出模型感知先验软化方法 MAPS，在不破坏通用推理与世界知识的前提下显著提升了视觉真实抵抗力。

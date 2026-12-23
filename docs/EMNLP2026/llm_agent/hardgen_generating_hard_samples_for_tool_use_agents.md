@@ -12,17 +12,17 @@ tags:
   - "思维链"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HardGen: Generating Hard Samples for Tool-use Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.285.pdf](https://aclanthology.org/2026.emnlp-main.285.pdf)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  
 **领域**: LLM Agent  
 **关键词**: 工具调用, 智能体, 难样本合成, API依赖图, 闭环推理校验  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/)  
 
 ## 一句话总结
 针对现有智能体工具调用合成数据过于平庸且依赖表面模式匹配的痛点，HardGen 提出“失败引导的依赖图采样 → 高级工具反向抽象与隐式难查询生成 → 闭环验证反馈 CoT 迭代修正”的三阶段管线，构建了包含 2.7 万条高难轨迹的语料库，使 4B 模型在 BFCLv3 上实现 79.14% 准确率并跨级别超越众多前沿大模型。

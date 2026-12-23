@@ -13,17 +13,17 @@ tags:
   - "点云"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Bridging 3D Anomaly Localization and Repair via High-Quality Continuous Geometric Representation
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.24431](https://arxiv.org/abs/2505.24431)  
 **代码**: [https://github.com/ZZZBBBZZZ/PASDF](https://github.com/ZZZBBBZZZ/PASDF)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D anomaly detection, signed distance function, pose alignment, anomaly repair, point cloud
+**关键词**: 3D anomaly detection, signed distance function, pose alignment, anomaly repair, point cloud  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/)  
 
 ## 一句话总结
 

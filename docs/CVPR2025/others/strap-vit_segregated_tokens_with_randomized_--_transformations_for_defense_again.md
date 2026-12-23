@@ -13,17 +13,17 @@ tags:
   - "即插即用防御"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STRAP-ViT: Segregated Tokens with Randomized Transformations for Defense against Adversarial Patches in ViTs
 
-**网页版**: [https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12688](https://arxiv.org/abs/2603.12688)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 对抗补丁防御, Vision Transformer, Jensen-Shannon散度, token分离, 随机变换, 即插即用防御
+**关键词**: 对抗补丁防御, Vision Transformer, Jensen-Shannon散度, token分离, 随机变换, 即插即用防御  
+**网页版**: [https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
 
 ## 一句话总结
 

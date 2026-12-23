@@ -13,17 +13,17 @@ tags:
   - "CLIP"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # HEDP: A Hybrid Energy-Distance Prompt-based Framework for Domain Incremental Learning
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05776](https://arxiv.org/abs/2605.05776)  
 **代码**: 有 (论文末附公开仓库)  
 **领域**: 安全  
-**关键词**: 领域增量学习, 提示学习, 能量模型, Helmholtz 自由能, CLIP
+**关键词**: 领域增量学习, 提示学习, 能量模型, Helmholtz 自由能, CLIP  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/)  
 
 ## 一句话总结
 借鉴 Helmholtz 自由能的物理直觉，把每个领域的提示参数训练出一条"压缩到边界 $\Theta$、对齐到中线 $\Delta$"的能量曲线，推理时再用能量因子 + 距离因子联合加权各领域提示，在 CDDB / DomainNet / CORe50 三个 DIL 基准的未知领域上分别提升 1.76 / 3.12 / 2.57 个百分点。

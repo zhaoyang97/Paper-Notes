@@ -13,17 +13,17 @@ tags:
   - "网格形变"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # NeuROK: Generative 4D Neural Object Kinematics
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/](https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30347](https://arxiv.org/abs/2605.30347)  
 **代码**: https://chen-geng.com/neurok (项目主页)  
 **领域**: 3D生成与编辑  
-**关键词**: 4D 动力学生成, 运动状态参数化, 拉格朗日力学, 条件 VAE, 网格形变
+**关键词**: 4D 动力学生成, 运动状态参数化, 拉格朗日力学, 条件 VAE, 网格形变  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/](https://papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/)  
 
 ## 一句话总结
 NeuROK 把"给静态 3D 物体生成物理合理的 4D 形变"这件原本依赖类别专属物理模型的事，改写成"学一个低维潜在运动状态空间 + 在这个空间里用拉格朗日力学解一条 ODE"，从而无需任何物理标注、无需类别先验，就能对弹性体、布料、连续体、铰接物等各类物体统一生成 4D 动态，用户研究偏好率达 81%。

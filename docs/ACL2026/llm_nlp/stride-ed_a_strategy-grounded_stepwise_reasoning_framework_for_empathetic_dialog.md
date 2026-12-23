@@ -13,17 +13,17 @@ tags:
   - "数据精炼"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # STRIDE-ED: A Strategy-Grounded Stepwise Reasoning Framework for Empathetic Dialogue Systems
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07100](https://arxiv.org/abs/2604.07100)  
 **代码**: [https://github.com/jicoder-nwpu/STRIDE-ED](https://github.com/jicoder-nwpu/STRIDE-ED)  
 **领域**: LLM 其他  
-**关键词**: 共情对话, 策略引导推理, 链式思考, 多目标强化学习, 数据精炼
+**关键词**: 共情对话, 策略引导推理, 链式思考, 多目标强化学习, 数据精炼  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/)  
 
 ## 一句话总结
 本文提出 STRIDE-ED 框架，通过构建覆盖正/中/负情绪的全面共情策略体系，设计任务对齐的多阶段认知CoT推理，结合策略感知数据精炼和SFT+PPO两阶段训练，在多个开源LLM上实现共情对话SOTA，情感准确率达57.25%，BLEU-4达4.67。

@@ -13,18 +13,18 @@ tags:
   - "部分可观测强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.05373](https://arxiv.org/abs/2605.05373)  
 **OpenReview**: [https://openreview.net/forum?id=LZRD6K72HI](https://openreview.net/forum?id=LZRD6K72HI)  
 **代码**: [https://github.com/DavidLeeftink/anonymousfornow](https://github.com/DavidLeeftink/anonymousfornow)  
 **领域**: 强化学习  
-**关键词**: 循环策略, 庞特里亚金极小值原理, 协态, 价值梯度, 部分可观测强化学习
+**关键词**: 循环策略, 庞特里亚金极小值原理, 协态, 价值梯度, 部分可观测强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/)  
 
 ## 一句话总结
 本文将部分可观测深度强化学习中循环策略的隐藏状态刻画为庞特里亚金极小值原理中的协态（即最优价值函数梯度），据此定义“协态策略”架构家族并提出用 Critic 的价值梯度监督 Actor 隐藏状态的辅助损失，在非线性镇定与人形机器人运动控制任务中同时提升了协态表征质量与策略回报。

@@ -13,15 +13,15 @@ tags:
   - "3D 生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VIAFormer: Voxel-Image Alignment Transformer for High-Fidelity Voxel Refinement
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/](https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_VIAFormer_Voxel-Image_Alignment_Transformer_for_High-Fidelity_Voxel_Refinement_CVPR_2026_paper.html)  
-**关键词**: 体素优化, 多视图引导, Flow Matching, 跨模态对齐, 3D 生成
+**关键词**: 体素优化, 多视图引导, Flow Matching, 跨模态对齐, 3D 生成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/](https://papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/)  
 
 ## 一句话总结
 VIAFormer 把"修补残缺含噪体素"定义成一个**多视图图像引导的体素修正（Conditioned Voxel Refinement）**任务，用 Image Index 给 2D 图像 token 显式赋予 3D 坐标、用 Correctional Flow 直接学"从脏体素到干净体素"的修正轨迹、用 Hybrid Stream Transformer 做双向跨模态融合，在 VFM 输出和合成噪声两类退化上都刷到 SOTA（合成噪声 IoU 提升达 39.1%）。

@@ -13,17 +13,17 @@ tags:
   - "语义路由"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling
 
-**网页版**: [https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1188/)  
 **代码**: [https://github.com/Estrellajer/CoDe-LoRA](https://github.com/Estrellajer/CoDe-LoRA)  
 **领域**: 模型压缩  
 **关键词**: 持续学习, 参数高效微调, 正交投影, 知识整合与解耦, 语义路由  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/)  
 
 ## 一句话总结
 针对传统正交投影在持续学习中因严格几何隔离阻碍任务间共享知识复用的“正交性困境”，CoDe-LoRA 提出巩固共享表征与解耦任务专长并行的双分支架构，借助自适应零空间投影、动态标度约束与基于原型的语义回退路由，在免样本回放条件下刷新多基准 SOTA。

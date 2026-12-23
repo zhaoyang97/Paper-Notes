@@ -13,17 +13,17 @@ tags:
   - "接触估计"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Contact-Aware Amodal Completion for Human-Object Interaction via Multi-Regional Inpainting
 
-**网页版**: [https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/](https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00427](https://arxiv.org/abs/2508.00427)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 非模态补全, 人物交互, 多区域修复, 扩散模型, 接触估计
+**关键词**: 非模态补全, 人物交互, 多区域修复, 扩散模型, 接触估计  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/](https://papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/)  
 
 ## 一句话总结
 

@@ -14,17 +14,17 @@ tags:
   - "置信度冷却"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Self-Rewarded Multimodal Coherent Reasoning Across Diverse Visual Domains
 
-**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.22545](https://arxiv.org/abs/2512.22545)  
 **论文**: [https://arxiv.org/abs/2512.22545](https://arxiv.org/abs/2512.22545) [https://openreview.net/forum?id=tMbUp1FMia](https://openreview.net/forum?id=tMbUp1FMia)  
 **领域**: VLM推理  
-**关键词**: 过程级自奖励, 视觉定位, 单步逻辑连贯性, GRPO, 置信度感知冷却机制
+**关键词**: 过程级自奖励, 视觉定位, 单步逻辑连贯性, GRPO, 置信度感知冷却机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/)  
 
 ## 一句话总结
 

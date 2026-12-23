@@ -13,17 +13,17 @@ tags:
   - "object retrieval"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OpenLex3D: A Tiered Evaluation Benchmark for Open-Vocabulary 3D Scene Representations
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.19764](https://arxiv.org/abs/2503.19764)  
 **代码**: [项目主页](https://openlex3d.github.io/)  
 **领域**: 3D表示与场景理解  
-**关键词**: open-vocabulary, 3D scene understanding, benchmark, semantic segmentation, object retrieval
+**关键词**: open-vocabulary, 3D scene understanding, benchmark, semantic segmentation, object retrieval  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/)  
 
 ## 一句话总结
 提出 OpenLex3D，一个面向开放词汇 3D 场景表示的分层评测基准，在 Replica、ScanNet++、HM3D 三个数据集上提供 13 倍于原始标注的丰富语言标签，支持开放集 3D 语义分割和目标检索两项任务评测。

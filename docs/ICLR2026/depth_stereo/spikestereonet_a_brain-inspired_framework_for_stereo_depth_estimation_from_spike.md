@@ -13,17 +13,17 @@ tags:
   - "类脑计算"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SpikeStereoNet: 面向 Spike 流的类脑双目深度估计框架
 
-**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lPMPFeioCZ](https://openreview.net/forum?id=lPMPFeioCZ)  
 **代码**: https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet  
 **领域**: 深度、法线与立体  
-**关键词**: Spike 相机, 双目深度估计, 脉冲神经网络, 迭代细化, 类脑计算
+**关键词**: Spike 相机, 双目深度估计, 脉冲神经网络, 迭代细化, 类脑计算  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/)  
 
 ## 一句话总结
 本文提出 SpikeStereoNet，直接从一对原始 spike 流（脉冲相机输出的二值高频流）估计双目深度，用一个三层循环脉冲神经网络（RSNN）作为迭代细化算子反复更新视差，并配套发布了大规模合成与真实 spike 双目数据集，在两个数据集上都超过现有 frame-based / event-based 立体匹配方法，且在仅用 10% 训练数据时仍保持高精度。

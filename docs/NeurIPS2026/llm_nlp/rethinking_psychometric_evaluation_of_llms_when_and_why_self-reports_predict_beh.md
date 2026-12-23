@@ -13,17 +13,17 @@ tags:
   - "上下文启动"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.12730](https://arxiv.org/abs/2606.12730)  
 **论文**: [https://arxiv.org/abs/2606.12730](https://arxiv.org/abs/2606.12730)  
 **领域**: LLM 其他  
-**关键词**: 心理测量评测, 计划行为理论, 大五人格, 自评与行为解耦, 上下文启动
+**关键词**: 心理测量评测, 计划行为理论, 大五人格, 自评与行为解耦, 上下文启动  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
 
 ## 一句话总结
 通过构建框架粒度、会话上下文与身份诱导的 $2 \times 2 \times 2$ 阶乘实验，揭示大语言模型心理测量自评与下游行为仅在共享上下文及细粒度意图下具备预测力，跨会话泛化依赖任务特质且角色设定无法弥合解耦鸿沟。

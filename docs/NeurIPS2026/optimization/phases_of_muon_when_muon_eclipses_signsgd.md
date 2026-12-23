@@ -13,17 +13,17 @@ tags:
   - "学习率缩放律"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Phases of Muon: When Muon Eclipses SignSGD
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09552](https://arxiv.org/abs/2605.09552)  
 **OpenReview**: [https://openreview.net/forum?id=iXZjCLrCHW](https://openreview.net/forum?id=iXZjCLrCHW)  
 **领域**: 优化/理论  
-**关键词**: Muon优化器, SignSVD, SignSGD, 随机矩阵理论, 学习率缩放律
+**关键词**: Muon优化器, SignSVD, SignSGD, 随机矩阵理论, 学习率缩放律  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/)  
 
 ## 一句话总结
 本文通过高维矩阵值线性回归模型与随机矩阵理论推导了谱优化器（SignSVD/Muon）和对角优化器（SignSGD/Adam）的精确确定性风险动力学，揭示了大批次下的平方根谱预条件加速机制、临界批次效应以及幂律各向异性数据下的三阶段相图。

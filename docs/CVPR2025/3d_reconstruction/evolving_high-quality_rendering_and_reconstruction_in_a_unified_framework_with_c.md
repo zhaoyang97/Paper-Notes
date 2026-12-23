@@ -13,17 +13,17 @@ tags:
   - "统一框架"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evolving High-Quality Rendering and Reconstruction in a Unified Framework with Contribution-Adaptive Regularization
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00881](https://arxiv.org/abs/2503.00881)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 表面重建, 新视角合成, 贡献自适应正则化, 统一框架
+**关键词**: 3D高斯溅射, 表面重建, 新视角合成, 贡献自适应正则化, 统一框架  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "资源线性解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.27712](https://arxiv.org/abs/2610.27712)  
 **OpenReview**: [https://openreview.net/forum?id=rXxxRU7bET](https://openreview.net/forum?id=rXxxRU7bET)  
 **代码**: [https://github.com/mlvlab/RLSplat](https://github.com/mlvlab/RLSplat)  
 **领域**: 重建与渲染  
-**关键词**: 前馈 3D 高斯泼溅, 预算可控重建, 策略优化, 层级近邻注意力, 资源线性解码
+**关键词**: 前馈 3D 高斯泼溅, 预算可控重建, 策略优化, 层级近邻注意力, 资源线性解码  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/)  
 
 ## 一句话总结
 RLSplat 将预算可控的前馈 3D 高斯泼溅（FF3DGS）从「先密集预测再剪枝」重构为「按预算直接分配并局部精炼」，在全预算区间超越现有方法，并在低预算下实现最高 4.1 倍推理加速与 9.6 倍峰值显存下降。

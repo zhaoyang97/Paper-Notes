@@ -13,17 +13,17 @@ tags:
   - "seam detection"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pano360: Perspective to Panoramic Vision with Geometric Consistency
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.12013](https://arxiv.org/abs/2603.12013)  
 **代码**: [KiMomota/Pano360](https://github.com/KiMomota/Pano360)  
 **领域**: 重建与渲染  
-**关键词**: panorama stitching, 3D geometric consistency, transformer, multi-view alignment, seam detection
+**关键词**: panorama stitching, 3D geometric consistency, transformer, multi-view alignment, seam detection  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 
 ## 一句话总结
 

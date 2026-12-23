@@ -13,17 +13,17 @@ tags:
   - "基准数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Visual Query Localization in the 3D World
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01498](https://arxiv.org/abs/2605.01498)  
 **代码**: https://github.com/wuhengliangliang/3DVQL (有)  
 **领域**: 3D表示与场景理解  
-**关键词**: 视觉查询定位, 3D多模态, 点云-图像融合, 9DoF定位, 基准数据集
+**关键词**: 视觉查询定位, 3D多模态, 点云-图像融合, 9DoF定位, 基准数据集  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/)  
 
 ## 一句话总结
 把"视觉查询定位（VQL）"从 2D 视频搬到 3D 世界：作者构建了首个 3D 多模态 VQL 基准 **3DVQL**（2002 段序列、17 万帧、6.4K 响应轨迹、38 类、点云+RGB+深度三模态、逐帧 9DoF 框标注），并提出把 2D 特征沿视锥抬升进 3D 体素、再用深度注意力做点云-图像融合的 **LaF** 方法，在所有指标上显著超过基于 VQLoC 改造的多模态基线。

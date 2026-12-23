@@ -12,17 +12,17 @@ tags:
   - "合成转场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OmniShotCut: Holistic Relational Shot Boundary Detection with Shot-Query Transformer
 
-**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.24762](https://arxiv.org/abs/2604.24762)  
 **项目页**: [https://Omni-Shot-Cut.github.io](https://Omni-Shot-Cut.github.io)  
 **领域**: 视频理解  
-**关键词**: 镜头边界检测, 镜头查询Transformer, 关系预测, 顿挫跳切, 合成转场
+**关键词**: 镜头边界检测, 镜头查询Transformer, 关系预测, 顿挫跳切, 合成转场  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/)  
 
 ## 一句话总结
 OmniShotCut 将镜头边界检测（SBD）重塑为结构化关系预测任务，通过基于镜头查询的密集视频 Transformer 联合预测镜头时间范围、镜头内转场类型与跨镜头连续性关系，并借助自监督聚类驱动的全合成转场管线摆脱了对昂贵且模糊的人工标注的依赖。

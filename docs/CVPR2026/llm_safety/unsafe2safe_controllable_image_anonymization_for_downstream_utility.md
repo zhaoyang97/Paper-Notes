@@ -13,17 +13,17 @@ tags:
   - "下游任务保持"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unsafe2Safe: Controllable Image Anonymization for Downstream Utility
 
-**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28605](https://arxiv.org/abs/2603.28605)  
 **代码**: [https://see-ai-lab.github.io/unsafe2safe/](https://see-ai-lab.github.io/unsafe2safe/)  
 **领域**: 安全  
-**关键词**: 图像匿名化、隐私保护、扩散编辑、VLM检查、下游任务保持
+**关键词**: 图像匿名化、隐私保护、扩散编辑、VLM检查、下游任务保持  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/)  
 
 ## 一句话总结
 

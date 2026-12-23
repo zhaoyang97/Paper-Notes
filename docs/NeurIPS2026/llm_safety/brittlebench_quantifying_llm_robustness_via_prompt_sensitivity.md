@@ -13,17 +13,17 @@ tags:
   - "脆性量化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BrittleBench: Quantifying LLM Robustness via Prompt Sensitivity
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.13285](https://arxiv.org/abs/2603.13285)  
 **代码**: [https://github.com/facebookresearch/Brittlebench](https://github.com/facebookresearch/Brittlebench)  
 **领域**: 安全  
-**关键词**: 提示词敏感性, 大语言模型鲁棒性, 方差分解, 元评测, 脆性量化
+**关键词**: 提示词敏感性, 大语言模型鲁棒性, 方差分解, 元评测, 脆性量化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/)  
 
 ## 一句话总结
 针对现有静态基准将任务难度与提示词表层敏感性混为一谈的缺陷，本文提出了基于方差分解的 LLM 鲁棒性元评测框架 Brittlebench，构建了四大类保义扰动分类学，揭示了表层微扰可致模型平均准确率下降高达 21%、单次微扰在 63% 情况下重排榜单，且提示敏感性占据模型总方差高达 50%。

@@ -13,16 +13,16 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dense Process Supervision for Search Agents via Fact Utility Estimation
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/](https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1050/)  
 **领域**: 医疗 LLM  
-**关键词**: 检索智能体, 过程监督, 事实效用估计, 贝叶斯推断, 强化学习
+**关键词**: 检索智能体, 过程监督, 事实效用估计, 贝叶斯推断, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/](https://papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/)  
 
 ## 一句话总结
 针对搜索智能体强化学习中结果奖励信号稀疏且难以回溯中间步骤真实价值的局限，FactAgent 将交互历史显式解构为事实库，借助群体 rollout 统计进行贝叶斯效用估计与势能奖励塑形，以密集过程监督显著提升了多跳知识问答性能与检索精度。

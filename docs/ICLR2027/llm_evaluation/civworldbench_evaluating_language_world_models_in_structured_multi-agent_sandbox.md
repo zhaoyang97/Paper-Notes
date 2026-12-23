@@ -13,18 +13,18 @@ tags:
   - "评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/](https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.16450](https://arxiv.org/abs/2610.16450)  
 **OpenReview**: [https://openreview.net/forum?id=ZMiccB7An1](https://openreview.net/forum?id=ZMiccB7An1)  
 **代码**: [https://github.com/Leon-Francis/CivWorldBench](https://github.com/Leon-Francis/CivWorldBench)  
 **领域**: LLM评测  
-**关键词**: 语言世界模型, 多智能体沙盒, 干预预测, 隐状态推断, 评测基准
+**关键词**: 语言世界模型, 多智能体沙盒, 干预预测, 隐状态推断, 评测基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/](https://papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/)  
 
 ## 一句话总结
 本文基于开源策略游戏引擎 Freeciv 构建了多智能体语言世界模型评测基准 CivWorldBench（475 个世界、1,900 个决策点、18,499 条提示），在同一演化动力学下同步评测关联预测、隐状态信念推断与配对干预预测，并发现当前前沿模型擅长趋势外推但普遍缺乏因果模拟与效应幅度校准能力。

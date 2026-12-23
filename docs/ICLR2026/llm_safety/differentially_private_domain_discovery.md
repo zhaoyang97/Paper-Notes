@@ -13,17 +13,17 @@ tags:
   - "Top-k 选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Missing Mass for Differentially Private Domain Discovery
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yBpzF8hp3J](https://openreview.net/forum?id=yBpzF8hp3J)  
 **代码**: 见论文 Supplement（数据处理与实验代码）  
 **领域**: 安全  
-**关键词**: 差分隐私, 域发现, 缺失质量, 集合并, Top-k 选择
+**关键词**: 差分隐私, 域发现, 缺失质量, 集合并, Top-k 选择  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/)  
 
 ## 一句话总结
 本文把差分隐私"域发现"（从未知巨大字典里私有地挑出有信息量的高频项）的好坏，从"挑出多少个不同项（基数）"重新定义为"挑出多少质量（缺失质量 missing mass）"，并据此证明了一个简单可扩展的加权高斯机制（WGM）在 Zipf 分布数据上具有近最优的 $\ell_1$ 缺失质量保证、以及无分布假设的 $\ell_\infty$ 保证；再用"半预算先发现域、半预算跑已知域算法"的元算法把这套保证推广到私有 top-k 与 k-命中集，实验证明在六个真实数据集上与现有方法持平或更优。

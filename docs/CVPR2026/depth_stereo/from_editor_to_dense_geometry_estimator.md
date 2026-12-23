@@ -13,17 +13,17 @@ tags:
   - "DiT"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FE2E: From Editor to Dense Geometry Estimator
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/](https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.04338](https://arxiv.org/abs/2509.04338)  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 深度估计, 法线估计, 图像编辑模型, 扩散模型, DiT
+**关键词**: 深度估计, 法线估计, 图像编辑模型, 扩散模型, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/](https://papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/)  
 
 ## 一句话总结
 本文系统分析了图像编辑模型与生成模型在稠密几何估计任务中的微调行为差异，发现编辑模型具有天然的结构先验优势，并基于此提出 FE2E 框架，首次将 DiT 架构的图像编辑模型适配为深度和法线联合估计器，在零样本场景下大幅超越现有 SOTA（ETH3D 上 AbsRel 降低 35%）。

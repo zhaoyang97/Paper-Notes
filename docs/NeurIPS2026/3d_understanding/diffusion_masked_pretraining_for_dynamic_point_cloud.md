@@ -12,17 +12,17 @@ tags:
 - 时空表示学习
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diffusion Masked Pretraining for Dynamic Point Cloud
 
-**网页版**: [https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03639](https://arxiv.org/abs/2605.03639)  
 **OpenReview**: [https://openreview.net/forum?id=xFR59J1lic](https://openreview.net/forum?id=xFR59J1lic)  
 **领域**: 3D表示与场景理解  
 **关键词**: 动态点云、自监督预训练、扩散模型、位置泄漏、时空表示学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/)  
 
 ## 一句话总结
 针对动态点云自监督预训练中时空管中心位置泄漏及确定性运动回归导致的均值坍缩问题，提出扩散掩码预训练框架（DiMP），通过对掩码管中心进行扩散去噪阻断位置作弊，并引入分层时间步 DDPM 建模多模态帧间位移分布，在 4D 动作分割与点级语义分割上取得显著突破。

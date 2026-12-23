@@ -12,18 +12,18 @@ tags:
   - "贝叶斯推断"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SurvivalPFN: Amortizing Survival Prediction via In-Context Bayesian Inference
 
-**网页版**: [https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15488](https://arxiv.org/abs/2605.15488)  
 **OpenReview**: [https://openreview.net/forum?id=bJ348fNOVg](https://openreview.net/forum?id=bJ348fNOVg)  
 **代码**: [https://github.com/rgklab/SurvivalPFN](https://github.com/rgklab/SurvivalPFN)  
 **领域**: 其他  
 **关键词**: 生存分析, 先验数据拟合网络, 上下文学习, 贝叶斯推断, 表格基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/)  
 
 ## 一句话总结
 针对生存分析中右删失数据建模难、高度依赖特定算法假设与繁琐超参数调优的痛点，本文提出首个基于上下文贝叶斯推断的生存分析基础模型 SurvivalPFN，通过在大规模可辨识合成生存数据生成过程上离线预训练，仅需单次前向传播即可自适应输出校准且精准的个体后验生存分布。

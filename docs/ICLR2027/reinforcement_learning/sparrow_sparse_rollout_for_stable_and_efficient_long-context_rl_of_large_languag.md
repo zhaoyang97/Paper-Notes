@@ -13,17 +13,17 @@ tags:
   - "在线蒸馏"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.08446](https://arxiv.org/abs/2606.08446)  
 **代码**: [https://github.com/Infini-AI-Lab/Sparrow](https://github.com/Infini-AI-Lab/Sparrow)  
 **领域**: 强化学习  
-**关键词**: 稀疏采样, 长上下文强化学习, 稀疏注意力, 策略分布失配, 在线蒸馏
+**关键词**: 稀疏采样, 长上下文强化学习, 稀疏注意力, 策略分布失配, 在线蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/)  
 
 ## 一句话总结
 Sparrow 揭示了长上下文 RL 中稀疏采样崩溃的根源在于少数尾部 token 的稀疏-稠密分布失配，据此提出基于 5% 分位接受率的动态稀疏度调度与在线 LoRA 蒸馏（DistillSparse），在 Qwen3 思考模型（1.7B–14B）上实现 1.48×–2.41× 采样加速且保持与稠密训练一致的收敛表现。

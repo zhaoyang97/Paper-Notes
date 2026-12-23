@@ -13,17 +13,17 @@ tags:
   - "可学习性边界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learnability and Competition in High-Dimensional Multi-Component ICA
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.08552](https://arxiv.org/abs/2605.08552)  
 **OpenReview**: [https://openreview.net/forum?id=e3DQlvGOYa](https://openreview.net/forum?id=e3DQlvGOYa)  
 **领域**: 学习理论  
-**关键词**: 独立成分分析, 平均场理论, 高维在线 SGD, 正交化竞争, 可学习性边界
+**关键词**: 独立成分分析, 平均场理论, 高维在线 SGD, 正交化竞争, 可学习性边界  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/)  
 
 ## 一句话总结
 本文针对高维多成分在线独立成分分析（ICA）建立了渐近精确的平均场理论，推导出由联合经验测度 PDE 诱导的重叠矩阵封闭 ODE 系统，刻画了初始化驱动的「解耦」与「竞争」双相结构以及可恢复成分数随学习率离散跌落的阶梯（staircase）相变，并在合成数据与高光谱遥感数据上验证了轨迹与边界预测。

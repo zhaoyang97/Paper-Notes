@@ -13,18 +13,18 @@ tags:
   - "多智能体基准生成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RoboWits: Unexpected Challenges for Robotic Creative Problem Solving
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30326](https://arxiv.org/abs/2605.30326)  
 **OpenReview**: [https://openreview.net/forum?id=0dyy3qodV0](https://openreview.net/forum?id=0dyy3qodV0)  
 **代码**: [https://github.com/umass-embodied-agi/RoboWits](https://github.com/umass-embodied-agi/RoboWits)  
 **领域**: 机器人  
-**关键词**: 双臂机器人操作, 认知推理, 创造性工具使用, 意外挑战与策略适应, 多智能体基准生成
+**关键词**: 双臂机器人操作, 认知推理, 创造性工具使用, 意外挑战与策略适应, 多智能体基准生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/)  
 
 ## 一句话总结
 提出了首个针对双臂机器人创造性问题解决与意外挑战适应能力的评测基准 RoboWits，并设计了包含任务生成、变异与物理验证的多智能体生成管线，系统揭示了当前主流 VLA 和模块化规划器在几何、材料与装配深层认知推理上的脆弱性。

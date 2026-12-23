@@ -13,17 +13,17 @@ tags:
   - "数据效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Procedural Pretraining: Warming Up Language Models with Abstract Data
 
-**网页版**: [https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/](https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21725](https://arxiv.org/abs/2601.21725)  
 **代码**: 有  
 **领域**: LLM 预训练 / 数据中心 AI  
-**关键词**: 程序化数据, 预热预训练, 算法技能, 形式语言, 数据效率
+**关键词**: 程序化数据, 预热预训练, 算法技能, 形式语言, 数据效率  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/](https://papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/)  
 
 ## 一句话总结
 在标准语言/代码/数学预训练之前插入一段极轻量的"程序化数据"（形式语言、栈、元胞自动机等）"预热"，仅 0.1–0.3% 额外 token 就能稳定提升下游性能，并让模型用 55–86% 的原始数据复现同等 loss——是一种把"推理脚手架"和"知识"解耦的预训练策略。

@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Per-Gaussian Embedding-Based Deformation for Deformable 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.03613](https://arxiv.org/abs/2404.03613)  
 **代码**: [项目页面](https://jeongminb.github.io/e-d3dgs/)  
 **领域**: 重建与渲染  
 **关键词**: 可变形3DGS, 动态场景重建, 逐高斯嵌入, 粗细形变分解, 新视角合成  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

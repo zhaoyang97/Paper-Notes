@@ -13,17 +13,17 @@ tags:
   - "layout optimization"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diorama: Unleashing Zero-shot Single-view 3D Indoor Scene Modeling
 
-**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.19492](https://arxiv.org/abs/2411.19492)  
 **代码**: [https://3dlg-hcvc.github.io/diorama/](https://3dlg-hcvc.github.io/diorama/)  
 **领域**: 重建与渲染  
-**关键词**: zero-shot 3D scene modeling, CAD retrieval, scene graph, pose estimation, layout optimization
+**关键词**: zero-shot 3D scene modeling, CAD retrieval, scene graph, pose estimation, layout optimization  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/)  
 
 ## 一句话总结
 

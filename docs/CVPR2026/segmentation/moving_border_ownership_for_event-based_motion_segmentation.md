@@ -13,16 +13,16 @@ tags:
   - "零样本泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Moving Border Ownership for Event-based Motion Segmentation
 
-**网页版**: [https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_Moving_Border_Ownership_for_Event-based_Motion_Segmentation_CVPR_2026_paper.html)  
 **领域**: 语义分割  
-**关键词**: 事件相机, 运动分割, 边界归属, 合成数据, 零样本泛化
+**关键词**: 事件相机, 运动分割, 边界归属, 合成数据, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/)  
 
 ## 一句话总结
 这篇论文把事件相机的运动分割重新表述为「移动边界归属（moving border ownership）」预测——既检测运动边界，又判断边界哪一侧属于前景运动物体；用 Blender 合成数据做完美监督训练一个轻量的 time-surface + MobileNet + ConvLSTM 网络，纯合成训练即可零样本迁移到 EED / EVIMO1 / EVIMO2 / EMSMC 四个真实数据集，达到事件域 SOTA，并以 200 FPS 实时运行。

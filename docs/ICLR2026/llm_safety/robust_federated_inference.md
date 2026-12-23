@@ -13,17 +13,17 @@ tags:
   - "鲁棒聚合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Robust Federated Inference
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=47eKYCaBIV](https://openreview.net/forum?id=47eKYCaBIV)  
 **代码**: https://github.com/sacs-epfl/robust-federated-inference  
 **领域**: 安全  
-**关键词**: 联邦推理, 拜占庭鲁棒, 对抗训练, DeepSet, 鲁棒聚合
+**关键词**: 联邦推理, 拜占庭鲁棒, 对抗训练, DeepSet, 鲁棒聚合  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/)  
 
 ## 一句话总结
 本文首次形式化「鲁棒联邦推理」问题——多个本地模型的预测在服务器端被聚合，但其中最多 $f<n/2$ 个客户端的输出可能被任意篡改——并给出第一份鲁棒性分析：当聚合器是平均型时推导出可证认证，当聚合器是非线性神经网络时把问题转化为对抗学习，进而用 DeepSet + 对抗训练 + 推理时鲁棒平均的组合（DeepSet-TM）把最差情形准确率比现有鲁棒聚合方法提升 4.7–22.2 个百分点。

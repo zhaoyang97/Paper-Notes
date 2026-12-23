@@ -13,17 +13,17 @@ tags:
   - "LLM偏好"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Disambiguate First, Parse Later: Generating Interpretations for Ambiguity Resolution in Semantic Parsing
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18448](https://arxiv.org/abs/2502.18448)  
 **代码**: [github.com/saparina/disambiguate-then-parse](https://github.com/saparina/disambiguate-then-parse)  
 **领域**: LLM 其他  
 **关键词**: 歧义消解, 语义解析, Text-to-SQL, 自然语言解释, LLM偏好  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/)  
 
 ## 一句话总结
 

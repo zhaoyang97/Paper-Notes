@@ -12,17 +12,17 @@ tags:
   - "非线性分裂"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Empowering Decision Trees via Shape Function Branching
 
-**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19040](https://arxiv.org/abs/2510.19040)  
 **代码**: 未提供  
 **领域**: 可解释机器学习 / 决策树  
 **关键词**: 决策树, 形状函数, 可解释性, 表格数据, 非线性分裂  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/)  
 
 ## 一句话总结
 

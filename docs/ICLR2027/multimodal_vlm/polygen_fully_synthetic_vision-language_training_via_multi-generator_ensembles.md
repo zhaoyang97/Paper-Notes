@@ -13,17 +13,17 @@ tags:
   - "困难负样本挖掘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles
 
-**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.01370](https://arxiv.org/abs/2602.01370)  
 **OpenReview**: [https://openreview.net/forum?id=XmV6XsPvQr](https://openreview.net/forum?id=XmV6XsPvQr)  
 **领域**: 多模态 VLM  
-**关键词**: 全合成数据, 视觉语言模型, 多生成器集成, 对比学习, 困难负样本挖掘
+**关键词**: 全合成数据, 视觉语言模型, 多生成器集成, 对比学习, 困难负样本挖掘  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/)  
 
 ## 一句话总结
 PolyGen 通过将四个架构异构的文生图扩散模型组成「多样性专家 + 可识别性专家」集成，并结合程序化困难负样本与线性课程调度器进行对比预训练，在同等 50 万图像预算下较单一生成器的 SynthCLIP 基线取得 +19.0% 的综合多任务提升（$\Delta_{MTL}$），在组合推理基准上最高取得 +9.1% 的相对提升（$\Delta_{MTL}^{HN}$）。

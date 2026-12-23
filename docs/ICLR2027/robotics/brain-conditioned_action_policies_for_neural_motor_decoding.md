@@ -13,17 +13,17 @@ tags:
   - "因果推演解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Brain-Conditioned Action Policies for Neural Motor Decoding
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34561](https://arxiv.org/abs/2609.34561)  
 **OpenReview**: [https://openreview.net/forum?id=2rS4h4KlVA](https://openreview.net/forum?id=2rS4h4KlVA)  
 **领域**: 机器人/具身智能  
-**关键词**: 神经运动解码, 脑机接口, 视觉-语言-动作模型, 神经-语言对齐, 因果推演解码
+**关键词**: 神经运动解码, 脑机接口, 视觉-语言-动作模型, 神经-语言对齐, 因果推演解码  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/)  
 
 ## 一句话总结
 BrainVLA 通过将神经放电信号与语言指令表示进行对比对齐，把神经活动接入经任务微调的预训练 VLA 策略（OpenVLA-OFT），在 7-DoF 人类机械臂（D1）与 2-DoF 灵长类手指控制（D2）的跨会话零样本因果推演解码中分别取得 0.65 / 0.46 的 $R^2$ 与 77% / 100% 的任务成功率，显著超越 POYO、NDT3、NoMAD 等神经解码基线。

@@ -12,16 +12,16 @@ tags:
 - 参数稳定性
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Avoiding Obfuscation with Prover-Estimator Debate
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.13609](https://arxiv.org/abs/2506.13609)  
 **领域**: LLM对齐  
-**关键词**: 可扩展监督、AI辩论、混淆论据问题、证明者-估计者辩论、参数稳定性
+**关键词**: 可扩展监督、AI辩论、混淆论据问题、证明者-估计者辩论、参数稳定性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/)  
 
 ## 一句话总结
 针对递归AI辩论中不诚实辩手通过构造复杂子问题制造“混淆论据”导致诚实对手无法反驳的根本缺陷，提出了非对称的“证明者-估计者”辩论协议与 $\rho$-稳定性条件，证明了在无需计算力压制对手的前提下诚实辩手可在近似 Stackelberg 均衡中以极大概率获胜。

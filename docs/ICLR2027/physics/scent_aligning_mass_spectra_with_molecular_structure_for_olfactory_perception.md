@@ -13,18 +13,18 @@ tags:
   - "气味预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.27009](https://arxiv.org/abs/2605.27009)  
 **OpenReview**: [https://openreview.net/forum?id=ADFQP64zux](https://openreview.net/forum?id=ADFQP64zux)  
 **代码**: [https://github.com/Celestezzz/SCENT](https://github.com/Celestezzz/SCENT)  
 **领域**: 物理/科学计算  
-**关键词**: 计算嗅觉, 电子电离质谱, 跨模态对比学习, 分子表征, 气味预测
+**关键词**: 计算嗅觉, 电子电离质谱, 跨模态对比学习, 分子表征, 气味预测  
+**网页版**: [https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/)  
 
 ## 一句话总结
 本文提出跨模态对比学习框架 SCENT，在训练阶段将直接电子电离质谱（EI-MS）表征与冻结的预训练分子结构表征对齐，从而在推理时仅依赖秒级采集的原始质谱即可在 GS-LF 气味预测上达到 89.99% Micro-AUC，显著超越纯质谱基线并逼近结构模型表现。

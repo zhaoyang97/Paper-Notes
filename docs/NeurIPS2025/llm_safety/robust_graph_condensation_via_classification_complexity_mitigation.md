@@ -13,17 +13,17 @@ tags:
   - "图神经网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Robust Graph Condensation via Classification Complexity Mitigation
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26451](https://arxiv.org/abs/2510.26451)  
 **代码**: [GitHub](https://github.com/RingBDStack/MRGC)  
 **领域**: 安全  
-**关键词**: 图凝缩, 对抗鲁棒性, 分类复杂度, 流形学习, 图神经网络
+**关键词**: 图凝缩, 对抗鲁棒性, 分类复杂度, 流形学习, 图神经网络  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/)  
 
 ## 一句话总结
 

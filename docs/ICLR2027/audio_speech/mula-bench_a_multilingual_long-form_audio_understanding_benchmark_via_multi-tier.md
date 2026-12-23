@@ -13,18 +13,18 @@ tags:
   - "时间定位"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MuLA-Bench: A Multilingual Long-Form Audio Understanding Benchmark via Multi-Tier Auditing
 
-**网页版**: [https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.23416](https://arxiv.org/abs/2609.23416)  
 **OpenReview**: [https://openreview.net/forum?id=Hx3GpkaQ5T](https://openreview.net/forum?id=Hx3GpkaQ5T)  
 **代码**: [https://github.com/QwenLM/Omnilingua-Bench/tree/main/MuLA-Bench](https://github.com/QwenLM/Omnilingua-Bench/tree/main/MuLA-Bench)  
 **领域**: 音频/语音  
-**关键词**: 长音频理解、多语言评测基准、声学证据 grounding、多层审计、时间定位
+**关键词**: 长音频理解、多语言评测基准、声学证据 grounding、多层审计、时间定位  
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/)  
 
 ## 一句话总结
 本文构建了覆盖 16 种原生语言、8 大领域、1,769 段真实长音频（总计 1,377.9 小时）和 5,038 道开放式问答的 MuLA-Bench，通过“语义均衡分配 + 自然声学保留”的双轨设计与多层自动化/专家审计，揭示了 10 个音频语言模型在条件化语言难度、操作依赖的声学-语义鸿沟以及物理时钟定位上的系统性失效。

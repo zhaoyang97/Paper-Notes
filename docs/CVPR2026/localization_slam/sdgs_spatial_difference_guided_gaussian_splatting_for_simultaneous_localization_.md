@@ -13,17 +13,17 @@ tags:
   - "运动去模糊"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SDGS: Spatial Difference Guided Gaussian Splatting for Simultaneous Localization and 3D Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_SDGS_Spatial_Difference_Guided_Gaussian_Splatting_for_Simultaneous_Localization_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 高斯泼溅SLAM, 稀疏边缘描述子, 距离变换位姿估计, 混合像素传感器, 运动去模糊
+**关键词**: 高斯泼溅SLAM, 稀疏边缘描述子, 距离变换位姿估计, 混合像素传感器, 运动去模糊  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/)  
 
 ## 一句话总结
 SDGS 用稀疏边缘（spatial difference）作为描述子、把它表示成细长的 3D 高斯椭球，通过"渲染边缘 ↔ 输入边缘"的距离变换对齐来在线估计 6-DoF 位姿，再借助混合像素传感器的高帧率差分信号做互斥监督去模糊，最终在极端高速运动（传统 RGB 方法全失败）下仍能稳健跟踪并重建清晰稠密场景。

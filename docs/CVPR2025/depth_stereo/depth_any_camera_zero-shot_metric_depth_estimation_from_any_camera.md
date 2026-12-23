@@ -13,17 +13,17 @@ tags:
   - "等距矩形投影"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Depth Any Camera: Zero-Shot Metric Depth Estimation from Any Camera
 
-**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.02464](https://arxiv.org/abs/2501.02464)  
 **代码**: [https://yuliangguo.github.io/depth-any-camera](https://yuliangguo.github.io/depth-any-camera)  
 **领域**: 深度、法线与立体  
-**关键词**: 度量深度估计, 零样本泛化, 鱼眼相机, 全景相机, 等距矩形投影
+**关键词**: 度量深度估计, 零样本泛化, 鱼眼相机, 全景相机, 等距矩形投影  
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/)  
 
 ## 一句话总结
 

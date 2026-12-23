@@ -13,18 +13,18 @@ tags:
   - "协同演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Procedural Memory Distillation: Online Reflection for Self-Improving Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01480](https://arxiv.org/abs/2607.01480)  
 **OpenReview**: [https://openreview.net/forum?id=yghv7C3L8K](https://openreview.net/forum?id=yghv7C3L8K)  
 **论文**: [https://arxiv.org/abs/2607.01480](https://arxiv.org/abs/2607.01480)  
 **领域**: 模型压缩  
-**关键词**: 程序性记忆, 在线反思, 自蒸馏, 强化学习, 协同演化
+**关键词**: 程序性记忆, 在线反思, 自蒸馏, 强化学习, 协同演化  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/)  
 
 ## 一句话总结
 针对可验证奖励强化学习（RLVR）与自蒸馏仅依赖单轮局部反馈、无法积累跨轮经验的问题，本文提出程序性记忆蒸馏（PMD），在训练期构建经验-洞察-行为三级记忆并与策略协同演化，通过自教师将反思知识逆向KL蒸馏入模型权重，实现推理期零外部记忆依赖的原生自提升。

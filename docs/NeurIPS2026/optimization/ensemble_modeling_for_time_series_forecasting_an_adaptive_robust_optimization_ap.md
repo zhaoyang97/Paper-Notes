@@ -13,17 +13,17 @@ tags:
   - "模型漂移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Ensemble Modeling for Time Series Forecasting: an Adaptive Robust Optimization Approach
 
-**网页版**: [https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2304.04308](https://arxiv.org/abs/2304.04308)  
 **代码**: [https://github.com/leobix/hurricast](https://github.com/leobix/hurricast)  
 **领域**: 优化/理论  
-**关键词**: 时间序列预测, 集成学习, 自适应鲁棒优化, 仿射决策规则, 模型漂移
+**关键词**: 时间序列预测, 集成学习, 自适应鲁棒优化, 仿射决策规则, 模型漂移  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/)  
 
 ## 一句话总结
 提出基于自适应鲁棒优化（ARO）的时间序列线性集成方法，通过将时变集成权重建模为对历史误差窗口的仿射决策规则，并利用等价对偶定理将其转化为可高效求解的正则化回归，显著提升模型漂移场景下的预测精度与风险控制能力。

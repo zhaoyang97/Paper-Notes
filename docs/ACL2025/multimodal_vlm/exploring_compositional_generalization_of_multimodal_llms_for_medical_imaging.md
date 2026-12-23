@@ -14,19 +14,19 @@ tags:
   - "泛化分析"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exploring Compositional Generalization of Multimodal LLMs for Medical Imaging
 
-**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/](https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.20070](https://arxiv.org/abs/2412.20070)  
 **代码**: [https://github.com/FreedomIntelligence/Med-MAT](https://github.com/FreedomIntelligence/Med-MAT)  
 **作者**: Zhenyang Cai, Junying Chen, Rongsheng Wang, Weihong Wang, Yonglin Deng, Dingjie Song, Yize Chen, Zixu Zhang, Benyou Wang  
 **机构**: The Chinese University of Hong Kong, Shenzhen  
 **领域**: 多模态大模型 / 医学影像  
-**关键词**: 组合泛化, 多模态LLM, 医学影像, MAT-Triplet, 多任务训练, 泛化分析
+**关键词**: 组合泛化, 多模态LLM, 医学影像, MAT-Triplet, 多任务训练, 泛化分析  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/](https://papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/)  
 
 ## 一句话总结
 

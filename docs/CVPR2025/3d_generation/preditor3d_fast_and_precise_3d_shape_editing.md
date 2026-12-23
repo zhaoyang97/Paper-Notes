@@ -13,17 +13,17 @@ tags:
   - "Mesh编辑"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PrEditor3D: Fast and Precise 3D Shape Editing
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06592](https://arxiv.org/abs/2412.06592)  
 **代码**: [项目页面](https://ziyaerkoc.com/preditor3d)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D编辑, 免训练, 多视图扩散, 3D分割, Mesh编辑
+**关键词**: 3D编辑, 免训练, 多视图扩散, 3D分割, Mesh编辑  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/)  
 
 ## 一句话总结
 

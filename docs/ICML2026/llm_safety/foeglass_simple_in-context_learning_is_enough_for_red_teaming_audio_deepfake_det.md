@@ -13,17 +13,17 @@ tags:
   - "多样性反馈"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FoeGlass: Simple In-Context Learning Is Enough for Red Teaming Audio Deepfake Detectors
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.05101](https://arxiv.org/abs/2606.05101)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 音频深伪检测、红队、In-Context Learning、TTS 攻击、多样性反馈
+**关键词**: 音频深伪检测、红队、In-Context Learning、TTS 攻击、多样性反馈  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/)  
 
 ## 一句话总结
 FoeGlass 把"用 LLM 红队 LLM"的思路搬到音频深伪检测（ADD）上：不微调 LLM，仅通过 in-context learning + 真实度/多样性双反馈，让黑盒 reasoning LLM 自动写 TTS prompt 去骗 ADD，cold start 即可把现有 ADD 的 FNR（假阴率）从 0% 拉到最高 96%，且攻击在 8 个 ADD 之间高度可迁移。

@@ -7,12 +7,10 @@ tags:
   - "自监督学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LayerLock: Non-collapsing Representation Learning with Progressive Freezing
-
-**网页版**: [https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/)  
 
 ## 论文信息
 - **会议**: ICCV 2025
@@ -21,6 +19,7 @@ tags:
 - **机构**: Google DeepMind, University of Oxford
 - **领域**: 3D视觉 / 自监督表征学习
 - **关键词**: 自监督学习, 视频表征, 渐进冻结, 潜变量预测, Masked Auto-Encoding, V-JEPA
+- **网页版**: [https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/)
 
 ## 一句话总结
 提出 LayerLock，一种通过渐进式冻结网络层并动态切换预测目标（从像素到越来越深的中间层特征）的自监督视频表征学习方法，兼具像素预测的稳定性和潜变量预测的高效语义捕获能力，用于训练高达 4B 参数的视频模型。

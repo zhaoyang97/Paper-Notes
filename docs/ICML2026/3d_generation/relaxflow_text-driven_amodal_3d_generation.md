@@ -13,17 +13,17 @@ tags:
   - "双分支流模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RelaxFlow: Text-Driven Amodal 3D Generation
 
-**网页版**: [https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.05425](https://arxiv.org/abs/2603.05425)  
 **代码**: https://github.com/viridityzhu/RelaxFlow  
 **领域**: 3D生成与编辑  
-**关键词**: amodal 3D生成, 文本驱动, 训练免调, 低通松弛, 双分支流模型
+**关键词**: amodal 3D生成, 文本驱动, 训练免调, 低通松弛, 双分支流模型  
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/)  
 
 ## 一句话总结
 RelaxFlow 把"用文字补全被遮挡 3D 物体"形式化为一个**双目标控制粒度解耦**问题，提出训练免调的双分支推理框架——观察分支保持像素级硬约束、语义先验分支用"多先验共识 + 注意力 logit 高斯模糊"实现低通松弛——并从理论上证明这一松弛等价于对生成向量场做低通滤波，从而在 SAM3D / TRELLIS 等 SOTA 上把 Point-FID 从 100.38 降到 81.11。

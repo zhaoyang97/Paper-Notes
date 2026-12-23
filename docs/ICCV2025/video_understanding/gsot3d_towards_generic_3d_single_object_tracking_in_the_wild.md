@@ -14,17 +14,17 @@ tags:
   - "9DoF"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GSOT3D: Towards Generic 3D Single Object Tracking in the Wild
 
-**网页版**: [https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02129](https://arxiv.org/abs/2412.02129)  
 **代码**: [ailovejinx/GSOT3D](https://github.com/ailovejinx/GSOT3D)  
 **领域**: 视频理解  
-**关键词**: 3D单目标跟踪, 通用跟踪, 点云, 多模态, 基准数据集, 9DoF
+**关键词**: 3D单目标跟踪, 通用跟踪, 点云, 多模态, 基准数据集, 9DoF  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/)  
 
 ## 一句话总结
 

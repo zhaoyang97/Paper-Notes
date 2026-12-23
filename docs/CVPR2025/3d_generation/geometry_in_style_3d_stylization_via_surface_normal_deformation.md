@@ -13,17 +13,17 @@ tags:
   - "可微分几何"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometry in Style: 3D Stylization via Surface Normal Deformation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23241](https://arxiv.org/abs/2503.23241)  
 **代码**: [https://threedle.github.io/geometry-in-style](https://threedle.github.io/geometry-in-style)  
 **领域**: 3D生成与编辑  
-**关键词**: 网格风格化, 表面法线, ARAP变形, 文本驱动3D编辑, 可微分几何
+**关键词**: 网格风格化, 表面法线, ARAP变形, 文本驱动3D编辑, 可微分几何  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/)  
 
 ## 一句话总结
 

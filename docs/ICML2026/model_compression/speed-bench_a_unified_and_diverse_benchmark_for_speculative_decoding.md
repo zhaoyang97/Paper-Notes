@@ -13,17 +13,17 @@ tags:
   - "生产引擎"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding
 
-**网页版**: [https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/](https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.09557](https://arxiv.org/abs/2604.09557)  
 **代码**: HuggingFace 数据集已开源（论文脚注 1）  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 投机解码, 推理加速, 评测基准, 吞吐-时延, 生产引擎
+**关键词**: 投机解码, 推理加速, 评测基准, 吞吐-时延, 生产引擎  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/](https://papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/)  
 
 ## 一句话总结
 SPEED-Bench 是一个面向投机解码（Speculative Decoding, SD）的统一基准，它通过 *Qualitative split*（最大化语义多样性的 880 条样本）与 *Throughput split*（按 1k–32k 输入长度桶组织、覆盖三档熵的大批量数据）配合一套对接 vLLM / TensorRT-LLM / SGLang 的测量框架，揭示了过去 SD 论文里被"小数据 + 单批 + HuggingFace"评测掩盖的真实部署行为。

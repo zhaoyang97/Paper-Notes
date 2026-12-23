@@ -13,17 +13,17 @@ tags:
   - "置信度引导采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.28543](https://arxiv.org/abs/2610.28543)  
 **OpenReview**: [https://openreview.net/forum?id=HT2l0P1E04](https://openreview.net/forum?id=HT2l0P1E04)  
 **领域**: Reasoning  
-**关键词**: 离散扩散模型, 候选集扩散, 二值对称扩散, 逻辑与规划推理, 置信度引导采样
+**关键词**: 离散扩散模型, 候选集扩散, 二值对称扩散, 逻辑与规划推理, 置信度引导采样  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/)  
 
 ## 一句话总结
 本文提出二值离散扩散（Binary Discrete Diffusion），将每个位置的噪声状态表示为词表上的候选词元集合（二值成员向量），在 $O(V)$ 计算复杂度下支持推理过程中的假设消除与恢复，在 Sudoku-Extreme、Boxoban 和图四着色等逻辑规划任务上持续超越掩码与均匀扩散基线，且在无条件语言建模上保持竞争力。

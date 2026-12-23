@@ -12,17 +12,17 @@ tags:
   - "重排序"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction
 
-**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/](https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.10866](https://arxiv.org/abs/2612.10866)  
 **代码**: [https://github.com/FFFFFFUN/ReLI](https://github.com/FFFFFFUN/ReLI)  
 **领域**: 信息检索/RAG  
 **关键词**: 视觉文档检索、晚期交互、稀疏自编码器、重排序  
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/](https://papernotes.org/AAAI2027/information_retrieval/efficient_yet_effective_visual_document_retrieval_via_plug-and-play_reconstructi/)  
 
 ## 一句话总结
 

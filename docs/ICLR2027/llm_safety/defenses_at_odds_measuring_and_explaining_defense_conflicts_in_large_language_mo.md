@@ -13,17 +13,17 @@ tags:
   - "机器遗忘"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.14514](https://arxiv.org/abs/2605.14514)  
 **OpenReview**: [https://openreview.net/forum?id=S3yiqSxOXG](https://openreview.net/forum?id=S3yiqSxOXG)  
 **领域**: LLM 安全  
-**关键词**: 防御冲突, 顺序防御部署, 表征方向兼容性, 激活干预, 机器遗忘
+**关键词**: 防御冲突, 顺序防御部署, 表征方向兼容性, 激活干预, 机器遗忘  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/)  
 
 ## 一句话总结
 本文提出顺序防御兼容性评测框架 ConflictEval，在安全、隐私与公平三个风险维度的 144 组有序防御组合中揭示了普遍且异质的防御冲突，并通过激活干预发现后续防御在风险相关方向上抵消前序防御表征变化是一条关键冲突通路，进而提出冲突触发方向保持正则化方法 CTDR，在 6 组冲突案例中几乎完全消除前序防护退化并保留 96.9% 以上后续防御收益。

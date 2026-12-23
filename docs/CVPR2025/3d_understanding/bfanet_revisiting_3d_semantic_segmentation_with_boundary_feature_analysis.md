@@ -13,17 +13,17 @@ tags:
   - "分割误差分类"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BFANet: Revisiting 3D Semantic Segmentation with Boundary Feature Analysis
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12539](https://arxiv.org/abs/2503.12539)  
 **代码**: [https://github.com/weiguangzhao/BFANet](https://github.com/weiguangzhao/BFANet)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D语义分割, 边界特征分析, 八叉树, 注意力机制, 分割误差分类
+**关键词**: 3D语义分割, 边界特征分析, 八叉树, 注意力机制, 分割误差分类  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/)  
 
 ## 一句话总结
 从错误分析角度重新审视3D语义分割，将分割误差分为四类（区域分类/位移/合并/误响应）并设计对应评估指标，提出BFANet通过边界-语义解耦模块和实时边界伪标签计算增强边界感知，在ScanNet200测试集上达到36.0 mIoU（不含辅助数据训练的最高成绩）。

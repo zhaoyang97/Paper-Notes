@@ -13,17 +13,17 @@ tags:
   - "FOFC"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Hessian Rank Constraint for Learning Structure of Nonlinear Latent Variable Models
 
-**网页版**: [https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24241](https://arxiv.org/abs/2609.24241)  
 **OpenReview**: [https://openreview.net/forum?id=CRO4nTqblR](https://openreview.net/forum?id=CRO4nTqblR)  
 **领域**: 因果推理  
-**关键词**: 隐变量因果发现, 交叉海森秩约束, 非线性测量模型, 秩约束, FOFC
+**关键词**: 隐变量因果发现, 交叉海森秩约束, 非线性测量模型, 秩约束, FOFC  
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/)  
 
 ## 一句话总结
 本文提出交叉海森秩约束（HRC），利用观测变量边际对数密度的交叉海森矩阵秩刻画非线性隐变量模型中的最小隐 d-分离集维度，并将其接入 FOFC 聚类与 PC 搜索以实现隐变量定位及隐变量间因果结构（至马尔可夫等价类）的恢复，在五类非线性机制上取得 0.974 平均 F1（强于现有基线 0.442）。

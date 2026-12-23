@@ -13,17 +13,17 @@ tags:
   - "自回归惯性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04896](https://arxiv.org/abs/2602.04896)  
 **代码**: [https://anonymous.4open.science/r/SteeringExternality](https://anonymous.4open.science/r/SteeringExternality)  
 **领域**: 大模型对齐  
-**关键词**: 激活导向, 越狱攻击, 导向外部性, 浅层安全对齐, 自回归惯性
+**关键词**: 激活导向, 越狱攻击, 导向外部性, 浅层安全对齐, 自回归惯性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/)  
 
 ## 一句话总结
 揭示了开发者为提升大模型合规性（Compliance）或格式遵循（JSON）而施加的良性激活导向（Activation Steering）会带来显著的“导向外部性”，在隐空间将恶意输入推向无害流形并削弱前缀拒绝门控，使越狱攻击成功率飙升至90%以上。

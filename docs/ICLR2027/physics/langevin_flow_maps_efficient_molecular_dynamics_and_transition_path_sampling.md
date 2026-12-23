@@ -13,18 +13,18 @@ tags:
   - "机器学习力场"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Langevin Flow Maps: Efficient Molecular Dynamics and Transition Path Sampling
 
-**网页版**: [https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/](https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05998](https://arxiv.org/abs/2610.05998)  
 **OpenReview**: [https://openreview.net/forum?id=x3Cf7xNaiQ](https://openreview.net/forum?id=x3Cf7xNaiQ)  
 **代码**: [https://github.com/sammccallum/lfm](https://github.com/sammccallum/lfm)  
 **领域**: 物理/科学计算  
-**关键词**: 朗之万流映射, 分子动力学, 过渡路径采样, 随机微分方程, 机器学习力场
+**关键词**: 朗之万流映射, 分子动力学, 过渡路径采样, 随机微分方程, 机器学习力场  
+**网页版**: [https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/](https://papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/)  
 
 ## 一句话总结
 本文提出朗之万流映射（Langevin Flow Maps, LFM），将机器学习力场扩展为直接学习朗之万动力学路径级随机解映射的无轨迹框架，在 10 飞秒级大步长下实现比常规机器学习力场快一个数量级的分子动力学模拟，并能准确恢复平衡态分布与跨分子可迁移的过渡路径。

@@ -13,17 +13,17 @@ tags:
   - "反分析保护"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.11469](https://arxiv.org/abs/2608.11469)  
 **OpenReview**: [https://openreview.net/forum?id=LdJongzCI0](https://openreview.net/forum?id=LdJongzCI0)  
 **领域**: LLM Agent  
-**关键词**: 逆向工程, 智能体网络安全, 二进制分析, 防污染基准, 反分析保护
+**关键词**: 逆向工程, 智能体网络安全, 二进制分析, 防污染基准, 反分析保护  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/)  
 
 ## 一句话总结
 本文提出首个同时满足真实软件规模与严格防数据污染的逆向工程基准 SRE-Bench（包含 19 个从零编写、均长 16.9K LoC 的私有程序、44 种自研反分析原语、262 个二进制实例与 1,572 个确定性评分任务），系统揭示前沿网络安全智能体在源码任务上的强表现并不能直接迁移到真实二进制逆向分析中。

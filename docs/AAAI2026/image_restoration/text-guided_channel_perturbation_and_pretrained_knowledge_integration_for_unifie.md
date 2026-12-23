@@ -13,17 +13,17 @@ tags:
   - "预训练知识"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Text-Guided Channel Perturbation and Pretrained Knowledge Integration for Unified Multi-Modality Image Fusion
 
-**网页版**: [https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12432](https://arxiv.org/abs/2511.12432)  
 **代码**: 待确认  
 **领域**: 图像恢复  
-**关键词**: 多模态图像融合, 统一模型, 通道扰动, CLIP文本引导, 预训练知识
+**关键词**: 多模态图像融合, 统一模型, 通道扰动, CLIP文本引导, 预训练知识  
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/)  
 
 ## 一句话总结
 提出 UP-Fusion 统一多模态图像融合框架，通过语义感知通道剪枝 (SCPM)、几何仿射调制 (GAM) 和 CLIP 文本引导通道扰动 (TCPM) 三个模块，用单组权重（仅在红外-可见光数据上训练）同时处理 IVIF 和医学图像融合，在两类任务上均达到 SOTA。

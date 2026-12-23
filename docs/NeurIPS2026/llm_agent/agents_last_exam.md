@@ -13,18 +13,18 @@ tags:
   - "确定性验证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Agents' Last Exam
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/](https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05405](https://arxiv.org/abs/2606.05405)  
 **论文**: [https://arxiv.org/abs/2606.05405](https://arxiv.org/abs/2606.05405)  
 **代码**: [https://github.com/agents-last-exam/ale](https://github.com/agents-last-exam/ale)  
 **领域**: LLM Agent  
-**关键词**: 智能体评测, 计算机使用智能体 (CUA), 真实工业工作流, 长程规划, 确定性验证
+**关键词**: 智能体评测, 计算机使用智能体 (CUA), 真实工业工作流, 长程规划, 确定性验证  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/](https://papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/)  
 
 ## 一句话总结
 联合 250 多位行业专家构建了覆盖 13 个行业大类、55 个细分子领域的万级真实工业工作流评测基准 ALE，揭示出主流前沿通用计算机使用智能体在最难工业任务上的全通过率低于 1%。

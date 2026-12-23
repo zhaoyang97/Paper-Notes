@@ -13,17 +13,17 @@ tags:
   - "几何条件算子"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning to Solve PDEs on Neural Shape Representations
 
-**网页版**: [https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.21311](https://arxiv.org/abs/2512.21311)  
 **代码**: [项目主页](https://welschinger.github.io/Learning-to-Solve-PDEs-on-Neural-Shape-Representations/)  
 **领域**: 物理/科学计算  
-**关键词**: 表面PDE、Closest Point Method、神经隐式表面、可微求解器、几何条件算子
+**关键词**: 表面PDE、Closest Point Method、神经隐式表面、可微求解器、几何条件算子  
+**网页版**: [https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/)  
 
 ## 一句话总结
 本文把经典 Closest Point Method（CPM）里最关键的"法向延拓"步骤用一个轻量、几何条件化的神经算子学出来，从而**直接在神经表面表示（SNS / SDF / 占据场 / 点云 / Gaussian Splatting）上求解表面 PDE**，无需抽 mesh、无需逐实例优化，且全程可微——只在单个示例形状（Spike）上训练一次就能泛化到未见形状、拓扑和输入函数，精度与 CPM 相当。

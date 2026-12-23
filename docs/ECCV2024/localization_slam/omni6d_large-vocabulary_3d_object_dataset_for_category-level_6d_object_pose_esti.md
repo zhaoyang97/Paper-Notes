@@ -13,17 +13,17 @@ tags:
   - "benchmark"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Omni6D: Large-Vocabulary 3D Object Dataset for Category-Level 6D Object Pose Estimation
 
-**网页版**: [https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.18261](https://arxiv.org/abs/2409.18261)  
 **代码**: 有（数据集公开）  
 **领域**: 几何匹配与定位  
-**关键词**: 6D Pose Estimation, Category-Level, Large-Vocabulary Dataset, Symmetry-Aware Metric, benchmark
+**关键词**: 6D Pose Estimation, Category-Level, Large-Vocabulary Dataset, Symmetry-Aware Metric, benchmark  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)  
 
 ## 一句话总结
 

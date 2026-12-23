@@ -13,17 +13,17 @@ tags:
   - "超越数论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture
 
-**网页版**: [https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.16993](https://arxiv.org/abs/2610.16993)  
 **OpenReview**: [https://openreview.net/forum?id=NudM6zc90a](https://openreview.net/forum?id=NudM6zc90a)  
 **领域**: 图学习  
-**关键词**: 图神经网络表达力, Weisfeiler-Leman 测试, Schanuel 猜想, 有理权重, 超越数论
+**关键词**: 图神经网络表达力, Weisfeiler-Leman 测试, Schanuel 猜想, 有理权重, 超越数论  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/)  
 
 ## 一句话总结
 本文在超越数论著名猜想 Schanuel 猜想成立的条件下，证明了仅使用常数深度、内部维度为 1 和简单有理（乃至整数）权重的聚合-组合图神经网络即可在所有图规模上统一匹配 1-WL 测试的节点级与图级表达力，并借助虚拟节点建立了指向受限 Schanuel 猜想的部分逆定理及高精度浮点实验验证。

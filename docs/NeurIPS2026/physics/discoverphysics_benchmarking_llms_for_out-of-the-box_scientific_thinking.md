@@ -13,16 +13,16 @@ tags:
   - "假说迭代"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking
 
-**网页版**: [https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26087](https://arxiv.org/abs/2605.26087)  
 **领域**: 物理/科学计算  
-**关键词**: 科学发现基准, 大语言模型评测, 交互式实验, 非标准物理规律, 假说迭代
+**关键词**: 科学发现基准, 大语言模型评测, 交互式实验, 非标准物理规律, 假说迭代  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/)  
 
 ## 一句话总结
 提出了交互式科学发现基准 DiscoverPhysics，构建了 22 个具有非标准物理规律（如屏蔽引力、分数阶拉普拉斯、隐粒子等）的模拟世界，通过多轮实验设计与假说迭代，从轨迹预测精度（MSE）与专家规则概念解释得分（LLM Judge）双轴评测大模型的科学思考与探索能力。

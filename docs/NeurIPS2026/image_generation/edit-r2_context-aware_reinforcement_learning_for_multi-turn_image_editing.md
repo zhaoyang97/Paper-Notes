@@ -13,18 +13,18 @@ tags:
   - "MICE-Bench"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Edit-R2: Context-Aware Reinforcement Learning for Multi-Turn Image Editing
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05950](https://arxiv.org/abs/2606.05950)  
 **OpenReview**: [https://openreview.net/forum?id=kbEhNKUbYG](https://openreview.net/forum?id=kbEhNKUbYG)  
 **代码**: [https://github.com/yuxiaooye/Edit-R2](https://github.com/yuxiaooye/Edit-R2)  
 **领域**: 图像生成  
-**关键词**: 多轮图像编辑、情境感知强化学习、IC-CoT、轨迹过滤、MICE-Bench
+**关键词**: 多轮图像编辑、情境感知强化学习、IC-CoT、轨迹过滤、MICE-Bench  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/)  
 
 ## 一句话总结
 针对多轮交织图像编辑中长上下文意图稀释与误差状态污染难题，Edit-R2 提出情境思维链重构会话意图，并联合离散文本与连续潜空间流匹配进行轨迹级强化学习与前缀有效优势修正。

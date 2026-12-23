@@ -13,17 +13,17 @@ tags:
   - "机器人操控"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VQ-VLA: Improving Vision-Language-Action Models via Scaling Vector-Quantized Action Tokenizers
 
-**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/)  
 **会议**: ICCV2025  
 **arXiv**: [2507.01016](https://arxiv.org/abs/2507.01016)  
 **代码**: [https://github.com/VQ-VLA](https://github.com/VQ-VLA) (待确认)  
 **领域**: 机器人 / VLA / 动作表示  
-**关键词**: 动作tokenizer, VQ-VAE, 合成数据缩放, 长时域任务, 机器人操控
+**关键词**: 动作tokenizer, VQ-VAE, 合成数据缩放, 长时域任务, 机器人操控  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/)  
 
 ## 一句话总结
 本文提出基于卷积残差 VQ-VAE 的动作 tokenizer，在比先前方法多 100 倍的训练数据（含大量合成数据）上训练后可零样本迁移到各种下游 VLA 任务，在真实机器人上将长时域任务成功率提升最高 30%，推理速度提升近 3 倍。

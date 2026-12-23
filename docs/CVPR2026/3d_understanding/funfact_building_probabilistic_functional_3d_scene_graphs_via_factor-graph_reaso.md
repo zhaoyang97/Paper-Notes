@@ -13,17 +13,17 @@ tags:
   - "开放词表"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FunFact: Building Probabilistic Functional 3D Scene Graphs via Factor-Graph Reasoning
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_FunFact_Building_Probabilistic_Functional_3D_Scene_Graphs_via_Factor-Graph_Reasoning_CVPR_2026_paper.html)  
 **代码**: 项目页 https://funfact-scenegraph.github.io/ （未见开源代码仓库）  
 **领域**: 3D表示与场景理解  
 **关键词**: 功能性场景图, 因子图, 信念传播, 置信度标定, 开放词表  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/)  
 
 ## 一句话总结
 FunFact 从带位姿的 RGB-D 图像构建**概率化的开放词表功能性 3D 场景图**：先用基础模型重建物体-部件级 3D 地图，再把候选功能关系转成一张「对偶因子图」，用 LLM 常识先验 + 几何邻近先验做信念传播，从而对全场景所有功能边联合推理、输出**标定良好**的每条边置信度，在功能关系召回和标定误差上显著超过逐对推理的 baseline。

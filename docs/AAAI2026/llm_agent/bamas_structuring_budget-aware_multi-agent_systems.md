@@ -13,17 +13,17 @@ tags:
   - "LLM Agent"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BAMAS: Structuring Budget-Aware Multi-Agent Systems
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.21572](https://arxiv.org/abs/2511.21572)  
 **代码**: [https://github.com/chunfenri/BAMAS](https://github.com/chunfenri/BAMAS)  
 **领域**: LLM Agent  
 **关键词**: 预算感知, 多Agent协作, 整数线性规划, 拓扑选择, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/)  
 
 ## 一句话总结
 提出 BAMAS 框架，通过整数线性规划（ILP）在预算约束下选择最优 LLM 组合，再用强化学习策略选择最佳协作拓扑（线性/星型/反馈/规划驱动），在 GSM8K/MBPP/MATH 上达到与 SOTA 多 Agent 系统相当的准确率，同时成本降低最高 86%。

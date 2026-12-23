@@ -13,17 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # QueryMe: Query-Driven Open-Vocabulary 3D Object Affordances Grounding from Multimodal Evidence
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_QueryMe_Query-Driven_Open-Vocabulary_3D_Object_Affordances_Grounding_from_Multimodal_Evidence_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词表 affordance、3D 物体功能区域、多模态查询、HOI 图像、跨域泛化
+**关键词**: 开放词表 affordance、3D 物体功能区域、多模态查询、HOI 图像、跨域泛化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/)  
 
 ## 一句话总结
 QueryMe 把单张人-物交互（HOI）图像用前馈式单目重建投影到 3D 空间，再用一组可学习查询向量按"文本→3D HOI→物体点云"的固定顺序逐步检索证据，从而在开放词表设定下定位物体的功能区域，在未见 affordance 上 AUC 比前作 GREAT 高 4.19%。

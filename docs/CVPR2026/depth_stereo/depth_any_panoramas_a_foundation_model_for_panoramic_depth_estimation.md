@@ -13,17 +13,17 @@ tags:
   - "等矩形畸变"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Depth_Any_Panoramas_A_Foundation_Model_for_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: https://insta360-researchteam.github.io/DAP_website/ (项目页)  
 **领域**: 深度、法线与立体  
 **关键词**: 全景深度估计, 度量深度, 基础模型, 伪标签, 等矩形畸变  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/)  
 
 ## 一句话总结
 本文提出 DAP（Depth Any Panoramas），一个全景**度量**深度（metric depth）基础模型：用「数据闭环」思路把 2M 张室内外/合成真实全景图喂进一个三阶段伪标签蒸馏管线，再配上 DINOv3 骨干 + 即插即用的距离掩码头 + 一套畸变感知的几何/锐度损失，在 Stanford2D3D、Matterport3D、Deep360 等多个 benchmark 上实现零样本 SOTA，尤其在室外远景/天空区域给出稳定的绝对尺度预测。

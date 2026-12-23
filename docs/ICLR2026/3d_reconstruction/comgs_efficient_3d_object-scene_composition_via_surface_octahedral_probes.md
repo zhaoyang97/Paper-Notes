@@ -13,17 +13,17 @@ tags:
   - "实时阴影"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ComGS: Efficient 3D Object-Scene Composition via Surface Octahedral Probes
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yXiSPBMrTT](https://openreview.net/forum?id=yXiSPBMrTT)  
 **代码**: https://nju-3dv.github.io/projects/ComGS/ （含数据集）  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 物体-场景合成, 逆向渲染, 光照估计, 实时阴影
+**关键词**: 高斯泼溅, 物体-场景合成, 逆向渲染, 光照估计, 实时阴影  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/)  
 
 ## 一句话总结
 ComGS 用"表面八面体探针（SOPs）"把间接光照与遮挡缓存成贴在物体/场景表面的八面体纹理，靠 KNN 插值代替逐次光线追踪，再把复杂场景测光简化为"放置点局部环境图补全"，从而以约 26 FPS、36 秒编辑时间完成既和谐又带真实阴影的 3D 物体-场景合成，PSNR 比现有方法高 +1.4 dB。

@@ -13,17 +13,17 @@ tags:
   - "全局姿态感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Enhancing Rotation-Invariant 3D Learning with Global Pose Awareness and Attention Mechanisms
 
-**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08833](https://arxiv.org/abs/2511.08833)  
 **代码**: [GitHub](https://github.com/jiaxunguo/EnRI-GAM)  
 **领域**: 3D表示与场景理解  
-**关键词**: 旋转不变, 点云分类, 部件分割, 注意力机制, 全局姿态感知
+**关键词**: 旋转不变, 点云分类, 部件分割, 注意力机制, 全局姿态感知  
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/)  
 
 ## 一句话总结
 提出 Shadow-informed Pose Feature (SiPF) 和 RIAttnConv 算子，通过引入基于 Bingham 分布学习的全局"影子"参考点来增强局部旋转不变特征的全局姿态感知能力，解决对称结构（如飞机左右机翼）无法区分的"Wing-tip Feature Collapse"问题，在 ModelNet40 分类和 ShapeNetPart 分割上达到 SOTA。

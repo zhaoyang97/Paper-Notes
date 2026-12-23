@@ -7,15 +7,15 @@ tags: [video-chaptering, long-video, llm, speech-guided, efficient-inference]
 arxiv: "2504.00072"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Chapter-Llama: Efficient Chaptering in Hour-Long Videos with LLMs
 
-**网页版**: [https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/](https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/)  
 **作者**: Lucas Music, Stanislas Music, Antoine Yang, Cordelia Schmid, Ivan Laptev  
 **机构**: École des Ponts ParisTech / Inria / Google DeepMind  
 **会议**: CVPR 2025  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/](https://papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/)  
 
 ## 一句话总结
 

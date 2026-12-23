@@ -13,17 +13,17 @@ tags:
   - "局部 PCA 代理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Manifold-Stable Flow Matching
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35454](https://arxiv.org/abs/2609.35454)  
 **OpenReview**: [https://openreview.net/forum?id=QCbrLkzuUX](https://openreview.net/forum?id=QCbrLkzuUX)  
 **领域**: 机器人  
-**关键词**: 流匹配, 流形稳定性, 收缩理论, 机器人操作策略, 局部 PCA 代理
+**关键词**: 流匹配, 流形稳定性, 收缩理论, 机器人操作策略, 局部 PCA 代理  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/)  
 
 ## 一句话总结
 本文提出 Manifold-Stable Flow Matching (MSFM)，将神经网络学习的切向输运与基于非线性动力学收缩理论规定的法向收缩解耦，使流匹配能够从任意环境空间先验出发并在有限时间内严格收敛至已知或未知数据流形，在 Push-T 与 Robomimic Square 机器人操作任务上将离流形误差降低 4–5 个数量级并显著提升成功率。

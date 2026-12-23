@@ -13,17 +13,17 @@ tags:
   - "困难样本"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Semantic Reranking at Inference Time for Hard Examples in Rhetorical Role Labeling
 
-**网页版**: [https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.18007](https://arxiv.org/abs/2605.18007)  
 **代码**: [GitHub](https://github.com/AnasBelfathi/rise-framework)  
 **领域**: 信息检索/RAG  
-**关键词**: 修辞角色标注, 推理时重排序, 标签语义, 对比学习, 困难样本
+**关键词**: 修辞角色标注, 推理时重排序, 标签语义, 对比学习, 困难样本  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/)  
 
 ## 一句话总结
 提出 RiSE，一种推理时语义重排序框架，通过自动识别低置信度困难样本并利用对比学习的标签语义表示重排序模型输出，在 8 个修辞角色标注数据集上困难样本平均提升 +9.15 macro-F1。

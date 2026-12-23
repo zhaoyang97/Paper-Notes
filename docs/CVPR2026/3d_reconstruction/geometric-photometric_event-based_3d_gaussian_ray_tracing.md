@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometric-Photometric Event-based 3D Gaussian Ray Tracing
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/](https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kohyama_Geometric-Photometric_Event-based_3D_Gaussian_Ray_Tracing_CVPR_2026_paper.html)  
 **代码**: https://github.com/e3ai/gpert  
 **领域**: 重建与渲染  
 **关键词**: 事件相机, 3D Gaussian Splatting, 光线追踪, 对比度最大化, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/](https://papernotes.org/CVPR2026/3d_reconstruction/geometric-photometric_event-based_3d_gaussian_ray_tracing/)  
 
 ## 一句话总结
 GPERT 把纯事件驱动的 3DGS 渲染拆成两条互补支路——逐事件（时间密集、空间稀疏）的光线追踪深度渲染算几何损失、每个事件批只渲染一次（空间密集、时间稀疏）的辐射图算光度损失，靠"扭曲事件图像"(IWE) 把两条支路缝起来，从而摆脱"渲染两次相减"范式里精度与时间窗口之间的死结，在真实事件数据集上做到 SOTA 且训练最快、不依赖任何预训练模型或 COLMAP 初始化。

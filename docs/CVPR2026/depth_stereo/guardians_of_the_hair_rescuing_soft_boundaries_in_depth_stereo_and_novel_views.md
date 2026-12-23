@@ -13,17 +13,17 @@ tags:
   - "图像抠图"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Guardians of the Hair: Rescuing Soft Boundaries in Depth, Stereo, and Novel Views
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Guardians_of_the_Hair_Rescuing_Soft_Boundaries_in_Depth_Stereo_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 深度、法线与立体  
 **关键词**: 软边界, 单目深度估计, 立体转换, 新视角合成, 图像抠图  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/)  
 
 ## 一句话总结
 HairGuard 借用图像抠图（matting）数据集来构造软边界（如发丝）的精细深度监督，用「深度修复器 + 场景画师 + 颜色融合器」三件套即插即用地修正深度、修复遮挡、融合纹理，在单目深度、立体转换和新视角合成上对软边界细节都取得 SOTA。

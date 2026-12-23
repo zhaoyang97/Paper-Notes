@@ -13,17 +13,17 @@ tags:
   - "局部视图融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Sheaf-ADMM: Learning Multi-Agent Coordination via Sheaf-ADMM
 
-**网页版**: [https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31005](https://arxiv.org/abs/2605.31005)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: ADMM 展开, cellular sheaf, 多智能体一致, sheaf Laplacian, 局部视图融合
+**关键词**: ADMM 展开, cellular sheaf, 多智能体一致, sheaf Laplacian, 局部视图融合  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/)  
 
 ## 一句话总结
 Sheaf-ADMM 把多智能体协调问题做成端到端可微的 ADMM 展开——每个 agent 只看局部 patch，独立解 ADMM 子问题（$\bm x$-update）、通过 cellular sheaf 定义的"边空间投影"协商一致（$\bm z$-update）、用对偶变量 $\bm u$ 累积分歧；在 maze pathfinding / MNIST / Sudoku 上 agents 协同得出正确全局解，且推理路径有可分析的 primal/consensus/dual 三态——比 MPNN 更可干预。

@@ -13,18 +13,18 @@ tags:
   - "残差采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.17184](https://arxiv.org/abs/2609.17184)  
 **OpenReview**: [https://openreview.net/forum?id=4skcCpqFmE](https://openreview.net/forum?id=4skcCpqFmE)  
 **代码**: [https://github.com/kaist-flexml-lab/loopspec](https://github.com/kaist-flexml-lab/loopspec)  
 **领域**: LLM 效率  
-**关键词**: 自推测解码, 循环 Transformer, 流水线解码, 推理加速, 残差采样
+**关键词**: 自推测解码, 循环 Transformer, 流水线解码, 推理加速, 残差采样  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/)  
 
 ## 一句话总结
 本文提出免训练的流水线式自推测解码框架 LoopSpec，利用循环 Transformer 的浅层循环状态提前起草后续 token，并结合深层门控残差第二提案、无损级联验证与闭式最优深度选择，在多类循环 Transformer 上实现最高 6.83× 的无损解码加速。

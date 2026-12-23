@@ -13,17 +13,17 @@ tags:
   - "实时SLAM"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GaussLite：在线任务条件化的 3D 高斯泼溅实时机器人建图
 
-**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30809](https://arxiv.org/abs/2606.30809)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅、在线建图、任务驱动、多智能体融合、实时SLAM
+**关键词**: 3D高斯泼溅、在线建图、任务驱动、多智能体融合、实时SLAM  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 GaussLite 用自然语言任务描述（如"捡起桌上的物品"）指挥在线 3DGS 建图器把高斯密度和优化预算集中在任务相关区域，在匹配的高斯预算和实时建图速度下 ROI PSNR 比基线高 2-3 dB，并支持多机器人任务专用建图的轻量融合。

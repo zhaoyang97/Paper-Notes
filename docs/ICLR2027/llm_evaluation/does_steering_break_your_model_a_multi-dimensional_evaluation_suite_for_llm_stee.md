@@ -13,18 +13,18 @@ tags:
   - "样本效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07722](https://arxiv.org/abs/2610.07722)  
 **OpenReview**: [https://openreview.net/forum?id=d57mTGAPPY](https://openreview.net/forum?id=d57mTGAPPY)  
 **代码**: [https://github.com/yht0511/steerscope](https://github.com/yht0511/steerscope)  
 **领域**: LLM评测  
-**关键词**: 激活引导, LLM 评测基准, 副作用权衡, 跨语言泛化, 样本效率
+**关键词**: 激活引导, LLM 评测基准, 副作用权衡, 跨语言泛化, 样本效率  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/)  
 
 ## 一句话总结
 本文提出面向大语言模型激活引导方法的双轴多维评测套件 SteerScope，通过 15 项指标系统刻画 23 种方法在目标效果、多维副作用、跨语言泛化与数据依赖性上的权衡，发现现有激活引导方法在综合权衡上仍未超越 Prompt Steering 基线。

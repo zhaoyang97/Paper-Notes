@@ -13,17 +13,17 @@ tags:
   - "离散优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.24511](https://arxiv.org/abs/2603.24511)  
 **代码**: [https://github.com/romovpa/claudini](https://github.com/romovpa/claudini)  
 **领域**: 安全  
-**关键词**: 自动研究, 对抗攻击, 越狱攻击, 提示注入, 离散优化
+**关键词**: 自动研究, 对抗攻击, 越狱攻击, 提示注入, 离散优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/)  
 
 ## 一句话总结
 本文构建了基于前沿 LLM 智能体的自动对抗研究闭环 Claudini，通过自主构思、代码实现与 GPU 评测迭代优化离散词元强制损失，发现了显著超越 30 余种现有基准且具备跨模型泛化能力的离散对抗攻击新算法。

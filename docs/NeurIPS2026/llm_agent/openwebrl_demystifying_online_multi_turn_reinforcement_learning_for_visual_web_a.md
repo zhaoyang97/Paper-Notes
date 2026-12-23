@@ -13,18 +13,18 @@ tags:
   - "真实网页导航"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02031](https://arxiv.org/abs/2606.02031)  
 **OpenReview**: [https://openreview.net/forum?id=ZNrLliM4V4](https://openreview.net/forum?id=ZNrLliM4V4)  
 **代码**: [https://openwebrl.github.io](https://openwebrl.github.io)  
 **领域**: LLM Agent  
-**关键词**: 网页智能体, 在线强化学习, 视觉多模态智能体, 多轮 GRPO, 真实网页导航
+**关键词**: 网页智能体, 在线强化学习, 视觉多模态智能体, 多轮 GRPO, 真实网页导航  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/)  
 
 ## 一句话总结
 提出了首个面向真实动态网页端到端训练视觉网页智能体的全开源在线多轮强化学习框架 OpenWebRL，仅依靠 412 条热启动轨迹和 2.2K 在线探索任务，便驱动 4B 紧凑模型在三大在线网页基准上大幅超越现有开源 SOTA 并比肩顶级闭源系统。

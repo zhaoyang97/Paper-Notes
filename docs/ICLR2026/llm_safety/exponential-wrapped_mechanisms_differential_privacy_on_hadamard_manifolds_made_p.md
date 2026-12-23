@@ -14,17 +14,17 @@ tags:
   - "Fréchet 均值"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Exponential-Wrapped Mechanisms: Differential Privacy on Hadamard Manifolds Made Practical
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ulCVfMOo30](https://openreview.net/forum?id=ulCVfMOo30)  
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 差分隐私, Hadamard 流形, 指数包裹分布, Gaussian DP, Rényi DP, Fréchet 均值  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/)  
 
 ## 一句话总结
 把"在切空间采样 + 指数映射推前"这一简单技巧系统化成 Exponential-Wrapped Laplace/Gaussian 机制，**首次在一般 Hadamard 流形上统一实现 ε-DP、(ε,δ)-DP、GDP、RDP，并彻底甩掉 MCMC 采样**，让流形数据的差分隐私真正变得可算、可扩展。

@@ -13,17 +13,17 @@ tags:
   - "超表达激活函数"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity
 
-**网页版**: [https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35628](https://arxiv.org/abs/2609.35628)  
 **OpenReview**: [https://openreview.net/forum?id=KCMR4XvFWM](https://openreview.net/forum?id=KCMR4XvFWM)  
 **领域**: 学习理论  
-**关键词**: 神经网络逼近理论, 固定规模通用逼近器, 最优神经元数, 比特复杂度, 超表达激活函数
+**关键词**: 神经网络逼近理论, 固定规模通用逼近器, 最优神经元数, 比特复杂度, 超表达激活函数  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/)  
 
 ## 一句话总结
 本文证明对任意维数 $d \ge 2$，用前馈神经网络在 $[0,1]^d$ 上一致逼近连续函数至任意精度所需的隐藏神经元精确下界为 $d+1$，并给出两个闭式 $(d,1)$ 构造（其中生成树差分编码版本同时达到信息论最优比特复杂度 $\Theta(\varepsilon^{-d/\alpha})$）以及基于初等取整-指数激活的 $d+3$（带跳跃连接 $d+2$）神经元闭式构造。

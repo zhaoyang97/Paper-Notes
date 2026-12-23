@@ -13,17 +13,17 @@ tags:
   - "回放策略"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Stacking Brick by Brick: Aligned Feature Isolation for Incremental Face Forgery Detection
 
-**网页版**: [https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11396](https://arxiv.org/abs/2411.11396)  
 **代码**: [github](https://github.com/beautyremain/SUR-LID)  
 **领域**: 安全  
-**关键词**: 增量学习, 人脸伪造检测, 灾难性遗忘, 特征隔离, 回放策略
+**关键词**: 增量学习, 人脸伪造检测, 灾难性遗忘, 特征隔离, 回放策略  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/)  
 
 ## 一句话总结
 

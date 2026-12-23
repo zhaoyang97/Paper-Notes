@@ -13,17 +13,17 @@ tags:
   - "强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.18008](https://arxiv.org/abs/2603.18008)  
 **代码**: [https://therapygym.stanford.edu/](https://therapygym.stanford.edu/)  
 **领域**: 医学图像  
-**关键词**: 心理健康对话、认知行为疗法、临床保真度、安全对齐、强化学习
+**关键词**: 心理健康对话、认知行为疗法、临床保真度、安全对齐、强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/)  
 
 ## 一句话总结
 针对心理健康大模型缺乏临床有效性与安全性评估的问题，本文提出了结合认知行为疗法量表（CTRS）与安全红线的 TherapyGym 框架，通过可配置患者模拟环境与专家校验的自动评测法官，利用 GRPO 强化学习将心理咨询对话技能显著提升同时降低临床安全违规率。

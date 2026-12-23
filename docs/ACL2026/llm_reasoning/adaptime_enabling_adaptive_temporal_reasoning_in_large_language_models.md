@@ -13,17 +13,17 @@ tags:
   - "无外部工具"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # AdapTime: Enabling Adaptive Temporal Reasoning in Large Language Models
 
-**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.24175](https://arxiv.org/abs/2604.24175)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026-AdapTime  
 **领域**: Reasoning  
-**关键词**: 时间推理, 时序问答, 自适应规划, LLM Planner, 无外部工具
+**关键词**: 时间推理, 时序问答, 自适应规划, LLM Planner, 无外部工具  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 本文提出 AdapTime，把"时间推理"抽象为 reformulate / rewrite / review 三个可复用的原子动作，由 LLM Planner 根据问题与上下文自适应决定执行哪几步、按什么顺序执行，无需任何外部工具、手工规则或微调即可显著提升 LLM 在时序 QA 上的表现，在 DeepSeek-V3 上把 TimeQA-Easy 推到 85.4 EM。

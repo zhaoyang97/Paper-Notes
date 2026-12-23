@@ -14,17 +14,17 @@ tags:
   - "No Go Zone"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RENEW: Risk- and Energy-Aware Navigation in Dynamic Waterways
 
-**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2601.16424](https://arxiv.org/abs/2601.16424)  
 **代码**: [https://github.com/dartmouthrobotics/RENEW.git](https://github.com/dartmouthrobotics/RENEW.git)  
 **领域**: 遥感  
-**关键词**: ASV, 路径规划, 自适应安全约束, 同伦类, 能量感知, No Go Zone
+**关键词**: ASV, 路径规划, 自适应安全约束, 同伦类, 能量感知, No Go Zone  
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/)  
 
 ## 一句话总结
 

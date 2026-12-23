@@ -13,17 +13,17 @@ tags:
   - "各向异性采样"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Progressive Gaussian Transformer with Anisotropy-aware Sampling for Open Vocabulary Occupancy Prediction
 
-**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/](https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mHFaflQv93](https://openreview.net/forum?id=mHFaflQv93)  
 **代码**: https://yanchi-3dv.github.io/PG-Occ  
 **领域**: 自动驾驶  
-**关键词**: 3D占据预测, 开放词汇, 高斯表示, 渐进式稠密化, 各向异性采样
+**关键词**: 3D占据预测, 开放词汇, 高斯表示, 渐进式稠密化, 各向异性采样  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/](https://papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/)  
 
 ## 一句话总结
 PG-Occ 用一组带文本对齐特征的稀疏 3D 高斯来表示驾驶场景，并通过"渐进在线稠密化"边推理边在欠重建区域补高斯、配合"各向异性感知采样"按高斯形状自适应取特征，在 Occ3D-nuScenes 开放词汇占据预测上相对前 SOTA 提升 14.3% mIoU。

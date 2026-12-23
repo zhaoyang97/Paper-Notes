@@ -12,17 +12,17 @@ tags:
   - "行内评论"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PaperMentor: A Human-Centered Multi-Agent Writing Tutor for AI Research Papers on Overleaf
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.08857](https://arxiv.org/abs/2606.08857)  
 **代码**: https://github.com/jiarui-liu/overleaf （AGPL-3.0；Demo: https://overleafmentor.ai.toronto.edu/）  
 **领域**: LLM Agent  
-**关键词**: 多智能体, 写作辅导, 专家技能库, Overleaf, 行内评论
+**关键词**: 多智能体, 写作辅导, 专家技能库, Overleaf, 行内评论  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/)  
 
 ## 一句话总结
 PaperMentor 把资深研究者的写作经验整理成一套「专家技能库」，再让 12 个分工明确的智能体并行评审一篇 LaTeX 论文，最后以 Overleaf 原生行内批注的形式给出**可落地的修改建议**——但绝不替你改稿；用户研究中 90.6% 的批注被判定为「可操作」，验证度与可操作度都显著超过没有技能库的 GPT-5.2 基线。

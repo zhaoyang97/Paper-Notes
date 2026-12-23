@@ -13,17 +13,17 @@ tags:
   - "具身智能"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Towards Physically Executable 3D Gaussian for Embodied Navigation
 
-**网页版**: [https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HB6KvsqcAn](https://openreview.net/forum?id=HB6KvsqcAn)  
 **代码**: https://sage-3d.github.io  
 **领域**: 机器人  
-**关键词**: 3D高斯泼溅, 视觉语言导航, 物理仿真, 语义标注, 具身智能
+**关键词**: 3D高斯泼溅, 视觉语言导航, 物理仿真, 语义标注, 具身智能  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/)  
 
 ## 一句话总结
 本文提出 SAGE-3D 范式，给原本只能用来"渲染好看"的 3DGS 场景补上了**物体级语义**和**物理碰撞结构**，把它升级成可训练、可评测具身智能体的导航环境，并配套发布了 1k 标注场景的 InteriorGS 数据集与首个基于 3DGS 的 VLN 基准 SAGE-Bench（2M 轨迹-指令对）。

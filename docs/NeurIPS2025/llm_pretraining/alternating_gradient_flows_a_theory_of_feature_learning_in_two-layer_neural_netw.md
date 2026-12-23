@@ -13,17 +13,17 @@ tags:
   - "两层网络"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks
 
-**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06489](https://arxiv.org/abs/2506.06489)  
 **代码**: [https://github.com/danielkunin/alternating-gradient-flows](https://github.com/danielkunin/alternating-gradient-flows)  
 **领域**: 深度学习理论  
-**关键词**: 特征学习, 鞍点动力学, 交替梯度流, 休眠神经元, 两层网络
+**关键词**: 特征学习, 鞍点动力学, 交替梯度流, 休眠神经元, 两层网络  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
 
 ## 一句话总结
 提出交替梯度流（AGF）理论框架解释神经网络的逐步"鞍到鞍"特征学习动力学——将训练建模为休眠神经元的效用最大化和活跃神经元的代价最小化的交替过程，统一了对角线性网络、注意力模型和模块加法的特征选择分析，预测与实际梯度流高度一致。

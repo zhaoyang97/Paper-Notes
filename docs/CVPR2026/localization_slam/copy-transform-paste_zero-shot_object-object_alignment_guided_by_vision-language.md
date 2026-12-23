@@ -13,17 +13,17 @@ tags:
   - "软ICP"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Copy-Transform-Paste: Zero-Shot Object-Object Alignment Guided by Vision-Language and Geometric Constraints
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gatenyo_Copy-Transform-Paste_Zero-Shot_Object-Object_Alignment_Guided_by_Vision-Language_and_Geometric_Constraints_CVPR_2026_paper.html)  
 **代码**: 无（项目页见论文，未公开实现）  
 **领域**: 几何匹配与定位  
-**关键词**: 物体-物体对齐, 零样本, 可微渲染, CLIP, 软ICP
+**关键词**: 物体-物体对齐, 零样本, 可微渲染, CLIP, 软ICP  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/)  
 
 ## 一句话总结
 给定两个网格和一句描述它们空间关系的文本（如"皮诺曹戴着帽子"），本文不训练新模型，而是在测试时直接用可微渲染把网格渲成图、用 CLIP 图文相似度的梯度去优化源网格的相对位姿和尺度，再叠加"分数 soft-ICP 贴合项 + 反穿透项 + 分阶段调度 + 相机聚焦"保证物理合理，在自建的 50 对基准上语义一致性和穿透体积都优于所有几何/LLM baseline，用户研究里 85% 的人认为它的结果最符合描述。

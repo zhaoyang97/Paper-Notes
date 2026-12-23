@@ -13,17 +13,17 @@ tags:
   - "强化学习后训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution
 
-**网页版**: [https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37850](https://arxiv.org/abs/2609.37850)  
 **代码**: [https://github.com/kopperx/RelayVSR](https://github.com/kopperx/RelayVSR)  
 **领域**: 图像恢复  
-**关键词**: 视频超分辨率、大小模型协同、流式推理、双记忆 Transformer、强化学习后训练
+**关键词**: 视频超分辨率、大小模型协同、流式推理、双记忆 Transformer、强化学习后训练  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/)  
 
 ## 一句话总结
 RelayVSR 让大生成模型只负责稀疏关键帧的隐空间参考生成，再由轻量级双记忆视频 Transformer 逐帧复用参考与近期时序上下文完成全视频超分，并通过视频感知强化学习（VARO）弥合大小模型协同鸿沟，在单张 A100 上以 29.29 FPS 和 13.82 GB 峰值显存实现高质量 1080p 4× 流式超分。

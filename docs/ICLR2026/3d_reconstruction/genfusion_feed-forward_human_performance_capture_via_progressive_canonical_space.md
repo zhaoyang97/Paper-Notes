@@ -14,17 +14,17 @@ tags:
   - "前馈方法"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GenFusion: Feed-forward Human Performance Capture via Progressive Canonical Space Updates
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HlsFKjrHSw](https://openreview.net/forum?id=HlsFKjrHSw)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 人体表演捕捉, 单目视频, 渐进式 canonical 空间, 概率回归, 扩散模型, 前馈方法  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/)  
 
 ## 一句话总结
 GenFusion 把单目 RGB 视频流逐帧累积进一个不断"补全"的 canonical 特征空间作为时序上下文，再用扩散式概率回归把这份上下文 warp 回当前帧并渲染新视角，从而在只有侧视输入时也能合成出与历史观测一致的正面细节，且比确定性回归更锐利。

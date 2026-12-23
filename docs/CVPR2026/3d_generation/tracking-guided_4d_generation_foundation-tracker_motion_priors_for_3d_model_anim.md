@@ -13,16 +13,16 @@ tags:
   - "4D高斯泼溅"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Tracking-Guided 4D Generation: Foundation-Tracker Motion Priors for 3D Model Animation
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Tracking-Guided_4D_Generation_Foundation-Tracker_Motion_Priors_for_3D_Model_Animation_CVPR_2026_paper.html)  
 **领域**: 3D生成与编辑  
-**关键词**: 4D生成, 3D模型动画, 点追踪先验, 多视角视频扩散, 4D高斯泼溅
+**关键词**: 4D生成, 3D模型动画, 点追踪先验, 多视角视频扩散, 4D高斯泼溅  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/)  
 
 ## 一句话总结
 Track4DGen 把一个基础点追踪器（CoTracker3）的逐帧点对应关系注入多视角视频扩散模型和 4D 高斯重建的中间特征里，用显式的特征级时序监督压制 4D 资产生成中的外观漂移，在视频生成与 4D 生成两类基准上都超过 Animate3D 等基线。

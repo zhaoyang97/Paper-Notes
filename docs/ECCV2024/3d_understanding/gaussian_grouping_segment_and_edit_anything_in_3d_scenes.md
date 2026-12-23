@@ -13,17 +13,17 @@ tags:
   - "实例分组"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Gaussian Grouping: Segment and Edit Anything in 3D Scenes
 
-**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)  
 **会议**: ECCV2024  
 **arXiv**: [2312.00732](https://arxiv.org/abs/2312.00732)  
 **代码**: [https://github.com/lkeab/gaussian-grouping](https://github.com/lkeab/gaussian-grouping)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯Splatting, 场景分割, 3D编辑, SAM, 实例分组
+**关键词**: 3D高斯Splatting, 场景分割, 3D编辑, SAM, 实例分组  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)  
 
 ## 一句话总结
 为 3D Gaussian Splatting 中的每个高斯学习 16 维 Identity Encoding 实现实例级分组，使用 SAM + DEVA 视频跟踪生成多视图一致的 2D 伪标签做监督，在 LERF-Mask 开放词汇分割上 mIoU 达 69-77%（超 LERF 2 倍+），全景分割超 Panoptic Lifting 4.9% mIoU 且 14× 更快，同时支持 3D 物体移除/修复/着色/风格迁移等多种编辑。

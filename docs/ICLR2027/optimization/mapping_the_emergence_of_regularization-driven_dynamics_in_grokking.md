@@ -13,17 +13,17 @@ tags:
   - "训练动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Mapping the Emergence of Regularization-Driven Dynamics in Grokking
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.25813](https://arxiv.org/abs/2608.25813)  
 **OpenReview**: [https://openreview.net/forum?id=1nK74FrfKK](https://openreview.net/forum?id=1nK74FrfKK)  
 **领域**: 优化/理论  
-**关键词**: 顿悟现象, 权重衰减, 隐式偏置, 线性模式连通性, 训练动力学
+**关键词**: 顿悟现象, 权重衰减, 隐式偏置, 线性模式连通性, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/)  
 
 ## 一句话总结
 本文提出在顿悟（grokking）的泛化前平台期滑动施加短时、固定长度的权重衰减脉冲，系统刻画了模型在可见泛化出现之前便进入「正则化主导动力学」的转变过程：泛化时间偏移从早期无序重组为稳定的剂量有序线性响应，同时扰动分支与基线泛化检查点之间的测试损失势垒坍缩趋近于零。

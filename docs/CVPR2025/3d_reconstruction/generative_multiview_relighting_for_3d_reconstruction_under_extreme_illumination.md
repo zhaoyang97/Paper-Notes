@@ -13,17 +13,17 @@ tags:
   - "NeRF"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generative Multiview Relighting for 3D Reconstruction under Extreme Illumination Variation
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15211](https://arxiv.org/abs/2412.15211)  
 **代码**: [https://relight-to-reconstruct.github.io/](https://relight-to-reconstruct.github.io/) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 多视图重光照, 3D重建, 扩散模型, 极端光照变化, NeRF
+**关键词**: 多视图重光照, 3D重建, 扩散模型, 极端光照变化, NeRF  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/)  
 
 ## 一句话总结
 本文提出先用多视图重光照扩散模型将不同光照下拍摄的图像统一到参考光照条件，再用带有"shading embedding"的鲁棒 NeRF 模型重建 3D 表示，在极端光照变化下实现了远超现有方法的高保真外观重建，尤其擅长恢复镜面/高光效果。

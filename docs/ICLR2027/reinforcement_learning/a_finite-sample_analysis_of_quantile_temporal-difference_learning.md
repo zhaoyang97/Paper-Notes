@@ -13,17 +13,17 @@ tags:
   - "末次迭代收敛"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Finite-Sample Analysis of Quantile Temporal-Difference Learning
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.27313](https://arxiv.org/abs/2608.27313)  
 **OpenReview**: [https://openreview.net/forum?id=jHeJyv15lH](https://openreview.net/forum?id=jHeJyv15lH)  
 **领域**: 强化学习  
-**关键词**: 分布式强化学习, 分位数时序差分学习, 有限样本分析, 随机逼近, 末次迭代收敛
+**关键词**: 分布式强化学习, 分位数时序差分学习, 有限样本分析, 随机逼近, 末次迭代收敛  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/)  
 
 ## 一句话总结
 本文为生成模型下的同步表格型分位数时序差分学习（QTD）建立了全局高概率末次迭代有限样本收敛界，证明了多项式衰减步长 $t^{-a}$ 的收敛速率为 $\tilde{O}(T^{-a/2})$、调和步长可恢复 $\tilde{O}(\sqrt{m/T})$ 的 $W_\infty$ 统计速率，在分位数分辨率 $m$ 与样本量 $T$ 的主阶依赖上追平了基于模型的估计器。

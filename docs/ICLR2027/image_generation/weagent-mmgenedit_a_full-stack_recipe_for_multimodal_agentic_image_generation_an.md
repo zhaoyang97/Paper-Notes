@@ -13,18 +13,18 @@ tags:
   - "渲染载体"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.05171](https://arxiv.org/abs/2609.05171)  
 **OpenReview**: [https://openreview.net/forum?id=m3CQsWsbtX](https://openreview.net/forum?id=m3CQsWsbtX)  
 **论文**: [Project Page](https://huizhang0812.github.io/WeAgent-MMGenEdit/)  
 **领域**: 图像生成  
-**关键词**: 多模态智能体图像生成, 多图编辑, 知识密集型生成, 强化学习后训练, 渲染载体
+**关键词**: 多模态智能体图像生成, 多图编辑, 知识密集型生成, 强化学习后训练, 渲染载体  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/)  
 
 ## 一句话总结
 本文提出面向多模态知识密集型图像生成与编辑的全栈方案 WeAgent-MMGenEdit，通过具备显式视觉验证与代码渲染载体的统一运行环境 WeAgent-Harness、三层可验证清单数据/评测管线以及智能体侧与图像侧双端 SFT+RL 后训练，使 30B 总参/3B 激活的策略模型在 WeBench-MMGenEdit 上显著超越同规模模型并逼近万亿参数模型（64.31/62.52 vs. 65.73/65.50）。

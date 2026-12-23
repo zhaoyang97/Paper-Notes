@@ -13,18 +13,18 @@ tags:
   - "视频问答"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories
 
-**网页版**: [https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40195](https://arxiv.org/abs/2609.40195)  
 **OpenReview**: [https://openreview.net/forum?id=gxtzawi49a](https://openreview.net/forum?id=gxtzawi49a)  
 **代码**: [https://github.com/facebookresearch/MemLife](https://github.com/facebookresearch/MemLife)  
 **领域**: 视频理解  
-**关键词**: 第一人称长视频, 记忆系统, 多模态智能体, 强化学习, 视频问答
+**关键词**: 第一人称长视频, 记忆系统, 多模态智能体, 强化学习, 视频问答  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/)  
 
 ## 一句话总结
 本文提出面向长程第一人称视频问答的记忆系统 MemLife（以时间与实体对齐的第一人称文本情节配合时间索引智能体读取器），以及仅优化记忆写入器的强化学习框架 MemOpt，在四个长程基准上无需访问原视频即可超越最强基线 8.4%–17.0%，同时将记忆存储体积压低至 0.67–0.68 MB/h。

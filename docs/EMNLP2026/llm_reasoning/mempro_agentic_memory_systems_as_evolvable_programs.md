@@ -14,17 +14,17 @@ tags:
   - "树状演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MemPro: Agentic Memory Systems as Evolvable Programs
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/](https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1364/)  
 **代码**: [https://github.com/wanghai673/MemPro](https://github.com/wanghai673/MemPro)  
 **领域**: LLM 推理  
-**关键词**: 智能体记忆系统, 可演化程序, MCR流水线, 失败模式引导, 树状演化
+**关键词**: 智能体记忆系统, 可演化程序, MCR流水线, 失败模式引导, 树状演化  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/](https://papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/)  
 
 ## 一句话总结
 MemPro 将大模型智能体的“记忆构建与检索”（MCR）流水线视为一个整体可演化的程序，通过版本树维护包含提示词与可执行代码的系统实现，并利用演化智能体结合失败模式进行编辑与目标调试，在数次迭代内显著超越静态系统与仅提示词演化基线。

@@ -13,17 +13,17 @@ tags:
   - "跨模型互操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LLM Benchmark Datasets Should Be Contamination-Resistant (Position Paper)
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19999](https://arxiv.org/abs/2605.19999)  
 **代码**: 无（position paper）  
 **领域**: 安全  
-**关键词**: 基准污染, 抗污染数据集, KV-cache, 训练-推理不对称, 跨模型互操作
+**关键词**: 基准污染, 抗污染数据集, KV-cache, 训练-推理不对称, 跨模型互操作  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/)  
 
 ## 一句话总结
 本文是一篇 position paper，主张 LLM 基准应**抗污染（contamination-resistant）**——即可推理但不可训练；提出利用 Transformer 训练 vs 推理流水线的根本不对称性（训练需要全 token，推理只需 KV-cache + 倒数第二层 hidden state），把基准发布形式从明文换成 KV-cache + 中间隐藏态，配合跨模型 subspace alignment / relative representation 解决互操作问题，呼吁社区采纳。

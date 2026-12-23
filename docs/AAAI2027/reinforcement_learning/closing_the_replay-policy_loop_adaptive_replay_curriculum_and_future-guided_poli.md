@@ -13,17 +13,17 @@ tags:
   - "稀疏奖励"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning
 
-**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.09383](https://arxiv.org/abs/2612.09383)  
 **代码**: [https://github.com/Xuerui-Wang-oss/ARCPO](https://github.com/Xuerui-Wang-oss/ARCPO)  
 **领域**: 强化学习  
 **关键词**: 目标条件强化学习、经验回放、对比学习、时序差分、稀疏奖励  
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/)  
 
 ## 一句话总结
 

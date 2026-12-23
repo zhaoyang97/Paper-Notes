@@ -13,17 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Geometry-Guided Modeling of Foundation Features Enables Generalizable Object Shape Deformation Learning
 
-**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29661](https://arxiv.org/abs/2605.29661)  
 **代码**: https://GODeform.github.io/ (项目主页，代码状态待确认)  
 **领域**: 重建与渲染  
-**关键词**: 模板形变, 基础模型特征, 几何引导传播, 视点自适应, Flow Matching
+**关键词**: 模板形变, 基础模型特征, 几何引导传播, 视点自适应, Flow Matching  
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/)  
 
 ## 一句话总结
 本文提出 GODeform：把 2D 基础模型（DINOv3 类）特征"挂"到类别模板表面上做几何引导传播与跨视点融合，再用 Flow Matching 学一个从模板到目标的逐点形变场，从而在大形变、任意视角和未见类别上都能从单张图恢复 3D 形状，并直接服务于灵巧抓取迁移。

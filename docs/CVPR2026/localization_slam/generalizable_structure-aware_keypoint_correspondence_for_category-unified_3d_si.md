@@ -13,17 +13,17 @@ tags:
   - "结构感知"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Generalizable Structure-Aware Keypoint Correspondence for Category-Unified 3D Single Object Tracking
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
 **关键词**: 3D单目标跟踪, 点云跟踪, 类别统一, 关键点对应, 结构感知  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/)  
 
 ## 一句话总结
 UniKPT 提出用一组**自适应稀疏关键点**替代逐点稠密匹配，通过"自适应关键点提取 → 渐进式对应对齐 → 置信度感知结构定位"三模块，在单个模型里统一跟踪行人、卡车、巴士等差异巨大的类别，在 nuScenes 上比类别专属 SOTA 还高出 4.37%/5.16%（Success/Precision）。

@@ -12,17 +12,17 @@ tags:
   - "探索能力"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Jointly Reinforcing Diversity and Quality in Language Model Generations
 
-**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.02534](https://arxiv.org/abs/2509.02534)  
 **代码**: [https://github.com/facebookresearch/darling](https://github.com/facebookresearch/darling)  
 **领域**: 强化学习 / Reinforcement Learning  
-**关键词**: 强化学习, 多样性崩塌, GRPO, 语义划分分类器, 探索能力
+**关键词**: 强化学习, 多样性崩塌, GRPO, 语义划分分类器, 探索能力  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/)  
 
 ## 一句话总结
 针对大语言模型在 RL 后训练阶段容易出现输出分布锐化与多样性崩塌的问题，本文提出 Darling 框架，利用语义划分分类器衡量轨迹级语义多样性并与质量奖励相乘，在非验证性生成与可验证数学推理任务中同时实现了质量与多样性的显著提升。

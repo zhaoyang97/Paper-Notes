@@ -13,17 +13,17 @@ tags:
   - "多任务学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Difficulty-Controllable Cloze Question Distractor Generation
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/](https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/)  
 **会议**: ACL2026  
 **arXiv**: [2511.01526](https://arxiv.org/abs/2511.01526)  
 **代码**: https://github.com/ksh108405/DCDG  
 **领域**: LLM 其他  
-**关键词**: 完形填空, 干扰项生成, 难度控制, 数据增强, 多任务学习
+**关键词**: 完形填空, 干扰项生成, 难度控制, 数据增强, 多任务学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/](https://papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/)  
 
 ## 一句话总结
 这篇论文提出 DCDG，通过双路干扰项数据增强、QA ensemble 难度聚类和多任务 seq2seq 训练，让完形填空干扰项生成模型可以按 easy/hard 控制难度，并在自动与人工评测中明显优于 GPT-4o。

@@ -13,17 +13,17 @@ tags:
   - "领域泛化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memory-Integrated Reconfigurable Adapters: A Unified Framework for Settings with Multiple Tasks
 
-**网页版**: [https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00940](https://arxiv.org/abs/2512.00940)  
 **代码**: [https://snimm.github.io/mira_web/](https://snimm.github.io/mira_web/)  
 **领域**: 物理/科学计算  
-**关键词**: 联想记忆, Hopfield网络, 适配器, 持续学习, 领域泛化
+**关键词**: 联想记忆, Hopfield网络, 适配器, 持续学习, 领域泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/)  
 
 ## 一句话总结
 

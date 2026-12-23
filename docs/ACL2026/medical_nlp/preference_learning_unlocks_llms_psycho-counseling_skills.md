@@ -13,17 +13,17 @@ tags:
   - "人类偏好对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Preference Learning Unlocks LLMs' Psycho-Counseling Skills
 
-**网页版**: [https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.19731](https://arxiv.org/abs/2502.19731)  
 **代码**: [https://huggingface.co/Psychotherapy-LLM](https://huggingface.co/Psychotherapy-LLM)  
 **领域**: 医疗 LLM  
-**关键词**: 心理咨询, 偏好学习, 奖励模型, DPO, 人类偏好对齐
+**关键词**: 心理咨询, 偏好学习, 奖励模型, DPO, 人类偏好对齐  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/)  
 
 ## 一句话总结
 

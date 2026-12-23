@@ -13,17 +13,17 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TiRex-2: Generalizing TiRex to Multivariate Data and Streaming
 
-**网页版**: [https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01204](https://arxiv.org/abs/2607.01204)  
 **OpenReview**: [https://openreview.net/forum?id=YgN3LimhOJ](https://openreview.net/forum?id=YgN3LimhOJ)  
 **领域**: 时间序列  
-**关键词**: 多变量时间序列预测、协变量建模、流式推理、xLSTM、因果性掩码
+**关键词**: 多变量时间序列预测、协变量建模、流式推理、xLSTM、因果性掩码  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/)  
 
 ## 一句话总结
 TiRex-2 扩展了基于 xLSTM 的循环时序基座模型，提出双向时间混合与非对称分组注意力变量混合机制，在不读取后续目标 token 的前提下双向整合未来已知协变量；仅流式接收目标和过去协变量时，循环状态的单块更新开销不随历史长度增长。

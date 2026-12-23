@@ -13,18 +13,18 @@ tags:
   - "动作条件视频预测"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Perceive, Predict, and Plan: A Unified World Action Model for Egocentric Dexterous Manipulation
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22363](https://arxiv.org/abs/2610.22363)  
 **OpenReview**: [https://openreview.net/forum?id=ZuDltyeOOs](https://openreview.net/forum?id=ZuDltyeOOs)  
 **论文**: [Project Page](https://p3-wam.pages.dev/)  
 **领域**: 机器人  
-**关键词**: 世界动作模型, 第一人称灵巧操作, 混合 Transformer, 3D 手部重建, 动作条件视频预测
+**关键词**: 世界动作模型, 第一人称灵巧操作, 混合 Transformer, 3D 手部重建, 动作条件视频预测  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/)  
 
 ## 一句话总结
 提出统一世界动作模型 P3-WAM，基于预训练视频扩散 Transformer 与混合 Transformer 动作专家，通过随机模态可见性训练将 3D 手部与相机重建（Perceive）、动作条件视频预测（Predict）和目标导向联合规划（Plan）纳入同一模型，在四个第一人称操作数据集上全面超越专用基线并支持向真实灵巧手机器人迁移。

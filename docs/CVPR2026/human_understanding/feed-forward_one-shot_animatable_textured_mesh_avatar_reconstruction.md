@@ -13,17 +13,17 @@ tags:
   - "Transformer"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Feed-Forward One-Shot Animatable Textured Mesh Avatar Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Feed-Forward_One-Shot_Animatable_Textured_Mesh_Avatar_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://meshlam.github.io （项目主页）  
 **领域**: 人体理解  
-**关键词**: 单图重建, 可驱动头像, 网格头像, FLAME, 前馈Transformer
+**关键词**: 单图重建, 可驱动头像, 网格头像, FLAME, 前馈Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/)  
 
 ## 一句话总结
 MeshLAM 用一个前馈 Transformer 从单张图像一次性重建出带高保真纹理、可直接驱动的 3D 头部网格头像，靠"形状/纹理双分支 + GRU 迭代解码 + 输入图反投影引导纹理"三招，避免了测试时优化与网格塌陷，质量和速度都超过基于高斯的 LAM。

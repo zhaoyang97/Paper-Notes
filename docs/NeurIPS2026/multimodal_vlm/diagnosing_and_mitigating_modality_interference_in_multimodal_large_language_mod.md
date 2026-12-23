@@ -13,16 +13,16 @@ tags:
   - "一致性正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.19616](https://arxiv.org/abs/2505.19616)  
 **领域**: 多模态大模型  
-**关键词**: 多模态大语言模型, 模态干扰, 因果干预, 对抗扰动, 一致性正则化
+**关键词**: 多模态大语言模型, 模态干扰, 因果干预, 对抗扰动, 一致性正则化  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/)  
 
 ## 一句话总结
 针对多模态大语言模型难以甄别任务无关虚假信号的“跨模态胜任力”缺陷，本文基于因果干预框架系统诊断了模态干扰现象，并提出结合跨模态掩码对抗扰动与预测一致性正则化的统一微调方案，在大幅提升单模态鲁棒性的同时保持并增强了多模态基准表现。

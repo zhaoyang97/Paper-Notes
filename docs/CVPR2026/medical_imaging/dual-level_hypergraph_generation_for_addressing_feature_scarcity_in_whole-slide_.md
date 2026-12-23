@@ -13,17 +13,17 @@ tags:
   - "变分自编码器"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dual-Level Hypergraph Generation for Addressing Feature Scarcity in Whole-Slide Image Classification
 
-**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/](https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_Dual-Level_Hypergraph_Generation_for_Addressing_Feature_Scarcity_in_Whole-Slide_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/YAOSL98/Dual-HG  
 **领域**: 医学图像  
 **关键词**: 全切片病理, 超图生成, 类别稀缺, 淋巴结转移, 变分自编码器  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/](https://papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/)  
 
 ## 一句话总结
 针对淋巴结转移四分类中少数类（ITC、微转移）样本与阳性节点双重稀缺的问题，本文提出 Dual-HGNet，在**超图层**用类别提示引导的层级超图 VAE 合成拓扑一致的少数类超图、在**节点层**用 anchor-diffusion mixup 增强高注意力阳性节点特征，在 NIMM 与多个 TCGA 数据集上显著提升了少数类识别（NIMM 上 ITC 的 F1 从 52.7 提到 57.1）。

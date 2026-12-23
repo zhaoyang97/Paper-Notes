@@ -13,17 +13,17 @@ tags:
   - "概率转移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Codified Finite-state Machines for Role-playing
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xSuDJTQ3Ew](https://openreview.net/forum?id=xSuDJTQ3Ew)  
 **代码**: https://github.com/KomeijiForce/Codified_Finite_State_Machine （有）  
 **领域**: LLM Agent  
-**关键词**: 角色扮演, 有限状态机, 状态建模, LLM编码化, 概率转移
+**关键词**: 角色扮演, 有限状态机, 状态建模, LLM编码化, 概率转移  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/)  
 
 ## 一句话总结
 针对 LLM 角色扮演时只会模仿表层动作、记不住人物"内在状态"的问题，本文让 LLM 把人物档案自动**编译成可执行的有限状态机（CFSM）**，用代码显式记录角色状态及其转移规则，并进一步扩展成用概率分布建模状态的 CPFSM；在合成验证和 Fandom 真实剧情基准上都比纯 prompt 的状态建模基线更连贯、更可解释。

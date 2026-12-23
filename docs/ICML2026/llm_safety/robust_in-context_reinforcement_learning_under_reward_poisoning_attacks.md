@@ -13,17 +13,17 @@ tags:
   - "元强化学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Robust In-Context Reinforcement Learning Under Reward Poisoning Attacks
 
-**网页版**: [https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/)  
 **会议**: ICML2026  
 **arXiv**: [2506.06891](https://arxiv.org/abs/2506.06891)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 上下文强化学习, 奖励投毒, 对抗训练, Decision-Pretrained Transformer, 元强化学习
+**关键词**: 上下文强化学习, 奖励投毒, 对抗训练, Decision-Pretrained Transformer, 元强化学习  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/)  
 
 ## 一句话总结
 本文首次形式化了"测试时奖励投毒"这一针对上下文强化学习（ICRL）的新攻击面，并提出对抗训练框架 AT-DPT：让一群攻击者持续投毒、同时让 DPT 学会从被污染的上下文里推断最优动作，使学到的"上下文内学习算法"本身就抗投毒。

@@ -13,17 +13,17 @@ tags:
   - "预测可靠性"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # You Don't Need to Run Every Eval
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.24020](https://arxiv.org/abs/2606.24020)  
 **代码**: [https://github.com/microsoft/benchpress](https://github.com/microsoft/benchpress)  
 **领域**: LLM 评测  
-**关键词**: 大模型评测, 矩阵补全, 低秩结构, 评测预算优化, 预测可靠性
+**关键词**: 大模型评测, 矩阵补全, 低秩结构, 评测预算优化, 预测可靠性  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/)  
 
 ## 一句话总结
 本文整理了一个涵盖 84 个前沿模型与 133 个基准的公开分数矩阵，发现其有效秩为 2，并据此提出基于 logit 空间偏置分解交替最小二乘（Logit Bias ALS）的分数预测器 BenchPress：在 100% 覆盖率下将留出分数的中位绝对误差压至 4.63 分，仅运行 5 个精选探针基准即可将整体成绩单预测误差降至 3.93 分，并配套混合可靠性估计器为每次预测提供可信度与保形预测区间。

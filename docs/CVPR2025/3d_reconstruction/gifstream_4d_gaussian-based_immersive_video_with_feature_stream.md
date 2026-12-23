@@ -13,17 +13,17 @@ tags:
   - "端到端压缩"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # GIFStream: 4D Gaussian-based Immersive Video with Feature Stream
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.07539](https://arxiv.org/abs/2505.07539)  
 **代码**: [https://xdimlab.github.io/GIFStream](https://xdimlab.github.io/GIFStream)  
 **领域**: 重建与渲染  
-**关键词**: 沉浸式视频, 4D高斯泼溅, 动态场景压缩, 特征流, 端到端压缩
+**关键词**: 沉浸式视频, 4D高斯泼溅, 动态场景压缩, 特征流, 端到端压缩  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/)  
 
 ## 一句话总结
 

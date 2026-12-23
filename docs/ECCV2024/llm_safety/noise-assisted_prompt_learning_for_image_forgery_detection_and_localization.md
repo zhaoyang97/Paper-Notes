@@ -13,17 +13,17 @@ tags:
   - "多域融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Noise-Assisted Prompt Learning for Image Forgery Detection and Localization
 
-**网页版**: [https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/](https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)  
 **会议**: ECCV 2024  
 **作者**: Dong Li, Jiaying Zhu, Xueyang Fu, Xun Guo, Yidi Liu, Gang Yang, Jiawei Liu, Zheng-Jun Zha
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 图像篡改检测, CLIP, 提示学习, 噪声适配器, 多域融合
+**关键词**: 图像篡改检测, CLIP, 提示学习, 噪声适配器, 多域融合  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/](https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)  
 
 ## 一句话总结
 

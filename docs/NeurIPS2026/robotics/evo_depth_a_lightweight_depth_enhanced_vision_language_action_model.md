@@ -12,17 +12,17 @@ tags:
   - "Flow-Matching"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14950](https://arxiv.org/abs/2605.14950)  
 **代码**: [https://github.com/MINT-SJTU/Evo-Depth](https://github.com/MINT-SJTU/Evo-Depth)  
 **领域**: 机器人  
-**关键词**: 视觉语言动作模型, 具身智能, 隐式深度, 空间特征增强, 渐进式对齐训练
+**关键词**: 视觉语言动作模型, 具身智能, 隐式深度, 空间特征增强, 渐进式对齐训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/)  
 
 ## 一句话总结
 针对传统VLA模型依赖2D观察缺乏空间感知、而引入显式3D点云或大几何模型导致部署开销激增的困境，本文提出仅0.9B参数的轻量级隐式深度增强框架 Evo-Depth，通过纯RGB隐式深度编码模块（IDEM）与特征级空间增强模块（SEM）并结合三阶段渐进式对齐训练，以极低的显存占用（3.2 GB）和高推理频率（12.3 Hz）在仿真与真实机器人操作任务中刷新SOTA成功率。

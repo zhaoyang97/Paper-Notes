@@ -13,17 +13,17 @@ tags:
   - "消融研究"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Unlocking the Power of Critical Factors for 3D Visual Geometry Estimation
 
-**网页版**: [https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/](https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.21713](https://arxiv.org/abs/2604.21713)  
 **代码**: https://github.com/aim-uofa/CARVE （有）  
 **领域**: 几何匹配与定位  
-**关键词**: 前馈视觉几何估计、点云重建、视频深度、相机位姿、消融研究
+**关键词**: 前馈视觉几何估计、点云重建、视频深度、相机位姿、消融研究  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/](https://papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/)  
 
 ## 一句话总结
 本文用一套严格消融把前馈多帧视觉几何估计（以 VGGT 为代表）里"哪些训练因素真正决定性能"挖出来，发现常用的置信度损失和空间梯度损失其实在拖后腿、局部区域对齐会掉点，并据此提出一致性损失 + 高效高分辨率适配，整合成 CARVE 模型，在点云重建、视频深度、相机位姿三类任务的 7 个 benchmark 上取得领先且稳健的成绩。

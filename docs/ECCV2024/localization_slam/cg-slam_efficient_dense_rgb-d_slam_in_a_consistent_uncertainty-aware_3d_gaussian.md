@@ -13,17 +13,17 @@ tags:
   - "各向同性正则化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # CG-SLAM: Efficient Dense RGB-D SLAM in a Consistent Uncertainty-Aware 3D Gaussian Field
 
-**网页版**: [https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.16095](https://arxiv.org/abs/2403.16095)  
 **代码**: [有](https://zju3dv.github.io/cg-slam)  
 **领域**: 几何匹配与定位  
-**关键词**: 稠密视觉SLAM, 3D高斯溅射, 不确定性建模, 实时定位与建图, 各向同性正则化
+**关键词**: 稠密视觉SLAM, 3D高斯溅射, 不确定性建模, 实时定位与建图, 各向同性正则化  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)  
 
 ## 一句话总结
 

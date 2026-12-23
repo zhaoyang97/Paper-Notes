@@ -13,17 +13,17 @@ tags:
   - "仿射不变融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # PromptStereo: Zero-Shot Stereo Matching via Structure and Motion Prompts
 
-**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01650](https://arxiv.org/abs/2603.01650)  
 **代码**: [GitHub](https://github.com/Windsrain/PromptStereo)  
 **领域**: 深度、法线与立体  
-**关键词**: 零样本立体匹配, 单目深度先验, Prompt迭代精炼, DPT解码器, 仿射不变融合
+**关键词**: 零样本立体匹配, 单目深度先验, Prompt迭代精炼, DPT解码器, 仿射不变融合  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/)  
 
 ## 一句话总结
 提出 Prompt Recurrent Unit (PRU)，将单目深度基础模型的 DPT 解码器作为迭代精炼模块（替代 GRU），通过 Structure Prompt 和 Motion Prompt 将单目结构和立体运动线索以残差方式注入，在不破坏单目先验的情况下实现零样本 SOTA 立体匹配（Middlebury 2021 上误差降低近50%）。

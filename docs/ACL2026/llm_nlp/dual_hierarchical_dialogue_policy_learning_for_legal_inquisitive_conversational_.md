@@ -13,17 +13,17 @@ tags:
   - "Offline DDQN"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Dual Hierarchical Dialogue Policy Learning for Legal Inquisitive Conversational Agents
 
-**网页版**: [https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14057](https://arxiv.org/abs/2605.14057)  
 **代码**: 论文脚注提到 Git repository，未给出公开链接  
 **领域**: LLM 其他  
-**关键词**: Inquisitive Conversational Agent、Dual Hierarchical RL、Appraisal Agent、Poincaré 嵌入、Offline DDQN
+**关键词**: Inquisitive Conversational Agent、Dual Hierarchical RL、Appraisal Agent、Poincaré 嵌入、Offline DDQN  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/)  
 
 ## 一句话总结
 作者把"美国最高法院法官审律师"这种"AI 主动提问、对方未必合作"的对话定义为 Inquisitive Dialogue，提出 Dual Hierarchical RL 框架——一个 Appraisal Agent 实时打分律师回答（9 种 appraisal 类）、一个 Hierarchical Dialogue Agent 在三层（act/subtype/utterance）Poincaré 动作空间上做 DDQN 选 act，再叠加目标相关性/新颖性/简洁性三重 reward 与一个 conservative 正则项，在 Oyez Supreme Court 数据集上把 PES（探查有效性）从 baseline 的 4.22 推到 4.47，多轮 Coverage / MR 都最高。

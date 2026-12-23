@@ -13,17 +13,17 @@ tags:
   - "对比学习"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FRET: Feature Redundancy Elimination for Test Time Adaptation
 
-**网页版**: [https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.10641](https://arxiv.org/abs/2505.10641)  
 **代码**: [GitHub](https://anonymous.4open.science/r/fret-21BD)  
 **领域**: 安全  
-**关键词**: 测试时自适应, 特征冗余消除, 分布偏移, 图卷积网络, 对比学习
+**关键词**: 测试时自适应, 特征冗余消除, 分布偏移, 图卷积网络, 对比学习  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/)  
 
 ## 一句话总结
 本文提出特征冗余消除（FRET）作为测试时自适应（TTA）的新视角，发现分布偏移时嵌入特征冗余度显著增加，并设计了S-FRET（直接最小化冗余分数）和G-FRET（基于GCN的注意力-冗余分解+双层优化）两种方法，G-FRET在多种架构和数据集上达到SOTA性能。

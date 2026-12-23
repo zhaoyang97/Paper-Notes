@@ -13,18 +13,18 @@ tags:
   - "动态阈值解码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22543](https://arxiv.org/abs/2610.22543)  
 **OpenReview**: [https://openreview.net/forum?id=3iP01ustNZ](https://openreview.net/forum?id=3iP01ustNZ)  
 **代码**: [https://github.com/Eliezer318/SPOT-dLLM](https://github.com/Eliezer318/SPOT-dLLM)  
 **领域**: LLM 效率  
-**关键词**: 扩散语言模型, 推测解码, 提交顺序预测, 耦合噪声验证, 动态阈值解码
+**关键词**: 扩散语言模型, 推测解码, 提交顺序预测, 耦合噪声验证, 动态阈值解码  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/)  
 
 ## 一句话总结
 本文提出仅 0.62M 参数的轻量级提交顺序预测器 SPOT 与共享 Gumbel 噪声的耦合验证机制，以及面向动态阈值解码的集合起草器 SPOT-Sets，在严格保持目标分布的前提下将 SDAR-8B 的前向次数最高压缩 6.8×、吞吐最高提升至标准解码的 3.4×（叠加动态阈值解码平均达 7.9×），且可零样本跨 6 个扩散语言模型迁移。

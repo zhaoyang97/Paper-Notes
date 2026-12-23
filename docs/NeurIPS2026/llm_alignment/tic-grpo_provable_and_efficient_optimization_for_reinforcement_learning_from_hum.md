@@ -13,16 +13,16 @@ tags:
   - "大模型对齐"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # TIC-GRPO: Provable and Efficient Optimization for Reinforcement Learning from Human Feedback
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.02833](https://arxiv.org/abs/2508.02833)  
 **领域**: 大模型对齐  
 **关键词**: 强化学习, GRPO, 轨迹级重要性修正, 策略优化, 大模型对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/)  
 
 ## 一句话总结
 针对群体相对策略优化（GRPO）中负优势截断失效与长响应步长方差爆炸问题，本文提出 TIC-GRPO，通过单向上截断与全轨迹重要性权重修正，在理论上将响应级方差由 $\mathcal{O}(1)$ 降至 $\mathcal{O}(1/T)$，并在多项数学与代码推理评测中显著提升优化稳定性与性能。

@@ -13,17 +13,17 @@ tags:
   - "Data Generation"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Every Camera Effect, Every Time, All at Once: 4D Gaussian Ray Tracing for Physics-based Camera Effect Data Generation
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.10759](https://arxiv.org/abs/2509.10759)  
 **代码**: [项目主页](https://shigon255.github.io/4DGRT-project-page)  
 **领域**: 重建与渲染  
 **关键词**: 4D Gaussian Splatting, Ray Tracing, Camera Effects, Dynamic Scene Reconstruction, Data Generation  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/)  
 
 ## 一句话总结
 

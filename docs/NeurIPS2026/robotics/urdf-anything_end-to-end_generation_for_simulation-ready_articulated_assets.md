@@ -13,18 +13,18 @@ tags:
 date: 2026-10-30
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # URDF-Anything+: End-to-End Generation for Simulation-Ready Articulated Assets
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14010](https://arxiv.org/abs/2603.14010)  
 **OpenReview**: [https://openreview.net/forum?id=kuegPlpgT1](https://openreview.net/forum?id=kuegPlpgT1)  
 **代码**: [https://urdf-anything-plus.github.io/](https://urdf-anything-plus.github.io/)  
 **领域**: 机器人/具身智能  
-**关键词**: 关节物体建模, URDF生成, 自回归扩散模型, 具身数字孪生, Real-Follow-Sim
+**关键词**: 关节物体建模, URDF生成, 自回归扩散模型, 具身数字孪生, Real-Follow-Sim  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/)  
 
 ## 一句话总结
 提出端到端自回归扩散框架 URDF-Anything+，直接从单张 RGB 图像联合生成包含刚体几何与运动关节参数的可直接仿真 URDF 资产，并通过 Real-Follow-Sim 范式实现仿真强化策略零样本迁移到真实机械臂。

@@ -12,17 +12,17 @@ tags:
   - "信息效率"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms
 
-**网页版**: [https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2606.04701](https://arxiv.org/abs/2606.04701)  
 **代码**: [https://github.com/BITHLP/LivingScreen](https://github.com/BITHLP/LivingScreen)  
 **领域**: LLM Agent  
 **关键词**: GUI 智能体、短视频、主动观察、信息效率  
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/)  
 
 ## 一句话总结
 

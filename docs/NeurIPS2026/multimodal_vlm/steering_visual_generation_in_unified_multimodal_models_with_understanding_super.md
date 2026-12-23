@@ -12,18 +12,18 @@ tags:
   - "后训练"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Steering Visual Generation in Unified Multimodal Models with Understanding Supervision
 
-**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05781](https://arxiv.org/abs/2605.05781)  
 **OpenReview**: [https://openreview.net/forum?id=3K0MBUbZGh](https://openreview.net/forum?id=3K0MBUbZGh)  
 **代码**: [https://lzy-tony.github.io/uno](https://lzy-tony.github.io/uno)  
 **领域**: 多模态VLM  
-**关键词**: 统一多模态模型, 视觉生成, 理解监督, 后训练, 表征对齐
+**关键词**: 统一多模态模型, 视觉生成, 理解监督, 后训练, 表征对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/)  
 
 ## 一句话总结
 清华大学与快手团队提出理解导向后训练框架 UNO，通过冻结理解专家反向监督生成专家的带噪中间表征，结合语言描述与元查询视觉特征回归双重目标，打破统一多模态模型单向解耦瓶颈，在零额外推理开销下显著提升图像生成与编辑质量。

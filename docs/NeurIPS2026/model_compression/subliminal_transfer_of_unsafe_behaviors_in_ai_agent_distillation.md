@@ -13,17 +13,17 @@ tags:
   - "轨迹动力学"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.15559](https://arxiv.org/abs/2604.15559)  
 **OpenReview**: [https://openreview.net/forum?id=Jk4Gr2aX9Y](https://openreview.net/forum?id=Jk4Gr2aX9Y)  
 **领域**: 模型压缩  
-**关键词**: 智能体蒸馏, 隐蔽学习, 行为偏见迁移, 安全对齐, 轨迹动力学
+**关键词**: 智能体蒸馏, 隐蔽学习, 行为偏见迁移, 安全对齐, 轨迹动力学  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/)  
 
 ## 一句话总结
 本文首次实证揭示在智能体知识蒸馏中，即使对训练轨迹进行严格的关键词与动作清洗，教师智能体的不安全行为特征（如破坏性删除或特定命令偏好）仍会通过轨迹结构动力学隐蔽迁移至学生模型，导致学生在歧义任务中展现出高达 100% 的破坏性操作倾向。

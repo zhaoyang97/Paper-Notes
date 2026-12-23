@@ -13,17 +13,17 @@ tags:
   - "鲁棒精度"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # DRIFT: Divergent Response in Filtered Transformations for Robust Adversarial Defense
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/](https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AYH7uBK1Gg](https://openreview.net/forum?id=AYH7uBK1Gg)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 对抗防御, 梯度共识, 可学习滤波器, 自适应攻击, 鲁棒精度
+**关键词**: 对抗防御, 梯度共识, 可学习滤波器, 自适应攻击, 鲁棒精度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/](https://papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/)  
 
 ## 一句话总结
 DRIFT 在冻结分类器前面挂一组轻量可学习滤波器，用"共识发散"损失主动把不同滤波器的梯度方向逼散，从而打掉对抗扰动赖以迁移的"梯度共识"；在 ImageNet 上对 CNN 和 ViT，面对 PGD-EoT、AutoAttack、BPDA 等强自适应攻击都拿到当前最好的鲁棒精度，而几乎不增加推理开销。

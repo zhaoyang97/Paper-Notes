@@ -13,17 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pano360: Perspective to Panoramic Vision with Geometric Consistency
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12013](https://arxiv.org/abs/2603.12013)  
 **代码**: [https://github.com/KiMomota/Pano360](https://github.com/KiMomota/Pano360)  
 **领域**: 几何匹配与定位  
-**关键词**: 全景拼接, 3D几何一致性, Transformer, 接缝检测, 大规模数据集
+**关键词**: 全景拼接, 3D几何一致性, Transformer, 接缝检测, 大规模数据集  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 
 ## 一句话总结
 提出 Pano360，首个在3D摄影测量空间进行全景拼接的 Transformer 框架，利用预训练 VGGT 骨干获取3D感知的多视角特征对齐 + 多特征联合优化接缝检测，支持2到数百张输入图像，在弱纹理/大视差/重复模式场景下成功率达97.8%。

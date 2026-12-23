@@ -12,17 +12,17 @@ tags:
   - "时序稀疏动作攻击"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies
 
-**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04754](https://arxiv.org/abs/2610.04754)  
 **OpenReview**: [https://openreview.net/forum?id=w2r3YhsbXj](https://openreview.net/forum?id=w2r3YhsbXj)  
 **领域**: 强化学习  
-**关键词**: 形式化鲁棒性认证, 强化学习, 随机障碍证书, 共形校准, 时序稀疏动作攻击
+**关键词**: 形式化鲁棒性认证, 强化学习, 随机障碍证书, 共形校准, 时序稀疏动作攻击  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/)  
 
 ## 一句话总结
 FoSeRL 提出了一种事后形式化鲁棒性认证框架，无需修改已部署的强化学习策略或依赖解析动力学模型，通过同步耦合增广状态、时间相关神经障碍证书以及基于共形校准的有限样本验证，为时序稀疏动作攻击下的回合累计回报退化提供高置信度尾概率保证，在六个连续控制环境中认证出远超策略平滑基线的攻击预算。

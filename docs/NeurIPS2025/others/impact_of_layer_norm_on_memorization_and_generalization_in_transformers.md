@@ -12,19 +12,19 @@ tags:
   - "Post-LN"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Impact of Layer Norm on Memorization and Generalization in Transformers
 
-**网页版**: [https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10566](https://arxiv.org/abs/2511.10566)  
 **代码**: [GitHub](https://github.com/JEKimLab/NeurIPS2025_LayernormMemorization)  
 **领域**: Transformer架构分析 / 深度学习理论  
 **关键词**: Layer Normalization, 记忆化, generalization, Pre-LN, Post-LN  
 **作者**: Rishi Singhal, Jung-Eun Kim  
-**机构**: North Carolina State University
+**机构**: North Carolina State University  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "免训练方法"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Graph of Verification: Structured Verification of LLM Reasoning with Directed Acyclic Graphs
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.12509](https://arxiv.org/abs/2506.12509)  
 **代码**: [Frevor/Graph-of-Verification](https://github.com/Frevor/Graph-of-Verification)  
 **领域**: LLM推理  
-**关键词**: 推理验证, 有向无环图, 多粒度验证, 分解验证, 免训练方法
+**关键词**: 推理验证, 有向无环图, 多粒度验证, 分解验证, 免训练方法  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
 
 ## 一句话总结
 

@@ -13,17 +13,17 @@ tags:
   - "推理期干预"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1028/)  
 **代码**: [https://github.com/serein356/ConflictGuard](https://github.com/serein356/ConflictGuard)  
 **领域**: LLM Agent  
-**关键词**: GUI Agent, 冲突终止, 激活引导, 过度顺从, 推理期干预
+**关键词**: GUI Agent, 冲突终止, 激活引导, 过度顺从, 推理期干预  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/](https://papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_multi/)  
 
 ## 一句话总结
 针对现有多模态 GUI 智能体在面对不可行指令时盲目执行的“过度顺从”（Over-compliance）缺陷，本文构建了冲突基准 CONFLICTGUI 并提出了结合“可行性验证协议”与“条件激活转向”的轻量推理期干预框架 CONFLICTGUARD，在保持正常任务执行率的同时将冲突终止成功率大幅提升超过 35 个百分点。

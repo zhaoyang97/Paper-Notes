@@ -13,18 +13,18 @@ tags:
   - "条件流匹配"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # MapPFN: Learning Causal Perturbation Maps in Context
 
-**网页版**: [https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21092](https://arxiv.org/abs/2601.21092)  
 **OpenReview**: [https://openreview.net/forum?id=skdhOj5NkC](https://openreview.net/forum?id=skdhOj5NkC)  
 **代码**: [https://marvinsxtr.github.io/MapPFN](https://marvinsxtr.github.io/MapPFN)  
 **领域**: 因果推理  
-**关键词**: 单细胞微扰预测, 上下文学习, 先验数据拟合网络 (PFN), 因果干预, 条件流匹配
+**关键词**: 单细胞微扰预测, 上下文学习, 先验数据拟合网络 (PFN), 因果干预, 条件流匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/)  
 
 ## 一句话总结
 MapPFN 是首个用于单细胞因果微扰预测的先验数据拟合网络，通过在合成生物学因果先验上元学习观测与干预分布映射，在测试期仅凭序列化干预上下文即可零样本自适应全新生物学背景与任意基因集。

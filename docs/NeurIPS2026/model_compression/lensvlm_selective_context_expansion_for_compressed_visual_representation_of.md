@@ -13,17 +13,17 @@ tags:
   - "长上下文优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LensVLM: Selective Context Expansion for Compressed Visual Representation of Text
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07019](https://arxiv.org/abs/2605.07019)  
 **代码**: [https://github.com/apple-aiml-research/ml-lensvlm](https://github.com/apple-aiml-research/ml-lensvlm)  
 **领域**: 模型压缩  
 **关键词**: 视觉文本压缩, 上下文自适应展开, 工具增强推理, 强化学习, 长上下文优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/)  
 
 ## 一句话总结
 LensVLM 提出将文本渲染为低分辨率图像实现高倍压缩全局粗扫，并在推理中通过后训练学习到的 Expand 工具按需自适应展开关键图像为无损文本，在 4.3× 有效压缩比下近乎无损逼近全文本精度上限。

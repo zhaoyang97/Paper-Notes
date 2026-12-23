@@ -13,17 +13,17 @@ tags:
   - "诊断性评估"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Automatic Generation of Inference Making Questions for Reading Comprehension Assessments
 
-**网页版**: [https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08260](https://arxiv.org/abs/2506.08260)  
 **代码**: [https://github.com/maafiah/InferenceQuestionsAQG](https://github.com/maafiah/InferenceQuestionsAQG)  
 **领域**: LLM 其他  
-**关键词**: 阅读理解, 推理题生成, 桥接推理分类法, GPT-4o, 诊断性评估
+**关键词**: 阅读理解, 推理题生成, 桥接推理分类法, GPT-4o, 诊断性评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/)  
 
 ## 一句话总结
 开发了一套阅读理解推理题分类法（代词桥接/文本连接/填补空白），用 GPT-4o few-shot 提示自动生成针对特定推理类型的多项选择题；93.8% 的题目质量合格，但仅 42.6% 准确匹配目标推理类型，说明 LLM 在精确推理能力控制上仍有不足。

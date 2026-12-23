@@ -14,17 +14,17 @@ tags:
   - "early stopping"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Memorization Through the Lens of Sample Gradients
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/](https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jeTiBeW3iZ](https://openreview.net/forum?id=jeTiBeW3iZ)  
 **代码**: [https://github.com/DeepakTatachar/Sample-Gradient-Memorization](https://github.com/DeepakTatachar/Sample-Gradient-Memorization)  
 **领域**: 安全  
 **关键词**: memorization, sample gradient, generalization, privacy, double descent, early stopping  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/](https://papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/)  
 
 ## 一句话总结
 本文提出**累积样本梯度（CSG）**——把"损失对输入的梯度"沿训练过程累加——作为 Feldman 记忆化分数的高效代理，理论上证明 CSG 同时被记忆化程度和学习时间线性界定，并由此发现"在权重范数峰值处早停"这一无需验证集的判据，把记忆化估计加速最多 5 个数量级。

@@ -13,17 +13,17 @@ tags:
   - "逆高斯投影"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19916](https://arxiv.org/abs/2602.19916)  
 **代码**: [https://xiaoxinyyx.github.io/augs](https://xiaoxinyyx.github.io/augs)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 辐射场增强, 视角相关不透明度, 高光建模, 逆高斯投影  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/)  
 
 ## 一句话总结
 提出增强辐射场 (Augmented Radiance Field) 框架，通过设计具有视角相关不透明度的增强高斯核来显式建模高光分量，并引入误差驱动的补偿策略（2D 高斯初始化 → 逆投影至 3D → 联合优化），作为后处理即插即用地增强现有 3DGS 场景，在多个数据集上超越 SOTA NeRF 方法，同时仅需二阶球谐即可捕获复杂光照。

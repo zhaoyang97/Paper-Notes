@@ -13,17 +13,17 @@ tags:
   - "恶性分级"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules
 
-**网页版**: [https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21042](https://arxiv.org/abs/2511.21042)  
 **代码**: [GitHub](https://github.com/ImYangC7/LungNoduleAgent)  
 **领域**: LLM Agent  
-**关键词**: 肺结节诊断, 多智能体协作, 视觉语言模型, CT报告生成, 恶性分级
+**关键词**: 肺结节诊断, 多智能体协作, 视觉语言模型, CT报告生成, 恶性分级  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/)  
 
 ## 一句话总结
 

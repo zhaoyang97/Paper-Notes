@@ -13,18 +13,18 @@ tags:
   - "神经风格迁移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting
 
-**网页版**: [https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26754](https://arxiv.org/abs/2606.26754)  
 **项目页**: [https://vcc2310.github.io/SceneStyler/](https://vcc2310.github.io/SceneStyler/)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D高斯泼溅, 风格迁移, 最优传输, 多视角一致性, 神经风格迁移
+**关键词**: 3D高斯泼溅, 风格迁移, 最优传输, 多视角一致性, 神经风格迁移  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出基于容量控制最优传输的3D高斯泼溅多视角风格化框架：用半平衡最优传输替代贪心最近邻匹配，通过列容量约束抑制many-to-one问题，同时引入跨视角匹配引导保证相邻视角的风格一致性，辅以几何正则化增强重建质量，在风格质量、内容保真和多视角一致性上全面超越现有方法。

@@ -13,17 +13,17 @@ tags:
   - "持续演化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OxyGent: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction
 
-**网页版**: [https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/)  
 **会议**: ACL2026  
 **arXiv**: [2604.25602](https://arxiv.org/abs/2604.25602)  
 **代码**: https://github.com/jd-opensource/OxyGent  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、Agent框架、可观测性、动态规划、持续演化
+**关键词**: 多智能体系统、Agent框架、可观测性、动态规划、持续演化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/)  
 
 ## 一句话总结
 OxyGent 把 agent、工具、LLM 与推理流程统一封装成可插拔的 Oxy 原子组件，并用权限驱动的动态规划与 OxyBank 数据回流机制，让工业级多智能体系统更容易搭建、监控和持续演化。

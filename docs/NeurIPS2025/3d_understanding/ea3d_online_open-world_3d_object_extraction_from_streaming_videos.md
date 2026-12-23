@@ -14,17 +14,17 @@ tags:
   - "语义分割"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # EA3D: Online Open-World 3D Object Extraction from Streaming Videos
 
-**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25146](https://arxiv.org/abs/2510.25146)  
 **代码**: [VDIGPKU/EA3D](https://github.com/VDIGPKU/EA3D)  
 **领域**: 3D表示与场景理解  
 **关键词**: 在线 3D 重建, 开放世界场景理解, Gaussian Splatting, VLM, 特征高斯, 语义分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/)  
 
 ## 一句话总结
 

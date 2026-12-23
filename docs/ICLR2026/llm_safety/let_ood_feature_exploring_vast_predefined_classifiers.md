@@ -13,17 +13,17 @@ tags:
   - "Evidential Learning"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Let OOD Feature Exploring Vast Predefined Classifiers
 
-**网页版**: [https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/](https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DtkIH5TKe6](https://openreview.net/forum?id=DtkIH5TKe6)  
 **代码**: 有（论文称已开源）  
 **领域**: 安全  
-**关键词**: OOD检测, Outlier Exposure, 神经坍缩, 预定义分类器, Evidential Learning
+**关键词**: OOD检测, Outlier Exposure, 神经坍缩, 预定义分类器, Evidential Learning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/](https://papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/)  
 
 ## 一句话总结
 这篇论文提出 VPC，用一组固定的等角原型把 ID 类别和 OOD 样本分别拉到两个预定义子空间，再用两个子空间上的 L2 激活强度差做 OOD 分数，在 CIFAR 和 ImageNet-1k 的 OE 训练场景中稳定降低 FPR95。

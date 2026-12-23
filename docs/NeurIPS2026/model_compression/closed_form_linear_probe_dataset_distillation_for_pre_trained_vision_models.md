@@ -13,16 +13,16 @@ tags:
   - "预训练视觉模型"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Closed-Form Linear-Probe Dataset Distillation for Pre-Trained Vision Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07194](https://arxiv.org/abs/2605.07194)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏, 线性探测, 闭式解求解器, 类锚点交叉熵, 预训练视觉模型
+**关键词**: 数据集蒸馏, 线性探测, 闭式解求解器, 类锚点交叉熵, 预训练视觉模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/)  
 
 ## 一句话总结
 针对预训练冻结特征下的线性探测场景，本文提出闭式线性探测数据集蒸馏（CLP-DD），利用样本空间核岭回归精确求出合成集诱导的闭式分类器，并将其作为特征空间类锚点，在无数据增强和内层展开的情况下逼近或超越轨迹匹配方法，同时实现约 14 倍加速与内存下降至八分之一。

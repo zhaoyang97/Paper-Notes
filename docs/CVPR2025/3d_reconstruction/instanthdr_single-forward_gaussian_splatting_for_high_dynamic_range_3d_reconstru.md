@@ -13,17 +13,17 @@ tags:
   - "多曝光融合"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # InstantHDR: Single-forward Gaussian Splatting for High Dynamic Range 3D Reconstruction
 
-**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/](https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11298](https://arxiv.org/abs/2603.11298)  
 **代码**: 将开源  
 **领域**: 重建与渲染  
-**关键词**: HDR新视角合成, 前馈3D重建, 高斯溅射, 色调映射, 多曝光融合
+**关键词**: HDR新视角合成, 前馈3D重建, 高斯溅射, 色调映射, 多曝光融合  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/](https://papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/)  
 
 ## 一句话总结
 提出 InstantHDR，首个前馈式 HDR 新视角合成方法，通过几何引导的外观建模进行多曝光融合 + MetaNet 预测场景自适应色调映射器，从未标定多曝光 LDR 图像一次前向推理重建 HDR 3D 高斯，速度比优化方法快 ~700 倍。

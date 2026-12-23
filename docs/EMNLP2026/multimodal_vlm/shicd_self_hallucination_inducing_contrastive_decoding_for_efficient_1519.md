@@ -13,16 +13,16 @@ tags:
   - "自适应门控"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SHICD: Self-Hallucination-Inducing Contrastive Decoding for Efficient LLM Hallucination Mitigation
 
-**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1519/)  
 **领域**: 多模态VLM  
-**关键词**: 幻觉抑制, 对比解码, 诱导层选择, FFN分布偏移, 自适应门控
+**关键词**: 幻觉抑制, 对比解码, 诱导层选择, FFN分布偏移, 自适应门控  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/)  
 
 ## 一句话总结
 SHICD 提出了一种无需训练、无需外接模型与检索器的自诱导对比解码框架，通过在单次前向中动态定位语义萌芽诱导层、提取 FFN 知识注入引发的幻觉方向并结合自适应距离门控，以极低的推理延迟和显存开销显著抑制大模型与视觉语言模型的生成幻觉。

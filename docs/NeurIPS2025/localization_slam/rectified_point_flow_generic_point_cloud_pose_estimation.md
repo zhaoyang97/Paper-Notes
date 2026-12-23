@@ -13,17 +13,17 @@ tags:
   - "对称性处理"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Rectified Point Flow: Generic Point Cloud Pose Estimation
 
-**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05282](https://arxiv.org/abs/2506.05282)  
 **代码**: [项目主页](https://rectified-pointflow.github.io/)  
 **领域**: 几何匹配与定位  
-**关键词**: 点云位姿估计, 矫正流, 形状组装, 配准, 对称性处理
+**关键词**: 点云位姿估计, 矫正流, 形状组装, 配准, 对称性处理  
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/)  
 
 ## 一句话总结
 

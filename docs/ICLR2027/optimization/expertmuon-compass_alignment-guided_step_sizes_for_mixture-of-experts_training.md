@@ -13,17 +13,17 @@ tags:
   - "分布偏移"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training
 
-**网页版**: [https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04140](https://arxiv.org/abs/2610.04140)  
 **OpenReview**: [https://openreview.net/forum?id=TZhaKP3ihm](https://openreview.net/forum?id=TZhaKP3ihm)  
 **领域**: 优化/理论  
-**关键词**: 混合专家模型, Muon 优化器, 对齐引导步长, 矩阵正交化, 分布偏移
+**关键词**: 混合专家模型, Muon 优化器, 对齐引导步长, 矩阵正交化, 分布偏移  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/)  
 
 ## 一句话总结
 本文提出 ExpertMuon-Compass（简称 Compass），在保持 Muon 正交化更新方向和单一动量缓冲区不变的前提下，利用每个专家正交化更新与当前梯度的矩阵级和行级余弦对齐度计算两个标量步长因子，在常规 MoE 预训练上追平或优于 Muon/NorMuon，并在语言分块等专家数据分布随训练变化的场景下显著降低测试损失。

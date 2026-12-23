@@ -14,17 +14,17 @@ tags:
   - "属性归因"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Understanding the Effects of Distractors on Reasoning Vision-Language Models
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1114/)  
 **代码**: [https://github.com/effl-lab/Idis](https://github.com/effl-lab/Idis)  
 **领域**: LLM推理  
-**关键词**: 视觉语言模型, 测试时缩放, 逆缩放现象, 干扰项鲁棒性, 属性归因
+**关键词**: 视觉语言模型, 测试时缩放, 逆缩放现象, 干扰项鲁棒性, 属性归因  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/)  
 
 ## 一句话总结
 

@@ -13,18 +13,18 @@ tags:
   - "偏微分方程"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Physics-informed Reduced Order Modeling of Time-dependent PDEs via Differentiable Solvers
 
-**网页版**: [https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14595](https://arxiv.org/abs/2505.14595)  
 **作者**: Nima Hosseini Dashtbayaz (UWO), Hesam Salehipour (Autodesk Research), Adrian Butscher (Autodesk Research), Nigel Morris (Autodesk Research)  
 **代码**: [phi-rom.github.io](https://phi-rom.github.io)  
 **领域**: 时间序列  
 **关键词**: 降阶建模, 可微分求解器, 物理信息神经网络, 隐式神经表示, 偏微分方程  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/)  
 
 ## 一句话总结
 

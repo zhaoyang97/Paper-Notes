@@ -13,18 +13,18 @@ tags:
   - "双臂协作操作"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RePO-VLA: Recovery-Driven Policy Optimization for Vision-Language-Action Models
 
-**网页版**: [https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/](https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09410](https://arxiv.org/abs/2605.09410)  
 **OpenReview**: [https://openreview.net/forum?id=Nux3SaJlm7](https://openreview.net/forum?id=Nux3SaJlm7)  
 **论文**: [https://arxiv.org/abs/2605.09410](https://arxiv.org/abs/2605.09410)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉语言动作模型, 错误恢复, 策略优化, 价值函数, 双臂协作操作
+**关键词**: 视觉语言动作模型, 错误恢复, 策略优化, 价值函数, 双臂协作操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/](https://papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/)  
 
 ## 一句话总结
 提出了以错误恢复为驱动的策略优化框架 RePO-VLA，通过历史重置切片消除因果混淆、自参照语义价值函数赋予轨迹稠密进度标签，并结合固定价值引导条件，无需外部检测器即可使双臂机器人在受扰动后自主重返成功流形。

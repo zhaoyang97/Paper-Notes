@@ -13,17 +13,17 @@ tags:
   - "视频重建"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos
 
-**网页版**: [https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09401](https://arxiv.org/abs/2412.09401)  
 **代码**: [GitHub](https://github.com/PKU-VCL-3DV/SLAM3R)  
 **领域**: 几何匹配与定位  
-**关键词**: 实时稠密重建, 端到端3D重建, 前馈神经网络, 无参数SLAM, 视频重建
+**关键词**: 实时稠密重建, 端到端3D重建, 前馈神经网络, 无参数SLAM, 视频重建  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/)  
 
 ## 一句话总结
 

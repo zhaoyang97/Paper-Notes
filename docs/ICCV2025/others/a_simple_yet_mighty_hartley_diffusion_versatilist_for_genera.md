@@ -14,16 +14,16 @@ tags:
   - "去雾"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # A Simple yet Mighty Hartley Diffusion Versatilist for Generalizable Dense Vision Tasks
 
-**网页版**: [https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/)  
 **会议**: ICCV 2025  
 **代码**: 无公开信息  
 **领域**: 其他  
 **关键词**: 扩散模型, 离散Hartley变换, 域泛化, 语义分割, 深度估计, 去雾  
+**网页版**: [https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/)  
 
 ## 一句话总结
 提出HarDiff——基于离散Hartley变换的频域学习策略，通过低频训练（从源域提取结构先验）和高频采样（利用目标域细节引导）增强扩散模型在稠密视觉任务上的跨域泛化能力，在语义分割、深度估计和去雾等12个基准上取得SOTA。

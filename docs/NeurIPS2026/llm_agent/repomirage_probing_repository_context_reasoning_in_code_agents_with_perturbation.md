@@ -13,17 +13,17 @@ tags:
   - "结构脚手架"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26177](https://arxiv.org/abs/2605.26177)  
 **代码**: [https://anonymous.4open.science/r/RepoMirage](https://anonymous.4open.science/r/RepoMirage)  
 **领域**: 智能体 / LLM Agent  
-**关键词**: 代码智能体, 仓库级上下文推理, 语义保持扰动, 探索漂移, 结构脚手架
+**关键词**: 代码智能体, 仓库级上下文推理, 语义保持扰动, 探索漂移, 结构脚手架  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/)  
 
 ## 一句话总结
 本文提出面向代码智能体的两阶段扰动评测基准 RepoMirage，揭示当前智能体在 SWE-Bench 上的高成功率依赖局部线索而非真正的仓库级上下文推理，并提出先提取仓库结构再求解的 RepoAnchor 架构显著提升了复杂推理能力。

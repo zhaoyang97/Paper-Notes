@@ -12,16 +12,16 @@ tags:
 date: 2026-11-08
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning an Efficient Multi-Turn Dialogue Evaluator from Multiple LLM Judges
 
-**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.188/)  
 **领域**: LLM评测  
-**关键词**: 多轮对话评估、大模型裁判、偏好聚合、瑟斯通模型、裁判可靠度
+**关键词**: 多轮对话评估、大模型裁判、偏好聚合、瑟斯通模型、裁判可靠度  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/)  
 
 ## 一句话总结
 针对多大模型裁判集成评估多轮对话时计算开销过大且单裁判存在系统偏差的问题，本文提出轻量级评估器 MTDEval，构建包含 10 个细粒度维度的多裁判偏好数据集 P2-MTD，基于瑟斯通 Case V 模型和信号检测论显式建模裁判置信度并进行极大似然联合优化，在大幅降低推理延迟的同时显著超越开源基线。

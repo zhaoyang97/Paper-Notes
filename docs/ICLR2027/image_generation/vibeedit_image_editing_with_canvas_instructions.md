@@ -13,18 +13,18 @@ tags:
   - "多目标指代消歧"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # VibeEdit: Image Editing with Canvas Instructions
 
-**网页版**: [https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12229](https://arxiv.org/abs/2610.12229)  
 **OpenReview**: [https://openreview.net/forum?id=mqfod2aQXG](https://openreview.net/forum?id=mqfod2aQXG)  
 **论文**: [Project Page](https://zhaojingjing713.github.io/VibeEdit/)  
 **领域**: 图像生成  
-**关键词**: 图像编辑, 画布指令, 分层条件注入, 扩散强化学习, 多目标指代消歧
+**关键词**: 图像编辑, 画布指令, 分层条件注入, 扩散强化学习, 多目标指代消歧  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/)  
 
 ## 一句话总结
 本文提出了一种直接在图像上叠加空间标记与简短手写/印刷文字的「画布指令」编辑接口，并基于 Qwen-Image-Edit 构建了无需外部文本提示的图像编辑器 VibeEdit，通过分层解耦条件注入、区域加权微调和基于细则的扩散强化学习，在 419 例多相似物体评测集上取得 79.9% 的 VLM 细则得分和 32.8 dB 的非编辑区 PSNR，显著超越所有纯视觉与带详细文本提示的基线模型。

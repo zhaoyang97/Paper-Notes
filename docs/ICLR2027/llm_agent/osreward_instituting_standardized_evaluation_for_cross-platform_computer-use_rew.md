@@ -13,17 +13,17 @@ tags:
   - "宽松偏差"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models
 
-**网页版**: [https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.28609](https://arxiv.org/abs/2607.28609)  
 **OpenReview**: [https://openreview.net/forum?id=eQAELNKt4a](https://openreview.net/forum?id=eQAELNKt4a)  
 **领域**: LLM Agent  
-**关键词**: 计算机操作智能体, 奖励模型, VLM 裁判, 跨平台评测, 宽松偏差
+**关键词**: 计算机操作智能体, 奖励模型, VLM 裁判, 跨平台评测, 宽松偏差  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/)  
 
 ## 一句话总结
 本文构建了首个从零采集、跨 Web/Windows/Ubuntu/Android 四平台的人工金标计算机操作智能体（CUA）裁判基准 OSReward（含 OSReward-Hard 与 OSReward-Multi），系统评测 27 个 VLM 裁判并揭示其普遍存在的「宽松偏差」，进而基于一致性过滤语料 OS-Shepherd-100K 训练出开源奖励模型 OS-Shepherd（9B/35B-A3B），以 30-60 倍更低成本在困难样本与未见基准上逼近前沿闭源裁判。

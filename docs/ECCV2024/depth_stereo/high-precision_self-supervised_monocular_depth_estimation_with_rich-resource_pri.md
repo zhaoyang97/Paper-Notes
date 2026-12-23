@@ -13,17 +13,17 @@ tags:
   - "注意力特征选择"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # High-Precision Self-Supervised Monocular Depth Estimation with Rich-Resource Prior
 
-**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.00361](https://arxiv.org/abs/2408.00361)  
 **代码**: [https://github.com/wencheng256/RPrDepth](https://github.com/wencheng256/RPrDepth)  
 **领域**: 深度、法线与立体  
-**关键词**: 自监督深度估计, 单目深度估计, 知识蒸馏, 先验融合, 注意力特征选择
+**关键词**: 自监督深度估计, 单目深度估计, 知识蒸馏, 先验融合, 注意力特征选择  
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)  
 
 ## 一句话总结
 

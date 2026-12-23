@@ -14,17 +14,17 @@ tags:
   - "失配编码"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Efficiency and robustness partition the solution space for memory in recurrent networks
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04697](https://arxiv.org/abs/2610.04697)  
 **OpenReview**: [https://openreview.net/forum?id=M9cjZO1K9C](https://openreview.net/forum?id=M9cjZO1K9C)  
 **领域**: 可解释性  
-**关键词**: 循环神经网络, 记忆机制, 活动效率, 噪声鲁棒性, 非正规放大, 失配编码
+**关键词**: 循环神经网络, 记忆机制, 活动效率, 噪声鲁棒性, 非正规放大, 失配编码  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/)  
 
 ## 一句话总结
 本文系统刻画了权重效率、活动效率与过程噪声鲁棒性如何共同划分循环神经网络（RNN）记忆解空间：权重效率偏向低秩持续吸引子动力学，活动效率驱动高秩非正规瞬态放大并诱发高方差模式与高因果影响模式的分离，而活动效率与噪声鲁棒性受类似不确定性关系的精确下界 $E_x E_q \ge \tau^2$ 制约，二者在适度权衡下可复现前运动皮层（ALM）的失配编码现象。

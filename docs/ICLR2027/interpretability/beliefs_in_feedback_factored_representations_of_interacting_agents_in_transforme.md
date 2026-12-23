@@ -13,18 +13,18 @@ tags:
   - "因果干预"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Beliefs in feedback: Factored representations of interacting agents in transformers
 
-**网页版**: [https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.02047](https://arxiv.org/abs/2611.02047)  
 **OpenReview**: [https://openreview.net/forum?id=cm0fjA9Pwf](https://openreview.net/forum?id=cm0fjA9Pwf)  
 **代码**: [https://github.com/xorlabs-research/feedback-transducers](https://github.com/xorlabs-research/feedback-transducers)  
 **领域**: 可解释性  
-**关键词**: 机械可解释性, 信念状态几何, 因子化表示, 反馈回路转换器, 因果干预
+**关键词**: 机械可解释性, 信念状态几何, 因子化表示, 反馈回路转换器, 因果干预  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/)  
 
 ## 一句话总结
 本文提出面向反馈耦合多智能体系统的计算力学理论框架，证明任意联合随机过程均可分解为反馈回路中的转换器并产生可因子化的贝叶斯信念状态，同时通过线性探测、信念补丁因果干预与维度缩放实验验证了 Transformer 在残差流中以线性维度和独立可操控子空间编码各智能体信念，且粗粒化观测会破坏该因子化并迫使表示维度上升。

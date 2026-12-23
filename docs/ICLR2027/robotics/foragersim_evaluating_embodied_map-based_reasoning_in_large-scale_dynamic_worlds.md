@@ -13,18 +13,18 @@ tags:
   - "自主探索"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # ForagerSim: Evaluating Embodied Map-Based Reasoning in Large-Scale Dynamic Worlds
 
-**网页版**: [https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26395](https://arxiv.org/abs/2610.26395)  
 **OpenReview**: [https://openreview.net/forum?id=KH9izZNOKI](https://openreview.net/forum?id=KH9izZNOKI)  
 **代码**: [https://github.com/MrTomzor/foragersim](https://github.com/MrTomzor/foragersim)  
 **领域**: 机器人/具身智能  
-**关键词**: 具身导航, 认知地图, 仿真基准, 强化学习, 自主探索
+**关键词**: 具身导航, 认知地图, 仿真基准, 强化学习, 自主探索  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/)  
 
 ## 一句话总结
 本文提出面向大规模动态世界的开源具身仿真平台 ForagerSim，通过独立调节尺度、拓扑、动力学、传感与任务复杂度，并用 8 个跨学科场景对比了强化学习基线、经典 ROS 2 自主探索栈与人类表现，揭示了现有学习策略在复杂拓扑与无位置提示的返巢觅食任务中因缺乏地图推理能力而严重受挫。

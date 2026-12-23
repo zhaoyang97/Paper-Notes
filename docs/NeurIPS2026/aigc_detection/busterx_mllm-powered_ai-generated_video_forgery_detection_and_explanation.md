@@ -13,17 +13,17 @@ tags:
   - "可解释性取证"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation
 
-**网页版**: [https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.12620](https://arxiv.org/abs/2505.12620)  
 **代码**: [https://github.com/l8cv/BusterX](https://github.com/l8cv/BusterX)  
 **领域**: AIGC检测与水印  
 **关键词**: AI生成视频检测, 多模态大模型, 强化学习, 视觉长链推理, 可解释性取证  
+**网页版**: [https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/)  
 
 ## 一句话总结
 本文构建了首个包含超 20 万高质量视频的双轴渐进式评测基准 GenBuster 与基线模型 BusterX，抛弃黑盒二分类范式，通过防熵塌缩强化学习（DAPO）直接激发多模态大模型的自发时空物理长链推理，实现了高精度且具备司法解释力的视频伪造取证。

@@ -13,17 +13,17 @@ tags:
   - "KL 散度上界"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Diffusion Models Observe Only Gradients: A Geometric Perspective on Score Matching Errors
 
-**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06179](https://arxiv.org/abs/2606.06179)  
 **OpenReview**: [https://openreview.net/forum?id=ZfRxNzTSSZ](https://openreview.net/forum?id=ZfRxNzTSSZ)  
 **领域**: 图像生成  
-**关键词**: 扩散模型、分数匹配误差、Helmholtz-Hodge 分解、Fokker-Planck 方程、KL 散度上界
+**关键词**: 扩散模型、分数匹配误差、Helmholtz-Hodge 分解、Fokker-Planck 方程、KL 散度上界  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/)  
 
 ## 一句话总结
 本文通过加权 Helmholtz-Hodge 几何分解揭示了扩散模型分数匹配误差中仅有梯度分量会影响反向边缘分布演化（螺线管分量在结构上不可观测），进而推导出更紧致的 KL 散度上界，并基于对偶 Sobolev 恒等式构建了与图像生成质量（FID）高度相关的可计算诊断器。

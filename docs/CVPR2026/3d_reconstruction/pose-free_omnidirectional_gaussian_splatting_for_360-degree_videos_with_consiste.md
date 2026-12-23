@@ -13,17 +13,17 @@ tags:
   - "新视角合成"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Pose-Free Omnidirectional Gaussian Splatting for 360-Degree Videos with Consistent Depth Priors
 
-**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Pose-Free_Omnidirectional_Gaussian_Splatting_for_360-Degree_Videos_with_Consistent_Depth_CVPR_2026_paper.html)  
 **代码**: https://github.com/zcq15/PFGS360  
 **领域**: 重建与渲染  
 **关键词**: 全景3DGS, 无位姿重建, 球面一致性, 单目深度先验, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/)  
 
 ## 一句话总结
 PFGS360 提出一套**无需 SfM 位姿先验**的全景 3D Gaussian Splatting 框架：用「球面一致性感知位姿求解器」直接在重建高斯和未定位全景帧之间建立 2D–3D 对应、用 PnP 稳定地恢复相机位姿，再用「深度内点感知致密化」融合多帧一致的单目深度内点、剔除高斯外点，从而在 OB3D / Ricoh360 上的新视角合成和位姿估计同时大幅超越已有 pose-free 甚至 pose-aware 方法（NVS 最高 +4.42 dB PSNR，位姿误差降一个数量级）。

@@ -13,17 +13,17 @@ tags:
   - "硬提示优化"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Learning Personalized Prompts for Healthcare Guidance
 
-**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.13/)  
 **代码**: [https://github.com/CGCL-codes/PPL](https://github.com/CGCL-codes/PPL)  
 **领域**: 医疗 LLM  
-**关键词**: 医疗大模型、个性化提示学习、强化学习、协同过滤、硬提示优化
+**关键词**: 医疗大模型、个性化提示学习、强化学习、协同过滤、硬提示优化  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/)  
 
 ## 一句话总结
 提出 PPL（Personalized Prompt Learning）框架，结合目标患者历史体检时序预测与同质病例协同过滤生成粗粒度提示，再利用强化学习以医生历史真实指导语为奖励信号迭代优化离散词级提示，在无需修改或微调闭源商业大模型参数的前提下实现高质量端到端个性化医疗建议生成。

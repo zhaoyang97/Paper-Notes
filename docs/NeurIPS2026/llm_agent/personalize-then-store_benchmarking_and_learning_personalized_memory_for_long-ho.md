@@ -13,18 +13,18 @@ tags:
   - "评测基准"
 ---
 
-> [!TIP]
-> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
 # Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-Horizon Agents
 
-**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/](https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25535](https://arxiv.org/abs/2605.25535)  
 **OpenReview**: [https://openreview.net/forum?id=3wV4ePxWe2](https://openreview.net/forum?id=3wV4ePxWe2)  
 **代码**: [https://github.com/yeonjun-in/PerMemBench](https://github.com/yeonjun-in/PerMemBench)  
 **领域**: 其他  
-**关键词**: 智能体记忆系统, 个性化记忆, 存储门控, 长期交互, 评测基准
+**关键词**: 智能体记忆系统, 个性化记忆, 存储门控, 长期交互, 评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/](https://papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/)  
 
 ## 一句话总结
 提出首个针对大模型智能体个性化记忆的评测基准 PerMem-Bench 与会话级存储门控（Session-level Storage Gating）范式，揭示针对异质用户按需过滤瞬时会话可显著提升长期记忆留存率，并指出动态环境下的准确门控仍是核心挑战。
